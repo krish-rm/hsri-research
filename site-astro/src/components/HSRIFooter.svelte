@@ -242,16 +242,19 @@
   }
 
   .nav-links li {
-    margin-bottom: var(--spacing-sm, 0.5rem);
+    margin-bottom: 0.55rem;
+    font-size: 0.875rem;
+    line-height: 1.22;
   }
 
   .nav-link {
+    display: inline-block;
     color: var(--text-secondary, #64748b);
     text-decoration: none;
     font-family: var(--font-family-sans, 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif);
     font-size: 0.875rem;
     font-weight: 500;
-    line-height: 1.45;
+    line-height: 1.22;
     transition: color 0.15s ease;
   }
 
@@ -464,7 +467,7 @@
     }
 
     .nav-links li {
-      margin-bottom: 0.3rem;
+      margin-bottom: 0.5rem;
     }
 
     .footer-bottom {
