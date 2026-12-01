@@ -25,7 +25,6 @@
       { name: d.footerUi.scienceLinks[0], href: `${base}/methodology/` },
       { name: d.footerUi.scienceLinks[1], href: `${base}/data/` },
       { name: d.footerUi.scienceLinks[2], href: `${base}/coverage/` },
-      { name: d.footerUi.scienceLinks[3], href: `${base}/toto/#this-week` },
       { name: d.footerUi.scienceLinks[4], href: `${base}/methodology/#limitations` },
     ]
   };
