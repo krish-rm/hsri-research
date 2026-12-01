@@ -2,7 +2,6 @@
   import { onMount } from 'svelte';
   import { dict, initLocale } from '../i18n/store';
   import CountrySkySelect from './CountrySkySelect.svelte';
-  import TotoIllustration from './TotoIllustration.svelte';
   import TotoCinemaPlayer from './TotoCinemaPlayer.svelte';
 
   export let base = '';
@@ -34,31 +33,6 @@
 </div>
 
 <section class="toto-story-main">
-  <!-- Visual Expression Strip -->
-  <div class="poses-row" aria-label={$dict.totoPage.posesLabel}>
-    <figure class="pose-card">
-      <TotoIllustration pose="calm" size={68} label={$dict.totoPage.poses[0].alt} />
-      <figcaption>
-        <strong>{$dict.totoPage.poses[0].name}</strong>
-        <span>{$dict.totoPage.poses[0].caption}</span>
-      </figcaption>
-    </figure>
-    <figure class="pose-card">
-      <TotoIllustration pose="curious" size={68} label={$dict.totoPage.poses[1].alt} />
-      <figcaption>
-        <strong>{$dict.totoPage.poses[1].name}</strong>
-        <span>{$dict.totoPage.poses[1].caption}</span>
-      </figcaption>
-    </figure>
-    <figure class="pose-card">
-      <TotoIllustration pose="apologetic" size={68} label={$dict.totoPage.poses[2].alt} />
-      <figcaption>
-        <strong>{$dict.totoPage.poses[2].name}</strong>
-        <span>{$dict.totoPage.poses[2].caption}</span>
-      </figcaption>
-    </figure>
-  </div>
-
   <!-- Structured Character Guide: Paired Identity + Numbered Rules -->
   <div class="guide-layout">
     <div class="identity-pair">
@@ -171,13 +145,18 @@
     margin: 0 auto;
     padding: 0 1.15rem;
     display: grid;
-    grid-template-columns: 1fr 1.08fr;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.08fr);
     gap: clamp(1.25rem, 3vw, 2.3rem);
     align-items: center;
   }
 
   .toto-hero-copy {
     padding-top: 0;
+  }
+
+  .toto-cinema-showcase {
+    width: 100%;
+    min-width: 0;
   }
 
   .toto-kicker-row {
@@ -293,46 +272,7 @@
   .toto-story-main {
     max-width: 1040px;
     margin: 0 auto;
-    padding: 0.75rem 1.15rem 3.25rem;
-  }
-
-  /* Poses */
-  .poses-row {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 0.9rem;
-    margin-bottom: 1.45rem;
-  }
-
-  .pose-card {
-    margin: 0;
-    background: var(--bg-surface-elevated);
-    border: 1.5px solid var(--border-medium);
-    border-radius: 16px;
-    padding: 1rem 1.05rem;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    text-align: center;
-    gap: 0.55rem;
-    box-shadow: var(--shadow-sm);
-  }
-
-  .pose-card figcaption {
-    display: flex;
-    flex-direction: column;
-    gap: 0.18rem;
-  }
-
-  .pose-card strong {
-    font-size: 0.96rem;
-    color: var(--text-primary);
-  }
-
-  .pose-card span {
-    font-size: 0.82rem;
-    color: var(--text-secondary);
-    line-height: 1.44;
+    padding: 1.5rem 1.15rem 3.25rem;
   }
 
   /* Identity & Numbered Rules */
@@ -569,20 +509,7 @@
 
   @media (max-width: 760px) {
     .toto-story-main {
-      padding: 0.5rem 0.95rem 2.2rem;
-    }
-
-    .poses-row {
-      grid-template-columns: 1fr;
-      gap: 0.6rem;
-    }
-
-    .pose-card {
-      flex-direction: row;
-      text-align: start;
-      align-items: center;
-      padding: 0.72rem 0.85rem;
-      gap: 0.75rem;
+      padding: 0.85rem 0.95rem 2.2rem;
     }
 
     .toto-identity-card {

@@ -86,7 +86,7 @@
 
   .hero-grid {
     display: grid;
-    grid-template-columns: 1.05fr 1fr;
+    grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr);
     gap: clamp(1.2rem, 3vw, 2.25rem);
     align-items: center;
   }
@@ -203,6 +203,8 @@
   }
 
   .hero-visual {
+    width: 100%;
+    min-width: 0;
     display: flex;
     flex-direction: column;
     gap: 0.4rem;

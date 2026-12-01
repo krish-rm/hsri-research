@@ -74,7 +74,7 @@
       {/if}
 
       <!-- Atmospheric Clouds, Flight Arc Ribbon & Shimmering Horizon Rays -->
-      <svg class="cinema-fx-svg" viewBox="0 0 760 428" aria-hidden="true">
+      <svg class="cinema-fx-svg" viewBox="0 0 760 428" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
         <defs>
           <radialGradient id="tc-dawn-sun" cx="50%" cy="62%" r="48%">
             <stop offset="0%" stop-color="#fffbeb" stop-opacity="0.65" />
@@ -178,6 +178,9 @@
 
 <style>
   .toto-cinema-card {
+    width: 100%;
+    max-width: 760px;
+    margin-inline: auto;
     background: var(--bg-surface-elevated);
     border: 1.5px solid var(--border-medium);
     border-radius: 16px;
@@ -195,22 +198,26 @@
 
   .cinema-frame-box {
     position: relative;
+    width: 100%;
   }
 
   .cinema-viewport {
     position: relative;
     width: 100%;
-    aspect-ratio: 16 / 10;
-    container-type: size;
+    aspect-ratio: 16 / 9;
+    container-type: inline-size;
     overflow: hidden;
     background: linear-gradient(180deg, #dceee8 0%, #f5ebd4 56%, #fae4bc 73%, #cfe1dc 76%, #dcebe6 100%);
   }
 
   .cinema-bg-img {
+    position: absolute;
+    inset: 0;
     display: block;
     width: 100%;
     height: 100%;
     object-fit: cover;
+    object-position: center;
     transform-origin: center center;
     animation: kenBurns16s 16s ease-in-out infinite;
   }
@@ -281,23 +288,15 @@
     animation: starTwinkle 2.1s ease-in-out infinite;
   }
 
-  /* Quiet Translucent Horizon Overlay Caption */
+  /* Clean Quiet Horizon Caption Strip Below Sky Artwork */
   .qh-caption-overlay {
-    position: absolute;
-    inset-inline: 0.75rem;
-    bottom: 0.75rem;
-    z-index: 4;
     display: flex;
     align-items: center;
     justify-content: space-between;
     gap: 0.75rem;
-    padding: 0.58rem 0.82rem;
-    border-radius: 12px;
-    background: var(--bg-glass);
-    border: 1px solid var(--border-medium);
-    backdrop-filter: blur(10px);
-    -webkit-backdrop-filter: blur(10px);
-    box-shadow: var(--shadow-md);
+    padding: 0.68rem 0.9rem;
+    background: var(--bg-surface);
+    border-top: 1px solid var(--border-subtle);
   }
 
   .qh-caption-text {
@@ -408,20 +407,6 @@
     color: var(--text-primary);
   }
 
-  @media (max-width: 520px) {
-    .qh-caption-overlay {
-      position: static;
-      border-radius: 0;
-      border-inline: 0;
-      border-bottom: 0;
-      border-top: 1px solid var(--border-subtle);
-      box-shadow: none;
-      backdrop-filter: none;
-      background: var(--bg-surface);
-      padding: 0.65rem 0.82rem;
-    }
-  }
-
   :global([dir='rtl']) .arrow-flip {
     display: inline-block;
     transform: scaleX(-1);
@@ -433,12 +418,12 @@
   }
 
   @keyframes totoFlyLoop {
-    0%   { transform: translate3d(10cqw, 16cqh, 0) scale(0.88) rotate(8deg); opacity: 1; }
-    24%  { transform: translate3d(68cqw, 14cqh, 0) scale(0.96) rotate(-6deg); opacity: 1; }
-    44%  { transform: translate3d(42cqw, 18cqh, 0) scale(1.22) rotate(0deg); opacity: 1; }
-    66%  { transform: translate3d(24cqw, 22cqh, 0) scale(1.02) rotate(-8deg); opacity: 1; }
-    84%  { transform: translate3d(66cqw, 10cqh, 0) scale(0.92) rotate(8deg); opacity: 1; }
-    100% { transform: translate3d(10cqw, 16cqh, 0) scale(0.88) rotate(8deg); opacity: 1; }
+    0%   { transform: translate3d(10cqw, 9cqw, 0) scale(0.88) rotate(8deg); opacity: 1; }
+    24%  { transform: translate3d(68cqw, 7.88cqw, 0) scale(0.96) rotate(-6deg); opacity: 1; }
+    44%  { transform: translate3d(42cqw, 10.12cqw, 0) scale(1.22) rotate(0deg); opacity: 1; }
+    66%  { transform: translate3d(24cqw, 12.38cqw, 0) scale(1.02) rotate(-8deg); opacity: 1; }
+    84%  { transform: translate3d(66cqw, 5.62cqw, 0) scale(0.92) rotate(8deg); opacity: 1; }
+    100% { transform: translate3d(10cqw, 9cqw, 0) scale(0.88) rotate(8deg); opacity: 1; }
   }
 
   @keyframes totoWingBob {
@@ -487,7 +472,7 @@
       animation: none !important;
     }
     .toto-flyer {
-      transform: translate3d(42cqw, 16cqh, 0) scale(1);
+      transform: translate3d(42cqw, 9cqw, 0) scale(1);
       opacity: 1;
     }
   }
