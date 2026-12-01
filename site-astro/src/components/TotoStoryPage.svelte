@@ -25,14 +25,6 @@
 
       <h1 id="toto-page-heading">{$dict.totoPage.title}</h1>
       <p class="toto-lead">{$dict.totoPage.lead}</p>
-
-      <div class="toto-top-cta">
-        <a href={`${base}/#wish-doors`} class="btn-start">
-          <span>{$dict.totoPage.backCta}</span>
-          <span class="arrow-flip" aria-hidden="true">&rarr;</span>
-        </a>
-        <a href={`${base}/`} class="btn-home-outline">{$dict.totoPage.homeLink}</a>
-      </div>
     </div>
 
     <div class="toto-cinema-showcase">
@@ -155,34 +147,16 @@
     <p class="beats-footer">{$dict.wisher.closingLine}</p>
   </section>
 
-  <!-- Episode & Community Themes -->
-  <section id="this-week" class="toto-extra-section" aria-label={$dict.episode.heading}>
-    <h2>{$dict.episode.heading}</h2>
-    <div class="wisher-grid">
-      <article class="story-card">
-        <span class="toto-pill subtle">{$dict.episode.badge}</span>
-        <h3>{$dict.episode.episodeLabel}: &ldquo;{$dict.episode.title}&rdquo;</h3>
-        <p>{$dict.episode.synopsis}</p>
-        <p class="muted-note">{$dict.episode.voteNote}</p>
-      </article>
-
-      <article class="story-card">
-        <h3>{$dict.wishWall.heading}</h3>
-        <div class="theme-chips" aria-label={$dict.wishWall.heading}>
-          {#each $dict.wishWall.themes as th}
-            <span class="theme-chip">{th}</span>
-          {/each}
-        </div>
-        <p>{$dict.wishWall.emptyHeadline}</p>
-        <p class="muted-note">{$dict.wishWall.emptyBody}</p>
-        <div class="wall-cta-wrap">
-          <a href={`${base}/#wish-doors`} class="wall-cta-link">
-            {$dict.wishWall.cta} <span class="arrow-flip" aria-hidden="true">&rarr;</span>
-          </a>
-        </div>
-      </article>
+  <!-- Closing Navigation Actions -->
+  <div class="toto-bottom-cta-band">
+    <div class="toto-bottom-cta">
+      <a href={`${base}/#wish-doors`} class="btn-start">
+        <span>{$dict.totoPage.backCta}</span>
+        <span class="arrow-flip" aria-hidden="true">&rarr;</span>
+      </a>
+      <a href={`${base}/`} class="btn-home-outline">{$dict.totoPage.homeLink}</a>
     </div>
-  </section>
+  </div>
 </section>
 
 <style>
@@ -199,11 +173,11 @@
     display: grid;
     grid-template-columns: 1fr 1.08fr;
     gap: clamp(1.25rem, 3vw, 2.3rem);
-    align-items: start;
+    align-items: center;
   }
 
   .toto-hero-copy {
-    padding-top: 0.25rem;
+    padding-top: 0;
   }
 
   .toto-kicker-row {
@@ -227,12 +201,6 @@
     border: 1px solid var(--border-medium);
     padding: 0.28rem 0.8rem;
     border-radius: 9999px;
-  }
-
-  .toto-pill.subtle {
-    background: var(--threat-sovereign-bg);
-    border-color: var(--threat-sovereign-border);
-    margin-bottom: 0.55rem;
   }
 
   :global([dir='rtl']) .toto-pill {
@@ -267,14 +235,21 @@
     font-size: clamp(0.96rem, 1.45vw, 1.08rem);
     line-height: 1.56;
     color: var(--text-secondary);
-    margin: 0 0 1.25rem;
+    margin: 0;
     max-width: 52ch;
   }
 
-  .toto-top-cta {
+  .toto-bottom-cta-band {
+    margin-top: 1.85rem;
+    padding-top: 1.65rem;
+    border-top: 1px solid var(--border-subtle);
+  }
+
+  .toto-bottom-cta {
     display: flex;
     flex-wrap: wrap;
-    gap: 0.65rem;
+    justify-content: center;
+    gap: 0.75rem;
     align-items: center;
   }
 
@@ -565,42 +540,6 @@
     color: var(--accent-primary);
   }
 
-  .theme-chips {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.4rem;
-    margin: 0.3rem 0 0.65rem;
-  }
-
-  .theme-chip {
-    font-family: var(--font-family-mono);
-    font-size: 0.72rem;
-    font-weight: 700;
-    padding: 0.2rem 0.6rem;
-    border-radius: 9999px;
-    background: var(--bg-surface-sunken);
-    border: 1px solid var(--border-subtle);
-    color: var(--text-primary);
-  }
-
-  .wall-cta-wrap {
-    margin-top: 0.65rem;
-  }
-
-  .wall-cta-link {
-    display: inline-flex;
-    align-items: center;
-    gap: 0.35rem;
-    font-size: 0.84rem;
-    font-weight: 700;
-    color: var(--accent-primary);
-    text-decoration: none;
-  }
-
-  .wall-cta-link:hover {
-    text-decoration: underline;
-  }
-
   .card-tech {
     margin-top: 0.4rem;
   }
@@ -615,12 +554,6 @@
   .card-tech p {
     margin-top: 0.35rem;
     font-size: 0.82rem;
-  }
-
-  .muted-note {
-    font-size: 0.78rem;
-    color: var(--text-muted);
-    margin-top: 0.25rem;
   }
 
   :global([dir='rtl']) .arrow-flip {
@@ -670,7 +603,7 @@
   }
 
   @media (max-width: 520px) {
-    .toto-top-cta {
+    .toto-bottom-cta {
       display: grid;
       grid-template-columns: 1fr;
     }
