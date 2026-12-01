@@ -13,14 +13,14 @@ export const es: TranslationDict = {
     tagline: 'Índice de Preparación ante la Superinteligencia Humana',
     primaryNavAria: 'Navegación principal',
     nav: {
-      sandbox: 'Laboratorio',
-      sandboxBadge: 'SIMULADOR',
-      countries: 'Países',
-      seismograph: 'Pulso Vivo',
+      sandbox: 'Simulador de Crisis',
+      sandboxBadge: 'QUÉ PASARÍA SI',
+      countries: '148 Países',
+      seismograph: 'Ritmo IA',
       liveBadge: 'VIVO',
-      scenarios: 'Escenarios',
-      monograph: 'Monografía',
-      monographBadge: 'TRATADO',
+      scenarios: '26 Escenarios',
+      monograph: 'Informe Completo',
+      monographBadge: '35 MIN',
       scienceGroup: 'Ciencia y Datos'
     },
     utility: {
@@ -376,7 +376,7 @@ export const es: TranslationDict = {
     unratedBadge: 'Aún sin calificación completa en el índice de 39 países',
     unratedHelpCta: 'Ayúdanos a evaluar tu país',
     openCountryCta: 'Abrir página completa del país',
-    openLabCta: 'Explorar transiciones en el Laboratorio',
+    openLabCta: 'Probar crisis en el Simulador para este país',
     techReadingLabel: 'Lectura técnica',
     benchmarkBadge: 'ÍNDICE DE 39 PAÍSES',
     autoDetectedBadge: 'DETECTADO AUTO',
@@ -448,38 +448,38 @@ export const es: TranslationDict = {
     statCompleteness: 'Integridad de indicadores observados',
     statScenarios: 'Riesgos de transición modelados',
     statSignals: 'Señales tempranas vigiladas',
-    primaryCta: 'Probar escenarios en el Laboratorio',
+    primaryCta: 'Probar una crisis simulada hora por hora',
     citationSummary: 'Cita y garantía de datos abiertos (DOI 10.5281/zenodo.23441742)',
     releaseNote:
       'Edición preliminar: 39 países evaluados (media base 53,8 / 100), 96,5% de integridad de datos (proporción de indicadores observados en 39 países de referencia — 640 de 663 celdas).',
     cards: [
       {
-        title: 'Abrir el Laboratorio',
-        desc: 'Ejecuta pruebas de estrés personalizadas, controles temporales y escenarios nacionales.',
+        title: 'Simulador de Crisis (Qué pasaría si)',
+        desc: 'Elige un país, activa fallos de IA repentinos y desliza hora por hora para ver qué falla primero.',
         href: '/sandbox/',
-        tag: 'LABORATORIO INTERACTIVO'
+        tag: 'SIMULADOR'
       },
       {
-        title: 'Índice de 39 países',
-        desc: 'Globo 3D interactivo, clasificaciones completas y expedientes nacionales.',
+        title: 'Puntajes y 148 Perfiles de Países',
+        desc: 'Consulta las cifras reales sin crisis simuladas en globo 3D o tabla, más los 148 perfiles nacionales.',
         href: '/countries/',
-        tag: 'ÍNDICE NACIONAL'
+        tag: 'DIRECTORIO'
       },
       {
-        title: 'Pulso en Vivo',
-        desc: 'Monitor completo de señales (8,44 / 10), brecha de velocidad y 14 indicadores.',
+        title: 'Rastreador de Ritmo IA',
+        desc: 'Observa en vivo qué tan rápido la IA automatizada supera el control humano (8,44 / 10) en 14 señales.',
         href: '/seismograph/',
         tag: 'RASTREADOR EN VIVO'
       },
       {
-        title: 'Atlas de Escenarios',
-        desc: 'Explora las 26 trayectorias de transición detrás de cada avance.',
+        title: '26 Escenarios Futuros de IA',
+        desc: 'Recorre 26 posibles caminos de cambio detrás de cada avance tecnológico cotidiano.',
         href: '/scenarios/',
         tag: 'BIBLIOTECA DE SOMBRAS'
       },
       {
-        title: 'La Monografía',
-        desc: 'Artículo revisado por pares de 35 minutos con pruebas formales (DOI 10.5281/zenodo.23441742).',
+        title: 'Informe Científico Completo',
+        desc: 'Lee el estudio completo de 35 minutos revisado por pares y sus pruebas formales (DOI 10.5281/zenodo.23441742).',
         href: '/monograph/',
         tag: 'LECTURA 35 MIN'
       },
@@ -595,11 +595,11 @@ export const es: TranslationDict = {
     researchHeading: 'Investigación',
     scienceHeading: 'Ciencia Abierta y Control',
     researchLinks: [
-      'Abrir el Laboratorio',
-      'Índice de 39 países',
-      'Pulso en Vivo (Sismógrafo)',
-      'Atlas de 26 Escenarios',
-      'La Monografía Completa'
+      'Simulador de Crisis (Qué pasaría si)',
+      'Puntajes y 148 Perfiles',
+      'Rastreador de Ritmo IA (En vivo)',
+      '26 Escenarios Futuros de IA',
+      'Informe Completo (35 Min)'
     ],
     scienceLinks: [
       'Metodología Científica',

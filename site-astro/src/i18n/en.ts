@@ -20,14 +20,14 @@ export const en = {
     tagline: 'Humanity Superintelligence Readiness Index',
     primaryNavAria: 'Primary navigation',
     nav: {
-      sandbox: 'Sandbox',
-      sandboxBadge: 'SIMULATOR',
-      countries: 'Country Index',
-      seismograph: 'Seismograph',
+      sandbox: 'Shock Simulator',
+      sandboxBadge: 'WHAT-IF',
+      countries: '148 Countries',
+      seismograph: 'AI Pace',
       liveBadge: 'LIVE',
-      scenarios: 'Scenario Atlas',
-      monograph: 'Monograph',
-      monographBadge: 'TREATISE',
+      scenarios: '26 Scenarios',
+      monograph: 'Full Paper',
+      monographBadge: '35-MIN',
       scienceGroup: 'Science & Data'
     },
     utility: {
@@ -383,7 +383,7 @@ export const en = {
     unratedBadge: 'Not yet rated in the full 39-nation index',
     unratedHelpCta: 'Help us rate your country',
     openCountryCta: 'Open the full country page',
-    openLabCta: 'Explore deeper transitions in Open the Lab',
+    openLabCta: 'Test crisis shocks for this country in the Simulator',
     techReadingLabel: 'Technical reading',
     benchmarkBadge: '39-NATION BENCHMARK',
     autoDetectedBadge: 'AUTO-DETECTED',
@@ -456,38 +456,38 @@ export const en = {
     statCompleteness: 'Observed indicator completeness',
     statScenarios: 'Modeled AI transition risks',
     statSignals: 'Early pace signs monitored',
-    primaryCta: 'Try a custom stress test in the Lab',
+    primaryCta: 'Run a what-if shock in the Simulator',
     citationSummary: 'Citation & open data guarantee (DOI 10.5281/zenodo.23441742)',
     releaseNote:
       'Preview release: 39 countries rated (mean baseline score 53.8 / 100), 96.5% data completeness (share of retained indicators observed across 39 benchmark countries — 640 of 663 cells).',
     cards: [
       {
-        title: 'Open the Lab',
-        desc: 'Run custom stress tests, timeline sliders, and national resilience scenarios.',
+        title: 'What-If Shock Simulator',
+        desc: 'Pick a country, trigger sudden AI crisis shocks, and scrub hour-by-hour to see where everyday services crack.',
         href: '/sandbox/',
-        tag: 'INTERACTIVE LAB'
+        tag: 'WHAT-IF LAB'
       },
       {
-        title: '39-country index',
-        desc: 'Interactive 3D globe, full scoreboards, and detailed national dossiers.',
+        title: 'Country Scores & 148 Profiles',
+        desc: 'Look up current baseline rankings for 39 rated nations on a 3D globe or table, plus local profiles and data gaps for all 148 countries.',
         href: '/countries/',
-        tag: 'COUNTRY INDEX'
+        tag: 'COUNTRY DIRECTORY'
       },
       {
-        title: 'Live Pulse',
-        desc: 'Full precursor monitor (8.44 / 10), speed gap tracking, and 14 live indicators.',
+        title: 'AI Pace Tracker',
+        desc: 'See how fast AI automation is outpacing human oversight (8.44 / 10) across 14 live measurable signals.',
         href: '/seismograph/',
         tag: 'LIVE TRACKER'
       },
       {
-        title: 'Scenario Atlas',
-        desc: 'Explore the 26 AI transition pathways linking behind every breakthrough.',
+        title: '26 AI Future Scenarios',
+        desc: 'Browse 26 well-known ways AI transitions could play out behind every everyday breakthrough.',
         href: '/scenarios/',
-        tag: 'SHADOW LIBRARY'
+        tag: 'SCENARIO LIBRARY'
       },
       {
-        title: 'The Monograph',
-        desc: '35-minute peer-reviewed paper with formal mathematical proofs (DOI 10.5281/zenodo.23441742).',
+        title: 'Full Research Paper',
+        desc: 'Read the full 35-minute peer-reviewed study and formal proofs behind the index (DOI 10.5281/zenodo.23441742).',
         href: '/monograph/',
         tag: '35-MIN READ'
       },
@@ -603,11 +603,11 @@ export const en = {
     researchHeading: 'Inquiry & Research',
     scienceHeading: 'Open Science & Accountability',
     researchLinks: [
-      'Open the Lab (Sandbox)',
-      '39-Nation Country Index',
-      'Live Pulse (Seismograph)',
-      '26-Pathway Scenario Atlas',
-      'The Civilizational Monograph'
+      'What-If Shock Simulator',
+      'Country Scores & 148 Profiles',
+      'AI Pace Tracker (Live)',
+      '26 AI Future Scenarios',
+      'Full Research Paper (35 Min)'
     ] as readonly [string, string, string, string, string],
     scienceLinks: [
       'Scientific Methodology',

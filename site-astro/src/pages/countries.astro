@@ -17,9 +17,9 @@ const canonicalUrl = normalizeCanonicalUrl(Astro.url.href, Astro.url.pathname);
 ---
 
 <HSRILayout
-  title="All 148 Countries — Humanity Superintelligence Readiness Index | HSRI"
-  description="Browse all 39 rated benchmark nations and 109 empirical coverage-audit countries in the Humanity Superintelligence Readiness Index (HSRI)."
-  keywords="Humanity Superintelligence Readiness Index countries, AI readiness country ranking, 39-nation benchmark, 148 country coverage audit, HSRI"
+  title="All 148 Countries: Baseline Scores & Profiles | HSRI"
+  description="Look up current baseline readiness (no shocks applied): compare 39 rated nations on a 3D globe and table, or open any of 148 country profiles with local traditions and data gaps."
+  keywords="Humanity Superintelligence Readiness Index countries, AI readiness country ranking, 39-nation benchmark, 148 country profiles, HSRI"
   canonicalUrl={canonicalUrl}
 >
   <div class="countries-page">
@@ -27,17 +27,21 @@ const canonicalUrl = normalizeCanonicalUrl(Astro.url.href, Astro.url.pathname);
 
     <div class="page-header">
       <div class="container">
-        <div class="eyebrow">39-NATION SOVEREIGN DECOUPLING OBSERVATORY</div>
-        <h1>Country Index</h1>
+        <div class="eyebrow">BASELINE COUNTRY DIRECTORY · NO SHOCKS APPLIED</div>
+        <h1>Country Scores &amp; All 148 Profiles</h1>
         <p class="subtitle">
-          Interactive planetary mapping of sovereign resilience under zero-notice cloud severance. Select any nation on the globe to inspect its Decoupling Half-Life and weakest-link floor.
+          Look up how countries stand today before any crisis hits. Compare 39 benchmark nations on the interactive 3D globe or scoreboard, or open any of 148 country profiles to inspect local safeguards and missing survey data.
         </p>
         <div class="head-meta">
           <span>HSRI Research Consortium</span>
           <span>·</span>
           <a href="https://doi.org/10.5281/zenodo.23441742" target="_blank" rel="noopener noreferrer">DOI 10.5281/zenodo.23441742</a>
           <span>·</span>
-          <span>{meta.methodologyVersion ?? 'v2.0-dual-layer'} · {scoresData.countries.length} benchmark nations</span>
+          <span>{meta.methodologyVersion ?? 'v2.0-dual-layer'} · {scoresData.countries.length} benchmark nations · {allCatalog.length} profiles</span>
+        </div>
+        <div class="bridge-banner">
+          <span class="bridge-text">Want to test what-if failures instead of static scores?</span>
+          <a href={`${base}/sandbox/`} class="bridge-link">Run crisis shocks in the Shock Simulator &rarr;</a>
         </div>
       </div>
     </div>
@@ -180,6 +184,28 @@ const canonicalUrl = normalizeCanonicalUrl(Astro.url.href, Astro.url.pathname);
       text-decoration: none;
     }
     .head-meta a:hover {
+      text-decoration: underline;
+    }
+    .bridge-banner {
+      display: inline-flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      margin-top: 14px;
+      padding: 8px 14px;
+      border-radius: 10px;
+      background: var(--bg-surface-sunken);
+      border: 1px solid var(--border-subtle);
+      font-size: 0.85rem;
+      color: var(--text-secondary);
+    }
+    .bridge-link {
+      color: var(--accent-primary);
+      font-weight: 700;
+      text-decoration: none;
+    }
+    .bridge-link:hover {
       text-decoration: underline;
     }
     .container {

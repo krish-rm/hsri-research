@@ -2,6 +2,8 @@
   import { onDestroy } from 'svelte';
   import sandboxPayload from '../data/civilizational_sandbox_payload.json';
 
+  const base = (import.meta.env.BASE_URL || '/').replace(/\/$/, '');
+
   // ---------------------------------------------------------------------------
   // NAVIGATION & PRESENTATION MODE
   // ---------------------------------------------------------------------------
@@ -414,15 +416,19 @@ DOI: 10.5281/zenodo.23441742
       <div class="stress-hero">
         <div class="hero-badge-live">
           <span class="pulse-indicator"></span>
-          INTERACTIVE TRANSITION STRESS-TEST · 2026–2030
+          WHAT-IF CRISIS SIMULATOR · INTERACTIVE STRESS-TEST (2026–2030)
         </div>
         <h1 class="stress-headline">
-          When the Digital Umbilical Cord Cuts,<br />
-          <span class="gradient-text">How Long Does Your Country Hold?</span>
+          What Happens If Key AI Systems Break Tomorrow?<br />
+          <span class="gradient-text">Simulate Shocks Hour by Hour</span>
         </h1>
         <p class="stress-subhead">
-          Select a nation. Choose a crisis shockwave. Run the 72-hour simulation to observe how the weakest physical link fractures under Superintelligence.
+          Pick any country, trigger a sudden crisis shock (foreign cloud cut-off, rapid white-collar layoffs, runaway bots, or millisecond defense crises), and drag the timeline to see what cracks first.
         </p>
+        <div class="sandbox-bridge">
+          <span>Want unshocked current country rankings and all 148 profiles instead?</span>
+          <a href={`${base}/countries/`}>Browse Country Scores &amp; 148 Profiles &rarr;</a>
+        </div>
       </div>
 
       <!-- 3. The Interactive Stress Deck (Split-Screen Linocut Cockpit) -->
@@ -1671,6 +1677,31 @@ DOI: 10.5281/zenodo.23441742
     color: var(--text-secondary);
     max-width: 760px;
     margin: 0 auto;
+  }
+
+  .sandbox-bridge {
+    display: inline-flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 14px;
+    padding: 8px 14px;
+    border-radius: 10px;
+    background: var(--bg-surface-sunken);
+    border: 1px solid var(--border-subtle);
+    font-size: 0.85rem;
+    color: var(--text-secondary);
+  }
+
+  .sandbox-bridge a {
+    color: var(--accent-primary);
+    font-weight: 700;
+    text-decoration: none;
+  }
+
+  .sandbox-bridge a:hover {
+    text-decoration: underline;
   }
 
   /* =========================================================================
