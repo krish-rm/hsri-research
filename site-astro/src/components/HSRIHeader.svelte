@@ -388,14 +388,16 @@
 <style>
   /* ── Header shell ── */
   .hsri-header{
-    background-color: var(--bg-surface-elevated, #0f172a);
+    background-color: var(--bg-glass, rgba(251, 247, 238, 0.92));
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
     border-bottom: 1px solid var(--border-subtle, rgba(226, 232, 240, 0.15));
     position: sticky; top: 0; z-index: 1000;
-    box-shadow: var(--shadow-sm); width: 100%;
+    box-shadow: none; width: 100%;
     transition: background-color 0.25s ease, border-color 0.25s ease;
   }
   .header-outer-container{ width: 100%; max-width: 100%; padding: 0 1.5rem; box-sizing: border-box; }
-  .header-content{ display: flex; justify-content: flex-start; align-items: center; gap: clamp(1rem, 2vw, 2.5rem); padding: 0.65rem 0; width: 100%; box-sizing: border-box; }
+  .header-content{ display: flex; justify-content: flex-start; align-items: center; gap: clamp(1rem, 2vw, 2.5rem); padding: 0.52rem 0; width: 100%; box-sizing: border-box; }
   .header-brand{ display: flex; align-items: center; gap: 0.65rem; flex-shrink: 0; text-decoration: none; color: inherit; }
   .logo{ flex-shrink: 0; }
   .brand-text{ display: flex; flex-direction: column; }

@@ -4,6 +4,7 @@ import path from 'node:path';
 import HSRILayout from '../../layouts/HSRILayout.astro';
 import HSRIHeader from '../../components/HSRIHeader.svelte';
 import HSRIFooter from '../../components/HSRIFooter.svelte';
+import ConceptVisualSvg from '../../components/ConceptVisualSvg.svelte';
 import countryCatchCatalog from '../../data/country_catch_catalog.json';
 import type { HeritageFullRecord, HeritageIndexEntry } from '../../lib/heritageTypes';
 
@@ -18,14 +19,17 @@ export async function getStaticPaths() {
         'utf-8'
       )
     ) as HeritageFullRecord;
+    const relatedTraditions = indexRaw
+      .filter((other) => other.slug !== entry.slug)
+      .slice(0, 4);
     return {
       params: { slug: entry.slug },
-      props: { rec }
+      props: { rec, relatedTraditions }
     };
   });
 }
 
-const { rec } = Astro.props;
+const { rec, relatedTraditions } = Astro.props;
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 
 const catalogByIso = new Map(
@@ -49,62 +53,95 @@ const primaryIso = rec.countries[0] ?? 'NOR';
     <HSRIHeader client:interact currentPath={Astro.url.pathname} />
 
     <div class="breadcrumb-bar">
-      <div class="tr-container">
-        <a href={base || '/'}>Home</a> &rsaquo;
-        <a href={`${base}/traditions/`}>Cultural Horizons</a> &rsaquo;
-        <span>{rec.traditionLabel.en}</span>
+      <div class="tr-container-wide">
+        <nav aria-label="Breadcrumb">
+          <a href={base || '/'}>Home</a> &rsaquo;
+          <a href={`${base}/traditions/`}>Cultural Horizons</a> &rsaquo;
+          <span>{rec.traditionLabel.en}</span>
+        </nav>
       </div>
     </div>
 
     <main class="tr-main">
-      <div class="tr-container">
-        <header class="tr-hero-card">
-          <div class="tr-badges">
-            <span class="pill-accent">{rec.doorTitle.en}</span>
-            <span class="pill-neutral">{rec.originRegion.en}</span>
-            <span class="pill-neutral">{rec.era === 'living' ? 'Living tradition' : 'Historical lineage'}</span>
-            <span class="pill-warn">{rec.realityMeter.scale}</span>
-          </div>
-          <h1>{rec.title.en}</h1>
-          <p class="tr-lead">{rec.honestyNote.en}</p>
-          <div class="tr-hero-actions">
-            <a href={`${base}/?c=${primaryIso}#wish-doors`} class="btn-tr-primary">
-              Play 60s interactive version &rarr;
-            </a>
-            <a href={`${base}/traditions/`} class="btn-tr-secondary">
-              Browse all traditions
-            </a>
-          </div>
-        </header>
+      <!-- Centered Editorial Article Header -->
+      <header class="tr-article-head">
+        <div class="tr-badges">
+          <span class="pill-accent">{rec.doorTitle.en}</span>
+          <span class="pill-neutral">{rec.originRegion.en}</span>
+          <span class="pill-neutral">{rec.era === 'living' ? 'Living tradition' : 'Historical lineage'}</span>
+          <span class="pill-warn">{rec.realityMeter.scale}</span>
+        </div>
+        <h1>{rec.title.en}</h1>
+        <p class="tr-lead">{rec.honestyNote.en}</p>
 
-        <section class="beats-grid" aria-label="Four storytelling moments">
-          <article class="beat-box">
+        <div class="tr-byline">
+          <span class="tr-avatar" aria-hidden="true">HR</span>
+          <div class="tr-byline-meta">
+            <strong>by HSRI Research Consortium</strong>
+            <span>{rec.traditionLabel.en} &middot; {rec.sources.length} cited sources &middot; 4-min read</span>
+          </div>
+        </div>
+      </header>
+
+      <!-- Full-Column Editorial Plate -->
+      <figure class="tr-lead-plate">
+        <div class="tr-plate-frame">
+          <ConceptVisualSvg variant={rec.id} door={rec.door} />
+        </div>
+        <figcaption class="tr-plate-caption">
+          Archival Domain Plate &mdash; {rec.traditionLabel.en} ({rec.originRegion.en})
+        </figcaption>
+      </figure>
+
+      <!-- Strict 720px Centered Reading Column -->
+      <article class="tr-article-col">
+        <p class="tr-intro-prose">
+          {rec.summary.en}
+        </p>
+
+        <section class="tr-story-sections" aria-label="Four storytelling moments">
+          <div class="story-beat">
             <span class="beat-num">01 · WONDER</span>
+            <h2>When the Breakthrough Arrives</h2>
             <p>{rec.wonder.text.en}</p>
-          </article>
-          <article class="beat-box is-wobble">
+          </div>
+
+          <div class="story-beat is-wobble">
             <span class="beat-num">02 · WOBBLE (DELIVERY FAILURE)</span>
+            <h2>Where Unstated Context Breaks</h2>
             <p>{rec.wobble.text.en}</p>
-          </article>
-          <article class="beat-box">
+          </div>
+
+          <div class="story-beat">
             <span class="beat-num">03 · WEIGHT (WHAT MATTERS)</span>
-            <p><strong>{rec.weight.question.en}</strong></p>
+            <h2>{rec.weight.question.en}</h2>
             <ul class="weight-list">
               {rec.weight.options.map((opt) => (
                 <li>
-                  <span class="wl-badge">{opt.light}</span> {opt.text.en}
+                  <span class="wl-badge">{opt.light}:</span> {opt.text.en}
                 </li>
               ))}
             </ul>
-          </article>
-          <article class="beat-box is-way">
+          </div>
+
+          <div class="story-beat is-way">
             <span class="beat-num">04 · WAY (FROM THE TRADITION)</span>
+            <h2>{rec.way.actionCardTitle.en}</h2>
             <p>{rec.way.text.en}</p>
             <div class="step-callout">
-              <strong>{rec.way.actionCardTitle.en}:</strong> {rec.way.actionCardStep.en}
+              <strong>Practical Step:</strong> {rec.way.actionCardStep.en}
             </div>
-          </article>
+          </div>
         </section>
+
+        <div class="tr-hero-actions">
+          <a href={`${base}/?c=${primaryIso}#wish-doors`} class="btn-tr-primary">
+            Play 60s interactive version &rarr;
+          </a>
+          <a href={`${base}/traditions/`} class="btn-tr-secondary">
+            Browse all traditions
+          </a>
+        </div>
 
         <section class="binding-panel">
           <h2>Connected Readiness Data &amp; Safeguard</h2>
@@ -170,7 +207,30 @@ const primaryIso = rec.countries[0] ?? 'NOR';
             </p>
           </div>
         </section>
-      </div>
+      </article>
+
+      <!-- READ NEXT 2-Column Editorial Grid -->
+      {relatedTraditions.length > 0 && (
+        <section class="read-next-section" aria-labelledby="read-next-heading">
+          <div class="tr-container-wide">
+            <h2 id="read-next-heading" class="read-next-title">READ NEXT</h2>
+            <div class="read-next-grid">
+              {relatedTraditions.map((other) => (
+                <article class="rn-card">
+                  <a href={`${base}/traditions/${other.slug}/`} class="rn-link">
+                    <div class="rn-thumb">
+                      <ConceptVisualSvg variant={other.id} door={other.door} />
+                    </div>
+                    <span class="rn-kicker">{other.era === 'living' ? 'Living Tradition' : 'Historical Lineage'} &middot; {other.originRegion.en}</span>
+                    <h3 class="rn-headline">{other.traditionLabel.en}</h3>
+                    <p class="rn-sub">{other.chipTitle.en}</p>
+                  </a>
+                </article>
+              ))}
+            </div>
+          </div>
+        </section>
+      )}
     </main>
 
     <HSRIFooter client:interact />
@@ -183,13 +243,13 @@ const primaryIso = rec.countries[0] ?? 'NOR';
     background: var(--bg-canvas);
     color: var(--text-primary);
   }
-  .tr-container {
-    max-width: 980px;
+  .tr-container-wide {
+    max-width: 1120px;
     margin: 0 auto;
-    padding: 0 1.15rem;
+    padding: 0 1.25rem;
   }
   .breadcrumb-bar {
-    padding: 0.75rem 0;
+    padding: 0.72rem 0;
     border-bottom: 1px solid var(--border-subtle);
     background: var(--bg-surface);
     font-size: 0.82rem;
@@ -201,22 +261,22 @@ const primaryIso = rec.countries[0] ?? 'NOR';
     font-weight: 600;
   }
   .tr-main {
-    padding: 1.75rem 0 3rem;
+    padding: 2rem 0 3.5rem;
   }
-  .tr-hero-card,
-  .binding-panel,
-  .sources-panel {
-    background: var(--bg-surface-elevated);
-    border: 1.5px solid var(--border-medium);
-    border-radius: 16px;
-    padding: 1.35rem;
-    margin-bottom: 1.25rem;
+
+  /* Centered Article Header */
+  .tr-article-head {
+    max-width: 820px;
+    margin: 0 auto 1.75rem;
+    padding: 0 1.15rem;
+    text-align: center;
   }
   .tr-badges {
     display: flex;
     flex-wrap: wrap;
+    justify-content: center;
     gap: 0.4rem;
-    margin-bottom: 0.65rem;
+    margin-bottom: 0.85rem;
   }
   .pill-accent,
   .pill-neutral,
@@ -224,7 +284,7 @@ const primaryIso = rec.countries[0] ?? 'NOR';
     font-family: var(--font-family-mono);
     font-size: 0.68rem;
     font-weight: 700;
-    padding: 0.16rem 0.55rem;
+    padding: 0.18rem 0.6rem;
     border-radius: 9999px;
   }
   .pill-accent {
@@ -236,83 +296,147 @@ const primaryIso = rec.countries[0] ?? 'NOR';
     color: var(--text-secondary);
   }
   .pill-warn {
-    background: #fef3c7;
-    color: #92400e;
+    background: var(--threat-warning-bg);
+    color: var(--threat-warning);
   }
-  .tr-hero-card h1 {
-    margin: 0 0 0.5rem;
-    font-size: clamp(1.5rem, 3.2vw, 2.2rem);
-    line-height: 1.15;
+  .tr-article-head h1 {
+    margin: 0 0 0.7rem;
+    font-family: var(--font-family-display);
+    font-size: clamp(1.85rem, 4vw, 3rem);
+    font-weight: 900;
+    line-height: 1.12;
+    letter-spacing: -0.015em;
+    color: var(--text-primary);
   }
   .tr-lead {
-    margin: 0 0 1rem;
+    margin: 0 auto 1.25rem;
+    max-width: 66ch;
     color: var(--text-secondary);
-    line-height: 1.55;
+    font-size: 1.05rem;
+    line-height: 1.56;
   }
-  .tr-hero-actions {
+  .tr-byline {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.75rem;
+    text-align: start;
+    padding: 0.5rem 0.9rem;
+    border-radius: 9999px;
+    background: var(--bg-surface);
+    border: 1px solid var(--border-subtle);
+  }
+  .tr-avatar {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
     display: flex;
-    flex-wrap: wrap;
-    gap: 0.65rem;
-  }
-  .btn-tr-primary {
+    align-items: center;
+    justify-content: center;
+    font-weight: 900;
+    font-size: 0.82rem;
     background: var(--accent-primary);
     color: var(--btn-primary-text);
-    padding: 0.55rem 1rem;
-    border-radius: 9px;
-    text-decoration: none;
-    font-weight: 700;
-    font-size: 0.88rem;
+    border: 2px solid var(--accent-gradient-end);
+    flex-shrink: 0;
   }
-  .btn-tr-secondary {
-    border: 1px solid var(--border-medium);
-    background: var(--bg-surface);
+  .tr-byline-meta {
+    display: flex;
+    flex-direction: column;
+    font-size: 0.8rem;
+  }
+  .tr-byline-meta strong {
     color: var(--text-primary);
-    padding: 0.55rem 1rem;
-    border-radius: 9px;
-    text-decoration: none;
-    font-weight: 700;
-    font-size: 0.88rem;
   }
-  .beats-grid {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 0.9rem;
-    margin-bottom: 1.25rem;
+  .tr-byline-meta span {
+    color: var(--text-muted);
+    font-size: 0.74rem;
   }
-  .beat-box {
-    background: var(--bg-surface-elevated);
+
+  /* Editorial Plate */
+  .tr-lead-plate {
+    max-width: 960px;
+    margin: 0 auto 2rem;
+    padding: 0 1.15rem;
+  }
+  .tr-plate-frame {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1.75rem 1rem;
+    border-radius: 16px;
+    background: var(--bg-surface-sunken);
     border: 1px solid var(--border-medium);
-    border-radius: 14px;
-    padding: 1.05rem;
   }
-  .beat-box.is-wobble {
-    border-color: #f59e0b;
+  .tr-plate-frame :global(.concept-visual-svg) {
+    width: 100%;
+    max-width: 380px;
+    height: auto;
   }
-  .beat-box.is-way {
-    border-color: var(--accent-primary);
+  .tr-plate-caption {
+    margin-top: 0.45rem;
+    font-size: 0.76rem;
+    color: var(--text-muted);
+  }
+
+  /* 720px Centered Reading Column */
+  .tr-article-col {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 0 1.15rem;
+  }
+  .tr-intro-prose {
+    font-size: 1.14rem;
+    font-weight: 500;
+    line-height: 1.56;
+    color: var(--text-primary);
+    margin: 0 0 1.75rem;
+    padding-bottom: 1.5rem;
+    border-bottom: 1px solid var(--border-medium);
+  }
+  .tr-story-sections {
+    display: flex;
+    flex-direction: column;
+    gap: 1.65rem;
+    margin-bottom: 1.85rem;
+  }
+  .story-beat {
+    padding-bottom: 1.45rem;
+    border-bottom: 1px solid var(--border-subtle);
+  }
+  .story-beat h2 {
+    margin: 0 0 0.55rem;
+    font-size: 1.28rem;
+    font-weight: 800;
+    color: var(--text-primary);
+    line-height: 1.28;
   }
   .beat-num {
     display: inline-block;
     font-family: var(--font-family-mono);
-    font-size: 0.68rem;
+    font-size: 0.7rem;
     font-weight: 800;
     color: var(--accent-primary);
-    margin-bottom: 0.4rem;
+    letter-spacing: 0.06em;
+    margin-bottom: 0.3rem;
   }
-  .beat-box p {
-    margin: 0 0 0.5rem;
-    line-height: 1.55;
-    font-size: 0.92rem;
+  .story-beat.is-wobble .beat-num {
+    color: var(--threat-warning);
+  }
+  .story-beat p {
+    margin: 0 0 0.65rem;
+    font-size: 1.06rem;
+    line-height: 1.65;
     color: var(--text-secondary);
   }
   .weight-list {
-    margin: 0.35rem 0 0;
-    padding-left: 1rem;
-    font-size: 0.84rem;
+    margin: 0.5rem 0 0;
+    padding-inline-start: 1.2rem;
+    font-size: 0.98rem;
+    line-height: 1.6;
     color: var(--text-secondary);
   }
   .weight-list li {
-    margin-bottom: 0.3rem;
+    margin-bottom: 0.4rem;
   }
   .wl-badge {
     font-weight: 800;
@@ -320,10 +444,60 @@ const primaryIso = rec.countries[0] ?? 'NOR';
   }
   .step-callout {
     background: var(--threat-sovereign-bg);
-    border-radius: 9px;
-    padding: 0.6rem 0.75rem;
-    font-size: 0.84rem;
+    border: 1px solid var(--threat-sovereign-border);
+    border-inline-start: 4px solid var(--accent-primary);
+    border-radius: 10px;
+    padding: 0.75rem 0.95rem;
+    font-size: 0.92rem;
+    line-height: 1.5;
     color: var(--text-primary);
+  }
+
+  .tr-hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    margin-bottom: 2rem;
+  }
+  .btn-tr-primary {
+    display: inline-flex;
+    align-items: center;
+    background: var(--bg-surface-elevated);
+    color: var(--text-primary);
+    border: 2px solid var(--text-primary);
+    padding: 0.6rem 1.15rem;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 800;
+    font-size: 0.9rem;
+    box-shadow: 4px 4px 0 0 var(--accent-primary);
+    transition: background-color 0.16s ease, color 0.16s ease, border-color 0.16s ease;
+  }
+  .btn-tr-primary:hover {
+    background: var(--accent-primary);
+    border-color: var(--accent-primary);
+    color: var(--btn-primary-text);
+  }
+  .btn-tr-secondary {
+    display: inline-flex;
+    align-items: center;
+    border: 1.5px solid var(--border-medium);
+    background: var(--bg-surface);
+    color: var(--text-primary);
+    padding: 0.6rem 1.05rem;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 0.88rem;
+  }
+
+  .binding-panel,
+  .sources-panel {
+    background: var(--bg-surface-elevated);
+    border: 1px solid var(--border-medium);
+    border-radius: 14px;
+    padding: 1.35rem;
+    margin-bottom: 1.5rem;
   }
   .binding-panel h2,
   .sources-panel h2 {
@@ -387,7 +561,7 @@ const primaryIso = rec.countries[0] ?? 'NOR';
   .src-list,
   .rev-list {
     margin: 0;
-    padding-left: 1.1rem;
+    padding-inline-start: 1.1rem;
     font-size: 0.85rem;
     color: var(--text-secondary);
   }
@@ -422,9 +596,84 @@ const primaryIso = rec.countries[0] ?? 'NOR';
     text-decoration: none;
     margin-inline-end: 0.25rem;
   }
+
+  /* READ NEXT 2-Column Editorial Grid */
+  .read-next-section {
+    margin-top: 2.5rem;
+    padding: 2.25rem 0 0;
+    border-top: 1px solid var(--border-medium);
+  }
+  .read-next-title {
+    text-align: center;
+    font-family: var(--font-family-mono);
+    font-size: 1.1rem;
+    font-weight: 900;
+    letter-spacing: 0.12em;
+    color: var(--text-primary);
+    margin: 0 0 1.4rem;
+  }
+  .read-next-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.25rem;
+  }
+  .rn-card {
+    background: var(--bg-surface-elevated);
+    border: 1px solid var(--border-subtle);
+    border-radius: 14px;
+    padding: 0.85rem;
+    transition: transform 0.15s ease, border-color 0.15s ease;
+  }
+  .rn-card:hover {
+    transform: translateY(-2px);
+    border-color: var(--accent-primary);
+  }
+  .rn-link {
+    display: flex;
+    flex-direction: column;
+    text-decoration: none;
+    color: inherit;
+  }
+  .rn-thumb {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 170px;
+    border-radius: 8px;
+    background: var(--bg-surface-sunken);
+    margin-bottom: 0.7rem;
+    overflow: hidden;
+  }
+  .rn-thumb :global(.concept-visual-svg) {
+    height: 135px;
+    width: auto;
+  }
+  .rn-kicker {
+    font-family: var(--font-family-mono);
+    font-size: 0.68rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--accent-primary);
+    margin-bottom: 0.25rem;
+  }
+  .rn-headline {
+    margin: 0 0 0.25rem;
+    font-size: 1.05rem;
+    font-weight: 800;
+    color: var(--text-primary);
+    line-height: 1.28;
+  }
+  .rn-sub {
+    margin: 0;
+    font-size: 0.84rem;
+    color: var(--text-secondary);
+    line-height: 1.42;
+  }
+
   @media (max-width: 720px) {
-    .beats-grid,
-    .sources-panel {
+    .sources-panel,
+    .read-next-grid {
       grid-template-columns: 1fr;
     }
   }

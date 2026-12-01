@@ -191,13 +191,23 @@ const countryPacks = getAllCountryDomainPacksServer();
     padding-top: 0.45rem;
   }
   .ti-link-btn {
-    background: var(--accent-primary);
-    color: var(--btn-primary-text);
-    padding: 0.42rem 0.85rem;
+    display: inline-flex;
+    align-items: center;
+    background: var(--bg-surface-elevated);
+    color: var(--text-primary);
+    border: 2px solid var(--text-primary);
+    padding: 0.42rem 0.9rem;
     border-radius: 8px;
     text-decoration: none;
     font-size: 0.8rem;
-    font-weight: 700;
+    font-weight: 800;
+    box-shadow: 3px 3px 0 0 var(--accent-primary);
+    transition: background-color 0.16s ease, color 0.16s ease, border-color 0.16s ease;
+  }
+  .ti-link-btn:hover {
+    background: var(--accent-primary);
+    border-color: var(--accent-primary);
+    color: var(--btn-primary-text);
   }
   .ti-play-link {
     font-size: 0.8rem;
@@ -210,6 +220,8 @@ const countryPacks = getAllCountryDomainPacksServer();
   }
   .ti-sec-title {
     margin: 0 0 0.85rem;
+    padding-bottom: 0.55rem;
+    border-bottom: 1px solid var(--border-medium);
     font-size: 1.25rem;
   }
   .ti-country-grid {
@@ -219,8 +231,8 @@ const countryPacks = getAllCountryDomainPacksServer();
   }
   .ti-country-card {
     background: var(--bg-surface-elevated);
-    border: 1.5px solid var(--border-medium);
-    border-radius: 14px;
+    border: 1px solid var(--border-subtle);
+    border-radius: 16px;
     padding: 1rem;
     display: flex;
     flex-direction: column;
@@ -233,6 +245,17 @@ const countryPacks = getAllCountryDomainPacksServer();
   @media (max-width: 720px) {
     .ti-grid {
       grid-template-columns: 1fr;
+    }
+    .ti-country-grid {
+      display: flex;
+      overflow-x: auto;
+      gap: 0.8rem;
+      padding-bottom: 0.45rem;
+      scroll-snap-type: x mandatory;
+    }
+    .ti-country-card {
+      flex: 0 0 82%;
+      scroll-snap-align: start;
     }
   }
 </style>

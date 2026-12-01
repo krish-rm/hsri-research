@@ -138,6 +138,18 @@ const culturalHorizonLd = countryDomainPack
     }
   : undefined;
 
+const PEER_COUNTRY_PILLS = [
+  { iso: 'NOR', id: 'nor', name: 'Norway' },
+  { iso: 'FIN', id: 'fin', name: 'Finland' },
+  { iso: 'DEU', id: 'deu', name: 'Germany' },
+  { iso: 'JPN', id: 'jpn', name: 'Japan' },
+  { iso: 'GBR', id: 'gbr', name: 'United Kingdom' },
+  { iso: 'USA', id: 'usa', name: 'United States' },
+  { iso: 'SGP', id: 'sgp', name: 'Singapore' },
+  { iso: 'BRA', id: 'bra', name: 'Brazil' },
+  { iso: 'IND', id: 'ind', name: 'India' }
+] as const;
+
 const countryJsonLd = buildCountryPageJsonLd({
   id: entityId,
   iso: entityIso,
@@ -166,28 +178,32 @@ const countryJsonLd = buildCountryPageJsonLd({
   <div class="country-profile-page">
     <HSRIHeader client:load currentPath={Astro.url.pathname} />
 
-    <!-- Breadcrumb & Back navigation -->
-    <div class="nav-bar-wrap">
-      <div class="container">
-        <div class="breadcrumbs">
-          <a href={base || '/'}>Home</a> &rsaquo;
-          <a href={`${base}/countries/`}>Countries</a> &rsaquo;
-          <span>{entityName}</span>
-        </div>
-      </div>
-    </div>
-
     {isRated && country ? (
       <>
-    <!-- Country Hero Header -->
+    <!-- Country Horizon Hero Header (Breadcrumbs + Knockout Pill H1 + Stats) -->
     <header class="profile-hero">
-      <div class="container">
+      <svg class="hero-horizon-svg" viewBox="0 0 1280 340" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <path d="M0 250 Q260 190 520 235 T1040 205 T1280 230 L1280 340 L0 340 Z" fill="rgba(251, 247, 238, 0.06)" />
+        <path d="M0 290 Q340 245 680 285 T1280 270 L1280 340 L0 340 Z" fill="rgba(251, 247, 238, 0.08)" />
+      </svg>
+      <div class="container hero-inner">
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+          <a href={base || '/'}>Home</a> &rsaquo;
+          <a href={`${base}/countries/`}>Countries</a> &rsaquo;
+          <span class="bc-region">{entityRegion}</span> &rsaquo;
+          <span class="bc-current">{entityName}</span>
+        </nav>
+
         <div class="hero-top">
           <div class="country-identity">
-            <span class="country-code-pill">{country.code}</span>
-            <h1>{entityName}</h1>
-            <span class="region-badge">{country.region.replace('-', ' ').toUpperCase()}</span>
-            <span class="status-badge">{country.status}</span>
+            <div class="identity-badges">
+              <span class="country-code-pill">{country.code}</span>
+              <span class="region-badge">{country.region.replace('-', ' ').toUpperCase()}</span>
+              <span class="status-badge">{country.status}</span>
+            </div>
+            <div class="country-pill-h1">
+              <h1>{entityName}</h1>
+            </div>
           </div>
 
           <div class="rank-score-cluster">
@@ -222,33 +238,65 @@ const countryJsonLd = buildCountryPageJsonLd({
       </div>
     </header>
 
+    <!-- Overlapping Rounded Jump-Tabs Strip -->
+    <div class="jump-nav-outer">
+      <div class="container">
+        <nav class="country-jump-nav" aria-label="Country profile sections">
+          <a href="#overview" class="jump-tab is-active">Overview</a>
+          {countryDomainPack && <a href="#cultural-horizons" class="jump-tab">5 Localized Domains</a>}
+          <a href="#pillars" class="jump-tab">4 Readiness Pillars</a>
+          <a href="#scenarios" class="jump-tab">Exposure &amp; Scenarios</a>
+          {country.recommendations && country.recommendations.length > 0 && <a href="#recommendations" class="jump-tab">Recommendations</a>}
+          <a href="#audit" class="jump-tab">Indicator Audit</a>
+          <a href="#languages" class="jump-tab">14 Languages</a>
+          <a href="#faq" class="jump-tab">FAQ</a>
+        </nav>
+      </div>
+    </div>
+
     <main class="container profile-body">
-      <!-- Executive Summary / Narrative -->
-      <section class="section-card narrative-card">
-        <h2>Executive Summary & Strategic Position</h2>
-        <div class="archetype-badge">
-          Archetype: <strong>{country.archetype ? country.archetype.replace('_', ' ').toUpperCase() : 'STRATEGIC ADAPTER'}</strong>
+      <!-- Quick Peer Switch Pills -->
+      <div class="peer-pills-cloud" aria-label="Switch country hub">
+        {PEER_COUNTRY_PILLS.map((peer) => (
+          <a
+            href={`${base}/countries/${peer.id}/`}
+            class="peer-pill"
+            class:is-current={peer.iso === entityIso}
+            aria-current={peer.iso === entityIso ? 'page' : undefined}
+          >
+            {peer.name}
+          </a>
+        ))}
+      </div>
+
+      <!-- Executive Summary / Centered Narrative Intro -->
+      <section id="overview" class="section-card narrative-card">
+        <div class="narrative-centered">
+          <h2>Executive Summary &amp; Strategic Position</h2>
+          <div class="archetype-badge">
+            Archetype: <strong>{country.archetype ? country.archetype.replace('_', ' ').toUpperCase() : 'STRATEGIC ADAPTER'}</strong>
+          </div>
+          <p class="summary-text">
+            {country.executiveSummary || country.summary || `${country.name} enters 2026 with a composite readiness score of ${country.score}/100 and an exposure level of ${country.exposure}/100.`}
+          </p>
         </div>
-        <p class="summary-text">
-          {country.executiveSummary || country.summary || `${country.name} enters 2026 with a composite readiness score of ${country.score}/100 and an exposure level of ${country.exposure}/100.`}
-        </p>
         {countryDomainPack ? (
-          <div style="margin-top:0.85rem;padding:0.75rem 0.9rem;border-radius:10px;background:#f0fdfa;border:1px solid #99f6e4;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:0.5rem;">
+          <div class="horizon-callout">
             <div>
-              <strong style="color:#0f766e;font-size:0.85rem;">Cultural Horizon · {countryDomainPack.countryTradition.traditionLabel.en}:</strong>{' '}
-              <span style="font-size:0.85rem;color:#334155;">{countryDomainPack.countryTradition.originNote.en}</span>
+              <strong class="hc-label">Cultural Horizon · {countryDomainPack.countryTradition.traditionLabel.en}:</strong>{' '}
+              <span class="hc-note">{countryDomainPack.countryTradition.originNote.en}</span>
             </div>
-            <a href="#cultural-horizons" style="font-size:0.82rem;font-weight:700;color:#0f766e;text-decoration:none;">
+            <a href="#cultural-horizons" class="hc-link">
               Explore all 5 localized domains &darr;
             </a>
           </div>
         ) : countryHeritage && (
-          <div style="margin-top:0.85rem;padding:0.75rem 0.9rem;border-radius:10px;background:var(--bg-surface);border:1px solid var(--border-subtle);display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:0.5rem;">
+          <div class="horizon-callout">
             <div>
-              <strong style="color:var(--accent-primary);font-size:0.85rem;">Cultural Horizon · {countryHeritage.traditionLabel.en}:</strong>{' '}
-              <span style="font-size:0.85rem;color:var(--text-secondary);">{countryHeritage.chipTitle.en}</span>
+              <strong class="hc-label">Cultural Horizon · {countryHeritage.traditionLabel.en}:</strong>{' '}
+              <span class="hc-note">{countryHeritage.chipTitle.en}</span>
             </div>
-            <a href={`${base}/traditions/${countryHeritage.slug}/`} style="font-size:0.82rem;font-weight:700;color:var(--accent-primary);text-decoration:none;">
+            <a href={`${base}/traditions/${countryHeritage.slug}/`} class="hc-link">
               Read cultural dossier ({countryHeritage.sourceCount} sources) &rarr;
             </a>
           </div>
@@ -278,7 +326,7 @@ const countryJsonLd = buildCountryPageJsonLd({
       )}
 
       <!-- 4 Pillars Breakdown -->
-      <section class="section-card">
+      <section id="pillars" class="section-card">
         <div class="section-title-wrap">
           <h2>Core Readiness Pillars</h2>
           <p class="subtitle">Non-compensatory evaluation across the four primary preparedness domains</p>
@@ -287,59 +335,59 @@ const countryJsonLd = buildCountryPageJsonLd({
         <div class="pillars-grid">
           <div class="pillar-card">
             <div class="pillar-top">
-              <span class="p-icon" style="background: #eff6ff; color: #2563eb;">📚</span>
+              <span class="p-icon">📚</span>
               <span class="p-score">{country.pillars.ai_literacy}%</span>
             </div>
             <h3>AI Literacy</h3>
             <p class="p-desc">Workforce comprehension, secondary educational integration, and generative model technical fluency.</p>
             <div class="progress-track">
-              <div class="progress-fill" style={`width: ${country.pillars.ai_literacy}%; background: #3b82f6;`}></div>
+              <div class="progress-fill fill-literacy" style={`width: ${country.pillars.ai_literacy}%;`}></div>
             </div>
           </div>
 
           <div class="pillar-card">
             <div class="pillar-top">
-              <span class="p-icon" style="background: #f5f3ff; color: #7c3aed;">🛡️</span>
+              <span class="p-icon">🛡️</span>
               <span class="p-score">{country.pillars.critical_discernment}%</span>
             </div>
             <h3>Critical Discernment</h3>
             <p class="p-desc">Cognitive resilience against synthetic disinformation, epistemic erosion, and deepfake deception.</p>
             <div class="progress-track">
-              <div class="progress-fill" style={`width: ${country.pillars.critical_discernment}%; background: #8b5cf6;`}></div>
+              <div class="progress-fill fill-discernment" style={`width: ${country.pillars.critical_discernment}%;`}></div>
             </div>
           </div>
 
           <div class="pillar-card">
             <div class="pillar-top">
-              <span class="p-icon" style="background: #ecfdf5; color: #059669;">⚖️</span>
+              <span class="p-icon">⚖️</span>
               <span class="p-score">{country.pillars.institutional_governance}%</span>
             </div>
             <h3>Institutional Governance</h3>
             <p class="p-desc">State regulatory enforceability, third-party model audit capacity, and adaptive oversight agility.</p>
             <div class="progress-track">
-              <div class="progress-fill" style={`width: ${country.pillars.institutional_governance}%; background: #10b981;`}></div>
+              <div class="progress-fill fill-governance" style={`width: ${country.pillars.institutional_governance}%;`}></div>
             </div>
           </div>
 
           <div class="pillar-card">
             <div class="pillar-top">
-              <span class="p-icon" style="background: #fffbeb; color: #d97706;">⚡</span>
+              <span class="p-icon">⚡</span>
               <span class="p-score">{country.pillars.digital_infrastructure}%</span>
             </div>
             <h3>Digital Infrastructure</h3>
             <p class="p-desc">Sovereign compute density, high-speed fiber penetration, clean power redundancy, and grid resilience.</p>
             <div class="progress-track">
-              <div class="progress-fill" style={`width: ${country.pillars.digital_infrastructure}%; background: #f59e0b;`}></div>
+              <div class="progress-fill fill-infra" style={`width: ${country.pillars.digital_infrastructure}%;`}></div>
             </div>
           </div>
         </div>
       </section>
 
       <!-- Exposure, Labor, & Timeline Crossing Horizons -->
-      <section class="two-col-grid">
+      <section id="scenarios" class="two-col-grid">
         <!-- Exposure & Deficit Analysis -->
         <div class="section-card">
-          <h2>Exposure & Deficit Analysis</h2>
+          <h2>Exposure &amp; Deficit Analysis</h2>
           <div class="metric-row">
             <span class="m-label">Macro AI Exposure Score</span>
             <span class="m-val">{country.exposure} / 100</span>
@@ -363,11 +411,11 @@ const countryJsonLd = buildCountryPageJsonLd({
         <!-- Capability Crossing Scenarios -->
         <div class="section-card">
           <h2>Superintelligence Crossing Scenarios</h2>
-          <p class="scenario-intro">Year in which external AI capabilities exceed domestic absorption & governance capacity:</p>
+          <p class="scenario-intro">Year in which external AI capabilities exceed domestic absorption &amp; governance capacity:</p>
           <div class="scenario-item">
             <div class="s-info">
               <span class="s-name">Takeoff Scenario</span>
-              <span class="s-desc">Accelerated recursion & fast-takeoff AGI</span>
+              <span class="s-desc">Accelerated recursion &amp; fast-takeoff AGI</span>
             </div>
             <span class="s-year">{country.crossingYears.takeoff ? country.crossingYears.takeoff : 'Post-2045'}</span>
           </div>
@@ -381,7 +429,7 @@ const countryJsonLd = buildCountryPageJsonLd({
           <div class="scenario-item">
             <div class="s-info">
               <span class="s-name">Plateau Scenario</span>
-              <span class="s-desc">Hardware bottlenecks & algorithmic slowdown</span>
+              <span class="s-desc">Hardware bottlenecks &amp; algorithmic slowdown</span>
             </div>
             <span class="s-year">{country.crossingYears.plateau ? country.crossingYears.plateau : 'Post-2045'}</span>
           </div>
@@ -391,7 +439,7 @@ const countryJsonLd = buildCountryPageJsonLd({
       <!-- Strengths & Challenges -->
       <section class="two-col-grid">
         <div class="section-card">
-          <h3 class="card-subtitle green-text">Key Strengths & Advantages</h3>
+          <h3 class="card-subtitle green-text">Key Strengths &amp; Advantages</h3>
           <ul class="bullet-list green-bullets">
             {country.strengths && country.strengths.length > 0 ? (
               country.strengths.map((s: string) => <li>{s}</li>)
@@ -404,7 +452,7 @@ const countryJsonLd = buildCountryPageJsonLd({
         </div>
 
         <div class="section-card">
-          <h3 class="card-subtitle red-text">Strategic Challenges & Vulnerabilities</h3>
+          <h3 class="card-subtitle red-text">Strategic Challenges &amp; Vulnerabilities</h3>
           <ul class="bullet-list red-bullets">
             {country.challenges && country.challenges.length > 0 ? (
               country.challenges.map((c: string) => <li>{c}</li>)
@@ -419,8 +467,8 @@ const countryJsonLd = buildCountryPageJsonLd({
 
       <!-- Strategic Policy Recommendations -->
       {country.recommendations && country.recommendations.length > 0 && (
-        <section class="section-card">
-          <h2>Policy & Strategic Recommendations</h2>
+        <section id="recommendations" class="section-card">
+          <h2>Policy &amp; Strategic Recommendations</h2>
           <div class="recommendations-grid">
             {country.recommendations.map((rec: string, index: number) => (
               <div class="rec-item">
@@ -432,8 +480,8 @@ const countryJsonLd = buildCountryPageJsonLd({
         </section>
       )}
 
-      <!-- Indicator Audit & Empirical Provenance (Task 5) -->
-      <section class="section-card indicator-audit-card">
+      <!-- Indicator Audit & Empirical Provenance -->
+      <section id="audit" class="section-card indicator-audit-card">
         <div class="audit-header">
           <div>
             <h2>Indicator Audit &amp; Data Provenance</h2>
@@ -468,7 +516,7 @@ const countryJsonLd = buildCountryPageJsonLd({
                       <td class="ind-name"><strong>{ind.name}</strong></td>
                       <td><span class="pillar-tag">{ind.pillar.replace('_', ' ')}</span></td>
                       <td><span class={`role-pill role-${ind.role.toLowerCase()}`}>{ind.role}</span></td>
-                      <td class="font-mono">{ind.rawValue !== null && ind.rawValue !== undefined ? ind.rawValue : <span style="color: #94a3b8;">&mdash;</span>}</td>
+                      <td class="font-mono">{ind.rawValue !== null && ind.rawValue !== undefined ? ind.rawValue : <span class="muted-dash">&mdash;</span>}</td>
                       <td>
                         <span class={`audit-status-tag status-${slug}`}>
                           {ind.auditStatus}
@@ -480,7 +528,7 @@ const countryJsonLd = buildCountryPageJsonLd({
                 })
               ) : (
                 <tr>
-                  <td colspan="6" style="text-align: center; color: #64748b; padding: 2rem;">
+                  <td colspan="7" style="text-align: center; padding: 2rem;">
                     Full indicator-level microdata audit available in repository <code>data/observations.csv</code>.
                   </td>
                 </tr>
@@ -490,7 +538,7 @@ const countryJsonLd = buildCountryPageJsonLd({
         </div>
       </section>
 
-      <section class="section-card">
+      <section id="languages" class="section-card">
         <h2>{entityName} Across 14 Global Languages</h2>
         <p class="subtitle" style="margin-bottom: 1rem;">
           Official regional names and multilingual search identifiers indexed in the Humanity Superintelligence Readiness Observatory.
@@ -504,18 +552,52 @@ const countryJsonLd = buildCountryPageJsonLd({
           ))}
         </div>
       </section>
+
+      <!-- Practical Essentials FAQ Accordion -->
+      <section id="faq" class="section-card faq-section">
+        <h2 class="faq-title">Frequently Asked Questions &mdash; {entityName}</h2>
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary><span class="faq-plus">+</span> What is {entityName}&#39;s Benchmark Rank and readiness score?</summary>
+            <p>{entityName} ranks <strong>#{country.rank} of 39</strong> in the HSRI adoption baseline with an overall readiness score of <strong>{country.score}/100</strong> (Band {country.band}) and exposure score of {country.exposure}/100.</p>
+          </details>
+          <details class="faq-item">
+            <summary><span class="faq-plus">+</span> How long can {entityName} operate during an external cloud outage?</summary>
+            <p>{tHalfH !== undefined ? `In HSRI's Layer 2 Decoupling Simulator, ${entityName}'s modeled offline endurance window is ${tHalfH} hours${ratedSummary?.cloudDaysText ? ` (${ratedSummary.cloudDaysText})` : ''}.` : `Explore ${entityName}'s sector-by-sector blackout simulation in the What-If Shock Simulator.`}</p>
+          </details>
+          <details class="faq-item">
+            <summary><span class="faq-plus">+</span> How many empirical indicators back {entityName}&#39;s profile?</summary>
+            <p>{country.observedCount} of {country.totalRetained} retained indicators ({country.coverage}%) are directly observed for {entityName}. Missing indicators are never imputed.</p>
+          </details>
+        </div>
+      </section>
     </main>
       </>
     ) : coverageSummary ? (
       <>
     <header class="profile-hero">
-      <div class="container">
+      <svg class="hero-horizon-svg" viewBox="0 0 1280 340" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <path d="M0 250 Q260 190 520 235 T1040 205 T1280 230 L1280 340 L0 340 Z" fill="rgba(251, 247, 238, 0.06)" />
+        <path d="M0 290 Q340 245 680 285 T1280 270 L1280 340 L0 340 Z" fill="rgba(251, 247, 238, 0.08)" />
+      </svg>
+      <div class="container hero-inner">
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+          <a href={base || '/'}>Home</a> &rsaquo;
+          <a href={`${base}/countries/`}>Countries</a> &rsaquo;
+          <span class="bc-region">{entityRegion}</span> &rsaquo;
+          <span class="bc-current">{coverageSummary.name}</span>
+        </nav>
+
         <div class="hero-top">
           <div class="country-identity">
-            <span class="country-code-pill">{coverageSummary.iso}</span>
-            <h1>{coverageSummary.name}</h1>
-            <span class="region-badge">{coverageSummary.region.toUpperCase()}</span>
-            <span class="status-badge coverage-status-badge">Coverage Audit · Not Yet Rated</span>
+            <div class="identity-badges">
+              <span class="country-code-pill">{coverageSummary.iso}</span>
+              <span class="region-badge">{coverageSummary.region.toUpperCase()}</span>
+              <span class="status-badge coverage-status-badge">Coverage Audit · Not Yet Rated</span>
+            </div>
+            <div class="country-pill-h1">
+              <h1>{coverageSummary.name}</h1>
+            </div>
           </div>
 
           <div class="rank-score-cluster">
@@ -542,38 +624,66 @@ const countryJsonLd = buildCountryPageJsonLd({
             Help Rate {coverageSummary.name} &middot; Coverage Audit &rarr;
           </a>
           <a href={`${base}/countries/`} class="btn btn-secondary">
-            Compare 39 Benchmark Nations &rarr;
+            Compare 39 Rated Nations &rarr;
           </a>
         </div>
       </div>
     </header>
 
+    <!-- Overlapping Rounded Jump-Tabs Strip -->
+    <div class="jump-nav-outer">
+      <div class="container">
+        <nav class="country-jump-nav" aria-label="Coverage audit sections">
+          <a href="#overview" class="jump-tab is-active">Overview</a>
+          {countryDomainPack && <a href="#cultural-horizons" class="jump-tab">5 Localized Domains</a>}
+          <a href="#coverage-signals" class="jump-tab">Observed &amp; Missing</a>
+          <a href="#languages" class="jump-tab">14 Languages</a>
+          <a href="#faq" class="jump-tab">FAQ</a>
+        </nav>
+      </div>
+    </div>
+
     <main class="container profile-body">
-      <section class="section-card narrative-card">
-        <h2>Epistemic Status &mdash; {coverageSummary.name} ({coverageSummary.iso})</h2>
-        <div class="archetype-badge">
-          Status: <strong>Coverage Audit Only (Rule R6 Non-Imputation)</strong>
+      <div class="peer-pills-cloud" aria-label="Switch country hub">
+        {PEER_COUNTRY_PILLS.map((peer) => (
+          <a
+            href={`${base}/countries/${peer.id}/`}
+            class="peer-pill"
+            class:is-current={peer.iso === entityIso}
+            aria-current={peer.iso === entityIso ? 'page' : undefined}
+          >
+            {peer.name}
+          </a>
+        ))}
+      </div>
+
+      <section id="overview" class="section-card narrative-card">
+        <div class="narrative-centered">
+          <h2>Epistemic Status &mdash; {coverageSummary.name} ({coverageSummary.iso})</h2>
+          <div class="archetype-badge">
+            Status: <strong>Coverage Audit Only (Rule R6 Non-Imputation)</strong>
+          </div>
+          <p class="summary-text">
+            {coverageSummary.name} is documented in the HSRI global coverage dataset, but is Not Yet Rated with a numeric index score in the 39-nation group. HSRI strictly avoids fabricating missing human-readiness indicators via regional averages or synthetic proxies.
+          </p>
         </div>
-        <p class="summary-text">
-          {coverageSummary.name} is documented in the HSRI global coverage dataset, but is not yet assigned a composite rank or numeric readiness score in the 39-nation benchmark. HSRI strictly avoids fabricating missing human-readiness indicators via regional averages or synthetic proxies.
-        </p>
         {countryDomainPack ? (
-          <div style="margin-top:0.85rem;padding:0.75rem 0.9rem;border-radius:10px;background:#f0fdfa;border:1px solid #99f6e4;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:0.5rem;">
+          <div class="horizon-callout">
             <div>
-              <strong style="color:#0f766e;font-size:0.85rem;">Cultural Horizon · {countryDomainPack.countryTradition.traditionLabel.en}:</strong>{' '}
-              <span style="font-size:0.85rem;color:#334155;">{countryDomainPack.countryTradition.originNote.en}</span>
+              <strong class="hc-label">Cultural Horizon · {countryDomainPack.countryTradition.traditionLabel.en}:</strong>{' '}
+              <span class="hc-note">{countryDomainPack.countryTradition.originNote.en}</span>
             </div>
-            <a href="#cultural-horizons" style="font-size:0.82rem;font-weight:700;color:#0f766e;text-decoration:none;">
+            <a href="#cultural-horizons" class="hc-link">
               Explore all 5 localized domains &darr;
             </a>
           </div>
         ) : countryHeritage && (
-          <div style="margin-top:0.85rem;padding:0.75rem 0.9rem;border-radius:10px;background:var(--bg-surface);border:1px solid var(--border-subtle);display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:0.5rem;">
+          <div class="horizon-callout">
             <div>
-              <strong style="color:var(--accent-primary);font-size:0.85rem;">Cultural Horizon · {countryHeritage.traditionLabel.en}:</strong>{' '}
-              <span style="font-size:0.85rem;color:var(--text-secondary);">{countryHeritage.chipTitle.en}</span>
+              <strong class="hc-label">Cultural Horizon · {countryHeritage.traditionLabel.en}:</strong>{' '}
+              <span class="hc-note">{countryHeritage.chipTitle.en}</span>
             </div>
-            <a href={`${base}/traditions/${countryHeritage.slug}/`} style="font-size:0.82rem;font-weight:700;color:var(--accent-primary);text-decoration:none;">
+            <a href={`${base}/traditions/${countryHeritage.slug}/`} class="hc-link">
               Read cultural dossier ({countryHeritage.sourceCount} sources) &rarr;
             </a>
           </div>
@@ -584,7 +694,7 @@ const countryJsonLd = buildCountryPageJsonLd({
         <CountryHorizonsSection pack={countryDomainPack} base={base} />
       )}
 
-      <section class="two-col-grid" style="margin-bottom: 2rem;">
+      <section id="coverage-signals" class="two-col-grid" style="margin-bottom: 2rem;">
         <div class="section-card" style="margin-bottom: 0;">
           <h2>Observed Empirical Signals</h2>
           <p class="subtitle" style="margin-bottom: 1rem;">{coverageSummary.observedSummary}</p>
@@ -595,7 +705,7 @@ const countryJsonLd = buildCountryPageJsonLd({
               ))}
             </div>
           )}
-          <p style="margin-top: 1rem; font-size: 0.9rem; color: #475569; line-height: 1.55;">
+          <p class="cov-detail-note">
             {coverageSummary.coverageDetail}
           </p>
         </div>
@@ -618,7 +728,7 @@ const countryJsonLd = buildCountryPageJsonLd({
         </div>
       </section>
 
-      <section class="section-card">
+      <section id="languages" class="section-card">
         <h2>{coverageSummary.name} Across 14 Global Languages</h2>
         <p class="subtitle" style="margin-bottom: 1rem;">
           Open the interactive 60-second readiness explorer in your preferred language for {coverageSummary.name}.
@@ -632,110 +742,164 @@ const countryJsonLd = buildCountryPageJsonLd({
           ))}
         </div>
       </section>
+
+      <!-- Practical Essentials FAQ Accordion (Coverage Audit) -->
+      <section id="faq" class="section-card faq-section">
+        <h2 class="faq-title">Frequently Asked Questions &mdash; {coverageSummary.name}</h2>
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary><span class="faq-plus">+</span> Why is {coverageSummary.name} listed as Not Yet Rated?</summary>
+            <p>Under HSRI Rule R6 (Non-Imputation), countries without comparable cross-pillar microdata are listed with empirical coverage flags rather than guessed or synthetic scores.</p>
+          </details>
+          <details class="faq-item">
+            <summary><span class="faq-plus">+</span> Which readiness signals are already observed for {coverageSummary.name}?</summary>
+            <p>{coverageSummary.observedSummary}</p>
+          </details>
+          <details class="faq-item">
+            <summary><span class="faq-plus">+</span> Which missing indicators prevent full index placement?</summary>
+            <p>{coverageSummary.missingSummary}</p>
+          </details>
+        </div>
+      </section>
     </main>
       </>
     ) : null}
 
-    <HSRIFooter />
+    <HSRIFooter client:interact />
   </div>
 </HSRILayout>
 
 <style>
   .country-profile-page {
-    background-color: #f8fafc;
+    background-color: var(--bg-canvas);
+    color: var(--text-primary);
     min-height: 100vh;
   }
 
-  .nav-bar-wrap {
-    background: #ffffff;
-    border-bottom: 1px solid #e2e8f0;
-    padding: 0.75rem 0;
+  .profile-hero {
+    position: relative;
+    overflow: hidden;
+    background: linear-gradient(155deg, #142531 0%, #164941 62%, #1b6756 100%);
+    color: #fdfbf7;
+    padding: 1.35rem 0 3.25rem;
+  }
+
+  .hero-horizon-svg {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+  }
+
+  .hero-inner {
+    position: relative;
+    z-index: 2;
   }
 
   .breadcrumbs {
-    font-size: 0.875rem;
-    color: #64748b;
+    font-size: 0.85rem;
+    color: rgba(253, 251, 247, 0.78);
+    margin-bottom: 1.25rem;
   }
 
   .breadcrumbs a {
-    color: #2563eb;
+    color: #fdfbf7;
     text-decoration: none;
+    font-weight: 500;
   }
 
   .breadcrumbs a:hover {
     text-decoration: underline;
   }
 
-  .breadcrumbs span {
-    color: #0f172a;
-    font-weight: 600;
+  .bc-region {
+    text-transform: capitalize;
   }
 
-  .profile-hero {
-    background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%);
+  .bc-current {
     color: #ffffff;
-    padding: 3rem 0 2.5rem 0;
-    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+    font-weight: 700;
   }
 
   .hero-top {
     display: flex;
     justify-content: space-between;
-    align-items: flex-start;
+    align-items: flex-end;
     flex-wrap: wrap;
-    gap: 2rem;
-    margin-bottom: 2rem;
+    gap: 1.5rem 2rem;
+    margin-bottom: 1.6rem;
+  }
+
+  .identity-badges {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.45rem;
+    margin-bottom: 0.85rem;
+  }
+
+  .country-pill-h1 {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.35rem 1.45rem;
+    border-radius: 9999px;
+    background: rgba(251, 247, 238, 0.96);
+    box-shadow: 0 4px 16px rgba(10, 20, 30, 0.25);
   }
 
   .country-identity h1 {
-    font-size: 2.75rem;
-    font-weight: 800;
-    margin: 0.5rem 0;
-    color: #ffffff;
+    font-family: var(--font-family-display);
+    font-size: clamp(2rem, 4.2vw, 3.1rem);
+    font-weight: 900;
+    margin: 0;
+    color: #1e1915;
     line-height: 1.1;
+    letter-spacing: -0.015em;
   }
 
   .country-code-pill {
-    background: rgba(255, 255, 255, 0.15);
-    padding: 0.2rem 0.6rem;
-    border-radius: 0.25rem;
-    font-size: 0.85rem;
-    font-weight: 700;
-    letter-spacing: 0.05em;
+    font-family: var(--font-family-mono);
+    background: rgba(253, 251, 247, 0.16);
+    color: #fdfbf7;
+    padding: 0.22rem 0.6rem;
+    border-radius: 6px;
+    font-size: 0.78rem;
+    font-weight: 800;
+    letter-spacing: 0.06em;
   }
 
   .region-badge, .status-badge {
     display: inline-block;
-    padding: 0.25rem 0.65rem;
-    font-size: 0.75rem;
-    font-weight: 600;
+    padding: 0.22rem 0.65rem;
+    font-size: 0.72rem;
+    font-weight: 700;
     border-radius: 9999px;
-    margin-right: 0.5rem;
   }
 
   .region-badge {
-    background: rgba(59, 130, 246, 0.3);
-    color: #93c5fd;
-    border: 1px solid rgba(147, 197, 253, 0.3);
+    background: rgba(253, 251, 247, 0.14);
+    color: #e2e8f0;
+    border: 1px solid rgba(253, 251, 247, 0.24);
   }
 
   .status-badge {
-    background: rgba(16, 185, 129, 0.2);
+    background: rgba(52, 211, 153, 0.18);
     color: #6ee7b7;
-    border: 1px solid rgba(110, 231, 183, 0.3);
+    border: 1px solid rgba(110, 231, 183, 0.35);
   }
 
   .rank-score-cluster {
     display: flex;
     flex-wrap: wrap;
-    gap: 1rem 1.25rem;
+    gap: 1rem 1.35rem;
     max-width: 100%;
     box-sizing: border-box;
-    background: rgba(255, 255, 255, 0.08);
-    padding: 1rem 1.25rem;
-    border-radius: 0.75rem;
+    background: rgba(20, 37, 49, 0.55);
+    padding: 0.95rem 1.25rem;
+    border-radius: 14px;
     backdrop-filter: blur(8px);
-    border: 1px solid rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(253, 251, 247, 0.16);
   }
 
   .stat-cluster-item {
@@ -744,124 +908,249 @@ const countryJsonLd = buildCountryPageJsonLd({
   }
 
   .stat-cluster-item .label {
-    font-size: 0.75rem;
-    color: #94a3b8;
+    font-family: var(--font-family-mono);
+    font-size: 0.68rem;
+    color: rgba(253, 251, 247, 0.75);
     text-transform: uppercase;
-    letter-spacing: 0.05em;
+    letter-spacing: 0.06em;
     margin-bottom: 0.25rem;
   }
 
   .stat-cluster-item .value {
-    font-size: 1.75rem;
+    font-size: 1.65rem;
     font-weight: 800;
     color: #ffffff;
   }
 
   .stat-cluster-item .value small {
-    font-size: 0.9rem;
-    color: #94a3b8;
+    font-size: 0.86rem;
+    color: rgba(253, 251, 247, 0.7);
     font-weight: 500;
   }
 
   .band-tag {
-    padding: 0.35rem 0.85rem;
-    border-radius: 0.5rem;
+    padding: 0.3rem 0.8rem;
+    border-radius: 8px;
     font-weight: 800;
-    font-size: 1.1rem;
+    font-size: 1rem;
     display: inline-block;
     text-align: center;
-    margin-top: 0.25rem;
+    margin-top: 0.15rem;
   }
 
   .hero-actions-bar {
     display: flex;
-    gap: 1rem;
+    gap: 0.75rem;
     flex-wrap: wrap;
   }
 
   .btn {
-    padding: 0.65rem 1.25rem;
-    border-radius: 0.5rem;
-    font-weight: 600;
+    display: inline-flex;
+    align-items: center;
+    padding: 0.6rem 1.15rem;
+    border-radius: 8px;
+    font-weight: 700;
     text-decoration: none;
-    font-size: 0.9rem;
+    font-size: 0.88rem;
     transition: all 0.15s ease;
   }
 
   .btn-primary {
-    background: #2563eb;
-    color: #ffffff;
+    background: #fdfbf7;
+    color: #1e1915;
+    border: 2px solid #fdfbf7;
+    box-shadow: 4px 4px 0 0 #34d399;
   }
 
   .btn-primary:hover {
-    background: #1d4ed8;
+    background: #34d399;
+    border-color: #34d399;
+    color: #061d17;
+    transform: translate(-1px, -1px);
   }
 
   .btn-secondary {
-    background: rgba(255, 255, 255, 0.15);
-    color: #ffffff;
-    border: 1px solid rgba(255, 255, 255, 0.25);
+    background: rgba(253, 251, 247, 0.12);
+    color: #fdfbf7;
+    border: 1px solid rgba(253, 251, 247, 0.28);
   }
 
   .btn-secondary:hover {
-    background: rgba(255, 255, 255, 0.25);
+    background: rgba(253, 251, 247, 0.22);
+  }
+
+  /* Overlapping Rounded Jump-Tabs Card (Culture Trip /asia/japan pattern) */
+  .jump-nav-outer {
+    position: relative;
+    z-index: 5;
+    margin-top: -1.35rem;
+  }
+
+  .country-jump-nav {
+    display: flex;
+    align-items: center;
+    gap: 1.25rem;
+    overflow-x: auto;
+    white-space: nowrap;
+    background: var(--bg-canvas);
+    border: 1px solid var(--border-subtle);
+    border-bottom: 1.5px solid var(--border-medium);
+    border-radius: 20px 20px 0 0;
+    padding: 0.85rem 1.35rem 0;
+    scrollbar-width: none;
+  }
+
+  .country-jump-nav::-webkit-scrollbar {
+    display: none;
+  }
+
+  .jump-tab {
+    display: inline-block;
+    padding-bottom: 0.75rem;
+    border-bottom: 3px solid transparent;
+    font-size: 0.86rem;
+    font-weight: 700;
+    color: var(--text-secondary);
+    text-decoration: none;
+    transition: color 0.15s ease, border-color 0.15s ease;
+    flex-shrink: 0;
+  }
+
+  .jump-tab:hover,
+  .jump-tab.is-active {
+    color: var(--text-primary);
+    border-bottom-color: var(--accent-primary);
+  }
+
+  .peer-pills-cloud {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.45rem;
+    margin-bottom: 1.75rem;
+  }
+
+  .peer-pill {
+    display: inline-block;
+    padding: 0.36rem 0.9rem;
+    border-radius: 9999px;
+    background: var(--threat-telemetry-bg);
+    color: var(--text-primary);
+    border: 1px solid var(--border-subtle);
+    font-size: 0.8rem;
+    font-weight: 600;
+    text-decoration: none;
+    transition: border-color 0.15s ease, background-color 0.15s ease;
+  }
+
+  .peer-pill:hover {
+    border-color: var(--accent-primary);
+  }
+
+  .peer-pill.is-current {
+    background: var(--accent-primary);
+    border-color: var(--accent-primary);
+    color: var(--btn-primary-text);
   }
 
   .profile-body {
-    padding-top: 2.5rem;
+    padding-top: 1.65rem;
     padding-bottom: 4rem;
   }
 
   .section-card {
-    background: #ffffff;
-    border-radius: 0.75rem;
-    padding: 2rem;
-    border: 1px solid #e2e8f0;
-    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
-    margin-bottom: 2rem;
+    background: var(--bg-surface-elevated);
+    border-radius: 16px;
+    padding: 1.75rem;
+    border: 1px solid var(--border-subtle);
+    box-shadow: var(--shadow-sm);
+    margin-bottom: 1.75rem;
+    scroll-margin-top: 84px;
   }
 
   .section-card h2 {
-    font-size: 1.5rem;
-    font-weight: 700;
-    color: #0f172a;
-    margin-bottom: 0.5rem;
+    font-size: 1.45rem;
+    font-weight: 800;
+    color: var(--text-primary);
+    margin: 0 0 0.5rem;
   }
 
-  .section-title-wrap .subtitle {
-    color: #64748b;
-    font-size: 0.95rem;
-    margin-bottom: 1.5rem;
+  .section-title-wrap .subtitle,
+  .subtitle {
+    color: var(--text-secondary);
+    font-size: 0.94rem;
+    margin-bottom: 1.25rem;
   }
 
   .narrative-card {
-    background: #ffffff;
-    border-left: 4px solid #2563eb;
+    background: var(--bg-surface-elevated);
+    border-inline-start: 4px solid var(--accent-primary);
+  }
+
+  .narrative-centered {
+    max-width: 720px;
+    margin: 0 auto;
+    text-align: center;
   }
 
   .archetype-badge {
-    font-size: 0.85rem;
-    color: #64748b;
+    font-size: 0.84rem;
+    color: var(--text-muted);
     margin-bottom: 0.75rem;
   }
 
   .summary-text {
-    font-size: 1.1rem;
-    line-height: 1.6;
-    color: #334155;
+    font-size: 1.04rem;
+    line-height: 1.62;
+    color: var(--text-secondary);
+    margin: 0;
+  }
+
+  .horizon-callout {
+    margin-top: 1.15rem;
+    padding: 0.85rem 1rem;
+    border-radius: 10px;
+    background: var(--threat-sovereign-bg);
+    border: 1px solid var(--threat-sovereign-border);
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.5rem;
+  }
+
+  .hc-label {
+    color: var(--accent-primary);
+    font-size: 0.86rem;
+  }
+
+  .hc-note {
+    font-size: 0.86rem;
+    color: var(--text-secondary);
+  }
+
+  .hc-link {
+    font-size: 0.82rem;
+    font-weight: 800;
+    color: var(--accent-primary);
+    text-decoration: none;
+  }
+
+  .hc-link:hover {
+    text-decoration: underline;
   }
 
   .pillars-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-    gap: 1.5rem;
+    gap: 1.25rem;
   }
 
   .pillar-card {
-    background: #f8fafc;
-    border: 1px solid #e2e8f0;
-    border-radius: 0.75rem;
-    padding: 1.5rem;
+    background: var(--bg-surface);
+    border: 1px solid var(--border-subtle);
+    border-radius: 12px;
+    padding: 1.35rem;
   }
 
   .pillar-top {
@@ -877,34 +1166,36 @@ const countryJsonLd = buildCountryPageJsonLd({
     display: flex;
     align-items: center;
     justify-content: center;
-    border-radius: 0.5rem;
+    background: var(--bg-surface-sunken);
+    border-radius: 8px;
     font-size: 1.1rem;
   }
 
   .p-score {
-    font-size: 1.35rem;
+    font-family: var(--font-family-mono);
+    font-size: 1.3rem;
     font-weight: 800;
-    color: #0f172a;
+    color: var(--text-primary);
   }
 
   .pillar-card h3 {
-    font-size: 1.1rem;
+    font-size: 1.06rem;
     font-weight: 700;
-    color: #1e293b;
-    margin-bottom: 0.35rem;
+    color: var(--text-primary);
+    margin: 0 0 0.35rem;
   }
 
   .p-desc {
-    font-size: 0.825rem;
-    color: #64748b;
-    line-height: 1.4;
+    font-size: 0.83rem;
+    color: var(--text-secondary);
+    line-height: 1.45;
     margin-bottom: 1rem;
-    min-height: 48px;
+    min-height: 44px;
   }
 
   .progress-track {
     height: 8px;
-    background: #e2e8f0;
+    background: var(--bg-surface-sunken);
     border-radius: 4px;
     overflow: hidden;
   }
@@ -912,12 +1203,21 @@ const countryJsonLd = buildCountryPageJsonLd({
   .progress-fill {
     height: 100%;
     border-radius: 4px;
+    background: var(--accent-primary);
+  }
+
+  .fill-discernment {
+    background: var(--threat-telemetry);
+  }
+
+  .fill-infra {
+    background: var(--accent-gradient-end);
   }
 
   .two-col-grid {
     display: grid;
     grid-template-columns: 1fr 1fr;
-    gap: 2rem;
+    gap: 1.5rem;
   }
 
   @media (max-width: 860px) {
@@ -930,8 +1230,8 @@ const countryJsonLd = buildCountryPageJsonLd({
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 0.85rem 0;
-    border-bottom: 1px solid #f1f5f9;
+    padding: 0.82rem 0;
+    border-bottom: 1px solid var(--border-subtle);
   }
 
   .metric-row:last-child {
@@ -939,100 +1239,110 @@ const countryJsonLd = buildCountryPageJsonLd({
   }
 
   .m-label {
-    color: #475569;
-    font-size: 0.95rem;
+    color: var(--text-secondary);
+    font-size: 0.92rem;
     font-weight: 500;
   }
 
   .m-val {
     font-weight: 700;
-    color: #0f172a;
-    font-size: 1.05rem;
+    color: var(--text-primary);
+    font-size: 1.02rem;
   }
 
-  .gap-deficit { color: #dc2626; }
-  .gap-surplus { color: #16a34a; }
-  .highlight-val { color: #2563eb; }
+  .gap-deficit { color: var(--threat-critical); }
+  .gap-surplus { color: var(--threat-sovereign); }
+  .highlight-val { color: var(--accent-primary); }
 
   .scenario-intro {
     font-size: 0.9rem;
-    color: #64748b;
-    margin-bottom: 1.25rem;
+    color: var(--text-secondary);
+    margin-bottom: 1.1rem;
   }
 
   .scenario-item {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 0.85rem 1rem;
-    background: #f8fafc;
-    border-radius: 0.5rem;
-    margin-bottom: 0.75rem;
-    border: 1px solid #e2e8f0;
+    padding: 0.82rem 1rem;
+    background: var(--bg-surface);
+    border-radius: 10px;
+    margin-bottom: 0.7rem;
+    border: 1px solid var(--border-subtle);
   }
 
   .highlight-item {
-    background: #eff6ff;
-    border-color: #bfdbfe;
+    background: var(--threat-sovereign-bg);
+    border-color: var(--threat-sovereign-border);
   }
 
   .s-name {
     display: block;
     font-weight: 700;
-    color: #1e293b;
-    font-size: 0.95rem;
+    color: var(--text-primary);
+    font-size: 0.94rem;
   }
 
   .s-desc {
     font-size: 0.8rem;
-    color: #64748b;
+    color: var(--text-muted);
   }
 
   .s-year {
-    font-size: 1.25rem;
+    font-family: var(--font-family-mono);
+    font-size: 1.2rem;
     font-weight: 800;
-    color: #2563eb;
+    color: var(--accent-primary);
   }
 
   .card-subtitle {
-    font-size: 1.2rem;
-    font-weight: 700;
-    margin-bottom: 1rem;
+    font-size: 1.15rem;
+    font-weight: 800;
+    margin: 0 0 0.85rem;
   }
 
-  .green-text { color: #166534; }
-  .red-text { color: #991b1b; }
+  .green-text { color: var(--threat-sovereign); }
+  .red-text { color: var(--threat-critical); }
 
   .bullet-list {
-    padding-left: 1.25rem;
-    line-height: 1.7;
-    color: #334155;
-    font-size: 0.95rem;
+    padding-inline-start: 1.25rem;
+    line-height: 1.68;
+    color: var(--text-secondary);
+    font-size: 0.94rem;
   }
 
-  .green-bullets li::marker { color: #16a34a; }
-  .red-bullets li::marker { color: #dc2626; }
+  .green-bullets li::marker { color: var(--threat-sovereign); }
+  .red-bullets li::marker { color: var(--threat-critical); }
 
   .recommendations-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-    gap: 1.25rem;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 1rem;
     margin-top: 1rem;
   }
 
   .rec-item {
     display: flex;
-    gap: 1rem;
-    background: #f8fafc;
-    padding: 1.25rem;
-    border-radius: 0.5rem;
-    border-left: 3px solid #2563eb;
+    gap: 0.9rem;
+    background: var(--bg-surface);
+    padding: 1.15rem;
+    border-radius: 10px;
+    border: 1px solid var(--border-subtle);
+    border-inline-start: 3px solid var(--accent-primary);
   }
 
   .rec-idx {
-    font-size: 1.25rem;
+    font-family: var(--font-family-mono);
+    font-size: 1.15rem;
     font-weight: 800;
-    color: #93c5fd;
+    color: var(--accent-primary);
+  }
+
+  .rec-item p {
+    margin: 0;
+    color: var(--text-secondary);
+    font-size: 0.92rem;
+    line-height: 1.5;
   }
 
   .indicator-audit-card {
@@ -1049,13 +1359,14 @@ const countryJsonLd = buildCountryPageJsonLd({
   }
 
   .audit-badge {
-    background: #e0f2fe;
-    color: #0369a1;
-    font-size: 0.75rem;
+    background: var(--threat-telemetry-bg);
+    color: var(--threat-telemetry);
+    font-family: var(--font-family-mono);
+    font-size: 0.72rem;
     font-weight: 700;
-    padding: 0.35rem 0.75rem;
+    padding: 0.3rem 0.7rem;
     border-radius: 9999px;
-    border: 1px solid #bae6fd;
+    border: 1px solid var(--threat-telemetry-border);
   }
 
   .table-responsive {
@@ -1069,38 +1380,43 @@ const countryJsonLd = buildCountryPageJsonLd({
   }
 
   .audit-table th {
-    background: #f1f5f9;
-    color: #334155;
+    background: var(--bg-surface-sunken);
+    color: var(--text-primary);
     text-align: left;
     padding: 0.75rem 1rem;
-    font-weight: 600;
-    border-bottom: 2px solid #e2e8f0;
+    font-weight: 700;
+    border-bottom: 2px solid var(--border-medium);
   }
 
   .audit-table td {
     padding: 0.75rem 1rem;
-    border-bottom: 1px solid #f1f5f9;
-    color: #334155;
+    border-bottom: 1px solid var(--border-subtle);
+    color: var(--text-secondary);
     vertical-align: middle;
   }
 
+  .muted-dash {
+    color: var(--text-muted);
+  }
+
   .status-row-imputed td {
-    background: #fffbeb;
+    background: var(--threat-warning-bg);
   }
 
   .status-row-rejected td {
-    opacity: 0.6;
-    background: #f8fafc;
+    opacity: 0.65;
+    background: var(--bg-surface);
   }
 
   .ind-name {
     max-width: 240px;
+    color: var(--text-primary);
   }
 
   .pillar-tag {
-    font-size: 0.75rem;
-    color: #475569;
-    background: #e2e8f0;
+    font-size: 0.74rem;
+    color: var(--text-secondary);
+    background: var(--bg-surface-sunken);
     padding: 2px 6px;
     border-radius: 4px;
     white-space: nowrap;
@@ -1108,29 +1424,29 @@ const countryJsonLd = buildCountryPageJsonLd({
 
   .role-pill {
     font-size: 0.72rem;
-    font-weight: 600;
+    font-weight: 700;
     padding: 2px 6px;
     border-radius: 4px;
   }
 
   .role-retained {
-    background: #dcfce7;
-    color: #166534;
+    background: var(--threat-sovereign-bg);
+    color: var(--threat-sovereign);
   }
 
   .role-context-only {
-    background: #e0e7ff;
-    color: #3730a3;
+    background: var(--threat-telemetry-bg);
+    color: var(--threat-telemetry);
   }
 
   .role-rejected {
-    background: #fee2e2;
-    color: #991b1b;
+    background: var(--threat-critical-bg);
+    color: var(--threat-critical);
   }
 
   .audit-status-tag {
     font-size: 0.75rem;
-    font-weight: 600;
+    font-weight: 700;
     padding: 3px 8px;
     border-radius: 4px;
     white-space: nowrap;
@@ -1139,42 +1455,42 @@ const countryJsonLd = buildCountryPageJsonLd({
 
   .status-observed,
   .status-observed--unverified-microdata- {
-    background: #ecfdf5;
-    color: #065f46;
-    border: 1px solid #a7f3d0;
+    background: var(--threat-sovereign-bg);
+    color: var(--threat-sovereign);
+    border: 1px solid var(--threat-sovereign-border);
   }
 
   .status-missing,
   .status-imputed--geographic-gap-,
   .status-imputed--sample-gap-,
   .status-context-imputed {
-    background: #fee2e2;
-    color: #991b1b;
-    border: 1px solid #fecaca;
+    background: var(--threat-critical-bg);
+    color: var(--threat-critical);
+    border: 1px solid var(--threat-critical-border);
   }
 
   .status-context-observed,
   .status-context-only {
-    background: #f1f5f9;
-    color: #475569;
-    border: 1px solid #cbd5e1;
+    background: var(--bg-surface-sunken);
+    color: var(--text-secondary);
+    border: 1px solid var(--border-medium);
   }
 
   .status-rejected {
-    background: #f1f5f9;
-    color: #94a3b8;
+    background: var(--bg-surface-sunken);
+    color: var(--text-muted);
   }
 
   .audit-note-text {
-    color: #64748b;
+    color: var(--text-muted);
     font-size: 0.8rem;
     line-height: 1.4;
   }
 
   .methodological-card {
-    background: #f0fdf4;
-    border: 1px solid #bbf7d0;
-    border-left: 4px solid #16a34a;
+    background: var(--threat-sovereign-bg);
+    border: 1px solid var(--threat-sovereign-border);
+    border-inline-start: 4px solid var(--threat-sovereign);
   }
 
   .methodological-header {
@@ -1185,46 +1501,56 @@ const countryJsonLd = buildCountryPageJsonLd({
   }
 
   .methodological-header h3 {
-    font-size: 1.15rem;
+    font-size: 1.12rem;
     font-weight: 700;
-    color: #166534;
+    color: var(--threat-sovereign);
     margin: 0;
   }
 
   .methodological-header .info-icon {
-    font-size: 1.25rem;
+    font-size: 1.2rem;
   }
 
   .methodological-body p {
     margin: 0.35rem 0;
-    color: #14532d;
-    font-size: 0.95rem;
+    color: var(--text-primary);
+    font-size: 0.94rem;
     line-height: 1.5;
   }
 
   .methodological-subtext {
     margin-top: 0.75rem !important;
     font-size: 0.85rem !important;
-    color: #475569 !important;
-    border-top: 1px solid #dcfce7;
+    color: var(--text-secondary) !important;
+    border-top: 1px solid var(--threat-sovereign-border);
     padding-top: 0.5rem;
   }
 
   .container {
     max-width: 1200px;
     margin: 0 auto;
-    padding: 0 1.5rem;
+    padding: 0 1.25rem;
   }
+
   .status-badge.coverage-status-badge {
-    background: rgba(245, 158, 11, 0.2);
+    background: rgba(245, 158, 11, 0.22);
     color: #fde68a;
-    border-color: rgba(251, 191, 36, 0.35);
+    border-color: rgba(251, 191, 36, 0.38);
   }
+
+  .cov-detail-note {
+    margin-top: 1rem;
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+    line-height: 1.55;
+  }
+
   .cov-flags-wrap {
     display: flex;
     flex-wrap: wrap;
     gap: 0.45rem;
   }
+
   .cov-flag-pill {
     display: inline-block;
     font-size: 0.78rem;
@@ -1232,44 +1558,102 @@ const countryJsonLd = buildCountryPageJsonLd({
     padding: 0.25rem 0.65rem;
     border-radius: 9999px;
   }
+
   .cov-flag-pill.is-observed {
-    background: #dcfce7;
-    color: #166534;
-    border: 1px solid #bbf7d0;
+    background: var(--threat-sovereign-bg);
+    color: var(--threat-sovereign);
+    border: 1px solid var(--threat-sovereign-border);
   }
+
   .cov-flag-pill.is-missing {
-    background: #fef3c7;
-    color: #92400e;
-    border: 1px solid #fde68a;
+    background: var(--threat-warning-bg);
+    color: var(--threat-warning);
+    border: 1px solid var(--threat-warning-border);
   }
+
   .locale-names-grid {
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(175px, 1fr));
     gap: 0.6rem;
   }
+
   .locale-name-chip {
     display: flex;
     flex-direction: column;
     gap: 0.15rem;
     padding: 0.55rem 0.75rem;
-    border-radius: 0.5rem;
-    background: #f8fafc;
-    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    background: var(--bg-surface);
+    border: 1px solid var(--border-subtle);
     text-decoration: none;
-    color: #0f172a;
+    color: var(--text-primary);
     transition: border-color 0.15s ease, background-color 0.15s ease;
   }
+
   .locale-name-chip:hover {
-    border-color: #2563eb;
-    background: #eff6ff;
+    border-color: var(--accent-primary);
+    background: var(--accent-primary-glow);
   }
+
   .ln-lang {
     font-size: 0.72rem;
     font-weight: 600;
-    color: #64748b;
+    color: var(--text-muted);
   }
+
   .ln-val {
     font-size: 0.88rem;
-    color: #0f172a;
+    color: var(--text-primary);
+  }
+
+  /* Practical Essentials FAQ Accordion */
+  .faq-section {
+    max-width: 860px;
+    margin-inline: auto;
+  }
+
+  .faq-title {
+    text-align: center;
+    margin-bottom: 1rem !important;
+  }
+
+  .faq-list {
+    border-top: 1px solid var(--border-medium);
+  }
+
+  .faq-item {
+    border-bottom: 1px solid var(--border-subtle);
+    padding: 0.95rem 0;
+  }
+
+  .faq-item summary {
+    display: flex;
+    align-items: center;
+    gap: 0.65rem;
+    font-weight: 700;
+    font-size: 0.96rem;
+    color: var(--text-primary);
+    cursor: pointer;
+    list-style: none;
+  }
+
+  .faq-item summary::-webkit-details-marker {
+    display: none;
+  }
+
+  .faq-plus {
+    font-family: var(--font-family-mono);
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: var(--accent-primary);
+    flex-shrink: 0;
+  }
+
+  .faq-item p {
+    margin: 0.55rem 0 0;
+    padding-inline-start: 1.35rem;
+    font-size: 0.9rem;
+    line-height: 1.55;
+    color: var(--text-secondary);
   }
 </style>

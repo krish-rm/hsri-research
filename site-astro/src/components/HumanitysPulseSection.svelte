@@ -97,19 +97,21 @@
   .pulse-section {
     contain: layout style;
     scroll-margin-top: 90px;
-    padding: clamp(0.85rem, 2vw, 1.35rem) 0 clamp(1.35rem, 3vw, 2.25rem);
+    padding: clamp(1.5rem, 3vw, 2.5rem) 0;
     background: var(--bg-canvas);
   }
 
   .pulse-container {
-    max-width: 960px;
+    max-width: 1120px;
     margin: 0 auto;
-    padding: 0 1.15rem;
+    padding: 0 clamp(1rem, 3vw, 2.25rem);
   }
 
   .pulse-section-head {
-    text-align: center;
-    margin-bottom: 0.55rem;
+    text-align: left;
+    padding-bottom: 0.65rem;
+    margin-bottom: 0.85rem;
+    border-bottom: 1px solid var(--border-medium);
   }
 
   .pulse-kicker {

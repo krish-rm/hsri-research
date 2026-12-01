@@ -55,9 +55,9 @@
       <div class="footer-brand">
         <div class="brand-header">
           <svg class="logo" width="36" height="36" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <circle cx="20" cy="20" r="19" stroke="var(--primary-color)" stroke-width="2"/>
-            <path d="M20 5 L15 15 L5 20 L15 25 L20 35 L25 25 L35 20 L25 15 Z" fill="var(--primary-color)" opacity="0.8"/>
-            <circle cx="20" cy="20" r="8" fill="var(--bg-canvas, #fbf7ee)"/>
+            <circle cx="20" cy="20" r="19" stroke="#34d399" stroke-width="2"/>
+            <path d="M20 5 L15 15 L5 20 L15 25 L20 35 L25 25 L35 20 L25 15 Z" fill="#34d399" opacity="0.88"/>
+            <circle cx="20" cy="20" r="8" fill="#142531"/>
           </svg>
           <div>
             <h3 class="footer-title">{d.footerUi.brandTitle}</h3>
@@ -169,11 +169,21 @@
 
 <style>
   .hsri-footer {
-    background-color: var(--surface-color, #ffffff);
-    color: var(--text-primary, #0f172a);
-    margin-top: var(--spacing-2xl, 3rem);
+    background-color: #142531;
+    color: #fdfbf7;
+    margin-top: 0;
     padding: var(--spacing-2xl, 3rem) 0 var(--spacing-xl, 2rem);
-    border-top: 1px solid var(--border-color, #e2e8f0);
+    border-top: 1px solid rgba(255, 255, 255, 0.12);
+    --text-primary: #fdfbf7;
+    --text-secondary: rgba(253, 251, 247, 0.78);
+    --primary-color: #34d399;
+    --accent-color: #34d399;
+    --accent-primary: #34d399;
+    --border-color: rgba(255, 255, 255, 0.14);
+    --border-medium: rgba(255, 255, 255, 0.24);
+    --surface-color: #142531;
+    --bg-surface-elevated: #1c3140;
+    --btn-primary-text: #061d17;
   }
 
   .footer-content {

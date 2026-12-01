@@ -511,16 +511,15 @@
   }
 
   .doors-section {
-    background: var(--bg-surface-sunken);
-    border-top: 1px solid var(--border-subtle);
+    background: var(--bg-canvas);
     border-bottom: 1px solid var(--border-subtle);
     min-height: 410px;
   }
 
   .section-wrap {
-    max-width: 1180px;
+    max-width: 1240px;
     margin: 0 auto;
-    padding: 0 1.15rem;
+    padding: 0 clamp(1rem, 3vw, 2.25rem);
   }
 
   /* Calm Header Row */
@@ -818,23 +817,26 @@
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    gap: 0.4rem;
-    border: 0;
-    background: var(--accent-primary);
-    color: var(--btn-primary-text);
-    border-radius: 10px;
-    padding: 0.65rem 1.2rem;
+    gap: 0.45rem;
+    border: 2px solid var(--text-primary);
+    background: var(--bg-surface-elevated);
+    color: var(--text-primary);
+    border-radius: 8px;
+    padding: 0.62rem 1.2rem;
     font-size: 0.9rem;
-    font-weight: 700;
+    font-weight: 800;
     cursor: pointer;
     min-height: 44px;
     flex-shrink: 0;
-    transition: background-color 0.16s ease, transform 0.16s ease;
+    box-shadow: 4px 4px 0 0 var(--accent-primary);
+    transition: background-color 0.16s ease, color 0.16s ease, border-color 0.16s ease, transform 0.16s ease;
   }
 
   .dp-play-btn:hover:not(:disabled) {
-    background: var(--accent-primary-hover);
-    transform: translateY(-1px);
+    background: var(--accent-primary);
+    border-color: var(--accent-primary);
+    color: var(--btn-primary-text);
+    transform: translate(-1px, -1px);
   }
 
   .dp-play-btn:disabled {
@@ -923,11 +925,24 @@
       align-items: flex-start;
     }
 
+    .doors-tabs {
+      flex-wrap: nowrap;
+      overflow-x: auto;
+      padding-bottom: 0.35rem;
+      -webkit-overflow-scrolling: touch;
+      scrollbar-width: none;
+    }
+
+    .doors-tabs::-webkit-scrollbar {
+      display: none;
+    }
+
     .door-tab {
-      flex: 1 1 calc(50% - 0.25rem);
+      flex: 0 0 auto;
       justify-content: center;
-      font-size: 0.78rem;
-      padding: 0.42rem 0.6rem;
+      font-size: 0.8rem;
+      padding: 0.44rem 0.82rem;
+      white-space: nowrap;
     }
 
     .vs-copy-col {

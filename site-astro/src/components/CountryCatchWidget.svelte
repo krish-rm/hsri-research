@@ -485,16 +485,17 @@
 <style>
   .country-section {
     contain: layout style;
-    padding: clamp(1.35rem, 3vw, 2.25rem) 0;
+    padding: clamp(1.65rem, 3.4vw, 2.75rem) 0;
     scroll-margin-top: 90px;
-    background: var(--bg-canvas);
+    background: var(--bg-surface-sunken);
+    border-bottom: 1px solid var(--border-subtle);
     min-height: 295px;
   }
 
   .section-wrap {
-    max-width: 960px;
+    max-width: 1120px;
     margin: 0 auto;
-    padding: 0 1.15rem;
+    padding: 0 clamp(1rem, 3vw, 2.25rem);
   }
 
   .section-head {
