@@ -3,23 +3,42 @@ import HSRILayout from '../layouts/HSRILayout.astro';
 import HSRIHeader from '../components/HSRIHeader.svelte';
 import MethodologyOverview from '../components/MethodologyOverview.svelte';
 import HSRIFooter from '../components/HSRIFooter.svelte';
+import { normalizeCanonicalUrl, SITE_ORIGIN, ZENODO_DOI_URL } from '../lib/seo';
 
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const canonicalUrl = normalizeCanonicalUrl(Astro.url.href, Astro.url.pathname);
+const methodologyJsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'WebPage',
+  name: 'How HSRI Measures Country Readiness (Methodology)',
+  description:
+    'Plain-English explanation of HSRI 2.0: 39 scored nations evaluated on 4 equal pillars (AI Literacy, Critical Discernment, Institutional Governance, Digital & Offline Infrastructure) across 17 non-imputed indicators (640 of 663 cells), plus honest coverage audits for 109 additional countries.',
+  url: canonicalUrl,
+  isPartOf: { '@id': `${SITE_ORIGIN}/#website` },
+  sameAs: ZENODO_DOI_URL,
+  license: 'https://creativecommons.org/licenses/by-sa/4.0/'
+};
 ---
 
-<HSRILayout>
+<HSRILayout
+  title="How HSRI Measures Country Readiness (Methodology) | HSRI"
+  description="Plain-English guide to how HSRI scores 39 nations across 4 equal pillars (AI Skills, Fact Verification, Public Rules, Offline Infrastructure) using non-imputed public data, plus coverage audits for 109 additional countries."
+  keywords="HSRI methodology, how AI readiness is measured, 4 pillars AI readiness, non-imputed global benchmark, CC BY-SA 4.0"
+  canonicalUrl={canonicalUrl}
+  structuredData={methodologyJsonLd}
+>
   <div class="methodology-page">
     <HSRIHeader client:load currentPath={Astro.url.pathname} />
 
-    <!-- Preview Release Status Banner (Task 8) -->
+    <!-- Coverage & Non-Imputation Standard Banner -->
     <div class="preview-notice-banner" style="background-color: #fffbeb; border-bottom: 1px solid #fef3c7; padding: 0.75rem 1rem; text-align: center; font-size: 0.875rem; color: #92400e;">
-      <strong>Preview Benchmark Status:</strong> This is an early-stage exploratory index — not a validated index. 39 of 195 nations receive preliminary ratings in this release; 86 evaluated countries currently lack sufficient multi-pillar data and remain unrated. <a href={`${base}/coverage/`} style="color: #92400e; font-weight: 600; text-decoration: underline;">See coverage details &rarr;</a> Indicator completeness has not yet been verified from primary microdata.
+      <strong>Honest Data Policy:</strong> 39 countries with verified multi-pillar observations receive benchmark scores (zero guessed missing cells); 109 additional countries receive transparent data-gap audits and local profiles (148 total). <a href={`${base}/coverage/`} style="color: #92400e; font-weight: 600; text-decoration: underline;">See coverage audit &rarr;</a>
       <a href="mailto:contact@humanityreadiness.org" style="color: #b45309; font-weight: 600; text-decoration: underline; margin-left: 0.5rem;">Report data issues &rarr;</a>
     </div>
 
     <div class="page-header">
-      <h1>Methodology &amp; Framework</h1>
-      <p class="subtitle">Exploratory framework, indicator codebook, and statistical diagnostics for the HSRI Benchmark Preview (v0.2)</p>
+      <h1>How HSRI Measures Readiness</h1>
+      <p class="subtitle">Plain-English scoring rules, the 4 equal areas measured across 148 studied countries, and open reproducibility notes (HSRI 2.0)</p>
     </div>
 
     <div class="methodology-content">
@@ -171,6 +190,8 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
       position: sticky;
       top: 100px;
       height: fit-content;
+      min-width: 0;
+      max-width: 100%;
     }
 
     .sidebar-nav {
@@ -179,12 +200,17 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
       padding: var(--spacing-md);
       box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
       margin-bottom: var(--spacing-lg);
+      max-width: 100%;
+      box-sizing: border-box;
     }
 
     .nav-btn {
+      display: block;
+      box-sizing: border-box;
       width: 100%;
       padding: var(--spacing-sm) var(--spacing-md);
       text-align: left;
+      text-decoration: none;
       border: none;
       background: none;
       font-size: var(--font-size-sm);
@@ -244,6 +270,9 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
       border-radius: 0.5rem;
       padding: var(--spacing-2xl);
       box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+      min-width: 0;
+      max-width: 100%;
+      overflow-x: hidden;
     }
 
     .section-intro {
@@ -504,13 +533,14 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 
     @media (max-width: 1024px) {
       .methodology-content {
-        grid-template-columns: 1fr;
+        grid-template-columns: minmax(0, 1fr);
+        padding: 0 1rem;
       }
 
       .methodology-sidebar {
         position: static;
         display: grid;
-        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        grid-template-columns: minmax(0, 1fr);
         gap: var(--spacing-md);
       }
 

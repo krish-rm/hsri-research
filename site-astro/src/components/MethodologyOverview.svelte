@@ -68,60 +68,61 @@
   <div class="section-content">
     {#if activeSection === 'overview'}
       <div class="overview-section">
-        <h2>Methodological Framework</h2>
-        <p>The Humanity Superintelligence Readiness Index (HSRI) provides an empirical, cross-national benchmark measuring national preparedness for the deployment and impact of frontier artificial general intelligence and superintelligence. Grounded in quantitative social science and macroeconomic exposure modeling, HSRI assesses both institutional absorbers and societal buffers.</p>
+        <h2>How Readiness Is Measured (In Plain Language)</h2>
+        <p>The Humanity Superintelligence Readiness Index (HSRI) measures how well societies can keep everyday essentials running, verify facts, and govern fast-moving AI systems. Instead of ranking only AI adoption speed, HSRI checks real-world societal preparedness across <strong>148 studied countries</strong> — giving verified benchmark scores to <strong>39 nations</strong> (`640` of `663` core indicator cells observed directly, `96.5%` completeness, zero guessed numbers) and honest coverage audits plus local cultural profiles to <strong>109 additional countries</strong>.</p>
 
         <div class="principles-grid">
           <div class="principle-card">
             <div class="principle-icon">🔍</div>
-            <h3>Empirical Rigor</h3>
-            <p>Built from 780 empirical observations harmonized across the OECD, World Bank, ITU, UN, and academic repositories.</p>
+            <h3>Verified Public Sources</h3>
+            <p>Scored from 17 retained non-imputed public indicators (`640` observed cells) harmonized from OECD, World Bank, ITU, UN, and academic surveys — zero invented scores for unmeasured countries.</p>
           </div>
           <div class="principle-card">
             <div class="principle-icon">📊</div>
-            <h3>Standardized Z-Scores</h3>
-            <p>Outlier-winsorized normalization preserves cross-national distribution geometry without distorting frontier performance.</p>
+            <h3>Fair Cross-Country Comparison</h3>
+            <p>Clean outlier-safe scoring compares countries consistently across skills, media verification, governance, and physical networks without exaggerating extremes.</p>
           </div>
           <div class="principle-card">
             <div class="principle-icon">⏱️</div>
-            <h3>Pace-Adaptive Horizons</h3>
-            <p>Calculates dynamic crossing years across three capability scenarios (Takeoff, Steady Progress, Plateau).</p>
+            <h3>Plain-Language AI Timelines</h3>
+            <p>Shows readiness across three AI pace possibilities (fast jump, steady growth, or slower plateau) and estimates how long essential systems run offline if cloud tools pause.</p>
           </div>
           <div class="principle-card">
             <div class="principle-icon">👁️</div>
-            <h3>Open Data & Replicability</h3>
-            <p>Full pipeline code, normalization formulas, raw observations, and JSON/CSV artifacts are publicly available.</p>
+            <h3>Open Data &amp; Replicability</h3>
+            <p>Every spreadsheet, scoring rule, country profile, and mathematical check is openly published under CC BY-SA 4.0.</p>
           </div>
         </div>
 
         <div class="methodology-features">
-          <h3>Key Architecture Pillars</h3>
+          <h3>Four Equal Readiness Pillars (25% Each)</h3>
           <ul>
-            <li><strong>Equal 4-Pillar Baseline:</strong> AI Literacy (25%), Critical Discernment (25%), Institutional Governance (25%), and Digital Infrastructure (25%).</li>
-            <li><strong>Sensitivity Simulator:</strong> An interactive in-browser weight calculator allowing researchers to test alternative governance or infrastructure weightings.</li>
-            <li><strong>Macro Exposure Gap Modeling:</strong> Direct mathematical contrast between domestic preparedness and structural exposure to autonomous frontier AI.</li>
-            <li><strong>Labor Vulnerability Assessment:</strong> Sectoral dislocation modeling evaluating occupational transition risk and workforce absorption horizons.</li>
+            <li><strong>AI Skills &amp; Literacy (25%):</strong> Public technical skills, STEM training, and everyday digital fluency.</li>
+            <li><strong>Fact Verification &amp; Critical Discernment (25%):</strong> Ability to spot misinformation, synthetic media, and automated errors.</li>
+            <li><strong>Public Rules &amp; Governance (25%):</strong> Clear AI rules, independent courts, safety oversight, and accountability.</li>
+            <li><strong>Digital &amp; Offline Infrastructure (25%):</strong> Reliable power, networks, local backup capacity, and resilient civic systems.</li>
+            <li><strong>What-If Weight &amp; Shock Tools:</strong> Readers can test custom pillar weights or simulate sudden cloud cut-offs and job disruptions in our <a href="/sandbox/">What-If Shock Simulator</a>.</li>
           </ul>
         </div>
 
         {#if showDetails}
           <div class="extended-details">
             <h3>Pipeline Architecture & Data Harmonization</h3>
-            <p>The HSRI analytical pipeline operates across seven sequential phases to guarantee complete data provenance and statistical integrity:</p>
+            <p>The HSRI analytical pipeline operates across five reproducible stages to guarantee complete data provenance and integrity:</p>
 
             <div class="process-flow">
               <div class="process-step">
                 <div class="step-number">Phase 1</div>
                 <div class="step-content">
                   <h4>Indicator Harmonization</h4>
-                  <p>Harmonized indicator codebook, directionality (+/-), and source attribution.</p>
+                  <p>Harmonized indicator codebook, directionality (+/-), and verified source attribution.</p>
                 </div>
               </div>
               <div class="process-step">
                 <div class="step-number">Phase 2</div>
                 <div class="step-content">
-                  <h4>Exploratory Data Ingestion</h4>
-                  <p>780 empirical observations compiled for 39 benchmark nations (primary microdata unverified in repo).</p>
+                  <h4>Non-Imputed Data Retention</h4>
+                  <p>Retains 17 directly observed core indicators across 39 benchmark countries (640 of 663 cells observed; sparse surveys retained only as honest audits for 109 nations).</p>
                 </div>
               </div>
               <div class="process-step">
@@ -239,24 +240,24 @@
     {:else if activeSection === 'indicators'}
       <div class="indicators-section">
         <h2>Harmonized Indicator Catalog</h2>
-        <p>Explore the complete codebook of 20 empirical indicators utilized in the HSRI pipeline, including directionality, validation rating, and normalization procedures.</p>
+        <p>Explore the {indicatorsData.length} cataloged indicators in the HSRI codebook (17 core indicators retained with non-imputed empirical data for scoring across 39 benchmark nations), including directionality and normalization rules.</p>
 
         <div class="indicators-stats">
           <div class="stat-card">
             <div class="stat-number">39</div>
-            <div class="stat-label">Benchmark Nations</div>
+            <div class="stat-label">Scored Benchmark Nations</div>
           </div>
           <div class="stat-card">
-            <div class="stat-number">{indicatorsData.length}</div>
-            <div class="stat-label">Total Indicators</div>
+            <div class="stat-number">17 / {indicatorsData.length}</div>
+            <div class="stat-label">Retained / Cataloged Indicators</div>
           </div>
           <div class="stat-card">
-            <div class="stat-number" style="font-size: 1.25rem;">Unverified</div>
-            <div class="stat-label">Microdata Completeness</div>
+            <div class="stat-number" style="font-size: 1.25rem;">96.5%</div>
+            <div class="stat-label">Retained Cell Coverage (Zero Imputation)</div>
           </div>
           <div class="stat-card">
-            <div class="stat-number">16</div>
-            <div class="stat-label">Official Sources</div>
+            <div class="stat-number">148</div>
+            <div class="stat-label">Total Countries Audited</div>
           </div>
         </div>
 
@@ -421,7 +422,7 @@ HSRI_Score = 0.25 * S_Literacy + 0.25 * S_Discernment + 0.25 * S_Governance + 0.
         <div class="quality-assurance">
           <h3>Empirical Quality &amp; Data Provenance Disclosures</h3>
           <ul>
-            <li><strong>Input Data Status:</strong> 780 populated observations across 20 indicators. Note that certain survey sources (e.g. European Media Literacy Index, KPMG AI Trust) have restricted regional coverage and carry imputations for non-surveyed nations. Primary microdata extracts have not yet been checked into the repository.</li>
+            <li><strong>Input Data Status:</strong> From an initial 20-indicator source pool (780 raw country-indicator cells), strict non-imputation pruning retains 17 well-populated core indicators across 39 benchmark countries (640 of 663 observed cells, 96.5% completeness). Sparse regional surveys are flagged transparently rather than guessed across the 109 coverage-audit countries.</li>
             <li><strong>Exploratory Dimensionality:</strong> Principal Component Analysis demonstrates dominant primary eigenvalues across the high-income sample.</li>
             <li><strong>Standardization:</strong> Z-score standardization ensures common scaling across indicators prior to aggregation.</li>
           </ul>

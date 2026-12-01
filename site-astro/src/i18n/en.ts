@@ -49,9 +49,9 @@ export const en = {
 
   meta: {
     title:
-      "Are we ready for what we're asking superintelligence to deliver? | Humanity Superintelligence Readiness Index",
+      'Humanity Superintelligence Readiness Index (HSRI) — Are Countries Ready for Advanced AI?',
     description:
-      "Choose one breakthrough, trace what breaks when it arrives, and test your country's real readiness data. Open research across 39 benchmark nations."
+      'Open benchmark across 148 countries (39 scored nations + 109 data-gap audits) in 14 languages: check national AI readiness, local safeguards across 5 life domains, a What-If Shock Simulator, Live AI Pace Tracker, and open CC BY-SA 4.0 data.'
   },
 
   hero: {

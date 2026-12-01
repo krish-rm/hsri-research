@@ -1,0 +1,189 @@
+---
+import HSRILayout from '../layouts/HSRILayout.astro';
+import HSRIHeader from '../components/HSRIHeader.svelte';
+import HSRIFooter from '../components/HSRIFooter.svelte';
+import { normalizeCanonicalUrl, SITE_ORIGIN, ZENODO_DOI_URL } from '../lib/seo';
+
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const canonicalUrl = normalizeCanonicalUrl(Astro.url.href, Astro.url.pathname);
+
+const researchJsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'CollectionPage',
+  name: 'HSRI Research Hub — AI Readiness Studies, Literature Digests & Drills',
+  description:
+    'Open-science research streams published by the HSRI Research Consortium: weekly AI safety & readiness literature digests, offline resilience drills, 148-country cultural & empirical audits, and the 35-minute flagship paper.',
+  url: canonicalUrl,
+  isPartOf: { '@id': `${SITE_ORIGIN}/#website` },
+  publisher: { '@id': `${SITE_ORIGIN}/#organization` },
+  sameAs: ZENODO_DOI_URL,
+  license: 'https://creativecommons.org/licenses/by-sa/4.0/'
+};
+---
+
+<HSRILayout
+  title="HSRI Research Hub — Studies, Digests & Offline Drills | humanityreadiness.org"
+  description="Open-science research published by the HSRI Research Consortium (humanityreadiness.org): weekly AI literature digests, cloud cut-off infrastructure drills, 148 country readiness audits, and our full 35-minute paper."
+  keywords="HSRI research, Humanity Readiness Research Consortium, AI readiness studies, decoupling drill, weekly literature digest, CC BY-SA 4.0"
+  canonicalUrl={canonicalUrl}
+  structuredData={researchJsonLd}
+>
+  <div class="research-hub-page">
+    <HSRIHeader client:load currentPath={Astro.url.pathname} />
+
+    <header class="hub-hero">
+      <div class="container">
+        <div class="eyebrow">HSRI RESEARCH CONSORTIUM · OPEN SCIENCE</div>
+        <h1>HSRI Research &amp; Publications</h1>
+        <p class="subtitle">
+          Plain-English research, empirical audits, and reproducible studies from the independent
+          <strong>HSRI Research Consortium</strong> — exploring how countries can keep critical systems, public trust, and human oversight intact as AI accelerates.
+        </p>
+      </div>
+    </header>
+
+    <section class="container hub-grid" aria-label="Research areas">
+      <a href={`${base}/research-updates/`} class="hub-card">
+        <span class="card-badge">WEEKLY DIGESTS</span>
+        <h2>Literature &amp; Precursor Updates</h2>
+        <p>Weekly synthesis of peer-reviewed AI safety studies, autonomous oversight signals, and benchmark reviews.</p>
+        <span class="card-cta">Read weekly updates &rarr;</span>
+      </a>
+
+      <a href={`${base}/research/decoupling-drill/`} class="hub-card">
+        <span class="card-badge">OFFLINE DRILLS</span>
+        <h2>Cloud Cut-Off &amp; Resilience Drills</h2>
+        <p>Practical national case studies measuring how long hospitals, grids, and payments run offline without foreign cloud APIs.</p>
+        <span class="card-cta">Inspect offline drills &rarr;</span>
+      </a>
+
+      <a href={`${base}/monograph/`} class="hub-card">
+        <span class="card-badge">FULL PAPER · 35 MIN</span>
+        <h2>The Flagship Research Paper</h2>
+        <p>Complete narrative, proofs, and open underwriting analysis archived under DOI 10.5281/zenodo.23441742.</p>
+        <span class="card-cta">Read the full paper &rarr;</span>
+      </a>
+
+      <a href={`${base}/methodology/`} class="hub-card">
+        <span class="card-badge">METHODS &amp; RULES</span>
+        <h2>How Readiness Is Scored</h2>
+        <p>Clear scoring rules across 4 equal pillars (AI Skills, Critical Discernment, Governance, Digital Infrastructure) with zero guessed missing numbers.</p>
+        <span class="card-cta">Explore methodology &rarr;</span>
+      </a>
+
+      <a href={`${base}/countries/`} class="hub-card">
+        <span class="card-badge">148 NATIONS</span>
+        <h2>Country Scores &amp; 148 Profiles</h2>
+        <p>Compare 39 benchmark-rated countries alongside honest data-gap audits and local safeguards for all 148 studied nations.</p>
+        <span class="card-cta">Browse 148 countries &rarr;</span>
+      </a>
+
+      <a href={`${base}/data/`} class="hub-card">
+        <span class="card-badge">OPEN DATA · CC BY-SA 4.0</span>
+        <h2>Download Reproducible CSVs</h2>
+        <p>Direct access to country scores, retained public indicator matrices, coverage logs, and AI evaluation audits.</p>
+        <span class="card-cta">Open data catalog &rarr;</span>
+      </a>
+    </section>
+
+    <HSRIFooter client:visible />
+  </div>
+</HSRILayout>
+
+<style>
+  .research-hub-page {
+    min-height: 100vh;
+    background: var(--bg-canvas);
+    color: var(--text-primary);
+  }
+  .container {
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 0 1.25rem;
+  }
+  .hub-hero {
+    background: radial-gradient(800px 360px at 50% 0%, var(--accent-primary-glow), transparent 65%),
+                linear-gradient(135deg, var(--bg-surface) 0%, var(--bg-surface-sunken) 100%);
+    border-bottom: 1px solid var(--border-subtle);
+    padding: clamp(2.25rem, 5vw, 3.5rem) 0;
+    text-align: center;
+  }
+  .eyebrow {
+    display: inline-block;
+    font-family: var(--font-family-mono);
+    font-size: 0.72rem;
+    font-weight: 800;
+    letter-spacing: 0.08em;
+    color: var(--accent-primary);
+    background: var(--threat-telemetry-bg);
+    border: 1px solid var(--threat-telemetry-border);
+    padding: 4px 12px;
+    border-radius: 9999px;
+    margin-bottom: 12px;
+  }
+  .hub-hero h1 {
+    font-size: clamp(1.9rem, 3.6vw, 2.75rem);
+    font-weight: 900;
+    margin: 0 0 10px 0;
+    letter-spacing: -0.025em;
+  }
+  .subtitle {
+    max-width: 720px;
+    margin: 0 auto;
+    color: var(--text-secondary);
+    font-size: 1.02rem;
+    line-height: 1.6;
+  }
+  .hub-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+    gap: 1.25rem;
+    padding: 2.25rem 1.25rem 3rem;
+  }
+  .hub-card {
+    display: flex;
+    flex-direction: column;
+    gap: 0.65rem;
+    background: var(--bg-surface);
+    border: 1px solid var(--border-subtle);
+    border-radius: 14px;
+    padding: 1.35rem;
+    text-decoration: none;
+    color: inherit;
+    transition: border-color 0.15s ease, transform 0.15s ease, box-shadow 0.15s ease;
+  }
+  .hub-card:hover {
+    border-color: var(--accent-primary);
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-md);
+  }
+  .card-badge {
+    align-self: flex-start;
+    font-family: var(--font-family-mono);
+    font-size: 0.68rem;
+    font-weight: 800;
+    letter-spacing: 0.05em;
+    color: var(--accent-primary);
+    background: var(--bg-surface-sunken);
+    border: 1px solid var(--border-subtle);
+    padding: 3px 8px;
+    border-radius: 6px;
+  }
+  .hub-card h2 {
+    font-size: 1.15rem;
+    margin: 0;
+    color: var(--text-primary);
+  }
+  .hub-card p {
+    margin: 0;
+    font-size: 0.92rem;
+    line-height: 1.55;
+    color: var(--text-secondary);
+    flex: 1;
+  }
+  .card-cta {
+    font-size: 0.86rem;
+    font-weight: 700;
+    color: var(--accent-primary);
+  }
+</style>

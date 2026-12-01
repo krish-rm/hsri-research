@@ -7,7 +7,21 @@ import HSRIHeader from '../components/HSRIHeader.svelte';
 import DataExplorer from '../components/DataExplorer.svelte';
 import HSRIFooter from '../components/HSRIFooter.svelte';
 
+import { normalizeCanonicalUrl, SITE_ORIGIN, ZENODO_DOI_URL } from '../lib/seo';
+
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const canonicalUrl = normalizeCanonicalUrl(Astro.url.href, Astro.url.pathname);
+const dataCatalogJsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'DataCatalog',
+  name: 'HSRI Open Datasets & Spreadsheets',
+  description:
+    'Free reproducible CSV spreadsheets, indicator matrices, country coverage audits, and AI evaluation logs published by the HSRI Research Consortium under CC BY-SA 4.0.',
+  url: canonicalUrl,
+  license: 'https://creativecommons.org/licenses/by-sa/4.0/',
+  sameAs: ZENODO_DOI_URL,
+  publisher: { '@id': `${SITE_ORIGIN}/#organization` }
+};
 
 interface CatalogItem {
   fileName: string;
@@ -136,24 +150,30 @@ const dataCatalog: CatalogItem[] = [
 ];
 ---
 
-<HSRILayout title="Data Explorer & Open Datasets - HSRI Benchmark">
+<HSRILayout
+  title="Open AI Readiness Datasets (CSV & JSON) — CC BY-SA 4.0 | HSRI"
+  description="Download free, reproducible CSV datasets from HSRI Research Consortium covering 39 benchmark countries, 148 national coverage audits, 17 core public indicators, and AI evaluation logs under a CC BY-SA 4.0 license."
+  keywords="HSRI open data, AI readiness CSV datasets, country readiness download, CC BY-SA 4.0 open science"
+  canonicalUrl={canonicalUrl}
+  structuredData={dataCatalogJsonLd}
+>
   <div class="data-page">
     <HSRIHeader client:load currentPath={Astro.url.pathname} />
 
     <div class="page-header">
       <div class="container">
-        <h1>Open Science Data Catalog</h1>
-        <p class="subtitle">Download reproducible empirical datasets, inspect schemas, and verify benchmark scores</p>
+        <h1>Open Science Data &amp; CSV Downloads</h1>
+        <p class="subtitle">Download free public spreadsheets, inspect every column definition, and verify all 148 country records under CC BY-SA 4.0</p>
       </div>
     </div>
 
     <div class="container data-content">
       <div class="data-intro">
-        <h2>Open Data Access & Replicability</h2>
+        <h2>Free Open Datasets for Everyone</h2>
         <p>
-          In adherence to scientific transparency and open-science standards, the Humanity Superintelligence Readiness Index (HSRI)
-          distributes all normalized indicator matrices, composite country evaluations, and empirical evidence audit tables
-          as standalone CSV datasets. All data is licensed under <strong>CC BY 4.0</strong> for academic, policy, and independent auditing.
+          For full public accountability, the Humanity Superintelligence Readiness Index (HSRI)
+          releases every country score, indicator table, and evidence audit log as open standalone CSV spreadsheets.
+          All datasets are published by the HSRI Research Consortium under <strong>CC BY-SA 4.0</strong> (Creative Commons Attribution-ShareAlike 4.0 International) for researchers, journalists, policymakers, and citizens.
         </p>
         <p class="data-dict-notice">
           📖 Complete technical documentation with indicator definitions, weighting equations, and psychometric notes is published in
@@ -223,7 +243,7 @@ const dataCatalog: CatalogItem[] = [
         <p>
           HSRI methodology questions are evaluated across multiple frontier LLM families
           to detect systematic geographic or institutional bias in AI-assisted policy evaluation.
-          Results are logged as a citable dataset (CC BY 4.0).
+          Results are logged as a citable open dataset (CC BY-SA 4.0).
         </p>
 
         <div class="divergence-stats">
@@ -253,18 +273,18 @@ const dataCatalog: CatalogItem[] = [
         <div class="guidelines-content">
           <div class="guideline-section">
             <h4>Terms of Use & Attribution</h4>
-            <p>HSRI data is provided under Creative Commons Attribution 4.0 International (CC BY 4.0). Users are free to share and adapt the material with appropriate credit:</p>
+            <p>HSRI data is provided under Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0). Users are free to share and build on the material with credit under matching open terms:</p>
             <ul>
-              <li>Cite the Humanity Superintelligence Readiness Index (v0.2 Release) in all research and policy publications</li>
-              <li>Preserve missingness notes: structural NaNs (such as non-European EMLI) must never be imputed</li>
-              <li>Acknowledge that proxy indicators capture enabling environments rather than demonstrated psychological readiness</li>
+              <li>Cite the Humanity Superintelligence Readiness Index (HSRI 2.0 Open Benchmark) in research and reporting</li>
+              <li>Preserve missing-data notes: unmeasured country cells must never be guessed or filled in</li>
+              <li>Acknowledge that national indicators measure societal buffers and enabling environments rather than human psychology directly</li>
             </ul>
           </div>
 
           <div class="citation-info">
             <h4>Recommended Citation</h4>
             <div class="citation-example">
-              <p><strong>HSRI Research Consortium</strong> (2026). <em>Humanity Superintelligence Readiness Index: Country Scores and Indicator Matrix</em>. Empirical Benchmark Release v0.2. Available at: <code>https://humanityreadiness.org/data/</code></p>
+              <p><strong>HSRI Research Consortium</strong> (2026). <em>Humanity Superintelligence Readiness Index: Country Scores and Indicator Matrix</em>. HSRI 2.0 Open Benchmark (DOI 10.5281/zenodo.23441742). Available at: <code>https://humanityreadiness.org/data/</code></p>
             </div>
           </div>
         </div>
@@ -358,7 +378,7 @@ const dataCatalog: CatalogItem[] = [
 
   .catalog-grid {
     display: grid;
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
     gap: 2rem;
   }
 
@@ -370,6 +390,9 @@ const dataCatalog: CatalogItem[] = [
     box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
     display: flex;
     flex-direction: column;
+    min-width: 0;
+    max-width: 100%;
+    box-sizing: border-box;
   }
 
   .catalog-header {
@@ -389,6 +412,7 @@ const dataCatalog: CatalogItem[] = [
     color: #1e3a8a;
     margin: 0;
     font-family: monospace;
+    overflow-wrap: anywhere;
   }
 
   .updated-badge {
@@ -514,11 +538,15 @@ const dataCatalog: CatalogItem[] = [
     border: 1px solid #e2e8f0;
     padding: 2rem;
     margin-bottom: 2.5rem;
+    min-width: 0;
+    max-width: 100%;
+    overflow-x: auto;
+    box-sizing: border-box;
   }
 
   .guidelines-content {
     display: grid;
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
     gap: 1.5rem;
   }
 
@@ -529,6 +557,7 @@ const dataCatalog: CatalogItem[] = [
     border-radius: 0.25rem;
     font-size: 0.9rem;
     line-height: 1.6;
+    overflow-wrap: anywhere;
   }
 
   .divergence-summary {
@@ -537,6 +566,9 @@ const dataCatalog: CatalogItem[] = [
     border: 1px solid #e2e8f0;
     padding: 2rem;
     margin-bottom: 2.5rem;
+    min-width: 0;
+    max-width: 100%;
+    box-sizing: border-box;
   }
 
   .divergence-summary h2 {

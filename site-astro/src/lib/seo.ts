@@ -112,6 +112,8 @@ export function buildSiteGraphJsonLd(): Record<string, unknown> {
         '@type': 'ResearchOrganization',
         '@id': `${SITE_ORIGIN}/#organization`,
         name: 'HSRI Research Consortium',
+        description:
+          'Independent open-science consortium publishing the Humanity Superintelligence Readiness Index (HSRI) across 148 countries, interactive crisis simulations, and open CC BY-SA 4.0 datasets.',
         alternateName: [
           'Humanity Superintelligence Readiness Index',
           'Humanity Readiness Index',
@@ -125,6 +127,8 @@ export function buildSiteGraphJsonLd(): Record<string, unknown> {
         '@id': `${SITE_ORIGIN}/#website`,
         url: `${SITE_ORIGIN}/`,
         name: 'Humanity Superintelligence Readiness Index (HSRI)',
+        description:
+          'Plain-language open research portal showing how prepared 148 countries are for advanced AI across everyday life domains, public governance, and offline resilience.',
         alternateName: ['Humanity Readiness', 'HSRI'],
         publisher: { '@id': `${SITE_ORIGIN}/#organization` },
         inLanguage: [...LOCALE_CODES]
@@ -139,38 +143,81 @@ export function buildHomeJsonLd(
   description: string,
   canonicalUrl: string
 ): Record<string, unknown> {
+  const graph: Array<Record<string, unknown>> = [
+    {
+      '@type': 'WebPage',
+      '@id': `${canonicalUrl}#webpage`,
+      url: canonicalUrl,
+      name: title,
+      description,
+      inLanguage: loc,
+      isPartOf: { '@id': `${SITE_ORIGIN}/#website` },
+      about: { '@id': `${SITE_ORIGIN}/#dataset` }
+    },
+    {
+      '@type': 'Dataset',
+      '@id': `${SITE_ORIGIN}/#dataset`,
+      name: title,
+      alternateName: [
+        'Humanity Superintelligence Readiness Index',
+        'Humanity Readiness Index',
+        'HSRI 2.0'
+      ],
+      description,
+      url: canonicalUrl,
+      sameAs: ZENODO_DOI_URL,
+      identifier: 'doi:10.5281/zenodo.23441742',
+      license: 'https://creativecommons.org/licenses/by-sa/4.0/',
+      inLanguage: [...LOCALE_CODES],
+      creator: { '@id': `${SITE_ORIGIN}/#organization` },
+      keywords: SEO_KEYWORDS_BY_LANG[loc].split(',').map((s) => s.trim())
+    }
+  ];
+
+  if (loc === 'en') {
+    graph.push({
+      '@type': 'FAQPage',
+      '@id': `${canonicalUrl}#faq`,
+      mainEntity: [
+        {
+          '@type': 'Question',
+          name: 'What is the Humanity Superintelligence Readiness Index (humanityreadiness.org)?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Hosted at humanityreadiness.org by the independent HSRI Research Consortium, HSRI is a public, plain-language research platform measuring how well countries keep vital services running, verify truth, and govern fast autonomous AI — across 148 studied countries and 14 languages.'
+          }
+        },
+        {
+          '@type': 'Question',
+          name: 'What tools and features are available on humanityreadiness.org?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Visitors can explore 740 country-specific stories across 5 everyday domains on the home page, compare baseline scores and 148 national profiles at /countries/, test what-if AI disruption shocks hour-by-hour in the Shock Simulator at /sandbox/, track live AI speed vs. human oversight at /seismograph/, browse 26 AI future scenarios at /scenarios/, read the full 35-minute paper at /monograph/, and download open CC BY-SA 4.0 datasets at /data/.'
+          }
+        },
+        {
+          '@type': 'Question',
+          name: 'How does HSRI score countries without guessing missing data?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'HSRI scores 39 benchmark nations across 4 equal pillars (25% each: AI Literacy, Critical Discernment, Institutional Governance, and Digital & Offline Infrastructure) using 17 retained public indicators (640 of 663 observed cells, 96.5% completeness, zero imputation). Another 109 countries receive honest empirical coverage audits and localized cultural profiles without fabricated scores.'
+          }
+        },
+        {
+          '@type': 'Question',
+          name: 'Who publishes HSRI and under what open license?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'HSRI is published by the open-science HSRI Research Consortium (Permanent Archive DOI 10.5281/zenodo.23441742) with all datasets and documentation released under Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0).'
+          }
+        }
+      ]
+    });
+  }
+
   return {
     '@context': 'https://schema.org',
-    '@graph': [
-      {
-        '@type': 'WebPage',
-        '@id': `${canonicalUrl}#webpage`,
-        url: canonicalUrl,
-        name: title,
-        description,
-        inLanguage: loc,
-        isPartOf: { '@id': `${SITE_ORIGIN}/#website` },
-        about: { '@id': `${SITE_ORIGIN}/#dataset` }
-      },
-      {
-        '@type': 'Dataset',
-        '@id': `${SITE_ORIGIN}/#dataset`,
-        name: title,
-        alternateName: [
-          'Humanity Superintelligence Readiness Index',
-          'Humanity Readiness Index',
-          'HSRI 2.0'
-        ],
-        description,
-        url: canonicalUrl,
-        sameAs: ZENODO_DOI_URL,
-        identifier: 'doi:10.5281/zenodo.23441742',
-        license: 'https://creativecommons.org/licenses/by-sa/4.0/',
-        inLanguage: [...LOCALE_CODES],
-        creator: { '@id': `${SITE_ORIGIN}/#organization` },
-        keywords: SEO_KEYWORDS_BY_LANG[loc].split(',').map((s) => s.trim())
-      }
-    ]
+    '@graph': graph
   };
 }
 
