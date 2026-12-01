@@ -1,5 +1,13 @@
 import { writable } from 'svelte/store';
-import { detectBrowserCountrySky, findCityById, type CountrySky } from './countrySkies';
+import { getCountryDisplayName, type LocaleKey } from '../i18n/store';
+import {
+  COUNTRY_SKIES,
+  REGION_GROUP_ORDER,
+  detectBrowserCountrySky,
+  findCityById,
+  type CountrySky,
+  type RegionGroup
+} from './countrySkies';
 
 export interface CountryContextState {
   iso: string;
@@ -97,6 +105,63 @@ export function syncCountryContext(
       // Ignore history API restrictions
     }
   }
+}
+
+export const COUNTRIES_BY_REGION_GROUP = REGION_GROUP_ORDER.reduce(
+  (acc, group) => {
+    acc[group] = COUNTRY_SKIES.filter((c) => c.regionGroup === group);
+    return acc;
+  },
+  {} as Record<Exclude<RegionGroup, 'Featured Skies'>, CountrySky[]>
+);
+
+export function formatSkyOptionLabel(
+  city: CountrySky,
+  neutralOption: string,
+  loc: LocaleKey
+): string {
+  if (city.iso === 'GLOBAL') return neutralOption;
+  if (loc === 'en' || loc === 'rtl-stub') return city.name;
+  const countryLoc = getCountryDisplayName(city.iso, city.country, loc);
+  return `${countryLoc} · ${city.city}`;
+}
+
+export function bootstrapHeroCountrySky(currentCityId: string): {
+  cityId: string;
+  autoSuggested: boolean;
+} {
+  try {
+    const urlMatch = getCountryParamFromUrl();
+    if (urlMatch) {
+      syncCountryContext(urlMatch, true);
+      return { cityId: urlMatch.id, autoSuggested: false };
+    }
+    if (currentCityId === 'neutral' && typeof window !== 'undefined') {
+      const preset = (window as any).__hc || (window as any).__hrHeroCity;
+      if (
+        preset &&
+        COUNTRY_SKIES.some(
+          (c) => c.id === preset || c.iso.toLowerCase() === String(preset).toLowerCase()
+        )
+      ) {
+        const resolved = findCityById(preset);
+        syncCountryContext(resolved, false);
+        return { cityId: resolved.id, autoSuggested: resolved.id !== 'neutral' };
+      }
+      const detected = detectBrowserCountrySky();
+      if (detected.sky.iso !== 'GLOBAL') {
+        syncCountryContext(detected.sky, false);
+        return { cityId: detected.sky.id, autoSuggested: true };
+      }
+      syncCountryContext(findCityById(currentCityId), false);
+    }
+  } catch {
+    // Keep Coastal Harbour default
+  }
+  return {
+    cityId: currentCityId,
+    autoSuggested: currentCityId !== 'neutral'
+  };
 }
 
 export function focusSafeguardInCountryCheck(isoOrId: string, checklistIdx: number) {

@@ -1,23 +1,27 @@
 <script lang="ts">
   import { onDestroy, onMount } from 'svelte';
   import { get } from 'svelte/store';
-  import { activeLocale, dict, getCountryDisplayName, localeReady, resolveViewDict, type LocaleKey } from '../i18n/store';
-import type { TranslationDict } from '../i18n/en';
+  import { activeLocale, dict, localeReady, resolveViewDict, type LocaleKey } from '../i18n/store';
+  import type { TranslationDict } from '../i18n/en';
   import { trackEvent } from '../lib/privacyStorage';
   import {
     COUNTRY_SKIES,
     REGION_GROUP_ORDER,
     SHOWCASE_CYCLE_IDS,
-    detectBrowserCountrySky,
-    findCityById,
-    type CountrySky,
-    type RegionGroup
+    findCityById
   } from '../lib/countrySkies';
   import CountrySkylineSvg from './CountrySkylineSvg.svelte';
-  import { countryContextStore, getCountryParamFromUrl, syncCountryContext } from '../lib/countryContext';
+  import {
+    COUNTRIES_BY_REGION_GROUP,
+    bootstrapHeroCountrySky,
+    countryContextStore,
+    formatSkyOptionLabel,
+    syncCountryContext
+  } from '../lib/countryContext';
 
   export let base = '';
   export let compact = false;
+  export let onMeetToto: (() => void) | undefined = undefined;
 
   const DURATION_SEC = 16;
 
@@ -42,18 +46,12 @@ import type { TranslationDict } from '../i18n/en';
   $: activeSceneIdx = Math.min(3, Math.floor((elapsedSec % DURATION_SEC) / 4));
   $: progressPct = Math.min(100, Math.max(0, ((elapsedSec % DURATION_SEC) / DURATION_SEC) * 100));
 
-  function formatSkyOption(c: CountrySky, loc: LocaleKey): string {
-    if (c.iso === 'GLOBAL') return d.hero.cityNeutralOption;
-    if (loc === 'en' || loc === 'rtl-stub') return c.name;
-    const countryLoc = getCountryDisplayName(c.iso, c.country, loc);
-    return `${countryLoc} · ${c.city}`;
-  }
-
   $: localizedCityDisplay =
     activeCityId === 'neutral'
       ? d.hero.cityNeutralName
-      : formatSkyOption(city, effectiveLocale);
+      : formatSkyOptionLabel(city, d.hero.cityNeutralOption, effectiveLocale);
   $: localizedRegionHint = d.hero.regionGroups[city.regionHint] ?? city.regionHint;
+  $: meetTotoLabel = d.totoCard.heading.replace(/[.。!！]+$/, '');
 
   function formatSec(sec: number): string {
     const whole = Math.max(0, Math.floor(sec % DURATION_SEC));
@@ -61,6 +59,7 @@ import type { TranslationDict } from '../i18n/en';
   }
 
   function startClock() {
+    if (compact) return;
     if (clockTimer) clearInterval(clockTimer);
     lastTickMs = Date.now();
     clockTimer = setInterval(() => {
@@ -96,14 +95,6 @@ import type { TranslationDict } from '../i18n/en';
     trackEvent('hero_city_switch', { city: id });
   }
 
-  const countriesByGroup = REGION_GROUP_ORDER.reduce(
-    (acc, group) => {
-      acc[group] = COUNTRY_SKIES.filter((c) => c.regionGroup === group);
-      return acc;
-    },
-    {} as Record<Exclude<RegionGroup, 'Featured Skies'>, CountrySky[]>
-  );
-
   function cycleNextCity() {
     const sIdx = SHOWCASE_CYCLE_IDS.indexOf(activeCityId);
     if (sIdx >= 0) {
@@ -125,30 +116,10 @@ import type { TranslationDict } from '../i18n/en';
   }
 
   onMount(() => {
-    try {
-      const urlMatch = getCountryParamFromUrl();
-      if (urlMatch) {
-        activeCityId = urlMatch.id;
-        autoSuggested = false;
-        syncCountryContext(urlMatch, true);
-      } else if (activeCityId === 'neutral') {
-        const preset = (window as any).__hc || (window as any).__hrHeroCity;
-        if (preset && COUNTRY_SKIES.some((c) => c.id === preset || c.iso.toLowerCase() === String(preset).toLowerCase())) {
-          activeCityId = findCityById(preset).id;
-          autoSuggested = activeCityId !== 'neutral';
-        } else {
-          const detected = detectBrowserCountrySky();
-          if (detected.sky.iso !== 'GLOBAL') {
-            activeCityId = detected.sky.id;
-            autoSuggested = true;
-          }
-        }
-        syncCountryContext(findCityById(activeCityId), false);
-      }
-    } catch {
-      // Keep Coastal Harbour default
-    }
-    startClock();
+    const bootstrapped = bootstrapHeroCountrySky(activeCityId);
+    activeCityId = bootstrapped.cityId;
+    autoSuggested = bootstrapped.autoSuggested;
+    if (!compact) startClock();
     setTimeout(() => {
       try {
         const preload = new Image();
@@ -157,9 +128,9 @@ import type { TranslationDict } from '../i18n/en';
     }, 600);
   });
 
-  $: if ($countryContextStore.explicit && $countryContextStore.cityId && $countryContextStore.cityId !== activeCityId) {
+  $: if ($countryContextStore.cityId && $countryContextStore.cityId !== activeCityId && ($countryContextStore.explicit || compact)) {
     activeCityId = $countryContextStore.cityId;
-    autoSuggested = false;
+    autoSuggested = !$countryContextStore.explicit && activeCityId !== 'neutral';
   }
 
   onDestroy(() => {
@@ -168,63 +139,66 @@ import type { TranslationDict } from '../i18n/en';
 </script>
 
 <div class="toto-cinema-card" class:compact class:paused={!playing}>
-  <!-- Top Cinema Header & Interactive City Chooser -->
-  <div class="tc-top-bar">
-    <span class="tc-city-label" title={city.horizonMotif}>
-      <span class="live-dot" aria-hidden="true"></span>
-      {d.hero.cityLabel}
-      <strong id="hcn">{localizedCityDisplay}</strong>
-      <span id="hcr" class="region-chip">{localizedRegionHint}</span>
-      {#if autoSuggested}
-        <button type="button" class="tz-switch-hint" onclick={() => selectEl?.focus()}>
-          {d.heritageUi.autoDetectedHint}
+  {#if !compact}
+    <!-- Top Cinema Header & Interactive City Chooser (/toto/ full showcase only) -->
+    <div class="tc-top-bar">
+      <span class="tc-city-label" title={city.horizonMotif}>
+        <span class="live-dot" aria-hidden="true"></span>
+        {d.hero.cityLabel}
+        <strong id="hcn">{localizedCityDisplay}</strong>
+        <span id="hcr" class="region-chip">{localizedRegionHint}</span>
+        {#if autoSuggested}
+          <button type="button" class="tz-switch-hint" onclick={() => selectEl?.focus()}>
+            {d.heritageUi.autoDetectedHint}
+          </button>
+        {/if}
+      </span>
+
+      <div class="tc-controls-top">
+        <label class="sr-only" for="hero-city-select">{d.hero.citySelectLabel}</label>
+        <select
+          id="hero-city-select"
+          bind:this={selectEl}
+          class="city-select-mini"
+          bind:value={activeCityId}
+          onchange={() => handleCitySelect(activeCityId)}
+        >
+          <option value="neutral">{d.hero.cityNeutralOption}</option>
+          {#each REGION_GROUP_ORDER as groupName}
+            <optgroup label={`${d.hero.regionGroups[groupName] ?? groupName} (${COUNTRIES_BY_REGION_GROUP[groupName].length})`}>
+              {#each COUNTRIES_BY_REGION_GROUP[groupName] as c}
+                <option value={c.id}>{formatSkyOptionLabel(c, d.hero.cityNeutralOption, effectiveLocale)}</option>
+              {/each}
+            </optgroup>
+          {/each}
+        </select>
+        <button
+          type="button"
+          class="btn-next-city"
+          onclick={cycleNextCity}
+          title={d.hero.nextCityTitle}
+        >
+          &#8635; {d.hero.nextCityBtn}
         </button>
-      {/if}
-    </span>
-
-    <div class="tc-controls-top">
-      <label class="sr-only" for="hero-city-select">{d.hero.citySelectLabel}</label>
-      <select
-        id="hero-city-select"
-        bind:this={selectEl}
-        class="city-select-mini"
-        bind:value={activeCityId}
-        onchange={() => handleCitySelect(activeCityId)}
-      >
-        <option value="neutral">{d.hero.cityNeutralOption}</option>
-        {#each REGION_GROUP_ORDER as groupName}
-          <optgroup label={`${d.hero.regionGroups[groupName] ?? groupName} (${countriesByGroup[groupName].length})`}>
-            {#each countriesByGroup[groupName] as c}
-              <option value={c.id}>{formatSkyOption(c, effectiveLocale)}</option>
-            {/each}
-          </optgroup>
-        {/each}
-      </select>
-      <button
-        type="button"
-        class="btn-next-city"
-        onclick={cycleNextCity}
-        title={d.hero.nextCityTitle}
-      >
-        &#8635; {d.hero.nextCityBtn}
-      </button>
+      </div>
     </div>
-  </div>
+  {/if}
 
-  <!-- 16:9 Animated Cityscape & Flying Toto Cinema Frame -->
-  <div class="cinema-viewport" style={`--seek-delay: -${seekOffsetSec}s;`}>
-    <!-- Real Watercolor Sky / City Backdrop with Smooth Ken Burns Motion -->
-    {#key cityImgSrc}
-      <img
-        id="hero-city-bg"
-        src={cityImgSrc}
-        alt={`Dawn sky over ${city.name} (${city.horizonMotif}) with Toto flying smoothly across the open morning sky`}
-        width="760"
-        height="428"
-        decoding="async"
-        class="cinema-bg-img"
-      />
-    {/key}
+  <div class="cinema-frame-box">
+    <!-- Animated Cityscape & Flying Toto Horizon -->
+    <div class="cinema-viewport" style={`--seek-delay: -${seekOffsetSec}s;`}>
+      <!-- Real Watercolor Sky / City Backdrop with Smooth Ken Burns Motion -->
+      {#key cityImgSrc}
+        <img
+          id="hero-city-bg"
+          src={cityImgSrc}
+          alt={localizedCityDisplay}
+          width="760"
+          height="428"
+          decoding="async"
+          class="cinema-bg-img"
+        />
+      {/key}
 
     {#if !city.painted}
       <CountrySkylineSvg archetype={city.archetype} />
@@ -295,98 +269,125 @@ import type { TranslationDict } from '../i18n/en';
 
     {/key}
 
-    <!-- Interactive Video Scrubber Bar along Bottom Edge -->
-    <button
-      type="button"
-      class="cinema-scrub-bar"
-      onclick={handleScrubClick}
-      aria-label={d.hero.scrubAria}
-    >
-      <span class="scrub-track">
-        {#key `${activeCityId}-${cycleKey}`}
-          <span
-            class="scrub-fill"
-            class:has-js-sync={cycleKey > 0}
-            style={cycleKey > 0 ? `width: ${progressPct.toFixed(1)}%` : undefined}
-          ></span>
-        {/key}
-      </span>
-    </button>
-  </div>
-
-  <!-- Dedicated Toto Dialogue Strip (Outside Image, Linked to Flying Toto) -->
-  <div class="tc-dialogue-dock" aria-live="polite">
-    <div class="speaker-badge">
-      <div class="speaker-orb" aria-hidden="true">
-        <img
-          src={`${base}/assets/toto-flying.webp`}
-          alt=""
-          width="30"
-          height="34"
-          decoding="async"
-          class="speaker-orb-img"
-        />
-      </div>
-      <div class="speaker-meta">
-        <span class="speaker-name">{d.totoBeats.speaker}</span>
-        <span class="scene-chip">{activeSceneIdx + 1}/4</span>
-      </div>
-    </div>
-
-    <div class="speech-bubble">
-      <span class="speech-tail" aria-hidden="true"></span>
-      {#key cycleKey}
-        <div class="dialogue-text-slot" class:is-synced={cycleKey > 0}>
-          <p class="dialogue-line css-cap cap-1" class:active={activeSceneIdx === 0} aria-hidden={activeSceneIdx !== 0}>
-            <span>&ldquo;{d.totoIntro.lines[0]}&rdquo;</span>
-          </p>
-          <p class="dialogue-line css-cap cap-2" class:active={activeSceneIdx === 1} aria-hidden={activeSceneIdx !== 1}>
-            <span>{d.totoIntro.lines[1]}</span>
-          </p>
-          <p class="dialogue-line css-cap cap-3" class:active={activeSceneIdx === 2} aria-hidden={activeSceneIdx !== 2}>
-            <span>{d.totoIntro.lines[2]}</span>
-          </p>
-          <p class="dialogue-line css-cap cap-4" class:active={activeSceneIdx === 3} aria-hidden={activeSceneIdx !== 3}>
-            <span><strong>{localizedCityDisplay}:</strong> {d.totoBeats.close}</span>
-          </p>
-        </div>
-      {/key}
-    </div>
-  </div>
-
-  <!-- Video Playback Control Bar + Story Link -->
-  <div class="tc-footer-bar">
-    <div class="tc-play-controls">
-      <button type="button" class="btn-video-ctrl" onclick={togglePlay} aria-label={playing ? d.hero.pauseAria : d.hero.playAria}>
-        {playing ? `⏸ ${d.hero.pauseBtn}` : `▶ ${d.hero.playBtn}`}
+    {#if !compact}
+      <!-- Interactive Video Scrubber Bar along Bottom Edge (/toto/ full showcase only) -->
+      <button
+        type="button"
+        class="cinema-scrub-bar"
+        onclick={handleScrubClick}
+        aria-label={d.hero.scrubAria}
+      >
+        <span class="scrub-track">
+          {#key `${activeCityId}-${cycleKey}`}
+            <span
+              class="scrub-fill"
+              class:has-js-sync={cycleKey > 0}
+              style={cycleKey > 0 ? `width: ${progressPct.toFixed(1)}%` : undefined}
+            ></span>
+          {/key}
+        </span>
       </button>
-      <button type="button" class="btn-video-ctrl" onclick={() => restartFrom(0)} aria-label={d.hero.replayAria}>
-        ↺ {d.hero.replayBtn}
-      </button>
-      <span class="tc-time-code">{formatSec(elapsedSec)} / 0:{DURATION_SEC}</span>
-    </div>
-
-    <div class="tc-scene-dots" role="group" aria-label={d.hero.scrubAria}>
-      {#each [0, 4, 8, 12] as sec, idx}
-        <button
-          type="button"
-          class="scene-dot"
-          class:active={activeSceneIdx === idx}
-          onclick={() => restartFrom(sec)}
-          aria-label={d.hero.jumpSceneAria.replace('{n}', String(idx + 1))}
-        >
-          {idx + 1}
-        </button>
-      {/each}
-    </div>
-
-    {#if compact}
-      <a href={`${base}/toto/`} class="tc-story-link">
-        {d.totoCard.ctaSecondary} <span class="arrow-flip" aria-hidden="true">&rarr;</span>
-      </a>
     {/if}
   </div>
+
+  {#if compact}
+    <!-- Calm translucent caption resting cleanly at bottom of horizon frame -->
+    <div class="qh-caption-overlay">
+      <div class="qh-caption-text">
+        <p class="qh-quote">{d.hero.totoCaption}</p>
+        <p class="qh-place">
+          <strong id="hcn">{localizedCityDisplay}</strong>
+          <span aria-hidden="true">&middot;</span>
+          <span>{d.totoBeats.speaker}</span>
+        </p>
+      </div>
+      {#if onMeetToto}
+        <button type="button" class="qh-meet-btn" onclick={onMeetToto}>
+          {meetTotoLabel}
+        </button>
+      {/if}
+    </div>
+  {/if}
+  </div>
+
+  {#if !compact}
+    <!-- Dedicated Toto Dialogue Strip (/toto/ full showcase only) -->
+    <div class="tc-dialogue-dock" aria-live="polite">
+      <div class="speaker-badge">
+        <div class="speaker-orb" aria-hidden="true">
+          <img
+            src={`${base}/assets/toto-flying.webp`}
+            alt=""
+            width="30"
+            height="34"
+            decoding="async"
+            class="speaker-orb-img"
+          />
+        </div>
+        <div class="speaker-meta">
+          <span class="speaker-name">{d.totoBeats.speaker}</span>
+          <span class="scene-chip">{activeSceneIdx + 1}/4</span>
+        </div>
+      </div>
+
+      <div class="speech-bubble">
+        <span class="speech-tail" aria-hidden="true"></span>
+        {#key cycleKey}
+          <div class="dialogue-text-slot" class:is-synced={cycleKey > 0}>
+            <p class="dialogue-line css-cap cap-1" class:active={activeSceneIdx === 0} aria-hidden={activeSceneIdx !== 0}>
+              <span>&ldquo;{d.totoIntro.lines[0]}&rdquo;</span>
+            </p>
+            <p class="dialogue-line css-cap cap-2" class:active={activeSceneIdx === 1} aria-hidden={activeSceneIdx !== 1}>
+              <span>{d.totoIntro.lines[1]}</span>
+            </p>
+            <p class="dialogue-line css-cap cap-3" class:active={activeSceneIdx === 2} aria-hidden={activeSceneIdx !== 2}>
+              <span>{d.totoIntro.lines[2]}</span>
+            </p>
+            <p class="dialogue-line css-cap cap-4" class:active={activeSceneIdx === 3} aria-hidden={activeSceneIdx !== 3}>
+              <span><strong>{localizedCityDisplay}:</strong> {d.totoBeats.close}</span>
+            </p>
+          </div>
+        {/key}
+      </div>
+    </div>
+
+    <!-- Video Playback Control Bar (/toto/ full showcase only) -->
+    <div class="tc-footer-bar">
+      <div class="tc-play-controls">
+        <button type="button" class="btn-video-ctrl" onclick={togglePlay} aria-label={playing ? d.hero.pauseAria : d.hero.playAria}>
+          {playing ? `⏸ ${d.hero.pauseBtn}` : `▶ ${d.hero.playBtn}`}
+        </button>
+        <button type="button" class="btn-video-ctrl" onclick={() => restartFrom(0)} aria-label={d.hero.replayAria}>
+          ↺ {d.hero.replayBtn}
+        </button>
+        <span class="tc-time-code">{formatSec(elapsedSec)} / 0:{DURATION_SEC}</span>
+      </div>
+
+      <div class="tc-scene-dots" role="group" aria-label={d.hero.scrubAria}>
+        {#each [0, 4, 8, 12] as sec, idx}
+          <button
+            type="button"
+            class="scene-dot"
+            class:active={activeSceneIdx === idx}
+            onclick={() => restartFrom(sec)}
+            aria-label={d.hero.jumpSceneAria.replace('{n}', String(idx + 1))}
+          >
+            {idx + 1}
+          </button>
+        {/each}
+      </div>
+    </div>
+  {/if}
 </div>
+
+{#if compact}
+  <div class="qh-below-row">
+    <span class="qh-below-note">{d.totoCard.chips[0]}</span>
+    <a href={`${base}/toto/`} class="tc-story-link">
+      {d.totoCard.ctaSecondary} <span class="arrow-flip" aria-hidden="true">&rarr;</span>
+    </a>
+  </div>
+{/if}
 
 <style>
   .toto-cinema-card {
@@ -395,6 +396,105 @@ import type { TranslationDict } from '../i18n/en';
     border-radius: 16px;
     overflow: hidden;
     box-shadow: var(--shadow-md);
+  }
+
+  .cinema-frame-box {
+    position: relative;
+  }
+
+  .toto-cinema-card.compact .cinema-viewport {
+    aspect-ratio: 16 / 10;
+  }
+
+  .qh-caption-overlay {
+    position: absolute;
+    inset-inline: 0.75rem;
+    bottom: 0.75rem;
+    z-index: 4;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+    padding: 0.58rem 0.82rem;
+    border-radius: 12px;
+    background: var(--bg-glass);
+    border: 1px solid var(--border-medium);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    box-shadow: var(--shadow-md);
+  }
+
+  .qh-caption-text {
+    min-width: 0;
+  }
+
+  .qh-quote {
+    margin: 0;
+    font-size: 0.78rem;
+    font-weight: 600;
+    line-height: 1.36;
+    color: var(--text-primary);
+  }
+
+  .qh-place {
+    margin: 0.16rem 0 0;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.3rem;
+    font-size: 0.72rem;
+    line-height: 1.3;
+    color: var(--text-muted);
+  }
+
+  .qh-place strong {
+    color: var(--text-secondary);
+    font-weight: 700;
+  }
+
+  .qh-meet-btn {
+    flex-shrink: 0;
+    min-height: 34px;
+    padding: 0.34rem 0.78rem;
+    border-radius: 8px;
+    border: 1px solid var(--threat-sovereign-border);
+    background: var(--threat-sovereign-bg);
+    color: var(--accent-primary);
+    font-size: 0.76rem;
+    font-weight: 700;
+    white-space: nowrap;
+    cursor: pointer;
+    transition: background-color 0.16s ease, color 0.16s ease;
+  }
+
+  .qh-meet-btn:hover {
+    background: var(--accent-primary);
+    color: var(--btn-primary-text);
+  }
+
+  .qh-below-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem 0.85rem;
+    padding: 0.15rem 0.25rem 0;
+    font-size: 0.76rem;
+    color: var(--text-muted);
+  }
+
+  @media (max-width: 520px) {
+    .qh-caption-overlay {
+      position: static;
+      border-radius: 0;
+      border-inline: 0;
+      border-bottom: 0;
+      border-top: 1px solid var(--border-subtle);
+      box-shadow: none;
+      backdrop-filter: none;
+      background: var(--bg-surface);
+      padding: 0.65rem 0.82rem;
+    }
   }
 
   .tc-top-bar {

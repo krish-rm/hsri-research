@@ -46,6 +46,7 @@ const homeJsonLd = buildHomeJsonLd(
 const headerSsrDict = isNonEn ? { headerUi: activeDict.headerUi } : undefined;
 const heroSsrDict = isNonEn
   ? {
+      headerUi: activeDict.headerUi,
       hero: activeDict.hero,
       totoCard: activeDict.totoCard,
       heritageUi: activeDict.heritageUi,
@@ -232,7 +233,6 @@ const geoData = {
               bg = document.getElementById("hero-city-bg"),
               cn = document.getElementById("hcn"),
               cr = document.getElementById("hcr"),
-              cue = document.getElementById("hero-cue-country"),
               c1 = document.getElementById("hero-cta-primary-label"),
               c2 = document.getElementById("hero-cta-secondary-label");
           if (sel) {
@@ -240,7 +240,7 @@ const geoData = {
             if (_isPageLocale && sel.selectedIndex >= 0) {
               var lbl = sel.options[sel.selectedIndex].text;
               if (cn) cn.textContent = lbl;
-              if (cue) cue.textContent = co;
+              if (bg) bg.setAttribute("alt", lbl);
               if (c1) c1.textContent = geoData.exploreTpl.replace("{country}", co);
               if (c2) c2.textContent = geoData.catchCtaTpl.replace("{country}", co);
             }
