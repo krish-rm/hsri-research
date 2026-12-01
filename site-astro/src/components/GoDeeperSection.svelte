@@ -5,12 +5,8 @@
   export let base = '';
   export let ssrLocale: LocaleKey = 'en';
   export let ssrDict: Partial<TranslationDict> | undefined = undefined;
-  export let pulseKey: 'steady' | 'stirring' | 'rising' = 'rising';
-  export let pulseScore = 8.44;
 
   $: d = resolveViewDict($dict, $localeReady, ssrLocale, ssrDict);
-  $: clampedPulse = Math.max(0, Math.min(10, Number.isFinite(pulseScore) ? pulseScore : 8.44));
-  $: pulseState = d.pulse.states[pulseKey] ?? d.pulse.states.rising;
   $: latestCards = d.deeper.cards ?? [];
 </script>
 
@@ -20,15 +16,6 @@
       <div class="foundation-head">{d.deeper.eyebrow}</div>
 
       <div class="foundation-list">
-        <a href={`${base}/seismograph/`} class="foundation-item">
-          <div class="fi-copy">
-            <span class="fi-kicker">{d.pulse.label}</span>
-            <span class="fi-title">{pulseState.word} &mdash; {clampedPulse.toFixed(1)}/10</span>
-            <span class="fi-meta">{d.pulse.aiPaceLabel}</span>
-          </div>
-          <span class="fi-arrow arrow-flip" aria-hidden="true">&rarr;</span>
-        </a>
-
         {#each latestCards.slice(1, 5) as card}
           <a href={`${base}${card.href}`} class="foundation-item">
             <div class="fi-copy">

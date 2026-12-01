@@ -72,7 +72,7 @@ const countrySsrDict = isNonEn
       doors: activeDict.doors
     }
   : undefined;
-const deeperSsrDict = isNonEn ? { deeper: activeDict.deeper, pulse: activeDict.pulse } : undefined;
+const deeperSsrDict = isNonEn ? { deeper: activeDict.deeper } : undefined;
 const footerSsrDict = isNonEn ? { footer: activeDict.footer } : undefined;
 
 const rawPulseScore = Number(precursorSummary.master_precursor_threat_score ?? 8.44);
@@ -321,8 +321,6 @@ const geoData = {
     <GoDeeperSection
       client:interact
       base={base}
-      pulseKey={pulseKey}
-      pulseScore={rawPulseScore}
       ssrLocale={lang}
       ssrDict={deeperSsrDict}
     />
