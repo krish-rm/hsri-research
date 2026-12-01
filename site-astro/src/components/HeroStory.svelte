@@ -9,8 +9,6 @@
   export let base = '';
   export let ssrLocale: LocaleKey = 'en';
   export let ssrDict: Partial<TranslationDict> | undefined = undefined;
-  export let pulseKey: 'steady' | 'stirring' | 'rising' = 'rising';
-  export let pulseScore = 8.44;
 
   $: d = resolveViewDict($dict, $localeReady, ssrLocale, ssrDict);
   $: effectiveLocale = (!$localeReady && ssrLocale !== 'en' ? ssrLocale : $activeLocale) as LocaleKey;
@@ -20,12 +18,9 @@
       ? getCountryDisplayName($countryContextStore.iso, $countryContextStore.countryName, effectiveLocale)
       : '';
 
-  $: clampedPulse = Math.max(0, Math.min(10, Number.isFinite(pulseScore) ? pulseScore : 8.44));
-  $: pulseState = d.pulse.states[pulseKey] ?? d.pulse.states.rising;
   $: meetTotoHeading = d.totoCard.heading.replace(/[.。!！]+$/, '');
-  $: latestCards = d.deeper.cards ?? [];
 
-  function handleCta(target: 'breakthrough' | 'country' | 'toto' | 'sandbox' | 'latest') {
+  function handleCta(target: 'breakthrough' | 'country' | 'toto' | 'sandbox') {
     trackEvent('hero_cta_click', { target });
   }
 </script>
@@ -67,7 +62,7 @@
       </div>
 
       <!-- COLUMN 2: 3 STACKED FORMAT CARDS (Toto / Country Check / Shock Simulator) -->
-      <div class="hero-format-col" aria-label={d.deeper.heading}>
+      <div class="hero-format-col" aria-label={d.hero.eyebrow}>
         <a href={`${base}/toto/`} class="format-card fc-toto" onclick={() => handleCta('toto')}>
           <svg class="fc-art" viewBox="0 0 320 240" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
             <defs>
@@ -122,32 +117,6 @@
           <span class="fc-title">{d.headerUi.nav.sandbox}</span>
         </a>
       </div>
-
-      <!-- COLUMN 3: EMPIRICAL BRIEFINGS RAIL (LATEST-style clean hairline list) -->
-      <aside class="hero-latest-col" aria-label={d.deeper.eyebrow}>
-        <div class="latest-head">{d.deeper.eyebrow}</div>
-
-        <div class="latest-list">
-          <a href={`${base}/seismograph/`} class="latest-item" onclick={() => handleCta('latest')}>
-            <span class="latest-kicker">{d.pulse.label}</span>
-            <span class="latest-title">{pulseState.word} &mdash; {clampedPulse.toFixed(1)}/10</span>
-            <span class="latest-meta">{d.pulse.aiPaceLabel}</span>
-          </a>
-
-          {#each latestCards.slice(1, 5) as card, idx}
-            <a
-              href={`${base}${card.href}`}
-              class="latest-item"
-              class:latest-desktop-extra={idx >= 2}
-              onclick={() => handleCta('latest')}
-            >
-              <span class="latest-kicker">{card.tag}</span>
-              <span class="latest-title">{card.title}</span>
-              <span class="latest-meta">{card.desc}</span>
-            </a>
-          {/each}
-        </div>
-      </aside>
     </div>
   </div>
 </section>
@@ -169,8 +138,8 @@
 
   .hero-magazine-grid {
     display: grid;
-    grid-template-columns: minmax(0, 1.72fr) minmax(0, 0.88fr) minmax(0, 1.02fr);
-    gap: 1rem;
+    grid-template-columns: minmax(0, 1.65fr) minmax(0, 0.95fr);
+    gap: 1.25rem;
     align-items: stretch;
   }
 
@@ -233,7 +202,7 @@
     line-height: 1.15;
     letter-spacing: -0.015em;
     color: var(--text-primary);
-    max-width: 22ch;
+    max-width: 24ch;
     margin: 0 0 0.72rem;
   }
 
@@ -252,7 +221,7 @@
     font-size: clamp(0.95rem, 1.3vw, 1.05rem);
     line-height: 1.52;
     color: var(--text-secondary);
-    max-width: 52ch;
+    max-width: 56ch;
     margin: 0 0 1.15rem;
   }
 
@@ -306,7 +275,7 @@
     display: flex;
     flex-direction: column;
     justify-content: space-between;
-    padding: 0.85rem;
+    padding: 0.9rem;
     text-decoration: none;
     border: 1px solid var(--border-subtle);
     transition: transform 0.16s ease, border-color 0.16s ease;
@@ -357,7 +326,7 @@
     position: relative;
     z-index: 2;
     font-family: var(--font-family-display);
-    font-size: 1.15rem;
+    font-size: 1.18rem;
     font-weight: 800;
     line-height: 1.22;
     color: #ffffff;
@@ -369,128 +338,18 @@
     letter-spacing: 0;
   }
 
-  /* Column 3: Empirical Briefings / LATEST Rail */
-  .hero-latest-col {
-    display: flex;
-    flex-direction: column;
-    min-width: 0;
-    padding: 0.25rem 0.65rem;
-    border-radius: 10px;
-    background: var(--bg-surface);
-    border: 1px solid var(--border-subtle);
-  }
-
-  .latest-head {
-    font-family: var(--font-family-mono);
-    font-size: 0.72rem;
-    font-weight: 900;
-    letter-spacing: 0.1em;
-    text-transform: uppercase;
-    color: var(--text-primary);
-    padding: 0.55rem 0.25rem 0.6rem;
-    border-bottom: 1.5px solid var(--border-strong);
-  }
-
-  .latest-list {
-    display: flex;
-    flex-direction: column;
-    flex: 1 1 auto;
-  }
-
-  .latest-item {
-    display: flex;
-    flex-direction: column;
-    gap: 0.2rem;
-    padding: 0.72rem 0.25rem;
-    border-top: 1px solid var(--border-subtle);
-    text-decoration: none;
-    transition: background-color 0.14s ease;
-  }
-
-  .latest-item:first-child {
-    border-top: 0;
-  }
-
-  .latest-item:hover {
-    background: var(--accent-primary-glow);
-  }
-
-  .latest-kicker {
-    font-family: var(--font-family-mono);
-    font-size: 0.65rem;
-    font-weight: 800;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-    color: var(--accent-primary);
-  }
-
-  .latest-title {
-    font-size: 0.92rem;
-    font-weight: 700;
-    line-height: 1.3;
-    color: var(--text-primary);
-  }
-
-  .latest-meta {
-    font-size: 0.74rem;
-    line-height: 1.35;
-    color: var(--text-muted);
-    display: -webkit-box;
-    -webkit-line-clamp: 2;
-    -webkit-box-orient: vertical;
-    overflow: hidden;
-  }
-
-  :global([dir='rtl']) .latest-head,
-  :global([dir='rtl']) .latest-kicker {
-    font-family: var(--font-family-sans);
-    letter-spacing: 0;
-  }
-
   :global([dir='rtl']) .arrow-flip {
     display: inline-block;
     transform: scaleX(-1);
   }
 
-  @media (max-width: 1060px) {
-    .hero-magazine-grid {
-      grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
-    }
-
-    .hero-latest-col {
-      grid-column: 1 / -1;
-    }
-
-    .latest-list {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 0 1rem;
-    }
-
-    .latest-item:nth-child(2) {
-      border-top: 0;
-    }
-  }
-
-  @media (max-width: 720px) {
+  @media (max-width: 860px) {
     .hero-magazine-grid {
       grid-template-columns: 1fr;
     }
 
     .format-card {
-      min-height: 132px;
-    }
-
-    .latest-list {
-      grid-template-columns: 1fr;
-    }
-
-    .latest-item:nth-child(2) {
-      border-top: 1px solid var(--border-subtle);
-    }
-
-    .latest-desktop-extra {
-      display: none;
+      min-height: 138px;
     }
 
     .btn-primary-hero {

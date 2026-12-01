@@ -4,7 +4,6 @@ import HSRIHeader from './HSRIHeader.svelte';
 import HeroStory from './HeroStory.svelte';
 import FiveDoorsPreview from './FiveDoorsPreview.svelte';
 import CountryCatchWidget from './CountryCatchWidget.svelte';
-import HumanitysPulseSection from './HumanitysPulseSection.svelte';
 import GoDeeperSection from './GoDeeperSection.svelte';
 import HSRIFooter from './HSRIFooter.svelte';
 import precursorSummary from '../data/precursor_summary.json';
@@ -52,9 +51,7 @@ const heroSsrDict = isNonEn
       heritageUi: activeDict.heritageUi,
       country: activeDict.country,
       totoBeats: activeDict.totoBeats,
-      totoIntro: activeDict.totoIntro,
-      pulse: activeDict.pulse,
-      deeper: activeDict.deeper
+      totoIntro: activeDict.totoIntro
     }
   : undefined;
 const doorsSsrDict = isNonEn
@@ -75,8 +72,7 @@ const countrySsrDict = isNonEn
       doors: activeDict.doors
     }
   : undefined;
-const pulseSsrDict = isNonEn ? { pulse: activeDict.pulse } : undefined;
-const deeperSsrDict = isNonEn ? { deeper: activeDict.deeper } : undefined;
+const deeperSsrDict = isNonEn ? { deeper: activeDict.deeper, pulse: activeDict.pulse } : undefined;
 const footerSsrDict = isNonEn ? { footer: activeDict.footer } : undefined;
 
 const rawPulseScore = Number(precursorSummary.master_precursor_threat_score ?? 8.44);
@@ -180,12 +176,10 @@ const geoData = {
       <span class="tpr-arrow" aria-hidden="true">&rarr;</span>
     </a>
 
-    <!-- STEP 1: 3-COLUMN MAGAZINE COVER HERO (Kept Change Pill + Toto Horizon) -->
+    <!-- STEP 1: EDITORIAL HERO (Kept Change Pill + Toto Horizon + Format Cards) -->
     <HeroStory
       client:interact
       base={base}
-      pulseKey={pulseKey}
-      pulseScore={rawPulseScore}
       ssrLocale={lang}
       ssrDict={heroSsrDict}
     />
@@ -323,18 +317,15 @@ const geoData = {
       } catch (e) {}
     </script>
 
-    <!-- STEP 4: HUMANITY'S PULSE (Just Above Research Section) -->
-    <HumanitysPulseSection
+    <!-- OPEN EMPIRICAL FOUNDATION RAIL -->
+    <GoDeeperSection
       client:interact
       base={base}
       pulseKey={pulseKey}
       pulseScore={rawPulseScore}
       ssrLocale={lang}
-      ssrDict={pulseSsrDict}
+      ssrDict={deeperSsrDict}
     />
-
-    <!-- COMPACT RESEARCH & STORIES BAR -->
-    <GoDeeperSection client:interact base={base} ssrLocale={lang} ssrDict={deeperSsrDict} />
   </main>
 
   <HSRIFooter client:interact ssrLocale={lang} ssrDict={footerSsrDict} />
