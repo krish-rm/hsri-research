@@ -184,74 +184,25 @@
   }
 </script>
 
-<!-- Compact visual readiness diagram on homepage until visitor begins playing -->
+<!-- Minimal quiet progress bar on homepage until visitor finishes their first breakthrough -->
 {#if compact && doneCount === 0}
-  <div class="compact-lights-strip">
-    <div class="cls-top">
-      <span class="cls-title">
-        {activeCountryLabel
-          ? d.heritageUi.lightsCountryHeading.replace('{country}', activeCountryLabel)
-          : `${d.lights.heading}:`}
-      </span>
-      <span class="cls-hint">{d.lights.emptyState}</span>
-    </div>
-
-    <div class="lights-visual-diagram" role="tablist" aria-label={d.lights.heading}>
-      <div class="lvd-group human-group">
-        <span class="lvd-group-lbl">{d.heritageUi.lightsHumanGroup}</span>
-        <div class="lvd-orbs-track">
-          <span class="lvd-rail" aria-hidden="true"></span>
-          {#each LIGHT_KEYS.slice(0, 4) as lk, idx}
-            {@const info = getLocalizedLight(idx, d)}
-            <button
-              type="button"
-              role="tab"
-              aria-selected={activeLightKey === lk}
-              class="light-pill compact-pill"
-              class:active={activeLightKey === lk}
-              on:click={() => (activeLightKey = lk)}
-            >
-              <span class="lamp-orb glow-0" aria-hidden="true"></span>
-              <strong>{info.key}</strong>
-            </button>
-          {/each}
-        </div>
+  <div class="compact-lights-bar">
+    <div class="clb-left">
+      <div class="clb-dots" aria-hidden="true">
+        {#each LIGHT_KEYS as _}
+          <span class="clb-dot"></span>
+        {/each}
       </div>
-
-      <span class="lvd-bridge-arrow" aria-hidden="true">+</span>
-
-      <div class="lvd-group country-group" class:has-country={Boolean(activeCountryLabel)}>
-        <span class="lvd-group-lbl">
+      <p class="clb-summary">
+        <strong>
           {activeCountryLabel
-            ? d.heritageUi.lightsCountryGroup.replace('{country}', activeCountryLabel)
-            : getLocalizedLight(4, d).key}
-        </span>
-        <button
-          type="button"
-          role="tab"
-          aria-selected={activeLightKey === 'Capability'}
-          class="light-pill compact-pill cap-pill"
-          class:active={activeLightKey === 'Capability'}
-          on:click={() => (activeLightKey = 'Capability')}
-        >
-          <span class="lamp-orb" class:glow-country={Boolean(activeCountryLabel)} aria-hidden="true"></span>
-          <strong>{getLocalizedLight(4, d).key}</strong>
-          {#if state.selectedCountry}
-            <span class="cap-chip">
-              {state.selectedCountry.kind === 'rated'
-                ? `${state.selectedCountry.checklistCount ?? 0}/5`
-                : d.heritageUi.auditChip}
-            </span>
-          {/if}
-        </button>
-      </div>
+            ? d.heritageUi.lightsCountryHeading.replace('{country}', activeCountryLabel)
+            : d.lights.heading}:
+        </strong>
+        {d.lights.emptyState}
+      </p>
     </div>
-
-    <p class="cls-meaning">
-      <strong>{getLocalizedLight(LIGHT_KEYS.indexOf(activeLightKey), d).key}:</strong>
-      {getLocalizedLight(LIGHT_KEYS.indexOf(activeLightKey), d).meaning}
-      <span class="cls-local-note">&middot; {d.lights.trailNote}</span>
-    </p>
+    <span class="clb-count" aria-label={d.lights.heading}>0 / 5</span>
   </div>
 {:else}
 <!-- Interactive 5 Lights Array (glow levels 0-3 only, zero numeric scores) -->
@@ -387,169 +338,60 @@
 {/if}
 
 <style>
-  .compact-lights-strip {
+  .compact-lights-bar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.55rem 0.85rem;
     background: var(--bg-surface-elevated);
     border: 1px solid var(--border-medium);
-    border-radius: 14px;
-    padding: 0.85rem 1rem;
-    text-align: center;
-  }
-
-  .cls-top {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 0.35rem;
-    margin-bottom: 0.55rem;
-    font-size: 0.84rem;
-  }
-
-  .cls-title {
-    font-weight: 800;
-    color: var(--text-primary);
-  }
-
-  .cls-hint {
-    color: var(--text-secondary);
-  }
-
-  .lights-visual-diagram {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    justify-content: center;
-    gap: 0.55rem 0.75rem;
-    margin-bottom: 0.55rem;
-  }
-
-  .lvd-group {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 0.3rem;
-    padding: 0.42rem 0.65rem;
     border-radius: 12px;
-    background: var(--bg-surface);
-    border: 1px solid var(--border-subtle);
+    padding: 0.72rem 1rem;
   }
 
-  .lvd-group.country-group.has-country {
-    background: var(--threat-sovereign-bg);
-    border-color: var(--threat-sovereign-border);
-  }
-
-  .lvd-group-lbl {
-    font-family: var(--font-family-mono);
-    font-size: 0.62rem;
-    font-weight: 800;
-    text-transform: uppercase;
-    color: var(--text-muted);
-    letter-spacing: 0.04em;
-  }
-
-  .lvd-group.country-group.has-country .lvd-group-lbl {
-    color: var(--accent-primary);
-  }
-
-  .lvd-orbs-track {
-    position: relative;
+  .clb-left {
     display: flex;
     flex-wrap: wrap;
-    justify-content: center;
-    gap: 0.35rem;
-  }
-
-  .lvd-rail {
-    position: absolute;
-    left: 10%;
-    right: 10%;
-    top: 50%;
-    height: 2px;
-    background: var(--border-medium);
-    transform: translateY(-50%);
-    z-index: 0;
-  }
-
-  .lvd-orbs-track .light-pill.compact-pill {
-    position: relative;
-    z-index: 1;
-  }
-
-  .lvd-bridge-arrow {
-    font-family: var(--font-family-mono);
-    font-size: 0.95rem;
-    font-weight: 800;
-    color: var(--accent-primary);
-  }
-
-  .lamp-orb.glow-country {
-    background: var(--accent-primary);
-    border-color: var(--accent-primary);
-  }
-
-  .cap-chip {
-    font-family: var(--font-family-mono);
-    font-size: 0.64rem;
-    font-weight: 800;
-    padding: 0.06rem 0.36rem;
-    border-radius: 9999px;
-    background: var(--bg-surface-elevated);
-    color: var(--accent-primary);
-    border: 1px solid var(--threat-sovereign-border);
-  }
-
-  .light-pill.compact-pill.active .cap-chip {
-    background: rgba(255, 255, 255, 0.2);
-    color: #ffffff;
-    border-color: rgba(255, 255, 255, 0.45);
-  }
-
-  .light-pill.compact-pill {
-    padding: 0.42rem 0.85rem;
-    border-radius: 9999px;
-    border: 1.5px solid var(--border-medium);
-    background: var(--bg-surface-elevated);
-    color: var(--text-secondary);
     align-items: center;
-    gap: 0.42rem;
-    min-height: 40px;
-    font-size: 0.84rem;
-    font-weight: 700;
-    transition: border-color 0.15s ease, background-color 0.15s ease, color 0.15s ease;
+    gap: 0.65rem;
+    min-width: 0;
   }
 
-  .light-pill.compact-pill strong {
-    color: inherit;
+  .clb-dots {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.28rem;
+    flex-shrink: 0;
   }
 
-  .light-pill.compact-pill:hover {
-    border-color: var(--accent-primary);
-    color: var(--accent-primary);
+  .clb-dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    border: 1.5px solid var(--border-strong);
+    background: var(--bg-surface-sunken);
   }
 
-  .light-pill.compact-pill.active {
-    background: var(--accent-primary);
-    border-color: var(--accent-primary);
-    color: var(--btn-primary-text);
-  }
-
-  .light-pill.compact-pill.active strong {
-    color: var(--btn-primary-text);
-  }
-
-  .light-pill.compact-pill.active .lamp-orb {
-    border-color: rgba(255, 255, 255, 0.85);
-    background: rgba(255, 255, 255, 0.25);
-  }
-
-  .cls-meaning {
+  .clb-summary {
     margin: 0;
-    font-size: 0.8rem;
+    font-size: 0.82rem;
+    line-height: 1.42;
     color: var(--text-secondary);
   }
 
-  .cls-local-note {
-    color: var(--text-muted);
+  .clb-summary strong {
+    color: var(--text-primary);
+    font-weight: 700;
+  }
+
+  .clb-count {
+    font-family: var(--font-family-mono);
+    font-size: 0.76rem;
+    font-weight: 700;
+    color: var(--accent-primary);
+    white-space: nowrap;
+    flex-shrink: 0;
   }
 
   .lights-row {
