@@ -39,25 +39,28 @@ Substantive methodology critiques should be filed as GitHub Issues with the tag 
 ---
 
 ## Replication
-To replicate the index from scratch:
+To replicate the index and portal locally from scratch:
 1. Clone the repository:
    ```bash
    git clone https://github.com/krish-rm/hsri-research.git
    cd hsri-research
    ```
-2. Install Python dependencies:
+2. Install Python dependencies using `uv` (matches `pyproject.toml` and `uv.lock`):
    ```bash
-   pip install -r requirements.txt
+   uv sync
+   uv run pytest tests
    ```
-3. Run observation harmonization:
+3. Run observation harmonization and mathematical index construction:
    ```bash
-   python scripts/ingestion/harmonize_observations.py
+   uv run python scripts/ingestion/harmonize_observations.py
+   uv run python scripts/index_construction.py
    ```
-4. Run mathematical index construction:
+4. Compare output to `data/final_country_scores.csv`, and validate the Astro portal under `site-astro/`:
    ```bash
-   python scripts/index_construction.py
+   cd site-astro
+   npm install
+   npm run build
    ```
-5. Compare output to `data/final_country_scores.csv`.
 
 Full methodology: see `data-dictionary.md` and `docs/`.
 

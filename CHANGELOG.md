@@ -5,6 +5,17 @@ All notable changes to the Humanity Superintelligence Readiness Index (HSRI) res
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.1.0-dev — 148-Country Localized Horizons, 14 Languages & Layman Search Clarity] — 2026-12-01
+
+### Added
+- **Unique Signature Cultural/Civic Horizons & 5 Domains Across All 148 Countries (`src/data/country_domains/`, `public/data/country-domains/`, `validate_country_domains.mjs`)**: Authored and validated distinct, cited cultural/civic traditions (`>= 2` verified `https://` sources each) and all 5 localized domains (*Open Problems*, *Everyday Technologies*, *Transformative Powers*, *Culture & Creativity*, *Public Good*) for every studied nation (`148/148`: `39` benchmark + `109` coverage audits = `740` breakthroughs) across all `14` supported languages via lazy client chunks and SSR country sections (`CountryHorizonsSection.astro`).
+- **14-Locale SSR Routes, Auto-Geo Arrival & Multilingual SEO (`src/pages/[lang]/`, `src/pages/countries/[id].astro`, `seo.ts`)**: Expanded SSR localized routes and `hreflang` alternates to `14` languages (`EN, ES, AR [RTL], ZH, HI, FR, PT, BN, RU, ID, JA, DE, KO, SW`) with automatic visitor country sky detection on arrival (`COUNTRY_SKIES`) across `148` nations.
+- **Public `/research/` Hub & AI Overview Optimization (`src/pages/research.astro`, `public/llms.txt`, `seo.ts`)**: Added `/research/` linking HSRI Research Consortium publications (`/research-updates/`, `/research/decoupling-drill/`, `/monograph/`, `/methodology/`, `/countries/`, `/data/`), published `/llms.txt`, and added Schema.org `FAQPage`, `DataCatalog`, and `CollectionPage` structured data.
+
+### Changed
+- **Plain-Language Navigation, Simulator vs. Country Directory Separation & Footer Readability (`src/i18n/*.ts`, `HSRIFooter.svelte`, `countries.astro`, `sandbox.astro`, `CivilizationalSandbox.svelte`)**: Updated navigation, homepage cards, and footer links across all `14` languages to separate the interactive **What-If Shock Simulator** (`/sandbox/`) from read-only **Country Scores & 148 Profiles** (`/countries/`), removed `"Join Friday's recap"` from the Open Science footer column, switched footer links from `'Boldonse'` to readable `Inter` sans with tightened multi-line spacing, and aligned `/data/` license copy strictly to **CC BY-SA 4.0** + `/methodology/` copy to `17` retained non-imputed indicators (`640/663` cells).
+- **Mobile 360px Overflow Fixes (`countries/[id].astro`, `methodology.astro`, `data.astro`)**: Fixed horizontal overflow across rated/unrated country hero stat clusters, methodology sidebar navigation links, and data catalog table cards.
+
 ## [Unreleased — Phase 2.5 Terminology, Toto & Checkpoint 2.5 Review Fixes] — 2026-11-26
 
 ### Changed
