@@ -61,6 +61,7 @@ export const pt: TranslationDict = {
     cityNeutralOption: 'Porto Costeiro (Global)',
     cityNeutralNote: 'Vista portuária neutra · escolha qualquer cidade para mudar o horizonte',
     citySelectLabel: 'Alternar país ou horizonte urbano',
+    changeBtn: 'Alterar',
     nextCityBtn: 'Próxima cidade',
     nextCityTitle: 'Levar Toto sobre o próximo país',
     pauseBtn: 'Pausar',

@@ -61,6 +61,7 @@ export const ko: TranslationDict = {
     cityNeutralOption: '해안 항구 (글로벌)',
     cityNeutralNote: '기본 항구 전망 · 도시를 고르면 지평선이 바뀝니다',
     citySelectLabel: '국가 또는 도시 배경 전환',
+    changeBtn: '변경',
     nextCityBtn: '다음 도시',
     nextCityTitle: '다음 나라 위로 토토를 띄우기',
     pauseBtn: '일시정지',

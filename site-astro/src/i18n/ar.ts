@@ -63,6 +63,7 @@ export const ar: TranslationDict = {
     cityNeutralOption: 'الميناء الساحلي (عالمي)',
     cityNeutralNote: 'مشهد ساحلي محايد · اختر أي مدينة لتبديل الأفق',
     citySelectLabel: 'بدّل أفق البلد أو المدينة',
+    changeBtn: 'تغيير',
     nextCityBtn: 'المدينة التالية',
     nextCityTitle: 'حلّق مع توتو فوق البلد التالي',
     pauseBtn: 'إيقاف',

@@ -61,6 +61,7 @@ export const bn: TranslationDict = {
     cityNeutralOption: 'উপকূলীয় বন্দর (বৈশ্বিক)',
     cityNeutralNote: 'নিরপেক্ষ বন্দর দৃশ্য · দিগন্ত বদলাতে যেকোনো শহর বাছুন',
     citySelectLabel: 'দেশ বা শহরের পটভূমি পরিবর্তন করুন',
+    changeBtn: 'বদলান',
     nextCityBtn: 'পরের শহর',
     nextCityTitle: 'পরের দেশের ওপর টোটোকে ওড়ান',
     pauseBtn: 'থামান',

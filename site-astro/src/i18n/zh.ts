@@ -60,6 +60,7 @@ export const zh: TranslationDict = {
     cityNeutralOption: '海岸港湾（全球视角）',
     cityNeutralNote: '默认中立港湾视图 · 选择任意城市切换地平线',
     citySelectLabel: '切换国家或城市天际线',
+    changeBtn: '更改',
     nextCityBtn: '下一座城市',
     nextCityTitle: '让托托飞往下一个国家',
     pauseBtn: '暂停',

@@ -71,6 +71,7 @@ export const en = {
     cityNeutralOption: 'Coastal Harbour (Global)',
     cityNeutralNote: 'Default neutral port view · pick any city to shift the horizon',
     citySelectLabel: 'Switch country or city backdrop',
+    changeBtn: 'Change',
     nextCityBtn: 'Next city',
     nextCityTitle: 'Fly Toto over next country',
     pauseBtn: 'Pause',

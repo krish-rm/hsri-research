@@ -61,6 +61,7 @@ export const hi: TranslationDict = {
     cityNeutralOption: 'तटीय बंदरगाह (वैश्विक)',
     cityNeutralNote: 'तटस्थ बंदरगाह दृश्य · क्षितिज बदलने के लिए कोई भी शहर चुनें',
     citySelectLabel: 'देश या शहर की पृष्ठभूमि बदलें',
+    changeBtn: 'बदलें',
     nextCityBtn: 'अगला शहर',
     nextCityTitle: 'टोटो को अगले देश के ऊपर से उड़ाएँ',
     pauseBtn: 'रोकें',

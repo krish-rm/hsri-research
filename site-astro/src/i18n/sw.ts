@@ -61,6 +61,7 @@ export const sw: TranslationDict = {
     cityNeutralOption: 'Bandari ya Pwani (Dunia)',
     cityNeutralNote: 'Mwonekano tulivu wa bandari · chagua mji wowote kubadilisha upeo',
     citySelectLabel: 'Badilisha mandhari ya nchi au mji',
+    changeBtn: 'Badili',
     nextCityBtn: 'Mji ujao',
     nextCityTitle: 'Mrushe Toto juu ya nchi inayofuata',
     pauseBtn: 'Simamisha',

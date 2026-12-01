@@ -61,6 +61,7 @@ export const ja: TranslationDict = {
     cityNeutralOption: '沿岸の港町（グローバル）',
     cityNeutralNote: '中立の港ビュー · 都市を選ぶと地平線が切り替わります',
     citySelectLabel: '国または都市の景色を切り替え',
+    changeBtn: '変更',
     nextCityBtn: '次の都市へ',
     nextCityTitle: '次の国の上空へトトを飛ばす',
     pauseBtn: '一時停止',

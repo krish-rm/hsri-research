@@ -61,6 +61,7 @@ export const ru: TranslationDict = {
     cityNeutralOption: 'Прибрежная гавань (Мир)',
     cityNeutralNote: 'Нейтральный вид гавани · выберите город для смены горизонта',
     citySelectLabel: 'Выбрать страну или городскую панораму',
+    changeBtn: 'Сменить',
     nextCityBtn: 'Другой город',
     nextCityTitle: 'Направить Тото к следующей стране',
     pauseBtn: 'Пауза',

@@ -61,6 +61,7 @@ export const de: TranslationDict = {
     cityNeutralOption: 'Küstenhafen (Global)',
     cityNeutralNote: 'Neutrale Hafenansicht · Stadt wählen, um den Horizont zu wechseln',
     citySelectLabel: 'Land oder Stadthorizont wechseln',
+    changeBtn: 'Ändern',
     nextCityBtn: 'Nächste Stadt',
     nextCityTitle: 'Toto über das nächste Land fliegen lassen',
     pauseBtn: 'Pause',

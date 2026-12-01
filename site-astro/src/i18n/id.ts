@@ -61,6 +61,7 @@ export const id: TranslationDict = {
     cityNeutralOption: 'Pelabuhan Pesisir (Global)',
     cityNeutralNote: 'Tampilan pelabuhan netral · pilih kota mana saja untuk mengganti cakrawala',
     citySelectLabel: 'Ganti latar negara atau kota',
+    changeBtn: 'Ganti',
     nextCityBtn: 'Kota berikut',
     nextCityTitle: 'Terbangkan Toto ke negara berikutnya',
     pauseBtn: 'Jeda',

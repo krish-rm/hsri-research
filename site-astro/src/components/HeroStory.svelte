@@ -72,7 +72,9 @@
 
 <style>
   .hero-story {
-    contain: layout style;
+    position: relative;
+    z-index: 20;
+    contain: style;
     padding: clamp(1.35rem, 3vw, 2.35rem) 0 clamp(1.2rem, 2.5vw, 1.9rem);
     background: radial-gradient(900px 420px at 50% 0%, var(--accent-primary-glow), transparent 65%),
       var(--bg-canvas);

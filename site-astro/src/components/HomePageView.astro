@@ -50,6 +50,7 @@ const heroSsrDict = isNonEn
       hero: activeDict.hero,
       totoCard: activeDict.totoCard,
       heritageUi: activeDict.heritageUi,
+      country: activeDict.country,
       totoBeats: activeDict.totoBeats,
       totoIntro: activeDict.totoIntro
     }
@@ -97,6 +98,7 @@ const autoSkyRows = COUNTRY_SKIES.filter((s) => s.iso !== 'GLOBAL').map((s) => [
   getCountryNameInLocale(s.iso, s.country, lang),
   activeDict.hero.regionGroups[s.regionHint] ?? s.regionHint,
   s.painted ? 1 : 0,
+  s.city,
   ...s.tzPrefixes
 ]);
 const autoIso2: Record<string, string> = { UK: 'gbr' };
@@ -185,7 +187,7 @@ const geoData = {
           if (tz) {
             for (var i = 0; i < rows.length && !matched; i++) {
               var r = rows[i];
-              for (var j = 5; j < r.length; j++) {
+              for (var j = 6; j < r.length; j++) {
                 if (tz.indexOf(r[j]) === 0) { matched = r; break; }
               }
             }
@@ -229,21 +231,19 @@ const geoData = {
             catchHead: geoData.catchHeadTpl.replace("{country}", fullCo),
             checkingText: fullCo + " (" + iso + ") · " + geoData.checkingNote
           };
-          var sel = document.getElementById("hero-city-select"),
+          var selLbl = document.getElementById("hero-city-select-label"),
               bg = document.getElementById("hero-city-bg"),
               cn = document.getElementById("hcn"),
               cr = document.getElementById("hcr"),
               c1 = document.getElementById("hero-cta-primary-label"),
               c2 = document.getElementById("hero-cta-secondary-label");
-          if (sel) {
-            sel.value = id;
-            if (_isPageLocale && sel.selectedIndex >= 0) {
-              var lbl = sel.options[sel.selectedIndex].text;
-              if (cn) cn.textContent = lbl;
-              if (bg) bg.setAttribute("alt", lbl);
-              if (c1) c1.textContent = geoData.exploreTpl.replace("{country}", co);
-              if (c2) c2.textContent = geoData.catchCtaTpl.replace("{country}", co);
-            }
+          var cityLbl = matched[5] ? (co + " · " + matched[5]) : co;
+          if (_isPageLocale) {
+            if (selLbl) selLbl.textContent = cityLbl;
+            if (cn) cn.textContent = cityLbl;
+            if (bg) bg.setAttribute("alt", cityLbl);
+            if (c1) c1.textContent = geoData.exploreTpl.replace("{country}", co);
+            if (c2) c2.textContent = geoData.catchCtaTpl.replace("{country}", co);
           }
           if (_isPageLocale && cr) cr.textContent = regHint;
           if (bg) {
