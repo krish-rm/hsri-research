@@ -13,8 +13,6 @@
   $: d = resolveViewDict($dict, $localeReady, ssrLocale, ssrDict);
   $: effectiveLocale = (!$localeReady && ssrLocale !== 'en' ? ssrLocale : $activeLocale) as LocaleKey;
 
-  let showTotoModal = false;
-
   $: activeCountryName =
     $countryContextStore.iso && $countryContextStore.iso !== 'GLOBAL'
       ? getCountryDisplayName($countryContextStore.iso, $countryContextStore.countryName, effectiveLocale)
@@ -23,15 +21,7 @@
   function handleCta(target: 'breakthrough' | 'country') {
     trackEvent('hero_cta_click', { target });
   }
-
-  function handleModalKeydown(e: KeyboardEvent) {
-    if (showTotoModal && e.key === 'Escape') {
-      showTotoModal = false;
-    }
-  }
 </script>
-
-<svelte:window onkeydown={handleModalKeydown} />
 
 <section class="hero-story">
   <div class="hero-container">
@@ -74,61 +64,11 @@
 
       <!-- Right: Calm Horizon Artwork + Toto Presence -->
       <div class="hero-visual">
-        <TotoCinemaPlayer
-          base={base}
-          compact={true}
-          {ssrLocale}
-          {ssrDict}
-          onMeetToto={() => (showTotoModal = true)}
-        />
+        <TotoCinemaPlayer base={base} compact={true} {ssrLocale} {ssrDict} />
       </div>
     </div>
   </div>
 </section>
-
-{#if showTotoModal}
-  <div
-    class="toto-modal-backdrop"
-    role="presentation"
-    onclick={(e) => { if (e.target === e.currentTarget) showTotoModal = false; }}
-  >
-    <div class="toto-modal-card" role="dialog" aria-modal="true" aria-labelledby="toto-modal-title">
-      <div class="toto-modal-head">
-        <div>
-          <span class="toto-modal-eyebrow">{d.totoCard.eyebrow}</span>
-          <h2 id="toto-modal-title" class="toto-modal-title">{d.totoCard.heading}</h2>
-        </div>
-        <button
-          type="button"
-          class="toto-modal-close"
-          onclick={() => (showTotoModal = false)}
-          aria-label={d.headerUi?.menuCloseAria || 'Close'}
-        >
-          &times;
-        </button>
-      </div>
-
-      <p class="toto-modal-body">{d.totoCard.body}</p>
-
-      <ol class="toto-modal-lines">
-        <li>&ldquo;{d.totoIntro.lines[0]}&rdquo;</li>
-        <li>{d.totoIntro.lines[1]}</li>
-        <li>{d.totoIntro.lines[2]}</li>
-        <li>{d.totoBeats.close}</li>
-      </ol>
-
-      <div class="toto-modal-actions">
-        <a href="#wish-doors" class="btn-primary-hero" onclick={() => (showTotoModal = false)}>
-          <span>{d.totoCard.ctaPrimary}</span>
-          <span class="arrow-flip" aria-hidden="true">&rarr;</span>
-        </a>
-        <a href={`${base}/toto/`} class="btn-secondary-hero">
-          <span>{d.totoCard.ctaSecondary}</span>
-        </a>
-      </div>
-    </div>
-  </div>
-{/if}
 
 <style>
   .hero-story {
@@ -268,104 +208,6 @@
     gap: 0.4rem;
   }
 
-  /* On-Demand "Meet Toto" Editorial Modal */
-  .toto-modal-backdrop {
-    position: fixed;
-    inset: 0;
-    z-index: 90;
-    background: var(--bg-overlay);
-    backdrop-filter: blur(4px);
-    -webkit-backdrop-filter: blur(4px);
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    padding: 1rem;
-  }
-
-  .toto-modal-card {
-    width: 100%;
-    max-width: 470px;
-    max-height: 90vh;
-    overflow-y: auto;
-    border-radius: 18px;
-    background: var(--bg-surface-elevated);
-    border: 1.5px solid var(--border-medium);
-    box-shadow: var(--shadow-lg);
-    padding: 1.35rem 1.45rem;
-    color: var(--text-primary);
-  }
-
-  .toto-modal-head {
-    display: flex;
-    align-items: flex-start;
-    justify-content: space-between;
-    gap: 1rem;
-    margin-bottom: 0.75rem;
-  }
-
-  .toto-modal-eyebrow {
-    display: block;
-    font-family: var(--font-family-mono);
-    font-size: 0.68rem;
-    font-weight: 700;
-    letter-spacing: 0.08em;
-    color: var(--accent-primary);
-  }
-
-  .toto-modal-title {
-    margin: 0.2rem 0 0;
-    font-family: var(--font-family-display);
-    font-size: 1.5rem;
-    line-height: 1.2;
-    color: var(--text-primary);
-  }
-
-  .toto-modal-close {
-    width: 34px;
-    height: 34px;
-    border-radius: 8px;
-    border: 1px solid var(--border-medium);
-    background: var(--bg-surface);
-    color: var(--text-secondary);
-    font-size: 1.25rem;
-    line-height: 1;
-    cursor: pointer;
-    flex-shrink: 0;
-  }
-
-  .toto-modal-close:hover {
-    border-color: var(--accent-primary);
-    color: var(--accent-primary);
-  }
-
-  .toto-modal-body {
-    margin: 0 0 0.85rem;
-    font-size: 0.9rem;
-    line-height: 1.55;
-    color: var(--text-secondary);
-  }
-
-  .toto-modal-lines {
-    margin: 0 0 1.1rem;
-    padding: 0.8rem 1rem 0.8rem 2rem;
-    border-radius: 12px;
-    background: var(--bg-surface);
-    border: 1px solid var(--border-subtle);
-    font-size: 0.84rem;
-    line-height: 1.5;
-    color: var(--text-primary);
-  }
-
-  .toto-modal-lines li + li {
-    margin-top: 0.42rem;
-  }
-
-  .toto-modal-actions {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.6rem;
-  }
-
   :global([dir='rtl']) .arrow-flip {
     display: inline-block;
     transform: scaleX(-1);
@@ -378,8 +220,7 @@
   }
 
   @media (max-width: 520px) {
-    .cta-row,
-    .toto-modal-actions {
+    .cta-row {
       display: grid;
       grid-template-columns: 1fr;
     }

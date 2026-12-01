@@ -15,7 +15,6 @@
   export let base = '';
   export let compact = false;
   export let showCountrySelect = false;
-  export let onMeetToto: (() => void) | undefined = undefined;
 
   const initialSkyCtx = get(countryContextStore);
   export let ssrLocale: LocaleKey = 'en';
@@ -142,10 +141,10 @@
           <span>{d.totoBeats.speaker}</span>
         </p>
       </div>
-      {#if compact && onMeetToto}
-        <button type="button" class="qh-meet-btn" onclick={onMeetToto}>
+      {#if compact}
+        <a href={`${base}/toto/`} class="qh-meet-btn">
           {meetTotoLabel}
-        </button>
+        </a>
       {/if}
     </div>
   </div>
@@ -176,15 +175,6 @@
     </div>
   {/if}
 </div>
-
-{#if compact}
-  <div class="qh-below-row">
-    <span class="qh-below-note">{d.totoCard.chips[0]}</span>
-    <a href={`${base}/toto/`} class="tc-story-link">
-      {d.totoCard.ctaSecondary} <span class="arrow-flip" aria-hidden="true">&rarr;</span>
-    </a>
-  </div>
-{/if}
 
 <style>
   .toto-cinema-card {
@@ -339,6 +329,9 @@
   }
 
   .qh-meet-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
     flex-shrink: 0;
     min-height: 34px;
     padding: 0.34rem 0.78rem;
@@ -348,6 +341,7 @@
     color: var(--accent-primary);
     font-size: 0.76rem;
     font-weight: 700;
+    text-decoration: none;
     white-space: nowrap;
     cursor: pointer;
     transition: background-color 0.16s ease, color 0.16s ease;
@@ -356,29 +350,6 @@
   .qh-meet-btn:hover {
     background: var(--accent-primary);
     color: var(--btn-primary-text);
-  }
-
-  .qh-below-row {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    justify-content: space-between;
-    gap: 0.5rem 0.85rem;
-    padding: 0.15rem 0.25rem 0;
-    font-size: 0.76rem;
-    color: var(--text-muted);
-  }
-
-  .tc-story-link {
-    font-size: 0.76rem;
-    font-weight: 700;
-    color: var(--accent-primary);
-    text-decoration: none;
-    white-space: nowrap;
-  }
-
-  .tc-story-link:hover {
-    text-decoration: underline;
   }
 
   /* Calm 4-Beat Opening Storyboard (/toto/ page) */
