@@ -188,9 +188,63 @@ export interface CountryJsonLdInput {
   band?: string;
   tHalfH?: number;
   alternateNames: string[];
+  culturalHorizon?: {
+    traditionLabel: string;
+    originNote: string;
+    domains: Array<{ door: string; doorTitle: string; title: string; summary: string }>;
+    sources: Array<{ title: string; url: string }>;
+  };
 }
 
 export function buildCountryPageJsonLd(c: CountryJsonLdInput): Record<string, unknown> {
+  const datasetNode: Record<string, unknown> = {
+    '@type': 'Dataset',
+    '@id': `${c.canonicalUrl}#dataset`,
+    name: `${c.name} (${c.iso}) — Humanity Superintelligence Readiness Index`,
+    description: c.description,
+    url: c.canonicalUrl,
+    sameAs: ZENODO_DOI_URL,
+    license: 'https://creativecommons.org/licenses/by-sa/4.0/',
+    creator: { '@id': `${SITE_ORIGIN}/#organization` },
+    spatialCoverage: {
+      '@type': 'Country',
+      name: c.name,
+      alternateName: c.alternateNames,
+      identifier: c.iso
+    },
+    variableMeasured: c.isRated
+      ? [
+          `HSRI Score: ${c.score}/100 (Rank #${c.rank}/39, Band ${c.band})`,
+          ...(typeof c.tHalfH === 'number' && Number.isFinite(c.tHalfH)
+            ? [`Offline Decoupling Half-Life: ${c.tHalfH} hours`]
+            : []),
+          'AI Literacy',
+          'Critical Discernment',
+          'Institutional Governance',
+          'Digital Infrastructure'
+        ]
+      : ['Empirical Survey Coverage Audit (Non-Benchmark)', c.region]
+  };
+
+  if (c.culturalHorizon) {
+    datasetNode.about = {
+      '@type': 'DefinedTerm',
+      name: c.culturalHorizon.traditionLabel,
+      description: c.culturalHorizon.originNote
+    };
+    datasetNode.hasPart = c.culturalHorizon.domains.map((dom) => ({
+      '@type': 'CreativeWork',
+      name: `${dom.doorTitle}: ${dom.title}`,
+      description: dom.summary,
+      url: `${SITE_ORIGIN}/?c=${c.iso}&door=${dom.door}#wish-doors`
+    }));
+    datasetNode.citation = c.culturalHorizon.sources.map((src) => ({
+      '@type': 'CreativeWork',
+      name: src.title,
+      url: src.url
+    }));
+  }
+
   return {
     '@context': 'https://schema.org',
     '@graph': [
@@ -212,34 +266,7 @@ export function buildCountryPageJsonLd(c: CountryJsonLdInput): Record<string, un
         isPartOf: { '@id': `${SITE_ORIGIN}/#website` },
         mainEntity: { '@id': `${c.canonicalUrl}#dataset` }
       },
-      {
-        '@type': 'Dataset',
-        '@id': `${c.canonicalUrl}#dataset`,
-        name: `${c.name} (${c.iso}) — Humanity Superintelligence Readiness Index`,
-        description: c.description,
-        url: c.canonicalUrl,
-        sameAs: ZENODO_DOI_URL,
-        license: 'https://creativecommons.org/licenses/by-sa/4.0/',
-        creator: { '@id': `${SITE_ORIGIN}/#organization` },
-        spatialCoverage: {
-          '@type': 'Country',
-          name: c.name,
-          alternateName: c.alternateNames,
-          identifier: c.iso
-        },
-        variableMeasured: c.isRated
-          ? [
-              `HSRI Score: ${c.score}/100 (Rank #${c.rank}/39, Band ${c.band})`,
-              ...(typeof c.tHalfH === 'number' && Number.isFinite(c.tHalfH)
-                ? [`Offline Decoupling Half-Life: ${c.tHalfH} hours`]
-                : []),
-              'AI Literacy',
-              'Critical Discernment',
-              'Institutional Governance',
-              'Digital Infrastructure'
-            ]
-          : ['Empirical Survey Coverage Audit (Non-Benchmark)', c.region]
-      }
+      datasetNode
     ]
   };
 }

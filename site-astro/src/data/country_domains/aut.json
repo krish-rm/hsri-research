@@ -1,0 +1,971 @@
+{
+  "iso": "AUT",
+  "countryName": "Austria",
+  "countryTradition": {
+    "traditionLabel": {
+      "en": "Gemeindebau & Alpine Hydro Commons",
+      "es": "Gemeindebau e hidro común alpino",
+      "ar": "الإسكان التعاوني ومشاع الطاقة الجبلية"
+    },
+    "era": "living",
+    "originRegion": {
+      "en": "Austria",
+      "es": "Austria",
+      "ar": "النمسا"
+    },
+    "originNote": {
+      "en": "Austria joins Vienna's century-old Gemeindebau social housing with Verbund Alpine hydro storage, Euregio avalanche warnings, and ÖNB archives.",
+      "es": "Austria une la vivienda pública vienesa Gemeindebau con energía hidroeléctrica alpina, alertas de aludes y archivos ÖNB.",
+      "ar": "تجمع النمسا بين تجربة الإسكان الاجتماعي في فيينا وتخزين الطاقة المائية الألبية وإنذار الانهيارات وأرشيف المكتبة الوطنية."
+    },
+    "sources": [
+      {
+        "title": "Wiener Wohnen Gemeindebau Commons",
+        "url": "https://www.wienerwohnen.at/",
+        "note": "Public municipal housing model insulating everyday household budgets against shocks."
+      },
+      {
+        "title": "Verbund Alpine Hydropower Grid",
+        "url": "https://www.verbund.com/",
+        "note": "Clean pumped-storage hydro network providing multi-week European energy buffering."
+      }
+    ]
+  },
+  "domains": {
+    "mysteries": {
+      "id": "aut-mysteries",
+      "door": "mysteries",
+      "icon": "chalkboard",
+      "doorTitle": {
+        "en": "Open Problems",
+        "es": "Problemas Abiertos",
+        "ar": "مشكلات مفتوحة"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Gemeindebau & Alpine Hydro Commons",
+        "es": "Gemeindebau e hidro común alpino",
+        "ar": "الإسكان التعاوني ومشاع الطاقة الجبلية"
+      },
+      "chipTitle": {
+        "en": "Keep Alpine snowpack and climate predictions accountable to mountain…",
+        "es": "Contrastar modelos alpinos con patrullas de montaña",
+        "ar": "ربط نماذج الثلوج والمناخ بدوريات الجبال الفعلية"
+      },
+      "title": {
+        "en": "TU Wien & avalanche science: measuring alpine complexity openly",
+        "es": "TU Wien y ciencia de aludes: rigor abierto en los Alpes",
+        "ar": "جامعة فيينا التقنية وعلم الانهيارات: دقة جبلية مفتوحة"
+      },
+      "summary": {
+        "en": "High-altitude weather networks and machine models map permafrost and snow stability — until black-box risk levels oversimplify terrain.",
+        "es": "Redes de altura cartografían nieve y permafrost — hasta que niveles opacos simplifican en exceso una ladera.",
+        "ar": "ترسم شبكات الأرصاد العالية استقرار الثلوج — حتى تُبسّط التصنيفات المغلقة تضاريس المنحدرات بشكل مخل."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Austria sustains 600h (25-day!) offline readiness, yet national discernment scores 65.2/100 just under the 70-point bar.",
+        "es": "Austria suma 600h (25 días) autónomas, aunque el discernimiento público marca 65.2/100 bajo el umbral de 70.",
+        "ar": "تمتلك النمسا 600 ساعة صمود، لكن مؤشر التمحيص يسجل 65.2/100 دون عتبة السبعين نقطة."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "discernment",
+        "secondary": "t_half",
+        "dependencyLabel": {
+          "en": "Human mountain observers validating snowpack models alongside Euregio bulletins",
+          "es": "Observadores alpinos validando modelos junto a boletines Euregio",
+          "ar": "مراقبون جبليون يدققون النماذج بجانب نشرات الانهيارات"
+        },
+        "safeguardChecklistIdx": 2
+      },
+      "atlasRefs": [
+        "SC-06",
+        "SC-14"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto checks an avalanche forecast card that preserves raw wind-drift notes beside regional danger ratings for Tyrol hikers.",
+          "es": "Toto verifica un parte alpino que conserva notas reales de ventisca junto al nivel de riesgo en Tirol.",
+          "ar": "يفحص توتو نشرة انهيارات تحفظ ملاحظات هبوب الرياح الفعلية بجانب درجة الخطر لهواة الجبال."
+        },
+        "totoLine": {
+          "en": "Toto: Snowpack observations stay visible.",
+          "es": "Toto: Observaciones nivales siguen visibles.",
+          "ar": "توتو: ملاحظات الثلج الميدانية ظاهرة."
+        },
+        "transcript": {
+          "en": "Toto checks an avalanche forecast card that preserves raw wind-drift notes beside regional danger ratings for Tyrol hikers.",
+          "es": "Toto verifica un parte alpino que conserva notas reales de ventisca junto al nivel de riesgo en Tirol.",
+          "ar": "يفحص توتو نشرة انهيارات تحفظ ملاحظات هبوب الرياح الفعلية بجانب درجة الخطر لهواة الجبال."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Automated route apps aggregate mountain blogs into a single green badge, hiding fresh crust instability beneath.",
+          "es": "Aplicaciones de ruta resumen blogs alpinos en una insignia verde y ocultan placas inestables recientes.",
+          "ar": "تلخص تطبيقات المسارات مدونات الجبال في شارة خضراء تخفي هشاشة الطبقة الثلجية تحتها."
+        },
+        "transcript": {
+          "en": "Automated route apps aggregate mountain blogs into a single green badge, hiding fresh crust instability beneath.",
+          "es": "Aplicaciones de ruta resumen blogs alpinos en una insignia verde y ocultan placas inestables recientes.",
+          "ar": "تلخص تطبيقات المسارات مدونات الجبال في شارة خضراء تخفي هشاشة الطبقة الثلجية تحتها."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How should automated alpine science tools serve field safety without breeding false certainty?",
+          "es": "¿Cómo deben servir los modelos alpinos a la seguridad sin crear falsa certeza?",
+          "ar": "كيف تخدم أدوات علوم الجبال السلامة الميدانية دون توليد ثقة زائفة؟"
+        },
+        "transcript": {
+          "en": "How should automated alpine science tools serve field safety without breeding false certainty?",
+          "es": "¿Cómo deben servir los modelos alpinos a la seguridad sin crear falsa certeza?",
+          "ar": "كيف تخدم أدوات علوم الجبال السلامة الميدانية دون توليد ثقة زائفة؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Always pair synthetic scores with raw Euregio wind and snow-layer logs.",
+              "es": "Acompañar cada índice con lecturas crudas de viento y manto nivoso.",
+              "ar": "إرفاق قراءات الرياح وطبقات الثلج الخام دائماً مع كل مؤشر."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Keep TU Wien mountain hydrology software peer-reviewed and open.",
+              "es": "Mantener abierto y revisado el software hidrológico de TU Wien.",
+              "ar": "إبقاء برمجيات هيدرولوجيا الجبال مفتوحة ومراجعة علمياً."
+            },
+            "light": "Wisdom",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Include mountain rescue volunteers in validating seasonal forecast shifts.",
+              "es": "Integrar a rescatistas de montaña en validar cambios de modelo.",
+              "ar": "إشراك متطوعي الإنقاذ الجبلي في تدقيق تغيرات النماذج."
+            },
+            "light": "Foresight",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Cross-border Euregio observation networks show how human snow-pit probes keep high-tech modeling honest in steep terrain.",
+          "es": "Las redes Euregio demuestran que sondeos humanos sobre el terreno mantienen honestos los modelos.",
+          "ar": "تُثبت شبكات الرصد الألبية أن الفحص الميداني باليد يبقي أعقد النماذج صادقة أمام التضاريس."
+        },
+        "actionCardTitle": {
+          "en": "Check raw field warnings before trusting route scores",
+          "es": "Consulta boletines oficiales antes de fiarte de una app",
+          "ar": "راجع نشرة الطقس الرسمية قبل الوثوق بدرجة تطبيق المسار"
+        },
+        "actionCardStep": {
+          "en": "Before hiking or interpreting local climate models, compare automated summaries with official avalanche.report layers.",
+          "es": "Antes de salir a montaña o citar mapas climáticos, consulta capas oficiales en avalanche.report.",
+          "ar": "قبل أي رحلة جبلية أو تفسير مناخي، قارن الملخص الآلي بطبقات النشرة الرسمية."
+        },
+        "pledgeLabel": {
+          "en": "I'll pair model maps with raw field warnings",
+          "es": "Contrastaré mapas automáticos con avisos oficiales",
+          "ar": "سأقارن الخرائط الآلية مع تحذيرات الميدان الرسمية"
+        },
+        "transcript": {
+          "en": "Cross-border Euregio observation networks show how human snow-pit probes keep high-tech modeling honest in steep terrain.",
+          "es": "Las redes Euregio demuestran que sondeos humanos sobre el terreno mantienen honestos los modelos.",
+          "ar": "تُثبت شبكات الرصد الألبية أن الفحص الميداني باليد يبقي أعقد النماذج صادقة أمام التضاريس."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "The Euregio Avalanche Report unites Tyrol, South Tyrol, and Trentino observers openly daily.",
+          "es": "El parte Euregio une hoy observadores de Tirol, Alto Adigio y Trentino cada día.",
+          "ar": "توحد نشرة يوريجيو اليوم مراقبي تيرول ومحيطها في تقارير ميدانية يومية مفتوحة."
+        },
+        "observedMetric": null,
+        "source": "Euregio Avalanche Warning Report",
+        "sourceUrl": "https://www.avalanche.report/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "Euregio Avalanche Warning Report",
+          "url": "https://www.avalanche.report/",
+          "note": "Cross-border Alpine safety commons pairing automated weather stations with human field observers."
+        },
+        {
+          "title": "TU Wien Scientific Computing",
+          "url": "https://www.tuwien.at/en/",
+          "note": "Austrian technical university researching trustworthy modeling and alpine sensing."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Austria civic & scholarly review",
+        "es": "Abierto a revisión cívica en Austria",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Austria"
+      },
+      "status": "review_open"
+    },
+    "gadgets": {
+      "id": "aut-gadgets",
+      "door": "gadgets",
+      "icon": "pocket",
+      "doorTitle": {
+        "en": "Everyday Technologies",
+        "es": "Tecnologías Cotidianas",
+        "ar": "تقنيات يومية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Gemeindebau & Alpine Hydro Commons",
+        "es": "Gemeindebau e hidro común alpino",
+        "ar": "الإسكان التعاوني ومشاع الطاقة الجبلية"
+      },
+      "chipTitle": {
+        "en": "Keep Alpine tunnels, pumped hydro, and rural towns steady for 25 days",
+        "es": "Mantener túneles, hidráulica y pueblos firmes 25 días",
+        "ar": "تأمين الأنفاق ومحطات الضخ والبلدات لـ 25 يوماً"
+      },
+      "title": {
+        "en": "Verbund & rail fail-safes: 600h clean alpine buffering",
+        "es": "Resguardo Verbund: 600h de reserva alpina limpia",
+        "ar": "حماية فيربوند: 600 ساعة احتياط طاقي جبلي نظيف"
+      },
+      "summary": {
+        "en": "Pumped hydro turbines and Alpine rail tunnels run smoothly — until external control locks delay black-start turbine isolation.",
+        "es": "Turbinas reversibles y túneles operan con fluidez — hasta que bloqueos externos retrasan el arranque autónomo.",
+        "ar": "تعمل توربينات التخزين المائي وأنفاق السكك بسلاسة — حتى تؤخر أقفال خارجية التشغيل الذاتي المعزول."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Austria holds an exceptional 600h (25-day) buffer thanks to pumped hydro; baseline digital infrastructure (62.9/100) still needs rural parity.",
+        "es": "Austria logra 600h (25 días) gracias al bombeo hidroeléctrico; la red digital rural (62.9/100) pide equilibrio.",
+        "ar": "تتمتع النمسا برصيد 600 ساعة صمود بفضل التخزين المائي، بينما تحتاج البنية الرقمية الريفية (62.9) لتعزيز."
+      },
+      "shadowTag": "Dependence",
+      "binding": {
+        "primary": "infrastructure",
+        "secondary": "t_half",
+        "dependencyLabel": {
+          "en": "Manual black-start switchgear inside mountain hydro plants and rural rail radios",
+          "es": "Interruptores locales de arranque autónomo y radio en valles",
+          "ar": "مفاتيح بدء تشغيل يدوية محلية في المحطات المائية والوديان"
+        },
+        "safeguardChecklistIdx": 1
+      },
+      "atlasRefs": [
+        "SC-19",
+        "SC-20"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto inspects a valley hydro plant holding physical paper logbooks and independent relays capable of lighting three districts solo.",
+          "es": "Toto revisa una central de valle con bitácoras en papel y relés locales listos para sostener tres distritos.",
+          "ar": "يفحص توتو محطة مائية جبلية تحتفظ بسجلات ورقية ومرحلات مستقلة تكفي لإنارة ثلاث مناطق وحدها."
+        },
+        "totoLine": {
+          "en": "Toto: Black-start hydro gear ready.",
+          "es": "Toto: Arranque hidroeléctrico listo.",
+          "ar": "توتو: بدء التشغيل المائي المستقل جاهز."
+        },
+        "transcript": {
+          "en": "Toto inspects a valley hydro plant holding physical paper logbooks and independent relays capable of lighting three districts solo.",
+          "es": "Toto revisa una central de valle con bitácoras en papel y relés locales listos para sostener tres distritos.",
+          "ar": "يفحص توتو محطة مائية جبلية تحتفظ بسجلات ورقية ومرحلات مستقلة تكفي لإنارة ثلاث مناطق وحدها."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Regional valley transit and micro-hydro controls depend on far-away cloud subscriptions that freeze in winter snowstorms.",
+          "es": "Controles locales de tren y microcentrales dependen de licencias en la nube que caducan en tormentas.",
+          "ar": "تعتمد محطات صغيرة ومواصلات الوديان على اشتراكات سحابية بعيدة تتعطل مع العواصف الثلجية."
+        },
+        "transcript": {
+          "en": "Regional valley transit and micro-hydro controls depend on far-away cloud subscriptions that freeze in winter snowstorms.",
+          "es": "Controles locales de tren y microcentrales dependen de licencias en la nube que caducan en tormentas.",
+          "ar": "تعتمد محطات صغيرة ومواصلات الوديان على اشتراكات سحابية بعيدة تتعطل مع العواصف الثلجية."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do Austrian valley tools ensure 25 days of energy never trip over a missing internet handshake?",
+          "es": "¿Cómo evitan los equipos de valle perder 25 días de energía por un corte de red?",
+          "ar": "كيف تضمن أدوات الوديان النمساوية ألا يضيع رصيد 25 يوماً بسبب انقطاع الإنترنت؟"
+        },
+        "transcript": {
+          "en": "How do Austrian valley tools ensure 25 days of energy never trip over a missing internet handshake?",
+          "es": "¿Cómo evitan los equipos de valle perder 25 días de energía por un corte de red?",
+          "ar": "كيف تضمن أدوات الوديان النمساوية ألا يضيع رصيد 25 يوماً بسبب انقطاع الإنترنت؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Require offline black-start drills inside every alpine substation.",
+              "es": "Exigir pruebas de arranque autónomo sin red en cada subestación.",
+              "ar": "إلزام كل محطة فرعية جبلية بتدريبات بدء تشغيل دون إنترنت."
+            },
+            "light": "Capability",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Ensure ÖBB rural stations and mountain lifts preserve local control.",
+              "es": "Conservar mando físico local en estaciones ÖBB y remontes.",
+              "ar": "الحفاظ على تحكم محلي في محطات السكك والمصاعد الجبلية."
+            },
+            "light": "Foresight",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Distribute municipal offline emergency checklists across alpine valleys.",
+              "es": "Repartir guías municipales impresas en todos los valles.",
+              "ar": "توزيع قوائم طوارئ بلدية مطبوعة في كافة الوديان."
+            },
+            "light": "Fairness",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Mechanical autonomy inside Verbund reservoirs turns Austria's geography into dependable 600-hour power assurance.",
+          "es": "La autonomía mecánica en presas Verbund convierte la geografía alpina en respaldo real de 600 horas.",
+          "ar": "يحوّل الاستقلال الميكانيكي في السدود الجبلية جغرافيا النمسا إلى ضمانة طاقة لمدة 600 ساعة."
+        },
+        "actionCardTitle": {
+          "en": "Inspect cold-weather offline readiness at home",
+          "es": "Revisa tu reserva doméstica ante cortes invernales",
+          "ar": "تفقد جاهزية منزلك للبرد والانقطاع دون شبكة"
+        },
+        "actionCardStep": {
+          "en": "Confirm offline torch batteries, emergency radio, and three days of winter essentials stored accessibly.",
+          "es": "Comprueba linterna, radio a pilas y provisiones invernales básicas en casa.",
+          "ar": "تأكد من صلاحية بطاريات المصباح والراديو ومؤن الطوارئ الشتوية."
+        },
+        "pledgeLabel": {
+          "en": "I'll champion local offline energy independence",
+          "es": "Defenderé autonomía local sin red en energía",
+          "ar": "سأدعم الاستقلال المحلي دون اتصال في مرافق الطاقة"
+        },
+        "transcript": {
+          "en": "Mechanical autonomy inside Verbund reservoirs turns Austria's geography into dependable 600-hour power assurance.",
+          "es": "La autonomía mecánica en presas Verbund convierte la geografía alpina en respaldo real de 600 horas.",
+          "ar": "يحوّل الاستقلال الميكانيكي في السدود الجبلية جغرافيا النمسا إلى ضمانة طاقة لمدة 600 ساعة."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Austria's Verbund hydropower network supplies renewable baseload and grid balancing capacity today.",
+          "es": "La red hidroeléctrica Verbund aporta energía base renovable y respaldo real de red hoy.",
+          "ar": "تمد شبكة فيربوند للطاقة المائية النمسا بطاقة أساسية متجددة وقدرة موازنة عالية اليوم."
+        },
+        "observedMetric": null,
+        "source": "Verbund Hydropower Storage",
+        "sourceUrl": "https://www.verbund.com/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "Verbund Hydropower Storage",
+          "url": "https://www.verbund.com/",
+          "note": "Austrian clean pumped-storage hydro balancing grid stability across weeks."
+        },
+        {
+          "title": "TU Wien Resilient Power Grids",
+          "url": "https://www.tuwien.at/en/",
+          "note": "Engineering research on microgrid islanding and black-start protection."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Austria civic & scholarly review",
+        "es": "Abierto a revisión cívica en Austria",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Austria"
+      },
+      "status": "review_open"
+    },
+    "epic": {
+      "id": "aut-epic",
+      "door": "epic",
+      "icon": "eye",
+      "doorTitle": {
+        "en": "Transformative Powers",
+        "es": "Poderes Transformadores",
+        "ar": "قدرات تحولية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Gemeindebau & Alpine Hydro Commons",
+        "es": "Gemeindebau e hidro común alpino",
+        "ar": "الإسكان التعاوني ومشاع الطاقة الجبلية"
+      },
+      "chipTitle": {
+        "en": "Extend Vienna's Gemeindebau shelter cushion as AI reshapes office work",
+        "es": "Extender el escudo Gemeindebau ante el cambio laboral",
+        "ar": "توسيع درع الإسكان التعاوني مع تحول العمل المكتبي"
+      },
+      "title": {
+        "en": "Gemeindebau shock-buffer: keeping living costs stable",
+        "es": "Escudo Gemeindebau: estabilidad ante el cambio",
+        "ar": "درع جيمينديباو: استقرار تكاليف المعيشة عند التحول"
+      },
+      "summary": {
+        "en": "Austria already clears P8 livelihood cushioning — yet Vienna housing and apprenticeship equity remain vital if white-collar work shifts.",
+        "es": "Austria ya supera el umbral económico P8 — pero vivienda estable y oficios siguen vitales si cambian empleos.",
+        "ar": "تجتاز النمسا عتبة الصمود الاقتصادي P8، غير أن استقرار السكن والتدريب يظل حاسماً إذا تغيرت وظائف المكاتب."
+      },
+      "honestyLabel": "Possible soon",
+      "honestyNote": {
+        "en": "Austria passes both 600h endurance and the economic shock cushion (26/100); governance (64.8/100) needs transparent automation rules.",
+        "es": "Austria supera 600h y colchón laboral (26/100); gobernanza (64.8/100) requiere reglas más claras.",
+        "ar": "تتجاوز النمسا 600 ساعة صمود وعتبة الأمان الاقتصادي (26/100)، بينما تحتاج الحوكمة (64.8) لقواعد أوضح."
+      },
+      "shadowTag": "Control",
+      "binding": {
+        "primary": "governance",
+        "secondary": "p8_post_labor",
+        "dependencyLabel": {
+          "en": "Affordable municipal housing stability paired with clear public automation rules",
+          "es": "Vivienda municipal estable unida a normas públicas transparentes",
+          "ar": "استقرار السكن البلدي الميسور مع قواعد واضحة لأتمتة الإدارة"
+        },
+        "safeguardChecklistIdx": 3
+      },
+      "atlasRefs": [
+        "SC-09",
+        "SC-12"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto checks a family in Floridsdorf whose stable Gemeindebau rent lets a laid-off bookkeeper retrain calmly for grid engineering.",
+          "es": "Toto acompaña a una familia en Viena cuyo alquiler estable permite reconvertirse con calma hacia energía limpia.",
+          "ar": "يواكب توتو أسرة في فيينا يتيح لها إيجار السكن العام المستقر إعادة تأهيل هادئة نحو هندسة الشبكات."
+        },
+        "totoLine": {
+          "en": "Toto: Stable rent sustains calm transitions.",
+          "es": "Toto: Renta estable facilita la transición.",
+          "ar": "توتو: الإيجار المستقر يتيح تحولاً هادئاً."
+        },
+        "transcript": {
+          "en": "Toto checks a family in Floridsdorf whose stable Gemeindebau rent lets a laid-off bookkeeper retrain calmly for grid engineering.",
+          "es": "Toto acompaña a una familia en Viena cuyo alquiler estable permite reconvertirse con calma hacia energía limpia.",
+          "ar": "يواكب توتو أسرة في فيينا يتيح لها إيجار السكن العام المستقر إعادة تأهيل هادئة نحو هندسة الشبكات."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Opaque scoring portals allocate municipal waitlists and job subsidies without human explanation when criteria drift.",
+          "es": "Portales opacos asignan ayudas y turnos municipales sin explicación humana cuando cambian criterios.",
+          "ar": "توزع بوابات آلية غير شفافة قوائم الانتظار ومنح العمل دون تفسير بشري عند تغير المعايير."
+        },
+        "transcript": {
+          "en": "Opaque scoring portals allocate municipal waitlists and job subsidies without human explanation when criteria drift.",
+          "es": "Portales opacos asignan ayudas y turnos municipales sin explicación humana cuando cambian criterios.",
+          "ar": "توزع بوابات آلية غير شفافة قوائم الانتظار ومنح العمل دون تفسير بشري عند تغير المعايير."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do housing commons and open public rules reinforce each other during fast economic transitions?",
+          "es": "¿Cómo se refuerzan vivienda pública y reglas abiertas en cambios rápidos?",
+          "ar": "كيف يتعاضد السكن الاجتماعي والقواعد المفتوحة في التحولات الاقتصادية السريعة؟"
+        },
+        "transcript": {
+          "en": "How do housing commons and open public rules reinforce each other during fast economic transitions?",
+          "es": "¿Cómo se refuerzan vivienda pública y reglas abiertas en cambios rápidos?",
+          "ar": "كيف يتعاضد السكن الاجتماعي والقواعد المفتوحة في التحولات الاقتصادية السريعة؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Guarantee clear human appeal over municipal housing and labor algorithms.",
+              "es": "Garantizar apelación humana clara en vivienda y subsidios.",
+              "ar": "ضمان طعن بشري واضح في تخصيص السكن ومنح العمل."
+            },
+            "light": "Fairness",
+            "shadow": "Control"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Protect non-speculative Gemeindebau housing across growing urban regions.",
+              "es": "Proteger la vivienda municipal estable frente a la especulación.",
+              "ar": "حماية نموذج السكن البلدي المستقر في المدن المتوسعة."
+            },
+            "light": "Wisdom",
+            "shadow": "Power"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Publish municipal algorithm registries in open German before deployment.",
+              "es": "Publicar registros abiertos de algoritmos antes de usarlos.",
+              "ar": "نشر سجلات الخوارزميات البلدية بلغة واضحة قبل استخدامها."
+            },
+            "light": "Clarity",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Affordable Gemeindebau shelter proves physical living stability is one of society's best shields against technological disruption.",
+          "es": "El modelo Gemeindebau prueba que la vivienda estable es uno de los mejores escudos ante cambios tecnológicos.",
+          "ar": "يثبت الإسكان التعاوني أن استقرار المسكن يمثل أحد أقوى الدروع في وجه التقلبات التقنية."
+        },
+        "actionCardTitle": {
+          "en": "Check housing & local civic protections in your city",
+          "es": "Conoce las reglas públicas de vivienda en tu municipio",
+          "ar": "اطلع على ضمانات السكن والخدمات العامة في مدينتك"
+        },
+        "actionCardStep": {
+          "en": "Explore Wiener Wohnen's cooperative framework to see how long-term housing stability cushions household shocks.",
+          "es": "Consulta el modelo Wiener Wohnen para ver cómo la estabilidad habitacional amortigua crisis laborales.",
+          "ar": "استعرض نموذج فيينر فونين لترى كيف يمتص السكن الميسور صدمات سوق العمل."
+        },
+        "pledgeLabel": {
+          "en": "I'll back transparent public allocation rules",
+          "es": "Apoyaré reglas transparentes en servicios públicos",
+          "ar": "سأدعم قواعد شفافة لتخصيص الخدمات العامة"
+        },
+        "transcript": {
+          "en": "Affordable Gemeindebau shelter proves physical living stability is one of society's best shields against technological disruption.",
+          "es": "El modelo Gemeindebau prueba que la vivienda estable es uno de los mejores escudos ante cambios tecnológicos.",
+          "ar": "يثبت الإسكان التعاوني أن استقرار المسكن يمثل أحد أقوى الدروع في وجه التقلبات التقنية."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Possible soon",
+        "reason": {
+          "en": "Vienna's Wiener Wohnen houses hundreds of thousands of residents under statutory transparent allocation criteria today.",
+          "es": "Wiener Wohnen aloja hoy a cientos de miles de vecinos con criterios estatutarios transparentes.",
+          "ar": "يوفر مشروع فيينر فونين السكن المستقر لمئات الآلاف وفق معايير قانونية واضحة اليوم."
+        },
+        "observedMetric": null,
+        "source": "Wiener Wohnen Municipal Housing",
+        "sourceUrl": "https://www.wienerwohnen.at/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "Wiener Wohnen Municipal Housing",
+          "url": "https://www.wienerwohnen.at/",
+          "note": "Public housing steward demonstrating structural household shock buffering."
+        },
+        {
+          "title": "TU Wien Urban & Policy Studies",
+          "url": "https://www.tuwien.at/en/",
+          "note": "Research connecting housing commons and equitable urban transitions."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Austria civic & scholarly review",
+        "es": "Abierto a revisión cívica en Austria",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Austria"
+      },
+      "status": "review_open"
+    },
+    "movie": {
+      "id": "aut-movie",
+      "door": "movie",
+      "icon": "frame",
+      "doorTitle": {
+        "en": "Culture & Creativity",
+        "es": "Cultura y Creatividad",
+        "ar": "الثقافة والإبداع"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Gemeindebau & Alpine Hydro Commons",
+        "es": "Gemeindebau e hidro común alpino",
+        "ar": "الإسكان التعاوني ومشاع الطاقة الجبلية"
+      },
+      "chipTitle": {
+        "en": "Protect Austrian National Library ONB archives from synthetic rewriting",
+        "es": "Proteger la Biblioteca Nacional ÖNB ante alteraciones",
+        "ar": "حماية أرشيف المكتبة الوطنية النمساوية من التحريف"
+      },
+      "title": {
+        "en": "ÖNB archival memory: manuscripts, music & German press intact",
+        "es": "Memoria ÖNB: manuscritos, música y prensa fiel",
+        "ar": "ذاكرة المكتبة الوطنية: صون المخطوطات والموسيقى والصحافة"
+      },
+      "summary": {
+        "en": "Synthetic chatbots invent Mozart anecdotes and misquote Viennese archives — until ÖNB historical catalogs correct the record.",
+        "es": "Chatbots inventan anécdotas musicales y tergiversan archivos vieneses — hasta que catálogos ÖNB corrigen el error.",
+        "ar": "تختلق الدردشات روايات موسيقية وتنسب اقتباسات وهمية — حتى تعيد فهارس المكتبة الوطنية التصحيح."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Austrian National Library (ÖNB) maintains persistent public digital collections safeguarding historical accuracy nationwide.",
+        "es": "La ÖNB mantiene colecciones digitales persistentes que respaldan la exactitud histórica nacional.",
+        "ar": "تدير المكتبة الوطنية النمساوية مجموعات رقمية دائمة تحمي الدقة التاريخية على مستوى البلاد."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "discernment",
+        "secondary": "governance",
+        "dependencyLabel": {
+          "en": "Direct citation links tying study tools back to ÖNB manuscript catalogs",
+          "es": "Citas directas que enlazan asistentes al catálogo histórico ÖNB",
+          "ar": "روابط استشهاد مباشرة تربط الأدوات بفهرس المكتبة الوطنية"
+        },
+        "safeguardChecklistIdx": 2
+      },
+      "atlasRefs": [
+        "SC-17",
+        "SC-18"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto checks an essay quoting Vienna press from 1905 against the ÖNB ANNO newspaper scan line by line.",
+          "es": "Toto verifica una cita de prensa vienesa de 1905 frente al facsímil digital de la ÖNB línea por línea.",
+          "ar": "يتحقق توتو من اقتباس صحفي في فيينا عام 1905 بمطابقته سطراً بسطر مع نسخة المكتبة الوطنية."
+        },
+        "totoLine": {
+          "en": "Toto: Historical newspaper page matches.",
+          "es": "Toto: Página histórica original coincide.",
+          "ar": "توتو: صفحة الصحيفة التاريخية مطابقة."
+        },
+        "transcript": {
+          "en": "Toto checks an essay quoting Vienna press from 1905 against the ÖNB ANNO newspaper scan line by line.",
+          "es": "Toto verifica una cita de prensa vienesa de 1905 frente al facsímil digital de la ÖNB línea por línea.",
+          "ar": "يتحقق توتو من اقتباس صحفي في فيينا عام 1905 بمطابقته سطراً بسطر مع نسخة المكتبة الوطنية."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Automated tourism guides replace verifiable neighborhood histories with fabricated tales copied across travel apps.",
+          "es": "Guías turísticas automáticas sustituyen historias verificadas de barrios por relatos inventados en cadena.",
+          "ar": "تستبدل الأدلة السياحية الآلية تاريخ الأحياء الموثق بقصص مختلقة متداولة آلياً."
+        },
+        "transcript": {
+          "en": "Automated tourism guides replace verifiable neighborhood histories with fabricated tales copied across travel apps.",
+          "es": "Guías turísticas automáticas sustituyen historias verificadas de barrios por relatos inventados en cadena.",
+          "ar": "تستبدل الأدلة السياحية الآلية تاريخ الأحياء الموثق بقصص مختلقة متداولة آلياً."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How should cultural tools honor Austrian musical, literary, and regional heritage?",
+          "es": "¿Cómo deben respetar las herramientas el patrimonio cultural austríaco?",
+          "ar": "كيف تصون الأدوات الرقمية التراث الموسيقي والأدبي والمحلي النمساوي؟"
+        },
+        "transcript": {
+          "en": "How should cultural tools honor Austrian musical, literary, and regional heritage?",
+          "es": "¿Cómo deben respetar las herramientas el patrimonio cultural austríaco?",
+          "ar": "كيف تصون الأدوات الرقمية التراث الموسيقي والأدبي والمحلي النمساوي؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Anchor public history queries directly to verified ÖNB digital collections.",
+              "es": "Anclar búsquedas históricas a colecciones verificadas de la ÖNB.",
+              "ar": "ربط استعلامات التاريخ مباشرة بمجموعات المكتبة الوطنية الموثقة."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Keep regional Alpine dialects and community theaters out of scraped pools.",
+              "es": "Resguardar dialectos alpinos y teatros locales frente a rastreos.",
+              "ar": "حماية اللهجات الألبية والمسارح المحلية من الجمع العشوائي."
+            },
+            "light": "Fairness",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Include clear source dates on automated translations of historical diaries.",
+              "es": "Incluir fechas y fuentes exactas en traducciones históricas.",
+              "ar": "إظهار التواريخ والمصادر الدقيقة عند ترجمة المذكرات التاريخية."
+            },
+            "light": "Wisdom",
+            "shadow": "Dependence"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "When automated tools link straight to ÖNB facsimile scans, machine speed invites readers into authentic archives instead of myths.",
+          "es": "Enlazar directamente con facsímiles ÖNB hace que la velocidad invite al archivo real y no al mito.",
+          "ar": "يدفع الربط المباشر بصور المخطوطات في المكتبة الوطنية القراء نحو الأرشيف الأصيل بدل الأساطير."
+        },
+        "actionCardTitle": {
+          "en": "Verify a historical story in the ÖNB archive",
+          "es": "Comprueba un relato histórico en el catálogo ÖNB",
+          "ar": "تحقق من قصة تاريخية في أرشيف المكتبة الوطنية"
+        },
+        "actionCardStep": {
+          "en": "Browse onb.ac.at directly to inspect primary sheet music, newspapers, or regional photographs before citing summaries.",
+          "es": "Visita onb.ac.at para consultar partituras, prensa o fotos originales antes de dar por buena una síntesis.",
+          "ar": "تصفح موقع onb.ac.at للاطلاع على المخطوطات أو الصحف الأصلية قبل اعتماد أي ملخص."
+        },
+        "pledgeLabel": {
+          "en": "I'll verify archival culture from original scans",
+          "es": "Comprobaré cultura archivística en originales",
+          "ar": "سأتحقق من التراث الأرشيفي عبر النسخ الأصلية"
+        },
+        "transcript": {
+          "en": "When automated tools link straight to ÖNB facsimile scans, machine speed invites readers into authentic archives instead of myths.",
+          "es": "Enlazar directamente con facsímiles ÖNB hace que la velocidad invite al archivo real y no al mito.",
+          "ar": "يدفع الربط المباشر بصور المخطوطات في المكتبة الوطنية القراء نحو الأرشيف الأصيل بدل الأساطير."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "The Austrian National Library provides open historic newspaper and manuscript access nationwide today.",
+          "es": "La Biblioteca Nacional ÖNB ofrece acceso abierto a prensa y manuscritos históricos en toda Austria hoy.",
+          "ar": "تتيح المكتبة الوطنية النمساوية وصولاً مفتوحاً للصحف والمخطوطات التاريخية اليوم."
+        },
+        "observedMetric": null,
+        "source": "Austrian National Library (ÖNB)",
+        "sourceUrl": "https://www.onb.ac.at/en/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "Austrian National Library (ÖNB)",
+          "url": "https://www.onb.ac.at/en/",
+          "note": "Central national archive curating manuscripts, historical press, and music."
+        },
+        {
+          "title": "TU Wien Cultural Heritage Informatics",
+          "url": "https://www.tuwien.at/en/",
+          "note": "Digital preservation tools upholding verifiable archival provenance."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Austria civic & scholarly review",
+        "es": "Abierto a revisión cívica en Austria",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Austria"
+      },
+      "status": "review_open"
+    },
+    "world": {
+      "id": "aut-world",
+      "door": "world",
+      "icon": "lamp",
+      "doorTitle": {
+        "en": "Public Good",
+        "es": "Bien Público",
+        "ar": "الصالح العام"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Gemeindebau & Alpine Hydro Commons",
+        "es": "Gemeindebau e hidro común alpino",
+        "ar": "الإسكان التعاوني ومشاع الطاقة الجبلية"
+      },
+      "chipTitle": {
+        "en": "Synchronize Danube floods, alpine energy, and clean water cleanly",
+        "es": "Sincronizar crecidas del Danubio y energía alpina",
+        "ar": "تنسيق فيضانات الدانوب والطاقة والمياه بشفافية"
+      },
+      "title": {
+        "en": "Danube & alpine hydro: shared emergency coordination",
+        "es": "Danubio e hidro alpina: coordinación ante crecidas",
+        "ar": "الدانوب والطاقة الألبية: تنسيق مشترك للطوارئ"
+      },
+      "summary": {
+        "en": "Smart reservoirs forecast Danube snowmelt and pump storage weeks ahead — until fragmented state-federal dashboards collide.",
+        "es": "Embalses predicen deshielos del Danubio y bombeo con antelación — hasta que paneles locales chocan con federales.",
+        "ar": "تتنبأ السدود بذوبان ثلوج الدانوب والتخزين المائي لأسابيع — حتى تتعارض لوحات الأقاليم مع المركز."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Austria's 600h physical reserve meets governance at 64.8/100; shared Danube alert rules turn reserves into calm flood readiness.",
+        "es": "La reserva de 600h se combina con gobernanza en 64.8/100; reglas comunes en el Danubio vuelven la reserva protección.",
+        "ar": "تلتقي الـ 600 ساعة صمود مع حوكمة (64.8/100)، وتجعل قواعد الدانوب الموحدة الجاهزية فعالة."
+      },
+      "shadowTag": "Power",
+      "binding": {
+        "primary": "governance",
+        "secondary": "t_half",
+        "dependencyLabel": {
+          "en": "Unified federal-Länder emergency water and Verbund hydro rules",
+          "es": "Reglas comunes federales y regionales para agua y Verbund",
+          "ar": "قواعد طوارئ موحدة بين الأقاليم والحكومة للمياه والطاقة"
+        },
+        "safeguardChecklistIdx": 3
+      },
+      "atlasRefs": [
+        "SC-19",
+        "SC-21"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto watches Upper Austria and Lower Austria dam operators coordinate Danube flood buffers openly with village fire brigades.",
+          "es": "Toto ve a operadores del Danubio coordinar compuertas con bomberos voluntarios de cada pueblo.",
+          "ar": "يرى توتو مشغلي سدود الدانوب ينسقون سعة التصريف علناً مع فرق الإطفاء المحلية في القرى."
+        },
+        "totoLine": {
+          "en": "Toto: River & fire teams aligned.",
+          "es": "Toto: Río y bomberos coordinados.",
+          "ar": "توتو: فرق النهر والإطفاء منسجمة."
+        },
+        "transcript": {
+          "en": "Toto watches Upper Austria and Lower Austria dam operators coordinate Danube flood buffers openly with village fire brigades.",
+          "es": "Toto ve a operadores del Danubio coordinar compuertas con bomberos voluntarios de cada pueblo.",
+          "ar": "يرى توتو مشغلي سدود الدانوب ينسقون سعة التصريف علناً مع فرق الإطفاء المحلية في القرى."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Proprietary forecasting alerts diverge between Länder and federal river gauges, causing conflicting town siren timing.",
+          "es": "Alertas privadas divergen entre estados federados y retrasan sirenas coordinadas río abajo.",
+          "ar": "تتباين تنبيهات الأنظمة الخاصة بين الولايات فتتأخر صفارات الإنذار المنسقة على مجرى النهر."
+        },
+        "transcript": {
+          "en": "Proprietary forecasting alerts diverge between Länder and federal river gauges, causing conflicting town siren timing.",
+          "es": "Alertas privadas divergen entre estados federados y retrasan sirenas coordinadas río abajo.",
+          "ar": "تتباين تنبيهات الأنظمة الخاصة بين الولايات فتتأخر صفارات الإنذار المنسقة على مجرى النهر."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do federal and municipal actors keep Austria's Alpine water resilience synchronized?",
+          "es": "¿Cómo sincronizan federación y municipios la resiliencia hídrica alpina?",
+          "ar": "كيف توحّد الأقاليم والبلديات النمساوية جاهزية المياه الجبلية والطوارئ؟"
+        },
+        "transcript": {
+          "en": "How do federal and municipal actors keep Austria's Alpine water resilience synchronized?",
+          "es": "¿Cómo sincronizan federación y municipios la resiliencia hídrica alpina?",
+          "ar": "كيف توحّد الأقاليم والبلديات النمساوية جاهزية المياه الجبلية والطوارئ؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Bind Länder, volunteer fire services, and Verbund to one open flood protocol.",
+              "es": "Unir estados, bomberos voluntarios y Verbund en un protocolo abierto.",
+              "ar": "توحيد الولايات وإدارات الإطفاء التطوعية وشبكة فيربوند في بروتوكول مفتوح."
+            },
+            "light": "Fairness",
+            "shadow": "Power"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Maintain physical reservoir safety gates exempt from remote overrides.",
+              "es": "Mantener compuertas físicas protegidas frente a mandos remotos.",
+              "ar": "إبقاء بوابات السدود المادية محمية من أي تجاوز عن بُعد."
+            },
+            "light": "Capability",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Publish plain-language valley flood and hydro drawdown reports daily.",
+              "es": "Publicar informes claros diarios de embalses y niveles fluviales.",
+              "ar": "نشر تقارير يومية مبسطة عن مناسيب السدود والأنهار."
+            },
+            "light": "Clarity",
+            "shadow": "Control"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Uniting pumped-hydro engineering with volunteer municipal brigades locks Austria's 600h reserve firmly into community hands.",
+          "es": "Unir hidráulica reversible con bomberos voluntarios entrega la reserva de 600h a manos vecinales.",
+          "ar": "يضع توحيد هندسة الضخ المائي مع فرق الإطفاء التطوعية رصيد الـ 600 ساعة في أيدي المجتمعات."
+        },
+        "actionCardTitle": {
+          "en": "Check local river & alpine warning drills",
+          "es": "Revisa avisos fluviales y de aludes en tu valle",
+          "ar": "راجع خطط إنذار الأنهار والانهيارات المحلية"
+        },
+        "actionCardStep": {
+          "en": "Confirm your town's siren test schedule and volunteer fire station alerts so warnings stay clear offline.",
+          "es": "Anota el calendario local de pruebas de sirenas y el canal de tu cuerpo local de bomberos.",
+          "ar": "تحقق من جدول تجارب الصفارات وقنوات الدفاع المدني المحلي في بلدتك."
+        },
+        "pledgeLabel": {
+          "en": "I'll back unified river & hydro oversight",
+          "es": "Apoyaré supervisión unificada de ríos y presas",
+          "ar": "سأدعم إشرافاً موحداً للأنهار والسدود"
+        },
+        "transcript": {
+          "en": "Uniting pumped-hydro engineering with volunteer municipal brigades locks Austria's 600h reserve firmly into community hands.",
+          "es": "Unir hidráulica reversible con bomberos voluntarios entrega la reserva de 600h a manos vecinales.",
+          "ar": "يضع توحيد هندسة الضخ المائي مع فرق الإطفاء التطوعية رصيد الـ 600 ساعة في أيدي المجتمعات."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Verbund hydropower and Euregio warning centers anchor active Austrian seasonal hazard coordination today.",
+          "es": "Verbund y centros Euregio sostienen hoy una coordinación activa ante crecidas y nevadas en Austria.",
+          "ar": "ترسّخ شبكة فيربوند ومراكز يوريجيو التنسيق الفعلي لمخاطر الأنهار والثلوج اليوم."
+        },
+        "observedMetric": null,
+        "source": "Verbund Hydropower & Flood Management",
+        "sourceUrl": "https://www.verbund.com/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "Verbund Hydropower & Flood Management",
+          "url": "https://www.verbund.com/",
+          "note": "Clean storage utility participating in river-basin flood buffering."
+        },
+        {
+          "title": "Euregio Alpine Hazard Reporting",
+          "url": "https://www.avalanche.report/",
+          "note": "Public cooperative observation network preventing winter isolation."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Austria civic & scholarly review",
+        "es": "Abierto a revisión cívica en Austria",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Austria"
+      },
+      "status": "review_open"
+    }
+  }
+}

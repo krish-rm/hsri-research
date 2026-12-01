@@ -1,5 +1,12 @@
 import type { TranslationDict } from './en';
-import type { HeritageIndexEntry, PlayableHeritageWish } from '../lib/heritageTypes';
+import type {
+  CountryDomainEntry,
+  CountryDomainPack,
+  CountryLocaleHook,
+  DoorId,
+  HeritageIndexEntry,
+  PlayableHeritageWish
+} from '../lib/heritageTypes';
 import type { WishItem } from '../components/WishPlayer.svelte';
 import type { LocaleKey } from './locales';
 
@@ -96,26 +103,58 @@ export function resolveHeritageMeta(
   };
 }
 
+export function resolveCountryDomainMeta(
+  pack: CountryDomainPack,
+  doorId: DoorId,
+  loc: LocaleKey,
+  localeHook: CountryLocaleHook | null
+) {
+  const entry: CountryDomainEntry = pack.domains[doorId];
+  const dHook = localeHook?.domains?.[doorId];
+  return {
+    originRegion: pickBaseLText(pack.countryTradition.originRegion, loc),
+    traditionLabel:
+      localeHook?.traditionLabel ??
+      dHook?.traditionLabel ??
+      pickBaseLText(pack.countryTradition.traditionLabel, loc),
+    originNote: localeHook?.originNote ?? pickBaseLText(pack.countryTradition.originNote, loc),
+    chipTitle: dHook?.chipTitle ?? pickBaseLText(entry.chipTitle, loc),
+    title: dHook?.title ?? pickBaseLText(entry.title, loc),
+    summary: dHook?.summary ?? pickBaseLText(entry.summary, loc),
+    dependencyLabel: dHook?.dependencyLabel ?? pickBaseLText(entry.binding?.dependencyLabel, loc)
+  };
+}
+
 export function resolvePlayableWishCopy(
   wish: WishItem | PlayableHeritageWish,
   loc: LocaleKey,
-  pack: StoryLocalePack | null
+  pack: StoryLocalePack | null,
+  countryHook?: CountryLocaleHook | null
 ) {
   const isHeritage = 'isHeritage' in wish && wish.isHeritage;
-  const rawId = isHeritage ? wish.id.replace(/^heritage-/, '') : wish.id;
+  const rawId = isHeritage ? wish.id.replace(/^(?:heritage-|country-)/, '') : wish.id;
   const hOv = isHeritage ? pack?.heritage?.[rawId] : undefined;
   const wOv = !isHeritage ? pack?.wishes?.[rawId] : undefined;
   const ov = hOv ?? wOv;
+  const cDoorHook =
+    isHeritage && countryHook?.domains
+      ? countryHook.domains[wish.door as DoorId]
+      : undefined;
 
   return {
-    title: ov?.title ?? pickBaseLText(wish.title, loc),
-    doorTitle: ov?.doorTitle ?? pickBaseLText(wish.doorTitle, loc),
-    honestyNote: ov?.honestyNote ?? pickBaseLText(wish.honestyNote, loc),
+    title: cDoorHook?.title ?? ov?.title ?? pickBaseLText(wish.title, loc),
+    doorTitle: cDoorHook?.doorTitle ?? ov?.doorTitle ?? pickBaseLText(wish.doorTitle, loc),
+    honestyNote: cDoorHook?.honestyNote ?? ov?.honestyNote ?? pickBaseLText(wish.honestyNote, loc),
     traditionLabel: isHeritage
-      ? (hOv?.traditionLabel ?? pickBaseLText((wish as PlayableHeritageWish).traditionLabel, loc))
+      ? (countryHook?.traditionLabel ??
+          cDoorHook?.traditionLabel ??
+          hOv?.traditionLabel ??
+          pickBaseLText((wish as PlayableHeritageWish).traditionLabel, loc))
       : '',
     dependencyLabel: isHeritage
-      ? (hOv?.dependencyLabel ?? pickBaseLText((wish as PlayableHeritageWish).binding?.dependencyLabel, loc))
+      ? (cDoorHook?.dependencyLabel ??
+          hOv?.dependencyLabel ??
+          pickBaseLText((wish as PlayableHeritageWish).binding?.dependencyLabel, loc))
       : '',
     wonder: {
       text: ov?.wonder.text ?? pickBaseLText(wish.wonder.text, loc),
@@ -134,9 +173,12 @@ export function resolvePlayableWishCopy(
     },
     way: {
       text: ov?.way.text ?? pickBaseLText(wish.way.text, loc),
-      actionCardTitle: ov?.way.actionCardTitle ?? pickBaseLText(wish.way.actionCardTitle, loc),
-      actionCardStep: ov?.way.actionCardStep ?? pickBaseLText(wish.way.actionCardStep, loc),
-      pledgeLabel: ov?.way.pledgeLabel ?? pickBaseLText(wish.way.pledgeLabel, loc),
+      actionCardTitle:
+        cDoorHook?.actionCardTitle ?? ov?.way.actionCardTitle ?? pickBaseLText(wish.way.actionCardTitle, loc),
+      actionCardStep:
+        cDoorHook?.actionCardStep ?? ov?.way.actionCardStep ?? pickBaseLText(wish.way.actionCardStep, loc),
+      pledgeLabel:
+        cDoorHook?.pledgeLabel ?? ov?.way.pledgeLabel ?? pickBaseLText(wish.way.pledgeLabel, loc),
       transcript: ov?.way.transcript ?? pickBaseLText(wish.way.transcript, loc)
     },
     realityReason: ov?.realityMeter.reason ?? pickBaseLText(wish.realityMeter.reason, loc),

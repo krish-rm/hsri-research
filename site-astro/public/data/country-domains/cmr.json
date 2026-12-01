@@ -1,0 +1,976 @@
+{
+  "iso": "CMR",
+  "countryName": "Cameroon",
+  "countryTradition": {
+    "traditionLabel": {
+      "en": "Silicon Mountain, Ndop Cloth Guilds & Highland Bocage",
+      "es": "Monte Silicon, telas Ndop y cercos vivos del altiplano",
+      "ar": "جبل السيليكون ومنسوجات ندوب وسياجات المرتفعات"
+    },
+    "era": "living",
+    "originRegion": {
+      "en": "Cameroon",
+      "es": "Camerún",
+      "ar": "الكاميرون"
+    },
+    "originNote": {
+      "en": "Cameroon pairs Buea's Silicon Mountain engineers, Bamileke-Grassfields Ndop cloth, and hedged bocage farms with INS, Meteo Cameroon, and MINAC.",
+      "es": "Camerún une ingenieros del Monte Silicon en Buea, telas Ndop y cultivos cercados bocage con INS, Meteo y MINAC.",
+      "ar": "تجمع الكاميرون مهندسي جبل السيليكون في بويا ومنسوجات ندوب وسياجات المرتفعات مع المعهد الإحصائي والأرصاد والثقافة."
+    },
+    "sources": [
+      {
+        "title": "INS Cameroun (National Statistics Institute)",
+        "url": "https://ins-cameroun.cm/",
+        "note": "Publishing demographic, consumer-price, and ten-region household surveys."
+      },
+      {
+        "title": "Meteo Cameroon (Direction de la Météorologie)",
+        "url": "https://www.meteocameroon.gov.cm/",
+        "note": "Issuing monsoon, Adamawa-North, and Gulf of Guinea squall bulletins."
+      },
+      {
+        "title": "Ministry of Arts and Culture (MINAC)",
+        "url": "https://www.minac.gov.cm/",
+        "note": "Safeguarding Cameroonian living crafts, festivals, and regional heritage."
+      }
+    ]
+  },
+  "domains": {
+    "mysteries": {
+      "id": "cmr-mysteries",
+      "door": "mysteries",
+      "icon": "chalkboard",
+      "doorTitle": {
+        "en": "Open Problems",
+        "es": "Problemas Abiertos",
+        "ar": "مشكلات مفتوحة"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Silicon Mountain, Ndop Cloth Guilds & Highland Bocage",
+        "es": "Monte Silicon, telas Ndop y cercos vivos del altiplano",
+        "ar": "جبل السيليكون ومنسوجات ندوب وسياجات المرتفعات"
+      },
+      "chipTitle": {
+        "en": "Verify Wouri floods, Sahel rains & stats via Meteo & INS",
+        "es": "Validar crecidas del Wouri, lluvias y datos vía Meteo e INS",
+        "ar": "التحقق من فيضان ووري والأمطار والإحصاء عبر الأرصاد"
+      },
+      "title": {
+        "en": "Mount Cameroon, Wouri & Far North: gauges first",
+        "es": "Monte Camerún, Wouri y Extremo Norte: medición directa",
+        "ar": "جبل الكاميرون ونهر ووري والشمال الأقصى: القياس أولاً"
+      },
+      "summary": {
+        "en": "From Mount Cameroon volcanic rainfall to Douala estuary tides and Logone-Chari floods north, families need calm verified data.",
+        "es": "Desde lluvias en el Monte Camerún hasta mareas del Wouri y crecidas del Logone al norte hacen falta datos fiables.",
+        "ar": "من أمطار جبل الكاميرون ومدّ مصب ووري إلى فيضانات لوغون شمالاً، تحتاج الأسر لبياناتٍ واضحة وموثوقة."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Regional Coverage (2 of 4 baseline pillars tracked in Cameroon); comprehensive empirical readiness awaits testing.",
+        "es": "Cobertura regional (2 de 4 pilares base observados en Camerún); la nota empírica integral aguarda evaluación.",
+        "ar": "تغطية إقليمية (ركيزتان من أربع في الكاميرون)؛ والتقييم التجريبي الشامل ينتظر الدراسة الكاملة."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "discernment",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "Meteo Cameroon bulletins paired with INS baselines & bridge gauges",
+          "es": "Boletines de meteocameroon.gov.cm junto a cifras INS y reglas en puentes",
+          "ar": "نشرات meteocameroon.gov.cm مع جداول INS ومقاييس الجسور"
+        },
+        "safeguardChecklistIdx": 2
+      },
+      "atlasRefs": [
+        "SC-06",
+        "SC-14"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto listens near Maroua as a community station pairs a meteocameroon.gov.cm rainfall bulletin with painted Logone river markers.",
+          "es": "Toto escucha cerca de Maroua combinar el boletín de meteocameroon.gov.cm con marcas pintadas en puentes del Logone.",
+          "ar": "يستمع توتو قرب ماروا إلى إذاعةٍ تجمع نشرة meteocameroon.gov.cm مع علامات منسوب نهر لوغون بدقة."
+        },
+        "totoLine": {
+          "en": "Toto: Meteo Cameroon alert & river post matched.",
+          "es": "Toto: Boletín Meteo y regla fluvial coincidieron.",
+          "ar": "توتو: تطابق تنبيه الأرصاد ومقياس النهر بوضوح."
+        },
+        "transcript": {
+          "en": "Toto listens near Maroua as a community station pairs a meteocameroon.gov.cm rainfall bulletin with painted Logone river markers.",
+          "es": "Toto escucha cerca de Maroua combinar el boletín de meteocameroon.gov.cm con marcas pintadas en puentes del Logone.",
+          "ar": "يستمع توتو قرب ماروا إلى إذاعةٍ تجمع نشرة meteocameroon.gov.cm مع علامات منسوب نهر لوغون بدقة."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Recycled Douala flood footage and alarming Logone dike rumors spread fast down phones before checking meteocameroon.gov.cm.",
+          "es": "Videos reciclados de inundaciones en Duala y rumores del Logone corren antes de verificar meteocameroon.gov.cm.",
+          "ar": "تنتشر مقاطع قديمة لسيول دوالا وشائعات سدود لوغون على الهواتف قبل مراجعة meteocameroon.gov.cm."
+        },
+        "transcript": {
+          "en": "Recycled Douala flood footage and alarming Logone dike rumors spread fast down phones before checking meteocameroon.gov.cm.",
+          "es": "Videos reciclados de inundaciones en Duala y rumores del Logone corren antes de verificar meteocameroon.gov.cm.",
+          "ar": "تنتشر مقاطع قديمة لسيول دوالا وشائعات سدود لوغون على الهواتف قبل مراجعة meteocameroon.gov.cm."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do Logone rice growers, Littoral port towns, and Bamenda highlands verify heavy rain and household numbers?",
+          "es": "¿Cómo verifican arroceros del Logone, barrios del Litoral y tierras altas de Bamenda lluvias y cifras oficiales?",
+          "ar": "كيف يتحقق مزارعو أرز لوغون وموانئ دوالا ومرتفعات بامندا من الأمطار والأرقام الرسمية دون شائعات؟"
+        },
+        "transcript": {
+          "en": "How do Logone rice growers, Littoral port towns, and Bamenda highlands verify heavy rain and household numbers?",
+          "es": "¿Cómo verifican arroceros del Logone, barrios del Litoral y tierras altas de Bamenda lluvias y cifras oficiales?",
+          "ar": "كيف يتحقق مزارعو أرز لوغون وموانئ دوالا ومرتفعات بامندا من الأمطار والأرقام الرسمية دون شائعات؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Anchor regional squall, drought, and monsoon watches directly at meteocameroon.gov.cm.",
+              "es": "Basar alertas de tormenta, sequía y lluvias regionales directamente en meteocameroon.gov.cm.",
+              "ar": "الاعتماد في تحذيرات العواصف والجفاف والأمطار الموسمية مباشرةً على meteocameroon.gov.cm."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Cross-check ten-region household, market price, and farm baselines openly at ins-cameroun.cm.",
+              "es": "Contrastar cifras de hogares, precios y cultivos por región abiertamente en ins-cameroun.cm.",
+              "ar": "مطابقة بيانات الأسر والأسعار والزراعة عبر الأقاليم العشرة بشفافية في ins-cameroun.cm."
+            },
+            "light": "Wisdom",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Keep local radio forecasts in French, English, Fulfulde, Ewondo, and Duala beside river posts.",
+              "es": "Conservar avisos radiales en francés, inglés, fulfulde, ewondo y duala junto a escalas fluviales.",
+              "ar": "صون البث الإذاعي بالفرنسية والإنجليزية والفولفولدي والإيونودو والدوالا بجانب مقاييس الأنهار."
+            },
+            "light": "Foresight",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Pairing Meteo Cameroon bulletins with INS baselines and multilingual town radio turns monsoon panic into calm readiness.",
+          "es": "Unir avisos de meteocameroon.gov.cm con tablas ins-cameroun.cm y radios locales transforma pánico en prevención.",
+          "ar": "يحوّل ربط نشرات meteocameroon.gov.cm بجداول ins-cameroun.cm والإذاعات المحلية الذعرَ إلى استعدادٍ هادئ."
+        },
+        "actionCardTitle": {
+          "en": "Check Meteo Cameroon & INS regional data",
+          "es": "Consulta avisos en Meteo Cameroon y datos INS",
+          "ar": "راجع تنبيهات الأرصاد الكاميرونية وبيانات INS"
+        },
+        "actionCardStep": {
+          "en": "Verify seasonal weather alerts at meteocameroon.gov.cm alongside statistics on ins-cameroun.cm.",
+          "es": "Verifica avisos meteorológicos en meteocameroon.gov.cm junto a cifras regionales en ins-cameroun.cm.",
+          "ar": "تحقق من نشرات الطقس في meteocameroon.gov.cm مع الإحصاءات الإقليمية في ins-cameroun.cm."
+        },
+        "pledgeLabel": {
+          "en": "I'll verify Cameroon alerts via Meteo & INS",
+          "es": "Confirmaré avisos y datos vía Meteo Cameroon e INS",
+          "ar": "سأتحقق من التنبيهات عبر الأرصاد الكاميرونية وINS"
+        },
+        "transcript": {
+          "en": "Pairing Meteo Cameroon bulletins with INS baselines and multilingual town radio turns monsoon panic into calm readiness.",
+          "es": "Unir avisos de meteocameroon.gov.cm con tablas ins-cameroun.cm y radios locales transforma pánico en prevención.",
+          "ar": "يحوّل ربط نشرات meteocameroon.gov.cm بجداول ins-cameroun.cm والإذاعات المحلية الذعرَ إلى استعدادٍ هادئ."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Meteo Cameroon synoptic teams, INS Cameroun survey offices, and multilingual community radios inform all ten regions today.",
+          "es": "Equipos sinópticos de Meteo, oficinas del INS y radios multilingües informan hoy a las diez regiones.",
+          "ar": "تواصل فرق الأرصاد الكاميرونية ومكاتب المعهد الإحصائي والإذاعات المحلية خدمة الأقاليم العشرة اليوم."
+        },
+        "observedMetric": null,
+        "source": "Meteo Cameroon Operational Forecasts",
+        "sourceUrl": "https://www.meteocameroon.gov.cm/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "Meteo Cameroon Operational Forecasts",
+          "url": "https://www.meteocameroon.gov.cm/",
+          "note": "Publishing daily rain, wind, and climate outlooks across ten regions."
+        },
+        {
+          "title": "INS Cameroun Regional Surveys",
+          "url": "https://ins-cameroun.cm/",
+          "note": "Tracking regional agricultural production, prices, and living standards."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Cameroon civic & scholarly review",
+        "es": "Abierto a revisión cívica en Cameroon",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Cameroon"
+      },
+      "status": "review_open"
+    },
+    "gadgets": {
+      "id": "cmr-gadgets",
+      "door": "gadgets",
+      "icon": "pocket",
+      "doorTitle": {
+        "en": "Everyday Technologies",
+        "es": "Tecnologías Cotidianas",
+        "ar": "تقنيات يومية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Silicon Mountain, Ndop Cloth Guilds & Highland Bocage",
+        "es": "Monte Silicon, telas Ndop y cercos vivos del altiplano",
+        "ar": "جبل السيليكون ومنسوجات ندوب وسياجات المرتفعات"
+      },
+      "chipTitle": {
+        "en": "Keep clinic solar, CFA cash & drying barns",
+        "es": "Solar clínico, efectivo CFA y secadores de café",
+        "ar": "بقاء شمسية العيادات ونقد CFA ومجففات القهوة والكاكاو"
+      },
+      "title": {
+        "en": "Clinic Solar, CFA Cash & Cocoa-Coffee Dryers: steady power",
+        "es": "Solar clínico, CFA y secadores solares: calma diaria",
+        "ar": "شمسية العيادات ونقد CFA ومجففات الحصاد: ثبات يومي"
+      },
+      "summary": {
+        "en": "Mobile wallets lead daily payments in Yaoundé and Douala, yet Adamawa ranches and Bakassi creeks rely on local solar backups.",
+        "es": "Pagos móviles crecen en Yaundé y Duala, pero ganaderías de Adamawa y calas de Bakassi dependen de apoyo solar.",
+        "ar": "تنتشر المحافظ الهاتفية في ياوندي ودوالا، غير أن مزارع أداماوة ومراكز القرى النائية تعتمد على الطاقة الشمسية."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Autonomous rural health-post solar fridges, CFA notes, paper vaccination booklets, and raised solar cacao-coffee dryers hold calm.",
+        "es": "Neveras solares rurales, billetes CFA, cartillas impresas y secadores elevados de cacao-café dan firmeza.",
+        "ar": "تحفظ الثلاجات الشمسية الريفية وأوراق CFA وبطاقات التطعيم الورقية ومجففات الكاكاو والبن الشمسية السكينة."
+      },
+      "shadowTag": "Dependence",
+      "binding": {
+        "primary": "t_half",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "Rural clinic solar cold-chains, CFA notes & raised cocoa dryers",
+          "es": "Cadena solar en clínicas, billetes CFA y secadores elevados de cacao",
+          "ar": "تبريد شمسي بالعيادات ونقد CFA ومجففات كاكاو مرتفعة"
+        },
+        "safeguardChecklistIdx": 0
+      },
+      "atlasRefs": [
+        "SC-19",
+        "SC-20"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto watches growers near Bafoussam slide clean wooden cacao-coffee drying trays under poly-roof sheds while paying transporters in CFA.",
+          "es": "Toto ve cerca de Bafoussam deslizar bandejas limpias de café y cacao bajo techo mientras pagan fletes en efectivo CFA.",
+          "ar": "يشاهد توتو مزارعين قرب بافوسام يرتبون صواني البن والكاكاو النظيفة تحت أسقفٍ شمسية ويدفعون بنقد CFA."
+        },
+        "totoLine": {
+          "en": "Toto: Solar clinic fridge & cacao tray shed held firm.",
+          "es": "Toto: Nevera solar y secador techado resistieron bien.",
+          "ar": "توتو: الثلاجة الشمسية ومجفف الكاكاو المسقوف عملا بثبات."
+        },
+        "transcript": {
+          "en": "Toto watches growers near Bafoussam slide clean wooden cacao-coffee drying trays under poly-roof sheds while paying transporters in CFA.",
+          "es": "Toto ve cerca de Bafoussam deslizar bandejas limpias de café y cacao bajo techo mientras pagan fletes en efectivo CFA.",
+          "ar": "يشاهد توتو مزارعين قرب بافوسام يرتبون صواني البن والكاكاو النظيفة تحت أسقفٍ شمسية ويدفعون بنقد CFA."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Rainy-season lightning drops mobile-money towers across forest feeder towns while open ground drying spoils beans rapidly.",
+          "es": "Rayos de temporada tumban antenas de pagos móviles mientras el secado en tierra sin techo estropea granos.",
+          "ar": "تعطل صواعق الأمطار أبراج الدفع الهاتفي فيما يُفسد التبليل حبوب الكاكاو والبن المكشوفة."
+        },
+        "transcript": {
+          "en": "Rainy-season lightning drops mobile-money towers across forest feeder towns while open ground drying spoils beans rapidly.",
+          "es": "Rayos de temporada tumban antenas de pagos móviles mientras el secado en tierra sin techo estropea granos.",
+          "ar": "تعطل صواعق الأمطار أبراج الدفع الهاتفي فيما يُفسد التبليل حبوب الكاكاو والبن المكشوفة."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do West Highlands coffee farmers, East forest clinics, and North cattle towns hold energy and commerce steady?",
+          "es": "¿Cómo sostienen cafetaleros del Oeste, clínicas forestales del Este y mercados del Norte frío y cobros sin red?",
+          "ar": "كيف يحافظ مزارعو بن الغرب وعيادات الغابات والشمال على التبريد والتبادل بلا شبكة؟"
+        },
+        "transcript": {
+          "en": "How do West Highlands coffee farmers, East forest clinics, and North cattle towns hold energy and commerce steady?",
+          "es": "¿Cómo sostienen cafetaleros del Oeste, clínicas forestales del Este y mercados del Norte frío y cobros sin red?",
+          "ar": "كيف يحافظ مزارعو بن الغرب وعيادات الغابات والشمال على التبريد والتبادل بلا شبكة؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Equip rural health centers from East to Far North with autonomous solar-battery cold chains.",
+              "es": "Equipar centros de salud rurales del Este al Extremo Norte con frío solar autónomo y baterías.",
+              "ar": "تجهيز المراكز الصحية من الشرق إلى الشمال الأقصى بسلاسل تبريد شمسية وبطاريات مستقلة."
+            },
+            "light": "Capability",
+            "shadow": "Control"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Keep CFA Franc notes and printed health booklets accepted alongside mobile money networks.",
+              "es": "Mantener billetes CFA y cartillas médicas impresas aceptados junto a billeteras móviles.",
+              "ar": "إبقاء أوراق الفرنك CFA ودفاتر الصحة الورقية مقبولةً بجانب المحافظ الهاتفية."
+            },
+            "light": "Fairness",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Expand raised solar-ventilated cocoa-coffee drying sheds and battery FM receivers.",
+              "es": "Ampliar secadores elevados ventilados solares para cacao-café y radios comunitarias con pilas.",
+              "ar": "توسيع مجففات الكاكاو والبن الشمسية المرتفعة المهواة وأجهزة الراديو بالبطاريات."
+            },
+            "light": "Foresight",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Solar cold chains paired with CFA banknotes and solar cocoa dryers hold Cameroon steady across forest, highland, and Sahel zones.",
+          "es": "Frío solar junto a efectivo CFA y secadores solares protege selva, altiplano y Sahel por igual.",
+          "ar": "يصون التبريد الشمسي مع أوراق CFA ومجففات الكاكاو الشمسية الغابات والمرتفعات والساحل معاً."
+        },
+        "actionCardTitle": {
+          "en": "Keep paper card, CFA cash & raised solar dryer",
+          "es": "Conserva cartilla impresa, efectivo CFA y secador solar",
+          "ar": "احتفظ بالبطاقة الورقية ونقد CFA ومجفف الشمسية"
+        },
+        "actionCardStep": {
+          "en": "Review regional energy and living baselines at ins-cameroun.cm alongside rainfall outlooks on meteocameroon.gov.cm.",
+          "es": "Revisa energía y condiciones en ins-cameroun.cm junto a pronósticos de lluvia en meteocameroon.gov.cm.",
+          "ar": "راجع مؤشرات الطاقة والريف في ins-cameroun.cm وتوقعات الأمطار في meteocameroon.gov.cm."
+        },
+        "pledgeLabel": {
+          "en": "I'll back autonomous clinic solar & CFA access",
+          "es": "Apoyaré solar clínico autónomo y pagos con CFA y móvil",
+          "ar": "سأدعم شمسية العيادات المستقلة وتكامل النقد والهاتف"
+        },
+        "transcript": {
+          "en": "Solar cold chains paired with CFA banknotes and solar cocoa dryers hold Cameroon steady across forest, highland, and Sahel zones.",
+          "es": "Frío solar junto a efectivo CFA y secadores solares protege selva, altiplano y Sahel por igual.",
+          "ar": "يصون التبريد الشمسي مع أوراق CFA ومجففات الكاكاو الشمسية الغابات والمرتفعات والساحل معاً."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Regional solar health units, community tontine cash reserves, and Bafoussam-South West cocoa sheds work steadily today.",
+          "es": "Unidades sanitarias solares, reservas tontine en efectivo y secadores en Bafoussam-Suroeste operan hoy.",
+          "ar": "تعمل الوحدات الصحية الشمسية وصناديق التونتين ومجففات بافوسام والجنوب الغربي بنشاط اليوم."
+        },
+        "observedMetric": null,
+        "source": "INS Cameroun Energy & Households",
+        "sourceUrl": "https://ins-cameroun.cm/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "INS Cameroun Energy & Households",
+          "url": "https://ins-cameroun.cm/",
+          "note": "Tracking regional electricity reliability and rural household infrastructure."
+        },
+        {
+          "title": "Meteo Cameroon Harvest Drying Advisories",
+          "url": "https://www.meteocameroon.gov.cm/",
+          "note": "Issuing seasonal dry-window guidance for western coffee and forest cocoa belts."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Cameroon civic & scholarly review",
+        "es": "Abierto a revisión cívica en Cameroon",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Cameroon"
+      },
+      "status": "review_open"
+    },
+    "epic": {
+      "id": "cmr-epic",
+      "door": "epic",
+      "icon": "eye",
+      "doorTitle": {
+        "en": "Transformative Powers",
+        "es": "Poderes Transformadores",
+        "ar": "قدرات تحولية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Silicon Mountain, Ndop Cloth Guilds & Highland Bocage",
+        "es": "Monte Silicon, telas Ndop y cercos vivos del altiplano",
+        "ar": "جبل السيليكون ومنسوجات ندوب وسياجات المرتفعات"
+      },
+      "chipTitle": {
+        "en": "Connect Buea Silicon Mountain, tontines & women farms",
+        "es": "Unir Monte Silicon de Buea, tontines y cultivos rurales",
+        "ar": "ربط جبل السيليكون في بويا وصناديق التونتين والمزارعات"
+      },
+      "title": {
+        "en": "Silicon Mountain & Women Tontines: dignified lift",
+        "es": "Monte Silicon y tontines femeninas: impulso justo",
+        "ar": "جبل السيليكون وصناديق التونتين: نمو كريم"
+      },
+      "summary": {
+        "en": "Buea's Silicon Mountain and Yaoundé-Douala engineers share Cameroon with lively women *tontine* savings circles and cocoa co-ops.",
+        "es": "Ingenieros de Monte Silicon en Buea y Yaundé-Duala conviven con tontines femeninas y cooperativas cacaoteras.",
+        "ar": "يتكامل مهندسو جبل السيليكون في بويا وياوندي ودوالا مع جمعيات الادخار النسائية التونتين وتعاونيات الكاكاو."
+      },
+      "honestyLabel": "Possible soon",
+      "honestyNote": {
+        "en": "Regional Coverage (2 of 4 baseline pillars); clear bilingual plus Fulfulde/Ewondo appeals and agro-tech broaden shared wealth.",
+        "es": "Cobertura regional (2 de 4 pilares); apelación clara bilingüe y en lenguas locales más agrotech reparten valor.",
+        "ar": "تغطية إقليمية (ركيزتان من أربع)؛ وتدعم مراجعة التظلم باللغات المحلية والتقنية الزراعية توزيع الثروة."
+      },
+      "shadowTag": "Control",
+      "binding": {
+        "primary": "p8_post_labor",
+        "secondary": "governance",
+        "dependencyLabel": {
+          "en": "Clear French-English-Fulfulde-Ewondo appeals plus Silicon Mountain skills",
+          "es": "Apelación clara en francés, inglés, fulfulde y ewondo más formación técnica",
+          "ar": "مراجعة واضحة بالفرنسية والإنجليزية والفولفولدي والإيونودو مع مهارات جبل السيليكون"
+        },
+        "safeguardChecklistIdx": 4
+      },
+      "atlasRefs": [
+        "SC-09",
+        "SC-12"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto watches a Buea developer pair an offline voice-ledger app with a Bamileke women tontine recording bean weights transparently.",
+          "es": "Toto ve a una programadora en Buea vincular una libreta digital sin red a una tontine femenina pesando grano claro.",
+          "ar": "يشاهد توتو مبرمجةً في بويا تربط سجل مبيعات دون اتصال بصندوق تونتين نسائي يزن الحبوب بشفافية."
+        },
+        "totoLine": {
+          "en": "Toto: Offline tontine ledger gave women fair receipts.",
+          "es": "Toto: Libreta sin red dio recibos justos a socias.",
+          "ar": "توتو: حفظ السجل غير المتصل حقوقَ العضوات بوضوح."
+        },
+        "transcript": {
+          "en": "Toto watches a Buea developer pair an offline voice-ledger app with a Bamileke women tontine recording bean weights transparently.",
+          "es": "Toto ve a una programadora en Buea vincular una libreta digital sin red a una tontine femenina pesando grano claro.",
+          "ar": "يشاهد توتو مبرمجةً في بويا تربط سجل مبيعات دون اتصال بصندوق تونتين نسائي يزن الحبوب بشفافية."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Opaque delivery-platform locks and rigid fintech scoring drop moto-taxi drivers and rural co-ops without readable explanation.",
+          "es": "Bloqueos opacos en apps y puntajes rígidos excluyen mototaxis y cooperativas sin explicación clara bilingüe.",
+          "ar": "يُقصي الحظر التطبيقي ومرشحات القروض الآلية سائقي الدراجات والتعاونيات دون تفسير مقروء."
+        },
+        "transcript": {
+          "en": "Opaque delivery-platform locks and rigid fintech scoring drop moto-taxi drivers and rural co-ops without readable explanation.",
+          "es": "Bloqueos opacos en apps y puntajes rígidos excluyen mototaxis y cooperativas sin explicación clara bilingüe.",
+          "ar": "يُقصي الحظر التطبيقي ومرشحات القروض الآلية سائقي الدراجات والتعاونيات دون تفسير مقروء."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How can Cameroon connect Silicon Mountain software builders with village tontines, western farms, and transparent credit?",
+          "es": "¿Cómo enlaza Camerún desarrolladores del Monte Silicon con tontines rurales, fincas del Oeste y crédito claro?",
+          "ar": "كيف تصل الكاميرون مبرمجي جبل السيليكون بصناديق التونتين ومزارع الغرب وقروضٍ شفافة؟"
+        },
+        "transcript": {
+          "en": "How can Cameroon connect Silicon Mountain software builders with village tontines, western farms, and transparent credit?",
+          "es": "¿Cómo enlaza Camerún desarrolladores del Monte Silicon con tontines rurales, fincas del Oeste y crédito claro?",
+          "ar": "كيف تصل الكاميرون مبرمجي جبل السيليكون بصناديق التونتين ومزارع الغرب وقروضٍ شفافة؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Expand vocational engineering fellowships uniting Buea-Douala code labs with solar agro-processing.",
+              "es": "Ampliar becas técnicas que unan laboratorios de Buea-Duala con agroproceso solar en regiones.",
+              "ar": "توسيع الزمالات الهندسية التي تربط مختبرات بويا ودوالا بالتصنيع الزراعي الشمسي في الأقاليم."
+            },
+            "light": "Capability",
+            "shadow": "Power"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Require readable English, French, Fulfulde, and Ewondo appeals in gig platforms and microcredit.",
+              "es": "Exigir apelación legible en inglés, francés, fulfulde y ewondo en apps laborales y microcrédito.",
+              "ar": "إلزام مسارات تظلم مقروءة بالإنجليزية والفرنسية والفولفولدي والإيونودو في المنصات والقروض."
+            },
+            "light": "Clarity",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Back women *tontine* savings circles and cocoa-cassava cooperatives with offline open receipts.",
+              "es": "Respaldar tontines femeninas y cooperativas de cacao-yuca con recibos abiertos sin conexión.",
+              "ar": "دعم جمعيات التونتين النسائية وتعاونيات الكاكاو والكسافا بوصولات مفتوحة تعمل دون اتصال."
+            },
+            "light": "Fairness",
+            "shadow": "Truth"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Silicon Mountain youth tooling joined with women tontine mutual aid and clear multilingual appeals spread prosperity fairly.",
+          "es": "Herramientas de Monte Silicon junto a tontines femeninas y apelaciones claras reparten prosperidad con equidad.",
+          "ar": "يرسخ اقتران أدوات شباب بويا بتعاونيات التونتين النسائية ووضوح التظلم الازدهارَ العادل."
+        },
+        "actionCardTitle": {
+          "en": "Back Silicon Mountain & clear tontine tools",
+          "es": "Apoya Monte Silicon y recibos claros en tontines",
+          "ar": "ادعم شباب بويا وأدوات التونتين الشفافة"
+        },
+        "actionCardStep": {
+          "en": "Explore youth employment, prices, and regional enterprises at ins-cameroun.cm alongside crafts on minac.gov.cm.",
+          "es": "Explora empleo y empresas regionales en ins-cameroun.cm junto a oficios culturales en minac.gov.cm.",
+          "ar": "استكشف مؤشرات العمل والمشاريع في ins-cameroun.cm والحرف الوطنية على minac.gov.cm."
+        },
+        "pledgeLabel": {
+          "en": "I'll back Silicon Mountain guilds & tontine transparency",
+          "es": "Apoyaré talento de Buea y transparencia en tontines",
+          "ar": "سأدعم مواهب بويا وشفافية صناديق التونتين"
+        },
+        "transcript": {
+          "en": "Silicon Mountain youth tooling joined with women tontine mutual aid and clear multilingual appeals spread prosperity fairly.",
+          "es": "Herramientas de Monte Silicon junto a tontines femeninas y apelaciones claras reparten prosperidad con equidad.",
+          "ar": "يرسخ اقتران أدوات شباب بويا بتعاونيات التونتين النسائية ووضوح التظلم الازدهارَ العادل."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Possible soon",
+        "reason": {
+          "en": "Buea Silicon Mountain hubs, Yaoundé-Douala engineering campuses, and ubiquitous Cameroonian women tontines drive initiative today.",
+          "es": "Polos del Monte Silicon en Buea, campus en Yaundé-Duala y tontines femeninas impulsan iniciativa hoy.",
+          "ar": "تقود حاضنات جبل السيليكون وجامعات ياوندي ودوالا وصناديق التونتين النسائية المبادرة اليوم."
+        },
+        "observedMetric": null,
+        "source": "INS Cameroun Workforce & Enterprises",
+        "sourceUrl": "https://ins-cameroun.cm/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "INS Cameroun Workforce & Enterprises",
+          "url": "https://ins-cameroun.cm/",
+          "note": "Tracking youth employment, agricultural co-ops, and regional enterprise."
+        },
+        {
+          "title": "MINAC Artisan & Cultural Economy",
+          "url": "https://www.minac.gov.cm/",
+          "note": "Supporting craft guilds, heritage industries, and regional festivals."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Cameroon civic & scholarly review",
+        "es": "Abierto a revisión cívica en Cameroon",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Cameroon"
+      },
+      "status": "review_open"
+    },
+    "movie": {
+      "id": "cmr-movie",
+      "door": "movie",
+      "icon": "frame",
+      "doorTitle": {
+        "en": "Culture & Creativity",
+        "es": "Cultura y Creatividad",
+        "ar": "الثقافة والإبداع"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Silicon Mountain, Ndop Cloth Guilds & Highland Bocage",
+        "es": "Monte Silicon, telas Ndop y cercos vivos del altiplano",
+        "ar": "جبل السيليكون ومنسوجات ندوب وسياجات المرتفعات"
+      },
+      "chipTitle": {
+        "en": "Credit Ndop cloth, Foumban brass & 250+ tongues",
+        "es": "Citar telas Ndop, bronce de Foumban y más de 250 lenguas",
+        "ar": "نسبة قماش ندوب ونحاس فومبان ولغات الكاميرون لأهلها"
+      },
+      "title": {
+        "en": "Ndop Indigo, Foumban Bronze & Makossa: honored",
+        "es": "Índigo Ndop, bronce de Foumban y Makossa: autoría",
+        "ar": "نيلي ندوب وبرونز فومبان والماكوسا: أصالة موثقة"
+      },
+      "summary": {
+        "en": "Bamenda-West *Ndop* indigo resist-cloth, Foumban Bamoun script & bronze guilds, and Makossa-Bikutsi rhythms span 250+ languages.",
+        "es": "Telas índigo Ndop del altiplano, escritura y bronces de Foumban, Makossa y Bikutsi abarcan más de 250 lenguas.",
+        "ar": "تشمل منسوجات ندوب وخط وبرونز مملكة بامون في فومبان وإيقاعات الماكوسا والبيكوتسي أكثر من مئتين وخمسين لغة."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Explicit citation of Bamileke-Bamenda Ndop guilds, Foumban Bamoun Shümom scribes, and Bikutsi-Makossa elders blocks flat theft.",
+        "es": "Citar gremios Ndop del altiplano, escribas bamun de Foumban y maestros de Makossa-Bikutsi frena el plagio plano.",
+        "ar": "يمنع ذكر نقابات ندوب وخط شوموم في فومبان ورواد الماكوسا والبيكوتسي النسخَ المبتور."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "governance",
+        "secondary": "discernment",
+        "dependencyLabel": {
+          "en": "MINAC heritage registries plus multilingual books & town credits",
+          "es": "Registros de minac.gov.cm junto a textos multilingües y cita por pueblo",
+          "ar": "سجلات وزارة الثقافة مع كتب متعددة اللغات وذكر النقابة والبلدة"
+        },
+        "safeguardChecklistIdx": 3
+      },
+      "atlasRefs": [
+        "SC-16",
+        "SC-17"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto watches a Foumban bronze caster and a Nkambe weaver pair Shümom script calligraphy with Ndop geometric cloth stamps.",
+          "es": "Toto ve a un fundidor de Foumban y una tejedora de Nkambe unir caligrafía shümom y diseños geométricos Ndop.",
+          "ar": "يشاهد توتو صبّابَ برونز في فومبان ونساجةً من نكامبي يقرنان خط شوموم بزخارف قماش ندوب الهندسية."
+        },
+        "totoLine": {
+          "en": "Toto: Foumban Shümom & Ndop town kept credit.",
+          "es": "Toto: Escritura shümom y gremio Ndop conservaron cita.",
+          "ar": "توتو: حُفظ توثيق خط شوموم ونقابة ندوب."
+        },
+        "transcript": {
+          "en": "Toto watches a Foumban bronze caster and a Nkambe weaver pair Shümom script calligraphy with Ndop geometric cloth stamps.",
+          "es": "Toto ve a un fundidor de Foumban y una tejedora de Nkambe unir caligrafía shümom y diseños geométricos Ndop.",
+          "ar": "يشاهد توتو صبّابَ برونز في فومبان ونساجةً من نكامبي يقرنان خط شوموم بزخارف قماش ندوب الهندسية."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Automated art and music models replicate Ndop blue cloth, Foumban masks, and Makossa bass lines while erasing every clan name.",
+          "es": "Modelos imitan telas azules Ndop, máscaras de Foumban y ritmos Makossa omitiendo cada pueblo y linaje.",
+          "ar": "تنسخ الأدوات أقمشة ندوب وأقنعة فومبان وألحان الماكوسا دون ذكر القبيلة أو البلدة أو اللغة."
+        },
+        "transcript": {
+          "en": "Automated art and music models replicate Ndop blue cloth, Foumban masks, and Makossa bass lines while erasing every clan name.",
+          "es": "Modelos imitan telas azules Ndop, máscaras de Foumban y ritmos Makossa omitiendo cada pueblo y linaje.",
+          "ar": "تنسخ الأدوات أقمشة ندوب وأقنعة فومبان وألحان الماكوسا دون ذكر القبيلة أو البلدة أو اللغة."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How does Cameroon defend Bamoun Shümom archives, Ndop cloth guilds, Baka polyphony, and 250+ languages?",
+          "es": "¿Cómo defiende Camerún archivos shümom de Foumban, telas Ndop, polifonía baka y más de 250 lenguas vivas?",
+          "ar": "كيف تحمي الكاميرون مخطوطات شوموم في فومبان ونسيج ندوب وغناء باكا وأكثر من ٢٥٠ لغة؟"
+        },
+        "transcript": {
+          "en": "How does Cameroon defend Bamoun Shümom archives, Ndop cloth guilds, Baka polyphony, and 250+ languages?",
+          "es": "¿Cómo defiende Camerún archivos shümom de Foumban, telas Ndop, polifonía baka y más de 250 lenguas vivas?",
+          "ar": "كيف تحمي الكاميرون مخطوطات شوموم في فومبان ونسيج ندوب وغناء باكا وأكثر من ٢٥٠ لغة؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Credit the exact community—Bamenda-Bafoussam Ndop dyers, Foumban Shümom brass, Baka-Duala musicians.",
+              "es": "Citar comunidad exacta —tintoreros Ndop de Bamenda-Bafoussam, bronce de Foumban, músicos baka y duala—.",
+              "ar": "نسبة الإبداع بدقة لمجتمعه — صباغو ندوب ببامندا وبافوسام، نحاس فومبان، وموسيقيو باكا ودوالا."
+            },
+            "light": "Wisdom",
+            "shadow": "Control"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Keep offline primers and audio tales open in Fulfulde, Ewondo, Duala, Fe'fe', Bassa, English, and French.",
+              "es": "Mantener cartillas y relatos sonoros abiertos en fulfulde, ewondo, duala, fe'fe', bassa, inglés y francés.",
+              "ar": "إتاحة القواميس والحكايات دون اتصال بالفولفولدي والإيونودو والدوالا والباسا والإنجليزية والفرنسية."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Preserve MINAC regional museums, Foumban script archives, and town festival apprenticeships.",
+              "es": "Respaldar museos regionales del MINAC, archivos bamun en Foumban y escuelas festivas locales.",
+              "ar": "دعم متاحف minac.gov.cm الإقليمية وأرشيف خط فومبان وتلمذة الشباب في المهرجانات."
+            },
+            "light": "Fairness",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Exact attribution to Foumban, Ndop, and Baka stewards joined with offline Cameroonian primers preserves vibrant variety.",
+          "es": "Cita exacta a Foumban, Ndop y voces baka junto a libros locales sin conexión protege una diversidad única.",
+          "ar": "يصون التوثيق الدقيق لفومبان وندوب وتراث باكا مع الكتب المحلية تنوّعَ الكاميرون الثقافي."
+        },
+        "actionCardTitle": {
+          "en": "Credit Ndop guilds, Foumban & Cameroonian tongues",
+          "es": "Cita gremios Ndop, Foumban y lenguas locales",
+          "ar": "انسب فنون ندوب وفومبان ولغات الكاميرون لأهلها"
+        },
+        "actionCardStep": {
+          "en": "Explore national heritage initiatives at minac.gov.cm alongside regional demographics on ins-cameroun.cm.",
+          "es": "Consulta patrimonio nacional en minac.gov.cm junto a demografía regional en ins-cameroun.cm.",
+          "ar": "استكشف مبادرات التراث الوطني في minac.gov.cm والتنوع السكاني في ins-cameroun.cm."
+        },
+        "pledgeLabel": {
+          "en": "I'll credit Ndop dyers, Foumban & Cameroonian voices",
+          "es": "Citaré gremios Ndop, Foumban y lenguas del país",
+          "ar": "سأنسب التراث لنساجي ندوب وفومبان وأصوات الكاميرون"
+        },
+        "transcript": {
+          "en": "Exact attribution to Foumban, Ndop, and Baka stewards joined with offline Cameroonian primers preserves vibrant variety.",
+          "es": "Cita exacta a Foumban, Ndop y voces baka junto a libros locales sin conexión protege una diversidad única.",
+          "ar": "يصون التوثيق الدقيق لفومبان وندوب وتراث باكا مع الكتب المحلية تنوّعَ الكاميرون الثقافي."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Foumban Bamoun palace script workshops, West Highlands Ndop cloth centers, and MINAC heritage archives remain lively today.",
+          "es": "Talleres de escritura bamun en Foumban, centros Ndop del Oeste y archivos del MINAC siguen vivos hoy.",
+          "ar": "تعمل مشاغل خط بامون في فومبان ومراكز نسيج ندوب وأرشيفات وزارة الثقافة بنشاط اليوم."
+        },
+        "observedMetric": null,
+        "source": "Ministry of Arts and Culture (MINAC)",
+        "sourceUrl": "https://www.minac.gov.cm/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "Ministry of Arts and Culture (MINAC)",
+          "url": "https://www.minac.gov.cm/",
+          "note": "Archiving Cameroonian crafts, festivals, palace museums, and oral heritage."
+        },
+        {
+          "title": "INS Cameroun Linguistic & Regional Profile",
+          "url": "https://ins-cameroun.cm/",
+          "note": "Tracking national schooling and ten-region cultural diversity."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Cameroon civic & scholarly review",
+        "es": "Abierto a revisión cívica en Cameroon",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Cameroon"
+      },
+      "status": "review_open"
+    },
+    "world": {
+      "id": "cmr-world",
+      "door": "world",
+      "icon": "lamp",
+      "doorTitle": {
+        "en": "Public Good",
+        "es": "Bien Público",
+        "ar": "الصالح العام"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Silicon Mountain, Ndop Cloth Guilds & Highland Bocage",
+        "es": "Monte Silicon, telas Ndop y cercos vivos del altiplano",
+        "ar": "جبل السيليكون ومنسوجات ندوب وسياجات المرتفعات"
+      },
+      "chipTitle": {
+        "en": "Guard West Highlands bocage, Dja & Wouri mangroves",
+        "es": "Cuidar cercos bocage, selva del Dja y manglares del Wouri",
+        "ar": "حماية سياجات المرتفعات وغابة دجا ومانغروف ووري"
+      },
+      "title": {
+        "en": "Highland Bocage, Dja Forest & Wouri Mangroves: shield",
+        "es": "Cercos bocage, selva Dja y manglares Wouri: escudo",
+        "ar": "سياجات المرتفعات وغابة دجا ومانغروف ووري: درع الطبيعة"
+      },
+      "summary": {
+        "en": "Cameroon spans Far North Logone floodplains, Bamileke living-hedge *bocage* watersheds, the Dja rainforest, and Wouri mangroves.",
+        "es": "Camerún abarca llanuras del Logone, cercos vivos bocage del altiplano, selva del Dja y manglares del Wouri.",
+        "ar": "تضم الكاميرون سهول لوغون الشمالية وسياجات مرتفعات الغرب وغابات دجا ومانغروف مصب ووري."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Living agroforestry fences (*bocage*) prevent hillside mudslides while Dja forest guards and Wouri mangroves buffer floods cleanly.",
+        "es": "Cercos vivos agroforestales bocage frenan deslaves mientras guardas del Dja y manglares del Wouri amortiguan crecidas.",
+        "ar": "تمنع السياجات الشجرية الحية انزلاق تربة المرتفعات فيما تصون غابات دجا ومانغروف ووري السهول والساحل."
+      },
+      "shadowTag": "Dependence",
+      "binding": {
+        "primary": "infrastructure",
+        "secondary": "discernment",
+        "dependencyLabel": {
+          "en": "Bamileke bocage agroforestry hedges, Dja forest & Wouri mangroves",
+          "es": "Cercos vivos bocage del altiplano, selva Dja y manglares del Wouri",
+          "ar": "سياجات المرتفعات الحراجية وغابة دجا ومانغروف ووري"
+        },
+        "safeguardChecklistIdx": 1
+      },
+      "atlasRefs": [
+        "SC-14",
+        "SC-18"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto walks along a green raffia-and-fruit hedge grid above Bandjoun holding dark fertile mountain soil steady under heavy rain.",
+          "es": "Toto camina junto a setos verdes de rafia y frutales en Bandjoun que sujetan el suelo fértil bajo lluvias intensas.",
+          "ar": "يمشي توتو بجانب سياجٍ أخضر من الرافيا والأشجار المثمرة في باندجون يثبت تربة الجبل الخصبة تحت المطر."
+        },
+        "totoLine": {
+          "en": "Toto: Living bocage hedges stopped mountain erosion.",
+          "es": "Toto: Cercos vivos bocage frenaron erosión serrana.",
+          "ar": "توتو: أوقفت السياجات الخضراء انجرافَ تربة الجبل."
+        },
+        "transcript": {
+          "en": "Toto walks along a green raffia-and-fruit hedge grid above Bandjoun holding dark fertile mountain soil steady under heavy rain.",
+          "es": "Toto camina junto a setos verdes de rafia y frutales en Bandjoun que sujetan el suelo fértil bajo lluvias intensas.",
+          "ar": "يمشي توتو بجانب سياجٍ أخضر من الرافيا والأشجار المثمرة في باندجون يثبت تربة الجبل الخصبة تحت المطر."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Clearing mountain hedgerows and Wouri estuarine mangroves exposes steeper West hills to mudslides and Douala creeks to tides.",
+          "es": "Talar setos serranos y manglares del Wouri expone laderas occidentales a deslaves y barrios de Duala a mareas.",
+          "ar": "يعرض قلع السياجات الجبلية ومانغروف ووري المنحدراتِ للانزلاق وأحياء دوالا للفيضان."
+        },
+        "transcript": {
+          "en": "Clearing mountain hedgerows and Wouri estuarine mangroves exposes steeper West hills to mudslides and Douala creeks to tides.",
+          "es": "Talar setos serranos y manglares del Wouri expone laderas occidentales a deslaves y barrios de Duala a mareas.",
+          "ar": "يعرض قلع السياجات الجبلية ومانغروف ووري المنحدراتِ للانزلاق وأحياء دوالا للفيضان."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How can Cameroon defend Bamileke highland hedges, Dja-Lobéké rainforest corridors, Wouri mangroves, and Lake Chad waters?",
+          "es": "¿Cómo defiende Camerún setos del altiplano, corredores del Dja-Lobéké, manglares del Wouri y cuenca del Chad?",
+          "ar": "كيف تحمي الكاميرون سياجات المرتفعات وممرات غابة دجا-لوبيكي ومانغروف ووري وحوض تشاد؟"
+        },
+        "transcript": {
+          "en": "How can Cameroon defend Bamileke highland hedges, Dja-Lobéké rainforest corridors, Wouri mangroves, and Lake Chad waters?",
+          "es": "¿Cómo defiende Camerún setos del altiplano, corredores del Dja-Lobéké, manglares del Wouri y cuenca del Chad?",
+          "ar": "كيف تحمي الكاميرون سياجات المرتفعات وممرات غابة دجا-لوبيكي ومانغروف ووري وحوض تشاد؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Maintain traditional *bocage* raffia, kola, and fruit-tree hedge grids across West-Northwest hillsides.",
+              "es": "Conservar cuadrículas de setos vivos bocage con rafia, nuez de cola y frutales en laderas del Oeste.",
+              "ar": "الحفاظ على شبكات السياجات الحية من الرافيا والكولا والأشجار المثمرة على سفوح الغرب."
+            },
+            "light": "Capability",
+            "shadow": "Speed"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Restore Wouri-Douala estuarine mangroves and enforce zero-encroachment buffers around Dja & Campo Ma'an.",
+              "es": "Restaurar manglares del estuario del Wouri y resguardar corredores en reservas de Dja y Campo Ma'an.",
+              "ar": "استعادة مانغروف مصب ووري وحماية ممرات غابات دجا وكامبو مان."
+            },
+            "light": "Foresight",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Pair Far North Logone dike warnings with meteocameroon.gov.cm seasonal forecasts openly.",
+              "es": "Unir avisos de diques en el Logone del norte con pronósticos abiertos de meteocameroon.gov.cm.",
+              "ar": "ربط إنذارات سدود نهر لوغون شمالاً بتوقعات الطقس المفتوحة في meteocameroon.gov.cm."
+            },
+            "light": "Wisdom",
+            "shadow": "Control"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Mountain bocage hedgerows paired with Dja rainforest corridors and Wouri mangroves shield every ecological belt across Cameroon.",
+          "es": "Setos serranos bocage junto a selvas del Dja y manglares del Wouri protegen cada piso ecológico de Camerún.",
+          "ar": "تحمي السياجات الجبلية مع ممرات غابة دجا ومانغروف ووري كلَّ نطاق بيئي في الكاميرون."
+        },
+        "actionCardTitle": {
+          "en": "Follow Meteo Cameroon flood & INS ecology stats",
+          "es": "Sigue alertas de lluvia Meteo y datos INS",
+          "ar": "تابع تنبيهات الأرصاد الكاميرونية وبيانات INS"
+        },
+        "actionCardStep": {
+          "en": "Monitor basin rains at meteocameroon.gov.cm alongside regional resource trends on ins-cameroun.cm.",
+          "es": "Consulta lluvias por cuenca en meteocameroon.gov.cm junto a estadísticas en ins-cameroun.cm.",
+          "ar": "راقب أمطار الأحواض في meteocameroon.gov.cm ومؤشرات الموارد في ins-cameroun.cm."
+        },
+        "pledgeLabel": {
+          "en": "I'll back highland bocage hedges & Wouri mangroves",
+          "es": "Apoyaré setos bocage serranos y manglares del Wouri",
+          "ar": "سأدعم السياجات الجبلية الحية ومانغروف مصب ووري"
+        },
+        "transcript": {
+          "en": "Mountain bocage hedgerows paired with Dja rainforest corridors and Wouri mangroves shield every ecological belt across Cameroon.",
+          "es": "Setos serranos bocage junto a selvas del Dja y manglares del Wouri protegen cada piso ecológico de Camerún.",
+          "ar": "تحمي السياجات الجبلية مع ممرات غابة دجا ومانغروف ووري كلَّ نطاق بيئي في الكاميرون."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Bandjoun-Bafoussam bocage farm cooperatives, Dja biosphere rangers, and Wouri mangrove nurseries work actively nationwide today.",
+          "es": "Cooperativas agrícolas bocage, guardas del Dja y viveros de manglar en el Wouri operan hoy.",
+          "ar": "تعمل تعاونيات سياجات المرتفعات وحماة غابة دجا ومشاتل مانغروف ووري بفاعلية اليوم."
+        },
+        "observedMetric": null,
+        "source": "Meteo Cameroon Basin Outlooks",
+        "sourceUrl": "https://www.meteocameroon.gov.cm/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "Meteo Cameroon Basin Outlooks",
+          "url": "https://www.meteocameroon.gov.cm/",
+          "note": "Tracking Adamawa, Sanaga, Logone, and coastal rainfall patterns."
+        },
+        {
+          "title": "INS Cameroun Environmental & Rural Data",
+          "url": "https://ins-cameroun.cm/",
+          "note": "Documenting land access, clean water, and agricultural households."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Cameroon civic & scholarly review",
+        "es": "Abierto a revisión cívica en Cameroon",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Cameroon"
+      },
+      "status": "review_open"
+    }
+  }
+}

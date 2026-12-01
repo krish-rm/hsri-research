@@ -15,7 +15,8 @@
   } from '../lib/readinessState';
   import { countryContextStore, focusSafeguardInCountryCheck } from '../lib/countryContext';
   import { trackEvent } from '../lib/privacyStorage';
-  import type { PlayableHeritageWish } from '../lib/heritageTypes';
+  import { loadCountryLocaleHook } from '../lib/heritageLoader';
+  import type { CountryLocaleHook, PlayableHeritageWish } from '../lib/heritageTypes';
 
   const SHOW_DRAFT_BADGE = __HSRI_SHOW_DRAFTS__;
 
@@ -65,10 +66,43 @@
 
   export let wish: WishItem | PlayableHeritageWish;
   export let base = '';
+  export let countryHook: CountryLocaleHook | null = null;
   export let onClose: () => void = () => {};
   export let onNextWish: () => void = () => {};
 
   $: heritageWish = ('isHeritage' in wish && wish.isHeritage ? wish : null) as PlayableHeritageWish | null;
+  $: heritageArchiveHref = heritageWish
+    ? (heritageWish.archiveHref ? `${base}${heritageWish.archiveHref}` : `${base}/traditions/${heritageWish.slug}/`)
+    : '';
+  let fetchedHook: CountryLocaleHook | null = null;
+  let lastHookKey = '';
+  $: effectiveCountryHook =
+    countryHook && countryHook.lang === $activeLocale && countryHook.iso === heritageWish?.countryIso
+      ? countryHook
+      : fetchedHook && fetchedHook.lang === $activeLocale && fetchedHook.iso === heritageWish?.countryIso
+        ? fetchedHook
+        : null;
+  $: if (
+    typeof window !== 'undefined' &&
+    heritageWish?.countryIso &&
+    $activeLocale !== 'en' &&
+    $activeLocale !== 'es' &&
+    $activeLocale !== 'ar' &&
+    $activeLocale !== 'rtl-stub'
+  ) {
+    const isoTarget = heritageWish.countryIso;
+    const locTarget = $activeLocale;
+    const nextKey = `${locTarget}:${isoTarget}`;
+    const propMatches = countryHook && countryHook.lang === locTarget && countryHook.iso === isoTarget;
+    if (!propMatches && lastHookKey !== nextKey) {
+      lastHookKey = nextKey;
+      loadCountryLocaleHook(isoTarget, locTarget, base).then((h) => {
+        if (h && heritageWish?.countryIso === isoTarget && $activeLocale === locTarget) {
+          fetchedHook = h;
+        }
+      });
+    }
+  }
   $: ctxCountryIso =
     $countryContextStore.iso && $countryContextStore.iso !== 'GLOBAL'
       ? $countryContextStore.iso
@@ -91,7 +125,7 @@
   let lastSavedKey = '';
   let playerHeadingEl: HTMLHeadingElement | null = null;
 
-  $: wishCopy = resolvePlayableWishCopy(wish, $activeLocale, $storyOverlay);
+  $: wishCopy = resolvePlayableWishCopy(wish, $activeLocale, $storyOverlay, effectiveCountryHook);
   $: chosenOpt = wish.weight.options.find((o) => o.id === selectedWeight) ?? null;
   $: countryRef = $readinessStore.selectedCountry;
   $: scaleIdx =
@@ -179,7 +213,7 @@
         <span class="wp-dur">{$dict.player.durationBadge}</span>
         {#if heritageWish}
           <span class="wp-heritage-pill">{wishCopy.traditionLabel}</span>
-          <a href={`${base}/traditions/${heritageWish.slug}/`} class="wp-archive-link">
+          <a href={heritageArchiveHref} class="wp-archive-link">
             {$dict.heritageUi.readArchiveLink} &rarr;
           </a>
         {:else if SHOW_DRAFT_BADGE && wish.status === 'draft'}
@@ -433,7 +467,7 @@
               </p>
               <p class="heritage-review-note">
                 {$dict.heritageUi.reviewOpenNote} &middot;
-                <a href={`${base}/traditions/${heritageWish.slug}/`}>{$dict.heritageUi.readArchiveLink}</a>
+                <a href={heritageArchiveHref}>{$dict.heritageUi.readArchiveLink}</a>
               </p>
             {:else if countryRef && countryRef.kind === 'rated'}
               <p>

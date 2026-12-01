@@ -1,0 +1,971 @@
+{
+  "iso": "ESP",
+  "countryName": "Spain",
+  "countryTradition": {
+    "traditionLabel": {
+      "en": "Tribunal de las Aguas & CSIC Commons",
+      "es": "Tribunal de las Aguas y red CSIC",
+      "ar": "محكمة المياه ومشاع البحث الإسباني"
+    },
+    "era": "living",
+    "originRegion": {
+      "en": "Spain",
+      "es": "España",
+      "ar": "إسبانيا"
+    },
+    "originNote": {
+      "en": "Spain connects living communal water tribunals (Tribunal de las Aguas de Valencia) with CSIC research, BSC computing, and REE grids.",
+      "es": "España une el histórico Tribunal de las Aguas de Valencia con la ciencia abierta CSIC, supercomputación BSC y red REE.",
+      "ar": "تربط إسبانيا تقليد محكمة المياه التعاوني في فالنسيا بأبحاث المجلس الأعلى للعلوم وشبكة الطاقة والحوسبة."
+    },
+    "sources": [
+      {
+        "title": "CSIC Spanish National Research Council",
+        "url": "https://www.csic.es/en",
+        "note": "Largest public multidisciplinary scientific organization stewarding open science across Spain."
+      },
+      {
+        "title": "Red Eléctrica (REE) Grid Commons",
+        "url": "https://www.ree.es/",
+        "note": "Public-interest electricity transmission operator balancing Iberian wind and solar reserves."
+      }
+    ]
+  },
+  "domains": {
+    "mysteries": {
+      "id": "esp-mysteries",
+      "door": "mysteries",
+      "icon": "chalkboard",
+      "doorTitle": {
+        "en": "Open Problems",
+        "es": "Problemas Abiertos",
+        "ar": "مشكلات مفتوحة"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Tribunal de las Aguas & CSIC Commons",
+        "es": "Tribunal de las Aguas y red CSIC",
+        "ar": "محكمة المياه ومشاع البحث الإسباني"
+      },
+      "chipTitle": {
+        "en": "Verify MareNostrum and CSIC climate models openly with scientists",
+        "es": "Validar modelos climáticos CSIC y BSC con rigor",
+        "ar": "التحقق من نماذج المناخ في مختبرات إسبانيا"
+      },
+      "title": {
+        "en": "CSIC & BSC open discovery: transparent weather & drought science",
+        "es": "CSIC y BSC: ciencia abierta ante sequías y clima",
+        "ar": "علوم مفتوحة للجفاف والمناخ مع أبحاث البرمجة الفائقة"
+      },
+      "summary": {
+        "en": "Supercomputers at Barcelona Supercomputing Center simulate Mediterranean drought cycles — until closed code hides confidence gaps.",
+        "es": "Supercomputadores en Barcelona simulan sequías mediterráneas — hasta que código opaco esconde márgenes de duda.",
+        "ar": "تحاكي الحواسيب الفائقة دورات الجفاف المتوسطي — حتى يخفي الكود المغلق حدود الثقة العلمية."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Spain holds 220h (9-day) offline resilience yet lags in baseline discernment and infrastructure checks, prioritizing transparent peer science.",
+        "es": "España suma 220h (9 días) autónomas pero aún debe reforzar discernimiento e infraestructura, priorizando ciencia abierta.",
+        "ar": "تمتلك إسبانيا 220 ساعة صمود، لكنها تحتاج تعزيز التمحيص والبنية التحتية بالعلم المفتوح."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "discernment",
+        "secondary": "governance",
+        "dependencyLabel": {
+          "en": "Reproducible open CSIC weather science and AEMET field calibration",
+          "es": "Ciencia climática reproducible CSIC y calibración AEMET",
+          "ar": "علوم مناخ قابلة للتكرار ومعايرة ميدانية مفتوحة"
+        },
+        "safeguardChecklistIdx": 2
+      },
+      "atlasRefs": [
+        "SC-06",
+        "SC-14"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto checks Barcelona climate runs side by side with rural Murcia rain gauges so dry-year maps match farmer wells.",
+          "es": "Toto coteja cálculos de Barcelona con pluviómetros rurales de Murcia para comprobar pozos y caudales.",
+          "ar": "يقارن توتو حسابات برشلونة بمقاييس الأمطار الريفية في مورسيا للتأكد من مطابقتها لواقع الآبار."
+        },
+        "totoLine": {
+          "en": "Toto: Rain gauges confirm the forecast.",
+          "es": "Toto: Pluviómetros confirman el mapa.",
+          "ar": "توتو: مقاييس المطر تؤكد التوقعات."
+        },
+        "transcript": {
+          "en": "Toto checks Barcelona climate runs side by side with rural Murcia rain gauges so dry-year maps match farmer wells.",
+          "es": "Toto coteja cálculos de Barcelona con pluviómetros rurales de Murcia para comprobar pozos y caudales.",
+          "ar": "يقارن توتو حسابات برشلونة بمقاييس الأمطار الريفية في مورسيا للتأكد من مطابقتها لواقع الآبار."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Automated drought apps reduce complex Mediterranean basins into flat risk colors, ignoring groundwater reality.",
+          "es": "Apps automáticas simplifican cuencas mediterráneas complejas en colores planos ignorando el estado real de acuíferos.",
+          "ar": "تختصر التطبيقات الآلية أحواض المتوسط المعقدة في ألوان مبسطة تتجاهل واقع المياه الجوفية."
+        },
+        "transcript": {
+          "en": "Automated drought apps reduce complex Mediterranean basins into flat risk colors, ignoring groundwater reality.",
+          "es": "Apps automáticas simplifican cuencas mediterráneas complejas en colores planos ignorando el estado real de acuíferos.",
+          "ar": "تختصر التطبيقات الآلية أحواض المتوسط المعقدة في ألوان مبسطة تتجاهل واقع المياه الجوفية."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How should Spanish science couple supercomputing power with ground-truth scrutiny?",
+          "es": "¿Cómo debe unir la ciencia española supercomputación y escrutinio en terreno?",
+          "ar": "كيف تقرن العلوم الإسبانية الحوسبة الفائقة بالتدقيق الميداني على الأرض؟"
+        },
+        "transcript": {
+          "en": "How should Spanish science couple supercomputing power with ground-truth scrutiny?",
+          "es": "¿Cómo debe unir la ciencia española supercomputación y escrutinio en terreno?",
+          "ar": "كيف تقرن العلوم الإسبانية الحوسبة الفائقة بالتدقيق الميداني على الأرض؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Open CSIC and BSC drought model assumptions alongside raw AEMET rain data.",
+              "es": "Abrir hipótesis climáticas de CSIC y BSC junto a datos crudos AEMET.",
+              "ar": "كشف افتراضات نماذج الجفاف بجانب قراءات الأرصاد الخام."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Involve traditional irrigators in testing seasonal river forecasts.",
+              "es": "Incorporar regantes tradicionales al contraste estacional de caudales.",
+              "ar": "إشراك مزارعي السقي التقليديين في اختبار التوقعات الفصلية."
+            },
+            "light": "Wisdom",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Require peer-reviewed uncertainty bars before municipal water rationing.",
+              "es": "Exigir márgenes revisados antes de fijar cupos de riego urbano.",
+              "ar": "اشتراط هوامش عدم يقين مدققة قبل فرض حصص المياه."
+            },
+            "light": "Foresight",
+            "shadow": "Control"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Combining Barcelona computing power with local rain gauges keeps Iberian water science transparent and rooted.",
+          "es": "Unir supercomputación en Barcelona con pluviómetros locales mantiene honesta y útil la ciencia hídrica.",
+          "ar": "يحفظ الجمع بين الحوسبة الفائقة ومقاييس المطر المحلية أمانة علوم المياه وفاعليتها."
+        },
+        "actionCardTitle": {
+          "en": "Compare drought forecasts with AEMET field data",
+          "es": "Compara mapas de clima con datos reales de AEMET",
+          "ar": "قارن خرائط الطقس ببيانات وكالة الأرصاد الرسمية"
+        },
+        "actionCardStep": {
+          "en": "Check open regional rainfall and reservoir briefings at aemet.es before relying on simplified weather summaries.",
+          "es": "Consulta avisos y precipitaciones abiertas en aemet.es antes de asumir un resumen genérico.",
+          "ar": "تصفح بيانات الأمطار والخزانات المفتوحة في aemet.es قبل الاعتماد على ملخص مبسط."
+        },
+        "pledgeLabel": {
+          "en": "I'll verify regional science with raw observations",
+          "es": "Contrastaré modelos locales con observación real",
+          "ar": "سأقارن النماذج المحلية بالرصد الفعلي على الأرض"
+        },
+        "transcript": {
+          "en": "Combining Barcelona computing power with local rain gauges keeps Iberian water science transparent and rooted.",
+          "es": "Unir supercomputación en Barcelona con pluviómetros locales mantiene honesta y útil la ciencia hídrica.",
+          "ar": "يحفظ الجمع بين الحوسبة الفائقة ومقاييس المطر المحلية أمانة علوم المياه وفاعليتها."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "CSIC, BSC, and AEMET maintain active open climate and atmospheric observation infrastructure across Spain today.",
+          "es": "CSIC, BSC y AEMET operan infraestructuras abiertas de clima y supercomputación en España hoy.",
+          "ar": "تدير مؤسسات CSIC وBSC وAEMET بنية مفتوحة للبحث والمناخ في إسبانيا اليوم."
+        },
+        "observedMetric": null,
+        "source": "Barcelona Supercomputing Center (BSC)",
+        "sourceUrl": "https://www.bsc.es/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "Barcelona Supercomputing Center (BSC)",
+          "url": "https://www.bsc.es/",
+          "note": "National high-performance computing center advancing transparent Earth-system modeling."
+        },
+        {
+          "title": "AEMET State Meteorological Agency",
+          "url": "https://www.aemet.es/en/portada",
+          "note": "Public weather and climate service publishing open Iberian observation records."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Spain civic & scholarly review",
+        "es": "Abierto a revisión cívica en Spain",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Spain"
+      },
+      "status": "review_open"
+    },
+    "gadgets": {
+      "id": "esp-gadgets",
+      "door": "gadgets",
+      "icon": "pocket",
+      "doorTitle": {
+        "en": "Everyday Technologies",
+        "es": "Tecnologías Cotidianas",
+        "ar": "تقنيات يومية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Tribunal de las Aguas & CSIC Commons",
+        "es": "Tribunal de las Aguas y red CSIC",
+        "ar": "محكمة المياه ومشاع البحث الإسباني"
+      },
+      "chipTitle": {
+        "en": "Keep rural pharmacies, fast trains, and solar grids running offline",
+        "es": "Mantener farmacias rurales, trenes y redes sin internet",
+        "ar": "إبقاء الصيدليات الريفية والقطارات والطاقة دون اتصال"
+      },
+      "title": {
+        "en": "REE & solar local buffers: 220h community clinic safety",
+        "es": "Reserva solar y REE: 220h seguras en centros rurales",
+        "ar": "احتياطي الطاقة والعيادات: 220 ساعة حماية ريفية"
+      },
+      "summary": {
+        "en": "Solar inverters and digital medical cards speed daily life in Spain — until cloud shutoffs stall rural pharmacies and heat clinics.",
+        "es": "Inversores solares y tarjetas sanitarias agilizan la vida — hasta que fallos de nube detienen boticas y centros rurales.",
+        "ar": "تسرّع المحولات الشمسية والبطاقات الصحية الحياة — حتى توقف الأعطال السحابية الصيدليات الريفية."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Spain holds 220h (9-day) physical buffer while digital infrastructure still needs stronger rural-urban parity.",
+        "es": "España mantiene 220h (9 días) autónomas, pero su infraestructura requiere mayor equidad entre campo y ciudad.",
+        "ar": "تملك إسبانيا 220 ساعة صمود مادي، بينما تحتاج البنية الرقمية تكافؤاً أقوى بين الريف والمدينة."
+      },
+      "shadowTag": "Dependence",
+      "binding": {
+        "primary": "infrastructure",
+        "secondary": "t_half",
+        "dependencyLabel": {
+          "en": "Solar battery microgrids in pueblos and offline health card storage",
+          "es": "Microrredes solares con batería en pueblos y copias médicas sin red",
+          "ar": "شبكات شمسية صغرى بالقرى مع حفظ محلي لملفات الدواء"
+        },
+        "safeguardChecklistIdx": 1
+      },
+      "atlasRefs": [
+        "SC-19",
+        "SC-20"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto verifies an Extremadura village clinic pulling clean solar power and local patient allergy files during a regional outage.",
+          "es": "Toto revisa una clínica rural en Extremadura usando placas propias e historiales locales durante un corte.",
+          "ar": "يفحص توتو عيادة ريفية في إكستريمادورا تعمل بالبطاريات الشمسية وسجلات المرضى المحلية وقت الانقطاع."
+        },
+        "totoLine": {
+          "en": "Toto: Village clinic solar reserve steady.",
+          "es": "Toto: Reserva solar rural estable.",
+          "ar": "توتو: الاحتياطي الشمسي للعيادة مستقر."
+        },
+        "transcript": {
+          "en": "Toto verifies an Extremadura village clinic pulling clean solar power and local patient allergy files during a regional outage.",
+          "es": "Toto revisa una clínica rural en Extremadura usando placas propias e historiales locales durante un corte.",
+          "ar": "يفحص توتو عيادة ريفية في إكستريمادورا تعمل بالبطاريات الشمسية وسجلات المرضى المحلية وقت الانقطاع."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Apartment heat meters and town pharmacies hang on external cloud logins that lock during Iberian heatwave spikes.",
+          "es": "Boticas y contadores dependen de accesos remotos que se cuelgan justo en olas de calor extremas.",
+          "ar": "تتوقف صيدليات وعدادات تعتمد على خوادم خارجية عن العمل وقت ذروة موجات الحر."
+        },
+        "transcript": {
+          "en": "Apartment heat meters and town pharmacies hang on external cloud logins that lock during Iberian heatwave spikes.",
+          "es": "Boticas y contadores dependen de accesos remotos que se cuelgan justo en olas de calor extremas.",
+          "ar": "تتوقف صيدليات وعدادات تعتمد على خوادم خارجية عن العمل وقت ذروة موجات الحر."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How should Spanish villages pair abundant solar sunshine with rock-solid offline gear?",
+          "es": "¿Cómo deben unir los pueblos españoles sol abundante y equipos autónomos sin red?",
+          "ar": "كيف تقرن البلدات الإسبانية وفرة الشمس بأجهزة تعمل بصمود دون إنترنت؟"
+        },
+        "transcript": {
+          "en": "How should Spanish villages pair abundant solar sunshine with rock-solid offline gear?",
+          "es": "¿Cómo deben unir los pueblos españoles sol abundante y equipos autónomos sin red?",
+          "ar": "كيف تقرن البلدات الإسبانية وفرة الشمس بأجهزة تعمل بصمود دون إنترنت؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Equip rural ambulatorios with local-island solar storage and offline drug records.",
+              "es": "Dotar ambulatorios rurales de baterías aislables y fichas locales.",
+              "ar": "تجهيز العيادات الريفية ببطاريات شمسية معزولة وسجلات دوائية محلية."
+            },
+            "light": "Capability",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Keep printed emergency triage sheets and pharmacy phone directories updated.",
+              "es": "Mantener fichas impresas de triaje y directorios locales.",
+              "ar": "الحفاظ على بطاقات فرز مطبوعة وأدلة صيدليات محدثة."
+            },
+            "light": "Fairness",
+            "shadow": "Speed"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Require inverter makers to support manual disconnect and local inspection.",
+              "es": "Exigir desconexión manual y lectura local en inversores solares.",
+              "ar": "إلزام مصنعي المحولات بدعم الفصل اليدوي والقراءة المحلية."
+            },
+            "light": "Foresight",
+            "shadow": "Control"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Pairing Spain's rooftop sun with islandable clinic batteries turns hardware into nine days of cool neighborhood shelter.",
+          "es": "Unir el sol español con baterías locales en ambulatorios brinda nueve días de resguardo seguro.",
+          "ar": "يحوّل قرن شمس إسبانيا ببطاريات العيادات المستقلة التجهيزات إلى تسعة أيام من الحماية."
+        },
+        "actionCardTitle": {
+          "en": "Check local clinic contacts and heat-relief readiness",
+          "es": "Anota contactos de tu centro de salud y refugio climático",
+          "ar": "دوّن هاتف مركزك الصحي وأقرب مأوى تبريد"
+        },
+        "actionCardStep": {
+          "en": "Save printed copies of essential prescriptions and municipal heatwave cooling centers at home offline.",
+          "es": "Guarda impresos tu medicación clave y los refugios climáticos municipales sin depender del móvil.",
+          "ar": "احتفظ بنسخة ورقية للأدوية الضرورية ومراكز التبريد البلدية في منطقتك."
+        },
+        "pledgeLabel": {
+          "en": "I'll choose offline-capable home & civic tools",
+          "es": "Elegiré equipos con respaldo local sin nube",
+          "ar": "سأختار أدوات منزلية وبلدية تعمل دون سحابة"
+        },
+        "transcript": {
+          "en": "Pairing Spain's rooftop sun with islandable clinic batteries turns hardware into nine days of cool neighborhood shelter.",
+          "es": "Unir el sol español con baterías locales en ambulatorios brinda nueve días de resguardo seguro.",
+          "ar": "يحوّل قرن شمس إسبانيا ببطاريات العيادات المستقلة التجهيزات إلى تسعة أيام من الحماية."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Spain's Red Eléctrica balances rising Iberian solar capacity alongside local grid modernization programs today.",
+          "es": "Red Eléctrica equilibra hoy el crecimiento solar ibérico junto a programas locales de modernización.",
+          "ar": "توازن شبكة الكهرباء الإسبانية تنامي الطاقة الشمسية مع تحديث الشبكات المحلية اليوم."
+        },
+        "observedMetric": null,
+        "source": "Red Eléctrica Grid Storage & Transition",
+        "sourceUrl": "https://www.ree.es/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "Red Eléctrica Grid Storage & Transition",
+          "url": "https://www.ree.es/",
+          "note": "National transmission coordinator expanding renewable buffering capacity."
+        },
+        {
+          "title": "CSIC Solar & Grid Engineering",
+          "url": "https://www.csic.es/en",
+          "note": "Research into islandable microgrids and thermal resilience."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Spain civic & scholarly review",
+        "es": "Abierto a revisión cívica en Spain",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Spain"
+      },
+      "status": "review_open"
+    },
+    "epic": {
+      "id": "esp-epic",
+      "door": "epic",
+      "icon": "eye",
+      "doorTitle": {
+        "en": "Transformative Powers",
+        "es": "Poderes Transformadores",
+        "ar": "قدرات تحولية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Tribunal de las Aguas & CSIC Commons",
+        "es": "Tribunal de las Aguas y red CSIC",
+        "ar": "محكمة المياه ومشاع البحث الإسباني"
+      },
+      "chipTitle": {
+        "en": "Protect service, tourism, and clerical workers during rapid tech change",
+        "es": "Proteger empleo en servicios, turismo y oficinas",
+        "ar": "حماية العاملين في الخدمات والسياحة والمكاتب عند التحول"
+      },
+      "title": {
+        "en": "Cooperative adaptation: Mondragón spirit & adult training",
+        "es": "Adaptación cooperativa: formación y protección",
+        "ar": "تكيف تعاوني: تدريب للبالغين وحماية المعيشة"
+      },
+      "summary": {
+        "en": "Automated translation, legal billing, and hospitality booking reshape urban Spanish labor faster than municipal retraining adjusts.",
+        "es": "Traducción automática, gestión legal y reservas transforman el empleo antes de que avance la recualificación.",
+        "ar": "تعيد الأتمتة تشكيل الترجمة والإدارة القانونية والضيافة أسرع من تكيف برامج إعادة التأهيل المحلية."
+      },
+      "honestyLabel": "Possible soon",
+      "honestyNote": {
+        "en": "Spain meets the 220h reserve baseline yet trails across infrastructure, governance, discernment, and livelihood cushioning.",
+        "es": "España cumple el margen de 220h pero aún necesita reforzar red, gobernanza, criterio y colchón laboral.",
+        "ar": "تلبي إسبانيا حاجز 220 ساعة صمود لكنها تحتاج تقوية البنية والحوكمة والتمحيص ووسادة المعيشة."
+      },
+      "shadowTag": "Control",
+      "binding": {
+        "primary": "p8_post_labor",
+        "secondary": "governance",
+        "dependencyLabel": {
+          "en": "Worker-inclusive retraining cooperatives and fair service transition shields",
+          "es": "Cooperativas de recualificación y protección justa en servicios",
+          "ar": "تعاونيات إعادة تأهيل للعمال ودرع انتقال مهني عادل"
+        },
+        "safeguardChecklistIdx": 4
+      },
+      "atlasRefs": [
+        "SC-09",
+        "SC-12"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto traces a Malaga hotel coordinator using regional vocational fellowships to run building thermal efficiency audits.",
+          "es": "Toto sigue a una coordinadora hotelera de Málaga formando su salto hacia auditoría térmica de edificios.",
+          "ar": "يتابع توتو منسقة فندقية في ملقة تستفيد من منحة مهنية للتحول إلى تدقيق كفاءة المباني حرارياً."
+        },
+        "totoLine": {
+          "en": "Toto: Cooperative bridge kept livelihoods steady.",
+          "es": "Toto: Puente cooperativo sostuvo ingresos.",
+          "ar": "توتو: الجسر التعاوني حافظ على الدخل."
+        },
+        "transcript": {
+          "en": "Toto traces a Malaga hotel coordinator using regional vocational fellowships to run building thermal efficiency audits.",
+          "es": "Toto sigue a una coordinadora hotelera de Málaga formando su salto hacia auditoría térmica de edificios.",
+          "ar": "يتابع توتو منسقة فندقية في ملقة تستفيد من منحة مهنية للتحول إلى تدقيق كفاءة المباني حرارياً."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Platform gig schedules slice stable full-time hospitality and clerical posts into unpredictable zero-hour tasks.",
+          "es": "Plataformas fragmentan puestos estables en hostelería y oficina en microturnos imprevisibles sin tutela.",
+          "ar": "تقطع المنصات وظائف الضيافة والمكاتب المستقرة إلى مهام متقطعة غير مضمونة الأجر."
+        },
+        "transcript": {
+          "en": "Platform gig schedules slice stable full-time hospitality and clerical posts into unpredictable zero-hour tasks.",
+          "es": "Plataformas fragmentan puestos estables en hostelería y oficina en microturnos imprevisibles sin tutela.",
+          "ar": "تقطع المنصات وظائف الضيافة والمكاتب المستقرة إلى مهام متقطعة غير مضمونة الأجر."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How can Spain's cooperative traditions protect household stability as white-collar work automates?",
+          "es": "¿Cómo protege la tradición cooperativa el empleo ante la automatización de oficinas?",
+          "ar": "كيف يحمي التقليد التعاوني الإسباني استقرار الأسر مع تسارع أتمتة المكاتب؟"
+        },
+        "transcript": {
+          "en": "How can Spain's cooperative traditions protect household stability as white-collar work automates?",
+          "es": "¿Cómo protege la tradición cooperativa el empleo ante la automatización de oficinas?",
+          "ar": "كيف يحمي التقليد التعاوني الإسباني استقرار الأسر مع تسارع أتمتة المكاتب؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Expand municipal vocational bridges linking tourism/office skills to clean energy.",
+              "es": "Ampliar formación municipal hacia rehabilitación y energía limpia.",
+              "ar": "توسيع جسور التدريب البلدية نحو الطاقة النظيفة وتحديث المباني."
+            },
+            "light": "Fairness",
+            "shadow": "Control"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Require advance human consultation when firms deploy scheduling algorithms.",
+              "es": "Exigir consulta previa al implantar algoritmos de turnos.",
+              "ar": "إلزام التشاور المسبق قبل تشغيل خوارزميات جدولة العمل."
+            },
+            "light": "Clarity",
+            "shadow": "Power"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Preserve face-to-face municipal advisors for pension and job grants.",
+              "es": "Conservar ventanillas humanas para pensiones y becas laborales.",
+              "ar": "الإبقاء على مستشارين بشريين لمنح التوظيف والتقاعد."
+            },
+            "light": "Wisdom",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Drawing on Spain's rich cooperative heritage keeps workers active partners in technological modernization.",
+          "es": "Apoyarse en la tradición cooperativa española convierte a los trabajadores en socios de la modernización.",
+          "ar": "يجعل البناء على التراث التعاوني الإسباني العمال شركاء فاعلين في التحديث التقني."
+        },
+        "actionCardTitle": {
+          "en": "Explore public vocational conversion courses locally",
+          "es": "Explora cursos públicos locales de transición laboral",
+          "ar": "تعرّف على دورات التحول المهني العامة محلياً"
+        },
+        "actionCardStep": {
+          "en": "Look up accredited regional adult certificates connecting office organization with energy, care, or archival roles.",
+          "es": "Consulta certificados públicos de profesionalidad que enlacen gestión con energía, cuidados o archivos.",
+          "ar": "اطلع على الشهادات المهنية الإقليمية التي تربط الإدارة بقطاعات الطاقة أو الرعاية."
+        },
+        "pledgeLabel": {
+          "en": "I'll champion cooperative worker-centered change",
+          "es": "Defenderé cambios cooperativos centrados en personas",
+          "ar": "سأدعم تحولات تعاونية تضع العامل في الصدارة"
+        },
+        "transcript": {
+          "en": "Drawing on Spain's rich cooperative heritage keeps workers active partners in technological modernization.",
+          "es": "Apoyarse en la tradición cooperativa española convierte a los trabajadores en socios de la modernización.",
+          "ar": "يجعل البناء على التراث التعاوني الإسباني العمال شركاء فاعلين في التحديث التقني."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Possible soon",
+        "reason": {
+          "en": "CSIC social research and regional Spanish employment charters analyze algorithmic scheduling fairness today.",
+          "es": "Estudios sociales del CSIC y cartas laborales analizan hoy la equidad ante algoritmos de trabajo.",
+          "ar": "تدرس أبحاث CSIC الاجتماعية ومواثيق العمل الإقليمية عدالة خوارزميات التوظيف اليوم."
+        },
+        "observedMetric": null,
+        "source": "CSIC Social & Labor Policy Studies",
+        "sourceUrl": "https://www.csic.es/en",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "CSIC Social & Labor Policy Studies",
+          "url": "https://www.csic.es/en",
+          "note": "Interdisciplinary studies on technological adaptation and employment stability."
+        },
+        {
+          "title": "Barcelona Supercomputing Public Talent",
+          "url": "https://www.bsc.es/",
+          "note": "Public training initiatives building local scientific and digital stewardship."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Spain civic & scholarly review",
+        "es": "Abierto a revisión cívica en Spain",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Spain"
+      },
+      "status": "review_open"
+    },
+    "movie": {
+      "id": "esp-movie",
+      "door": "movie",
+      "icon": "frame",
+      "doorTitle": {
+        "en": "Culture & Creativity",
+        "es": "Cultura y Creatividad",
+        "ar": "الثقافة والإبداع"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Tribunal de las Aguas & CSIC Commons",
+        "es": "Tribunal de las Aguas y red CSIC",
+        "ar": "محكمة المياه ومشاع البحث الإسباني"
+      },
+      "chipTitle": {
+        "en": "Keep Catalan, Basque, Galician, and Spanish archives authentic",
+        "es": "Cuidar archivos catalán, euskera, gallego y español",
+        "ar": "صون التراث اللغوي الإسباني المتنوع بأصالة وموثوقية"
+      },
+      "title": {
+        "en": "Iberian multilingual memory: archives across four living tongues",
+        "es": "Memoria ibérica viva: cuatro lenguas con rigor",
+        "ar": "الذاكرة الإيبيرية الحية: أربع لغات بأمانة وتوثيق"
+      },
+      "summary": {
+        "en": "Commercial caption models gloss over Galician, Basque, and Catalan nuances while rewriting historical press across Spain.",
+        "es": "Modelos comerciales pasan por alto matices del gallego, euskera y catalán y reescriben prensa histórica.",
+        "ar": "تتجاوز المترجمات التجارية دقائق الغاليسية والباسكية والكاتالونية وتعيد صياغة الصحافة التاريخية."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Spain holds rich regional literary and museum holdings yet faces discernment gaps requiring transparent archival provenance.",
+        "es": "España posee acervos regionales valiosos, pero necesita mayor cultura de verificación archivística.",
+        "ar": "تملك إسبانيا كنوزاً أدبية إقليمية، غير أنها بحاجة لترسيخ ثقافة التحقق المصدري."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "discernment",
+        "secondary": "governance",
+        "dependencyLabel": {
+          "en": "Multilingual archival attribution curated by Spanish public institutes",
+          "es": "Atribución multilingüe curada por instituciones públicas",
+          "ar": "توثيق متعدد اللغات بإشراف المؤسسات العامة الإسبانية"
+        },
+        "safeguardChecklistIdx": 2
+      },
+      "atlasRefs": [
+        "SC-17",
+        "SC-18"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto checks a Galician sea poem quotation directly against regional academy editions instead of machine guesswork.",
+          "es": "Toto comprueba un poema marinero gallego frente a ediciones académicas locales y no con conjeturas.",
+          "ar": "يدقق توتو قصيدة بحرية غاليسية أمام طبعاتها الأكاديمية المعتمدة بدل الاعتماد على تخمين آلي."
+        },
+        "totoLine": {
+          "en": "Toto: Regional tongue quotes verified.",
+          "es": "Toto: Citas en lenguas locales verificadas.",
+          "ar": "توتو: الاقتباسات باللغات المحلية محققة."
+        },
+        "transcript": {
+          "en": "Toto checks a Galician sea poem quotation directly against regional academy editions instead of machine guesswork.",
+          "es": "Toto comprueba un poema marinero gallego frente a ediciones académicas locales y no con conjeturas.",
+          "ar": "يدقق توتو قصيدة بحرية غاليسية أمام طبعاتها الأكاديمية المعتمدة بدل الاعتماد على تخمين آلي."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Automated textbooks mix Spanish, Catalan, and Latin American phrases inconsistently without crediting living writers.",
+          "es": "Manuales automáticos mezclan registros locales sin contexto ni atribución a escritores vivos.",
+          "ar": "تخلط المناهج الآلية السجلات اللغوية بلا سياق ولا توثيق للكتاب المعاصرين."
+        },
+        "transcript": {
+          "en": "Automated textbooks mix Spanish, Catalan, and Latin American phrases inconsistently without crediting living writers.",
+          "es": "Manuales automáticos mezclan registros locales sin contexto ni atribución a escritores vivos.",
+          "ar": "تخلط المناهج الآلية السجلات اللغوية بلا سياق ولا توثيق للكتاب المعاصرين."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How should cultural technology honor Spain's plural languages and cinema memory?",
+          "es": "¿Cómo debe honrar la tecnología las lenguas plurales y memoria de España?",
+          "ar": "كيف تصون التقنية تعدد لغات إسبانيا وذاكرتها الثقافية والسينمائية؟"
+        },
+        "transcript": {
+          "en": "How should cultural technology honor Spain's plural languages and cinema memory?",
+          "es": "¿Cómo debe honrar la tecnología las lenguas plurales y memoria de España?",
+          "ar": "كيف تصون التقنية تعدد لغات إسبانيا وذاكرتها الثقافية والسينمائية؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Partner public centers (CSIC/BSC) with regional academies to publish clean corpora.",
+              "es": "Unir CSIC y BSC con academias autonómicas para publicar corpus abiertos.",
+              "ar": "شراكة مراكز البحث مع المجامع الإقليمية لنشر مدونات نظيفة."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Credit human translators and regional archivists inside synthetic media tools.",
+              "es": "Acreditar traductores humanos y archiveros en herramientas digitales.",
+              "ar": "توثيق المترجمين البشر والأمناء داخل الأدوات الرقمية."
+            },
+            "light": "Fairness",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Preserve municipal oral histories and radio reels with offline backups.",
+              "es": "Respaldar historias orales municipales y radios locales sin red.",
+              "ar": "حفظ التاريخ الشفهي والتسجيلات المحلية بنسخ غير متصلة."
+            },
+            "light": "Wisdom",
+            "shadow": "Dependence"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Giving regional academies open stewardship over multilingual training sets turns tech into an ally of Iberian diversity.",
+          "es": "Dar custodia abierta a academias regionales vuelve la técnica aliada de la diversidad ibérica.",
+          "ar": "يحوّل إسناد الإشراف المفتوح للمجامع الإقليمية التقنيةَ إلى حليف للتنوع اللغوي."
+        },
+        "actionCardTitle": {
+          "en": "Explore a heritage text across Spain's plural languages",
+          "es": "Lee un texto patrimonial en varias lenguas de España",
+          "ar": "اقرأ نصاً تراثياً أصلياً بتعدد لغات إسبانيا"
+        },
+        "actionCardStep": {
+          "en": "Verify one regional proverb or historical note via csic.es or public municipal library catalogs before reposting.",
+          "es": "Contrasta un refrán o dato histórico en catálogos de bibliotecas públicas antes de reenviarlo.",
+          "ar": "تأكد من مثل أو معلومة تاريخية من فهارس المكتبات العامة قبل إعادة النشر."
+        },
+        "pledgeLabel": {
+          "en": "I'll respect multilingual accuracy and credit",
+          "es": "Respetaré precisión multilingüe y autoría real",
+          "ar": "سأحترم دقة اللغات والتوثيق المصدري"
+        },
+        "transcript": {
+          "en": "Giving regional academies open stewardship over multilingual training sets turns tech into an ally of Iberian diversity.",
+          "es": "Dar custodia abierta a academias regionales vuelve la técnica aliada de la diversidad ibérica.",
+          "ar": "يحوّل إسناد الإشراف المفتوح للمجامع الإقليمية التقنيةَ إلى حليف للتنوع اللغوي."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "CSIC humanities research and BSC open-language projects actively safeguard Iberia's linguistic richness today.",
+          "es": "Proyectos del CSIC y BSC protegen activamente hoy la riqueza lingüística ibérica.",
+          "ar": "تعمل مشاريع CSIC وBSC اليوم بنشاط لحماية التنوع اللغوي في شبه الجزيرة الإيبيرية."
+        },
+        "observedMetric": null,
+        "source": "CSIC Humanities & Archival Memory",
+        "sourceUrl": "https://www.csic.es/en",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "CSIC Humanities & Archival Memory",
+          "url": "https://www.csic.es/en",
+          "note": "Research preserving Spanish and co-official documentary heritage."
+        },
+        {
+          "title": "BSC Language Technologies Commons",
+          "url": "https://www.bsc.es/",
+          "note": "Open multilingual datasets supporting Catalan, Basque, Galician, and Spanish."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Spain civic & scholarly review",
+        "es": "Abierto a revisión cívica en Spain",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Spain"
+      },
+      "status": "review_open"
+    },
+    "world": {
+      "id": "esp-world",
+      "door": "world",
+      "icon": "lamp",
+      "doorTitle": {
+        "en": "Public Good",
+        "es": "Bien Público",
+        "ar": "الصالح العام"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Tribunal de las Aguas & CSIC Commons",
+        "es": "Tribunal de las Aguas y red CSIC",
+        "ar": "محكمة المياه ومشاع البحث الإسباني"
+      },
+      "chipTitle": {
+        "en": "Arbitrate drought & clean electricity transparently via Water Tribunals",
+        "es": "Arbitrar sequía y energía limpia en tribunales de agua",
+        "ar": "حسم توزيع المياه والكهرباء النظيفة بشفافية المجالس"
+      },
+      "title": {
+        "en": "Tribunal de las Aguas spirit: fair drought & grid sharing",
+        "es": "Tribunal de las Aguas: reparto justo de agua y luz",
+        "ar": "روح محكمة المياه: تقاسم عادل للماء والطاقة"
+      },
+      "summary": {
+        "en": "Predictive sensors manage river basins and Iberian solar exports — until black-box algorithms override centuries of local water compacts.",
+        "es": "Sensores gestionan cuencas y solar ibérico — hasta que fórmulas cerradas alteran pactos locales de agua.",
+        "ar": "تدير الحساسات أحواض الأنهار وتدفق الطاقة — حتى تتجاوز خوارزميات مغلقة مواثيق المياه المحلية."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Spain's Valencia Tribunal de las Aguas still meets weekly after 1,000 years — a timeless model for open public dispute checks.",
+        "es": "El Tribunal de las Aguas de Valencia sigue reuniéndose cada semana tras mil años: modelo vivo de control público.",
+        "ar": "تجتمع محكمة المياه في فالنسيا أسبوعياً منذ ألف عام كقدوة حية في التحكيم العلني."
+      },
+      "shadowTag": "Power",
+      "binding": {
+        "primary": "governance",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "Public hydrographic board arbitration paired with REE grid transparency",
+          "es": "Arbitraje abierto de confederaciones hidrográficas junto a REE",
+          "ar": "تحكيم علني لمجالس الأحواض مع شفافية شبكة الكهرباء"
+        },
+        "safeguardChecklistIdx": 3
+      },
+      "atlasRefs": [
+        "SC-19",
+        "SC-21"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto sees farmers, city councils, and grid dispatchers sit on the same open bench checking river-allocation tables aloud.",
+          "es": "Toto ve a regantes, alcaldías y operadores eléctricos revisar juntos en público tablas de caudal.",
+          "ar": "يرى توتو المزارعين والبلديات ومشغلي الشبكة يراجعون جداول توزيع المياه علناً معاً."
+        },
+        "totoLine": {
+          "en": "Toto: Water & grid trade-offs settled openly.",
+          "es": "Toto: Reparto de agua y red acordado en público.",
+          "ar": "توتو: أولويات المياه والشبكة محسومة علناً."
+        },
+        "transcript": {
+          "en": "Toto sees farmers, city councils, and grid dispatchers sit on the same open bench checking river-allocation tables aloud.",
+          "es": "Toto ve a regantes, alcaldías y operadores eléctricos revisar juntos en público tablas de caudal.",
+          "ar": "يرى توتو المزارعين والبلديات ومشغلي الشبكة يراجعون جداول توزيع المياه علناً معاً."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Proprietary irrigation platforms quietly bias river pump schedules toward large agribusinesses during summer droughts.",
+          "es": "Plataformas privadas sesgan bombas de riego hacia grandes fincas durante sequías estivales.",
+          "ar": "تُحابي منصات ري تجارية المزارع الكبرى سراً في جدولة الضخ خلال مواسم الجفاف."
+        },
+        "transcript": {
+          "en": "Proprietary irrigation platforms quietly bias river pump schedules toward large agribusinesses during summer droughts.",
+          "es": "Plataformas privadas sesgan bombas de riego hacia grandes fincas durante sequías estivales.",
+          "ar": "تُحابي منصات ري تجارية المزارع الكبرى سراً في جدولة الضخ خلال مواسم الجفاف."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How can Spain's living water-court tradition govern river and solar algorithms fairly?",
+          "es": "¿Cómo debe gobernar la tradición del Tribunal de las Aguas la gestión digital de ríos y sol?",
+          "ar": "كيف يقود تقليد محاكم المياه الإسباني خوارزميات الأنهار والطاقة الشمسية بعدالة؟"
+        },
+        "transcript": {
+          "en": "How can Spain's living water-court tradition govern river and solar algorithms fairly?",
+          "es": "¿Cómo debe gobernar la tradición del Tribunal de las Aguas la gestión digital de ríos y sol?",
+          "ar": "كيف يقود تقليد محاكم المياه الإسباني خوارزميات الأنهار والطاقة الشمسية بعدالة؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Open basin drought rules to live irrigator and municipal council audit.",
+              "es": "Abrir reglas de sequía a auditoría viva de regantes y municipios.",
+              "ar": "فتح قواعد توزيع مياه الجفاف لتدقيق المزارعين والبلديات علناً."
+            },
+            "light": "Fairness",
+            "shadow": "Power"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Keep REE grid emergency data and AEMET drought warnings universally free.",
+              "es": "Mantener gratuitos y abiertos los avisos AEMET y datos REE.",
+              "ar": "إبقاء بيانات شبكة الكهرباء وتحذيرات الجفاف مجانية ومتاحة للجميع."
+            },
+            "light": "Clarity",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Preserve manual river-gate crews independent of single cloud locks.",
+              "es": "Conservar operación manual de compuertas sin bloqueo remoto.",
+              "ar": "الإبقاء على تشغيل يدوي لبوابات الأنهار بعيداً عن القفل السحابي."
+            },
+            "light": "Capability",
+            "shadow": "Dependence"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Bringing farmers and town delegates onto the public square — like Valencia's water court — turns complex allocations into shared fairness.",
+          "es": "Llevar el reparto a la plaza pública — como el Tribunal de las Aguas — convierte cálculos complejos en justicia compartida.",
+          "ar": "يحوّل الحسم في الساحة العلنية كمجالس المياه المعادلات المعقدة إلى عدالة جماعية."
+        },
+        "actionCardTitle": {
+          "en": "Inspect regional water & grid stats in Spain",
+          "es": "Consulta reservas de agua y demanda eléctrica abiertas",
+          "ar": "اطلع على بيانات المياه والكهرباء المفتوحة في إسبانيا"
+        },
+        "actionCardStep": {
+          "en": "Explore Red Eléctrica's live clean generation portal at ree.es alongside AEMET rainfall records.",
+          "es": "Consulta generación limpia en vivo en ree.es junto a registros abiertos de lluvia de AEMET.",
+          "ar": "تصفح توليد الطاقة النظيفة في ree.es بجانب سجلات أمطار AEMET المفتوحة."
+        },
+        "pledgeLabel": {
+          "en": "I'll back public, participatory water governance",
+          "es": "Apoyaré gobernanza pública y participativa del agua",
+          "ar": "سأدعم حوكمة مائية عامة وتشاركية"
+        },
+        "transcript": {
+          "en": "Bringing farmers and town delegates onto the public square — like Valencia's water court — turns complex allocations into shared fairness.",
+          "es": "Llevar el reparto a la plaza pública — como el Tribunal de las Aguas — convierte cálculos complejos en justicia compartida.",
+          "ar": "يحوّل الحسم في الساحة العلنية كمجالس المياه المعادلات المعقدة إلى عدالة جماعية."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Red Eléctrica (REE) and AEMET publish live national generation and meteorological indicators openly today.",
+          "es": "Red Eléctrica y AEMET publican hoy en abierto generación eléctrica y meteorología en tiempo real.",
+          "ar": "تنشر شبكة الكهرباء ووكالة الأرصاد مؤشرات التوليد والمناخ علناً اليوم."
+        },
+        "observedMetric": null,
+        "source": "Red Eléctrica Real-Time Transparency",
+        "sourceUrl": "https://www.ree.es/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "Red Eléctrica Real-Time Transparency",
+          "url": "https://www.ree.es/",
+          "note": "Open Iberian transmission, renewable balance, and contingency tracking."
+        },
+        {
+          "title": "AEMET Open Basin Meteorology",
+          "url": "https://www.aemet.es/en/portada",
+          "note": "Public drought and extreme-heat alerting across all Spanish basins."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Spain civic & scholarly review",
+        "es": "Abierto a revisión cívica en Spain",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Spain"
+      },
+      "status": "review_open"
+    }
+  }
+}

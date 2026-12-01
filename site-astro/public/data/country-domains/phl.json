@@ -1,0 +1,971 @@
+{
+  "iso": "PHL",
+  "countryName": "Philippines",
+  "countryTradition": {
+    "traditionLabel": {
+      "en": "Bayanihan Commons & Barangay Storm Drills",
+      "es": "Espíritu Bayanihan y alerta PAGASA",
+      "ar": "روح البايانيهان واستعداد البارانغاي للأعاصير"
+    },
+    "era": "living",
+    "originRegion": {
+      "en": "Philippines",
+      "es": "Filipinas",
+      "ar": "الفلبين"
+    },
+    "originNote": {
+      "en": "The Philippines blends ancestral Bayanihan mutual-help and Ifugao terrace hydrology with DOST-PAGASA typhoon forecasting and NAMRIA archipelago mapping.",
+      "es": "Filipinas une la ayuda vecinal Bayanihan e ingeniería ancestral Ifugao con alertas tifón DOST-PAGASA y mapas NAMRIA.",
+      "ar": "تجمع الفلبين بين تكافل البايانيهان وهندسة مدرجات إيفوغاو المائية مع إنذارات الأعاصير وخرائط نامريا."
+    },
+    "sources": [
+      {
+        "title": "DOST-PAGASA Meteorological Service",
+        "url": "https://www.pagasa.dost.gov.ph/",
+        "note": "Issuing Tropical Cyclone Wind Signals (1-5) and basin flood warnings across islands."
+      },
+      {
+        "title": "NAMRIA Philippine Geoportal & Coast Mapping",
+        "url": "https://www.namria.gov.ph/",
+        "note": "Providing open island topography, coastal bathymetry, and hazard-elevation charts."
+      }
+    ]
+  },
+  "domains": {
+    "mysteries": {
+      "id": "phl-mysteries",
+      "door": "mysteries",
+      "icon": "chalkboard",
+      "doorTitle": {
+        "en": "Open Problems",
+        "es": "Problemas Abiertos",
+        "ar": "مشكلات مفتوحة"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Bayanihan Commons & Barangay Storm Drills",
+        "es": "Espíritu Bayanihan y alerta PAGASA",
+        "ar": "روح البايانيهان واستعداد البارانغاي للأعاصير"
+      },
+      "chipTitle": {
+        "en": "Verify Pacific super-typhoons and storm surges openly with PAGASA &…",
+        "es": "Validar supertifones y marejadas con PAGASA y NAMRIA",
+        "ar": "التحقق المفتوح من الأعاصير وموجات العرام مع باغاسا ونامريا"
+      },
+      "title": {
+        "en": "PAGASA & NAMRIA Science: typhoon tracks anchored in charts",
+        "es": "PAGASA y NAMRIA: física de tifones con medición abierta",
+        "ar": "علوم باغاسا ونامريا: مسارات الأعاصير في الخرائط والرادار"
+      },
+      "summary": {
+        "en": "Rapidly intensifying West Pacific typhoons change wall strength overnight — glossy commercial apps hide storm-surge bathymetry risks shown by NAMRIA.",
+        "es": "Tifones del Pacífico intensifican en horas — apps comerciales ocultan calado costero real que muestran cartas NAMRIA.",
+        "ar": "تشتد أعاصير غرب المحيط الهادئ خلال ساعات — وتُخفي التطبيقات التجارية مخاطر العمق الساحلي المبينة في خرائط نامريا."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Context-Only Coverage: 4 of 9 readiness flags are tracked across the Philippines; unrated pending empirical benchmarking.",
+        "es": "Cobertura contextual: 4 de 9 señales observadas en Filipinas; sin calificación numérica integral aún.",
+        "ar": "تغطية سياقية: رُصدت 4 من 9 إشارات جاهزية في الفلبين بينما تنتظر الدرجة الكاملة التقييم التجريبي."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "discernment",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "Open PAGASA Doppler radar tracks beside NAMRIA coastal bathymetry charts",
+          "es": "Radares Doppler abiertos de PAGASA unidos a cartas costeras de NAMRIA",
+          "ar": "رادارات دوبلر المفتوحة لباغاسا مقترنة بخرائط السواحل من نامريا"
+        },
+        "safeguardChecklistIdx": 2
+      },
+      "atlasRefs": [
+        "SC-06",
+        "SC-14"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto checks a Tacloban coastal surge predictor beside live PAGASA anemometers and verified NAMRIA low-elevation shoreline maps.",
+          "es": "Toto coteja un pronóstico de marejada en Tacloban con anemómetros reales PAGASA y mapas costeros de elevación NAMRIA.",
+          "ar": "يقارن توتو توقعات عرام الساحل في تاكلوبان بمقاييس الرياح الحية لباغاسا وخرائط الارتفاع الساحلي من نامريا."
+        },
+        "totoLine": {
+          "en": "Toto: Radar & shoreline contours verified surge zones.",
+          "es": "Toto: Radar y cota costera precisaron marejada.",
+          "ar": "توتو: الرادار وخطوط الساحل حددت مناطق المد."
+        },
+        "transcript": {
+          "en": "Toto checks a Tacloban coastal surge predictor beside live PAGASA anemometers and verified NAMRIA low-elevation shoreline maps.",
+          "es": "Toto coteja un pronóstico de marejada en Tacloban con anemómetros reales PAGASA y mapas costeros de elevación NAMRIA.",
+          "ar": "يقارن توتو توقعات عرام الساحل في تاكلوبان بمقاييس الرياح الحية لباغاسا وخرائط الارتفاع الساحلي من نامريا."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Automated viral weather pages swap storm signal numbers sloppily or distort tracks across Samar, Leyte, and Luzon valleys.",
+          "es": "Páginas virales confunden señales ciclónicas o deforman trayectorias reales sobre Samar, Leyte y valles de Luzón.",
+          "ar": "تخلط صفحات إخبارية آلية أرقام إشارات العواصف أو تشوّه المسارات الفعلية فوق الجزر."
+        },
+        "transcript": {
+          "en": "Automated viral weather pages swap storm signal numbers sloppily or distort tracks across Samar, Leyte, and Luzon valleys.",
+          "es": "Páginas virales confunden señales ciclónicas o deforman trayectorias reales sobre Samar, Leyte y valles de Luzón.",
+          "ar": "تخلط صفحات إخبارية آلية أرقام إشارات العواصف أو تشوّه المسارات الفعلية فوق الجزر."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do Philippine forecasters and Barangay leaders keep Pacific storm signals crisp and verified?",
+          "es": "¿Cómo mantienen meteorólogos filipinos y líderes Barangay claras y fiables las señales de tifón?",
+          "ar": "كيف يحافظ خبراء الأرصاد وقادة الأحياء في الفلبين على دقة وموثوقية إشارات الأعاصير؟"
+        },
+        "transcript": {
+          "en": "How do Philippine forecasters and Barangay leaders keep Pacific storm signals crisp and verified?",
+          "es": "¿Cómo mantienen meteorólogos filipinos y líderes Barangay claras y fiables las señales de tifón?",
+          "ar": "كيف يحافظ خبراء الأرصاد وقادة الأحياء في الفلبين على دقة وموثوقية إشارات الأعاصير؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Cross-verify cyclone wind signals (1-5) and rainfall alerts at pagasa.dost.gov.ph.",
+              "es": "Contrastar señales ciclónicas (1-5) y avisos pluviales directo en pagasa.dost.gov.ph.",
+              "ar": "مطابقة إشارات الرياح (1–5) وتحذيرات المطر مباشرة في pagasa.dost.gov.ph."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Plan coastal evacuation heights using official open elevations at namria.gov.ph.",
+              "es": "Fijar rutas altas costeras usando elevaciones abiertas oficiales de namria.gov.ph.",
+              "ar": "تحديد مسارات الإخلاء الساحلية المرتفعة بالاعتماد على خرائط namria.gov.ph."
+            },
+            "light": "Foresight",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Preserve trained municipal weather observers reading instruments alongside satellite feeds.",
+              "es": "Conservar observadores municipales locales que midan instrumentos junto al satélite.",
+              "ar": "الاحتفاظ بمراقبي الطقس البلديين لقراءة الأجهزة ميدانياً بجانب الأقمار الصناعية."
+            },
+            "light": "Wisdom",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Combining NAMRIA elevation bathymetry with live DOST-PAGASA radar shields Barangay communities from both surging water and fake screenshots.",
+          "es": "Unir elevaciones NAMRIA con el radar en vivo DOST-PAGASA protege a cada Barangay de agua y capturas falsas.",
+          "ar": "يحمي اقتران خرائط الارتفاعات برادار باغاسا المباشر الأحياء الساحلية من الأمواج والشائعات."
+        },
+        "actionCardTitle": {
+          "en": "Check official Typhoon Signals & coastal maps",
+          "es": "Consulta señales oficiales PAGASA y mapas de cota NAMRIA",
+          "ar": "تحقق من إشارات الأعاصير الرسمية والخرائط الساحلية"
+        },
+        "actionCardStep": {
+          "en": "Verify Signal numbers at pagasa.dost.gov.ph and inspect coastal hazard & elevation maps at namria.gov.ph.",
+          "es": "Verifica número de señal en pagasa.dost.gov.ph y revisa mapas de elevación y riesgo en namria.gov.ph.",
+          "ar": "تحقق من رقم الإشارة في pagasa.dost.gov.ph وتفحص خرائط الارتفاعات والمخاطر في namria.gov.ph."
+        },
+        "pledgeLabel": {
+          "en": "I'll verify typhoon & coastal claims on PAGASA & NAMRIA",
+          "es": "Verificaré señales y mapas directo en PAGASA y NAMRIA",
+          "ar": "سأتحقق من الأعاصير والخرائط مباشرة في PAGASA وNAMRIA"
+        },
+        "transcript": {
+          "en": "Combining NAMRIA elevation bathymetry with live DOST-PAGASA radar shields Barangay communities from both surging water and fake screenshots.",
+          "es": "Unir elevaciones NAMRIA con el radar en vivo DOST-PAGASA protege a cada Barangay de agua y capturas falsas.",
+          "ar": "يحمي اقتران خرائط الارتفاعات برادار باغاسا المباشر الأحياء الساحلية من الأمواج والشائعات."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "DOST-PAGASA and NAMRIA sustain open archipelago hazard data serving LGUs and Barangay halls across islands today.",
+          "es": "DOST-PAGASA y NAMRIA sostienen hoy datos abiertos de riesgo para municipios y salones Barangay en todas las islas.",
+          "ar": "تُوفر هيئتا باغاسا ونامريا اليوم بيانات مفتوحة للمخاطر تخدم البلديات والأحياء الجزرية."
+        },
+        "observedMetric": null,
+        "source": "DOST-PAGASA Tropical Cyclone Warnings",
+        "sourceUrl": "https://www.pagasa.dost.gov.ph/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "DOST-PAGASA Tropical Cyclone Warnings",
+          "url": "https://www.pagasa.dost.gov.ph/",
+          "note": "Delivering verified public typhoon track, rainfall, and wind-signal advisories."
+        },
+        {
+          "title": "NAMRIA Geoportal & Mapping",
+          "url": "https://www.namria.gov.ph/",
+          "note": "Publishing open coastal topography supporting Barangay evacuation planning."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Philippines civic & scholarly review",
+        "es": "Abierto a revisión cívica en Philippines",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Philippines"
+      },
+      "status": "review_open"
+    },
+    "gadgets": {
+      "id": "phl-gadgets",
+      "door": "gadgets",
+      "icon": "pocket",
+      "doorTitle": {
+        "en": "Everyday Technologies",
+        "es": "Tecnologías Cotidianas",
+        "ar": "تقنيات يومية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Bayanihan Commons & Barangay Storm Drills",
+        "es": "Espíritu Bayanihan y alerta PAGASA",
+        "ar": "روح البايانيهان واستعداد البارانغاي للأعاصير"
+      },
+      "chipTitle": {
+        "en": "Keep Barangay clinics, sari-sari stores, and bancas running without…",
+        "es": "Clínicas Barangay, tiendas sari-sari y bancas sin señal móvil",
+        "ar": "استمرار عيادات البارانغاي والمتاجر وقوارب الصيد دون أبراج"
+      },
+      "title": {
+        "en": "Barangay Solar & Sari-Sari Cash: island durability",
+        "es": "Solar Barangay y sari-sari: resistencia insular",
+        "ar": "الطاقة الشمسية في البارانغاي والنقد المحلي: صمود جزري"
+      },
+      "summary": {
+        "en": "Pacific typhoons shred cellular masts and subsea spurs across island provinces, isolating e-wallets, pharmacies, and boat radios in minutes.",
+        "es": "Tifones cortan antenas y enlaces entre islas en minutos, aislando billeteras digitales, farmacias y radios locales.",
+        "ar": "تُعطّل أعاصير المحيط الهادئ الأبراج والوصلات بين الجزر خلال دقائق، فتعزل المحافظ الرقمية والصيدليات."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Enabling Infrastructure is among the 4/9 flags tracked today; outer island Barangay resilience depends on VHF radio and solar battery hubs.",
+        "es": "Infraestructura integra los 4/9 indicadores observados; en islas exteriores la radio VHF y baterías solares sostienen calma.",
+        "ar": "تُعد البنية التحتية من الإشارات الأربع المرصودة اليوم؛ وتعتمد الجزر النائية على لاسلكي VHF والبطاريات الشمسية."
+      },
+      "shadowTag": "Dependence",
+      "binding": {
+        "primary": "t_half",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "Barangay solar charging stations, sari-sari cash boxes, and handheld VHF radios",
+          "es": "Estaciones solares en Barangay, efectivo en sari-sari y radios portátiles VHF",
+          "ar": "محطات شحن شمسية في البارانغاي وصناديق النقد ولاسلكي VHF المحمول"
+        },
+        "safeguardChecklistIdx": 0
+      },
+      "atlasRefs": [
+        "SC-19",
+        "SC-20"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto tests a Bicol Barangay hall charging neighbors' lanterns from solar panels while local stores honor paper credit books and cash.",
+          "es": "Toto ve un salón Barangay en Bicol recargando linternas vecinales con paneles solares mientras tiendas usan libreta y efectivo.",
+          "ar": "يرى توتو قاعة بارانغاي في بيكول تشحن مصابيح الجيران بألواح شمسية بينما تعتمد المتاجر على النقد والدفاتر الورقية."
+        },
+        "totoLine": {
+          "en": "Toto: Solar Barangay hall & sari-sari cash held steady.",
+          "es": "Toto: Solar Barangay y efectivo local sostuvieron calma.",
+          "ar": "توتو: القاعة الشمسية والنقد المحلي حافظا على الهدوء."
+        },
+        "transcript": {
+          "en": "Toto tests a Bicol Barangay hall charging neighbors' lanterns from solar panels while local stores honor paper credit books and cash.",
+          "es": "Toto ve un salón Barangay en Bicol recargando linternas vecinales con paneles solares mientras tiendas usan libreta y efectivo.",
+          "ar": "يرى توتو قاعة بارانغاي في بيكول تشحن مصابيح الجيران بألواح شمسية بينما تعتمد المتاجر على النقد والدفاتر الورقية."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Pure mobile e-wallet dependency leaves island commuters and rice mills paralyzed when fiber trunks snap across mountain provinces.",
+          "es": "Depender solo de billeteras móviles paraliza transporte y molinos si caen enlaces de fibra en provincias serranas.",
+          "ar": "يشل الاعتماد على المحافظ الإلكترونية وحدها حركة التنقل والطواحين عند انقطاع الألياف في الجبال والجزر."
+        },
+        "transcript": {
+          "en": "Pure mobile e-wallet dependency leaves island commuters and rice mills paralyzed when fiber trunks snap across mountain provinces.",
+          "es": "Depender solo de billeteras móviles paraliza transporte y molinos si caen enlaces de fibra en provincias serranas.",
+          "ar": "يشل الاعتماد على المحافظ الإلكترونية وحدها حركة التنقل والطواحين عند انقطاع الألياف في الجبال والجزر."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How can Philippine islands keep Barangay health hubs, markets, and bancas connected offline after Signal 4 storms?",
+          "es": "¿Cómo mantienen las islas clínicas Barangay, mercados y embarcaciones operando offline tras tifones?",
+          "ar": "كيف تُبقي الجزر الفلبينية مراكز الصحة والأسواق والقوارب عاملةً دون شبكة بعد العواصف؟"
+        },
+        "transcript": {
+          "en": "How can Philippine islands keep Barangay health hubs, markets, and bancas connected offline after Signal 4 storms?",
+          "es": "¿Cómo mantienen las islas clínicas Barangay, mercados y embarcaciones operando offline tras tifones?",
+          "ar": "كيف تُبقي الجزر الفلبينية مراكز الصحة والأسواق والقوارب عاملةً دون شبكة بعد العواصف؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Equip every Barangay hall and rural health unit with solar batteries and VHF radio.",
+              "es": "Dotar cada salón Barangay y clínica rural con baterías solares y radio VHF.",
+              "ar": "تزويد كل قاعة بارانغاي ووحدة صحية ريفية ببطاريات شمسية ولاسلكي VHF."
+            },
+            "light": "Capability",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Keep small Philippine peso banknotes and sari-sari cash practices resilient offline.",
+              "es": "Conservar billetes pequeños en pesos y caja física en tiendas sari-sari sin señal.",
+              "ar": "الإبقاء على الأوراق النقدية الصغيرة وصناديق النقد في متاجر الأحياء."
+            },
+            "light": "Fairness",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Cache LGU school & medical directories offline onto local municipal USB/drives.",
+              "es": "Guardar copias offline locales de censos médicos y escolares en oficinas municipales.",
+              "ar": "تخزين الأدلة الطبية والمدرسية محلياً في وحدات غير متصلة بالبلديات."
+            },
+            "light": "Foresight",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Neighborhood sari-sari stores and Barangay solar hubs already embody island resilience — keep cash and VHF beside digital convenience.",
+          "es": "Tiendas sari-sari y nodos solares Barangay ya encarnan resiliencia insular: suma efectivo y VHF a lo digital.",
+          "ar": "تجسد المتاجر المحلية ومحطات البارانغاي الشمسية صمود الجزر؛ وبإبقاء النقد واللاسلكي تتكامل الحماية."
+        },
+        "actionCardTitle": {
+          "en": "Keep Barangay go-bag (balde) dry with radio & pesos",
+          "es": "Prepara kit de emergencia (go-bag) seco con pesos y radio",
+          "ar": "جهز حقيبة الطوارئ بالبيزو النقدي وراديو البطاريات"
+        },
+        "actionCardStep": {
+          "en": "Stock three days of drinking water, paper health IDs, small peso bills, and a battery AM/FM radio inside a waterproof bag.",
+          "es": "Guarda agua para tres días, papeles de salud, billetes pequeños y radio AM/FM a pilas en bolsa estanca.",
+          "ar": "احتفظ بمياه لـ 3 أيام وبطاقات الصحة الورقية وأوراق نقدية وراديو AM/FM في حقيبة مقاومة للماء."
+        },
+        "pledgeLabel": {
+          "en": "I'll support Barangay solar hubs & storm go-bag kits",
+          "es": "Apoyaré nodos solares Barangay y mochilas de emergencia",
+          "ar": "سأدعم مراكز البارانغاي الشمسية وحقائب الطوارئ"
+        },
+        "transcript": {
+          "en": "Neighborhood sari-sari stores and Barangay solar hubs already embody island resilience — keep cash and VHF beside digital convenience.",
+          "es": "Tiendas sari-sari y nodos solares Barangay ya encarnan resiliencia insular: suma efectivo y VHF a lo digital.",
+          "ar": "تجسد المتاجر المحلية ومحطات البارانغاي الشمسية صمود الجزر؛ وبإبقاء النقد واللاسلكي تتكامل الحماية."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "DOST-PAGASA safety campaigns and LGU Barangay disaster councils practice hands-on emergency kit readiness year-round today.",
+          "es": "Campañas PAGASA y consejos Barangay practican hoy preparación física doméstica durante todo el año.",
+          "ar": "تُنفذ حملات باغاسا ومجالس البارانغاي اليوم تدريبات جاهزية عملية طوال العام."
+        },
+        "observedMetric": null,
+        "source": "PAGASA Storm Preparedness Bulletins",
+        "sourceUrl": "https://www.pagasa.dost.gov.ph/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "PAGASA Storm Preparedness Bulletins",
+          "url": "https://www.pagasa.dost.gov.ph/",
+          "note": "Sharing practical typhoon safety steps for coastal, river, and mountain LGUs."
+        },
+        {
+          "title": "NAMRIA Municipal Hazard Base Maps",
+          "url": "https://www.namria.gov.ph/",
+          "note": "Supporting Barangay councils locating elevated solar hub shelters."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Philippines civic & scholarly review",
+        "es": "Abierto a revisión cívica en Philippines",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Philippines"
+      },
+      "status": "review_open"
+    },
+    "epic": {
+      "id": "phl-epic",
+      "door": "epic",
+      "icon": "eye",
+      "doorTitle": {
+        "en": "Transformative Powers",
+        "es": "Poderes Transformadores",
+        "ar": "قدرات تحولية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Bayanihan Commons & Barangay Storm Drills",
+        "es": "Espíritu Bayanihan y alerta PAGASA",
+        "ar": "روح البايانيهان واستعداد البارانغاي للأعاصير"
+      },
+      "chipTitle": {
+        "en": "Strengthen BPO teams, seafarers, nurses, and farmers amid rapid change",
+        "es": "Fortalecer BPO, marinos, enfermería y agro en cambios",
+        "ar": "تعزيز العاملين بالخدمات والملاحة والتمريض والزراعة أمام التحول"
+      },
+      "title": {
+        "en": "Bayanihan Livelihood Bridges: agency for nurses & BPO",
+        "es": "Puentes Bayanihan: respaldo para servicios y campo",
+        "ar": "جسور بايانيهان: تمكين الكوادر والبحارة والمزارعين"
+      },
+      "summary": {
+        "en": "Automated call triage, AI routing, and climate crop shocks pressure BPO workers, overseas families, and coconut farmers simultaneously.",
+        "es": "Triaje automático, enrutamiento digital y golpes climáticos presionan a personal BPO, familias y cocoteros a la vez.",
+        "ar": "تضغط الأتمتة وتقلبات المناخ على موظفي الخدمات والأسر والمزارعين معاً في آن واحد."
+      },
+      "honestyLabel": "Possible soon",
+      "honestyNote": {
+        "en": "4 of 9 context flags are observed including Decision Agency; extending free technical upskilling across provinces cushions workers cleanly.",
+        "es": "4 de 9 señales observadas incluyendo Agencia de Decisión; ampliar formación técnica provincial protege familias.",
+        "ar": "رُصدت 4 من 9 إشارات تشمل وكالة القرار؛ ويدعم توسيع التأهيل التقني بالإقاليم حماية الأسر."
+      },
+      "shadowTag": "Control",
+      "binding": {
+        "primary": "p8_post_labor",
+        "secondary": "governance",
+        "dependencyLabel": {
+          "en": "Union/TESDA provincial skill ladders paired with clear human BPO & loan rules",
+          "es": "Escalas provinciales técnicas junto a reglas laborales y de crédito explicables",
+          "ar": "مسارات تدريب إقليمية مقترنة بقواعد واضحة في التوظيف والائتمان"
+        },
+        "safeguardChecklistIdx": 4
+      },
+      "atlasRefs": [
+        "SC-09",
+        "SC-12"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto watches a Cebu customer-service clerk train smoothly with provincial educators in renewable microgrid coordination and audit review.",
+          "es": "Toto ve a una operadora en Cebú formarse con docentes locales en coordinación de microrredes y auditoría técnica.",
+          "ar": "يشاهد توتو موظفة في سيبو تتدرب مع معلمين محليين على تنسيق الشبكات الصغيرة والتدقيق التقني."
+        },
+        "totoLine": {
+          "en": "Toto: Bayanihan co-learning shifted roles cleanly.",
+          "es": "Toto: Aprendizaje mutuo abrió nuevas rutas.",
+          "ar": "توتو: التعلم التعاوني فتح مسارات جديدة."
+        },
+        "transcript": {
+          "en": "Toto watches a Cebu customer-service clerk train smoothly with provincial educators in renewable microgrid coordination and audit review.",
+          "es": "Toto ve a una operadora en Cebú formarse con docentes locales en coordinación de microrredes y auditoría técnica.",
+          "ar": "يشاهد توتو موظفة في سيبو تتدرب مع معلمين محليين على تنسيق الشبكات الصغيرة والتدقيق التقني."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Automated KPI tracking and closed call-scoring software squeeze BPO shifts and dock pay unfairly without transparent appeal.",
+          "es": "Métricas automáticas opacas y calificación oculta recortan turnos e ingresos BPO sin apelación justa.",
+          "ar": "تخفض مقاييس الأداء الآلية والمغلقة أجور وورديات العاملين دون تظلم شفاف."
+        },
+        "transcript": {
+          "en": "Automated KPI tracking and closed call-scoring software squeeze BPO shifts and dock pay unfairly without transparent appeal.",
+          "es": "Métricas automáticas opacas y calificación oculta recortan turnos e ingresos BPO sin apelación justa.",
+          "ar": "تخفض مقاييس الأداء الآلية والمغلقة أجور وورديات العاملين دون تظلم شفاف."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How can Bayanihan spirit turn service automation into higher-dignity engineering, health, and resilient local jobs?",
+          "es": "¿Cómo convierte el espíritu Bayanihan la automatización en empleos locales más dignos en salud, agua e ingeniería?",
+          "ar": "كيف تحوّل روح بايانيهان الأتمتةَ إلى وظائف محلية أكثر كرامة في الصحة والمياه والهندسة؟"
+        },
+        "transcript": {
+          "en": "How can Bayanihan spirit turn service automation into higher-dignity engineering, health, and resilient local jobs?",
+          "es": "¿Cómo convierte el espíritu Bayanihan la automatización en empleos locales más dignos en salud, agua e ingeniería?",
+          "ar": "كيف تحوّل روح بايانيهان الأتمتةَ إلى وظائف محلية أكثر كرامة في الصحة والمياه والهندسة؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Invest transition stipends into clean water, solar grid, nursing, and port engineering.",
+              "es": "Invertir becas de transición en agua limpia, redes solares, enfermería e ingeniería naval.",
+              "ar": "توجيه منح التحول نحو المياه النظيفة والشبكات الشمسية والتمريض والملاحة."
+            },
+            "light": "Capability",
+            "shadow": "Power"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Require plain-language recourse inside automated KPI tracking and credit checks.",
+              "es": "Exigir explicación sencilla y recurso humano en métricas automáticas y créditos.",
+              "ar": "إلزام التفسير الواضح والمراجعة البشرية في مقاييس الأداء والائتمان."
+            },
+            "light": "Clarity",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Connect smallholder coconut & rice farmers directly with open regional forecasts.",
+              "es": "Conectar directamente a pequeños agricultores de coco y arroz con previsiones abiertas.",
+              "ar": "ربط صغار مزارعي جوز الهند والأرز مباشرة بالتوقعات المناخية المفتوحة."
+            },
+            "light": "Fairness",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Turning BPO organizational talent toward island microgrids, climate mapping, and nursing support lifts whole provincial economies.",
+          "es": "Canalizar el talento organizativo hacia microrredes insulares, mapeo climático y salud eleva economías provinciales.",
+          "ar": "يرفع توجيه الكفاءات الخدمية نحو الشبكات الجزرية والخرائط المناخية والصحة اقتصاداتِ الأقاليم."
+        },
+        "actionCardTitle": {
+          "en": "Explore open climate & mapping skills via DOST-PAGASA",
+          "es": "Explora cursos abiertos de mapas y clima en PAGASA y NAMRIA",
+          "ar": "استكشف مهارات المناخ والخرائط المفتوحة عبر باغاسا ونامريا"
+        },
+        "actionCardStep": {
+          "en": "Use free Philippine hazard & GIS public resources at namria.gov.ph and pagasa.dost.gov.ph in school & union clubs.",
+          "es": "Usa recursos abiertos de mapas GIS y clima en namria.gov.ph y pagasa.dost.gov.ph en clubes vecinales y escolares.",
+          "ar": "استخدم موارد الخرائط المفتوحة والمناخ في namria.gov.ph وpagasa.dost.gov.ph بالأندية المدرسية."
+        },
+        "pledgeLabel": {
+          "en": "I'll support Bayanihan skill upgrades & fair KPI transparency",
+          "es": "Apoyaré formación provincial y métricas laborales justas",
+          "ar": "سأدعم تطوير المهارات الإقليمي وشفافية تقييم العمل"
+        },
+        "transcript": {
+          "en": "Turning BPO organizational talent toward island microgrids, climate mapping, and nursing support lifts whole provincial economies.",
+          "es": "Canalizar el talento organizativo hacia microrredes insulares, mapeo climático y salud eleva economías provinciales.",
+          "ar": "يرفع توجيه الكفاءات الخدمية نحو الشبكات الجزرية والخرائط المناخية والصحة اقتصاداتِ الأقاليم."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Possible soon",
+        "reason": {
+          "en": "NAMRIA open GIS resources and DOST-PAGASA training materials support science & technical capacity across provinces today.",
+          "es": "Recursos GIS abiertos NAMRIA y materiales DOST-PAGASA fortalecen hoy capacidad técnica en provincias.",
+          "ar": "تدعم موارد نامريا المفتوحة ومواد باغاسا الكفاءات العلمية والتقنية بالأقاليم اليوم."
+        },
+        "observedMetric": null,
+        "source": "NAMRIA Open Philippine Geoportal",
+        "sourceUrl": "https://www.namria.gov.ph/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "NAMRIA Open Philippine Geoportal",
+          "url": "https://www.namria.gov.ph/",
+          "note": "Sharing spatial data enabling students, planners, and co-ops to map local resilience."
+        },
+        {
+          "title": "DOST-PAGASA Public Weather Education",
+          "url": "https://www.pagasa.dost.gov.ph/",
+          "note": "Offering plain climate guides strengthening agricultural and municipal planning."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Philippines civic & scholarly review",
+        "es": "Abierto a revisión cívica en Philippines",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Philippines"
+      },
+      "status": "review_open"
+    },
+    "movie": {
+      "id": "phl-movie",
+      "door": "movie",
+      "icon": "frame",
+      "doorTitle": {
+        "en": "Culture & Creativity",
+        "es": "Cultura y Creatividad",
+        "ar": "الثقافة والإبداع"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Bayanihan Commons & Barangay Storm Drills",
+        "es": "Espíritu Bayanihan y alerta PAGASA",
+        "ar": "روح البايانيهان واستعداد البارانغاي للأعاصير"
+      },
+      "chipTitle": {
+        "en": "Protect 180+ Philippine tongues, Baybayin roots, and Kundiman songs",
+        "es": "Cuidar +180 lenguas filipinas, Baybayin y Kundiman",
+        "ar": "حفظ أكثر من 180 لغة فلبينية وأبجدية بايباين وأغاني كوندیمان"
+      },
+      "title": {
+        "en": "180+ Island Tongues: Baybayin, Cordillera & Sulu memory",
+        "es": "Más de 180 lenguas: memoria viva de las islas",
+        "ar": "أكثر من 180 لغة جزرية: ذاكرة بايباين والكورديليرا وأقاليم البحر"
+      },
+      "summary": {
+        "en": "English/Tagalog-heavy generators obscure Cebuano, Ilocano, Hiligaynon, Bikol, Maranao, and Cordillera oral epics while copying weaver weaves uncredited.",
+        "es": "Motores centrados en inglés y tagalo borran el cebuano, ilocano, bikol, maranao y epopeyas sin citar tejedoras locales.",
+        "ar": "تُهمّش النماذجُ السيبيوانو والإيلوكانو والبيكول والملاحم الشفهية دون توثيق صانعات النسيج."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Philippine scholars, weavers, and regional universities guard more than 180 living island languages alongside ancient Baybayin & Kavi scripts.",
+        "es": "Académicos, tejedoras y universidades custodian hoy más de ciento ochenta lenguas vivas junto a escrituras Baybayin.",
+        "ar": "يرعى الباحثون والنسّاجون والجامعات الإقليمية أكثر من 180 لغة جزرية حية بجانب خط بايباين التاريخي."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "discernment",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "Community-governed weaver & dialect archives anchored in verified mapping",
+          "es": "Archivos de lenguas y tejidos con gobierno comunitario y fuentes geográficas reales",
+          "ar": "أرشيفات لغوية ونسيجية بإدارة مجتمعية وتوثيق جغرافي موثوق"
+        },
+        "safeguardChecklistIdx": 2
+      },
+      "atlasRefs": [
+        "SC-17",
+        "SC-18"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto checks an Ifugao Hudhud rice-harvest chant and T'nalak dream-weaving pattern matched respectfully to real province maps and elders.",
+          "es": "Toto verifica un canto Hudhud de Ifugao y un tejido T'nalak respetando mapas provinciales reales y el permiso de ancianos.",
+          "ar": "يتحقق توتو من أنشودة هودهود حصادية ونسيج تنالاك بمطابقتها مع خرائط الأقاليم وموافقة الرواة المسنين."
+        },
+        "totoLine": {
+          "en": "Toto: Weaver tribes & epic chants credited properly.",
+          "es": "Toto: Tribus tejedoras y cantos épicos acreditados.",
+          "ar": "توتو: قبائل النسج والأناشيد موثقة باحترام."
+        },
+        "transcript": {
+          "en": "Toto checks an Ifugao Hudhud rice-harvest chant and T'nalak dream-weaving pattern matched respectfully to real province maps and elders.",
+          "es": "Toto verifica un canto Hudhud de Ifugao y un tejido T'nalak respetando mapas provinciales reales y el permiso de ancianos.",
+          "ar": "يتحقق توتو من أنشودة هودهود حصادية ونسيج تنالاك بمطابقتها مع خرائط الأقاليم وموافقة الرواة المسنين."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Automated art tools replicate sacred Mindanao Inaul and Cordillera tapis stripes on mass shirts without honoring weaver families.",
+          "es": "Herramientas de imagen copian franjas sagradas Inaul y tapis en masa sin mencionar a familias tejedoras.",
+          "ar": "تنسخ أدوات التصوير نقوش النسيج المقدسة تجارياً دون الاعتراف بأسر النسّاجين."
+        },
+        "transcript": {
+          "en": "Automated art tools replicate sacred Mindanao Inaul and Cordillera tapis stripes on mass shirts without honoring weaver families.",
+          "es": "Herramientas de imagen copian franjas sagradas Inaul y tapis en masa sin mencionar a familias tejedoras.",
+          "ar": "تنسخ أدوات التصوير نقوش النسيج المقدسة تجارياً دون الاعتراف بأسر النسّاجين."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How can modern archives uplift Cebuano, Visayan, Mindanao, and Cordillera heritage with rightful attribution?",
+          "es": "¿Cómo elevan archivos modernos las culturas visaya, de Mindanao y la Cordillera con atribución justa?",
+          "ar": "كيف ترفع الأرشيفات الحديثة تراث بيسايا ومينداناو والكورديليرا بإسناد عادل لأهله؟"
+        },
+        "transcript": {
+          "en": "How can modern archives uplift Cebuano, Visayan, Mindanao, and Cordillera heritage with rightful attribution?",
+          "es": "¿Cómo elevan archivos modernos las culturas visaya, de Mindanao y la Cordillera con atribución justa?",
+          "ar": "كيف ترفع الأرشيفات الحديثة تراث بيسايا ومينداناو والكورديليرا بإسناد عادل لأهله؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Credit every weaving guild, chanter, and regional dialect openly across archives.",
+              "es": "Acreditar explícitamente cada gremio textil, cantor y dialecto regional en archivos.",
+              "ar": "توثيق كل رابطة نسج ومنشد ولهجة إقليمية صراحةً في الأرشيفات."
+            },
+            "light": "Fairness",
+            "shadow": "Control"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Anchor regional heritage places to accurate island names and boundaries at namria.gov.ph.",
+              "es": "Anclar nombres de lugares y herencia territorial con mapas reales en namria.gov.ph.",
+              "ar": "ربط أسماء المواقع والتراث الإقليمي بالخرائط الدقيقة في namria.gov.ph."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Preserve local printed songbooks, woven sample cloths, and oral audio offline.",
+              "es": "Conservar cancioneros impresos, muestras textiles y cintas locales fuera de nube.",
+              "ar": "حفظ دواوين الأغاني المطبوعة وعينات النسيج والتسجيلات محلياً."
+            },
+            "light": "Wisdom",
+            "shadow": "Dependence"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Honoring free, prior, and informed consent on Indigenous weaves and island languages keeps Bayanihan alive in culture.",
+          "es": "Honrar consentimiento previo en tejidos indígenas y lenguas insulares mantiene vivo el espíritu Bayanihan.",
+          "ar": "يحفظ احترام الموافقة المسبقة للنسّاجين واللغات المحلية روح البايانيهان حيةً في الثقافة."
+        },
+        "actionCardTitle": {
+          "en": "Pair heritage curiosity with real island maps at namria.gov.ph",
+          "es": "Vincula historia regional con mapas oficiales en namria.gov.ph",
+          "ar": "اربط شغف التراث بالخرائط الجزرية الدقيقة في namria.gov.ph"
+        },
+        "actionCardStep": {
+          "en": "Verify place names, provincial boundaries, and indigenous mountain landscapes accurately using NAMRIA Geoportal maps at namria.gov.ph.",
+          "es": "Verifica nombres de lugares, límites provinciales y relieves reales en el geoportal abierto namria.gov.ph.",
+          "ar": "تأكد من أسماء الأماكن والحدود الإقليمية والتضاريس بدقة عبر خرائط namria.gov.ph."
+        },
+        "pledgeLabel": {
+          "en": "I'll credit Philippine tongues & Indigenous weavers",
+          "es": "Respetaré lenguas insulares y tejedoras indígenas",
+          "ar": "سأوثق لغات الجزر ونساجات التراث الأصلي"
+        },
+        "transcript": {
+          "en": "Honoring free, prior, and informed consent on Indigenous weaves and island languages keeps Bayanihan alive in culture.",
+          "es": "Honrar consentimiento previo en tejidos indígenas y lenguas insulares mantiene vivo el espíritu Bayanihan.",
+          "ar": "يحفظ احترام الموافقة المسبقة للنسّاجين واللغات المحلية روح البايانيهان حيةً في الثقافة."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "NAMRIA publishes accurate municipal and island gazetteers grounded in sovereign Philippine community cartography today.",
+          "es": "NAMRIA publica hoy gacetas municipales e insulares basadas en cartografía soberana comunitaria.",
+          "ar": "تنشر نامريا اليوم معاجم جغرافية وخرائط دقيقة تستند إلى المسح المجتمعي الوطني."
+        },
+        "observedMetric": null,
+        "source": "NAMRIA Municipal & Island Gazetteers",
+        "sourceUrl": "https://www.namria.gov.ph/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "NAMRIA Municipal & Island Gazetteers",
+          "url": "https://www.namria.gov.ph/",
+          "note": "Preserving accurate place names across 7,600+ islands and ancestral domains."
+        },
+        {
+          "title": "DOST-PAGASA Regional Station Names",
+          "url": "https://www.pagasa.dost.gov.ph/",
+          "note": "Serving bulletins across Luzon, Visayas, and Mindanao linguistic hubs."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Philippines civic & scholarly review",
+        "es": "Abierto a revisión cívica en Philippines",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Philippines"
+      },
+      "status": "review_open"
+    },
+    "world": {
+      "id": "phl-world",
+      "door": "world",
+      "icon": "lamp",
+      "doorTitle": {
+        "en": "Public Good",
+        "es": "Bien Público",
+        "ar": "الصالح العام"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Bayanihan Commons & Barangay Storm Drills",
+        "es": "Espíritu Bayanihan y alerta PAGASA",
+        "ar": "روح البايانيهان واستعداد البارانغاي للأعاصير"
+      },
+      "chipTitle": {
+        "en": "Protect coastal storm surges, volcanoes, and Ifugao rice-terrace water",
+        "es": "Proteger marejadas, volcanes y terrazas de agua",
+        "ar": "حماية السواحل من العرام والبراكين ومياه مدرجات الأرز"
+      },
+      "title": {
+        "en": "Signal 1–5 & Rice Terrace Shield: steady archipelago guard",
+        "es": "Señales 1–5 y terrazas: defensa firme del archipiélago",
+        "ar": "درع الإشارات 1–5 والمدرجات: حماية هادئة للأرخبيل"
+      },
+      "summary": {
+        "en": "Over twenty Pacific typhoons yearly converge with Taal/Mayon volcano hazards, storm surge along Leyte, and soaked mountain roads in minutes.",
+        "es": "Más de veinte tifones anuales coinciden con volcanes, marejadas y deslizamientos serranos en cuestión de minutos.",
+        "ar": "تتقاطع عشرات الأعاصير سنوياً مع مخاطر البراكين والعرام الساحلي والانهيارات الجبلية خلال دقائق."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "DOST-PAGASA cyclone signals trigger preemptive Barangay evacuations across the Philippines while manual backups save outer islands.",
+        "es": "Las señales PAGASA activan evacuaciones preventivas Barangay mientras radios manuales salvan islas exteriores.",
+        "ar": "تُفعّل إشارات باغاسا الإجلاء الاستباقي للأحياء بينما تحفظ البدائل اليدوية الجزر النائية."
+      },
+      "shadowTag": "Power",
+      "binding": {
+        "primary": "governance",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "PAGASA Signal triggers paired with preemptive Barangay evacuation and VHF",
+          "es": "Avisos PAGASA unidos a evacuación preventiva Barangay y respaldo de radio VHF",
+          "ar": "إشارات باغاسا مقترنة بالإخلاء المبكر وبدائل لاسلكي VHF"
+        },
+        "safeguardChecklistIdx": 3
+      },
+      "atlasRefs": [
+        "SC-19",
+        "SC-21"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto watches Albay Barangay responders walk families safely to school shelters following PAGASA Signal 3 sirens and verified NAMRIA slope maps.",
+          "es": "Toto ve a brigadas Barangay en Albay guiar familias a escuelas seguras tras sirena PAGASA señal 3 y mapas de ladera NAMRIA.",
+          "ar": "يشاهد توتو فرق البارانغاي في ألباي ترشد الأسر إلى ملاجئ المدارس بأمان وفق إشارة 3 وخرائط الانزلاق."
+        },
+        "totoLine": {
+          "en": "Toto: Preemptive Barangay shelter walks succeeded.",
+          "es": "Toto: Evacuación preventiva a escuelas funcionó.",
+          "ar": "توتو: الإخلاء الاستباقي إلى المدارس نجح."
+        },
+        "transcript": {
+          "en": "Toto watches Albay Barangay responders walk families safely to school shelters following PAGASA Signal 3 sirens and verified NAMRIA slope maps.",
+          "es": "Toto ve a brigadas Barangay en Albay guiar familias a escuelas seguras tras sirena PAGASA señal 3 y mapas de ladera NAMRIA.",
+          "ar": "يشاهد توتو فرق البارانغاي في ألباي ترشد الأسر إلى ملاجئ المدارس بأمان وفق إشارة 3 وخرائط الانزلاق."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Automated dam spillway releases without loud siren confirmation catch downstream villages asleep during midnight typhoon rainbands.",
+          "es": "Descargas automáticas de presas sin sirena confirmada sorprenden aldeas aguas abajo en lluvias nocturnas de tifón.",
+          "ar": "تفاجئ تصريفات السدود الآلية دون صفارات إنذار مؤكدة القرى الواقعة عند المصب ليلاً."
+        },
+        "transcript": {
+          "en": "Automated dam spillway releases without loud siren confirmation catch downstream villages asleep during midnight typhoon rainbands.",
+          "es": "Descargas automáticas de presas sin sirena confirmada sorprenden aldeas aguas abajo en lluvias nocturnas de tifón.",
+          "ar": "تفاجئ تصريفات السدود الآلية دون صفارات إنذار مؤكدة القرى الواقعة عند المصب ليلاً."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do Barangay councils and dam operators turn Signal 1–5 warnings into calm zero-casualty evacuations?",
+          "es": "¿Cómo transforman consejos Barangay y presas las señales 1–5 en evacuación serena sin víctimas?",
+          "ar": "كيف تحوّل مجالس البارانغاي ومشغلو السدود الإشارات 1–5 إلى إجلاء هادئ بلا خسائر؟"
+        },
+        "transcript": {
+          "en": "How do Barangay councils and dam operators turn Signal 1–5 warnings into calm zero-casualty evacuations?",
+          "es": "¿Cómo transforman consejos Barangay y presas las señales 1–5 en evacuación serena sin víctimas?",
+          "ar": "كيف تحوّل مجالس البارانغاي ومشغلو السدود الإشارات 1–5 إلى إجلاء هادئ بلا خسائر؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Maintain early preemptive evacuation rules and physical dam-siren handoffs.",
+              "es": "Mantener evacuación preventiva temprana y sirenas físicas obligatorias en presas.",
+              "ar": "تطبيق الإخلاء الوقائي المبكر والتشغيل الإلزامي لصفارات السدود الميدانية."
+            },
+            "light": "Capability",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Protect coastal mangrove greens and Cordilleran forest terraces retaining heavy rain.",
+              "es": "Cuidar manglares costeros y terrazas forestales que retienen lluvia intensa.",
+              "ar": "حماية أحزمة المانغروف الساحلية ومدرجات الغابات الممتصة للأمطار الغزيرة."
+            },
+            "light": "Foresight",
+            "shadow": "Power"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Broadcast PAGASA Signal alerts in Tagalog, Cebuano, Ilocano, Waray, and Bikol radio.",
+              "es": "Difundir alertas PAGASA por radio local en tagalo, cebuano, ilocano, waray y bikol.",
+              "ar": "بث تحذيرات باغاسا بالإذاعات المحلية بلغات تاغالوغ وسيبيوانو وإيلوكانو وواراي وبيكول."
+            },
+            "light": "Clarity",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Combining Cordilleran terrace stewardship with preemptive Bayanihan evacuations turns deadly typhoon alleys into communities of care.",
+          "es": "Unir el cuidado ancestral de terrazas con evacuación preventiva Bayanihan vuelve solidario el paso de tifones.",
+          "ar": "يحوّل اقتران رعاية المدرجات بالإجلاء الوقائي التضامني ممرات الأعاصير إلى مجتمعات رعاية وصمود."
+        },
+        "actionCardTitle": {
+          "en": "Monitor Signal 1–5 & flood advisories at PAGASA",
+          "es": "Sigue señales 1–5 y ríos oficiales en pagasa.dost.gov.ph",
+          "ar": "تابع الإشارات 1–5 وتحذيرات الفيضانات في باغاسا"
+        },
+        "actionCardStep": {
+          "en": "Check official DOST-PAGASA Typhoon Signals at pagasa.dost.gov.ph and identify high evacuation schools using namria.gov.ph.",
+          "es": "Revisa señales ciclónicas oficiales en pagasa.dost.gov.ph y ubica escuelas elevadas en namria.gov.ph.",
+          "ar": "راجع إشارات الأعاصير الرسمية على pagasa.dost.gov.ph وحدد مدارس الإخلاء المرتفعة على namria.gov.ph."
+        },
+        "pledgeLabel": {
+          "en": "I'll verify Signal alerts & back Barangay readiness",
+          "es": "Seguiré señales PAGASA y apoyaré preparación Barangay",
+          "ar": "سأتابع إشارات باغاسا وأدعم جاهزية البارانغاي"
+        },
+        "transcript": {
+          "en": "Combining Cordilleran terrace stewardship with preemptive Bayanihan evacuations turns deadly typhoon alleys into communities of care.",
+          "es": "Unir el cuidado ancestral de terrazas con evacuación preventiva Bayanihan vuelve solidario el paso de tifones.",
+          "ar": "يحوّل اقتران رعاية المدرجات بالإجلاء الوقائي التضامني ممرات الأعاصير إلى مجتمعات رعاية وصمود."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "DOST-PAGASA and NAMRIA operate open national meteorological and mapping foundations supporting island resilience today.",
+          "es": "DOST-PAGASA y NAMRIA operan hoy bases nacionales abiertas de clima y cartografía que sostienen las islas.",
+          "ar": "تُشغّل باغاسا ونامريا اليوم ركائز مفتوحة للأرصاد ورسم الخرائط تدعم صمود الجزر الفلبينية."
+        },
+        "observedMetric": null,
+        "source": "DOST-PAGASA Dam & Basin Advisories",
+        "sourceUrl": "https://www.pagasa.dost.gov.ph/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "DOST-PAGASA Dam & Basin Advisories",
+          "url": "https://www.pagasa.dost.gov.ph/",
+          "note": "Issuing timely river-dam alerts alongside coastal gale warnings."
+        },
+        {
+          "title": "NAMRIA Disaster Elevation Charts",
+          "url": "https://www.namria.gov.ph/",
+          "note": "Guiding flood-safe school shelters across coastal and valley towns."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Philippines civic & scholarly review",
+        "es": "Abierto a revisión cívica en Philippines",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Philippines"
+      },
+      "status": "review_open"
+    }
+  }
+}

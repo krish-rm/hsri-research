@@ -1,0 +1,971 @@
+{
+  "iso": "URY",
+  "countryName": "Uruguay",
+  "countryTradition": {
+    "traditionLabel": {
+      "en": "Ceibal Classrooms & Open Wind-Hydro Grid",
+      "es": "Red Ceibal, aguas abiertas y matriz limpia",
+      "ar": "فصول سيبال التعليمية وشبكة الرياح والمياه"
+    },
+    "era": "living",
+    "originRegion": {
+      "en": "Uruguay",
+      "es": "Uruguay",
+      "ar": "أوروغواي"
+    },
+    "originNote": {
+      "en": "Uruguay pairs nearly universal wind-hydro electricity and Plan Ceibal open public learning with INUMET river forecasting and INE public data.",
+      "es": "Uruguay une matriz eléctrica renovable y aprendizaje público Ceibal con hidrología INUMET y datos abiertos del INE.",
+      "ar": "تجمع أوروغواي بين شبكة الكهرباء المتجددة ومبادرة التعليم المفتوح سيبال مع أرصاد INUMET والبيانات الإحصائية المفتوحة."
+    },
+    "sources": [
+      {
+        "title": "INUMET Uruguay Meteorology",
+        "url": "https://www.inumet.gub.uy/",
+        "note": "Publishing river-basin warnings, Atlantic Pampero forecasts, and public hydrology bulletins."
+      },
+      {
+        "title": "INE Uruguay Statistics",
+        "url": "https://www.gub.uy/instituto-nacional-estadistica/",
+        "note": "Maintaining transparent national social, demographic, and household infrastructure records."
+      }
+    ]
+  },
+  "domains": {
+    "mysteries": {
+      "id": "ury-mysteries",
+      "door": "mysteries",
+      "icon": "chalkboard",
+      "doorTitle": {
+        "en": "Open Problems",
+        "es": "Problemas Abiertos",
+        "ar": "مشكلات مفتوحة"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Ceibal Classrooms & Open Wind-Hydro Grid",
+        "es": "Red Ceibal, aguas abiertas y matriz limpia",
+        "ar": "فصول سيبال التعليمية وشبكة الرياح والمياه"
+      },
+      "chipTitle": {
+        "en": "Verify Pampero storms, droughts, and data via INUMET & INE",
+        "es": "Validar tormentas Pampero, sequías y datos en INUMET e INE",
+        "ar": "التحقق من العواصف والجفاف والبيانات عبر INUMET وINE"
+      },
+      "title": {
+        "en": "Santa Lucia Physics: river truth over rumor",
+        "es": "Cuenca Santa Lucía: agua medida ante rumores",
+        "ar": "فيزياء نهر سانتا لوسيا: القياس أمام الشائعات"
+      },
+      "summary": {
+        "en": "South Atlantic cyclones, Pampero cold fronts, and droughts in the Santa Lucia reservoir shift swiftly — sloppy chat rumors distort water safety.",
+        "es": "Ciclones atlánticos, Pampero y sequías en el Santa Lucía cambian rápido — rumores en redes distorsionan datos reales.",
+        "ar": "تتحول الأعاصير الجنوبية وجبهات بامبيرو والجفاف سريعاً — بينما تشوّه شائعات المنصات حقائق السلامة المائية."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Context-Only Coverage: 4 of 9 readiness flags are tracked across Uruguay; overall empirical readiness scoring awaits complete testing.",
+        "es": "Cobertura contextual: 4 de 9 señales observadas en Uruguay; la puntuación empírica integral aguarda evaluación completa.",
+        "ar": "تغطية سياقية: رُصدت 4 من 9 إشارات في أوروغواي؛ والتقييم العددي الشامل ينتظر الدراسة الكاملة."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "discernment",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "INUMET weather stations alongside open INE public baseline series",
+          "es": "Estaciones meteorológicas INUMET junto a series abiertas públicas del INE",
+          "ar": "محطات الأرصاد الوطنية مقترنة بسلاسل البيانات الإحصائية المفتوحة"
+        },
+        "safeguardChecklistIdx": 2
+      },
+      "atlasRefs": [
+        "SC-06",
+        "SC-14"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto reads an INUMET Tacuarembo river bulletin beside public census-well data published transparently by INE Uruguay.",
+          "es": "Toto coteja un boletín fluvial INUMET en Tacuarembó junto a registros públicos transparentes del INE uruguayo.",
+          "ar": "يطابق توتو نشرة أنهار محلية مع السجلات العامة الشفافة لمعهد الإحصاء الوطني في أوروغواي."
+        },
+        "totoLine": {
+          "en": "Toto: INUMET & INE records aligned clearly.",
+          "es": "Toto: INUMET y datos INE coincidieron claro.",
+          "ar": "توتو: تطابقت سجلات الأرصاد ومعهد الإحصاء بوضوح."
+        },
+        "transcript": {
+          "en": "Toto reads an INUMET Tacuarembo river bulletin beside public census-well data published transparently by INE Uruguay.",
+          "es": "Toto coteja un boletín fluvial INUMET en Tacuarembó junto a registros públicos transparentes del INE uruguayo.",
+          "ar": "يطابق توتو نشرة أنهار محلية مع السجلات العامة الشفافة لمعهد الإحصاء الوطني في أوروغواي."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Out-of-context coastal flood clips and doctored water-quality graphs spook households before consulting official INUMET bulletins.",
+          "es": "Vídeos costeros fuera de fecha y gráficos manipulados alarman hogares antes de consultar partes oficiales INUMET.",
+          "ar": "تُفزع مقاطع فيضانات قديمة ورسوم بيانية محرّفة الأسرَ قبل مراجعة نشرات الأرصاد الرسمية."
+        },
+        "transcript": {
+          "en": "Out-of-context coastal flood clips and doctored water-quality graphs spook households before consulting official INUMET bulletins.",
+          "es": "Vídeos costeros fuera de fecha y gráficos manipulados alarman hogares antes de consultar partes oficiales INUMET.",
+          "ar": "تُفزع مقاطع فيضانات قديمة ورسوم بيانية محرّفة الأسرَ قبل مراجعة نشرات الأرصاد الرسمية."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do Uruguayan schools and town councils verify sudden coastal gusts and watershed levels before acting?",
+          "es": "¿Cómo verifican escuelas y municipios uruguayos rachas costeras y cuencas antes de tomar decisiones?",
+          "ar": "كيف تتحقق المدارس والمجالس المحلية في أوروغواي من الرياح الساحلية ومستويات المياه قبل التصرف؟"
+        },
+        "transcript": {
+          "en": "How do Uruguayan schools and town councils verify sudden coastal gusts and watershed levels before acting?",
+          "es": "¿Cómo verifican escuelas y municipios uruguayos rachas costeras y cuencas antes de tomar decisiones?",
+          "ar": "كيف تتحقق المدارس والمجالس المحلية في أوروغواي من الرياح الساحلية ومستويات المياه قبل التصرف؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Cross-verify river alerts, wind warnings, and rain baselines directly at inumet.gub.uy.",
+              "es": "Validar alertas de viento, crecientes y lluvias directamente en inumet.gub.uy.",
+              "ar": "مطابقة تحذيرات الرياح والأنهار والأمطار مباشرة عبر inumet.gub.uy."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Anchor household water, schooling, and infrastructure debates in INE public records.",
+              "es": "Basar debates sobre agua, hogares e infraestructura en cifras públicas del INE.",
+              "ar": "الاستناد في نقاشات المياه والأسر والبنية التحتية إلى بيانات INE المفتوحة."
+            },
+            "light": "Wisdom",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Preserve local departmental fire and municipal bridge markers checked weekly in person.",
+              "es": "Conservar registros departamentales y marcas físicas en puentes revisadas en persona.",
+              "ar": "صون فحوصات الإدارات الإقليمية وعلامات الجسور الميدانية أسبوعياً."
+            },
+            "light": "Foresight",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Pairing INUMET station forecasts directly with public INE statistics and school science inquiry turns panic into calm facts.",
+          "es": "Unir pronósticos INUMET con cifras INE y consulta escolar convierte alarma rápida en criterio ciudadano sereno.",
+          "ar": "يُحوّل الجمع بين توقعات الأرصاد والإحصاءات العامة الفزع إلى قرار هادئ وموثوق."
+        },
+        "actionCardTitle": {
+          "en": "Verify Uruguay weather & public data",
+          "es": "Consulta clima oficial INUMET y datos públicos INE",
+          "ar": "تحقق من الطقس والبيانات العامة الرسمية في أوروغواي"
+        },
+        "actionCardStep": {
+          "en": "Check live departmental wind and flood color alerts at inumet.gub.uy alongside open public series at gub.uy/instituto-nacional-estadistica.",
+          "es": "Revisa alertas por color en inumet.gub.uy junto a series estadísticas abiertas en gub.uy/instituto-nacional-estadistica.",
+          "ar": "راجع التنبيهات اللونية في inumet.gub.uy والسلاسل المفتوحة في gub.uy/instituto-nacional-estadistica."
+        },
+        "pledgeLabel": {
+          "en": "I'll verify weather & stats at INUMET & INE",
+          "es": "Verificaré avisos y datos en INUMET e INE primero",
+          "ar": "سأتحقق من الأرصاد والإحصاءات من INUMET وINE أولاً"
+        },
+        "transcript": {
+          "en": "Pairing INUMET station forecasts directly with public INE statistics and school science inquiry turns panic into calm facts.",
+          "es": "Unir pronósticos INUMET con cifras INE y consulta escolar convierte alarma rápida en criterio ciudadano sereno.",
+          "ar": "يُحوّل الجمع بين توقعات الأرصاد والإحصاءات العامة الفزع إلى قرار هادئ وموثوق."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "INUMET departmental alerts and INE Uruguay open data form verified daily public benchmarks across all nineteen departments today.",
+          "es": "Las alertas de INUMET y datos abiertos del INE sostienen hoy referencias públicas verificadas en los diecinueve departamentos.",
+          "ar": "تُشكّل تنبيهات الأرصاد وبيانات الإحصاء المفتوحة مراجع عامة موثوقة عبر الأقاليم التسعة عشر اليوم."
+        },
+        "observedMetric": null,
+        "source": "INUMET National Meteorological Service",
+        "sourceUrl": "https://www.inumet.gub.uy/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "INUMET National Meteorological Service",
+          "url": "https://www.inumet.gub.uy/",
+          "note": "Delivering departmental color warnings, river basins, and agricultural outlooks."
+        },
+        {
+          "title": "INE Uruguay Public Statistics",
+          "url": "https://www.gub.uy/instituto-nacional-estadistica/",
+          "note": "Publishing transparent open datasets covering every department."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Uruguay civic & scholarly review",
+        "es": "Abierto a revisión cívica en Uruguay",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Uruguay"
+      },
+      "status": "review_open"
+    },
+    "gadgets": {
+      "id": "ury-gadgets",
+      "door": "gadgets",
+      "icon": "pocket",
+      "doorTitle": {
+        "en": "Everyday Technologies",
+        "es": "Tecnologías Cotidianas",
+        "ar": "تقنيات يومية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Ceibal Classrooms & Open Wind-Hydro Grid",
+        "es": "Red Ceibal, aguas abiertas y matriz limpia",
+        "ar": "فصول سيبال التعليمية وشبكة الرياح والمياه"
+      },
+      "chipTitle": {
+        "en": "Keep Montevideo STM bus cards, rural health posts, and schools steady",
+        "es": "Tarjetas STM, policlínicas rurales y escuelas firmes sin red",
+        "ar": "استمرار بطاقة الحافلات STM والعيادات الريفية والمدارس دون شبكة"
+      },
+      "title": {
+        "en": "STM Bus Chips & Rural Clinics: storm continuity",
+        "es": "Tarjetas STM y policlínicas: continuidad rural",
+        "ar": "بطاقات STM والعيادات الريفية: استمرارية وقت العواصف"
+      },
+      "summary": {
+        "en": "Cashless transit taps and digital classrooms thrive in Montevideo, yet Atlantic Pampero windstorms cut power lines across interior campos.",
+        "es": "Tarjetas STM y aulas digitales brillan en Montevideo — pero temporales Pampero cortan tendidos rurales en el interior.",
+        "ar": "تعمل بطاقات النقل والفصول الرقمية بسلاسة في مونتيفيديو — لكن عواصف بامبيرو تقطع خطوط الأرياف الداخلية."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Enabling Infrastructure sits among Uruguay's 4/9 context flags; stored-value STM cards, peso bills, and clinic batteries bridge lines.",
+        "es": "Infraestructura integra las 4/9 señales en Uruguay; tarjetas STM offline, pesos físicos y baterías clínicas superan cortes.",
+        "ar": "تندرج البنية التحتية ضمن الإشارات الأربع؛ وتُعين بطاقات النقل المخزنة والنقد وبطاريات العيادات على تجاوز الانقطاعات."
+      },
+      "shadowTag": "Dependence",
+      "binding": {
+        "primary": "t_half",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "Stored-value STM transport cards, UYU cash, and rural clinic storage",
+          "es": "Tarjetas físicas STM con saldo, efectivo UYU y respaldo en policlínicas rurales",
+          "ar": "بطاقات النقل المادية المخزنة والبيزو الأوروغواياني وبطاريات العيادات الريفية"
+        },
+        "safeguardChecklistIdx": 0
+      },
+      "atlasRefs": [
+        "SC-19",
+        "SC-20"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto rides a Montevideo trolley bus using an offline STM chip card while a Durazno rural clinic runs vaccine fridges on solar battery.",
+          "es": "Toto aborda un ómnibus en Montevideo con tarjeta física STM mientras una policlínica en Durazno conserva vacunas con energía solar.",
+          "ar": "يركب توتو الحافلة ببطاقة STM غير متصلة فيما تحفظ عيادة في دورازنو اللقاحات بالطاقة الشمسية."
+        },
+        "totoLine": {
+          "en": "Toto: STM cards & solar clinic fridges ran smoothly.",
+          "es": "Toto: Tarjetas STM y frío solar operaron firmes.",
+          "ar": "توتو: بطاقات النقل والتبريد الشمسي عملا بانتظام."
+        },
+        "transcript": {
+          "en": "Toto rides a Montevideo trolley bus using an offline STM chip card while a Durazno rural clinic runs vaccine fridges on solar battery.",
+          "es": "Toto aborda un ómnibus en Montevideo con tarjeta física STM mientras una policlínica en Durazno conserva vacunas con energía solar.",
+          "ar": "يركب توتو الحافلة ببطاقة STM غير متصلة فيما تحفظ عيادة في دورازنو اللقاحات بالطاقة الشمسية."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "App-locked farm supply pickups and pure cloud prescriptions stall rural seniors when winds down cellular repeaters.",
+          "es": "Entregas agrícolas solo por app y recetas en la nube frenan a mayores rurales cuando el viento tumba antenas.",
+          "ar": "تُعطل الطلبات والوصفات السحابية وحدها كبار السن في الأرياف حين تسقط الرياح أبراج الاتصالات."
+        },
+        "transcript": {
+          "en": "App-locked farm supply pickups and pure cloud prescriptions stall rural seniors when winds down cellular repeaters.",
+          "es": "Entregas agrícolas solo por app y recetas en la nube frenan a mayores rurales cuando el viento tumba antenas.",
+          "ar": "تُعطل الطلبات والوصفات السحابية وحدها كبار السن في الأرياف حين تسقط الرياح أبراج الاتصالات."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do Uruguayan cities and rural departamentos keep clinics, public buses, and neighborhood shops calm in Pampero outages?",
+          "es": "¿Cómo mantienen ciudades y campos uruguayos policlínicas, ómnibus y almacenes activos ante temporales?",
+          "ar": "كيف تحافظ المدن والأرياف في أوروغواي على العيادات والحافلات والمتاجر هادئة وقت عواصف بامبيرو؟"
+        },
+        "transcript": {
+          "en": "How do Uruguayan cities and rural departamentos keep clinics, public buses, and neighborhood shops calm in Pampero outages?",
+          "es": "¿Cómo mantienen ciudades y campos uruguayos policlínicas, ómnibus y almacenes activos ante temporales?",
+          "ar": "كيف تحافظ المدن والأرياف في أوروغواي على العيادات والحافلات والمتاجر هادئة وقت عواصف بامبيرو؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Preserve offline stored-value STM/departmental transit cards and cash UYU bills.",
+              "es": "Conservar tarjetas STM y departamentales offline junto a aceptación amplia de pesos.",
+              "ar": "الإبقاء على بطاقات النقل المادية غير المتصلة وقبول الأوراق النقدية للبيزو."
+            },
+            "light": "Fairness",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Equip interior rural polyclinics and Ceibal hubs with solar batteries and VHF links.",
+              "es": "Equipar policlínicas rurales y centros locales con baterías solares y enlaces VHF.",
+              "ar": "تزويد العيادات الريفية والمراكز المحلية ببطاريات شمسية واتصالات VHF."
+            },
+            "light": "Capability",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Maintain neighborhood almacenes keeping battery radio and paper medical-contact folders.",
+              "es": "Promover botiquines y carpetas médicas en papel con radio a pilas junto a almacenes.",
+              "ar": "الحفاظ على ملفات الطوارئ الطبية الورقية وراديو البطاريات في الأحياء."
+            },
+            "light": "Foresight",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Pairing offline STM chip balances with interior clinic batteries means Atlantic storms pass without breaking daily rhythm.",
+          "es": "Unir tarjetas STM offline con baterías médicas rurales permite que temporales pasen sin quebrar el ritmo diario.",
+          "ar": "يُبقي الجمع بين بطاقات النقل غير المتصلة وبطاريات العيادات الريفية الحياةَ اليومية مستقرة أثناء العواصف."
+        },
+        "actionCardTitle": {
+          "en": "Keep paper health notes & departmental alerts handy",
+          "es": "Guarda ficha médica en papel y alertas departamentales",
+          "ar": "احتفظ بالبيانات الطبية الورقية وتنبيهات الإقليم جاهزة"
+        },
+        "actionCardStep": {
+          "en": "Pair departmental wind alerts from inumet.gub.uy with offline transit balances, cash UYU, and printed clinic numbers.",
+          "es": "Combina avisos de viento de inumet.gub.uy con tarjeta física STM, efectivo y teléfonos médicos impresos.",
+          "ar": "اجمع بين تنبيهات الرياح في inumet.gub.uy ورصيد بطاقة النقل المادية والنقد والأرقام الطبية المطبوعة."
+        },
+        "pledgeLabel": {
+          "en": "I'll back offline STM chips & rural solar clinics",
+          "es": "Apoyaré tarjetas físicas y policlínicas solares rurales",
+          "ar": "سأدعم بطاقات النقل المادية والعيادات الشمسية الريفية"
+        },
+        "transcript": {
+          "en": "Pairing offline STM chip balances with interior clinic batteries means Atlantic storms pass without breaking daily rhythm.",
+          "es": "Unir tarjetas STM offline con baterías médicas rurales permite que temporales pasen sin quebrar el ritmo diario.",
+          "ar": "يُبقي الجمع بين بطاقات النقل غير المتصلة وبطاريات العيادات الريفية الحياةَ اليومية مستقرة أثناء العواصف."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Uruguay's municipal bus cards, rural state polyclinics, and near-universal clean power distribution support everyday resilience today.",
+          "es": "Tarjetas urbanas, policlínicas rurales y amplia red eléctrica limpia respaldan hoy la vida cotidiana en Uruguay.",
+          "ar": "تدعم بطاقات الحافلات والعيادات الريفية والشبكة النظيفة الواسعة مرونة الحياة اليومية في أوروغواي اليوم."
+        },
+        "observedMetric": null,
+        "source": "INUMET Severe Gust Notices",
+        "sourceUrl": "https://www.inumet.gub.uy/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "INUMET Severe Gust Notices",
+          "url": "https://www.inumet.gub.uy/",
+          "note": "Providing early departmental warnings for coastal and interior utility readiness."
+        },
+        {
+          "title": "INE Infrastructure & Health Reach",
+          "url": "https://www.gub.uy/instituto-nacional-estadistica/",
+          "note": "Documenting rural household access across nineteen departments."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Uruguay civic & scholarly review",
+        "es": "Abierto a revisión cívica en Uruguay",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Uruguay"
+      },
+      "status": "review_open"
+    },
+    "epic": {
+      "id": "ury-epic",
+      "door": "epic",
+      "icon": "eye",
+      "doorTitle": {
+        "en": "Transformative Powers",
+        "es": "Poderes Transformadores",
+        "ar": "قدرات تحولية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Ceibal Classrooms & Open Wind-Hydro Grid",
+        "es": "Red Ceibal, aguas abiertas y matriz limpia",
+        "ar": "فصول سيبال التعليمية وشبكة الرياح والمياه"
+      },
+      "chipTitle": {
+        "en": "Turn clean wind-hydro skills and Ceibal learning into shared jobs",
+        "es": "Convertir matriz limpia y red Ceibal en empleos justos",
+        "ar": "تحويل مهارات الشبكة النظيفة وتعليم سيبال إلى وظائف عادلة"
+      },
+      "title": {
+        "en": "Ceibal & Agrarian Co-ops: universal skill ladder",
+        "es": "Red Ceibal y cooperativas: escalera técnica común",
+        "ar": "سيبال والتعاونيات الزراعية: سلّم مهارات للجميع"
+      },
+      "summary": {
+        "en": "Over 90% renewable wind-hydro balance meets modern ag-tech, urban delivery riders, and rural youths far from Montevideo labs.",
+        "es": "La matriz renovable convive con agrotecnología, repartidores urbanos y jóvenes rurales alejados de laboratorios.",
+        "ar": "تلتقي الشبكة المتجددة بالتقنية الزراعية وسائقي التوصيل وشباب الأرياف البعيدين عن العاصمة."
+      },
+      "honestyLabel": "Possible soon",
+      "honestyNote": {
+        "en": "4 of 9 context flags are tracked including Decision Agency; Ceibal open coursework and plain Spanish worker appeal lift all nineteen departments.",
+        "es": "4 de 9 señales incluida Agencia; cursos abiertos Ceibal y apelaciones claras en español elevan los diecinueve departamentos.",
+        "ar": "رُصدت 4 من 9 إشارات تشمل وكالة القرار؛ وتُعزز الدورات المفتوحة والطعون الواضحة بالإسبانية كافة الأقاليم."
+      },
+      "shadowTag": "Control",
+      "binding": {
+        "primary": "p8_post_labor",
+        "secondary": "governance",
+        "dependencyLabel": {
+          "en": "Free rural-to-urban technical schooling plus plain Spanish recourse",
+          "es": "Formación técnica gratuita del campo a la ciudad más amparo en español claro",
+          "ar": "تعليم تقني مجاني من الريف إلى المدينة مع حق مراجعة واضح بالإسبانية"
+        },
+        "safeguardChecklistIdx": 4
+      },
+      "atlasRefs": [
+        "SC-09",
+        "SC-12"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto watches a Paysandu dairy cooperative apprentice calibrate wind-water pumps using open public technical manuals.",
+          "es": "Toto ve a un aprendiz cooperativo en Paysandú calibrar bombas eólicas e hídricas con manuales técnicos abiertos.",
+          "ar": "يشاهد توتو متدرباً في تعاونية ألبان يضبط مضخات الرياح والمياه وفق أدلة تقنية مفتوحة."
+        },
+        "totoLine": {
+          "en": "Toto: Open manuals skilled urban & campo youth.",
+          "es": "Toto: Manuales abiertos formaron ciudad y campo.",
+          "ar": "توتو: الأدلة المفتوحة أهّلت شباب المدن والأرياف."
+        },
+        "transcript": {
+          "en": "Toto watches a Paysandu dairy cooperative apprentice calibrate wind-water pumps using open public technical manuals.",
+          "es": "Toto ve a un aprendiz cooperativo en Paysandú calibrar bombas eólicas e hídricas con manuales técnicos abiertos.",
+          "ar": "يشاهد توتو متدرباً في تعاونية ألبان يضبط مضخات الرياح والمياه وفق أدلة تقنية مفتوحة."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Opaque delivery-app deactivations and unverified digital hiring filters lock out older drivers and rural applicants silently.",
+          "es": "Bajas automáticas en reparto y filtros opacos de selección excluyen sin explicación a conductores y postulantes del interior.",
+          "ar": "تُقصي الإيقافات الآلية ومرشحات التوظيف الغامضة السائقين الأكبر سناً والمتقدمين من الأرياف دون تفسير."
+        },
+        "transcript": {
+          "en": "Opaque delivery-app deactivations and unverified digital hiring filters lock out older drivers and rural applicants silently.",
+          "es": "Bajas automáticas en reparto y filtros opacos de selección excluyen sin explicación a conductores y postulantes del interior.",
+          "ar": "تُقصي الإيقافات الآلية ومرشحات التوظيف الغامضة السائقين الأكبر سناً والمتقدمين من الأرياف دون تفسير."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How can Uruguay connect public renewable-energy expertise and rural cooperatives without leaving couriers or elders behind?",
+          "es": "¿Cómo conecta Uruguay su matriz renovable y cooperativas rurales sin rezagar a repartidores ni mayores?",
+          "ar": "كيف تربط أوروغواي خبرة الطاقة المتجددة والتعاونيات الريفية دون إغفال الموصلين وكبار السن؟"
+        },
+        "transcript": {
+          "en": "How can Uruguay connect public renewable-energy expertise and rural cooperatives without leaving couriers or elders behind?",
+          "es": "¿Cómo conecta Uruguay su matriz renovable y cooperativas rurales sin rezagar a repartidores ni mayores?",
+          "ar": "كيف تربط أوروغواي خبرة الطاقة المتجددة والتعاونيات الريفية دون إغفال الموصلين وكبار السن؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Guarantee clear written Spanish human appeals inside work apps and hiring filters.",
+              "es": "Garantizar apelación humana escrita en español en plataformas laborales y selección.",
+              "ar": "ضمان حق الطعن المكتوب والمراجعة البشرية بالإسبانية في منصات العمل والتوظيف."
+            },
+            "light": "Clarity",
+            "shadow": "Control"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Expand clean-grid maintenance, ag-water, and open computing workshops across rural hubs.",
+              "es": "Ampliar talleres abiertos de redes limpias, agua agrícola y cómputo en localidades del interior.",
+              "ar": "توسيع ورش صيانة الشبكات النظيفة ومياه الزراعة والحوسبة في البلدات الداخلية."
+            },
+            "light": "Capability",
+            "shadow": "Power"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Pair agrarian co-ops with local vocational centers controlling equipment locally.",
+              "es": "Vincular cooperativas agrarias con escuelas técnicas locales dueñas del mantenimiento.",
+              "ar": "ربط التعاونيات الزراعية بالمدارس المهنية المحلية لصيانة المعدات محلياً."
+            },
+            "light": "Fairness",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Free open-curriculum workshops in every interior town plus clear Spanish appeal laws keep opportunity nationwide.",
+          "es": "Talleres abiertos en cada localidad del interior junto a leyes de explicación clara sostienen oportunidades reales.",
+          "ar": "تحفظ الورش المفتوحة في كل بلدة داخلية وقوانين التفسير الواضح بالإسبانية تكافؤ الفرص للجميع."
+        },
+        "actionCardTitle": {
+          "en": "Explore open public data & statistical tools",
+          "es": "Explora datos abiertos y formación estadística en INE",
+          "ar": "استكشف البيانات المفتوحة والأدوات الإحصائية في INE"
+        },
+        "actionCardStep": {
+          "en": "Review open demographic, labor, and departmental education series transparently at gub.uy/instituto-nacional-estadistica.",
+          "es": "Consulta series abiertas de trabajo, educación y territorio en gub.uy/instituto-nacional-estadistica.",
+          "ar": "راجع سلاسل العمل والتعليم والإحصاءات الإقليمية بوضوح في gub.uy/instituto-nacional-estadistica."
+        },
+        "pledgeLabel": {
+          "en": "I'll support interior skill hubs & clear appeals",
+          "es": "Apoyaré capacitación en el interior y trato laboral claro",
+          "ar": "سأدعم مراكز المهارات الداخلية والطعون العمالية الواضحة"
+        },
+        "transcript": {
+          "en": "Free open-curriculum workshops in every interior town plus clear Spanish appeal laws keep opportunity nationwide.",
+          "es": "Talleres abiertos en cada localidad del interior junto a leyes de explicación clara sostienen oportunidades reales.",
+          "ar": "تحفظ الورش المفتوحة في كل بلدة داخلية وقوانين التفسير الواضح بالإسبانية تكافؤ الفرص للجميع."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Possible soon",
+        "reason": {
+          "en": "Uruguay's public universal educational computing, clean electricity transition, and rural agrarian co-ops anchor inclusive growth today.",
+          "es": "Computación educativa pública, matriz eléctrica limpia y cooperativas agrarias sostienen hoy un desarrollo parejo.",
+          "ar": "تدعم الحوسبة التعليمية العامة والطاقة النظيفة والتعاونيات الزراعية نمواً متوازناً في أوروغواي اليوم."
+        },
+        "observedMetric": null,
+        "source": "INE Labor & Education Data",
+        "sourceUrl": "https://www.gub.uy/instituto-nacional-estadistica/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "INE Labor & Education Data",
+          "url": "https://www.gub.uy/instituto-nacional-estadistica/",
+          "note": "Publishing transparent national employment, schooling, and interior access metrics."
+        },
+        {
+          "title": "INUMET Agro-Climate Services",
+          "url": "https://www.inumet.gub.uy/",
+          "note": "Helping livestock and crop cooperatives adapt planting schedules openly."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Uruguay civic & scholarly review",
+        "es": "Abierto a revisión cívica en Uruguay",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Uruguay"
+      },
+      "status": "review_open"
+    },
+    "movie": {
+      "id": "ury-movie",
+      "door": "movie",
+      "icon": "frame",
+      "doorTitle": {
+        "en": "Culture & Creativity",
+        "es": "Cultura y Creatividad",
+        "ar": "الثقافة والإبداع"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Ceibal Classrooms & Open Wind-Hydro Grid",
+        "es": "Red Ceibal, aguas abiertas y matriz limpia",
+        "ar": "فصول سيبال التعليمية وشبكة الرياح والمياه"
+      },
+      "chipTitle": {
+        "en": "Protect Candombe drums, Murga choirs, and Payador verse",
+        "es": "Proteger tambores de candombe, murgas y payadores locales",
+        "ar": "حماية طبول الكاندومبي وجوقات المورغا وشعر البايادور"
+      },
+      "title": {
+        "en": "Llamadas & Murga Verse: barrio voice sovereignty",
+        "es": "Llamadas y murga: voz propia de cada barrio",
+        "ar": "مواكب الطبول والمورغا: صوت كل حيّ وكرامته"
+      },
+      "summary": {
+        "en": "Afro-Uruguayan Candombe drum ensembles along Barrio Sur, Carnival Murga choirs, and rural Payador guitar verses carry living memory.",
+        "es": "Cuerdas de tambores de Barrio Sur, coros de murga y payadores rurales expresan memoria viva comunitaria.",
+        "ar": "تجسّد فرق طبول الكاندومبي وجوقات المورغا وشعراء البايادور في الأرياف ذاكرة مجتمعية حيّة."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "4 of 9 context flags are tracked across Uruguay; barrio rehearsal archives and named comparsa/murga credits stop uncredited scraping.",
+        "es": "4 de 9 señales en Uruguay; fonotecas barriales y mención a cada comparsa o murga protegen la creación popular.",
+        "ar": "رُصدت 4 من 9 إشارات في أوروغواي؛ ويحفظ توثيق الأحياء وأسماء الفرق الإبداع الشعبي من الاقتباس الصامت."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "discernment",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "Barrio comparsa naming plus physical community carnival records",
+          "es": "Mención a comparsas y murgas más archivos barriales fuera de nube",
+          "ar": "إثبات أسماء الفرق وأحيائها مقترناً بأرشيفات مجتمعية محلية"
+        },
+        "safeguardChecklistIdx": 2
+      },
+      "atlasRefs": [
+        "SC-04",
+        "SC-16"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto watches Barrio Sur drum makers and an archivist preserve printed murga songbooks beside field recordings on local drives.",
+          "es": "Toto ve a luthieres de Barrio Sur y archivistas resguardar libretos de murga junto a grabaciones en discos locales.",
+          "ar": "يشاهد توتو صانعي الطبول وأمناء الأرشيف يحفظون نصوص المورغا وتسجيلاتها في أقراص محلية."
+        },
+        "totoLine": {
+          "en": "Toto: Comparsas & songbooks kept barrio credits.",
+          "es": "Toto: Comparsas y libretos guardaron sello barrial.",
+          "ar": "توتو: حفظت الفرق والدفاتر أسماء الأحياء."
+        },
+        "transcript": {
+          "en": "Toto watches Barrio Sur drum makers and an archivist preserve printed murga songbooks beside field recordings on local drives.",
+          "es": "Toto ve a luthieres de Barrio Sur y archivistas resguardar libretos de murga junto a grabaciones en discos locales.",
+          "ar": "يشاهد توتو صانعي الطبول وأمناء الأرشيف يحفظون نصوص المورغا وتسجيلاتها في أقراص محلية."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Automated lyric and drum-loop engines remix chico-repique-piano drum lines without naming comparsas or paying local musicians.",
+          "es": "Motores automáticos mezclan toques de chico, repique y piano sin citar comparsas ni retribuir a tamborileros.",
+          "ar": "تُعيد محركات الإيقاع الآلية مزج نقرات الطبول دون ذكر فرق الكاندومبي أو مكافأة العازفين."
+        },
+        "transcript": {
+          "en": "Automated lyric and drum-loop engines remix chico-repique-piano drum lines without naming comparsas or paying local musicians.",
+          "es": "Motores automáticos mezclan toques de chico, repique y piano sin citar comparsas ni retribuir a tamborileros.",
+          "ar": "تُعيد محركات الإيقاع الآلية مزج نقرات الطبول دون ذكر فرق الكاندومبي أو مكافأة العازفين."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do Uruguayan neighborhoods preserve Candombe rhythms, Murga satire, and Payador poetry with living respect?",
+          "es": "¿Cómo preservan barrios uruguayos toques de candombe, letrillas de murga y payadas con respeto vivo?",
+          "ar": "كيف تحافظ الأحياء الأوروغوائية على إيقاعات الكاندومبي وشعر المورغا والبايادور باحترام حي؟"
+        },
+        "transcript": {
+          "en": "How do Uruguayan neighborhoods preserve Candombe rhythms, Murga satire, and Payador poetry with living respect?",
+          "es": "¿Cómo preservan barrios uruguayos toques de candombe, letrillas de murga y payadas con respeto vivo?",
+          "ar": "كيف تحافظ الأحياء الأوروغوائية على إيقاعات الكاندومبي وشعر المورغا والبايادور باحترام حي؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Archive printed murga librettos, payador tapes, and drum patterns offline in neighborhood halls.",
+              "es": "Guardar libretos de murga, cintas de payadas y partituras offline en casas culturales barriales.",
+              "ar": "حفظ دفاتر المورغا وأشرطة البايادور في البيوت الثقافية للأحياء دون الاعتماد على السحابة."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Require explicit comparsa attribution and performer royalties when reusing recorded drum lines.",
+              "es": "Exigir mención expresa a la comparsa y regalías cuando se reutilicen grabaciones.",
+              "ar": "اشتراط ذكر الفرقة وأجر العازفين عند إعادة استخدام تسجيلات الطبول."
+            },
+            "light": "Fairness",
+            "shadow": "Power"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Fund neighborhood drum carpentry workshops linking elders and youth across Palermo & Interior.",
+              "es": "Apoyar talleres de luthería y toque uniendo mayores y jóvenes en barrios e interior.",
+              "ar": "دعم ورش صناعة الطبول والعزف لربط الكبار بالشباب في العاصمة والأقاليم."
+            },
+            "light": "Wisdom",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Barrio archival shelves, handmade drum craft, and clear comparsa naming honor creators from Montevideo out to Tacuarembo.",
+          "es": "Archivos barriales, luthería artesanal y crédito real a comparsas honran creadores de Montevideo al interior.",
+          "ar": "تكرم الأرشيفات المحلية وصناعة الطبول اليدوية وحفظ أسماء الفرق المبدعين من مونتيفيديو إلى الداخل."
+        },
+        "actionCardTitle": {
+          "en": "Preserve barrio & rural cultural credits",
+          "es": "Preserva créditos culturales de barrios y pueblos del interior",
+          "ar": "صُن الحقوق الثقافية للأحياء والبلدات الداخلية"
+        },
+        "actionCardStep": {
+          "en": "Name specific comparsas, murgas, or rural payadores in histories, and check open cultural data via gub.uy/instituto-nacional-estadistica.",
+          "es": "Cita comparsas, murgas y payadores concretos en tus reseñas y consulta datos culturales públicos en el INE.",
+          "ar": "اذكر أسماء الفرق والشعراء بدقة عند التوثيق وراجع البيانات الثقافية في موقع INE."
+        },
+        "pledgeLabel": {
+          "en": "I'll credit comparsas, barrios & payadores",
+          "es": "Citaré siempre comparsas, barrios y payadores reales",
+          "ar": "سأوثّق أسماء الفرق والأحياء والشعراء الحقيقيين"
+        },
+        "transcript": {
+          "en": "Barrio archival shelves, handmade drum craft, and clear comparsa naming honor creators from Montevideo out to Tacuarembo.",
+          "es": "Archivos barriales, luthería artesanal y crédito real a comparsas honran creadores de Montevideo al interior.",
+          "ar": "تكرم الأرشيفات المحلية وصناعة الطبول اليدوية وحفظ أسماء الفرق المبدعين من مونتيفيديو إلى الداخل."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "UNESCO-recognized Candombe drum culture and neighborhood carnival houses remain vibrant civic archives across Uruguay today.",
+          "es": "El candombe reconocido por la UNESCO y casas barriales de carnaval permanecen hoy como archivos cívicos vivos.",
+          "ar": "تظل ثقافة الكاندومبي المعترف بها دولياً ودور الكرنفال في الأحياء أرشيفات مدنية نابضة اليوم."
+        },
+        "observedMetric": null,
+        "source": "INE Cultural & Demographic Atlas",
+        "sourceUrl": "https://www.gub.uy/instituto-nacional-estadistica/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "INE Cultural & Demographic Atlas",
+          "url": "https://www.gub.uy/instituto-nacional-estadistica/",
+          "note": "Recording neighborhood community density and cultural participation nationally."
+        },
+        {
+          "title": "INUMET Seasonal Carnival Outlooks",
+          "url": "https://www.inumet.gub.uy/",
+          "note": "Supporting outdoor neighborhood llamadas and rural cultural festivals."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Uruguay civic & scholarly review",
+        "es": "Abierto a revisión cívica en Uruguay",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Uruguay"
+      },
+      "status": "review_open"
+    },
+    "world": {
+      "id": "ury-world",
+      "door": "world",
+      "icon": "lamp",
+      "doorTitle": {
+        "en": "Public Good",
+        "es": "Bien Público",
+        "ar": "الصالح العام"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Ceibal Classrooms & Open Wind-Hydro Grid",
+        "es": "Red Ceibal, aguas abiertas y matriz limpia",
+        "ar": "فصول سيبال التعليمية وشبكة الرياح والمياه"
+      },
+      "chipTitle": {
+        "en": "Guard Santa Lucia riverbanks, coastal dunes, and Pampero shelters",
+        "es": "Cuidar riberas del Santa Lucía, dunas y refugios ante Pamperos",
+        "ar": "حماية ضفاف سانتا لوسيا والكثبان وملاجئ عواصف بامبيرو"
+      },
+      "title": {
+        "en": "Pampa & Coast Shield: reservoir to ocean",
+        "es": "Escudo pampa y costa: cuenca y océano",
+        "ar": "درع البامبا والساحل: من الخزان إلى المحيط"
+      },
+      "summary": {
+        "en": "Multi-year droughts in the Santa Lucia basin, Merin lagoon floods, and storm surges along Maldonado challenge water and coast readiness.",
+        "es": "Sequías en la cuenca del Santa Lucía, crecidas en Laguna Merín y sudestadas exigen equilibrio entre agua y costa.",
+        "ar": "يتطلب جفاف حوض سانتا لوسيا وفيضانات البحيرات والرياح الساحلية توازناً دقيقاً في حماية المياه والشواطئ."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "4 of 9 context flags are tracked in Uruguay; restored riverbank wetlands, coastal dunes, and clean wind-hydro storage stabilize towns.",
+        "es": "4 de 9 señales en Uruguay; humedales ribereños, dunas vivas y reservas eólico-hídricas estabilizan ciudades y campos.",
+        "ar": "رُصدت 4 من 9 إشارات في أوروغواي؛ وتُثبّت الأراضي الرطبة والكثبان واحتياطي الطاقة المتجددة استقرار المدن."
+      },
+      "shadowTag": "Speed",
+      "binding": {
+        "primary": "infrastructure",
+        "secondary": "t_half",
+        "dependencyLabel": {
+          "en": "Protected riparian river buffers plus Atlantic dunes & shelter power",
+          "es": "Franjas ribereñas protegidas más dunas atlánticas y refugios con energía",
+          "ar": "أحزمة ضفاف الأنهار المحمية مقترنة بكثبان الأطلسي وطاقة الملاجئ"
+        },
+        "safeguardChecklistIdx": 1
+      },
+      "atlasRefs": [
+        "SC-14",
+        "SC-25"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto walks a restored native riparian grass belt along Santa Lucia river beside a coastal emergency hall running solar backup.",
+          "es": "Toto recorre una franja de monte ribereño en el Santa Lucía junto a un salón costero con respaldo solar.",
+          "ar": "يسير توتو بمحاذاة حزام نباتي طبيعي على نهر سانتا لوسيا قرب قاعة طوارئ ساحلية مزودة باحتياطي شمسي."
+        },
+        "totoLine": {
+          "en": "Toto: Native river strips guarded pure water.",
+          "es": "Toto: Montes ribereños protegieron agua pura.",
+          "ar": "توتو: الأحزمة النباتية النهرية حمت نقاء المياه."
+        },
+        "transcript": {
+          "en": "Toto walks a restored native riparian grass belt along Santa Lucia river beside a coastal emergency hall running solar backup.",
+          "es": "Toto recorre una franja de monte ribereño en el Santa Lucía junto a un salón costero con respaldo solar.",
+          "ar": "يسير توتو بمحاذاة حزام نباتي طبيعي على نهر سانتا لوسيا قرب قاعة طوارئ ساحلية مزودة باحتياطي شمسي."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Plowing right up to riverbanks or flattening sand dunes along beaches accelerates turbidity and sudden coastal flooding.",
+          "es": "Cultivar hasta el borde mismo del río o aplanar dunas costeras acelera turbidez y anegamientos súbitos.",
+          "ar": "يُسرّع الزحف الزراعي على ضفاف الأنهار أو تجريف الكثبان الرملية تعكر المياه والفيضانات الساحلية المفاجئة."
+        },
+        "transcript": {
+          "en": "Plowing right up to riverbanks or flattening sand dunes along beaches accelerates turbidity and sudden coastal flooding.",
+          "es": "Cultivar hasta el borde mismo del río o aplanar dunas costeras acelera turbidez y anegamientos súbitos.",
+          "ar": "يُسرّع الزحف الزراعي على ضفاف الأنهار أو تجريف الكثبان الرملية تعكر المياه والفيضانات الساحلية المفاجئة."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do Uruguayans pair riverside forest buffers, clean wind-hydro reservoirs, and departmental alerts sustainably?",
+          "es": "¿Cómo combinan uruguayos franjas de monte nativo, represas eólico-hídricas y alertas departamentales de forma sostenible?",
+          "ar": "كيف يجمع الأوروغوائيون بين حماية غابات الضفاف وخزانات الطاقة المتجددة وتنبيهات الأقاليم باستدامة؟"
+        },
+        "transcript": {
+          "en": "How do Uruguayans pair riverside forest buffers, clean wind-hydro reservoirs, and departmental alerts sustainably?",
+          "es": "¿Cómo combinan uruguayos franjas de monte nativo, represas eólico-hídricas y alertas departamentales de forma sostenible?",
+          "ar": "كيف يجمع الأوروغوائيون بين حماية غابات الضفاف وخزانات الطاقة المتجددة وتنبيهات الأقاليم باستدامة؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Maintain undisturbed native riparian buffers protecting drinking water along key rivers.",
+              "es": "Mantener franjas intactas de monte ribereño nativo protegiendo tomas de agua potable.",
+              "ar": "الحفاظ على أحزمة الغابات المحلية على ضفاف الأنهار لحماية مآخذ مياه الشرب."
+            },
+            "light": "Foresight",
+            "shadow": "Speed"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Preserve Atlantic coastal dunes and equip departmental shelters with solar micro-storage.",
+              "es": "Proteger médanos costeros atlánticos y dotar refugios departamentales con baterías solares.",
+              "ar": "حماية الكثبان الساحلية وتزويد الملاجئ الإقليمية ببطاريات طاقة شمسية."
+            },
+            "light": "Capability",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Share INUMET river basin warnings early with municipal water and rural road committees.",
+              "es": "Compartir temprano alertas de cuenca INUMET con comités viales rurales y de agua.",
+              "ar": "مشاركة تحذيرات أحواض الأنهار مبكراً مع لجان المياه والطرق الريفية."
+            },
+            "light": "Fairness",
+            "shadow": "Control"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Intact Santa Lucia riparian forests and unspoiled Atlantic dunes guard drinking water and port towns together.",
+          "es": "Montes nativos en el Santa Lucía y médanos atlánticos intactos cuidan juntos el agua potable y la costa.",
+          "ar": "تحمي غابات ضفاف سانتا لوسيا والكثبان الساحلية البكر مياه الشرب والمدن الساحلية معاً."
+        },
+        "actionCardTitle": {
+          "en": "Check departmental flood & water advisories",
+          "es": "Consulta alertas hídricas y de viento en INUMET",
+          "ar": "راجع تنبيهات الفيضانات والرياح الإقليمية في INUMET"
+        },
+        "actionCardStep": {
+          "en": "Follow color-coded basin, wind, and coastal notices at inumet.gub.uy and regional infrastructure snapshots via INE.",
+          "es": "Sigue avisos por color de cuencas, vientos y costa en inumet.gub.uy junto a datos departamentales del INE.",
+          "ar": "تابع التنبيهات اللونية للأحواض والرياح والسواحل في inumet.gub.uy والبيانات الإقليمية في INE."
+        },
+        "pledgeLabel": {
+          "en": "I'll respect coastal dunes & riverside buffers",
+          "es": "Cuidaré médanos costeros y montes ribereños locales",
+          "ar": "سأحافظ على الكثبان الساحلية وأحزمة ضفاف الأنهار"
+        },
+        "transcript": {
+          "en": "Intact Santa Lucia riparian forests and unspoiled Atlantic dunes guard drinking water and port towns together.",
+          "es": "Montes nativos en el Santa Lucía y médanos atlánticos intactos cuidan juntos el agua potable y la costa.",
+          "ar": "تحمي غابات ضفاف سانتا لوسيا والكثبان الساحلية البكر مياه الشرب والمدن الساحلية معاً."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Native riparian buffer protection, Atlantic dune care, and INUMET departmental emergency warning systems operate nationwide today.",
+          "es": "Protección de monte ribereño, cuidado de dunas y alertas departamentales INUMET operan en todo el país hoy.",
+          "ar": "تعمل حماية ضفاف الأنهار وصون الكثبان الساحلية وتنبيهات الأرصاد عبر البلاد بأكملها اليوم."
+        },
+        "observedMetric": null,
+        "source": "INUMET River Basin Warnings",
+        "sourceUrl": "https://www.inumet.gub.uy/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "INUMET River Basin Warnings",
+          "url": "https://www.inumet.gub.uy/",
+          "note": "Issuing early storm-surge and Santa Lucia / Negro / Uruguay river warnings."
+        },
+        {
+          "title": "INE Environmental & Household Series",
+          "url": "https://www.gub.uy/instituto-nacional-estadistica/",
+          "note": "Tracking clean water access and regional utility stability."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Uruguay civic & scholarly review",
+        "es": "Abierto a revisión cívica en Uruguay",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Uruguay"
+      },
+      "status": "review_open"
+    }
+  }
+}

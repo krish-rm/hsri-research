@@ -1,8 +1,25 @@
 <script lang="ts">
   export let variant = 'epic';
+  export let door = 'epic';
   export let compact = false;
 
-  $: key = (variant || 'epic').toLowerCase();
+  const CUSTOM_KEYS = new Set([
+    'south-asia-healing-commons',
+    'polynesian-wayfinding',
+    'netherlands-delta-works',
+    'china-river-stewardship',
+    'arab-house-of-wisdom',
+    'west-africa-timbuktu-keepers',
+    'andean-water-terraces',
+    'japan-craft-repair',
+    'nordic-right-to-roam',
+    'anatolia-mediterranean-crossroads'
+  ]);
+
+  $: rawKey = (variant || door || 'epic').toLowerCase();
+  $: key = CUSTOM_KEYS.has(rawKey) || ['mysteries', 'gadgets', 'movie', 'world', 'epic'].includes(rawKey)
+    ? rawKey
+    : (door || 'epic').toLowerCase();
 </script>
 
 <svg

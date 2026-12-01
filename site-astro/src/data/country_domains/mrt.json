@@ -1,0 +1,971 @@
+{
+  "iso": "MRT",
+  "countryName": "Mauritania",
+  "countryTradition": {
+    "traditionLabel": {
+      "en": "Chinguetti Libraries, Imraguen Sails & Adrar Oases",
+      "es": "Bibliotecas de Chinguetti, velas Imraguen y Adrar",
+      "ar": "مخطوطات شنقيط وأشرعة إيمراغن وواحات أدرار"
+    },
+    "era": "living",
+    "originRegion": {
+      "en": "Mauritania",
+      "es": "Mauritania",
+      "ar": "موريتانيا"
+    },
+    "originNote": {
+      "en": "Mauritania connects Chinguetti-Ouadane manuscript libraries, Imraguen wind-sail fishing, and Adrar date oases with ANSADE and WHO.",
+      "es": "Mauritania une bibliotecas manuscritas de Chinguetti-Ouadane, velas Imraguen y oasis de Adrar con ANSADE y OMS.",
+      "ar": "تجمع موريتانيا مكتبات مخطوطات شنقيط ووادان وأشرعة صيد إيمراغن وواحات النخيل في أدرار مع الوكالة الإحصائية والصحة."
+    },
+    "sources": [
+      {
+        "title": "ANSADE Mauritania (Agence Nationale de la Statistique)",
+        "url": "https://ansade.mr/",
+        "note": "Publishing national census, consumer-price, pastoral, and household baselines."
+      },
+      {
+        "title": "WHO Mauritania Health Overview",
+        "url": "https://www.who.int/countries/mrt",
+        "note": "Supporting rural health clinic solar cold chains, safe water, and nutrition."
+      }
+    ]
+  },
+  "domains": {
+    "mysteries": {
+      "id": "mrt-mysteries",
+      "door": "mysteries",
+      "icon": "chalkboard",
+      "doorTitle": {
+        "en": "Open Problems",
+        "es": "Problemas Abiertos",
+        "ar": "مشكلات مفتوحة"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Chinguetti Libraries, Imraguen Sails & Adrar Oases",
+        "es": "Bibliotecas de Chinguetti, velas Imraguen y Adrar",
+        "ar": "مخطوطات شنقيط وأشرعة إيمراغن وواحات أدرار"
+      },
+      "chipTitle": {
+        "en": "Verify Senegal River crests, heat & stats via ANSADE",
+        "es": "Validar crecidas del río Senegal y cifras vía ANSADE",
+        "ar": "التحقق من فيضان نهر السنغال والحر والإحصاء عبر ANSADE"
+      },
+      "title": {
+        "en": "Senegal Valley Floods & Sahara Wind: gauges first",
+        "es": "Valle del Senegal y vientos del Sáhara: medición directa",
+        "ar": "وادي نهر السنغال ورياح الصحراء: القياس أولاً"
+      },
+      "summary": {
+        "en": "Both Senegal River valley floods near Rosso-Kaédi and intense Atlantic-Saharan sand storms require calm verified facts.",
+        "es": "Las crecidas del río Senegal cerca de Rosso-Kaédi y tormentas de arena del Atlántico-Sáhara exigen datos claros.",
+        "ar": "تستوجب فيضانات ضفاف نهر السنغال قرب روصو وكيهيدي والعواصف الرملية الساحلية بياناتٍ واضحة وموثوقة."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Regional Coverage (1 of 4 baseline pillars tracked in Mauritania); comprehensive empirical readiness awaits testing.",
+        "es": "Cobertura regional (1 de 4 pilares base en Mauritania); la evaluación empírica completa aguarda pruebas.",
+        "ar": "تغطية إقليمية (ركيزة واحدة من أربع في موريتانيا)؛ والتقييم التجريبي الشامل ينتظر الدراسة الكاملة."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "discernment",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "ANSADE official baselines paired with WHO alerts & valley gauges",
+          "es": "Datos oficiales ansade.mr junto a alertas OMS y reglas fluviales",
+          "ar": "بيانات ansade.mr الرسمية مع تنبيهات الصحة ومقاييس النهر"
+        },
+        "safeguardChecklistIdx": 2
+      },
+      "atlasRefs": [
+        "SC-06",
+        "SC-14"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto listens near Kaédi as a town radio announcer pairs official ansade.mr household tables with Senegal River height posts cleanly.",
+          "es": "Toto escucha cerca de Kaédi unir cifras oficiales de ansade.mr con lecturas en puentes del río Senegal sin error.",
+          "ar": "يستمع توتو قرب كيهيدي إلى إذاعةٍ تجمع جداول ansade.mr الرسمية بمقاييس ارتفاع نهر السنغال بدقة."
+        },
+        "totoLine": {
+          "en": "Toto: Kaédi river post & ANSADE note agreed.",
+          "es": "Toto: Regla de Kaédi y dato ANSADE coincidieron.",
+          "ar": "توتو: تطابق مقياس كيهيدي ومؤشرات الوكالة بوضوح."
+        },
+        "transcript": {
+          "en": "Toto listens near Kaédi as a town radio announcer pairs official ansade.mr household tables with Senegal River height posts cleanly.",
+          "es": "Toto escucha cerca de Kaédi unir cifras oficiales de ansade.mr con lecturas en puentes del río Senegal sin error.",
+          "ar": "يستمع توتو قرب كيهيدي إلى إذاعةٍ تجمع جداول ansade.mr الرسمية بمقاييس ارتفاع نهر السنغال بدقة."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Old coastal seawater videos in Nouakchott and fake rain-dam warnings spread fast down phones before checking ansade.mr.",
+          "es": "Videos viejos de marejadas en Nuakchot y falsos avisos corren por móviles antes de verificar datos reales en ansade.mr.",
+          "ar": "تنتشر مقاطع قديمة لمدّ الساحل في نواكشوط وشائعات السدود قبل التحقق من الميدان أو ansade.mr."
+        },
+        "transcript": {
+          "en": "Old coastal seawater videos in Nouakchott and fake rain-dam warnings spread fast down phones before checking ansade.mr.",
+          "es": "Videos viejos de marejadas en Nuakchot y falsos avisos corren por móviles antes de verificar datos reales en ansade.mr.",
+          "ar": "تنتشر مقاطع قديمة لمدّ الساحل في نواكشوط وشائعات السدود قبل التحقق من الميدان أو ansade.mr."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do Rosso rice farmers, Adrar oasis keepers, and Nouadhibou fishermen confirm river swells, storms, and facts calmly?",
+          "es": "¿Cómo comprueban arroceros de Rosso, oasis de Adrar y pescadores de Nuadibú crecidas, tormentas y cifras reales?",
+          "ar": "كيف يتحقق مزارعو أرز روصو وواحات أدرار وصيادو نواذيبو من السيول والعواصف والأرقام بثقة؟"
+        },
+        "transcript": {
+          "en": "How do Rosso rice farmers, Adrar oasis keepers, and Nouadhibou fishermen confirm river swells, storms, and facts calmly?",
+          "es": "¿Cómo comprueban arroceros de Rosso, oasis de Adrar y pescadores de Nuadibú crecidas, tormentas y cifras reales?",
+          "ar": "كيف يتحقق مزارعو أرز روصو وواحات أدرار وصيادو نواذيبو من السيول والعواصف والأرقام بثقة؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Anchor national census, household, food-price, and infrastructure data openly at ansade.mr.",
+              "es": "Basar censos nacionales, precios de alimentos e infraestructura regional directamente en ansade.mr.",
+              "ar": "الاعتماد في التعداد وأسعار الغذاء والأسر والبنية التحتية مباشرةً على المنصة المفتوحة ansade.mr."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Cross-verify rural water sanitation, heat guidance, and clinic readiness via who.int/countries/mrt.",
+              "es": "Contrastar avisos de agua potable, calor extremo y postas rurales mediante who.int/countries/mrt.",
+              "ar": "مطابقة إرشادات المياه الآمنة وموجات الحر وجاهزية العيادات عبر who.int/countries/mrt."
+            },
+            "light": "Wisdom",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Preserve town radio bulletins in Arabic (Hassaniya), Pulaar, Soninke, and Wolof near river gauges.",
+              "es": "Conservar boletines radiales en árabe hassanía, pular, soninké y wolof junto a escalas fluviales.",
+              "ar": "صون البث الإذاعي بالحسانية العربية والفولانية والسونينكي والولوف بجانب مقاييس النهر."
+            },
+            "light": "Foresight",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Open ANSADE statistics paired with Kaédi-Rosso river markers and multilingual radio keep desert and river towns confident.",
+          "es": "Cifras abiertas ansade.mr junto a reglas en Kaédi-Rosso y radio multilingüe mantienen calma en oasis y valles.",
+          "ar": "تُبقي إحصاءات ansade.mr المفتوحة مع مقاييس كيهيدي وروصو والإذاعات المحلية الواحاتِ والضفاف مطمئنة."
+        },
+        "actionCardTitle": {
+          "en": "Check ANSADE tables & WHO Mauritania alerts",
+          "es": "Consulta cifras en ansade.mr y alertas OMS Mauritania",
+          "ar": "راجع جداول الوكالة الموريتانية وتنبيهات الصحة"
+        },
+        "actionCardStep": {
+          "en": "Verify household and agricultural baselines at ansade.mr alongside clinic guidance on who.int/countries/mrt.",
+          "es": "Verifica datos domésticos y agrícolas en ansade.mr junto a guías sanitarias en who.int/countries/mrt.",
+          "ar": "تحقق من أرقام الأسر والزراعة في ansade.mr وإرشادات العيادات في who.int/countries/mrt."
+        },
+        "pledgeLabel": {
+          "en": "I'll verify floods & prices via ANSADE & local radio",
+          "es": "Validaré crecidas y precios vía ansade.mr y radio local",
+          "ar": "سأتحقق من الفيضان والأسعار عبر ansade.mr والإذاعة"
+        },
+        "transcript": {
+          "en": "Open ANSADE statistics paired with Kaédi-Rosso river markers and multilingual radio keep desert and river towns confident.",
+          "es": "Cifras abiertas ansade.mr junto a reglas en Kaédi-Rosso y radio multilingüe mantienen calma en oasis y valles.",
+          "ar": "تُبقي إحصاءات ansade.mr المفتوحة مع مقاييس كيهيدي وروصو والإذاعات المحلية الواحاتِ والضفاف مطمئنة."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "ANSADE survey teams, Senegal River valley commune stewards, and four-language public radios share clear daily updates today.",
+          "es": "Equipos de encuestas ansade.mr, comunas del valle del Senegal y radios en cuatro lenguas informan cada día.",
+          "ar": "توفر فرق مسح ansade.mr وبلديات وادي نهر السنغال والإذاعات المحلية تحديثاتٍ موثوقة اليوم."
+        },
+        "observedMetric": null,
+        "source": "ANSADE Mauritania Statistical Bulletins",
+        "sourceUrl": "https://ansade.mr/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "ANSADE Mauritania Statistical Bulletins",
+          "url": "https://ansade.mr/",
+          "note": "Publishing national demographic, agricultural, price, and living-condition statistics."
+        },
+        {
+          "title": "WHO Mauritania Rural Health",
+          "url": "https://www.who.int/countries/mrt",
+          "note": "Backing safe water, clinic preparedness, and seasonal nutrition monitoring."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Mauritania civic & scholarly review",
+        "es": "Abierto a revisión cívica en Mauritania",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Mauritania"
+      },
+      "status": "review_open"
+    },
+    "gadgets": {
+      "id": "mrt-gadgets",
+      "door": "gadgets",
+      "icon": "pocket",
+      "doorTitle": {
+        "en": "Everyday Technologies",
+        "es": "Tecnologías Cotidianas",
+        "ar": "تقنيات يومية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Chinguetti Libraries, Imraguen Sails & Adrar Oases",
+        "es": "Bibliotecas de Chinguetti, velas Imraguen y Adrar",
+        "ar": "مخطوطات شنقيط وأشرعة إيمراغن وواحات أدرار"
+      },
+      "chipTitle": {
+        "en": "Keep clinic solar, Ouguiya cash & goatskin waterskins",
+        "es": "Solar clínico, efectivo ouguiya y odres de agua fresca",
+        "ar": "بقاء شمسية العيادات ونقد الأوقية والقرب الجلدية المبردة"
+      },
+      "title": {
+        "en": "Oasis Solar Pumps, MRU Cash & Cool Clay/Leather: calm",
+        "es": "Bombas solares de oasis, efectivo MRU y vasijas: calma",
+        "ar": "مضخات الواحات الشمسية والأوقية النقدية: صمود الصحراء"
+      },
+      "summary": {
+        "en": "Mobile apps grow in Nouakchott and Nouadhibou, yet Adrar date oases and Hodh nomadic camps rely on autonomous solar power.",
+        "es": "Pagos móviles crecen en Nuakchot y Nuadibú, pero oasis de Adrar y campamentos del Hodh dependen de energía solar.",
+        "ar": "تنتشر تطبيقات الدفع في نواكشوط ونواذيبو، لكن واحات أدرار وبوادي الحوض تعتمد على الطاقة الشمسية المستقلة."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Solar borehole pumps, solar-battery health chillers, Ouguiya banknotes, printed maternal cards, and shaded clay cooling jars hold firm.",
+        "es": "Bombas solares de pozo, neveras solares médicas, billetes MRU, cartillas impresas y cántaros frescos dan firmeza.",
+        "ar": "تحفظ مضخات الآبار الشمسية وثلاجات المراكز الصحية وأوراق الأوقية MRU والسجلات الورقية وأواني الفخار السكينة."
+      },
+      "shadowTag": "Dependence",
+      "binding": {
+        "primary": "t_half",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "Oasis solar borehole pumps, clinic solar cold-chains & MRU notes",
+          "es": "Bombas solares en oasis, frío solar clínico y billetes ouguiya MRU",
+          "ar": "مضخات آبار شمسية بالواحات وتبريد شمسي بالعيادات وأوراق الأوقية"
+        },
+        "safeguardChecklistIdx": 0
+      },
+      "atlasRefs": [
+        "SC-19",
+        "SC-20"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto drinks cool filtered water from a shaded Atar clay jar beside a clinic solar vaccine box and solar oasis well tap.",
+          "es": "Toto bebe agua fresca de cántaro sombreado en Atar junto a una nevera solar clínica y un pozo solar del oasis.",
+          "ar": "يشرب توتو ماءً بارداً من جرة فخارية مظللة في أطار بجانب ثلاجة لقاحاتٍ شمسية وبئر واحة يعمل بالطاقة الشمسية."
+        },
+        "totoLine": {
+          "en": "Toto: Solar oasis well & clinic cooler held steady.",
+          "es": "Toto: Pozo solar y nevera clínica resistieron el calor.",
+          "ar": "توتو: بئر الواحة الشمسي وثلاجة العيادة ثبَتا تحت الحر."
+        },
+        "transcript": {
+          "en": "Toto drinks cool filtered water from a shaded Atar clay jar beside a clinic solar vaccine box and solar oasis well tap.",
+          "es": "Toto bebe agua fresca de cántaro sombreado en Atar junto a una nevera solar clínica y un pozo solar del oasis.",
+          "ar": "يشرب توتو ماءً بارداً من جرة فخارية مظللة في أطار بجانب ثلاجة لقاحاتٍ شمسية وبئر واحة يعمل بالطاقة الشمسية."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Desert sandstorms and long-line outages freeze phone wallets between Chinguetti dunes and distant Hodh livestock markets.",
+          "es": "Tormentas de arena y apagones en rutas largas bloquean pagos móviles entre dunas de Chinguetti y ferias del Hodh.",
+          "ar": "تعطل العواصف الرملية وانقطاع التغطية على الطرق الطويلة الدفعَ الهاتفي بين كثبان شنقيط وأسواق الحوض."
+        },
+        "transcript": {
+          "en": "Desert sandstorms and long-line outages freeze phone wallets between Chinguetti dunes and distant Hodh livestock markets.",
+          "es": "Tormentas de arena y apagones en rutas largas bloquean pagos móviles entre dunas de Chinguetti y ferias del Hodh.",
+          "ar": "تعطل العواصف الرملية وانقطاع التغطية على الطرق الطويلة الدفعَ الهاتفي بين كثبان شنقيط وأسواق الحوض."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do Adrar date groves, Tagant clinics, and Hodh pastoral markets keep water, cold medicine, and trade running off-grid?",
+          "es": "¿Cómo mantienen palmerales de Adrar, postas de Tagant y ferias del Hodh agua, frío y comercio sin red?",
+          "ar": "كيف تحفظ واحات نخيل أدرار وعيادات تاكانت وأسواق الحوض المياهَ والدواء والتجارة بلا شبكة؟"
+        },
+        "transcript": {
+          "en": "How do Adrar date groves, Tagant clinics, and Hodh pastoral markets keep water, cold medicine, and trade running off-grid?",
+          "es": "¿Cómo mantienen palmerales de Adrar, postas de Tagant y ferias del Hodh agua, frío y comercio sin red?",
+          "ar": "كيف تحفظ واحات نخيل أدرار وعيادات تاكانت وأسواق الحوض المياهَ والدواء والتجارة بلا شبكة؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Expand autonomous solar borehole water pumps and solar clinic vaccine chillers across oases and villages.",
+              "es": "Ampliar bombas solares autónomas en pozos y neveras solares médicas en oasis y aldeas rurales.",
+              "ar": "توسيع مضخات الآبار الشمسية المستقلة وثلاجات اللقاحات الشمسية في الواحات والقرى."
+            },
+            "light": "Capability",
+            "shadow": "Control"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Keep Ouguiya (MRU) banknotes and printed health booklets accepted alongside mobile payment tools.",
+              "es": "Mantener billetes Ouguiya MRU y cartillas sanitarias impresas aceptados junto a pagos móviles.",
+              "ar": "إبقاء أوراق الأوقية MRU ودفاتر الصحة الورقية مقبولةً مع تطبيقات الدفع الهاتفي."
+            },
+            "light": "Fairness",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Preserve evaporative clay water vessels, solar camel-camp kits, and durable wind-dust radios.",
+              "es": "Conservar vasijas evaporativas de agua fresca, kits solares nómadas y radios resistentes al polvo.",
+              "ar": "صون أواني الماء الفخارية المبردة ومعدات الطاقة الشمسية المتنقلة والراديو المقاوم للغبار."
+            },
+            "light": "Foresight",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Solar oasis wells paired with clinic cold chains and MRU banknotes cushion pastoral camps and port cities against desert heat.",
+          "es": "Pozos solares en oasis junto a frío clínico y billetes MRU protegen campamentos y ciudades frente al calor.",
+          "ar": "يصون اقتران الآبار الشمسية بتبريد العيادات وأوراق الأوقية MRU البوادي والمدن أمام حر الصحراء."
+        },
+        "actionCardTitle": {
+          "en": "Keep paper card, MRU cash & oasis clay jar",
+          "es": "Conserva cartilla impresa, efectivo MRU y vasija fresca",
+          "ar": "احتفظ بالبطاقة الورقية ونقد الأوقية وإناء الفخار المبرد"
+        },
+        "actionCardStep": {
+          "en": "Check clinic readiness at who.int/countries/mrt alongside national living conditions and water access on ansade.mr.",
+          "es": "Revisa frío sanitario en who.int/countries/mrt junto a acceso hídrico y hogares en ansade.mr.",
+          "ar": "راجع جاهزية العيادات في who.int/countries/mrt ومؤشرات المياه والأسر في ansade.mr."
+        },
+        "pledgeLabel": {
+          "en": "I'll back autonomous oasis solar & MRU cash access",
+          "es": "Apoyaré solar autónomo en oasis y acceso mixto en MRU",
+          "ar": "سأدعم شمسية الواحات المستقلة وتكامل الأوقية والهاتف"
+        },
+        "transcript": {
+          "en": "Solar oasis wells paired with clinic cold chains and MRU banknotes cushion pastoral camps and port cities against desert heat.",
+          "es": "Pozos solares en oasis junto a frío clínico y billetes MRU protegen campamentos y ciudades frente al calor.",
+          "ar": "يصون اقتران الآبار الشمسية بتبريد العيادات وأوراق الأوقية MRU البوادي والمدن أمام حر الصحراء."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Solar-pumped Adrar oasis wells, WHO-backed rural cold rooms, and dual cash-plus-mobile stalls serve families daily.",
+          "es": "Pozos solares en oasis de Adrar, neveras médicas OMS y puestos mixtos en MRU operan cada día.",
+          "ar": "تعمل آبار واحات أدرار الشمسية وغرف التبريد الصحية والتبادل المختلط بالنقد والهاتف يومياً."
+        },
+        "observedMetric": null,
+        "source": "WHO Mauritania Clinic Cold Chains",
+        "sourceUrl": "https://www.who.int/countries/mrt",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "WHO Mauritania Clinic Cold Chains",
+          "url": "https://www.who.int/countries/mrt",
+          "note": "Deploying off-grid solar vaccine storage to desert regions and river valleys."
+        },
+        {
+          "title": "ANSADE Mauritania Water & Infrastructure",
+          "url": "https://ansade.mr/",
+          "note": "Tracking rural water access, solar lighting, and regional households."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Mauritania civic & scholarly review",
+        "es": "Abierto a revisión cívica en Mauritania",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Mauritania"
+      },
+      "status": "review_open"
+    },
+    "epic": {
+      "id": "mrt-epic",
+      "door": "epic",
+      "icon": "eye",
+      "doorTitle": {
+        "en": "Transformative Powers",
+        "es": "Poderes Transformadores",
+        "ar": "قدرات تحولية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Chinguetti Libraries, Imraguen Sails & Adrar Oases",
+        "es": "Bibliotecas de Chinguetti, velas Imraguen y Adrar",
+        "ar": "مخطوطات شنقيط وأشرعة إيمراغن وواحات أدرار"
+      },
+      "chipTitle": {
+        "en": "Link oasis date co-ops, Imraguen fishers & youth",
+        "es": "Unir cooperativas de dátiles, Imraguen y juventud tech",
+        "ar": "ربط تعاونيات تمور الواحات وصيادي إيمراغن والشباب"
+      },
+      "title": {
+        "en": "Adrar Dates, Banc d'Arguin Fisheries & Youth: fair lift",
+        "es": "Dátiles de Adrar, pesca Imraguen y juventud: alza justa",
+        "ar": "تمور أدرار ومصائد إيمراغن والشباب: نمو عادل"
+      },
+      "summary": {
+        "en": "Banc d'Arguin's low-impact Imraguen wind-sail fisher guilds meet Adrar women date cooperatives and Nouakchott youth engineers.",
+        "es": "Gremios pesqueros a vela Imraguen de Banc d'Arguin se unen a cooperativas femeninas de dátiles y jóvenes técnicos.",
+        "ar": "تجتمع نقابات صيد إيمراغن الشراعي في حوض آرغين مع تعاونيات نساء التمور في أدرار ومهندسي نواكشوط."
+      },
+      "honestyLabel": "Possible soon",
+      "honestyNote": {
+        "en": "Regional Coverage (1 of 4 baseline pillars); clear four-language credit reviews and solar oasis-fisheries cold storage lift incomes.",
+        "es": "Cobertura regional (1 de 4 pilares); revisión clara en cuatro lenguas y frío solar pesquero elevan ingresos.",
+        "ar": "تغطية إقليمية (ركيزة واحدة من أربع)؛ وتدعم مراجعة التظلم باللغات الأربع والتبريد الشمسي الدخول."
+      },
+      "shadowTag": "Control",
+      "binding": {
+        "primary": "p8_post_labor",
+        "secondary": "governance",
+        "dependencyLabel": {
+          "en": "Clear Arabic-Pulaar-Soninke-Wolof appeals plus solar oasis-fish skills",
+          "es": "Apelación clara en árabe, pular, soninké y wolof más formación solar",
+          "ar": "مراجعة واضحة بالعربية والفولانية والسونينكي والولوف مع مهارات الواحات والبحر"
+        },
+        "safeguardChecklistIdx": 4
+      },
+      "atlasRefs": [
+        "SC-09",
+        "SC-12"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto watches women in Tidjikja sort packed Tagant *guetna* dates inside a shaded solar packhouse with transparent cooperative scales.",
+          "es": "Toto ve en Tidjikja empacar dátiles guetna de Tagant en un centro solar sombreado con básculas cooperativas claras.",
+          "ar": "يشاهد توتو نساءً في تجكجة يفرزن تمور القيطنة داخل مركز فرزٍ شمسي بموازين تعاونيةٍ شفافة."
+        },
+        "totoLine": {
+          "en": "Toto: Solar Tagant date co-op preserved freshness.",
+          "es": "Toto: Centro solar en Tagant cuidó la cosecha de dátiles.",
+          "ar": "توتو: حفظ مركز الفرز الشمسي في تاكانت جودة التمور."
+        },
+        "transcript": {
+          "en": "Toto watches women in Tidjikja sort packed Tagant *guetna* dates inside a shaded solar packhouse with transparent cooperative scales.",
+          "es": "Toto ve en Tidjikja empacar dátiles guetna de Tagant en un centro solar sombreado con básculas cooperativas claras.",
+          "ar": "يشاهد توتو نساءً في تجكجة يفرزن تمور القيطنة داخل مركز فرزٍ شمسي بموازين تعاونيةٍ شفافة."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Automated app deactivations and rigid credit blocks leave Nouakchott drivers and river rice growers with no understandable review.",
+          "es": "Bloqueos automáticos en apps y crédito rígido dejan a choferes de Nuakchot y arroceros sin revisión clara.",
+          "ar": "يترك الإيقاف الآلي والقيود المغلقة سائقي نواكشوط ومزارعي الأرز دون مراجعةٍ مفهومة بلغتهم."
+        },
+        "transcript": {
+          "en": "Automated app deactivations and rigid credit blocks leave Nouakchott drivers and river rice growers with no understandable review.",
+          "es": "Bloqueos automáticos en apps y crédito rígido dejan a choferes de Nuakchot y arroceros sin revisión clara.",
+          "ar": "يترك الإيقاف الآلي والقيود المغلقة سائقي نواكشوط ومزارعي الأرز دون مراجعةٍ مفهومة بلغتهم."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How does Mauritania link Nouakchott software talent with Tagant-Adrar date co-ops, Imraguen boatbuilders, and fair credit?",
+          "es": "¿Cómo conecta Mauritania jóvenes técnicos de Nuakchot con datileras de Adrar, astilleros Imraguen y crédito claro?",
+          "ar": "كيف تصل موريتانيا مواهب نواكشوط بتعاونيات تمور أدرار وتاكانت وبناتي قوارب إيمراغن وقروضٍ عادلة؟"
+        },
+        "transcript": {
+          "en": "How does Mauritania link Nouakchott software talent with Tagant-Adrar date co-ops, Imraguen boatbuilders, and fair credit?",
+          "es": "¿Cómo conecta Mauritania jóvenes técnicos de Nuakchot con datileras de Adrar, astilleros Imraguen y crédito claro?",
+          "ar": "كيف تصل موريتانيا مواهب نواكشوط بتعاونيات تمور أدرار وتاكانت وبناتي قوارب إيمراغن وقروضٍ عادلة؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Expand vocational engineering in solar drip oasis farming, clean solar ice-boxes, and hull maintenance.",
+              "es": "Ampliar escuelas técnicas en riego solar por goteo en oasis, cajas de hielo solar y carpintería naval.",
+              "ar": "توسيع التدريب المهني في الري الشمسي للواحات وصناديق الثلج الشمسية وصيانة القوارب الشراعية."
+            },
+            "light": "Capability",
+            "shadow": "Power"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Require readable Hassaniya Arabic, Pulaar, Soninke, Wolof, and French appeals in work and credit apps.",
+              "es": "Exigir apelación legible en árabe hassanía, pular, soninké, wolof y francés en apps laborales y créditos.",
+              "ar": "إلزام مسارات تظلم مقروءة بالعربية والفولانية والسونينكي والولوف والفرنسية في المنصات والقروض."
+            },
+            "light": "Clarity",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Back women *tisserand* leather, indigo-veil, and oasis-date collectives with open market schedules.",
+              "es": "Respaldar cooperativas femeninas de cuero, velos índigo y dátiles de oasis con precios abiertos.",
+              "ar": "دعم تعاونيات النساء في الجلود والنسيج وتمور الواحات بجداول تسعيرٍ شفافة."
+            },
+            "light": "Fairness",
+            "shadow": "Truth"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Solar oasis-and-coast cold links joined with readable multilingual credit rules strengthen dignified livelihoods from sea to desert.",
+          "es": "Frío solar de costa a oasis junto a reglas claras en cuatro lenguas fortalece ingresos dignos del mar al desierto.",
+          "ar": "يقوّي اقتران التبريد الشمسي بين الساحل والواحات بوضوح القروض المحلية سبلَ العيش الكريم."
+        },
+        "actionCardTitle": {
+          "en": "Back clear multilingual appeals & solar oasis tech",
+          "es": "Apoya apelación clara multilingüe y frío solar rural",
+          "ar": "ادعم وضوح التظلم المحلي وتقنية الواحات الشمسية"
+        },
+        "actionCardStep": {
+          "en": "Explore national labor, livestock, and agricultural baselines at ansade.mr alongside community outreach on who.int/countries/mrt.",
+          "es": "Explora empleo, ganadería y agricultura en ansade.mr junto a apoyo comunitario en who.int/countries/mrt.",
+          "ar": "استكشف مؤشرات العمل والرعي والزراعة في ansade.mr والشراكات المجتمعية على who.int/countries/mrt."
+        },
+        "pledgeLabel": {
+          "en": "I'll back readable credit & solar date-fishery co-ops",
+          "es": "Apoyaré crédito claro y cooperativas solares de dátiles y pesca",
+          "ar": "سأدعم وضوح القروض وتعاونيات التمور والمصايد الشمسية"
+        },
+        "transcript": {
+          "en": "Solar oasis-and-coast cold links joined with readable multilingual credit rules strengthen dignified livelihoods from sea to desert.",
+          "es": "Frío solar de costa a oasis junto a reglas claras en cuatro lenguas fortalece ingresos dignos del mar al desierto.",
+          "ar": "يقوّي اقتران التبريد الشمسي بين الساحل والواحات بوضوح القروض المحلية سبلَ العيش الكريم."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Possible soon",
+        "reason": {
+          "en": "Adrar and Tagant women date co-ops, Banc d'Arguin Imraguen sailing guilds, and Nouakchott tech students cooperate daily.",
+          "es": "Cooperativas femeninas de dátiles, pescadores a vela Imraguen y estudiantes técnicos de Nuakchot colaboran hoy.",
+          "ar": "تعمل تعاونيات نساء التمور ونقابات إيمراغن الشراعية وشباب نواكشوط التقني بنشاط اليوم."
+        },
+        "observedMetric": null,
+        "source": "ANSADE Mauritania Livelihoods & Prices",
+        "sourceUrl": "https://ansade.mr/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "ANSADE Mauritania Livelihoods & Prices",
+          "url": "https://ansade.mr/",
+          "note": "Tracking rural pastoral markets, dates, fisheries, and household income."
+        },
+        {
+          "title": "WHO Mauritania Community Empowerment",
+          "url": "https://www.who.int/countries/mrt",
+          "note": "Working alongside rural women cooperatives and coastal health teams."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Mauritania civic & scholarly review",
+        "es": "Abierto a revisión cívica en Mauritania",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Mauritania"
+      },
+      "status": "review_open"
+    },
+    "movie": {
+      "id": "mrt-movie",
+      "door": "movie",
+      "icon": "frame",
+      "doorTitle": {
+        "en": "Culture & Creativity",
+        "es": "Cultura y Creatividad",
+        "ar": "الثقافة والإبداع"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Chinguetti Libraries, Imraguen Sails & Adrar Oases",
+        "es": "Bibliotecas de Chinguetti, velas Imraguen y Adrar",
+        "ar": "مخطوطات شنقيط وأشرعة إيمراغن وواحات أدرار"
+      },
+      "chipTitle": {
+        "en": "Credit Chinguetti scribes, mahadra & 4 tongues",
+        "es": "Citar escribas de Chinguetti, mahadras y cuatro lenguas",
+        "ar": "نسبة نساخ مخطوطات شنقيط والمحاظر واللغات الأربع لأهلها"
+      },
+      "title": {
+        "en": "Chinguetti Manuscripts, Mahadra & Tidinit: honored",
+        "es": "Manuscritos de Chinguetti, mahadras y tidinit: autoría",
+        "ar": "مخطوطات شنقيط والمحاظر والتيدينيت: توثيق أصيل"
+      },
+      "summary": {
+        "en": "UNESCO-honored Chinguetti, Ouadane, Tichitt, and Oualata family manuscript libraries live beside desert *mahadra* oral schools.",
+        "es": "Las bibliotecas manuscritas de Chinguetti, Ouadane, Tichitt y Oualata conviven con escuelas orales mahadra del desierto.",
+        "ar": "تجاور مكتبات المخطوطات العريقة في شنقيط ووادان وتيشيت وولاتة مدارسَ المحاظر المفتوحة وفنون التيدينيت."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Explicit citation of Chinguetti family keepers, Hassaniya griot musicians (*iggawen*), and Pulaar-Soninke-Wolof voices guards authenticity.",
+        "es": "Citar familias guardianas en Chinguetti, músicos del tidinit y voces pular, soninké y wolof protege la autenticidad.",
+        "ar": "يصون ذكر الأسر الحافظة لمخطوطات شنقيط ورواد التيدينيت وأصوات الحسانية والفولانية والسونينكي والولوف الأصالة."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "governance",
+        "secondary": "discernment",
+        "dependencyLabel": {
+          "en": "Open Arabic-Pulaar-Soninke-Wolof primers plus exact ksour credits",
+          "es": "Textos en árabe, pular, soninké y wolof con cita de bibliotecas y linajes",
+          "ar": "كتيبات مفتوحة بالعربية والفولانية والسونينكي والولوف مع نسبة المكتبات والقصور"
+        },
+        "safeguardChecklistIdx": 3
+      },
+      "atlasRefs": [
+        "SC-16",
+        "SC-17"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto listens inside a stone Chinguetti courtyard as a librarian gently catalogs star-and-botany manuscripts while citing the family archive.",
+          "es": "Toto observa en Chinguetti catalogar manuscritos astronómicos y botánicos citando con cuidado la biblioteca familiar.",
+          "ar": "يشاهد توتو أمينَ مكتبةٍ في شنقيط يفهرس مخطوطات الفلك والنبات مع توثيق اسم المكتبة العائلية بدقة."
+        },
+        "totoLine": {
+          "en": "Toto: Chinguetti library & tidinit lutes kept credit.",
+          "es": "Toto: Bibliotecas de Chinguetti y tidinit conservaron cita.",
+          "ar": "توتو: حُفظ توثيق مكتبة شنقيط وعازفي التيدينيت."
+        },
+        "transcript": {
+          "en": "Toto listens inside a stone Chinguetti courtyard as a librarian gently catalogs star-and-botany manuscripts while citing the family archive.",
+          "es": "Toto observa en Chinguetti catalogar manuscritos astronómicos y botánicos citando con cuidado la biblioteca familiar.",
+          "ar": "يشاهد توتو أمينَ مكتبةٍ في شنقيط يفهرس مخطوطات الفلك والنبات مع توثيق اسم المكتبة العائلية بدقة."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Automated vision and music models replicate Oualata geometric wall-mud motifs and tidinit lutes while stripping Chinguetti town names.",
+          "es": "Modelos imitan murales geométricos de Oualata y laúdes tidinit borrando los nombres de las ciudades ksour y familias.",
+          "ar": "تنسخ الأدوات نقوش جداريات ولاتة وألحان التيدينيت دون ذكر قصور شنقيط وتيشيت وولاتة أو العائلات الحافظة."
+        },
+        "transcript": {
+          "en": "Automated vision and music models replicate Oualata geometric wall-mud motifs and tidinit lutes while stripping Chinguetti town names.",
+          "es": "Modelos imitan murales geométricos de Oualata y laúdes tidinit borrando los nombres de las ciudades ksour y familias.",
+          "ar": "تنسخ الأدوات نقوش جداريات ولاتة وألحان التيدينيت دون ذكر قصور شنقيط وتيشيت وولاتة أو العائلات الحافظة."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How does Mauritania protect Chinguetti-Ouadane family manuscripts, Oualata wall murals, tidinit music, and all four tongues?",
+          "es": "¿Cómo protege Mauritania manuscritos de Chinguetti-Ouadane, murales de Oualata, música tidinit y cuatro lenguas?",
+          "ar": "كيف تصون موريتانيا مخطوطات شنقيط ووادان وجداريات ولاتة وموسيقى التيدينيت ولغاتها الأربع مع التوثيق؟"
+        },
+        "transcript": {
+          "en": "How does Mauritania protect Chinguetti-Ouadane family manuscripts, Oualata wall murals, tidinit music, and all four tongues?",
+          "es": "¿Cómo protege Mauritania manuscritos de Chinguetti-Ouadane, murales de Oualata, música tidinit y cuatro lenguas?",
+          "ar": "كيف تصون موريتانيا مخطوطات شنقيط ووادان وجداريات ولاتة وموسيقى التيدينيت ولغاتها الأربع مع التوثيق؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Credit exact ksour libraries and guilds—Chinguetti, Ouadane, Oualata mural women, Tagant-Trarza bards.",
+              "es": "Citar bibliotecas y gremios —Chinguetti, Ouadane, muralistas de Oualata, bardos de Tagant-Trarza—.",
+              "ar": "ذكر المكتبات والمدن بدقة — شنقيط، وادان، رسامات جداريات ولاتة، ومبدعو تاكانت والترارزة."
+            },
+            "light": "Wisdom",
+            "shadow": "Control"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Keep offline reading primers and audio epics open in Arabic (Hassaniya), Pulaar, Soninke, Wolof, and French.",
+              "es": "Mantener cartillas y relatos sonoros abiertos en árabe hassanía, pular, soninké, wolof y francés.",
+              "ar": "إتاحة القواميس والحكايات الصوتية دون اتصال بالعربية الحسانية والفولانية والسونينكي والولوف والفرنسية."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Support desert book-conservation youth training, mahadra calligraphy, and village oral archives.",
+              "es": "Apoyar formación juvenil en conservación librera, caligrafía mahadra y archivos orales rurales.",
+              "ar": "دعم تدريب الشباب على ترميم المخطوطات وخط المحاظر والأرشيفات الشفوية القروية."
+            },
+            "light": "Fairness",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Exact attribution to Chinguetti-Oualata family libraries paired with offline four-language books keeps living memory rooted.",
+          "es": "Cita exacta a bibliotecas de Chinguetti y Oualata junto a libros en cuatro lenguas protege la memoria viva.",
+          "ar": "يصون التوثيق الدقيق لمكتبات شنقيط وولاتة مع الكتب متعددة اللغات الذاكرةَ الثقافية الحية."
+        },
+        "actionCardTitle": {
+          "en": "Credit Chinguetti, Oualata murals & 4 tongues",
+          "es": "Cita Chinguetti, murales de Oualata y cuatro lenguas",
+          "ar": "انسب شنقيط وجداريات ولاتة ولغات موريتانيا لأهلها"
+        },
+        "actionCardStep": {
+          "en": "Consult national education and regional literacy data at ansade.mr alongside outreach on who.int/countries/mrt.",
+          "es": "Consulta datos escolares y regionales en ansade.mr junto a difusión en who.int/countries/mrt.",
+          "ar": "راجع بيانات التعليم والأقاليم في ansade.mr والتواصل المجتمعي في who.int/countries/mrt."
+        },
+        "pledgeLabel": {
+          "en": "I'll credit Chinguetti scribes, Oualata & all tongues",
+          "es": "Citaré escribas de Chinguetti, Oualata y cuatro lenguas",
+          "ar": "سأنسب التراث لنساخ شنقيط وجداريات ولاتة ولغاتها"
+        },
+        "transcript": {
+          "en": "Exact attribution to Chinguetti-Oualata family libraries paired with offline four-language books keeps living memory rooted.",
+          "es": "Cita exacta a bibliotecas de Chinguetti y Oualata junto a libros en cuatro lenguas protege la memoria viva.",
+          "ar": "يصون التوثيق الدقيق لمكتبات شنقيط وولاتة مع الكتب متعددة اللغات الذاكرةَ الثقافية الحية."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Chinguetti and Ouadane guardian families, Oualata women earthen mural painters, and mahadra teachers preserve heritage today.",
+          "es": "Familias guardianas en Chinguetti y Ouadane, muralistas de Oualata y maestros mahadra conservan su legado hoy.",
+          "ar": "تواصل أسر حفظ المخطوطات في شنقيط ووادان ورسامات ولاتة ومعلمو المحاظر صون التراث اليوم."
+        },
+        "observedMetric": null,
+        "source": "ANSADE Mauritania Education & Regions",
+        "sourceUrl": "https://ansade.mr/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "ANSADE Mauritania Education & Regions",
+          "url": "https://ansade.mr/",
+          "note": "Documenting regional demographics, literacy, and heritage towns nationwide."
+        },
+        {
+          "title": "WHO Mauritania Community Voices",
+          "url": "https://www.who.int/countries/mrt",
+          "note": "Publishing health awareness in Arabic, Pulaar, Soninke, and Wolof."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Mauritania civic & scholarly review",
+        "es": "Abierto a revisión cívica en Mauritania",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Mauritania"
+      },
+      "status": "review_open"
+    },
+    "world": {
+      "id": "mrt-world",
+      "door": "world",
+      "icon": "lamp",
+      "doorTitle": {
+        "en": "Public Good",
+        "es": "Bien Público",
+        "ar": "الصالح العام"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Chinguetti Libraries, Imraguen Sails & Adrar Oases",
+        "es": "Bibliotecas de Chinguetti, velas Imraguen y Adrar",
+        "ar": "مخطوطات شنقيط وأشرعة إيمراغن وواحات أدرار"
+      },
+      "chipTitle": {
+        "en": "Guard Banc d'Arguin seagrasses, oases & green belt",
+        "es": "Cuidar praderas Banc d'Arguin, oasis y cinturón verde",
+        "ar": "حماية أعشاب حوض آرغين البحرية والواحات والحزام الأخضر"
+      },
+      "title": {
+        "en": "Banc d'Arguin, Green Belt & Oasis Groves: living wall",
+        "es": "Banc d'Arguin, cinturón verde y oasis: muro vivo",
+        "ar": "حوض آرغين والحزام الأخضر والواحات: درع الصحراء والبحر"
+      },
+      "summary": {
+        "en": "Banc d'Arguin seagrass nurseries alongside Nouakchott dune greenbelts and Adrar oasis wadis buffer Atlantic wind and Saharan sand.",
+        "es": "Praderas marinas de Banc d'Arguin junto a dunas plantadas en Nuakchot y uadis de Adrar frenan arena y mareas.",
+        "ar": "تحمي أعشاب حوض آرغين البحرية مع أحزمة تثبيت كثبان نواكشوط وأودية واحات أدرار البلادَ من البحر والزحف الرملي."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Traditional *lanches* wind-sail fishing bans motor noise over shallow seagrass beds while dune-fixing tamarisk protects towns gently.",
+        "es": "Las barcas a vela lanches cuidan praderas marinas sin motores mientras los cinturones de tamariscos fijan dunas urbanas.",
+        "ar": "تحمي قوارب إيمراغن الشراعية أعشاب البحر فيما تثبت أحزمة الطرفاء والمسكيت الكثبان الرملية حول المدن."
+      },
+      "shadowTag": "Dependence",
+      "binding": {
+        "primary": "infrastructure",
+        "secondary": "discernment",
+        "dependencyLabel": {
+          "en": "Banc d'Arguin sail zones, dune-fixing belts & oasis check dams",
+          "es": "Zonas a vela en Banc d'Arguin, cinturones en dunas y presas de oasis",
+          "ar": "مناطق الأشرعة بحوض آرغين وأحزمة الكثبان وسدود الواحات"
+        },
+        "safeguardChecklistIdx": 1
+      },
+      "atlasRefs": [
+        "SC-14",
+        "SC-18"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto watches Imraguen wooden lanches glide silently under canvas sails across clear shallow seagrass nurseries full of golden mullet.",
+          "es": "Toto ve veleros de madera Imraguen deslizarse en silencio sobre praderas marinas someras repletas de lisas doradas.",
+          "ar": "يشاهد توتو قوارب إيمراغن الشراعية تنساب بهدوء فوق مروج الأعشاب البحرية الضحلة الزاخرة بالأسماك."
+        },
+        "totoLine": {
+          "en": "Toto: Silent lanches kept shallow seagrass clear.",
+          "es": "Toto: Veleros silenciosos cuidaron praderas marinas.",
+          "ar": "توتو: حافظت الأشرعة الصامتة على صفاء الأعشاب البحرية."
+        },
+        "transcript": {
+          "en": "Toto watches Imraguen wooden lanches glide silently under canvas sails across clear shallow seagrass nurseries full of golden mullet.",
+          "es": "Toto ve veleros de madera Imraguen deslizarse en silencio sobre praderas marinas someras repletas de lisas doradas.",
+          "ar": "يشاهد توتو قوارب إيمراغن الشراعية تنساب بهدوء فوق مروج الأعشاب البحرية الضحلة الزاخرة بالأسماك."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Motorized bottom-trawling in seagrass shallows and cutting perimeter trees around Nouakchott dunes speed beach erosion and sand drift.",
+          "es": "Arrastre motorizado en praderas someras y tala de árboles perimetrales aceleran erosión marina y avance de dunas.",
+          "ar": "يسرّع الصيد بالمحركات في المروج الضحلة وقطع أحزمة الأشجار تآكلَ الساحل وزحف الكثبان الرملية."
+        },
+        "transcript": {
+          "en": "Motorized bottom-trawling in seagrass shallows and cutting perimeter trees around Nouakchott dunes speed beach erosion and sand drift.",
+          "es": "Arrastre motorizado en praderas someras y tala de árboles perimetrales aceleran erosión marina y avance de dunas.",
+          "ar": "يسرّع الصيد بالمحركات في المروج الضحلة وقطع أحزمة الأشجار تآكلَ الساحل وزحف الكثبان الرملية."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How can Mauritania defend Banc d'Arguin sail-only seagrass meadows, Nouakchott coastal dunes, and Adrar-Tagant recharge dams?",
+          "es": "¿Cómo defiende Mauritania praderas a vela de Banc d'Arguin, dunas de Nuakchot y presas de recarga en Adrar?",
+          "ar": "كيف تصون موريتانيا مروج أعشاب حوض آرغين الشراعية وكثبان نواكشوط وسدود تغذية واحات أدرار وتاكانت؟"
+        },
+        "transcript": {
+          "en": "How can Mauritania defend Banc d'Arguin sail-only seagrass meadows, Nouakchott coastal dunes, and Adrar-Tagant recharge dams?",
+          "es": "¿Cómo defiende Mauritania praderas a vela de Banc d'Arguin, dunas de Nuakchot y presas de recarga en Adrar?",
+          "ar": "كيف تصون موريتانيا مروج أعشاب حوض آرغين الشراعية وكثبان نواكشوط وسدود تغذية واحات أدرار وتاكانت؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Preserve sail-only Imraguen shallow seagrass sanctuaries in Banc d'Arguin and Diawling delta wetlands.",
+              "es": "Conservar santuarios marinos solo a vela en praderas de Banc d'Arguin y humedales del delta del Diawling.",
+              "ar": "صون محميات الأعشاب البحرية الشراعية في حوض آرغين وأراضي دلتا جاولينغ الرطبة."
+            },
+            "light": "Foresight",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Expand Nouakchott coastal dune fixation greenbelts and stone oasis recharge check-dams in Adrar.",
+              "es": "Ampliar cinturones de fijación de dunas en Nuakchot y pequeñas presas pétreas de recarga en Adrar.",
+              "ar": "توسيع أحزمة تثبيت الكثبان الساحلية حول نواكشوط والسدود الحجرية لتغذية آبار واحات أدرار."
+            },
+            "light": "Capability",
+            "shadow": "Speed"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Track oasis water levels and coastal drinking-water salinity transparently via ANSADE & WHO.",
+              "es": "Vigilar niveles hídricos de oasis y salinidad del agua potable con transparencia vía ansade.mr y OMS.",
+              "ar": "مراقبة مناسيب مياه الواحات وملوحة مياه الشرب بشفافية عبر ansade.mr ومنظمة الصحة."
+            },
+            "light": "Wisdom",
+            "shadow": "Control"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Sail-only seagrass sanctuaries joined with green dune belts and oasis recharge dams guard sea fish and desert aquifers together.",
+          "es": "Santuarios a vela junto a cinturones de dunas y presas de oasis protegen pesca marina y acuíferos del desierto.",
+          "ar": "يصون اقتران محميات الأعشاب الشراعية بأحزمة الكثبان وسدود الواحات ثروةَ البحر والمياه الجوفية معاً."
+        },
+        "actionCardTitle": {
+          "en": "Follow ANSADE environment & WHO water checks",
+          "es": "Sigue datos ambientales ANSADE y agua segura OMS",
+          "ar": "تابع بيانات البيئة لدى ANSADE ومؤشرات المياه"
+        },
+        "actionCardStep": {
+          "en": "Check oasis water and environmental infrastructure at ansade.mr alongside water-safety notes on who.int/countries/mrt.",
+          "es": "Revisa infraestructura hídrica en ansade.mr junto a vigilancia de agua segura en who.int/countries/mrt.",
+          "ar": "راجع مؤشرات المياه والبيئة في ansade.mr وإرشادات السلامة المائية في who.int/countries/mrt."
+        },
+        "pledgeLabel": {
+          "en": "I'll back Banc d'Arguin sails & coastal dune belts",
+          "es": "Apoyaré santuarios a vela Imraguen y cinturones de dunas",
+          "ar": "سأدعم شراع حوض آرغين وأحزمة تثبيت الكثبان"
+        },
+        "transcript": {
+          "en": "Sail-only seagrass sanctuaries joined with green dune belts and oasis recharge dams guard sea fish and desert aquifers together.",
+          "es": "Santuarios a vela junto a cinturones de dunas y presas de oasis protegen pesca marina y acuíferos del desierto.",
+          "ar": "يصون اقتران محميات الأعشاب الشراعية بأحزمة الكثبان وسدود الواحات ثروةَ البحر والمياه الجوفية معاً."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Banc d'Arguin National Park Imraguen stewards, Diawling delta fishermen, and Adrar-Tagant date oasis keepers protect life today.",
+          "es": "Custodios Imraguen de Banc d'Arguin, pescadores del Diawling y oasis de Adrar-Tagant protegen agua y fauna hoy.",
+          "ar": "يواصل حماة حوض آرغين من إيمراغن وصيادو جاولينغ وحراس واحات أدرار وتاكانت حمايةَ البيئة اليوم."
+        },
+        "observedMetric": null,
+        "source": "ANSADE Mauritania Environment & Oases",
+        "sourceUrl": "https://ansade.mr/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "ANSADE Mauritania Environment & Oases",
+          "url": "https://ansade.mr/",
+          "note": "Documenting oasis communities, coastal fisheries, and climate adaptation."
+        },
+        {
+          "title": "WHO Mauritania Safe Water & Wells",
+          "url": "https://www.who.int/countries/mrt",
+          "note": "Monitoring borehole salinity and safe water access across desert regions."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Mauritania civic & scholarly review",
+        "es": "Abierto a revisión cívica en Mauritania",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Mauritania"
+      },
+      "status": "review_open"
+    }
+  }
+}

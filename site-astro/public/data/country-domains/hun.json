@@ -1,0 +1,971 @@
+{
+  "iso": "HUN",
+  "countryName": "Hungary",
+  "countryTradition": {
+    "traditionLabel": {
+      "en": "HUN-REN & SZTAKI Math Commons",
+      "es": "Ciencia HUN-REN y SZTAKI",
+      "ar": "علوم هون-رين ومعهد شتاكي للرياضيات"
+    },
+    "era": "living",
+    "originRegion": {
+      "en": "Hungary",
+      "es": "Hungría",
+      "ar": "المجر"
+    },
+    "originNote": {
+      "en": "Hungary connects Budapest's Neumann mathematical computing legacy with HUN-REN SZTAKI verification, BME engineering, and OSZK archives.",
+      "es": "Hungría une la escuela matemática de Budapest con verificación HUN-REN SZTAKI, ingeniería BME y archivos OSZK.",
+      "ar": "تجمع المجر بين تقليد بودابست الرياضي الحاسوبي والتحقق العلمي في معهد شتاكي وهندسة الجامعة التقنية وأرشيف المكتبة الوطنية."
+    },
+    "sources": [
+      {
+        "title": "HUN-REN SZTAKI Computer Science & Control",
+        "url": "https://sztaki.hun-ren.hu/",
+        "note": "Public research institute testing formal verification, robotics, and cyber-physical control."
+      },
+      {
+        "title": "National Széchényi Library (OSZK)",
+        "url": "https://www.oszk.hu/",
+        "note": "Historic national library safeguarding Hungarian manuscripts, press, and digital catalogs."
+      }
+    ]
+  },
+  "domains": {
+    "mysteries": {
+      "id": "hun-mysteries",
+      "door": "mysteries",
+      "icon": "chalkboard",
+      "doorTitle": {
+        "en": "Open Problems",
+        "es": "Problemas Abiertos",
+        "ar": "مشكلات مفتوحة"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "HUN-REN & SZTAKI Math Commons",
+        "es": "Ciencia HUN-REN y SZTAKI",
+        "ar": "علوم هون-رين ومعهد شتاكي للرياضيات"
+      },
+      "chipTitle": {
+        "en": "Prove control systems and weather AI cleanly at SZTAKI and ELTE",
+        "es": "Probar modelos de control y clima en SZTAKI y ELTE",
+        "ar": "إثبات سلامة نماذج التحكم والمناخ في شتاكي وإلتيه"
+      },
+      "title": {
+        "en": "Budapest math rigor: transparent proofs in SZTAKI & BME",
+        "es": "Rigor matemático de Budapest: pruebas en SZTAKI y BME",
+        "ar": "صرامة بودابست الرياضية: براهين شفافة للأنظمة"
+      },
+      "summary": {
+        "en": "Control algorithms optimize Great Plain irrigation and energy networks — until opaque models outrun peer mathematical proofs.",
+        "es": "Algoritmos optimizan riego en la Gran Llanura y redes — hasta que modelos opacos superan pruebas matemáticas.",
+        "ar": "تحسّن الخوارزميات شبكات الري والطاقة في السهل العظيم — حتى تتجاوز النماذج المغلقة البراهين الرياضية."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Hungary holds 150h (6-day) offline durability while discernment stands at 26.6/100; mathematical transparency anchors public trust.",
+        "es": "Hungría tiene 150h autónomas con 26.6/100 en discernimiento; la transparencia matemática sostiene la confianza.",
+        "ar": "تملك المجر 150 ساعة صمود ويسجل التمحيص العام 26.6/100، ما يجعل الشفافية الرياضية ركيزة للثقة."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "discernment",
+        "secondary": "governance",
+        "dependencyLabel": {
+          "en": "Formal mathematical verification from SZTAKI & ELTE alongside weather records",
+          "es": "Verificación matemática formal SZTAKI y ELTE junto a datos met",
+          "ar": "تحقق رياضي رسمي من المعاهد العلمية بجانب بيانات الأرصاد"
+        },
+        "safeguardChecklistIdx": 2
+      },
+      "atlasRefs": [
+        "SC-06",
+        "SC-14"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto brings a Danube drought-control formula into SZTAKI and ELTE seminars to verify stability bounds step by step.",
+          "es": "Toto lleva una fórmula de control del Danubio a seminarios de SZTAKI y ELTE para verificar cotas paso a paso.",
+          "ar": "يحمل توتو معادلة إدارة جفاف الدانوب إلى ندوات شتاكي وإلتيه للتحقق من حدود استقرارها خطوة بخطوة."
+        },
+        "totoLine": {
+          "en": "Toto: Formal stability proofs verified.",
+          "es": "Toto: Pruebas formales verificadas.",
+          "ar": "توتو: البراهين الرياضية موثقة."
+        },
+        "transcript": {
+          "en": "Toto brings a Danube drought-control formula into SZTAKI and ELTE seminars to verify stability bounds step by step.",
+          "es": "Toto lleva una fórmula de control del Danubio a seminarios de SZTAKI y ELTE para verificar cotas paso a paso.",
+          "ar": "يحمل توتو معادلة إدارة جفاف الدانوب إلى ندوات شتاكي وإلتيه للتحقق من حدود استقرارها خطوة بخطوة."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Black-box scheduling models claim stable grid operation without proving safety across sudden Danube summer surges.",
+          "es": "Cajas negras prometen estabilidad de red sin demostrar seguridad ante picos extremos del Danubio.",
+          "ar": "تعد الأنظمة المغلقة باستقرار الشبكة دون برهنة أمانها عند موجات الذروة المفاجئة."
+        },
+        "transcript": {
+          "en": "Black-box scheduling models claim stable grid operation without proving safety across sudden Danube summer surges.",
+          "es": "Cajas negras prometen estabilidad de red sin demostrar seguridad ante picos extremos del Danubio.",
+          "ar": "تعد الأنظمة المغلقة باستقرار الشبكة دون برهنة أمانها عند موجات الذروة المفاجئة."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do Hungarian mathematicians keep machine intelligence accountable to first-principles proof?",
+          "es": "¿Cómo sujetan los matemáticos húngaros los modelos automáticos a pruebas rigurosas?",
+          "ar": "كيف يُخضع علماء الرياضيات المجريون النماذج الآلية لبرهان علمي صلب؟"
+        },
+        "transcript": {
+          "en": "How do Hungarian mathematicians keep machine intelligence accountable to first-principles proof?",
+          "es": "¿Cómo sujetan los matemáticos húngaros los modelos automáticos a pruebas rigurosas?",
+          "ar": "كيف يُخضع علماء الرياضيات المجريون النماذج الآلية لبرهان علمي صلب؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Audit control systems with open SZTAKI & BME formal stability tests.",
+              "es": "Auditar sistemas con pruebas formales abiertas de SZTAKI y BME.",
+              "ar": "تدقيق أنظمة التحكم باختبارات الاستقرار الرياضية المفتوحة."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Open raw HungaroMet weather series cleanly beside derived forecasts.",
+              "es": "Abrir datos brutos de HungaroMet junto a cada pronóstico.",
+              "ar": "فتح بيانات الأرصاد الخام بجانب كل توقع مشتق."
+            },
+            "light": "Wisdom",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Include middle-school logic circles teaching source verification early.",
+              "es": "Fomentar círculos escolares de lógica y contraste de fuentes.",
+              "ar": "دعم أندية المنطق المدرسية لتعليم فحص المصادر مبكراً."
+            },
+            "light": "Foresight",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Neumann's homeland proves fast tools stay reliable only when formal mathematics checks every hidden assumption.",
+          "es": "La patria de Neumann recuerda que la rapidez exige matemáticas formales revisando cada supuesto.",
+          "ar": "تُثبت مدرسة بودابست الرياضية أن الأدوات السريعة تظل موثوقة فقط عندما تفحص الرياضيات كل افتراض."
+        },
+        "actionCardTitle": {
+          "en": "Compare weather headlines against HungaroMet data",
+          "es": "Compara titulares meteorológicos con datos de met.hu",
+          "ar": "قارن أخبار الطقس ببيانات الأرصاد المجرية"
+        },
+        "actionCardStep": {
+          "en": "Check open radar and warning tables directly at met.hu/en/idojaras/ before reacting to sensationalist weather rumors.",
+          "es": "Consulta radar y alertas oficiales en met.hu/en/idojaras/ antes de compartir rumores climáticos.",
+          "ar": "راجع جداول الرادار والتحذيرات الرسمية في met.hu قبل تداول الشائعات الجوية."
+        },
+        "pledgeLabel": {
+          "en": "I'll expect open mathematical proof behind claims",
+          "es": "Exigiré fundamento matemático abierto tras las cifras",
+          "ar": "سأطالب بأساس علمي ورياضي واضح خلف الأرقام"
+        },
+        "transcript": {
+          "en": "Neumann's homeland proves fast tools stay reliable only when formal mathematics checks every hidden assumption.",
+          "es": "La patria de Neumann recuerda que la rapidez exige matemáticas formales revisando cada supuesto.",
+          "ar": "تُثبت مدرسة بودابست الرياضية أن الأدوات السريعة تظل موثوقة فقط عندما تفحص الرياضيات كل افتراض."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "HUN-REN, SZTAKI, ELTE, and BME sustain active open verification research across Hungary today.",
+          "es": "HUN-REN, SZTAKI, ELTE y BME mantienen investigación activa en verificación formal en toda Hungría hoy.",
+          "ar": "تواصل شبكة هون-رين وشـتاكي وجامعتا إلتيه والتقنية أبحاث التحقق المفتوحة اليوم."
+        },
+        "observedMetric": null,
+        "source": "ELTE Eötvös Loránd Mathematical Sciences",
+        "sourceUrl": "https://www.elte.hu/en",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "ELTE Eötvös Loránd Mathematical Sciences",
+          "url": "https://www.elte.hu/en",
+          "note": "Research university stewarding classical Hungarian mathematical and informatics rigor."
+        },
+        {
+          "title": "HungaroMet Weather & Radar Portal",
+          "url": "https://www.met.hu/en/idojaras/",
+          "note": "Public national meteorological monitoring supporting open atmospheric validation."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Hungary civic & scholarly review",
+        "es": "Abierto a revisión cívica en Hungary",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Hungary"
+      },
+      "status": "review_open"
+    },
+    "gadgets": {
+      "id": "hun-gadgets",
+      "door": "gadgets",
+      "icon": "pocket",
+      "doorTitle": {
+        "en": "Everyday Technologies",
+        "es": "Tecnologías Cotidianas",
+        "ar": "تقنيات يومية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "HUN-REN & SZTAKI Math Commons",
+        "es": "Ciencia HUN-REN y SZTAKI",
+        "ar": "علوم هون-رين ومعهد شتاكي للرياضيات"
+      },
+      "chipTitle": {
+        "en": "Protect district heating, rural clinics, and power lines over 150 hours",
+        "es": "Proteger calefacción urbana, clínicas y red en 150 horas",
+        "ar": "حماية التدفئة والعيادات الريفية والكهرباء طوال 150 ساعة"
+      },
+      "title": {
+        "en": "Danube & Alföld backups: 150h local clinic & grid mode",
+        "es": "Reserva Danubio-Alföld: 150h locales en clínica y red",
+        "ar": "احتياطي الدانوب والسهل: 150 ساعة تشغيل محلي للعيادات"
+      },
+      "summary": {
+        "en": "Electronic health cards and automated substations ease Budapest traffic and wards — until regional fiber disruptions isolate Great Plain villages.",
+        "es": "Recetas digitales y subestaciones facilitan hospitales — hasta que cortes aíslan aldeas de la Gran Llanura.",
+        "ar": "تُيسّر البطاقات الطبية والمحطات الآلية عمل المدن — حتى تعزل انقطاعات الشبكة قرى السهل العظيم."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Hungary holds 150h (6-day) offline endurance while core infrastructure scores 28.2/100; rural hardware fail-safes matter.",
+        "es": "Hungría dispone de 150h (6 días) autónomas pero su infraestructura base marca 28.2/100; respaldo rural importa.",
+        "ar": "تملك المجر 150 ساعة صمود، بينما تسجل البنية التحتية 28.2/100، ما يجعل بدائل الأرياف حاسمة."
+      },
+      "shadowTag": "Dependence",
+      "binding": {
+        "primary": "infrastructure",
+        "secondary": "t_half",
+        "dependencyLabel": {
+          "en": "Offline pharmacy patient cards and non-cloud municipal heating valves",
+          "es": "Tarjetas médicas offline y válvulas manuales de calefacción local",
+          "ar": "بطاقات دواء غير متصلة وصمامات تدفئة بلدية دون سحابة"
+        },
+        "safeguardChecklistIdx": 1
+      },
+      "atlasRefs": [
+        "SC-19",
+        "SC-20"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto checks a Szeged community pharmacy verifying chronic asthma refills from cached local logs during a storm.",
+          "es": "Toto prueba una farmacia de Szeged validando medicación crónica con registros locales durante una tormenta.",
+          "ar": "يتحقق توتو من صيدلية في سيجد تصرف أدوية الربو المزمنة من سجلات محلية محفوظة وقت العاصفة."
+        },
+        "totoLine": {
+          "en": "Toto: Pharmacy filled chronic refills offline.",
+          "es": "Toto: Farmacia atendió reposición sin red.",
+          "ar": "توتو: الصيدلية صرفت الأدوية المزمنة دون شبكة."
+        },
+        "transcript": {
+          "en": "Toto checks a Szeged community pharmacy verifying chronic asthma refills from cached local logs during a storm.",
+          "es": "Toto prueba una farmacia de Szeged validando medicación crónica con registros locales durante una tormenta.",
+          "ar": "يتحقق توتو من صيدلية في سيجد تصرف أدوية الربو المزمنة من سجلات محلية محفوظة وقت العاصفة."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Municipal boilers and clinic door-check systems freeze when central digital cloud certificates expire mid-winter.",
+          "es": "Calderas urbanas y turnos clínicos fallan si caducan certificados centrales de nube en pleno invierno.",
+          "ar": "تتجمد غلايات التدفئة البلدية وأنظمة المواعيد الطبية إذا تعطلت شهادات السحابة المركزية في الشتاء."
+        },
+        "transcript": {
+          "en": "Municipal boilers and clinic door-check systems freeze when central digital cloud certificates expire mid-winter.",
+          "es": "Calderas urbanas y turnos clínicos fallan si caducan certificados centrales de nube en pleno invierno.",
+          "ar": "تتجمد غلايات التدفئة البلدية وأنظمة المواعيد الطبية إذا تعطلت شهادات السحابة المركزية في الشتاء."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do towns across the Alföld and Transdanubia keep six days of health and heat running offline?",
+          "es": "¿Cómo sostienen seis días de salud y calor sin red los pueblos del Alföld y Transdanubia?",
+          "ar": "كيف تُبقي بلدات السهل والغرب ستة أيام من الرعاية والتدفئة عاملة دون شبكة؟"
+        },
+        "transcript": {
+          "en": "How do towns across the Alföld and Transdanubia keep six days of health and heat running offline?",
+          "es": "¿Cómo sostienen seis días de salud y calor sin red los pueblos del Alföld y Transdanubia?",
+          "ar": "كيف تُبقي بلدات السهل والغرب ستة أيام من الرعاية والتدفئة عاملة دون شبكة؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Maintain manual bypass controls on district heating and local substations.",
+              "es": "Mantener mandos manuales en calefacción urbana y subestaciones.",
+              "ar": "إبقاء مفاتيح التشغيل اليدوي في التدفئة والمحطات الفرعية."
+            },
+            "light": "Capability",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Equip rural pharmacies with offline encrypted patient prescription caches.",
+              "es": "Dotar farmacias rurales de historial médico cifrado sin conexión.",
+              "ar": "تزويد الصيدليات الريفية بسجلات وصفات مشفرة دون اتصال."
+            },
+            "light": "Fairness",
+            "shadow": "Speed"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Teach hardware fault troubleshooting at BME engineering outreach.",
+              "es": "Enseñar diagnóstico físico de redes desde ingeniería BME.",
+              "ar": "تدريب الفرق المحلية على فحص الأعطال المادية في الورش التقنية."
+            },
+            "light": "Wisdom",
+            "shadow": "Control"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Practical BME maintenance skills plus local clinic caches turn Hungary's 150h margin into winter safety.",
+          "es": "Habilidades prácticas de BME más ficheros locales transforman las 150h en seguridad invernal.",
+          "ar": "يحوّل اقتران الصيانة الميدانية بملفات العيادات المحلية رصيد الـ 150 ساعة إلى أمان شتوي."
+        },
+        "actionCardTitle": {
+          "en": "Keep winter prescriptions & outage numbers on paper",
+          "es": "Conserva recetas invernales y teléfonos en papel",
+          "ar": "احتفظ بالوصفات الشتوية وأرقام الطوارئ ورقياً"
+        },
+        "actionCardStep": {
+          "en": "Store key medication rosters, neighborhood GP numbers, and utility hotlines away from phone-only storage.",
+          "es": "Anota medicación frecuente, centro médico vecinal y teléfonos de red fuera del móvil.",
+          "ar": "دوّن قائمة الأدوية وأرقام العيادة والمرافق بعيداً عن الاعتماد الكلي على الهاتف."
+        },
+        "pledgeLabel": {
+          "en": "I'll favor tools with safe manual offline fallback",
+          "es": "Preferiré equipos con modo manual seguro sin conexión",
+          "ar": "سأختار أدوات مزودة ببدائل تشغيل يدوية دون اتصال"
+        },
+        "transcript": {
+          "en": "Practical BME maintenance skills plus local clinic caches turn Hungary's 150h margin into winter safety.",
+          "es": "Habilidades prácticas de BME más ficheros locales transforman las 150h en seguridad invernal.",
+          "ar": "يحوّل اقتران الصيانة الميدانية بملفات العيادات المحلية رصيد الـ 150 ساعة إلى أمان شتوي."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "BME engineering research and HUN-REN reliability groups support local infrastructure resilience across Hungary today.",
+          "es": "La universidad BME y grupos de HUN-REN investigan hoy fiabilidad de infraestructuras locales en Hungría.",
+          "ar": "تدعم أبحاث جامعة بودابست التقنية ومجموعات هون-رين مرونة البنية التحتية اليوم."
+        },
+        "observedMetric": null,
+        "source": "BME University of Technology & Economics",
+        "sourceUrl": "https://www.bme.hu/?language=en",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "BME University of Technology & Economics",
+          "url": "https://www.bme.hu/?language=en",
+          "note": "Hungary's historic engineering university strengthening physical infrastructure resilience."
+        },
+        {
+          "title": "HUN-REN Research Network",
+          "url": "https://hun-ren.hu/",
+          "note": "National research consortium backing reliable applied engineering and cyber defense."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Hungary civic & scholarly review",
+        "es": "Abierto a revisión cívica en Hungary",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Hungary"
+      },
+      "status": "review_open"
+    },
+    "epic": {
+      "id": "hun-epic",
+      "door": "epic",
+      "icon": "eye",
+      "doorTitle": {
+        "en": "Transformative Powers",
+        "es": "Poderes Transformadores",
+        "ar": "قدرات تحولية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "HUN-REN & SZTAKI Math Commons",
+        "es": "Ciencia HUN-REN y SZTAKI",
+        "ar": "علوم هون-رين ومعهد شتاكي للرياضيات"
+      },
+      "chipTitle": {
+        "en": "Protect office, banking, and manufacturing workers with clear governance",
+        "es": "Proteger empleo de oficina, banca y fábricas con reglas",
+        "ar": "حماية موظفي المكاتب والمصارف والمصانع بقواعد واضحة"
+      },
+      "title": {
+        "en": "Transparent public bridges: closing governance & career gaps",
+        "es": "Puentes transparentes: cerrar brechas laborales",
+        "ar": "جسور عامة شفافة: سد فجوات الحوكمة والمهن"
+      },
+      "summary": {
+        "en": "Budapest shared services and factory robotics accelerate rapidly while public governance (11.8/100) and shock cushion (17/100) sit low.",
+        "es": "Servicios en Budapest y robótica aceleran mientras gobernanza pública (11.8/100) y colchón económico (17/100) quedan rezagados.",
+        "ar": "تتسارع الخدمات المشتركة والروبوتات الصناعية بينما تنخفض الحوكمة (11.8) ووسادة الأمان (17/100)."
+      },
+      "honestyLabel": "Possible soon",
+      "honestyNote": {
+        "en": "Hungary holds 150h backup readiness yet governance (11.8/100) and shock cushion (17/100) call for open algorithmic oversight.",
+        "es": "Hungría suma 150h autónomas, pero gobernanza (11.8/100) y colchón laboral (17/100) reclaman reglas públicas claras.",
+        "ar": "تمتلك المجر 150 ساعة صمود، لكن ضعف الحوكمة (11.8) ووسادة العمل (17/100) يتطلب رقابة علنية واضحة."
+      },
+      "shadowTag": "Control",
+      "binding": {
+        "primary": "governance",
+        "secondary": "p8_post_labor",
+        "dependencyLabel": {
+          "en": "Independent open algorithmic audits and accessible county retraining grants",
+          "es": "Auditorías abiertas independientes y becas de reciclaje en condados",
+          "ar": "تدقيق خوارزمي مستقل ومجاني ومنح تأهيل ميسورة في الأقاليم"
+        },
+        "safeguardChecklistIdx": 3
+      },
+      "atlasRefs": [
+        "SC-09",
+        "SC-12"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto tracks a Pécs administrative clerk transitioning smoothly via regional university modules into industrial robotics quality checks.",
+          "es": "Toto sigue a un administrativo en Pécs formándose en módulos universitarios para control de calidad robótica.",
+          "ar": "يتابع توتو موظفاً إدارياً في بيتش ينتقل عبر مساقات جامعية إقليمية إلى فحص جودة الأتمتة الصناعية."
+        },
+        "totoLine": {
+          "en": "Toto: Open training bridged office and plant.",
+          "es": "Toto: Formación abierta unió oficina y planta.",
+          "ar": "توتو: التأهيل المفتوح ربط المكتب بالمصنع."
+        },
+        "transcript": {
+          "en": "Toto tracks a Pécs administrative clerk transitioning smoothly via regional university modules into industrial robotics quality checks.",
+          "es": "Toto sigue a un administrativo en Pécs formándose en módulos universitarios para control de calidad robótica.",
+          "ar": "يتابع توتو موظفاً إدارياً في بيتش ينتقل عبر مساقات جامعية إقليمية إلى فحص جودة الأتمتة الصناعية."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Automated public-welfare scoring and corporate downsizing software act without publishable criteria or easy county review.",
+          "es": "Sistemas de ayudas públicas y recortes operan sin criterios publicables ni revisión sencilla en cada condado.",
+          "ar": "تعمل أنظمة تقييم الإعانات وتقليص الوظائف دون معايير منشورة أو مراجعة ميسرة في المقاطعات."
+        },
+        "transcript": {
+          "en": "Automated public-welfare scoring and corporate downsizing software act without publishable criteria or easy county review.",
+          "es": "Sistemas de ayudas públicas y recortes operan sin criterios publicables ni revisión sencilla en cada condado.",
+          "ar": "تعمل أنظمة تقييم الإعانات وتقليص الوظائف دون معايير منشورة أو مراجعة ميسرة في المقاطعات."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How does transparent oversight strengthen public fairness and job transitions across Hungary?",
+          "es": "¿Cómo fortalece la supervisión abierta la equidad laboral y pública en Hungría?",
+          "ar": "كيف يعزز الإشراف الشفاف العدالة العامة وانتقال المهن في المجر؟"
+        },
+        "transcript": {
+          "en": "How does transparent oversight strengthen public fairness and job transitions across Hungary?",
+          "es": "¿Cómo fortalece la supervisión abierta la equidad laboral y pública en Hungría?",
+          "ar": "كيف يعزز الإشراف الشفاف العدالة العامة وانتقال المهن في المجر؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Mandate independent HUN-REN & university verification for high-stakes public systems.",
+              "es": "Exigir verificación independiente HUN-REN en sistemas públicos clave.",
+              "ar": "إلزام التحقق المستقل عبر الجامعات والشبكة البحثية في الأنظمة العامة."
+            },
+            "light": "Clarity",
+            "shadow": "Control"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Guarantee clear human appeal desks in every county municipal office.",
+              "es": "Garantizar atención de recurso humano en cada municipio de condado.",
+              "ar": "ضمان مكاتب مراجعة وتظلم بشرية في كل مقاطعة وبلدية."
+            },
+            "light": "Fairness",
+            "shadow": "Power"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Broaden adult STEM & trade stipends across Debrecen, Szeged, and Győr.",
+              "es": "Ampliar becas técnicas de adultos en Debrecen, Szeged y Győr.",
+              "ar": "توسيع منح التأهيل التقني للكبار في ديبريتسن وسيجد وغيور."
+            },
+            "light": "Capability",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Clear public review criteria plus regional university adult fellowships raise trust faster than top-down secrecy.",
+          "es": "Criterios públicos claros y becas universitarias regionales construyen confianza mucho más rápido.",
+          "ar": "تبني معايير المراجعة الواضحة مع المنح الجامعية الإقليمية ثقة عامة راسخة."
+        },
+        "actionCardTitle": {
+          "en": "Check free Hungarian university & scientific lectures online",
+          "es": "Consulta charlas científicas y cursos universitarios abiertos",
+          "ar": "تصفح المحاضرات العلمية والدورات الجامعية المفتوحة"
+        },
+        "actionCardStep": {
+          "en": "Explore open educational briefings from elte.hu or bme.hu linking practical engineering with digital discernment.",
+          "es": "Visita divulgación abierta en elte.hu o bme.hu uniendo ingeniería práctica y lectura crítica.",
+          "ar": "اطلع على المواد التثقيفية المفتوحة في elte.hu أو bme.hu."
+        },
+        "pledgeLabel": {
+          "en": "I'll support independent oversight & regional skilling",
+          "es": "Apoyaré auditoría independiente y formación regional",
+          "ar": "سأدعم الرقابة المستقلة والتأهيل الإقليمي"
+        },
+        "transcript": {
+          "en": "Clear public review criteria plus regional university adult fellowships raise trust faster than top-down secrecy.",
+          "es": "Criterios públicos claros y becas universitarias regionales construyen confianza mucho más rápido.",
+          "ar": "تبني معايير المراجعة الواضحة مع المنح الجامعية الإقليمية ثقة عامة راسخة."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Possible soon",
+        "reason": {
+          "en": "ELTE, BME, and HUN-REN maintain accessible higher-learning outreach across regional university hubs today.",
+          "es": "ELTE, BME y HUN-REN mantienen hoy extensión universitaria abierta entre centros regionales húngaros.",
+          "ar": "تُدير جامعتا إلتيه والتقنية وشبكة هون-رين برامج توعية وتأهيل جامعية إقليمية اليوم."
+        },
+        "observedMetric": null,
+        "source": "BME Engineering & Regional Skills",
+        "sourceUrl": "https://www.bme.hu/?language=en",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "BME Engineering & Regional Skills",
+          "url": "https://www.bme.hu/?language=en",
+          "note": "Technical education bridging mechanical craftsmanship with digital systems."
+        },
+        {
+          "title": "ELTE Public Science & Humanities",
+          "url": "https://www.elte.hu/en",
+          "note": "Broad university learning strengthening civic and economic adaptability."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Hungary civic & scholarly review",
+        "es": "Abierto a revisión cívica en Hungary",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Hungary"
+      },
+      "status": "review_open"
+    },
+    "movie": {
+      "id": "hun-movie",
+      "door": "movie",
+      "icon": "frame",
+      "doorTitle": {
+        "en": "Culture & Creativity",
+        "es": "Cultura y Creatividad",
+        "ar": "الثقافة والإبداع"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "HUN-REN & SZTAKI Math Commons",
+        "es": "Ciencia HUN-REN y SZTAKI",
+        "ar": "علوم هون-رين ومعهد شتاكي للرياضيات"
+      },
+      "chipTitle": {
+        "en": "Protect Hungarian Finno-Ugric literature and OSZK heritage cleanly",
+        "es": "Proteger literatura húngara y acervos de la OSZK",
+        "ar": "صون الأدب المجري الفريد وأرشيف مكتبة سيتشيني الوطنية"
+      },
+      "title": {
+        "en": "OSZK & Finno-Ugric memory: pure Hungarian prose & folk song",
+        "es": "OSZK: prosa húngara y folclore intactos",
+        "ar": "مكتبة سيتشيني الوطنية: صون النثر المجري والموروث الشعبي"
+      },
+      "summary": {
+        "en": "Because Hungarian is a non-Indo-European Uralic tongue, commercial models routinely mangle suffixes, Kodály folk songs, and OSZK history.",
+        "es": "Por ser el húngaro una lengua urálica única, modelos comerciales estropean sufijos, cantos Kodály e historia.",
+        "ar": "بسبب خصوصية المجرية كلسان أورالي فريد، تشوّه النماذج التجارية لواحقها وأغاني كوداي الشعبية والتاريخ."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "National Széchényi Library (OSZK) preserves authentic Corvina manuscripts, newspapers, and Uralic literary editions today.",
+        "es": "La Biblioteca Nacional Széchényi (OSZK) custodia manuscritos Corvina, prensa y ediciones literarias hoy.",
+        "ar": "تحفظ مكتبة سيتشيني الوطنية اليوم مخطوطات كورفينا التاريخية والصحافة والطبعات الأدبية الأصيلة."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "discernment",
+        "secondary": "governance",
+        "dependencyLabel": {
+          "en": "Verified OSZK textual provenance safeguarding complex Hungarian agglutination",
+          "es": "Procedencia OSZK verificada cuidando aglutinación y métrica húngaras",
+          "ar": "توثيق مصدري من المكتبة الوطنية يصون البنية الصرفية المجرية"
+        },
+        "safeguardChecklistIdx": 2
+      },
+      "atlasRefs": [
+        "SC-17",
+        "SC-18"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto verifies an Attila József stanza directly inside oszk.hu scans instead of trusting distorted synthetic paraphrases.",
+          "es": "Toto comprueba una estrofa de Attila József directamente en oszk.hu en lugar de paráfrasis mecánicas rotas.",
+          "ar": "يتحقق توتو من مقطع شعري لأتيلا جوزيف مباشرة من مسوحات oszk.hu بدل الاعتماد على صياغة آلية مشوهة."
+        },
+        "totoLine": {
+          "en": "Toto: OSZK verse and meter confirmed.",
+          "es": "Toto: Estrofa y métrica verificadas.",
+          "ar": "توتو: الوزن الشعري والنص الأصلي موثقان."
+        },
+        "transcript": {
+          "en": "Toto verifies an Attila József stanza directly inside oszk.hu scans instead of trusting distorted synthetic paraphrases.",
+          "es": "Toto comprueba una estrofa de Attila József directamente en oszk.hu en lugar de paráfrasis mecánicas rotas.",
+          "ar": "يتحقق توتو من مقطع شعري لأتيلا جوزيف مباشرة من مسوحات oszk.hu بدل الاعتماد على صياغة آلية مشوهة."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Unsourced translation bots strip agglutinative Hungarian nuance out of civic records, leaving bizarre invented phrasing.",
+          "es": "Traductores sin fuente borran matices aglutinantes de textos cívicos dejando frases artificiales incoherentes.",
+          "ar": "تحذف برامج الترجمة غير الموثقة دقائق التصريف المجري فتترك صياغة غريبة مفككة."
+        },
+        "transcript": {
+          "en": "Unsourced translation bots strip agglutinative Hungarian nuance out of civic records, leaving bizarre invented phrasing.",
+          "es": "Traductores sin fuente borran matices aglutinantes de textos cívicos dejando frases artificiales incoherentes.",
+          "ar": "تحذف برامج الترجمة غير الموثقة دقائق التصريف المجري فتترك صياغة غريبة مفككة."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How does Hungary defend its singular Uralic language and folk music heritage inside global tech?",
+          "es": "¿Cómo defiende Hungría su lengua urálica única y música tradicional frente a software global?",
+          "ar": "كيف تحمي المجر لغتها الأورالية الفريدة وموسيقاها التراثية في المنصات العالمية؟"
+        },
+        "transcript": {
+          "en": "How does Hungary defend its singular Uralic language and folk music heritage inside global tech?",
+          "es": "¿Cómo defiende Hungría su lengua urálica única y música tradicional frente a software global?",
+          "ar": "كيف تحمي المجر لغتها الأورالية الفريدة وموسيقاها التراثية في المنصات العالمية؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Benchmark language tools openly with HUN-REN SZTAKI and ELTE linguists.",
+              "es": "Evaluar modelos lingüísticos abiertamente con SZTAKI y ELTE.",
+              "ar": "اختبار أدوات اللغة علناً مع لغويي شتاكي وجامعة إلتيه."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Anchor historic citations directly inside oszk.hu digital holdings.",
+              "es": "Enlazar citas históricas directamente al catálogo de oszk.hu.",
+              "ar": "ربط الاستشهادات التاريخية مباشرة بمقتنيات مكتبة سيتشيني."
+            },
+            "light": "Wisdom",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Safeguard Kodály-method choir scores and regional folk audio offline.",
+              "es": "Preservar partituras Kodály y grabaciones regionales fuera de red.",
+              "ar": "حفظ النوتات التراثية والتسجيلات الصوتية الإقليمية دون اتصال."
+            },
+            "light": "Fairness",
+            "shadow": "Dependence"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Partnering OSZK archives with Hungarian linguists protects Uralic grammatical precision and Zoltán Kodály's living music.",
+          "es": "Asociar archivos OSZK con lingüistas protege la precisión urálica y la música viva de Kodály.",
+          "ar": "يحمي ربط أرشيف المكتبة الوطنية باللغويين الدقة النحوية والتراث الموسيقي الحي."
+        },
+        "actionCardTitle": {
+          "en": "Check an authentic classic page inside oszk.hu",
+          "es": "Consulta una obra auténtica en el catálogo oszk.hu",
+          "ar": "تصفح عملاً أصيلاً في فهرس المكتبة الوطنية المجري"
+        },
+        "actionCardStep": {
+          "en": "Visit oszk.hu to inspect digitized Hungarian manuscripts, sheet music, or press records before trusting online quotes.",
+          "es": "Explora oszk.hu para ver manuscritos, partituras o prensa original antes de fiarte de citas sueltas.",
+          "ar": "زر oszk.hu للاطلاع على المخطوطات أو الصحف الأصلية قبل الوثوق بالاقتباسات المتداولة."
+        },
+        "pledgeLabel": {
+          "en": "I'll verify unique-language editions against OSZK",
+          "es": "Contrastaré citas húngaras con archivos OSZK",
+          "ar": "سأطابق النصوص المجرية الفريدة بأرشيف المكتبة الوطنية"
+        },
+        "transcript": {
+          "en": "Partnering OSZK archives with Hungarian linguists protects Uralic grammatical precision and Zoltán Kodály's living music.",
+          "es": "Asociar archivos OSZK con lingüistas protege la precisión urálica y la música viva de Kodály.",
+          "ar": "يحمي ربط أرشيف المكتبة الوطنية باللغويين الدقة النحوية والتراث الموسيقي الحي."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "National Széchényi Library (OSZK) and HUN-REN curate authoritative open Hungarian linguistic and historical corpora today.",
+          "es": "La Biblioteca Nacional OSZK y HUN-REN custodian hoy corpus lingüísticos e históricos húngaros.",
+          "ar": "تشرف مكتبة سيتشيني وشبكة هون-رين اليوم على حفظ التراث اللغوي والتاريخي المجري."
+        },
+        "observedMetric": null,
+        "source": "OSZK Digital Manuscripts & Press",
+        "sourceUrl": "https://www.oszk.hu/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "OSZK Digital Manuscripts & Press",
+          "url": "https://www.oszk.hu/",
+          "note": "Authoritative archive protecting Hungarian literature, Corvinas, and historical journalism."
+        },
+        {
+          "title": "HUN-REN SZTAKI Language & Verification",
+          "url": "https://sztaki.hun-ren.hu/",
+          "note": "Public AI evaluation supporting faithful low-distortion Uralic processing."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Hungary civic & scholarly review",
+        "es": "Abierto a revisión cívica en Hungary",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Hungary"
+      },
+      "status": "review_open"
+    },
+    "world": {
+      "id": "hun-world",
+      "door": "world",
+      "icon": "lamp",
+      "doorTitle": {
+        "en": "Public Good",
+        "es": "Bien Público",
+        "ar": "الصالح العام"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "HUN-REN & SZTAKI Math Commons",
+        "es": "Ciencia HUN-REN y SZTAKI",
+        "ar": "علوم هون-رين ومعهد شتاكي للرياضيات"
+      },
+      "chipTitle": {
+        "en": "Coordinate Danube-Tisza flood protection and drought basins…",
+        "es": "Coordinar crecidas Danubio-Tisza y sequía con claridad",
+        "ar": "تنسيق درء فيضانات الدانوب وتيسا وأحواض الجفاف بشفافية"
+      },
+      "title": {
+        "en": "Tisza-Danube water commons: open flood & plain resilience",
+        "es": "Común Tisza-Danubio: defensa contra riadas y sequía",
+        "ar": "مشاع تيسا والدانوب: حماية السهول من الفيضان والجفاف"
+      },
+      "summary": {
+        "en": "Both Danube river surges and dry Great Plain Tisza summers challenge Hungarian levees, irrigation canals, and substations.",
+        "es": "Crecidas del Danubio y sequías en la cuenca del Tisza desafían diques, canales de riego y subestaciones.",
+        "ar": "تتحدى فيضانات الدانوب وموجات جفاف نهر تيسا في السهل العظيم السدود وقنوات الري ومحطات الطاقة."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Hungary relies on 150h buffers and HungaroMet stations, while infrastructure (28.2) and governance (11.8) highlight transparency priorities.",
+        "es": "Hungría combina 150h autónomas con red HungaroMet, pero base (28.2) y gobernanza (11.8) exigen transparencia.",
+        "ar": "تجمع المجر 150 ساعة صمود ورصد الأرصاد، بينما تدعو مؤشرات البنية (28.2) والحوكمة (11.8) لشفافية أعلى."
+      },
+      "shadowTag": "Power",
+      "binding": {
+        "primary": "governance",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "Open municipal water-gate status alongside HungaroMet flood alerts",
+          "es": "Estado abierto de compuertas fluviales junto a alertas HungaroMet",
+          "ar": "بيانات مفتوحة لبوابات الأنهار مع تنبيهات الأرصاد المجرية"
+        },
+        "safeguardChecklistIdx": 3
+      },
+      "atlasRefs": [
+        "SC-19",
+        "SC-21"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto watches Tisza valley farmers and Szolnok levee engineers inspect the same open hydrological forecast before opening floodplains.",
+          "es": "Toto ve a agricultores del Tisza e ingenieros de diques revisar la misma previsión abierta antes de aliviar crecidas.",
+          "ar": "يشاهد توتو مزارعي وادي تيسا ومهندسي السدود يراجعون التوقعات المائية المفتوحة ذاتها قبل فتح السهول."
+        },
+        "totoLine": {
+          "en": "Toto: Floodplain gates opened openly.",
+          "es": "Toto: Compuertas de llanura abiertas en claro.",
+          "ar": "توتو: بوابات السهول تفتح بوضوح تام."
+        },
+        "transcript": {
+          "en": "Toto watches Tisza valley farmers and Szolnok levee engineers inspect the same open hydrological forecast before opening floodplains.",
+          "es": "Toto ve a agricultores del Tisza e ingenieros de diques revisar la misma previsión abierta antes de aliviar crecidas.",
+          "ar": "يشاهد توتو مزارعي وادي تيسا ومهندسي السدود يراجعون التوقعات المائية المفتوحة ذاتها قبل فتح السهول."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Opaque regional irrigation allocation cuts water to small farms first during dry Great Plain heatwaves without public logs.",
+          "es": "El reparto opaco de riego recorta primero a pequeñas huertas durante olas de calor sin registros públicos.",
+          "ar": "يقطع توزيع الري غير الشفاف المياه عن المزارع الصغيرة أولاً وقت الحر دون سجلات علنية."
+        },
+        "transcript": {
+          "en": "Opaque regional irrigation allocation cuts water to small farms first during dry Great Plain heatwaves without public logs.",
+          "es": "El reparto opaco de riego recorta primero a pequeñas huertas durante olas de calor sin registros públicos.",
+          "ar": "يقطع توزيع الري غير الشفاف المياه عن المزارع الصغيرة أولاً وقت الحر دون سجلات علنية."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do open environmental alerts and municipal review build stronger Tisza-Danube readiness?",
+          "es": "¿Cómo fortalecen las alertas abiertas y el control local la seguridad Tisza-Danubio?",
+          "ar": "كيف تعزز التنبيهات البيئية المفتوحة والرقابة البلدية جاهزية حوضي تيسا والدانوب؟"
+        },
+        "transcript": {
+          "en": "How do open environmental alerts and municipal review build stronger Tisza-Danube readiness?",
+          "es": "¿Cómo fortalecen las alertas abiertas y el control local la seguridad Tisza-Danubio?",
+          "ar": "كيف تعزز التنبيهات البيئية المفتوحة والرقابة البلدية جاهزية حوضي تيسا والدانوب؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Keep HungaroMet storm alerts and river basin water schedules openly audited.",
+              "es": "Mantener alertas HungaroMet y cupos de cuenca auditados en abierto.",
+              "ar": "إبقاء تنبيهات الأرصاد وجداول المياه خاضعة لتدقيق مفتوح."
+            },
+            "light": "Clarity",
+            "shadow": "Power"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Empower Great Plain towns and farmers inside floodplain retention compacts.",
+              "es": "Dar voz a municipios y agricultores en acuerdos de retención.",
+              "ar": "إشراك بلدات السهل العظيم والمزارعين في مواثيق تخزين المياه."
+            },
+            "light": "Fairness",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Maintain local levee patrol radios independent of mobile tower traffic.",
+              "es": "Sostener radios locales de patrulla en diques independientes de la red móvil.",
+              "ar": "تأمين أجهزة راديو لدوريات السدود مستقلة عن أبراج الهاتف."
+            },
+            "light": "Capability",
+            "shadow": "Dependence"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Combining traditional Tisza floodplain retention ponds with open HungaroMet gauges guards cities and crops equitably.",
+          "es": "Unir balsas tradicionales de retención del Tisza con aforos abiertos protege ciudades y cosechas.",
+          "ar": "يجمع توحيد أحواض الاحتفاظ التقليدية بمقاييس الأرصاد المفتوحة حماية المدن والمحاصيل بعدالة."
+        },
+        "actionCardTitle": {
+          "en": "Follow open HungaroMet alerts at met.hu",
+          "es": "Sigue alertas abiertas de HungaroMet en met.hu",
+          "ar": "تابع تنبيهات الأرصاد المجرية المفتوحة على met.hu"
+        },
+        "actionCardStep": {
+          "en": "Check open radar warnings and regional agricultural drought briefs published at met.hu/en/idojaras/.",
+          "es": "Consulta avisos de radar y sequía publicados en abierto en met.hu/en/idojaras/.",
+          "ar": "راجع تحذيرات الرادار ونشرات الجفاف الزراعي المنشورة على met.hu."
+        },
+        "pledgeLabel": {
+          "en": "I'll support transparent flood & drought compacts",
+          "es": "Apoyaré pactos transparentes ante sequías y riadas",
+          "ar": "سأدعم مواثيق شفافة لمواجهة الفيضانات والجفاف"
+        },
+        "transcript": {
+          "en": "Combining traditional Tisza floodplain retention ponds with open HungaroMet gauges guards cities and crops equitably.",
+          "es": "Unir balsas tradicionales de retención del Tisza con aforos abiertos protege ciudades y cosechas.",
+          "ar": "يجمع توحيد أحواض الاحتفاظ التقليدية بمقاييس الأرصاد المفتوحة حماية المدن والمحاصيل بعدالة."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "HungaroMet and SZTAKI flood/control modeling actively support hazard awareness across Hungary today.",
+          "es": "HungaroMet y modelización de SZTAKI apoyan hoy vigilancia activa de riesgos hídricos en toda Hungría.",
+          "ar": "تدعم الأرصاد المجرية ونماذج شتاكي اليوم الرصد النشط للمخاطر المائية في عموم المجر."
+        },
+        "observedMetric": null,
+        "source": "HungaroMet Public Weather & Climate Warnings",
+        "sourceUrl": "https://www.met.hu/en/idojaras/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "HungaroMet Public Weather & Climate Warnings",
+          "url": "https://www.met.hu/en/idojaras/",
+          "note": "Free continuous hazard alerts across Danube and Tisza valleys."
+        },
+        {
+          "title": "HUN-REN SZTAKI Cyber-Physical Control",
+          "url": "https://sztaki.hun-ren.hu/",
+          "note": "Transparent modeling for reliable energy and infrastructure protection."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Hungary civic & scholarly review",
+        "es": "Abierto a revisión cívica en Hungary",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Hungary"
+      },
+      "status": "review_open"
+    }
+  }
+}

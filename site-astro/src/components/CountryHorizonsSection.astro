@@ -1,0 +1,407 @@
+---
+import type { CountryDomainPack, DoorId } from '../lib/heritageTypes';
+
+interface Props {
+  pack: CountryDomainPack;
+  base: string;
+}
+
+const { pack, base } = Astro.props;
+const DOOR_ORDER: DoorId[] = ['mysteries', 'gadgets', 'epic', 'movie', 'world'];
+const domains = DOOR_ORDER.map((door) => pack.domains[door]).filter(Boolean);
+const trad = pack.countryTradition;
+---
+
+<section class="section-card ch-section" id="cultural-horizons" aria-labelledby="ch-heading">
+  <div class="ch-head">
+    <div>
+      <div class="ch-badges">
+        <span class="ch-pill ch-pill-primary">Signature Cultural &amp; Civic Horizon</span>
+        <span class="ch-pill ch-pill-era">{trad.era === 'living' ? 'Living Tradition' : 'Historical Lineage'}</span>
+        <span class="ch-pill ch-pill-count">5 Localized Domains</span>
+      </div>
+      <h2 id="ch-heading">{trad.traditionLabel.en}</h2>
+      <p class="ch-origin-note">{trad.originNote.en}</p>
+    </div>
+    <a href={`${base}/?c=${pack.iso}#wish-doors`} class="ch-hero-btn">
+      Play {pack.countryName} in 60s Explorer &rarr;
+    </a>
+  </div>
+
+  <div class="ch-trad-sources">
+    <strong>Verified Tradition Sources ({trad.sources.length}):</strong>
+    <ul>
+      {trad.sources.map((src) => (
+        <li>
+          <a href={src.url} target="_blank" rel="noopener noreferrer">{src.title} &nearr;</a>
+          <span> &mdash; {src.note}</span>
+        </li>
+      ))}
+    </ul>
+  </div>
+
+  <div class="ch-domains-grid">
+    {domains.map((dom) => (
+      <article class="ch-domain-card" id={`domain-${dom.door}`}>
+        <div class="ch-dom-top">
+          <span class="ch-door-badge">{dom.doorTitle.en}</span>
+          <div class="ch-meta-pills">
+            <span class="ch-honesty-badge">{dom.realityMeter.scale}</span>
+            <span class="ch-shadow-badge">{dom.shadowTag}</span>
+          </div>
+        </div>
+
+        <h3 class="ch-dom-title">{dom.title.en}</h3>
+        <p class="ch-dom-chip">{dom.chipTitle.en}</p>
+        <p class="ch-dom-summary">{dom.summary.en}</p>
+
+        <div class="ch-beats-list">
+          <div class="ch-beat">
+            <span class="ch-beat-label">1. Wonder</span>
+            <p>{dom.wonder.text.en}</p>
+          </div>
+          <div class="ch-beat is-wobble">
+            <span class="ch-beat-label">2. Wobble (Delivery Friction)</span>
+            <p>{dom.wobble.text.en}</p>
+          </div>
+          <div class="ch-beat">
+            <span class="ch-beat-label">3. Weight &mdash; {dom.weight.question.en}</span>
+            <ul class="ch-options-list">
+              {dom.weight.options.map((opt) => (
+                <li>
+                  <strong>{opt.light}:</strong> {opt.text.en}
+                </li>
+              ))}
+            </ul>
+          </div>
+          <div class="ch-beat is-way">
+            <span class="ch-beat-label">4. Way &mdash; {dom.way.actionCardTitle.en}</span>
+            <p>{dom.way.text.en}</p>
+            <p class="ch-action-step"><strong>Practical step:</strong> {dom.way.actionCardStep.en}</p>
+          </div>
+        </div>
+
+        <div class="ch-binding-row">
+          <div>
+            <strong>Safeguard tested:</strong> {dom.binding.dependencyLabel.en}
+          </div>
+          <div class="ch-atlas-links">
+            {dom.atlasRefs.map((sc) => (
+              <a href={`${base}/scenarios/`} class="ch-atlas-tag">{sc}</a>
+            ))}
+          </div>
+        </div>
+
+        <div class="ch-dom-foot">
+          <div class="ch-dom-sources">
+            <strong>Sources ({dom.sources.length}):</strong>
+            {dom.sources.map((src, idx) => (
+              <>
+                {idx > 0 && ' · '}
+                <a href={src.url} target="_blank" rel="noopener noreferrer">{src.title}</a>
+              </>
+            ))}
+          </div>
+          <a href={`${base}/?c=${pack.iso}&door=${dom.door}#wish-doors`} class="ch-play-link">
+            Open in interactive player &rarr;
+          </a>
+        </div>
+      </article>
+    ))}
+  </div>
+</section>
+
+<style>
+  .ch-section {
+    border-left: 4px solid #0f766e;
+  }
+
+  .ch-head {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 1rem;
+    margin-bottom: 1rem;
+  }
+
+  .ch-badges {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+    margin-bottom: 0.5rem;
+  }
+
+  .ch-pill {
+    font-size: 0.72rem;
+    font-weight: 700;
+    padding: 0.2rem 0.6rem;
+    border-radius: 9999px;
+    letter-spacing: 0.02em;
+  }
+
+  .ch-pill-primary {
+    background: #ccfbf1;
+    color: #115e59;
+  }
+
+  .ch-pill-era {
+    background: #f1f5f9;
+    color: #334155;
+  }
+
+  .ch-pill-count {
+    background: #eff6ff;
+    color: #1d4ed8;
+  }
+
+  .ch-origin-note {
+    color: #334155;
+    font-size: 0.98rem;
+    line-height: 1.55;
+    margin: 0.35rem 0 0;
+    max-width: 760px;
+  }
+
+  .ch-hero-btn {
+    display: inline-block;
+    background: #0f766e;
+    color: #ffffff;
+    font-weight: 700;
+    font-size: 0.88rem;
+    padding: 0.65rem 1.05rem;
+    border-radius: 0.5rem;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+
+  .ch-hero-btn:hover {
+    background: #115e59;
+  }
+
+  .ch-trad-sources {
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 0.5rem;
+    padding: 0.85rem 1rem;
+    margin-bottom: 1.5rem;
+    font-size: 0.85rem;
+    color: #334155;
+  }
+
+  .ch-trad-sources ul {
+    margin: 0.45rem 0 0;
+    padding-left: 1.15rem;
+  }
+
+  .ch-trad-sources li {
+    margin-bottom: 0.25rem;
+    line-height: 1.45;
+  }
+
+  .ch-trad-sources a {
+    color: #0f766e;
+    font-weight: 700;
+    text-decoration: none;
+    word-break: break-word;
+  }
+
+  .ch-domains-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 1.15rem;
+  }
+
+  .ch-domain-card {
+    background: #f8fafc;
+    border: 1px solid #cbd5e1;
+    border-radius: 0.75rem;
+    padding: 1.15rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+    min-width: 0;
+  }
+
+  .ch-dom-top {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.4rem;
+  }
+
+  .ch-door-badge {
+    font-size: 0.72rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    color: #0f766e;
+    letter-spacing: 0.04em;
+  }
+
+  .ch-meta-pills {
+    display: flex;
+    gap: 0.35rem;
+    flex-wrap: wrap;
+  }
+
+  .ch-honesty-badge,
+  .ch-shadow-badge {
+    font-size: 0.7rem;
+    font-weight: 700;
+    padding: 0.14rem 0.5rem;
+    border-radius: 9999px;
+  }
+
+  .ch-honesty-badge {
+    background: #fef3c7;
+    color: #92400e;
+  }
+
+  .ch-shadow-badge {
+    background: #e2e8f0;
+    color: #334155;
+  }
+
+  .ch-dom-title {
+    margin: 0;
+    font-size: 1.08rem;
+    font-weight: 800;
+    color: #0f172a;
+    line-height: 1.3;
+  }
+
+  .ch-dom-chip {
+    margin: 0;
+    font-size: 0.86rem;
+    font-weight: 700;
+    color: #1e3a8a;
+  }
+
+  .ch-dom-summary {
+    margin: 0;
+    font-size: 0.88rem;
+    color: #334155;
+    line-height: 1.48;
+  }
+
+  .ch-beats-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0.55rem;
+  }
+
+  .ch-beat {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 0.5rem;
+    padding: 0.65rem 0.75rem;
+    font-size: 0.84rem;
+    color: #334155;
+    line-height: 1.45;
+  }
+
+  .ch-beat.is-wobble {
+    border-color: #fcd34d;
+    background: #fffbeb;
+  }
+
+  .ch-beat.is-way {
+    border-color: #99f6e4;
+    background: #f0fdfa;
+  }
+
+  .ch-beat-label {
+    display: block;
+    font-size: 0.72rem;
+    font-weight: 800;
+    color: #0f172a;
+    margin-bottom: 0.25rem;
+  }
+
+  .ch-beat p {
+    margin: 0;
+  }
+
+  .ch-options-list {
+    margin: 0.25rem 0 0;
+    padding-left: 1rem;
+  }
+
+  .ch-options-list li {
+    margin-bottom: 0.18rem;
+  }
+
+  .ch-action-step {
+    margin-top: 0.35rem !important;
+    color: #115e59;
+  }
+
+  .ch-binding-row {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.4rem;
+    font-size: 0.8rem;
+    color: #1e293b;
+    background: #ffffff;
+    border: 1px dashed #cbd5e1;
+    border-radius: 0.5rem;
+    padding: 0.5rem 0.7rem;
+  }
+
+  .ch-atlas-links {
+    display: flex;
+    gap: 0.3rem;
+    flex-wrap: wrap;
+  }
+
+  .ch-atlas-tag {
+    font-size: 0.72rem;
+    font-weight: 700;
+    padding: 0.12rem 0.45rem;
+    border-radius: 4px;
+    background: #eff6ff;
+    color: #1d4ed8;
+    text-decoration: none;
+  }
+
+  .ch-dom-foot {
+    margin-top: auto;
+    padding-top: 0.45rem;
+    border-top: 1px solid #e2e8f0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.45rem;
+    font-size: 0.78rem;
+    color: #475569;
+  }
+
+  .ch-dom-sources a {
+    color: #0f766e;
+    font-weight: 600;
+    text-decoration: none;
+    word-break: break-word;
+  }
+
+  .ch-play-link {
+    align-self: flex-start;
+    font-weight: 700;
+    color: #1d4ed8;
+    text-decoration: none;
+    font-size: 0.82rem;
+  }
+
+  .ch-play-link:hover,
+  .ch-dom-sources a:hover,
+  .ch-trad-sources a:hover {
+    text-decoration: underline;
+  }
+
+  @media (max-width: 640px) {
+    .ch-domains-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>

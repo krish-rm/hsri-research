@@ -1,0 +1,971 @@
+{
+  "iso": "ISR",
+  "countryName": "Israel",
+  "countryTradition": {
+    "traditionLabel": {
+      "en": "Desalination, Drip Craft & Peer Scrutiny",
+      "es": "Desalinización, goteo y escrutinio abierto",
+      "ar": "تحلية المياه والري بالتنقيط والتدقيق البحثي"
+    },
+    "era": "living",
+    "originRegion": {
+      "en": "Israel",
+      "es": "Israel",
+      "ar": "إسرائيل"
+    },
+    "originNote": {
+      "en": "Israel pairs arid-land drip irrigation and coastal desalination with Israel Academy of Sciences, Weizmann basic research, IMS alerts, and CBS open data.",
+      "es": "Israel une riego por goteo y desalinización con ciencia básica en Weizmann, Academia Nacional, IMS y datos CBS.",
+      "ar": "تجمع إسرائيل بين تقنيات الري بالتنقيط وتحلية المياه مع أبحاث معهد وايزمان والأكاديمية الوطنية وبيانات الأرصاد والإحصاء."
+    },
+    "sources": [
+      {
+        "title": "Israel Academy of Sciences and Humanities",
+        "url": "https://www.academy.ac.il/",
+        "note": "National scientific body stewarding peer-reviewed inquiry and interdisciplinary research standards."
+      },
+      {
+        "title": "Israel Meteorological Service (IMS)",
+        "url": "https://www.ims.gov.il/en",
+        "note": "Open weather, flash-flood, and agricultural heatwave monitoring across Mediterranean and desert basins."
+      }
+    ]
+  },
+  "domains": {
+    "mysteries": {
+      "id": "isr-mysteries",
+      "door": "mysteries",
+      "icon": "chalkboard",
+      "doorTitle": {
+        "en": "Open Problems",
+        "es": "Problemas Abiertos",
+        "ar": "مشكلات مفتوحة"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Desalination, Drip Craft & Peer Scrutiny",
+        "es": "Desalinización, goteo y escrutinio abierto",
+        "ar": "تحلية المياه والري بالتنقيط والتدقيق البحثي"
+      },
+      "chipTitle": {
+        "en": "Verify hydrology, medical, and climate models openly at Weizmann & IMS",
+        "es": "Validar hidrología, salud y clima en Weizmann e IMS",
+        "ar": "التحقق المفتوح من نماذج المياه والطب والمناخ في وايزمان والأرصاد"
+      },
+      "title": {
+        "en": "Weizmann & Academy Science: proof tested against arid reality",
+        "es": "Weizmann y Academia: rigor ante la realidad árida",
+        "ar": "وايزمان والأكاديمية: برهان علمي أمام الواقع المناخي"
+      },
+      "summary": {
+        "en": "Flash-flood wadi warnings, aquifer models, and biotech fold predictors sprint forward — until black-box surrogates mask rare soil and biology outliers.",
+        "es": "Alertas de crecidas en cauces secos y modelos bioquímicos aceleran — hasta que aproximaciones opacas ocultan extremos.",
+        "ar": "تتسارع تنبؤات السيول في الأودية والنماذج الحيوية — حتى تخفي التقديرات المغلقة الحالات المتطرفة النادرة."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Israel achieves 73.4 critical discernment and 96h (4-day) continuity, grounding rigorous peer critique against rushed automated claims.",
+        "es": "Israel alcanza 73.4 en criterio y 96h (4 días) autónomos, respaldando crítica entre pares frente a prisas automáticas.",
+        "ar": "تحقق إسرائيل 73.4 في التمحيص و96 ساعة من الصمود، مما يرسخ النقد العلمي أمام الاندفاع الآلي."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "discernment",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "Independent Weizmann & Academy replication alongside raw IMS station records",
+          "es": "Réplica independiente en Weizmann junto a estaciones crudas del IMS",
+          "ar": "تكرار بحثي مستقل بجانب قراءات محطات الأرصاد المباشرة"
+        },
+        "safeguardChecklistIdx": 2
+      },
+      "atlasRefs": [
+        "SC-06",
+        "SC-14"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto checks an automatic Negev wadi flash-flood forecast against raw IMS upstream rain-gauge readings before closing desert highway dips.",
+          "es": "Toto coteja un pronóstico automático de crecida en el Néguev con pluviómetros IMS antes de cortar carreteras.",
+          "ar": "يقارن توتو توقع سيل مفاجئ في النقب بقراءات مقاييس المطر المباشرة للأرصاد قبل إغلاق الطريق."
+        },
+        "totoLine": {
+          "en": "Toto: Upstream rain gauges caught the flash flood.",
+          "es": "Toto: Pluviómetros arriba detectaron crecida.",
+          "ar": "توتو: مقاييس المنبع رصدت موجة السيل."
+        },
+        "transcript": {
+          "en": "Toto checks an automatic Negev wadi flash-flood forecast against raw IMS upstream rain-gauge readings before closing desert highway dips.",
+          "es": "Toto coteja un pronóstico automático de crecida en el Néguev con pluviómetros IMS antes de cortar carreteras.",
+          "ar": "يقارن توتو توقع سيل مفاجئ في النقب بقراءات مقاييس المطر المباشرة للأرصاد قبل إغلاق الطريق."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Biotech and hydro software startups showcase dramatic scores on clean test sets while understating sensor noise in dusty arid stations.",
+          "es": "Startups muestran resultados vistosos en pruebas limpias pero subestiman ruido real en sensores de estaciones áridas.",
+          "ar": "تعرض شركات برمجية نتائج مبهرة على عينات نقية وتتجاهل تشويش المستشعرات في المحطات الصحراوية المتربة."
+        },
+        "transcript": {
+          "en": "Biotech and hydro software startups showcase dramatic scores on clean test sets while understating sensor noise in dusty arid stations.",
+          "es": "Startups muestran resultados vistosos en pruebas limpias pero subestiman ruido real en sensores de estaciones áridas.",
+          "ar": "تعرض شركات برمجية نتائج مبهرة على عينات نقية وتتجاهل تشويش المستشعرات في المحطات الصحراوية المتربة."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do Israeli basic researchers and hydrologists keep high-tech modeling anchored to stubborn empirical truth?",
+          "es": "¿Cómo ancla la ciencia israelí su cálculo avanzado en la verdad empírica sobre terreno árido?",
+          "ar": "كيف يربط الباحثون وعلماء المياه الحوسبة المتقدمة بالبرهان التجريبي في البيئة الجافة؟"
+        },
+        "transcript": {
+          "en": "How do Israeli basic researchers and hydrologists keep high-tech modeling anchored to stubborn empirical truth?",
+          "es": "¿Cómo ancla la ciencia israelí su cálculo avanzado en la verdad empírica sobre terreno árido?",
+          "ar": "كيف يربط الباحثون وعلماء المياه الحوسبة المتقدمة بالبرهان التجريبي في البيئة الجافة؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Check extreme rain, heat, and dust advisories directly on ims.gov.il/en.",
+              "es": "Contrastar lluvias extremas, calor y polvo directo en ims.gov.il/en.",
+              "ar": "مطابقة تحذيرات الأمطار والحر والغبار مباشرة عبر ims.gov.il/en."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Require peer replication backed by Israel Academy standards before medical scaling.",
+              "es": "Exigir réplica revisada bajo estándares de la Academia antes de uso clínico.",
+              "ar": "اشتراط التكرار المحكم وفق معايير الأكاديمية قبل التعميم الطبي."
+            },
+            "light": "Wisdom",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Preserve public statistical baselines at cbs.gov.il free of cherry-picked filters.",
+              "es": "Cuidar series estadísticas base en cbs.gov.il libres de recortes interesados.",
+              "ar": "صون السلاسل الإحصائية الأساسية في مكتب الإحصاء خالية من الانتقاء."
+            },
+            "light": "Foresight",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Pairing Weizmann laboratory scrutiny with ims.gov.il direct weather stations ensures speed never outruns verification.",
+          "es": "Unir el escrutinio de Weizmann con estaciones directas ims.gov.il evita que la prisa supere la prueba.",
+          "ar": "يضمن اقتران التدقيق المخبري بمحطات الأرصاد المباشرة ألا تسبق السرعةُ التحققَ."
+        },
+        "actionCardTitle": {
+          "en": "Verify weather & statistical baselines via IMS and CBS",
+          "es": "Consulta series meteorológicas y estadísticas en IMS y CBS",
+          "ar": "تحقق من الطقس والإحصاء عبر الأرصاد ومكتب الإحصاء"
+        },
+        "actionCardStep": {
+          "en": "Check open climate readings at ims.gov.il/en and national social baselines at cbs.gov.il/en/Pages/default.aspx.",
+          "es": "Revisa mediciones abiertas en ims.gov.il/en y series base en cbs.gov.il/en/Pages/default.aspx antes de compartir.",
+          "ar": "راجع قياسات الطقس في ims.gov.il/en والبيانات الإحصائية المفتوحة في cbs.gov.il قبل النشر."
+        },
+        "pledgeLabel": {
+          "en": "I'll verify scientific claims via raw public baselines",
+          "es": "Verificaré cifras técnicas con bases públicas",
+          "ar": "سأتحقق من المزاعم العلمية عبر البيانات العامة"
+        },
+        "transcript": {
+          "en": "Pairing Weizmann laboratory scrutiny with ims.gov.il direct weather stations ensures speed never outruns verification.",
+          "es": "Unir el escrutinio de Weizmann con estaciones directas ims.gov.il evita que la prisa supere la prueba.",
+          "ar": "يضمن اقتران التدقيق المخبري بمحطات الأرصاد المباشرة ألا تسبق السرعةُ التحققَ."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Weizmann basic science teams, the Academy, IMS, and CBS maintain transparent public baselines across sectors today.",
+          "es": "Equipos Weizmann, la Academia, IMS y CBS mantienen hoy bases transparentes en todo el país.",
+          "ar": "تحافظ فرق وايزمان والأكاديمية والأرصاد ومكتب الإحصاء اليوم على قواعد بيانات عامة شفافة."
+        },
+        "observedMetric": null,
+        "source": "Weizmann Institute of Science",
+        "sourceUrl": "https://www.weizmann.ac.il/pages/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "Weizmann Institute of Science",
+          "url": "https://www.weizmann.ac.il/pages/",
+          "note": "Independent basic-science discovery driven by peer review and reproducibility."
+        },
+        {
+          "title": "Central Bureau of Statistics (CBS)",
+          "url": "https://www.cbs.gov.il/en/Pages/default.aspx",
+          "note": "Transparent public demographic, health, and economic statistical baselines."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Israel civic & scholarly review",
+        "es": "Abierto a revisión cívica en Israel",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Israel"
+      },
+      "status": "review_open"
+    },
+    "gadgets": {
+      "id": "isr-gadgets",
+      "door": "gadgets",
+      "icon": "pocket",
+      "doorTitle": {
+        "en": "Everyday Technologies",
+        "es": "Tecnologías Cotidianas",
+        "ar": "تقنيات يومية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Desalination, Drip Craft & Peer Scrutiny",
+        "es": "Desalinización, goteo y escrutinio abierto",
+        "ar": "تحلية المياه والري بالتنقيط والتدقيق البحثي"
+      },
+      "chipTitle": {
+        "en": "Spread Israel's 96-hour resilience evenly beyond core tech cities",
+        "es": "Extender los 96h de respaldo fuera de polos tecnológicos",
+        "ar": "تعميم صمود 96 ساعة في الشبكات والعيادات بكل المناطق"
+      },
+      "title": {
+        "en": "96h coastal desalination & solar resilience for every clinic",
+        "es": "96h de desalinización y solar para toda clínica",
+        "ar": "96 ساعة من التحلية والطاقة الشمسية لكل عيادة وبلدة"
+      },
+      "summary": {
+        "en": "Coastal hubs enjoy microgrids, water tech, and solar backup supporting 96h continuity — while outer clinics face uneven local bandwidth and clinic infrastructure (`66.0`).",
+        "es": "Polos costeros tienen microrredes para 96h — mientras clínicas periféricas enfrentan base técnica desigual (66.0).",
+        "ar": "تتمتع المراكز الساحلية بشبكات صغيرة ودعم لـ 96 ساعة — بينما تواجه العيادات الطرفية تفاوتاً في البنية (66.0)."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Israel holds 96 hours (4 days) offline continuity (`pass=[0, 2]`), yet national infrastructure (`66.0`) falls slightly below the 70 threshold across outlying towns.",
+        "es": "Israel sostiene 96h (4 días) sin red (2/5), aunque infraestructura nacional (66.0) queda algo bajo 70 fuera de polos centrales.",
+        "ar": "تملك إسرائيل 96 ساعة صمود منفصل (2/5)، غير أن البنية التحتية الوطنية (66.0) تقل قليلاً عن عتبة 70 في الأطراف."
+      },
+      "shadowTag": "Dependence",
+      "binding": {
+        "primary": "infrastructure",
+        "secondary": "t_half",
+        "dependencyLabel": {
+          "en": "Solar-storage clinic kits, mechanical drip valves, and local health records",
+          "es": "Baterías solares en clínicas, válvulas mecánicas de riego y fichas locales",
+          "ar": "بطاريات شمسية للعيادات وصمامات ري ميكانيكية وسجلات صحية محلية"
+        },
+        "safeguardChecklistIdx": 1
+      },
+      "atlasRefs": [
+        "SC-19",
+        "SC-20"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto tests a Galilean community clinic switching smoothly to rooftop solar batteries and locally cached paper patient charts during a regional grid dip.",
+          "es": "Toto prueba una clínica rural en Galilea operando con baterías solares e historiales en papel durante una caída eléctrica.",
+          "ar": "يتفحص توتو عيادة بلدية تنتقل بسلاسة إلى بطاريات شمسية وسجلات مرضى محلية ورقية أثناء تذبذب الشبكة."
+        },
+        "totoLine": {
+          "en": "Toto: Solar clinic batteries & drip valves ran offline.",
+          "es": "Toto: Baterías solares y válvulas siguieron sin red.",
+          "ar": "توتو: البطاريات الشمسية وصمامات الري عملت دون شبكة."
+        },
+        "transcript": {
+          "en": "Toto tests a Galilean community clinic switching smoothly to rooftop solar batteries and locally cached paper patient charts during a regional grid dip.",
+          "es": "Toto prueba una clínica rural en Galilea operando con baterías solares e historiales en papel durante una caída eléctrica.",
+          "ar": "يتفحص توتو عيادة بلدية تنتقل بسلاسة إلى بطاريات شمسية وسجلات مرضى محلية ورقية أثناء تذبذب الشبكة."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Cloud-tethered irrigation controllers and clinic appointment portals stall outer farms and older patients whenever regional connectivity drops.",
+          "es": "Riego atado a la nube y citas solo web detienen granjas periféricas y pacientes mayores si cae la conexión.",
+          "ar": "تُعطّل متحكمات الري السحابية وبوابات المواعيد الرقمية المزارع البعيدة وكبار السن عند انقطاع الاتصال."
+        },
+        "transcript": {
+          "en": "Cloud-tethered irrigation controllers and clinic appointment portals stall outer farms and older patients whenever regional connectivity drops.",
+          "es": "Riego atado a la nube y citas solo web detienen granjas periféricas y pacientes mayores si cae la conexión.",
+          "ar": "تُعطّل متحكمات الري السحابية وبوابات المواعيد الرقمية المزارع البعيدة وكبار السن عند انقطاع الاتصال."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How can Israel lift peripheral infrastructure above 70 while guarding manual fallback across farms and clinics?",
+          "es": "¿Cómo eleva Israel la infraestructura periférica sobre 70 conservando respaldo manual en granjas y clínicas?",
+          "ar": "كيف ترفع إسرائيل البنية التحتية في الأطراف فوق 70 مع صيانة البدائل اليدوية في المزارع والعيادات؟"
+        },
+        "transcript": {
+          "en": "How can Israel lift peripheral infrastructure above 70 while guarding manual fallback across farms and clinics?",
+          "es": "¿Cómo eleva Israel la infraestructura periférica sobre 70 conservando respaldo manual en granjas y clínicas?",
+          "ar": "كيف ترفع إسرائيل البنية التحتية في الأطراف فوق 70 مع صيانة البدائل اليدوية في المزارع والعيادات؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Equip peripheral health clinics and pharmacies with offline battery + local cache kits.",
+              "es": "Equipar clínicas y farmacias periféricas con baterías y caché local offline.",
+              "ar": "تجهيز العيادات والصيدليات الطرفية ببطاريات ومخزون بيانات محلي دون اتصال."
+            },
+            "light": "Fairness",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Keep precision drip irrigation valves manually adjustable without cloud subscription.",
+              "es": "Mantener válvulas de riego por goteo regulables a mano sin suscripción.",
+              "ar": "إبقاء صمامات الري بالتنقيط قابلة للضبط اليدوي دون اشتراك سحابي."
+            },
+            "light": "Capability",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Preserve multilingual telephone and walk-in clinic lines alongside portal apps.",
+              "es": "Preservar líneas telefónicas multilingües y turnos presenciales junto a apps.",
+              "ar": "الحفاظ على خطوط الهاتف متعددة اللغات والحضور الشخصي بالعيادات."
+            },
+            "light": "Clarity",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Pairing Israel's 96-hour backbone resilience with solar batteries and manual valves across outlying clinics lifts everyone past 70.",
+          "es": "Unir las 96h de respaldo base con baterías solares y válvulas manuales en periferia eleva a todos sobre 70.",
+          "ar": "يرفع تعميم البطاريات الشمسية والصمامات اليدوية على عيادات الأطراف جاهزية البنية التحتية لكل المناطق."
+        },
+        "actionCardTitle": {
+          "en": "Keep mechanical shutoffs & offline health lists ready",
+          "es": "Conserva llaves manuales y lista médica en papel en casa",
+          "ar": "احتفظ بمفاتيح الإغلاق اليدوي وقائمة طبية ورقية"
+        },
+        "actionCardStep": {
+          "en": "Verify household water shutoffs, emergency flashlight batteries, and a paper medication card for all family elders.",
+          "es": "Comprueba llaves de agua manuales, linterna con pilas y lista de medicación impresa en casa.",
+          "ar": "تأكد من معرفة صمامات المياه اليدوية ومصابيح الطوارئ وقائمة الأدوية الورقية للأسرة."
+        },
+        "pledgeLabel": {
+          "en": "I'll back distributed solar & manual clinic fallbacks",
+          "es": "Apoyaré solar distribuido y respaldo físico en clínicas",
+          "ar": "سأدعم الطاقة الشمسية الموزعة وبدائل العيادات اليدوية"
+        },
+        "transcript": {
+          "en": "Pairing Israel's 96-hour backbone resilience with solar batteries and manual valves across outlying clinics lifts everyone past 70.",
+          "es": "Unir las 96h de respaldo base con baterías solares y válvulas manuales en periferia eleva a todos sobre 70.",
+          "ar": "يرفع تعميم البطاريات الشمسية والصمامات اليدوية على عيادات الأطراف جاهزية البنية التحتية لكل المناطق."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Weizmann energy materials research and CBS infrastructure surveys guide regional water and grid balancing across towns today.",
+          "es": "Investigación energética en Weizmann y encuestas CBS guían hoy el equilibrio hídrico y eléctrico regional.",
+          "ar": "توجه أبحاث الطاقة في وايزمان ومسوحات مكتب الإحصاء اليوم توازن المياه والكهرباء بين المناطق."
+        },
+        "observedMetric": null,
+        "source": "Central Bureau of Statistics Infrastructure Data",
+        "sourceUrl": "https://www.cbs.gov.il/en/Pages/default.aspx",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "Central Bureau of Statistics Infrastructure Data",
+          "url": "https://www.cbs.gov.il/en/Pages/default.aspx",
+          "note": "Tracking regional household utility and internet access equity nationwide."
+        },
+        {
+          "title": "Weizmann Solar & Materials Science",
+          "url": "https://www.weizmann.ac.il/pages/",
+          "note": "Advancing distributed clean energy storage and durable desert materials."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Israel civic & scholarly review",
+        "es": "Abierto a revisión cívica en Israel",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Israel"
+      },
+      "status": "review_open"
+    },
+    "epic": {
+      "id": "isr-epic",
+      "door": "epic",
+      "icon": "eye",
+      "doorTitle": {
+        "en": "Transformative Powers",
+        "es": "Poderes Transformadores",
+        "ar": "قدرات تحولية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Desalination, Drip Craft & Peer Scrutiny",
+        "es": "Desalinización, goteo y escrutinio abierto",
+        "ar": "تحلية المياه والري بالتنقيط والتدقيق البحثي"
+      },
+      "chipTitle": {
+        "en": "Rebuild institutional trust, governance clarity (40.2), and wide…",
+        "es": "Elevar gobernanza (40.2) y respaldo económico amplio",
+        "ar": "تعزيز شفافية الحوكمة (40.2) وتوسيع الأمان الاقتصادي للجميع"
+      },
+      "title": {
+        "en": "Statutory Clarity & Co-ops: strengthening governance past 70",
+        "es": "Claridad legal y cooperativas: elevar la gobernanza",
+        "ar": "وضوح القواعد والتعاونيات: ترسيخ الحوكمة فوق عتبة 70"
+      },
+      "summary": {
+        "en": "Deep high-tech growth in central coastal hubs advances swiftly — while institutional governance (`40.2`) and broad non-tech cushions lag steeply behind.",
+        "es": "Polos de alta tecnología avanzan rápido — mientras gobernanza institucional (40.2) y colchón fuera del sector quedan atrás.",
+        "ar": "تتقدم المراكز التقنية بسرعة — بينما تتأخر الحوكمة المؤسسية (40.2) ووسادة الأمان خارج القطاع التقني."
+      },
+      "honestyLabel": "Possible soon",
+      "honestyNote": {
+        "en": "Israel satisfies continuity (96h) and discernment (73.4), yet institutional governance scores 40.2 (`p8` buffer fails), creating uneven trust.",
+        "es": "Israel cumple 96h y criterio (73.4), pero gobernanza cae a 40.2 y el colchón falla, generando brechas desiguales.",
+        "ar": "تستوفي إسرائيل الصمود (96 ساعة) والتمحيص (73.4)، لكن الحوكمة تنخفض إلى 40.2 وتتأثر وسادة المعيشة."
+      },
+      "shadowTag": "Control",
+      "binding": {
+        "primary": "governance",
+        "secondary": "p8_post_labor",
+        "dependencyLabel": {
+          "en": "Independent municipal audit boards plus portable non-tech training rights",
+          "es": "Juntas municipales de auditoría independiente y formación portátil amplia",
+          "ar": "هيئات تدقيق بلدية مستقلة وحقوق تدريب متنقلة خارج قطاع التقنية"
+        },
+        "safeguardChecklistIdx": 3
+      },
+      "atlasRefs": [
+        "SC-09",
+        "SC-12"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto watches a Beer Sheva logistics clerk use open Academy-vetted courses and clear benefit rules to move into water-plant QA.",
+          "es": "Toto ve a una empleada en Beerseba usar cursos abiertos y reglas claras de subsidio para pasar a control hídrico.",
+          "ar": "يشاهد توتو موظفة لوجستيات تستخدم دورات مفتوحة وقواعد دعم واضحة للانتقال إلى ضبط جودة محطات المياه."
+        },
+        "totoLine": {
+          "en": "Toto: Open rules eased transitions beyond coastal hubs.",
+          "es": "Toto: Reglas claras abrieron rutas fuera del centro.",
+          "ar": "توتو: القواعد الواضحة فتحت مسارات خارج المركز."
+        },
+        "transcript": {
+          "en": "Toto watches a Beer Sheva logistics clerk use open Academy-vetted courses and clear benefit rules to move into water-plant QA.",
+          "es": "Toto ve a una empleada en Beerseba usar cursos abiertos y reglas claras de subsidio para pasar a control hídrico.",
+          "ar": "يشاهد توتو موظفة لوجستيات تستخدم دورات مفتوحة وقواعد دعم واضحة للانتقال إلى ضبط جودة محطات المياه."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Opaque scoring in municipal aid, credit checks, and unequal access outside high-tech networks deepen gaps when sectors automate.",
+          "es": "Criterios opacos en ayudas, crédito y acceso desigual fuera de polos tecnológicos amplían brechas al automatizar.",
+          "ar": "تعمّق التقييمات المبهمة في الدعم والائتمان وتفاوت الفرص الفجوةَ خارج القطاعات التقنية عند الأتمتة."
+        },
+        "transcript": {
+          "en": "Opaque scoring in municipal aid, credit checks, and unequal access outside high-tech networks deepen gaps when sectors automate.",
+          "es": "Criterios opacos en ayudas, crédito y acceso desigual fuera de polos tecnológicos amplían brechas al automatizar.",
+          "ar": "تعمّق التقييمات المبهمة في الدعم والائتمان وتفاوت الفرص الفجوةَ خارج القطاعات التقنية عند الأتمتة."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How can Israel lift governance (40.2) and widen livelihood resilience beyond its high-tech corridor?",
+          "es": "¿Cómo eleva Israel su gobernanza (40.2) y amplía el respaldo más allá del sector tecnológico?",
+          "ar": "كيف ترفع إسرائيل الحوكمة (40.2) وتوّسع أمان المعيشة ليتجاوز الممر التقني؟"
+        },
+        "transcript": {
+          "en": "How can Israel lift governance (40.2) and widen livelihood resilience beyond its high-tech corridor?",
+          "es": "¿Cómo eleva Israel su gobernanza (40.2) y amplía el respaldo más allá del sector tecnológico?",
+          "ar": "كيف ترفع إسرائيل الحوكمة (40.2) وتوّسع أمان المعيشة ليتجاوز الممر التقني؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Enforce transparent statutory oversight and plain-language appeal rights in public AI.",
+              "es": "Fijar supervisión legal transparente y apelación sencilla en sistemas públicos.",
+              "ar": "إرساء رقابة قانونية شفافة وحق تظلم مبسط في الأنظمة العامة."
+            },
+            "light": "Clarity",
+            "shadow": "Control"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Expand technical vocational bridges across agriculture, clinics, water, and trades.",
+              "es": "Ampliar puentes de formación técnica en agua, salud, agro y oficios locales.",
+              "ar": "توسيع جسور التأهيل التقني في المياه والصحة والزراعة والمهن."
+            },
+            "light": "Fairness",
+            "shadow": "Power"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Publish municipal resource allocation openly on cbs.gov.il for civic review.",
+              "es": "Publicar el reparto municipal abiertamente en cbs.gov.il para control cívico.",
+              "ar": "نشر توزيع الموارد البلدية بشفافية على cbs.gov.il للرقابة المدنية."
+            },
+            "light": "Wisdom",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Independent statutory checks and vocational transitions beyond coastal software circles address Israel's governance and shock-cushion gaps directly.",
+          "es": "Controles legales independientes y formación fuera del software costero abordan directo la brecha de gobernanza.",
+          "ar": "تعالج الضوابط القانونية المستقلة والتأهيل المهني الشامل فجوتي الحوكمة والمعيشة مباشرة."
+        },
+        "actionCardTitle": {
+          "en": "Check open public statistics at cbs.gov.il",
+          "es": "Revisa series públicas abiertas en cbs.gov.il",
+          "ar": "راجع الإحصاءات العامة المفتوحة في cbs.gov.il"
+        },
+        "actionCardStep": {
+          "en": "Examine employment, cost-of-living, and regional education baselines transparently at cbs.gov.il/en/Pages/default.aspx.",
+          "es": "Consulta estadísticas reales de empleo, coste y educación regional en cbs.gov.il/en/Pages/default.aspx.",
+          "ar": "اطلع على بيانات التوظيف وتكاليف المعيشة والتعليم الإقليمي بشفافية في cbs.gov.il."
+        },
+        "pledgeLabel": {
+          "en": "I'll back transparent governance & broad job bridges",
+          "es": "Apoyaré gobernanza transparente y puentes laborales amplios",
+          "ar": "سأدعم الحوكمة الشفافة وجسور العمل المتاحة للجميع"
+        },
+        "transcript": {
+          "en": "Independent statutory checks and vocational transitions beyond coastal software circles address Israel's governance and shock-cushion gaps directly.",
+          "es": "Controles legales independientes y formación fuera del software costero abordan directo la brecha de gobernanza.",
+          "ar": "تعالج الضوابط القانونية المستقلة والتأهيل المهني الشامل فجوتي الحوكمة والمعيشة مباشرة."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Possible soon",
+        "reason": {
+          "en": "The Israel Academy of Sciences and CBS publish open demographic and scientific evidence informing public policy today.",
+          "es": "La Academia de Ciencias y CBS publican hoy evidencia demográfica y científica abierta para políticas públicas.",
+          "ar": "تنشر الأكاديمية ومكتب الإحصاء اليوم أدلة علمية وديموغرافية مفتوحة لخدمة السياسات العامة."
+        },
+        "observedMetric": null,
+        "source": "Central Bureau of Statistics Socioeconomic Reports",
+        "sourceUrl": "https://www.cbs.gov.il/en/Pages/default.aspx",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "Central Bureau of Statistics Socioeconomic Reports",
+          "url": "https://www.cbs.gov.il/en/Pages/default.aspx",
+          "note": "Providing transparent regional benchmarks for equitable policy accountability."
+        },
+        {
+          "title": "Israel Academy Policy Research",
+          "url": "https://www.academy.ac.il/",
+          "note": "Contributing independent peer-reviewed guidance on long-term societal readiness."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Israel civic & scholarly review",
+        "es": "Abierto a revisión cívica en Israel",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Israel"
+      },
+      "status": "review_open"
+    },
+    "movie": {
+      "id": "isr-movie",
+      "door": "movie",
+      "icon": "frame",
+      "doorTitle": {
+        "en": "Culture & Creativity",
+        "es": "Cultura y Creatividad",
+        "ar": "الثقافة والإبداع"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Desalination, Drip Craft & Peer Scrutiny",
+        "es": "Desalinización, goteo y escrutinio abierto",
+        "ar": "تحلية المياه والري بالتنقيط والتدقيق البحثي"
+      },
+      "chipTitle": {
+        "en": "Protect Hebrew, Arabic, Ladino & Yiddish archives in Tel Aviv & public…",
+        "es": "Cuidar archivos en hebreo, árabe, ladino y yidis",
+        "ar": "صون أرشيفات العبرية والعربية واللادينو في المكتبات الجامعية"
+      },
+      "title": {
+        "en": "University & Multilingual Commons: preserving layered voices",
+        "es": "Archivos universitarios: voces preservadas con rigor",
+        "ar": "المشاع اللغوي والأكاديمي: حفظ الأصوات المتعددة بأمانة"
+      },
+      "summary": {
+        "en": "Automated text and translation tools blend distinct Hebrew, Arabic, Ladino, and Yiddish literary registers into flat machine paraphrases without manuscript citation.",
+        "es": "Traductores mezclan registros históricos hebreos, árabes, ladinos y yidis en texto plano sin cita de manuscrito.",
+        "ar": "تخلط أدوات الترجمة والنصوص السجلات العبرية والعربية واللادينو في صياغة آلية سطحية دون إسناد للمخطوط."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Tel Aviv University Libraries (en-libraries.tau.ac.il) and national academic presses preserve multilingual catalogs, rare newspapers, and oral collections.",
+        "es": "Bibliotecas universitarias como Tel Aviv (en-libraries.tau.ac.il) custodian catálogos multilingües, prensa y colecciones.",
+        "ar": "تصون مكتبات جامعة تل أبيب والشبكات الأكاديمية فهارس متعددة اللغات وصحفاً نادرة ومجموعات شفهية."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "discernment",
+        "secondary": "governance",
+        "dependencyLabel": {
+          "en": "Digitally preserved primary scans cited directly to university catalogs",
+          "es": "Escaneos primarios preservados y citados directo en catálogos universitarios",
+          "ar": "مسوحات المخطوطات الأولية المحفوظة والموثقة بفهارس المكتبات الجامعية"
+        },
+        "safeguardChecklistIdx": 2
+      },
+      "atlasRefs": [
+        "SC-17",
+        "SC-18"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto verifies an old bilingual botanical manuscript and Mediterranean folk-song sheet straight inside Tel Aviv University Library collections.",
+          "es": "Toto comprueba un antiguo herbario bilingüe y cancionero mediterráneo directo en la biblioteca universitaria de Tel Aviv.",
+          "ar": "يتحقق توتو من مخطوطة نباتية قديمة ومجموعة أغانٍ متوسطية مباشرة في مقتنيات مكتبة جامعة تل أبيب."
+        },
+        "totoLine": {
+          "en": "Toto: Archival call numbers verified translations.",
+          "es": "Toto: Signaturas de archivo validaron traducción.",
+          "ar": "توتو: أرقام الأرشيف ثبتت صحة الترجمة."
+        },
+        "transcript": {
+          "en": "Toto verifies an old bilingual botanical manuscript and Mediterranean folk-song sheet straight inside Tel Aviv University Library collections.",
+          "es": "Toto comprueba un antiguo herbario bilingüe y cancionero mediterráneo directo en la biblioteca universitaria de Tel Aviv.",
+          "ar": "يتحقق توتو من مخطوطة نباتية قديمة ومجموعة أغانٍ متوسطية مباشرة في مقتنيات مكتبة جامعة تل أبيب."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Auto-generated historical summaries invent misattributed proverbs or flatten nuanced bilingual literary commentary.",
+          "es": "Resúmenes históricos automáticos inventan proverbios falsos y borran matices de textos bilingües.",
+          "ar": "تختلق الملخصات التاريخية الآلية أمثالاً غير موثقة وتطمس الفروق الأدبية الدقيقة."
+        },
+        "transcript": {
+          "en": "Auto-generated historical summaries invent misattributed proverbs or flatten nuanced bilingual literary commentary.",
+          "es": "Resúmenes históricos automáticos inventan proverbios falsos y borran matices de textos bilingües.",
+          "ar": "تختلق الملخصات التاريخية الآلية أمثالاً غير موثقة وتطمس الفروق الأدبية الدقيقة."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How can shared public and university libraries safeguard rich multilingual texts and living oral history?",
+          "es": "¿Cómo salvaguardan bibliotecas públicas y universitarias textos multilingües e historia oral viva?",
+          "ar": "كيف تحفظ المكتبات العامة والجامعية النصوص متعددة اللغات والتاريخ الشفهي الحي؟"
+        },
+        "transcript": {
+          "en": "How can shared public and university libraries safeguard rich multilingual texts and living oral history?",
+          "es": "¿Cómo salvaguardan bibliotecas públicas y universitarias textos multilingües e historia oral viva?",
+          "ar": "كيف تحفظ المكتبات العامة والجامعية النصوص متعددة اللغات والتاريخ الشفهي الحي؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Link historical quotes to exact scans inside en-libraries.tau.ac.il catalogs.",
+              "es": "Vincular citas históricas a escaneos reales en en-libraries.tau.ac.il.",
+              "ar": "ربط الاقتباسات التاريخية بالمسوحات الفعلية في en-libraries.tau.ac.il."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Include Hebrew, Arabic, Ladino, and regional voices equitably in open preservation.",
+              "es": "Incluir hebreo, árabe, ladino y voces regionales por igual en archivo abierto.",
+              "ar": "ضمان حفظ عادل ومتوازن للعبرية والعربية واللادينو والتراث المحلي."
+            },
+            "light": "Fairness",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Preserve archival print collections and microfilm locally outside proprietary clouds.",
+              "es": "Conservar colecciones impresas y microfilmes fuera de nubes privadas cerradas.",
+              "ar": "حفظ المجموعات المطبوعة والميكروفيلم محلياً خارج السحب التجارية المغلقة."
+            },
+            "light": "Wisdom",
+            "shadow": "Dependence"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Anchoring memory in verified university library call numbers keeps rich multilingual literature accurate across generations.",
+          "es": "Anclar la memoria en signaturas reales universitarias conserva la literatura multilingüe fiel entre generaciones.",
+          "ar": "يحفظ ربط الذاكرة بأرقام تصنيف المكتبات الجامعية أصالةَ الأدب متعدد اللغات عبر الأجيال."
+        },
+        "actionCardTitle": {
+          "en": "Search digitized university archives at tau.ac.il",
+          "es": "Consulta colecciones históricas en en-libraries.tau.ac.il",
+          "ar": "ابحث في الأرشيف الجامعي الرقمي"
+        },
+        "actionCardStep": {
+          "en": "Verify historical texts and press archives via en-libraries.tau.ac.il and Academy publications at academy.ac.il.",
+          "es": "Verifica textos y prensa histórica en en-libraries.tau.ac.il y publicaciones en academy.ac.il.",
+          "ar": "تأكد من النصوص التاريخية والأرشيف في en-libraries.tau.ac.il ومنشورات academy.ac.il."
+        },
+        "pledgeLabel": {
+          "en": "I'll trace multilingual quotes to verified catalogs",
+          "es": "Rastrearé citas multilingües hasta catálogos reales",
+          "ar": "سأتتبع الاقتباسات حتى فهارس المكتبات الموثقة"
+        },
+        "transcript": {
+          "en": "Anchoring memory in verified university library call numbers keeps rich multilingual literature accurate across generations.",
+          "es": "Anclar la memoria en signaturas reales universitarias conserva la literatura multilingüe fiel entre generaciones.",
+          "ar": "يحفظ ربط الذاكرة بأرقام تصنيف المكتبات الجامعية أصالةَ الأدب متعدد اللغات عبر الأجيال."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Tel Aviv University Libraries and the Academy maintain extensive historical press, manuscript, and research collections today.",
+          "es": "Bibliotecas universitarias y la Academia mantienen hoy amplios fondos de prensa, manuscritos e investigación.",
+          "ar": "تحافظ المكتبات الجامعية والأكاديمية اليوم على مجموعات واسعة من الصحف والمخطوطات والأبحاث."
+        },
+        "observedMetric": null,
+        "source": "Tel Aviv University Digital Collections",
+        "sourceUrl": "https://en-libraries.tau.ac.il/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "Tel Aviv University Digital Collections",
+          "url": "https://en-libraries.tau.ac.il/",
+          "note": "Preserving historical archives, rare books, and multilingual research holdings."
+        },
+        {
+          "title": "Israel Academy Publications & Heritage",
+          "url": "https://www.academy.ac.il/",
+          "note": "Stewarding open academic monographs and critical documentary editions."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Israel civic & scholarly review",
+        "es": "Abierto a revisión cívica en Israel",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Israel"
+      },
+      "status": "review_open"
+    },
+    "world": {
+      "id": "isr-world",
+      "door": "world",
+      "icon": "lamp",
+      "doorTitle": {
+        "en": "Public Good",
+        "es": "Bien Público",
+        "ar": "الصالح العام"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Desalination, Drip Craft & Peer Scrutiny",
+        "es": "Desalinización, goteo y escrutinio abierto",
+        "ar": "تحلية المياه والري بالتنقيط والتدقيق البحثي"
+      },
+      "chipTitle": {
+        "en": "Guard national water carriers, desalination plants, and heat/flood…",
+        "es": "Proteger acueductos, desalinizadoras y alertas de calor",
+        "ar": "حماية ناقل المياه الوطني ومحطات التحلية وسلامة الحرارة والسيول"
+      },
+      "title": {
+        "en": "National Water & IMS Shield: arid resilience commons",
+        "es": "Acueducto Nacional e IMS: escudo frente al calor árido",
+        "ar": "درع المياه والأرصاد: صمود البيئة الجافة"
+      },
+      "summary": {
+        "en": "Prolonged Mediterranean heatwaves, sudden wadi flash floods, and coastal desalination dependency test energy, farms, and elderly care simultaneously.",
+        "es": "Olas de calor prolongadas, riadas repentinas y plantas desalinizadoras prueban energía, campo y mayores a la vez.",
+        "ar": "تختبر موجات الحر الطويلة والسيول المفاجئة والاعتماد على تحلية المياه شبكاتِ الطاقة والمزارع ورعاية الكبار معاً."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Israel's 96-hour buffer excels on water engineering yet depends heavily on coastal desalination uptime and fair rural infrastructure.",
+        "es": "El respaldo de 96h destaca en ingeniería hídrica, pero depende de plantas costeras y red rural equilibrada.",
+        "ar": "يتميز صمود 96 ساعة هندسياً في المياه، غير أنه يعتمد على استقرار محطات التحلية الساحلية وتكافؤ الشبكة الريفية."
+      },
+      "shadowTag": "Power",
+      "binding": {
+        "primary": "t_half",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "Manual reservoir & desalination bypass gates plus transparent IMS heatwave alerts",
+          "es": "Compuertas manuales de reserva hídrica más alertas claras IMS de calor",
+          "ar": "بوابات خزانات وتحلية يدوية مع إنذارات حرارة واضحة من الأرصاد"
+        },
+        "safeguardChecklistIdx": 0
+      },
+      "atlasRefs": [
+        "SC-19",
+        "SC-21"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto watches Negev reservoir stewards and municipal shelter teams trigger cooling centers directly from IMS clear heat-stress advisories.",
+          "es": "Toto ve a gestores de embalses y refugios municipales abrir salas frescas guiados por avisos directos de calor IMS.",
+          "ar": "يشاهد توتو مشرفي الخزانات وفرق الملاجئ يفتحون مراكز التبريد فوراً استناداً إلى تنبيهات الأرصاد المباشرة."
+        },
+        "totoLine": {
+          "en": "Toto: Reservoir buffers & shelter cooling held calm.",
+          "es": "Toto: Embalses y salas frescas sostuvieron calma.",
+          "ar": "توتو: احتياطي الخزانات ومراكز التبريد حفظت الهدوء."
+        },
+        "transcript": {
+          "en": "Toto watches Negev reservoir stewards and municipal shelter teams trigger cooling centers directly from IMS clear heat-stress advisories.",
+          "es": "Toto ve a gestores de embalses y refugios municipales abrir salas frescas guiados por avisos directos de calor IMS.",
+          "ar": "يشاهد توتو مشرفي الخزانات وفرق الملاجئ يفتحون مراكز التبريد فوراً استناداً إلى تنبيهات الأرصاد المباشرة."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Over-centralized remote valves inside regional water grids create hidden failure points when power or telecom networks drop.",
+          "es": "Válvulas remotas demasiado centralizadas crean puntos ocultos de fallo en redes hídricas si cae electricidad o fibra.",
+          "ar": "تخلق الصمامات المدارة مركزياً عن بُعد نقاط عطل خفية في شبكات المياه عند انقطاع الكهرباء أو الاتصالات."
+        },
+        "transcript": {
+          "en": "Over-centralized remote valves inside regional water grids create hidden failure points when power or telecom networks drop.",
+          "es": "Válvulas remotas demasiado centralizadas crean puntos ocultos de fallo en redes hídricas si cae electricidad o fibra.",
+          "ar": "تخلق الصمامات المدارة مركزياً عن بُعد نقاط عطل خفية في شبكات المياه عند انقطاع الكهرباء أو الاتصالات."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How can shared water stewardship keep taps, desalination, and heat shelters safe through extremes?",
+          "es": "¿Cómo mantiene firme la gestión hídrica el agua, desalinización y refugios térmicos ante extremos?",
+          "ar": "كيف تحفظ إدارة المياه المشتركة الصنابير ومحطات التحلية وملاجئ الحر آمنة وقت الأزمات؟"
+        },
+        "transcript": {
+          "en": "How can shared water stewardship keep taps, desalination, and heat shelters safe through extremes?",
+          "es": "¿Cómo mantiene firme la gestión hídrica el agua, desalinización y refugios térmicos ante extremos?",
+          "ar": "كيف تحفظ إدارة المياه المشتركة الصنابير ومحطات التحلية وملاجئ الحر آمنة وقت الأزمات؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Maintain decentralized freshwater buffer basins and manual bypass valves at plants.",
+              "es": "Mantener cuencas locales de reserva dulce y válvulas manuales en plantas.",
+              "ar": "الاحتفاظ بأحواض تخزين محلية وصمامات تجاوز يدوية في المحطات."
+            },
+            "light": "Foresight",
+            "shadow": "Power"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Expand battery-backed shade/cooling shelters across underserved peripheral neighborhoods.",
+              "es": "Ampliar refugios frescos con batería solar en barrios periféricos vulnerables.",
+              "ar": "توسيع ملاجئ التبريد المزودة ببطاريات شمسية في الأحياء الأقل خدمة."
+            },
+            "light": "Fairness",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Keep IMS flash-flood and extreme-heat broadcasts clear and accessible in multiple tongues.",
+              "es": "Mantener avisos IMS de crecida y calor claros en varios idiomas por radio.",
+              "ar": "إبقاء بث الأرصاد للسيول والحرارة واضحاً ومتعدد اللغات عبر الإذاعة."
+            },
+            "light": "Clarity",
+            "shadow": "Control"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Combining century-honed drip thrift with manual desalination bypasses and local cooling shelters holds life steady through desert heat.",
+          "es": "Unir riego preciso por goteo con válvulas manuales de desalinización y refugios frescos sostiene la vida ante calor extremo.",
+          "ar": "يُبقي الجمع بين كفاءة التنقيط وتجاوزات التحلية اليدوية وملاجئ التبريد الحياةَ آمنةً في ذروة الحر."
+        },
+        "actionCardTitle": {
+          "en": "Monitor heatwave & wadi flood alerts at ims.gov.il",
+          "es": "Sigue avisos de calor y crecidas en ims.gov.il/en",
+          "ar": "تابع تنبيهات الحر والسيول في ims.gov.il"
+        },
+        "actionCardStep": {
+          "en": "Verify flash-flood and severe heat stress notices directly at ims.gov.il/en and maintain 96-hour family water reserves.",
+          "es": "Consulta avisos de calor y riadas en ims.gov.il/en y mantén reserva familiar de agua para 96 horas.",
+          "ar": "راجع تنبيهات السيول والحرارة مباشرة في ims.gov.il/en واحتفظ باحتياطي مياه عائلي لـ 96 ساعة."
+        },
+        "pledgeLabel": {
+          "en": "I'll guard water reserves & heat alerts at ims.gov.il",
+          "es": "Cuidaré reserva de agua y alertas en ims.gov.il",
+          "ar": "سأحفظ مخزون المياه وأتابع تنبيهات الأرصاد"
+        },
+        "transcript": {
+          "en": "Combining century-honed drip thrift with manual desalination bypasses and local cooling shelters holds life steady through desert heat.",
+          "es": "Unir riego preciso por goteo con válvulas manuales de desalinización y refugios frescos sostiene la vida ante calor extremo.",
+          "ar": "يُبقي الجمع بين كفاءة التنقيط وتجاوزات التحلية اليدوية وملاجئ التبريد الحياةَ آمنةً في ذروة الحر."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Israel Meteorological Service publishes heat, rainfall, and basin flood alerts publicly supporting agricultural and civic safety today.",
+          "es": "El Servicio Meteorológico publica hoy alertas de calor, lluvia y cuencas que protegen campo y ciudades.",
+          "ar": "تنشر هيئة الأرصاد اليوم تحذيرات الحرارة والأمطار والسيول لدعم سلامة الزراعة والمدن."
+        },
+        "observedMetric": null,
+        "source": "Israel Meteorological Service Heat & Flood Advisories",
+        "sourceUrl": "https://www.ims.gov.il/en",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "Israel Meteorological Service Heat & Flood Advisories",
+          "url": "https://www.ims.gov.il/en",
+          "note": "Operating national early warnings protecting roads, farmers, and elder care."
+        },
+        {
+          "title": "Weizmann Environmental & Water Research",
+          "url": "https://www.weizmann.ac.il/pages/",
+          "note": "Investigating arid hydrology, cloud physics, and resilient water stewardship."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Israel civic & scholarly review",
+        "es": "Abierto a revisión cívica en Israel",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Israel"
+      },
+      "status": "review_open"
+    }
+  }
+}

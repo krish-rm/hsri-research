@@ -2,7 +2,7 @@
   import { onMount, tick } from 'svelte';
   import { get } from 'svelte/store';
   import { dict, activeLocale, storyOverlay, localeReady, resolveViewDict, getCountryDisplayName, type LocaleKey } from '../i18n/store';
-  import { pickBaseLText, pickHonestyScale, resolveHeritageMeta, type StoryLocalePack } from '../i18n/storyTypes';
+  import { pickBaseLText, pickHonestyScale, resolveCountryDomainMeta, resolveHeritageMeta, type StoryLocalePack } from '../i18n/storyTypes';
   import type { TranslationDict } from '../i18n/en';
   import { trackEvent } from '../lib/privacyStorage';
   import { readinessStore } from '../lib/readinessState';
@@ -14,12 +14,21 @@
   } from '../lib/breakthroughCatalog';
   import {
     HERITAGE_INDEX,
+    buildPlayableFromCountryPack,
     doorHasHeritageForCountry,
     findAnyHeritageForCountry,
     findHeritageForCountryAndDoor,
+    loadCountryDomainPack,
+    loadCountryLocaleHook,
     loadHeritageBreakthrough
   } from '../lib/heritageLoader';
-  import type { HeritageIndexEntry, PlayableHeritageWish } from '../lib/heritageTypes';
+  import type {
+    CountryDomainPack,
+    CountryLocaleHook,
+    DoorId,
+    HeritageIndexEntry,
+    PlayableHeritageWish
+  } from '../lib/heritageTypes';
 
   const SHOW_DRAFT_BADGE = __HSRI_SHOW_DRAFTS__;
   const INCLUDE_DEV_BREAKTHROUGHS = __HSRI_INCLUDE_DEV15__;
@@ -31,25 +40,60 @@
   export let ssrLocale: LocaleKey = 'en';
   export let ssrDict: Partial<TranslationDict> | undefined = undefined;
   export let ssrStoryOverlay: StoryLocalePack | undefined = undefined;
+  export let traditionCount = HERITAGE_INDEX.length;
   $: d = resolveViewDict($dict, $localeReady, ssrLocale, ssrDict);
   $: effectiveLocale = (!$localeReady && ssrLocale !== 'en' ? ssrLocale : $activeLocale) as LocaleKey;
   $: effectiveOverlay = (!$localeReady && ssrLocale !== 'en' && ssrStoryOverlay ? ssrStoryOverlay : $storyOverlay);
 
+  const VALID_DOOR_IDS = new Set(['mysteries', 'gadgets', 'epic', 'movie', 'world']);
   const initialCtx = get(countryContextStore);
   const initialLocalHeritage = initialCtx.iso !== 'GLOBAL' ? findAnyHeritageForCountry(initialCtx.iso) : null;
 
   let catalog: WishItem[] = CORE_BREAKTHROUGHS;
   let heritageCache: Record<string, PlayableHeritageWish> = {};
+  let countryPacks: Record<string, CountryDomainPack | null> = {};
+  let countryHooks: Record<string, CountryLocaleHook | null> = {};
   let revealed = false;
   let activeDoorId = initialLocalHeritage ? initialLocalHeritage.door : 'epic';
   let activeWishId: string | null = null;
   let preferGlobal = false;
   let lastSeenIso = initialCtx.iso;
   let loadingHeritage = false;
+  let hasExplicitDoorParam = false;
   let playerAnchorEl: HTMLElement | null = null;
+
+  function ensureCountryPackLoaded(iso: string, loc: LocaleKey) {
+    if (typeof window === 'undefined' || !iso || iso === 'GLOBAL') return;
+    const code = iso.toUpperCase();
+    if (!(code in countryPacks)) {
+      loadCountryDomainPack(code, base).then((pack) => {
+        countryPacks = { ...countryPacks, [code]: pack };
+      });
+    }
+    if (loc !== 'en' && loc !== 'es' && loc !== 'ar' && loc !== 'rtl-stub') {
+      const hKey = `${loc}:${code}`;
+      if (!(hKey in countryHooks)) {
+        loadCountryLocaleHook(code, loc, base).then((hook) => {
+          countryHooks = { ...countryHooks, [hKey]: hook };
+        });
+      }
+    }
+  }
 
   onMount(async () => {
     revealed = true;
+    try {
+      const doorParam = new URLSearchParams(window.location.search).get('door')?.toLowerCase();
+      if (doorParam && VALID_DOOR_IDS.has(doorParam)) {
+        activeDoorId = doorParam;
+        hasExplicitDoorParam = true;
+      }
+    } catch {
+      // Ignore query errors
+    }
+    if (activeIso !== 'GLOBAL') {
+      ensureCountryPackLoaded(activeIso, effectiveLocale);
+    }
     if (INCLUDE_DEV_BREAKTHROUGHS) {
       catalog = await loadAllBreakthroughs();
     }
@@ -60,24 +104,48 @@
     activeIso !== 'GLOBAL'
       ? getCountryDisplayName(activeIso, $countryContextStore.countryName, effectiveLocale)
       : d.hero.cityNeutralName;
+  $: if (revealed && activeIso !== 'GLOBAL') {
+    ensureCountryPackLoaded(activeIso, effectiveLocale);
+  }
   $: if (activeIso !== lastSeenIso) {
     lastSeenIso = activeIso;
     preferGlobal = false;
     const localMatch = findAnyHeritageForCountry(activeIso);
-    if (localMatch && !activeWishId) {
+    if (localMatch && !activeWishId && !hasExplicitDoorParam && !countryPacks[activeIso]) {
       activeDoorId = localMatch.door;
     }
   }
   $: PLAYABLE_WISHES = catalog;
   $: WISH_BY_ID = new Map(PLAYABLE_WISHES.map((w) => [w.id, w]));
   $: selectedDoor = d.doors.items.find((doorItem) => doorItem.id === activeDoorId) ?? d.doors.items[0];
+  $: activeDoorKey = selectedDoor.id as DoorId;
+  $: activeCountryPack = activeIso !== 'GLOBAL' ? (countryPacks[activeIso] ?? null) : null;
+  $: activeCountryHook =
+    activeIso !== 'GLOBAL' ? (countryHooks[`${effectiveLocale}:${activeIso}`] ?? null) : null;
+  $: activeCountryDomain = activeCountryPack?.domains?.[activeDoorKey] ?? null;
+  $: activeCountryDomainMeta =
+    activeCountryPack && activeCountryDomain
+      ? resolveCountryDomainMeta(activeCountryPack, activeDoorKey, effectiveLocale, activeCountryHook)
+      : null;
   $: doorHeritage = findHeritageForCountryAndDoor(activeIso, selectedDoor.id);
   $: doorHeritageMeta = doorHeritage ? resolveHeritageMeta(doorHeritage, effectiveLocale, effectiveOverlay) : null;
   $: anyCountryHeritage = findAnyHeritageForCountry(activeIso);
   $: anyCountryHeritageMeta = anyCountryHeritage
     ? resolveHeritageMeta(anyCountryHeritage, effectiveLocale, effectiveOverlay)
     : null;
-  $: showingHeritage = Boolean(doorHeritage && !preferGlobal);
+  $: preloadedAutoTrad =
+    typeof window !== 'undefined' &&
+    (window as any).__hrAutoCountry?.iso === activeIso &&
+    (window as any).__hrAutoCountry?.trad
+      ? String((window as any).__hrAutoCountry.trad)
+      : '';
+  $: headingTraditionLabel =
+    activeCountryDomainMeta?.traditionLabel ||
+    preloadedAutoTrad ||
+    anyCountryHeritageMeta?.traditionLabel ||
+    '';
+  $: showingCountryDomain = Boolean(activeCountryDomain && !preferGlobal);
+  $: showingHeritage = Boolean(!activeCountryDomain && doorHeritage && !preferGlobal);
   $: activeWish =
     (activeWishId ? WISH_BY_ID.get(activeWishId) ?? heritageCache[activeWishId] : null) ?? null;
   $: completedIds = $readinessStore.wishes;
@@ -89,11 +157,20 @@
     activeDoorId = id;
     activeWishId = null;
     preferGlobal = false;
+    hasExplicitDoorParam = true;
     trackEvent('door_preview_select', { door: id });
   }
 
   async function launchWish(wishId: string) {
     activeWishId = wishId;
+    await tick();
+    playerAnchorEl?.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+  }
+
+  async function launchCountryDomain(pack: CountryDomainPack, doorId: DoorId) {
+    const playable = buildPlayableFromCountryPack(pack, doorId);
+    heritageCache = { ...heritageCache, [playable.id]: playable };
+    activeWishId = playable.id;
     await tick();
     playerAnchorEl?.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
   }
@@ -123,6 +200,14 @@
   }
 
   function playNextUnseenWish() {
+    if (activeCountryPack && activeWishId?.startsWith(`country-${activeCountryPack.iso.toLowerCase()}-`)) {
+      const order: DoorId[] = ['mysteries', 'gadgets', 'epic', 'movie', 'world'];
+      const curIdx = order.indexOf(activeDoorKey);
+      const nextDoor = order[(curIdx + 1) % order.length];
+      activeDoorId = nextDoor;
+      launchCountryDomain(activeCountryPack, nextDoor);
+      return;
+    }
     const next = PLAYABLE_WISHES.find((w) => !completedIds[w.id] && w.id !== activeWishId)
       ?? PLAYABLE_WISHES[(PLAYABLE_WISHES.findIndex((w) => w.id === activeWishId) + 1) % PLAYABLE_WISHES.length];
     if (next) {
@@ -150,10 +235,10 @@
           </button>
         </div>
         <h2 id="doors-sec-title" class="sec-title">
-          {#if anyCountryHeritage && anyCountryHeritageMeta}
+          {#if headingTraditionLabel}
             {d.heritageUi.countryHeadingTradition
               .replace('{country}', activeCountryLabel)
-              .replace('{tradition}', anyCountryHeritageMeta.traditionLabel)}
+              .replace('{tradition}', headingTraditionLabel)}
           {:else}
             {d.heritageUi.countryHeadingGlobal.replace('{country}', activeCountryLabel)}
           {/if}
@@ -212,7 +297,7 @@
                 {/if}
               </span>
               <span class="door-title">{door.title}</span>
-              {#if doorHasHeritageForCountry(activeIso, door.id)}
+              {#if Boolean(activeCountryPack?.domains?.[door.id as DoorId]) || doorHasHeritageForCountry(activeIso, door.id)}
                 <span
                   class="door-heritage-dot"
                   title={d.heritageUi.localHorizonTag.replace('{country}', activeCountryLabel)}
@@ -231,17 +316,22 @@
             <WishPlayer
               wish={activeWish}
               base={base}
+              countryHook={activeCountryHook}
               onClose={() => (activeWishId = null)}
               onNextWish={playNextUnseenWish}
             />
           {/key}
         {:else}
-          {@const visualVariant = showingHeritage && doorHeritage ? doorHeritage.id : selectedDoor.id}
+          {@const visualVariant = showingCountryDomain && activeCountryDomain
+            ? activeCountryDomain.id
+            : showingHeritage && doorHeritage
+              ? doorHeritage.id
+              : selectedDoor.id}
           <div class="door-preview-panel" role="tabpanel" aria-live="polite">
             <div class="visual-stage-grid">
               <!-- Visual Story Concept Column -->
               <div class="vs-art-col">
-                <ConceptVisualSvg variant={visualVariant} />
+                <ConceptVisualSvg variant={visualVariant} door={selectedDoor.id} />
                 <div class="vs-flow-pills" aria-hidden="true">
                   <span class="flow-step">{d.heritageUi.flowWonder}</span>
                   <span class="flow-sep arrow-flip">&rarr;</span>
@@ -261,7 +351,33 @@
                 </div>
 
                 <div class="heritage-swap-bar">
-                  {#if doorHeritage && showingHeritage}
+                  {#if activeCountryDomain && showingCountryDomain}
+                    <div class="hs-left">
+                      <span class="hs-pill">
+                        {d.heritageUi.localHorizonTag.replace('{country}', activeCountryLabel)}
+                      </span>
+                      <span class="hs-era">
+                        {activeCountryDomain.era === 'living' ? d.heritageUi.livingBadge : d.heritageUi.historicalBadge}
+                      </span>
+                    </div>
+                    <div class="hs-actions">
+                      <a href={`${base}/countries/${activeIso.toLowerCase()}/#cultural-horizons`} class="hs-archive-link">
+                        {d.heritageUi.readArchiveLink} <span class="arrow-flip" aria-hidden="true">&rarr;</span>
+                      </a>
+                      <button type="button" class="hs-toggle-btn" onclick={() => (preferGlobal = true)}>
+                        {d.heritageUi.seeGlobalBtn}
+                      </button>
+                    </div>
+                  {:else if activeCountryDomain && preferGlobal}
+                    <div class="hs-left">
+                      <span class="hs-muted">{d.doors.sampleHeading}</span>
+                    </div>
+                    <div class="hs-actions">
+                      <button type="button" class="hs-toggle-btn active" onclick={() => (preferGlobal = false)}>
+                        {d.heritageUi.seeLocalBtn.replace('{country}', activeCountryLabel)}
+                      </button>
+                    </div>
+                  {:else if doorHeritage && showingHeritage}
                     <div class="hs-left">
                       <span class="hs-pill">
                         {d.heritageUi.localHorizonTag.replace('{country}', activeCountryLabel)}
@@ -316,7 +432,31 @@
                   {/if}
                 </div>
 
-                {#if doorHeritage && showingHeritage && doorHeritageMeta}
+                {#if activeCountryPack && activeCountryDomain && showingCountryDomain && activeCountryDomainMeta}
+                  {@const cId = `country-${activeCountryDomain.id}`}
+                  <article class="dp-focus-card is-heritage-focus">
+                    <div class="dp-focus-copy">
+                      <div class="dp-wish-head">
+                        <h3>{activeCountryDomainMeta.chipTitle}</h3>
+                        <span class="honesty-pill">{pickHonestyScale(activeCountryDomain.honestyLabel, d)}</span>
+                        <span class="tradition-mini-pill">{activeCountryDomainMeta.traditionLabel}</span>
+                      </div>
+                      <p class="dp-wish-beat">{activeCountryDomainMeta.summary}</p>
+                      <p class="binding-preview-line">
+                        <strong>{d.heritageUi.traditionTestsLabel}</strong>
+                        {activeCountryDomainMeta.dependencyLabel}
+                      </p>
+                    </div>
+                    <button
+                      type="button"
+                      class="dp-play-btn"
+                      onclick={() => launchCountryDomain(activeCountryPack, activeDoorKey)}
+                    >
+                      {completedIds[cId] ? `✓ ${d.player.playedBadge} · ` : ''}{d.player.playBtn}
+                      <span class="arrow-flip" aria-hidden="true">&rarr;</span>
+                    </button>
+                  </article>
+                {:else if doorHeritage && showingHeritage && doorHeritageMeta}
                   {@const hId = `heritage-${doorHeritage.id}`}
                   <article class="dp-focus-card is-heritage-focus">
                     <div class="dp-focus-copy">
@@ -417,7 +557,7 @@
           {/each}
         </div>
         <a href={`${base}/traditions/`} class="wh-all-link">
-          {d.heritageUi.allTraditionsBtn.replace('{count}', String(HERITAGE_INDEX.length))}
+          {d.heritageUi.allTraditionsBtn.replace('{count}', String(traditionCount))}
           <span class="arrow-flip" aria-hidden="true">&rarr;</span>
         </a>
       </div>

@@ -1,0 +1,971 @@
+{
+  "iso": "USA",
+  "countryName": "United States",
+  "countryTradition": {
+    "traditionLabel": {
+      "en": "Land-Grant Extension & NIST Commons",
+      "es": "Extensión pública y normas NIST",
+      "ar": "الإرشاد الميداني العام ومعايير نيست"
+    },
+    "era": "living",
+    "originRegion": {
+      "en": "United States",
+      "es": "Estados Unidos",
+      "ar": "الولايات المتحدة"
+    },
+    "originNote": {
+      "en": "The United States joins 19th-century county Land-Grant Extension labs with DARPA open research, NIST RMF testing, NOAA data, and LoC archives.",
+      "es": "Estados Unidos une la extensión pública territorial con ciencia abierta DARPA/NSF, evaluación NIST RMF, NOAA y Biblioteca del Congreso.",
+      "ar": "تجمع الولايات المتحدة بين مختبرات الإرشاد العام الميدانية وبحوث المعاهد الوطنية واختبارات NIST ورصد الأرصاد وأرشيف مكتبة الكونغرس."
+    },
+    "sources": [
+      {
+        "title": "NIST AI Risk Management Framework",
+        "url": "https://www.nist.gov/itl/ai-risk-management-framework",
+        "note": "Public empirical measurement standard evaluating trustworthiness, transparency, and failure bounds."
+      },
+      {
+        "title": "National Science Foundation (NSF)",
+        "url": "https://www.nsf.gov/",
+        "note": "Public basic-science agency funding peer-reviewed research and county educational outreach."
+      }
+    ]
+  },
+  "domains": {
+    "mysteries": {
+      "id": "usa-mysteries",
+      "door": "mysteries",
+      "icon": "chalkboard",
+      "doorTitle": {
+        "en": "Open Problems",
+        "es": "Problemas Abiertos",
+        "ar": "مشكلات مفتوحة"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Land-Grant Extension & NIST Commons",
+        "es": "Extensión pública y normas NIST",
+        "ar": "الإرشاد الميداني العام ومعايير نيست"
+      },
+      "chipTitle": {
+        "en": "Verify bold research benchmarks openly under NIST and NSF standards",
+        "es": "Validar promesas científicas bajo normas NIST y NSF",
+        "ar": "التحقق المفتوح من المزاعم البحثية وفق معايير نيست"
+      },
+      "title": {
+        "en": "NIST & NSF inquiry: open empirical tests before hype",
+        "es": "NIST y NSF: pruebas empíricas antes que promesas",
+        "ar": "نيست ومؤسسة العلوم: اختبارات تجريبية قبل الضجيج"
+      },
+      "summary": {
+        "en": "Frontier labs announce sweeping math and medical benchmarks every week — until held-out NIST evaluations reveal brittle edge cases.",
+        "es": "Laboratorios anuncian hitos semanales en ciencia y salud — hasta que pruebas independientes NIST revelan fallos ocultos.",
+        "ar": "تعلن المختبرات طفرات أسبوعية في العلم والطب — حتى تكشف اختبارات القياس المستقلة هشاشة عند الحواف."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "The US meets infrastructure (70+) and sits right on the 72h offline edge, while public discernment stays below benchmark threshold.",
+        "es": "EE. UU. supera base técnica pero roza el límite de 72h, mientras el discernimiento público aún queda bajo el umbral.",
+        "ar": "تجتاز الولايات المتحدة البنية التحتية وتقف عند عتبة 72 ساعة صمود، بينما يحتاج التمحيص العام لتعزيز."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "discernment",
+        "secondary": "governance",
+        "dependencyLabel": {
+          "en": "Held-out empirical NIST evaluation suites alongside open NSF replication",
+          "es": "Pruebas empíricas independientes NIST y réplicas abiertas NSF",
+          "ar": "حزم اختبار تجريبية معزولة مع تكرار بحثي مفتوح"
+        },
+        "safeguardChecklistIdx": 2
+      },
+      "atlasRefs": [
+        "SC-06",
+        "SC-14"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto tests a protein-folding predictor at an independent university lab, checking wet-bench crystal yields line by line.",
+          "es": "Toto prueba un modelo biomédico en un laboratorio universitario midiendo rendimientos físicos línea por línea.",
+          "ar": "يفحص توتو متنبئ بروتينات في مختبر جامعي مستقل بمطابقة نتائج التجربة المعملية خطوة بخطوة."
+        },
+        "totoLine": {
+          "en": "Toto: Wet-lab measurements keep scorecards honest.",
+          "es": "Toto: Medición real valida los resultados.",
+          "ar": "توتو: القياسات المخبرية تحفظ صدق النتائج."
+        },
+        "transcript": {
+          "en": "Toto tests a protein-folding predictor at an independent university lab, checking wet-bench crystal yields line by line.",
+          "es": "Toto prueba un modelo biomédico en un laboratorio universitario midiendo rendimientos físicos línea por línea.",
+          "ar": "يفحص توتو متنبئ بروتينات في مختبر جامعي مستقل بمطابقة نتائج التجربة المعملية خطوة بخطوة."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Proprietary chatbots ace public exam sets leaked into training pools while failing freshly measured clinical trials.",
+          "es": "Modelos privados aprueban exámenes ya memorizados pero fallan en ensayos clínicos recién medidos.",
+          "ar": "تنجح نماذج تجارية في اختبارات متسربة ببيانات التدريب وتخفق أمام التجارب السريرية الجديدة."
+        },
+        "transcript": {
+          "en": "Proprietary chatbots ace public exam sets leaked into training pools while failing freshly measured clinical trials.",
+          "es": "Modelos privados aprueban exámenes ya memorizados pero fallan en ensayos clínicos recién medidos.",
+          "ar": "تنجح نماذج تجارية في اختبارات متسربة ببيانات التدريب وتخفق أمام التجارب السريرية الجديدة."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do American public institutes turn flashy capability claims into repeatable science?",
+          "es": "¿Cómo convierten las instituciones públicas las promesas brillantes en ciencia replicable?",
+          "ar": "كيف تحول المؤسسات العلمية العامة الادعاءات البراقة إلى علم قابل للتكرار؟"
+        },
+        "transcript": {
+          "en": "How do American public institutes turn flashy capability claims into repeatable science?",
+          "es": "¿Cómo convierten las instituciones públicas las promesas brillantes en ciencia replicable?",
+          "ar": "كيف تحول المؤسسات العلمية العامة الادعاءات البراقة إلى علم قابل للتكرار؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Separate commercial sales sheets cleanly from held-out NIST safety testing.",
+              "es": "Separar marketing comercial de pruebas independientes del NIST.",
+              "ar": "فصل عروض التسويق بوضوح عن اختبارات السلامة المستقلة."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Fund Land-Grant and NSF replication grants testing tools on local farms & clinics.",
+              "es": "Financiar réplicas NSF y extensiones rurales en clínicas y granjas.",
+              "ar": "تمويل اختبارات تكرار مستقلة في العيادات والمزارع الميدانية."
+            },
+            "light": "Fairness",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Require uncertainty bounds and negative trial logs on federal research portals.",
+              "es": "Exigir márgenes de error e informes fallidos en portales públicos.",
+              "ar": "إلزام نشر هوامش الخطأ والتجارب غير الموفقة علناً."
+            },
+            "light": "Wisdom",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Applying Land-Grant field trials alongside NIST measurement rigor turns flashy demos into trustworthy neighborhood science.",
+          "es": "Unir ensayos de campo con rigor metrológico NIST convierte demostraciones vistosas en ciencia vecinal confiable.",
+          "ar": "يحوّل قرن التجارب الميدانية بصرامة القياس العروضَ الدعائية إلى علم موثوق."
+        },
+        "actionCardTitle": {
+          "en": "Check whether claims underwent held-out NIST or NSF review",
+          "es": "Comprueba si un avance tuvo evaluación independiente real",
+          "ar": "تحقق هل خضع الإعلان لمراجعة قياس مستقلة"
+        },
+        "actionCardStep": {
+          "en": "Explore NIST's AI Risk Management Framework (nist.gov) to see how independent testing separates fact from hype.",
+          "es": "Consulta el marco público en nist.gov para ver cómo pruebas independientes distinguen evidencia real de ruido.",
+          "ar": "تصفح إطار إدارة المخاطر في nist.gov لترى كيف يميز القياس المستقل الحقيقة عن الدعاية."
+        },
+        "pledgeLabel": {
+          "en": "I'll verify capability headlines against held-out trials",
+          "es": "Contrastaré titulares de avance con pruebas independientes",
+          "ar": "سأطابق عناوين الطفرات التقنية مع الاختبارات المستقلة"
+        },
+        "transcript": {
+          "en": "Applying Land-Grant field trials alongside NIST measurement rigor turns flashy demos into trustworthy neighborhood science.",
+          "es": "Unir ensayos de campo con rigor metrológico NIST convierte demostraciones vistosas en ciencia vecinal confiable.",
+          "ar": "يحوّل قرن التجارب الميدانية بصرامة القياس العروضَ الدعائية إلى علم موثوق."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "NIST, NSF, and public university extensions actively publish open benchmarks and climate/weather methodology today.",
+          "es": "NIST, NSF y extensiones universitarias publican hoy pruebas abiertas y metodología verificable.",
+          "ar": "تنشر مؤسسات NIST وNSF والجامعات العامة اليوم معايير اختبار ومنهجيات مفتوحة."
+        },
+        "observedMetric": null,
+        "source": "NIST AI Risk Management Commons",
+        "sourceUrl": "https://www.nist.gov/itl/ai-risk-management-framework",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "NIST AI Risk Management Commons",
+          "url": "https://www.nist.gov/itl/ai-risk-management-framework",
+          "note": "Voluntary empirical framework grounding trustworthy measurement and bias audits."
+        },
+        {
+          "title": "National Science Foundation Research",
+          "url": "https://www.nsf.gov/",
+          "note": "Independent basic-science grants supporting open national discovery."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for United States civic & scholarly review",
+        "es": "Abierto a revisión cívica en United States",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول United States"
+      },
+      "status": "review_open"
+    },
+    "gadgets": {
+      "id": "usa-gadgets",
+      "door": "gadgets",
+      "icon": "pocket",
+      "doorTitle": {
+        "en": "Everyday Technologies",
+        "es": "Tecnologías Cotidianas",
+        "ar": "تقنيات يومية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Land-Grant Extension & NIST Commons",
+        "es": "Extensión pública y normas NIST",
+        "ar": "الإرشاد الميداني العام ومعايير نيست"
+      },
+      "chipTitle": {
+        "en": "Protect hospitals, 911 centers, and power grids right at the 72-hour…",
+        "es": "Proteger hospitales, emergencias y red en límite de 72h",
+        "ar": "حماية المستشفيات والطوارئ والشبكات عند حافة 72 ساعة"
+      },
+      "title": {
+        "en": "72-hour floor readiness: NOAA weather radio & local clinics",
+        "es": "Margen de 72h: radio NOAA y respaldo clínico local",
+        "ar": "جاهزية حد 72 ساعة: راديو الأرصاد واحتياطي العيادات"
+      },
+      "summary": {
+        "en": "US cloud healthcare and fast logistics pass infrastructure checks — yet sit right on the compact 72-hour offline interruption line.",
+        "es": "Nubes médicas y logística superan pruebas de red — pero operan justo en el margen estrecho de 72 horas sin conexión.",
+        "ar": "تتفوق البنية الرقمية واللوجستية الأمريكية — لكنها تقف عند حد صمود مدمج لا يتعدى 72 ساعة دون سحابة."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "US clears baseline infrastructure (70+) while holding exactly 72h (3-day) isolated capacity — regional storms demand local resilience.",
+        "es": "EE. UU. supera infraestructura base pero suma exactamente 72h aisladas: tormentas regionales exigen respaldo local.",
+        "ar": "تجتاز الولايات المتحدة عتبة البنية التحتية بينما تقف عند 72 ساعة فقط، مما يحتم جاهزية محلية."
+      },
+      "shadowTag": "Dependence",
+      "binding": {
+        "primary": "t_half",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "NOAA Weather Radio stations, county clinic backups, and offline hospital kits",
+          "es": "Radio meteorológica NOAA, respaldo en clínicas rurales y kits locales",
+          "ar": "إذاعة الأرصاد الاحتياطية وبدائل العيادات وحقائب الطوارئ المحلية"
+        },
+        "safeguardChecklistIdx": 0
+      },
+      "atlasRefs": [
+        "SC-19",
+        "SC-20"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto checks an Appalachian rural health center running battery solar and printed med charts smoothly as hurricane lines drop.",
+          "es": "Toto prueba una clínica rural en Apalaches operando con baterías solares y fichas impresas tras un huracán.",
+          "ar": "يفحص توتو عيادة ريفية في الأبلاش تعمل ببطاريات شمسية وملفات مطبوعة بسلاسة عند انقطاع الشبكة بإعصار."
+        },
+        "totoLine": {
+          "en": "Toto: Clinic batteries and NOAA radio clear.",
+          "es": "Toto: Baterías clínicas y radio NOAA listos.",
+          "ar": "توتو: بطاريات العيادة وراديو الأرصاد جاهزان."
+        },
+        "transcript": {
+          "en": "Toto checks an Appalachian rural health center running battery solar and printed med charts smoothly as hurricane lines drop.",
+          "es": "Toto prueba una clínica rural en Apalaches operando con baterías solares y fichas impresas tras un huracán.",
+          "ar": "يفحص توتو عيادة ريفية في الأبلاش تعمل ببطاريات شمسية وملفات مطبوعة بسلاسة عند انقطاع الشبكة بإعصار."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Single-vendor cloud EHR platforms lock community ER rooms out of allergy records whenever fiber lines snap.",
+          "es": "Historiales médicos en nube única dejan fuera a urgencias locales cuando se corta la fibra regional.",
+          "ar": "تحجب منصات السجلات السحابية الوحيدة أقسام الطوارئ عن بيانات الحساسية بمجرد انقطاع الألياف."
+        },
+        "transcript": {
+          "en": "Single-vendor cloud EHR platforms lock community ER rooms out of allergy records whenever fiber lines snap.",
+          "es": "Historiales médicos en nube única dejan fuera a urgencias locales cuando se corta la fibra regional.",
+          "ar": "تحجب منصات السجلات السحابية الوحيدة أقسام الطوارئ عن بيانات الحساسية بمجرد انقطاع الألياف."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do American towns convert strong digital speed into safe 72-hour local continuity?",
+          "es": "¿Cómo convierten las ciudades esa velocidad digital en continuidad local segura de 72h?",
+          "ar": "كيف تحوّل المدن الأمريكية سرعتها الرقمية إلى استمرارية محلية آمنة لمدة 72 ساعة؟"
+        },
+        "transcript": {
+          "en": "How do American towns convert strong digital speed into safe 72-hour local continuity?",
+          "es": "¿Cómo convierten las ciudades esa velocidad digital en continuidad local segura de 72h?",
+          "ar": "كيف تحوّل المدن الأمريكية سرعتها الرقمية إلى استمرارية محلية آمنة لمدة 72 ساعة؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Equip hospitals and pharmacies with offline local-first EHR downtime sync.",
+              "es": "Equipar hospitales y boticas con copias locales offline de historial.",
+              "ar": "تزويد المستشفيات والصيدليات بمزامنة محلية تعمل دون اتصال."
+            },
+            "light": "Capability",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Keep NOAA Weather Radio networks and local emergency sirens well staffed.",
+              "es": "Mantener activas redes de radio NOAA y sirenas municipales.",
+              "ar": "إبقاء شبكات راديو الأرصاد وصفارات الطوارئ المحلية جاهزة دائماً."
+            },
+            "light": "Foresight",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Preserve cash, printed RX rosters, and county mutual-aid warming hubs.",
+              "es": "Conservar efectivo, listas médicas en papel y refugios locales.",
+              "ar": "الحفاظ على الدفع النقدي والوصفات الورقية ومراكز الإيواء المحلية."
+            },
+            "light": "Fairness",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "NOAA Weather Radio plus offline clinic caches give fast-moving cities dependable three-day physical protection.",
+          "es": "La radio NOAA más copias locales clínicas dan a ciudades rápidas tres días reales de resguardo físico.",
+          "ar": "يمنح راديو الأرصاد مع السجلات المحلية للعيادات المدن السريعة حماية مادية موثوقة لثلاثة أيام."
+        },
+        "actionCardTitle": {
+          "en": "Pack a 72-hour NOAA weather radio & paper med list",
+          "es": "Prepara radio NOAA y lista médica impresa para 72h",
+          "ar": "جهّز راديو طقس احتياطياً وقائمة أدوية ورقية لـ 72 ساعة"
+        },
+        "actionCardStep": {
+          "en": "Keep three days of essential prescriptions, family phone numbers, flashlight batteries, and emergency cash offline at home.",
+          "es": "Guarda medicación clave para 3 días, teléfonos familiares, linterna y efectivo fuera del móvil en casa.",
+          "ar": "احتفظ بدواء 3 أيام وأرقام الأسرة ومصباح ونقد احتياطي بعيداً عن الهاتف."
+        },
+        "pledgeLabel": {
+          "en": "I'll back local-first hospital & county offline safety",
+          "es": "Respaldaré copias clínicas locales y defensa vecinal",
+          "ar": "سأدعم أنظمة مستشفيات محلية وخطط طوارئ للبلدات"
+        },
+        "transcript": {
+          "en": "NOAA Weather Radio plus offline clinic caches give fast-moving cities dependable three-day physical protection.",
+          "es": "La radio NOAA más copias locales clínicas dan a ciudades rápidas tres días reales de resguardo físico.",
+          "ar": "يمنح راديو الأرصاد مع السجلات المحلية للعيادات المدن السريعة حماية مادية موثوقة لثلاثة أيام."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "NOAA operates unbroken public hazard radio and DARPA/NIST advance resilient autonomous networking nationwide today.",
+          "es": "NOAA mantiene radio pública continua de emergencias y agencias públicas investigan redes autónomas hoy.",
+          "ar": "تشغل NOAA شبكة إذاعة طوارئ متواصلة بالتوازي مع أبحاث المرونة الشبكية اليوم."
+        },
+        "observedMetric": null,
+        "source": "NOAA Weather & Hazard Alerts",
+        "sourceUrl": "https://www.noaa.gov/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "NOAA Weather & Hazard Alerts",
+          "url": "https://www.noaa.gov/",
+          "note": "Continuous non-internet severe weather radio and coastal forecasting system."
+        },
+        {
+          "title": "DARPA Resilient Computing Initiatives",
+          "url": "https://www.darpa.mil/",
+          "note": "Researching verifiable systems able to sustain function across communication faults."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for United States civic & scholarly review",
+        "es": "Abierto a revisión cívica en United States",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول United States"
+      },
+      "status": "review_open"
+    },
+    "epic": {
+      "id": "usa-epic",
+      "door": "epic",
+      "icon": "eye",
+      "doorTitle": {
+        "en": "Transformative Powers",
+        "es": "Poderes Transformadores",
+        "ar": "قدرات تحولية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Land-Grant Extension & NIST Commons",
+        "es": "Extensión pública y normas NIST",
+        "ar": "الإرشاد الميداني العام ومعايير نيست"
+      },
+      "chipTitle": {
+        "en": "Bridge office automation shock cleanly across US towns & trades",
+        "es": "Amortiguar cambios de empleo en oficinas y oficios",
+        "ar": "تجسير صدمة أتمتة المكاتب في المدن والمهن الأمريكية"
+      },
+      "title": {
+        "en": "County extension transitions: practical upskilling & safety",
+        "es": "Transición comunitaria: recualificación práctica y escudo",
+        "ar": "التحول عبر الإرشاد المحلي: تأهيل عملي وأمان معيشي"
+      },
+      "summary": {
+        "en": "Automated customer support, legal drafting, and coding reshape metropolitan jobs faster than public safety cushions adapt.",
+        "es": "Soporte digital, redacción legal y código cambian puestos urbanos más rápido que los colchones sociales.",
+        "ar": "تعيد أتمتة الدعم والكتابة القانونية والبرمجة تشكيل الوظائف الحضرية أسرع من تكيف شبكات الأمان."
+      },
+      "honestyLabel": "Possible soon",
+      "honestyNote": {
+        "en": "The US meets infrastructure (70+) and 72h cuts, yet public governance, discernment, and livelihood cushions remain below bar.",
+        "es": "EE. UU. supera infraestructura y límite de 72h, pero gobernanza, criterio y colchón laboral siguen por debajo.",
+        "ar": "تجتاز الولايات المتحدة البنية التحتية وحد 72 ساعة، بينما تحتاج الحوكمة والتمحيص ووسادة العمل لتقوية."
+      },
+      "shadowTag": "Control",
+      "binding": {
+        "primary": "p8_post_labor",
+        "secondary": "governance",
+        "dependencyLabel": {
+          "en": "County community-college technical fellowships and clear public AI governance",
+          "es": "Becas técnicas locales en community colleges y reglas públicas claras",
+          "ar": "منح كليات المجتمع التقنية مع قواعد عامة واضحة للذكاء الاصطناعي"
+        },
+        "safeguardChecklistIdx": 4
+      },
+      "atlasRefs": [
+        "SC-09",
+        "SC-12"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto watches a Columbus billing clerk finish a county college grid-microtech certificate to maintain local hospital microgrids.",
+          "es": "Toto sigue a una administrativa en Columbus completar un certificado técnico para mantener microrredes médicas locales.",
+          "ar": "يشاهد توتو موظفة فواتير في كولومبوس تنهي شهادة تقنية في كلية محلية لإدارة الشبكات الصغرى بالمستشفيات."
+        },
+        "totoLine": {
+          "en": "Toto: Local college bridged tech & care.",
+          "es": "Toto: Colegio local unió técnica y cuidado.",
+          "ar": "توتو: الكلية المحلية ربطت التقنية بالرعاية."
+        },
+        "transcript": {
+          "en": "Toto watches a Columbus billing clerk finish a county college grid-microtech certificate to maintain local hospital microgrids.",
+          "es": "Toto sigue a una administrativa en Columbus completar un certificado técnico para mantener microrredes médicas locales.",
+          "ar": "يشاهد توتو موظفة فواتير في كولومبوس تنهي شهادة تقنية في كلية محلية لإدارة الشبكات الصغرى بالمستشفيات."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Automated HR and benefit-denial tools close cases without human explanation, eroding trust among working households.",
+          "es": "Filtros automáticos en empleo y ayudas cierran casos sin explicación humana y erosionan confianza vecinal.",
+          "ar": "تغلق أدوات فرز آلية طلبات التوظيف والإعانات دون تفسير بشري فتضعف الثقة المجتمعية."
+        },
+        "transcript": {
+          "en": "Automated HR and benefit-denial tools close cases without human explanation, eroding trust among working households.",
+          "es": "Filtros automáticos en empleo y ayudas cierran casos sin explicación humana y erosionan confianza vecinal.",
+          "ar": "تغلق أدوات فرز آلية طلبات التوظيف والإعانات دون تفسير بشري فتضعف الثقة المجتمعية."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How can US communities pair rapid private innovation with dependable middle-class stability?",
+          "es": "¿Cómo combinan las comunidades innovación ágil y estabilidad laboral media?",
+          "ar": "كيف تزاوج المجتمعات الأمريكية بين الابتكار السريع واستقرار الطبقة العاملة؟"
+        },
+        "transcript": {
+          "en": "How can US communities pair rapid private innovation with dependable middle-class stability?",
+          "es": "¿Cómo combinan las comunidades innovación ágil y estabilidad laboral media?",
+          "ar": "كيف تزاوج المجتمعات الأمريكية بين الابتكار السريع واستقرار الطبقة العاملة؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Expand community college and Land-Grant adult transitions into clean infrastructure.",
+              "es": "Ampliar formación adulta en community colleges hacia redes limpias.",
+              "ar": "توسيع مسارات الكليات المجتمعية للكبار نحو البنية التحتية النظيفة."
+            },
+            "light": "Fairness",
+            "shadow": "Control"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Require human explanation and timely appeal on automated benefit & hiring tools.",
+              "es": "Exigir explicación humana y recurso ágil en selección y ayudas.",
+              "ar": "اشتراط تفسير بشري وتظلم سريع في التوظيف والإعانات الآلية."
+            },
+            "light": "Clarity",
+            "shadow": "Power"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Adopt enforceable NIST risk checks before deploying high-impact state software.",
+              "es": "Adoptar evaluaciones NIST antes de desplegar software público crítico.",
+              "ar": "اعتماد فحوصات قياس المخاطر قبل تشغيل البرمجيات العامة الحساسة."
+            },
+            "light": "Foresight",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Reviving America's county Land-Grant and community college promise converts fast automation into shared Main Street capability.",
+          "es": "Reavivar el espíritu de extensión local y colegios comunitarios convierte la automatización en capacidad compartida.",
+          "ar": "يحوّل إحياء تقليد الإرشاد العام وكليات المجتمع الأتمتة السريعة إلى قدرة مشتركة لكل بلدة."
+        },
+        "actionCardTitle": {
+          "en": "Look up community-college or extension skill programs nearby",
+          "es": "Consulta cursos de extensión local o colegios comunitarios",
+          "ar": "تعرّف على برامج كليات المجتمع والإرشاد القريبة"
+        },
+        "actionCardStep": {
+          "en": "Explore county adult training fellowships or share a practical troubleshooting skill within your local civic group.",
+          "es": "Explora cursos locales de adultos o comparte un oficio práctico en tu grupo comunitario o biblioteca.",
+          "ar": "اطلع على منح التأهيل المحلية أو شارك مهارة عملية داخل ناديك أو مكتبتك."
+        },
+        "pledgeLabel": {
+          "en": "I'll back accessible local retraining & human appeals",
+          "es": "Apoyaré formación local accesible y revisión humana",
+          "ar": "سأدعم التأهيل المحلي الميسور وحق المراجعة البشرية"
+        },
+        "transcript": {
+          "en": "Reviving America's county Land-Grant and community college promise converts fast automation into shared Main Street capability.",
+          "es": "Reavivar el espíritu de extensión local y colegios comunitarios convierte la automatización en capacidad compartida.",
+          "ar": "يحوّل إحياء تقليد الإرشاد العام وكليات المجتمع الأتمتة السريعة إلى قدرة مشتركة لكل بلدة."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Possible soon",
+        "reason": {
+          "en": "NIST governance guidance and NSF workforce education grants support community-college adaptation nationwide today.",
+          "es": "Las guías NIST y becas educativas NSF apoyan hoy la adaptación en colegios comunitarios de todo el país.",
+          "ar": "تدعم إرشادات NIST ومنح تعليم NSF تكيف الكليات المجتمعية في عموم البلاد اليوم."
+        },
+        "observedMetric": null,
+        "source": "NSF Workforce & STEM Education",
+        "sourceUrl": "https://www.nsf.gov/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "NSF Workforce & STEM Education",
+          "url": "https://www.nsf.gov/",
+          "note": "Public programs expanding community college and regional technical transitions."
+        },
+        {
+          "title": "NIST Governance & Risk Audits",
+          "url": "https://www.nist.gov/itl/ai-risk-management-framework",
+          "note": "Measuring fairness, accountability, and human appeal mechanisms."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for United States civic & scholarly review",
+        "es": "Abierto a revisión cívica en United States",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول United States"
+      },
+      "status": "review_open"
+    },
+    "movie": {
+      "id": "usa-movie",
+      "door": "movie",
+      "icon": "frame",
+      "doorTitle": {
+        "en": "Culture & Creativity",
+        "es": "Cultura y Creatividad",
+        "ar": "الثقافة والإبداع"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Land-Grant Extension & NIST Commons",
+        "es": "Extensión pública y normas NIST",
+        "ar": "الإرشاد الميداني العام ومعايير نيست"
+      },
+      "chipTitle": {
+        "en": "Keep the Library of Congress and diverse American stories anchored in…",
+        "es": "Anclar relatos y Biblioteca del Congreso en hechos",
+        "ar": "تأصيل قصص أمريكا المتنوعة في أرشيف مكتبة الكونغرس الحقيقي"
+      },
+      "title": {
+        "en": "Library of Congress commons: primary witness over synthetic lore",
+        "es": "Biblioteca del Congreso: testigo real ante ficción",
+        "ar": "مكتبة الكونغرس: الشاهد الأولي قبل الأسطورة المصطنعة"
+      },
+      "summary": {
+        "en": "Synthetic history channels rewrite American civil rights, Native oral memory, and town newspapers with plausible-looking fabrications.",
+        "es": "Canales sintéticos reescriben derechos civiles, memoria indígena y prensa local con montajes verosímiles.",
+        "ar": "تعيد قنوات رقمية صياغة تاريخ الحقوق المدنية والذاكرة الأصلية وصحف البلدات باختلاقات متقنة المظهر."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Library of Congress (loc.gov) opens millions of primary newspapers, WPA interviews, maps, and recordings freely to everyone today.",
+        "es": "La Biblioteca del Congreso (loc.gov) abre hoy gratis millones de diarios primarios, mapas y grabaciones reales.",
+        "ar": "تفتح مكتبة الكونغرس (loc.gov) مجاناً اليوم ملايين الصحف الأصلية والمقابلات والخرائط والتسجيلات."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "discernment",
+        "secondary": "governance",
+        "dependencyLabel": {
+          "en": "Direct primary-source links tying learning tools back to loc.gov archives",
+          "es": "Enlaces primarios que devuelven herramientas hacia loc.gov",
+          "ar": "روابط مصادر أولية تعيد الأدوات مباشرة إلى أرشيف مكتبة الكونغرس"
+        },
+        "safeguardChecklistIdx": 2
+      },
+      "atlasRefs": [
+        "SC-17",
+        "SC-18"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto checks a historic town speech quote directly against Library of Congress Chronicling America front pages.",
+          "es": "Toto verifica una cita histórica municipal directamente frente a portadas originales en la Biblioteca del Congreso.",
+          "ar": "يتحقق توتو من اقتباس خطاب تاريخي مباشرة أمام الصفحات الأولى لصحيفة أصلية في مكتبة الكونغرس."
+        },
+        "totoLine": {
+          "en": "Toto: Chronicling America print verified.",
+          "es": "Toto: Prensa original comprobada.",
+          "ar": "توتو: الصحيفة الأصلية محققة."
+        },
+        "transcript": {
+          "en": "Toto checks a historic town speech quote directly against Library of Congress Chronicling America front pages.",
+          "es": "Toto verifica una cita histórica municipal directamente frente a portadas originales en la Biblioteca del Congreso.",
+          "ar": "يتحقق توتو من اقتباس خطاب تاريخي مباشرة أمام الصفحات الأولى لصحيفة أصلية في مكتبة الكونغرس."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Automated student essays quote fake speeches attributed to 19th-century figures while real LoC letters go unread.",
+          "es": "Trabajos escolares citan discursos inventados del siglo XIX mientras cartas reales quedan sin consultar.",
+          "ar": "تستشهد أبحاث مدرسية بخطب مختلقة من القرن التاسع عشر بينما تُهمل الرسائل الأصلية الموثقة."
+        },
+        "transcript": {
+          "en": "Automated student essays quote fake speeches attributed to 19th-century figures while real LoC letters go unread.",
+          "es": "Trabajos escolares citan discursos inventados del siglo XIX mientras cartas reales quedan sin consultar.",
+          "ar": "تستشهد أبحاث مدرسية بخطب مختلقة من القرن التاسع عشر بينما تُهمل الرسائل الأصلية الموثقة."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do public libraries keep living regional memory and historical witness verifiable?",
+          "es": "¿Cómo mantienen verificable la memoria histórica las bibliotecas públicas?",
+          "ar": "كيف تحافظ المكتبات العامة على موثوقية الذاكرة الإقليمية والشهادة التاريخية؟"
+        },
+        "transcript": {
+          "en": "How do public libraries keep living regional memory and historical witness verifiable?",
+          "es": "¿Cómo mantienen verificable la memoria histórica las bibliotecas públicas?",
+          "ar": "كيف تحافظ المكتبات العامة على موثوقية الذاكرة الإقليمية والشهادة التاريخية؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Bind history helpers directly to Library of Congress loc.gov persistent links.",
+              "es": "Anclar asistentes históricos a enlaces permanentes reales de loc.gov.",
+              "ar": "ربط المساعدات التاريخية مباشرة بروابط مكتبة الكونغرس الثابتة."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Honor Native nations', regional blues/folk, and Spanish/diaspora consent in archives.",
+              "es": "Respetar consentimiento indígena, folclórico y comunitario en archivos.",
+              "ar": "احترام موافقة السكان الأصليين وتقاليد الفنون والجاليات في الأرشيف."
+            },
+            "light": "Fairness",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Preserve local physical newspapers and municipal reels outside commercial paywalls.",
+              "es": "Conservar diarios locales y cintas públicas libres de muros de pago.",
+              "ar": "حفظ الصحف المحلية والتسجيلات خارج حواجز الدفع التجارية."
+            },
+            "light": "Wisdom",
+            "shadow": "Dependence"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Free primary access on loc.gov lets every student check real eyewitness voices behind polished internet summaries.",
+          "es": "El acceso abierto en loc.gov permite a cada estudiante contrastar voces reales tras resúmenes pulidos.",
+          "ar": "يتيح الوصول المجاني لمكتبة الكونغرس لكل طالب التحقق من شهادات العيان خلف الملخصات."
+        },
+        "actionCardTitle": {
+          "en": "Verify a historic newspaper or photo on loc.gov",
+          "es": "Verifica una foto o diario histórico en loc.gov",
+          "ar": "تحقق من صحيفة أو صورة تاريخية على loc.gov"
+        },
+        "actionCardStep": {
+          "en": "Browse loc.gov/collections directly to view authentic eyewitness photographs, recordings, or historic newspapers.",
+          "es": "Visita loc.gov para explorar fotografías, grabaciones o portadas históricas originales de primera mano.",
+          "ar": "تصفح loc.gov للاطلاع على الصور الفوتوغرافية أو التسجيلات أو الصحف التاريخية الأصلية."
+        },
+        "pledgeLabel": {
+          "en": "I'll verify American stories against primary LoC archives",
+          "es": "Verificaré historias históricas en fuentes primarias loc.gov",
+          "ar": "سأطابق القصص التاريخية بأرشيف مكتبة الكونغرس"
+        },
+        "transcript": {
+          "en": "Free primary access on loc.gov lets every student check real eyewitness voices behind polished internet summaries.",
+          "es": "El acceso abierto en loc.gov permite a cada estudiante contrastar voces reales tras resúmenes pulidos.",
+          "ar": "يتيح الوصول المجاني لمكتبة الكونغرس لكل طالب التحقق من شهادات العيان خلف الملخصات."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "The Library of Congress maintains the world's largest open digital commons of primary eyewitness documents today.",
+          "es": "La Biblioteca del Congreso mantiene hoy el mayor acervo digital abierto de testimonios históricos.",
+          "ar": "تُدير مكتبة الكونغرس اليوم أوسع مشاع رقمي مفتوح للوثائق والشهادات التاريخية."
+        },
+        "observedMetric": null,
+        "source": "Library of Congress Open Collections",
+        "sourceUrl": "https://www.loc.gov/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "Library of Congress Open Collections",
+          "url": "https://www.loc.gov/",
+          "note": "Primary eyewitness archives spanning newspapers, folk songs, and legislative history."
+        },
+        {
+          "title": "NSF Digital Humanities & Provenance",
+          "url": "https://www.nsf.gov/",
+          "note": "Supporting verifiable archival provenance and community-stewarded datasets."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for United States civic & scholarly review",
+        "es": "Abierto a revisión cívica en United States",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول United States"
+      },
+      "status": "review_open"
+    },
+    "world": {
+      "id": "usa-world",
+      "door": "world",
+      "icon": "lamp",
+      "doorTitle": {
+        "en": "Public Good",
+        "es": "Bien Público",
+        "ar": "الصالح العام"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Land-Grant Extension & NIST Commons",
+        "es": "Extensión pública y normas NIST",
+        "ar": "الإرشاد الميداني العام ومعايير نيست"
+      },
+      "chipTitle": {
+        "en": "Defend regional power grids, NOAA storm alerts, and rural water openly",
+        "es": "Proteger redes regionales, alertas NOAA y agua rural en claro",
+        "ar": "حماية شبكات الكهرباء الإقليمية وتنبيهات الأرصاد ومياه الريف"
+      },
+      "title": {
+        "en": "NOAA & interstate grids: open storm & mutual-aid shield",
+        "es": "NOAA y redes regionales: escudo mutuo de tormentas",
+        "ar": "الأرصاد والشبكات المشتركة: درع مفتوح للعواصف والتعاضد"
+      },
+      "summary": {
+        "en": "Interstate grids and municipal water districts manage extreme Gulf hurricanes and Western wildfires — testing public-utility governance.",
+        "es": "Redes regionales y distritos de agua afrontan huracanes del Golfo e incendios del Oeste — exigiendo mando público claro.",
+        "ar": "تواجه شبكات الكهرباء وإدارات المياه أعاصير الخليج وحرائق الغرب الحادة — ما يختبر حوكمة المرافق."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "US maintains robust infrastructure engineering yet low governance scores and fragmented regional grids expose households during peaks.",
+        "es": "EE. UU. tiene sólida ingeniería pero gobernanza baja y redes fragmentadas exponen hogares en picos extremos.",
+        "ar": "تمتلك الولايات المتحدة هندسة بنية قوية، لكن انخفاض الحوكمة وتجزؤ الشبكات يعرضان الأسر للخطر وقت الذروة."
+      },
+      "shadowTag": "Power",
+      "binding": {
+        "primary": "governance",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "Public utility mutual-aid rules paired with free open NOAA warnings",
+          "es": "Reglas de ayuda mutua eléctrica junto a alertas gratuitas de la NOAA",
+          "ar": "قواعد تعاضد المرافق العامة مع تحذيرات الأرصاد المجانية"
+        },
+        "safeguardChecklistIdx": 3
+      },
+      "atlasRefs": [
+        "SC-19",
+        "SC-21"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto watches volunteer firefighters, rural co-op linemen, and NOAA forecasters coordinate evacuation lanes openly ahead of tornadoes.",
+          "es": "Toto ve a bomberos, linieros cooperativos y meteorólogos NOAA coordinar rutas abiertas antes de un tornado.",
+          "ar": "يشاهد توتو رجال الإطفاء المتطوعين وفرق التعاونيات الكهربائية ومتنبئي NOAA ينسقون طرق الإخلاء علناً قبل الإعصار."
+        },
+        "totoLine": {
+          "en": "Toto: Co-op crews and NOAA linked clearly.",
+          "es": "Toto: Brigadas cooperativas y NOAA sincronizadas.",
+          "ar": "توتو: فرق التعاونيات والأرصاد متزامنة بوضوح."
+        },
+        "transcript": {
+          "en": "Toto watches volunteer firefighters, rural co-op linemen, and NOAA forecasters coordinate evacuation lanes openly ahead of tornadoes.",
+          "es": "Toto ve a bomberos, linieros cooperativos y meteorólogos NOAA coordinar rutas abiertas antes de un tornado.",
+          "ar": "يشاهد توتو رجال الإطفاء المتطوعين وفرق التعاونيات الكهربائية ومتنبئي NOAA ينسقون طرق الإخلاء علناً قبل الإعصار."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Private utility dispatch and telecom platforms lock outage maps or surge dynamic rates blindly during winter freezes.",
+          "es": "Operadores privados ocultan mapas de corte o disparan tarifas dinámicas sin control durante heladas invernales.",
+          "ar": "تُخفي شركات خاصة خرائط الانقطاع أو ترفع التسعيرة آلياً بعمى خلال موجات الصقيع القاسية."
+        },
+        "transcript": {
+          "en": "Private utility dispatch and telecom platforms lock outage maps or surge dynamic rates blindly during winter freezes.",
+          "es": "Operadores privados ocultan mapas de corte o disparan tarifas dinámicas sin control durante heladas invernales.",
+          "ar": "تُخفي شركات خاصة خرائط الانقطاع أو ترفع التسعيرة آلياً بعمى خلال موجات الصقيع القاسية."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How should regional US grids and emergency managers coordinate fairly across state lines?",
+          "es": "¿Cómo coordinan con equidad redes eléctricas y emergencias entre estados?",
+          "ar": "كيف تنسق الشبكات الإقليمية وإدارات الطوارئ بعدالة عبر حدود الولايات؟"
+        },
+        "transcript": {
+          "en": "How should regional US grids and emergency managers coordinate fairly across state lines?",
+          "es": "¿Cómo coordinan con equidad redes eléctricas y emergencias entre estados?",
+          "ar": "كيف تنسق الشبكات الإقليمية وإدارات الطوارئ بعدالة عبر حدود الولايات؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Keep NOAA warnings, river gauges, and weather satellites 100% open & public.",
+              "es": "Mantener 100 % públicos avisos NOAA, ríos y satélites.",
+              "ar": "إبقاء تحذيرات NOAA ومقاييس الأنهار والأقمار عامة ومجانية 100%."
+            },
+            "light": "Clarity",
+            "shadow": "Power"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Mandate independent state-grid winterization and NIST-style stress audits.",
+              "es": "Exigir preparación invernal obligatoria y auditorías de red.",
+              "ar": "إلزام تهيئة الشبكات للشتاء وإجراء تدقيقات تحمل مستقلة."
+            },
+            "light": "Capability",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Empower rural electric co-ops and municipal utilities with battery reserves.",
+              "es": "Dotar de baterías a cooperativas eléctricas rurales y municipios.",
+              "ar": "تمكين التعاونيات الكهربائية الريفية والمرافق البلدية ببطاريات احتياطية."
+            },
+            "light": "Fairness",
+            "shadow": "Dependence"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Keeping NOAA weather public alongside rural electric co-op mutual aid turns fast science into fair life-saving warning.",
+          "es": "Mantener pública a la NOAA junto a cooperativas eléctricas vuelve ciencia ágil en aviso que salva vidas.",
+          "ar": "يحوّل إبقاء الأرصاد عامةً مع تعاضد التعاونيات الريفية العلمَ السريع إلى إنذار منقذ للحياة."
+        },
+        "actionCardTitle": {
+          "en": "Check NOAA storm readiness & local utility alerts",
+          "es": "Revisa alertas de la NOAA y planes vecinales de corte",
+          "ar": "تحقق من خطط العواصف في NOAA وتنبيهات المرفق المحلي"
+        },
+        "actionCardStep": {
+          "en": "Bookmark weather.gov (NOAA) and check whether your local fire hall or library serves as an offline warming/cooling center.",
+          "es": "Guarda weather.gov y confirma si tu biblioteca o parque de bomberos local actúa como refugio climático sin red.",
+          "ar": "احفظ weather.gov وتأكد هل تعمل مكتبتك أو مركز الإطفاء المحلي كمأوى طوارئ دون اتصال."
+        },
+        "pledgeLabel": {
+          "en": "I'll back public weather & cooperative grid rules",
+          "es": "Apoyaré meteorología pública y redes cooperativas",
+          "ar": "سأدعم الأرصاد العامة وقواعد الشبكة التعاونية"
+        },
+        "transcript": {
+          "en": "Keeping NOAA weather public alongside rural electric co-op mutual aid turns fast science into fair life-saving warning.",
+          "es": "Mantener pública a la NOAA junto a cooperativas eléctricas vuelve ciencia ágil en aviso que salva vidas.",
+          "ar": "يحوّل إبقاء الأرصاد عامةً مع تعاضد التعاونيات الريفية العلمَ السريع إلى إنذار منقذ للحياة."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "NOAA public weather infrastructure and DARPA grid resilience programs protect life safety across regions today.",
+          "es": "La red pública NOAA y programas DARPA fortalecen hoy la protección de vidas ante extremos climáticos.",
+          "ar": "تحمي بنية NOAA العامة وبرامج المرونة التقنية سلامة الأرواح عبر الأقاليم اليوم."
+        },
+        "observedMetric": null,
+        "source": "NOAA Weather & Climate Public Service",
+        "sourceUrl": "https://www.noaa.gov/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "NOAA Weather & Climate Public Service",
+          "url": "https://www.noaa.gov/",
+          "note": "Free universal open forecasting guarding aviation, coasts, and neighborhood safety."
+        },
+        {
+          "title": "NIST Grid & Critical Infrastructure Standards",
+          "url": "https://www.nist.gov/itl/ai-risk-management-framework",
+          "note": "Empirical standards guiding reliable public cyber-physical systems."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for United States civic & scholarly review",
+        "es": "Abierto a revisión cívica en United States",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول United States"
+      },
+      "status": "review_open"
+    }
+  }
+}

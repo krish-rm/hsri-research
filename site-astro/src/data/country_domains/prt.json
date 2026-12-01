@@ -1,0 +1,971 @@
+{
+  "iso": "PRT",
+  "countryName": "Portugal",
+  "countryTradition": {
+    "traditionLabel": {
+      "en": "REN Clean Grid & Gulbenkian Commons",
+      "es": "Red limpia REN y comunes Gulbenkian",
+      "ar": "شبكة الطاقة النظيفة ومشاع غولبنكيان"
+    },
+    "era": "living",
+    "originRegion": {
+      "en": "Portugal",
+      "es": "Portugal",
+      "ar": "البرتغال"
+    },
+    "originNote": {
+      "en": "Portugal pairs Atlantic clean-grid engineering (REN and DGEG) with Gulbenkian science philanthropy and the Biblioteca Nacional heritage.",
+      "es": "Portugal une su ingeniería eléctrica renovable (REN y DGEG) con la ciencia Gulbenkian y la Biblioteca Nacional.",
+      "ar": "تجمع البرتغال بين هندسة الشبكة النظيفة الأطلسية (REN وDGEG) وبحوث غولبنكيان وتراث المكتبة الوطنية."
+    },
+    "sources": [
+      {
+        "title": "REN Portuguese Energy Grids",
+        "url": "https://www.ren.pt/",
+        "note": "National electricity and energy grid operator orchestrating multi-day 100% renewable balancing."
+      },
+      {
+        "title": "Biblioteca Nacional de Portugal",
+        "url": "https://www.bnportugal.gov.pt/",
+        "note": "National cultural repository safeguarding Portuguese literary heritage and open catalogs."
+      }
+    ]
+  },
+  "domains": {
+    "mysteries": {
+      "id": "prt-mysteries",
+      "door": "mysteries",
+      "icon": "chalkboard",
+      "doorTitle": {
+        "en": "Open Problems",
+        "es": "Problemas Abiertos",
+        "ar": "مشكلات مفتوحة"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "REN Clean Grid & Gulbenkian Commons",
+        "es": "Red limpia REN y comunes Gulbenkian",
+        "ar": "شبكة الطاقة النظيفة ومشاع غولبنكيان"
+      },
+      "chipTitle": {
+        "en": "Keep coastal climate science and wildfire models transparent",
+        "es": "Ciencia de incendios y costa con rigor abierto",
+        "ar": "شفافية علوم المناخ الساحلي ونماذج حرائق الغابات"
+      },
+      "title": {
+        "en": "Gulbenkian & coastal science: peer checks on wildfire AI",
+        "es": "Gulbenkian y costa: verificar alertas forestales",
+        "ar": "غولبنكيان وعلوم الساحل: تدقيق نماذج الحرائق"
+      },
+      "summary": {
+        "en": "Satellite wind-and-moisture models predict Iberian eucalyptus wildfires — until overconfident green zones fail dry summer gusts.",
+        "es": "Modelos satelitales prevén incendios — hasta que mapas excesivamente optimistas fallan ante ráfagas estivales.",
+        "ar": "تتنبأ نماذج الأقمار بحرائق الغابات — حتى تخفق الخرائط المفرطة في التفاؤل أمام رياح الصيف الجافة."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Portugal holds 220h (9-day) offline durability while discernment and governance stay under benchmark cutoffs, reinforcing open validation.",
+        "es": "Portugal sostiene 220h autónomas, pero discernimiento y gobernanza piden refuerzo mediante validación abierta.",
+        "ar": "تملك البرتغال 220 ساعة صمود، بينما تدعو مؤشرات التمحيص والحوكمة لتعزيز التحقق العلمي المفتوح."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "discernment",
+        "secondary": "governance",
+        "dependencyLabel": {
+          "en": "Forestry ranger inspection paired with open Gulbenkian scientific audits",
+          "es": "Revisión de guardas forestales unida a auditorías abiertas",
+          "ar": "مراجعة حراس الغابات مقترنة بتدقيق علمي مفتوح"
+        },
+        "safeguardChecklistIdx": 2
+      },
+      "atlasRefs": [
+        "SC-06",
+        "SC-14"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto checks rural parish brush-clearing maps beside satellite heat forecasts so Coimbra hills stay safer every August.",
+          "es": "Toto coteja mapas rurales de desbroce junto al pronóstico térmico para proteger colinas de Coímbra cada verano.",
+          "ar": "يقارن توتو خرائط تنظيف الأحراج الريفية مع توقعات الحرارة لتبقى تلال كويمبرا آمنة صيفاً."
+        },
+        "totoLine": {
+          "en": "Toto: Parish fire maps ground-checked.",
+          "es": "Toto: Mapas rurales revisados en campo.",
+          "ar": "توتو: خرائط الحرائق مدققة ميدانياً."
+        },
+        "transcript": {
+          "en": "Toto checks rural parish brush-clearing maps beside satellite heat forecasts so Coimbra hills stay safer every August.",
+          "es": "Toto coteja mapas rurales de desbroce junto al pronóstico térmico para proteger colinas de Coímbra cada verano.",
+          "ar": "يقارن توتو خرائط تنظيف الأحراج الريفية مع توقعات الحرارة لتبقى تلال كويمبرا آمنة صيفاً."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Commercial forestry dashboards show uniform calm badges even when dry pine litter builds up along unpaved valley roads.",
+          "es": "Paneles comerciales muestran calma uniforme aunque se acumule pino seco junto a caminos rurales.",
+          "ar": "تُظهر لوحات تجارية أماناً موحداً رغم تراكم الأغصان الجافة بمحاذاة الطرق الريفية."
+        },
+        "transcript": {
+          "en": "Commercial forestry dashboards show uniform calm badges even when dry pine litter builds up along unpaved valley roads.",
+          "es": "Paneles comerciales muestran calma uniforme aunque se acumule pino seco junto a caminos rurales.",
+          "ar": "تُظهر لوحات تجارية أماناً موحداً رغم تراكم الأغصان الجافة بمحاذاة الطرق الريفية."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do Portuguese scientists and parish rangers keep wildfire forecasting grounded?",
+          "es": "¿Cómo mantienen anclada al terreno la previsión de incendios en Portugal?",
+          "ar": "كيف يُبقي العلماء وحراس القرى البرتغالية توقعات الحرائق متجذرة في الواقع؟"
+        },
+        "transcript": {
+          "en": "How do Portuguese scientists and parish rangers keep wildfire forecasting grounded?",
+          "es": "¿Cómo mantienen anclada al terreno la previsión de incendios en Portugal?",
+          "ar": "كيف يُبقي العلماء وحراس القرى البرتغالية توقعات الحرائق متجذرة في الواقع؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Cross-verify automated fire risk maps against local municipal ranger checks.",
+              "es": "Cruzar mapas automáticos con revisiones reales de guardas locales.",
+              "ar": "مقارنة خرائط الحرائق الآلية بفحص حراس البلديات الميداني."
+            },
+            "light": "Wisdom",
+            "shadow": "Truth"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Fund open climate and ecological fellowships via Gulbenkian Ciencia.",
+              "es": "Financiar investigación ecológica abierta con Gulbenkian Ciencia.",
+              "ar": "تمويل زمالات علم البيئة المفتوحة عبر مؤسسة غولبنكيان."
+            },
+            "light": "Clarity",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Publish raw summer soil-moisture deficits clearly for parish mayors.",
+              "es": "Publicar humedad cruda del suelo claramente para municipios.",
+              "ar": "نشر بيانات جفاف التربة الخام بوضوح لرؤساء البلديات."
+            },
+            "light": "Foresight",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Uniting Gulbenkian analytical rigor with parish fire-break realities shields countryside neighborhoods every summer.",
+          "es": "Unir rigor científico Gulbenkian con la limpieza real de montes protege cada verano a las aldeas.",
+          "ar": "يحمي توحيد الدقة العلمية مع تنظيف الفواصل الحرجية الميداني القرى كل صيف."
+        },
+        "actionCardTitle": {
+          "en": "Inspect summer fire risk & municipal clearing rules",
+          "es": "Revisa mapas estivales de riesgo y reglas de limpieza",
+          "ar": "راجع خرائط مخاطر الصيف وإجراءات تنظيف الأحراج"
+        },
+        "actionCardStep": {
+          "en": "Consult local municipal fire protection maps rather than generic weather apps before rural summer travel.",
+          "es": "Consulta mapas municipales oficiales de riesgo forestal antes de desplazarte por zonas rurales en verano.",
+          "ar": "تحقق من خرائط البلديات لمخاطر الغابات قبل السفر الريفي صيفاً."
+        },
+        "pledgeLabel": {
+          "en": "I'll verify ecological risks against local ground checks",
+          "es": "Contrastaré riesgos ecológicos sobre el terreno",
+          "ar": "سأطابق المخاطر البيئية بالتحقق الميداني"
+        },
+        "transcript": {
+          "en": "Uniting Gulbenkian analytical rigor with parish fire-break realities shields countryside neighborhoods every summer.",
+          "es": "Unir rigor científico Gulbenkian con la limpieza real de montes protege cada verano a las aldeas.",
+          "ar": "يحمي توحيد الدقة العلمية مع تنظيف الفواصل الحرجية الميداني القرى كل صيف."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Fundação Calouste Gulbenkian science institutes and municipal forestry agencies work actively across Portugal today.",
+          "es": "La Fundación Gulbenkian y agencias locales impulsan ciencia y prevención activa en todo Portugal hoy.",
+          "ar": "تعمل مؤسسة غولبنكيان للعلوم وهيئات الغابات بنشاط في عموم البرتغال اليوم."
+        },
+        "observedMetric": null,
+        "source": "Gulbenkian Ciencia Open Research",
+        "sourceUrl": "https://gulbenkian.pt/ciencia/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "Gulbenkian Ciencia Open Research",
+          "url": "https://gulbenkian.pt/ciencia/",
+          "note": "Independent scientific institute supporting ecological and biomedical research transparency."
+        },
+        {
+          "title": "DGEG Energy & Territorial Planning",
+          "url": "https://www.dgeg.gov.pt/",
+          "note": "Public directorate tracking clean energy and geological resilience."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Portugal civic & scholarly review",
+        "es": "Abierto a revisión cívica en Portugal",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Portugal"
+      },
+      "status": "review_open"
+    },
+    "gadgets": {
+      "id": "prt-gadgets",
+      "door": "gadgets",
+      "icon": "pocket",
+      "doorTitle": {
+        "en": "Everyday Technologies",
+        "es": "Tecnologías Cotidianas",
+        "ar": "تقنيات يومية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "REN Clean Grid & Gulbenkian Commons",
+        "es": "Red limpia REN y comunes Gulbenkian",
+        "ar": "شبكة الطاقة النظيفة ومشاع غولبنكيان"
+      },
+      "chipTitle": {
+        "en": "Keep Atlantic wind grids and village pharmacies steady during fires",
+        "es": "Mantener redes eólicas y boticas firmes en incendios",
+        "ar": "تثبيت شبكات الرياح وصيدليات القرى وقت الحرائق"
+      },
+      "title": {
+        "en": "REN & solar buffering: 220h village health & radio continuity",
+        "es": "Reserva REN: 220h de salud y radio vecinal",
+        "ar": "احتياطي الشبكة: 220 ساعة استمرارية للقرى والصحة"
+      },
+      "summary": {
+        "en": "Hydro and wind turbines carry Portugal cleanly for days — until forest fire smoke or fiber cuts isolate interior villages.",
+        "es": "Hidráulica y viento abastecen Portugal días enteros — hasta que incendios o cortes aíslan aldeas del interior.",
+        "ar": "تغطي الطاقة المائية والرياح حاجة البرتغال لأيام — حتى تعزل الحرائق أو أعطال الخطوط القرى الداخلية."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Portugal holds 220h (9-day) energy/offline endurance yet faces infrastructure gaps across inland mountainous districts.",
+        "es": "Portugal alcanza 220h autónomas, pero su infraestructura interior montañosa aún requiere refuerzo.",
+        "ar": "تمتلك البرتغال 220 ساعة صمود طاقي، غير أن البنية في المناطق الجبلية الداخلية تحتاج تعزيزاً."
+      },
+      "shadowTag": "Dependence",
+      "binding": {
+        "primary": "infrastructure",
+        "secondary": "t_half",
+        "dependencyLabel": {
+          "en": "Islandable microgrids, local clinic files, and rural VHF emergency radio",
+          "es": "Microrredes aislables, fichas clínicas y radio rural VHF",
+          "ar": "شبكات صغرى معزولة وملفات عيادات محلية وراديو طوارئ ريفي"
+        },
+        "safeguardChecklistIdx": 1
+      },
+      "atlasRefs": [
+        "SC-19",
+        "SC-20"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto tests a Beira Alta health post running cool on its village battery bank and offline pharmacy records while hills burn.",
+          "es": "Toto prueba un centro de Beira Alta operando con baterías propias y fichas locales cuando arden las sierras.",
+          "ar": "يفحص توتو مركزاً صحياً في بيرا ألتا يعمل ببطارياته الخاصة وسجلات الصيدلية المحلية أثناء حريق جبلي."
+        },
+        "totoLine": {
+          "en": "Toto: Village post holds steady offline.",
+          "es": "Toto: Puesto rural firme sin conexión.",
+          "ar": "توتو: المركز القروي صامد دون شبكة."
+        },
+        "transcript": {
+          "en": "Toto tests a Beira Alta health post running cool on its village battery bank and offline pharmacy records while hills burn.",
+          "es": "Toto prueba un centro de Beira Alta operando con baterías propias y fichas locales cuando arden las sierras.",
+          "ar": "يفحص توتو مركزاً صحياً في بيرا ألتا يعمل ببطارياته الخاصة وسجلات الصيدلية المحلية أثناء حريق جبلي."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Cell towers above hillside roads lose battery after hours, silencing app-only emergency texts across rural parishes.",
+          "es": "Antenas en carreteras de sierra agotan batería en horas y dejan mudos avisos móviles en parroquias rurales.",
+          "ar": "تنفد بطاريات أبراج الاتصالات الجبلية خلال ساعات فتتعطل التنبيهات المعتمدة على التطبيقات وحدها."
+        },
+        "transcript": {
+          "en": "Cell towers above hillside roads lose battery after hours, silencing app-only emergency texts across rural parishes.",
+          "es": "Antenas en carreteras de sierra agotan batería en horas y dejan mudos avisos móviles en parroquias rurales.",
+          "ar": "تنفد بطاريات أبراج الاتصالات الجبلية خلال ساعات فتتعطل التنبيهات المعتمدة على التطبيقات وحدها."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do interior Portuguese villages protect everyday clinics and alerts without relying solely on cell masts?",
+          "es": "¿Cómo protegen pueblos interiores clínicas y alertas sin depender solo de antenas móviles?",
+          "ar": "كيف تحمي القرى البرتغالية الداخلية عياداتها وتنبيهاتها دون الاعتماد على أبراج الهاتف وحدها؟"
+        },
+        "transcript": {
+          "en": "How do interior Portuguese villages protect everyday clinics and alerts without relying solely on cell masts?",
+          "es": "¿Cómo protegen pueblos interiores clínicas y alertas sin depender solo de antenas móviles?",
+          "ar": "كيف تحمي القرى البرتغالية الداخلية عياداتها وتنبيهاتها دون الاعتماد على أبراج الهاتف وحدها؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Back every inland parish clinic with local solar storage and printed rosters.",
+              "es": "Dotar centros parroquiales con baterías solares y listas impresas.",
+              "ar": "تزويد كل مركز صحي قروي ببطاريات شمسية وقوائم مطبوعة."
+            },
+            "light": "Capability",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Preserve local municipal VHF radio networks linking villages to fire posts.",
+              "es": "Sostener redes de radio local VHF entre aldeas y bomberos.",
+              "ar": "الإبقاء على شبكات راديو VHF البلدية بين القرى والإطفاء."
+            },
+            "light": "Foresight",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Require REN and utility substations to publish offline outage contacts.",
+              "es": "Exigir canales de aviso sin internet en subestaciones.",
+              "ar": "إلزام محطات الكهرباء بنشر قنوات إبلاغ تعمل دون إنترنت."
+            },
+            "light": "Fairness",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Combining clean REN grid momentum with parish solar batteries turns village halls into reliable nine-day harbors.",
+          "es": "Unir el impulso renovable de REN con baterías locales vuelve las sedes vecinales refugios de nueve días.",
+          "ar": "يحوّل دمج الشبكة النظيفة ببطاريات القرى مقار البلدات إلى ملاذات موثوقة لتسعة أيام."
+        },
+        "actionCardTitle": {
+          "en": "Keep an offline emergency radio & paper village list",
+          "es": "Ten radio a pilas y teléfonos vecinales en papel",
+          "ar": "احتفظ براديو بطاريات وقائمة هواتف قريتك ورقياً"
+        },
+        "actionCardStep": {
+          "en": "Verify clinic addresses, pharmacy hotlines, and parish hall evacuation locations are saved offline.",
+          "es": "Asegúrate de tener en papel tu centro de salud, farmacia y punto de encuentro parroquial.",
+          "ar": "تأكد من حفظ عنوان المركز الصحي والصيدلية ونقطة الإخلاء المحلية ورقياً."
+        },
+        "pledgeLabel": {
+          "en": "I'll pair clean power with offline village gear",
+          "es": "Uniré energía limpia con respaldo local sin red",
+          "ar": "سأجمع بين الطاقة النظيفة وتجهيزات القرية دون اتصال"
+        },
+        "transcript": {
+          "en": "Combining clean REN grid momentum with parish solar batteries turns village halls into reliable nine-day harbors.",
+          "es": "Unir el impulso renovable de REN con baterías locales vuelve las sedes vecinales refugios de nueve días.",
+          "ar": "يحوّل دمج الشبكة النظيفة ببطاريات القرى مقار البلدات إلى ملاذات موثوقة لتسعة أيام."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "REN and DGEG actively expand renewable storage and rural grid hardening across Portugal today.",
+          "es": "REN y DGEG amplían hoy almacenamiento renovable y refuerzo de redes rurales en todo Portugal.",
+          "ar": "توسع مؤسستا REN وDGEG تخزين الطاقة المتجددة وتقوية الشبكات الريفية اليوم."
+        },
+        "observedMetric": null,
+        "source": "REN Clean Grid Infrastructure",
+        "sourceUrl": "https://www.ren.pt/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "REN Clean Grid Infrastructure",
+          "url": "https://www.ren.pt/",
+          "note": "Balancing solar, hydro, and wind reliability across Portuguese corridors."
+        },
+        {
+          "title": "DGEG Local Energy Transition",
+          "url": "https://www.dgeg.gov.pt/",
+          "note": "Supporting decentralized solar storage and community efficiency."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Portugal civic & scholarly review",
+        "es": "Abierto a revisión cívica en Portugal",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Portugal"
+      },
+      "status": "review_open"
+    },
+    "epic": {
+      "id": "prt-epic",
+      "door": "epic",
+      "icon": "eye",
+      "doorTitle": {
+        "en": "Transformative Powers",
+        "es": "Poderes Transformadores",
+        "ar": "قدرات تحولية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "REN Clean Grid & Gulbenkian Commons",
+        "es": "Red limpia REN y comunes Gulbenkian",
+        "ar": "شبكة الطاقة النظيفة ومشاع غولبنكيان"
+      },
+      "chipTitle": {
+        "en": "Keep Portugal's young engineers and traditional trades anchored at home",
+        "es": "Arraigar talento joven y oficios en Portugal",
+        "ar": "ترسيخ المواهب الشابة والحرف التقليدية داخل البرتغال"
+      },
+      "title": {
+        "en": "Lusophone & EU skills bridges: fair livelihoods beyond cycles",
+        "es": "Puentes de talento: empleo justo y estable",
+        "ar": "جسور المهارات: أرزاق مستقرة تتجاوز التقلبات"
+      },
+      "summary": {
+        "en": "Digital outsourcing and remote service desks grow fast in Lisbon and Porto — while rural trades risk wage pressure from rapid automation.",
+        "es": "Servicios digitales crecen en Lisboa y Oporto — mientras oficios locales y empleo administrativo afrontan presión.",
+        "ar": "تنمو خدمات البرمجة في لشبونة وبورتو سريعاً — بينما يواجه العمل المكتبي والحرفي ضغوط الأتمتة."
+      },
+      "honestyLabel": "Possible soon",
+      "honestyNote": {
+        "en": "Portugal holds 220h physical buffers yet faces low livelihood cushions alongside infrastructure, governance, and discernment gaps.",
+        "es": "Portugal suma 220h autónomas, pero su colchón económico y otros pilares piden refuerzo estructurado.",
+        "ar": "تملك البرتغال 220 ساعة صمود مادي، لكن الوسادة الاقتصادية وبقية الركائز تحتاج تقوية منهجية."
+      },
+      "shadowTag": "Control",
+      "binding": {
+        "primary": "p8_post_labor",
+        "secondary": "governance",
+        "dependencyLabel": {
+          "en": "Public retraining scholarships linking coastal cities and interior towns",
+          "es": "Becas públicas de recualificación entre costa e interior",
+          "ar": "منح تأهيل عامة تربط مدن الساحل ببلدات الداخل"
+        },
+        "safeguardChecklistIdx": 4
+      },
+      "atlasRefs": [
+        "SC-09",
+        "SC-12"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto watches a Setúbal port clerk complete paid training to supervise offshore Atlantic wind and ocean-cable logistics.",
+          "es": "Toto ve a una administrativa en Setúbal formarse con beca para supervisar logística eólica y marina.",
+          "ar": "يشاهد توتو موظفة ميناء في سيتوبال تكمل تدريباً مدفوعاً للإشراف على لوجستيات طاقة الرياح البحرية."
+        },
+        "totoLine": {
+          "en": "Toto: Regional port careers upgraded.",
+          "es": "Toto: Carreras portuarias renovadas.",
+          "ar": "توتو: المهن المينائية مطورة محلياً."
+        },
+        "transcript": {
+          "en": "Toto watches a Setúbal port clerk complete paid training to supervise offshore Atlantic wind and ocean-cable logistics.",
+          "es": "Toto ve a una administrativa en Setúbal formarse con beca para supervisar logística eólica y marina.",
+          "ar": "يشاهد توتو موظفة ميناء في سيتوبال تكمل تدريباً مدفوعاً للإشراف على لوجستيات طاقة الرياح البحرية."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Coastal AI service hubs widen urban-rural inequality unless interior municipalities share clean industrial jobs.",
+          "es": "Polos digitales costeros amplían la brecha si municipios del interior no reciben inversión productiva y formación.",
+          "ar": "توسّع مراكز المدن الساحلية الفجوة مع الداخل ما لم تحصل البلديات الداخلية على تأهيل ووظائف صناعية."
+        },
+        "transcript": {
+          "en": "Coastal AI service hubs widen urban-rural inequality unless interior municipalities share clean industrial jobs.",
+          "es": "Polos digitales costeros amplían la brecha si municipios del interior no reciben inversión productiva y formación.",
+          "ar": "توسّع مراكز المدن الساحلية الفجوة مع الداخل ما لم تحصل البلديات الداخلية على تأهيل ووظائف صناعية."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How can technological acceleration strengthen Portugal's interior towns alongside Lisbon and Porto?",
+          "es": "¿Cómo fortalece la aceleración técnica al interior portugués junto a Lisboa y Oporto?",
+          "ar": "كيف يعزز التسارع التقني بلدات الداخل البرتغالي جنباً إلى جنب مع لشبونة وبورتو؟"
+        },
+        "transcript": {
+          "en": "How can technological acceleration strengthen Portugal's interior towns alongside Lisbon and Porto?",
+          "es": "¿Cómo fortalece la aceleración técnica al interior portugués junto a Lisboa y Oporto?",
+          "ar": "كيف يعزز التسارع التقني بلدات الداخل البرتغالي جنباً إلى جنب مع لشبونة وبورتو؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Fund clean-grid and water engineering fellowships based in interior polytechnics.",
+              "es": "Financiar becas de energía y agua en politécnicos del interior.",
+              "ar": "تمويل منح هندسة الطاقة والمياه في المعاهد التكنولوجية بالداخل."
+            },
+            "light": "Fairness",
+            "shadow": "Control"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Keep Portuguese and accessible human case managers inside social security desks.",
+              "es": "Conservar gestores humanos claros en Seguridad Social.",
+              "ar": "الإبقاء على مستشارين بشريين في مكاتب الضمان الاجتماعي."
+            },
+            "light": "Clarity",
+            "shadow": "Power"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Back traditional ceramics, cork, and agroforestry cooperatives adopting clean tools.",
+              "es": "Apoyar cooperativas de corcho, cerámica y agroforestería.",
+              "ar": "دعم تعاونيات الفلين والخزف والزراعة الحرجية في تبني أدوات نظيفة."
+            },
+            "light": "Wisdom",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Routing retraining fellowships toward interior towns and Atlantic ports turns national modernization into shared regional belonging.",
+          "es": "Dirigir becas hacia el interior y puertos convierte la modernización en arraigo regional compartido.",
+          "ar": "يحوّل توجيه منح التدريب نحو الداخل والموانئ التحديثَ الوطني إلى استقرار إقليمي مشترك."
+        },
+        "actionCardTitle": {
+          "en": "Explore public green & digital transition grants locally",
+          "es": "Explora ayudas locales para transición verde y digital",
+          "ar": "تعرّف على منح التحول الأخضر والرقمي المحلية"
+        },
+        "actionCardStep": {
+          "en": "Support local interior businesses, artisan cooperatives, or community learning circles strengthening regional jobs.",
+          "es": "Apoya negocios locales del interior, cooperativas o centros educativos que fortalezcan el empleo cercano.",
+          "ar": "ادعم المنشآت التعاونية ومراكز التعلم الإقليمية التي تثبت الوظائف المحلية."
+        },
+        "pledgeLabel": {
+          "en": "I'll back balanced regional opportunity",
+          "es": "Apoyaré oportunidades equilibradas entre regiones",
+          "ar": "سأدعم فرصاً متوازنة بين الساحل والداخل"
+        },
+        "transcript": {
+          "en": "Routing retraining fellowships toward interior towns and Atlantic ports turns national modernization into shared regional belonging.",
+          "es": "Dirigir becas hacia el interior y puertos convierte la modernización en arraigo regional compartido.",
+          "ar": "يحوّل توجيه منح التدريب نحو الداخل والموانئ التحديثَ الوطني إلى استقرار إقليمي مشترك."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Possible soon",
+        "reason": {
+          "en": "DGEG energy transitions and Gulbenkian fellowships cultivate scientific and territorial capacity nationwide today.",
+          "es": "DGEG y becas Gulbenkian cultivan hoy capacidades científicas y territoriales en todo el país.",
+          "ar": "تنمّي مشاريع الطاقة ومنح غولبنكيان القدرات العلمية والإقليمية في عموم البلاد اليوم."
+        },
+        "observedMetric": null,
+        "source": "DGEG Clean Transition & Skills",
+        "sourceUrl": "https://www.dgeg.gov.pt/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "DGEG Clean Transition & Skills",
+          "url": "https://www.dgeg.gov.pt/",
+          "note": "Public agency supporting renewable sector jobs across Portuguese municipalities."
+        },
+        {
+          "title": "Gulbenkian Education & Science Grants",
+          "url": "https://gulbenkian.pt/ciencia/",
+          "note": "Independent programs backing Portuguese research careers across regions."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Portugal civic & scholarly review",
+        "es": "Abierto a revisión cívica en Portugal",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Portugal"
+      },
+      "status": "review_open"
+    },
+    "movie": {
+      "id": "prt-movie",
+      "door": "movie",
+      "icon": "frame",
+      "doorTitle": {
+        "en": "Culture & Creativity",
+        "es": "Cultura y Creatividad",
+        "ar": "الثقافة والإبداع"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "REN Clean Grid & Gulbenkian Commons",
+        "es": "Red limpia REN y comunes Gulbenkian",
+        "ar": "شبكة الطاقة النظيفة ومشاع غولبنكيان"
+      },
+      "chipTitle": {
+        "en": "Preserve Portuguese and global Lusophone archives at Biblioteca Nacional",
+        "es": "Cuidar archivos lusófonos en Biblioteca Nacional",
+        "ar": "حفظ التراث البرتغالي واللوزوفوني في المكتبة الوطنية"
+      },
+      "title": {
+        "en": "BNP Lisboa heritage: protecting poetry, fado & maritime logs",
+        "es": "Biblioteca Nacional Lisboa: poesía, fado y crónicas",
+        "ar": "تراث المكتبة الوطنية بلشبونة: صون الشعر والفادو والسجلات"
+      },
+      "summary": {
+        "en": "Text tools blend European and Brazilian Portuguese idioms indiscriminately while erasing historical editions stored at Campo Grande.",
+        "es": "Modelos mezclan variedades lusófonas sin contexto y borran referencias a ediciones raras en Campo Grande.",
+        "ar": "تخلط الأدوات البرتغالية الأوروبية والبرازيلية بلا سياق وتطمس إحالات الطبعات النادرة في المكتبة الوطنية."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Biblioteca Nacional de Portugal (BNP) keeps open bibliographic provenance connecting manuscripts, sheet music, and press.",
+        "es": "La BNP mantiene procedencia bibliográfica abierta entre manuscritos, partituras y prensa histórica.",
+        "ar": "تحفظ المكتبة الوطنية البرتغالية توثيقاً مفتوحاً يربط المخطوطات والنوتات الموسيقية بالصحافة التاريخية."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "discernment",
+        "secondary": "governance",
+        "dependencyLabel": {
+          "en": "Clear BNP edition provenance alongside open Lusophone linguistic distinction",
+          "es": "Ediciones BNP verificadas respetando variedades lusófonas",
+          "ar": "توثيق طبعات المكتبة الوطنية مع احترام التنوع اللغوي"
+        },
+        "safeguardChecklistIdx": 2
+      },
+      "atlasRefs": [
+        "SC-17",
+        "SC-18"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto checks a Fernando Pessoa variant notebook directly inside BNP's digital catalog before trusting any summarized line.",
+          "es": "Toto consulta un cuaderno de Fernando Pessoa en el catálogo digital de BNP antes de citar versos.",
+          "ar": "يتحقق توتو من دفتر مخطوطات لفرناندو بيسوا داخل فهرس المكتبة الوطنية قبل اعتماد أي سطر."
+        },
+        "totoLine": {
+          "en": "Toto: Literary manuscript verified at BNP.",
+          "es": "Toto: Manuscrito verificado en la BNP.",
+          "ar": "توتو: المخطوطة الأدبية موثقة في المكتبة الوطنية."
+        },
+        "transcript": {
+          "en": "Toto checks a Fernando Pessoa variant notebook directly inside BNP's digital catalog before trusting any summarized line.",
+          "es": "Toto consulta un cuaderno de Fernando Pessoa en el catálogo digital de BNP antes de citar versos.",
+          "ar": "يتحقق توتو من دفتر مخطوطات لفرناندو بيسوا داخل فهرس المكتبة الوطنية قبل اعتماد أي سطر."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Automated translations flatten maritime journals and Alentejo polyphonic chants into uniform corporate phrasing.",
+          "es": "Traducciones automáticas aplanan crónicas marítimas y cantos del Alentejo en tono comercial plano.",
+          "ar": "تُفرغ الترجمة الآلية السجلات البحرية وأناشيد ألينتيخو التراثية في صياغة تجارية مسطحة."
+        },
+        "transcript": {
+          "en": "Automated translations flatten maritime journals and Alentejo polyphonic chants into uniform corporate phrasing.",
+          "es": "Traducciones automáticas aplanan crónicas marítimas y cantos del Alentejo en tono comercial plano.",
+          "ar": "تُفرغ الترجمة الآلية السجلات البحرية وأناشيد ألينتيخو التراثية في صياغة تجارية مسطحة."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do public libraries keep Lusophone poetry, maritime logs, and living music grounded?",
+          "es": "¿Cómo protegen las bibliotecas poesía, diarios marinos y música viva lusófona?",
+          "ar": "كيف تصون المكتبات العامة الشعر والسجلات البحرية والموسيقى التراثية الحية؟"
+        },
+        "transcript": {
+          "en": "How do public libraries keep Lusophone poetry, maritime logs, and living music grounded?",
+          "es": "¿Cómo protegen las bibliotecas poesía, diarios marinos y música viva lusófona?",
+          "ar": "كيف تصون المكتبات العامة الشعر والسجلات البحرية والموسيقى التراثية الحية؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Anchor public heritage quotes directly to bnportugal.gov.pt records.",
+              "es": "Enlazar citas patrimoniales directamente al catálogo bnportugal.gov.pt.",
+              "ar": "ربط الاقتباسات التراثية مباشرة بسجلات موقع bnportugal.gov.pt."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Label regional European, Mirandese, and wider Lusophone accents faithfully.",
+              "es": "Distinguir fielmente portugués europeo, mirandés y variantes.",
+              "ar": "تمييز البرتغالية الأوروبية والميراندية واللهجات الشقيقة بأمانة."
+            },
+            "light": "Wisdom",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Preserve offline print and microform literary collections across districts.",
+              "es": "Conservar colecciones impresas y microfilmes fuera de línea.",
+              "ar": "حفظ المجموعات المطبوعة والميكروفيلم دون اعتماد على الشبكة."
+            },
+            "light": "Fairness",
+            "shadow": "Dependence"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Rooting education in Biblioteca Nacional editions keeps poetry and oral chant clear across generations.",
+          "es": "Arraigar la enseñanza en ediciones BNP conserva viva la poesía y el canto oral entre generaciones.",
+          "ar": "يحفظ ربط التعليم بطبعات المكتبة الوطنية صفاء الشعر والغناء التراثي عبر الأجيال."
+        },
+        "actionCardTitle": {
+          "en": "Trace one literary classic back to the BNP catalog",
+          "es": "Busca una obra clásica en el catálogo de la BNP",
+          "ar": "تتبع عملاً أدبياً في فهرس المكتبة الوطنية البرتغالية"
+        },
+        "actionCardStep": {
+          "en": "Visit bnportugal.gov.pt to inspect an original manuscript scan or newspaper leaf instead of secondhand summaries.",
+          "es": "Explora bnportugal.gov.pt para ver un manuscrito o periódico original antes de citar resúmenes.",
+          "ar": "زر bnportugal.gov.pt للاطلاع على مخطوطة أو صفحة صحيفة أصلية بدل الاكتفاء بملخص."
+        },
+        "pledgeLabel": {
+          "en": "I'll verify heritage quotes at national archives",
+          "es": "Verificaré citas en archivos nacionales reales",
+          "ar": "سأتأكد من الاقتباسات التراثية عبر الأرشيف الوطني"
+        },
+        "transcript": {
+          "en": "Rooting education in Biblioteca Nacional editions keeps poetry and oral chant clear across generations.",
+          "es": "Arraigar la enseñanza en ediciones BNP conserva viva la poesía y el canto oral entre generaciones.",
+          "ar": "يحفظ ربط التعليم بطبعات المكتبة الوطنية صفاء الشعر والغناء التراثي عبر الأجيال."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Biblioteca Nacional de Portugal preserves manuscripts, rare editions, and digital archives openly from Lisbon today.",
+          "es": "La Biblioteca Nacional de Portugal preserva hoy desde Lisboa manuscritos y archivos digitales abiertos.",
+          "ar": "تحفظ المكتبة الوطنية البرتغالية من لشبونة المخطوطات والطبعات النادرة علناً اليوم."
+        },
+        "observedMetric": null,
+        "source": "Biblioteca Nacional de Portugal (BNP)",
+        "sourceUrl": "https://www.bnportugal.gov.pt/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "Biblioteca Nacional de Portugal (BNP)",
+          "url": "https://www.bnportugal.gov.pt/",
+          "note": "National library guarding Portuguese literary, Mirandese, and historical archives."
+        },
+        {
+          "title": "Gulbenkian Cultural & Science Foundations",
+          "url": "https://gulbenkian.pt/ciencia/",
+          "note": "Public institution bridging heritage scholarship and scientific literacy."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Portugal civic & scholarly review",
+        "es": "Abierto a revisión cívica en Portugal",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Portugal"
+      },
+      "status": "review_open"
+    },
+    "world": {
+      "id": "prt-world",
+      "door": "world",
+      "icon": "lamp",
+      "doorTitle": {
+        "en": "Public Good",
+        "es": "Bien Público",
+        "ar": "الصالح العام"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "REN Clean Grid & Gulbenkian Commons",
+        "es": "Red limpia REN y comunes Gulbenkian",
+        "ar": "شبكة الطاقة النظيفة ومشاع غولبنكيان"
+      },
+      "chipTitle": {
+        "en": "Coordinate Atlantic clean grids, Tagus water, and wildfire response",
+        "es": "Coordinar red limpia, río Tajo y respuesta ante fuegos",
+        "ar": "تنسيق الشبكة النظيفة ونهر تاجة ومكافحة الحرائق"
+      },
+      "title": {
+        "en": "Atlantic clean power commons: REN grid & Tagus readiness",
+        "es": "Común eléctrico atlántico: red REN y cuenca del Tajo",
+        "ar": "مشاع الطاقة الأطلسية: شبكة نظيفة وجاهزية تاجة"
+      },
+      "summary": {
+        "en": "Portugal regularly powers its entire grid on wind, hydro, and solar for days — until cross-border congestion or storms test balancing.",
+        "es": "Portugal cubre días enteros con viento, agua y sol — hasta que tormentas atlánticas prueban el equilibrio de red.",
+        "ar": "تُشغّل البرتغال شبكتها أياماً بالرياح والماء والشمس — حتى تختبر العواصف الأطلسية توازن التوزيع."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "REN grid management shows clean technical capability, while low governance and infrastructure marks highlight room for municipal coordination.",
+        "es": "REN demuestra sólida gestión limpia, mientras gobernanza e infraestructura piden mayor coordinación municipal.",
+        "ar": "تُظهر إدارة شبكة REN كفاءة عالية، بينما تستدعي الحوكمة والبنية تنسيقاً بلدياً أقوى."
+      },
+      "shadowTag": "Power",
+      "binding": {
+        "primary": "governance",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "Public cross-basin emergency oversight across REN grids and Tagus reservoirs",
+          "es": "Supervisión pública conjunta entre red REN y embalses del Tajo",
+          "ar": "إشراف عام مشترك بين شبكة الكهرباء وخزانات تاجة"
+        },
+        "safeguardChecklistIdx": 3
+      },
+      "atlasRefs": [
+        "SC-19",
+        "SC-21"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto watches Tagus hydro controllers and Algarve coastal shelters share transparent priority rules before winter storms hit.",
+          "es": "Toto ve a gestores del Tajo y refugios del Algarve compartir prioridades abiertas antes de temporales.",
+          "ar": "يرى توتو مشغلي سدود تاجة وملاجئ ألغارف يتشاركون قواعد الأولوية بوضوح قبل وصول العواصف."
+        },
+        "totoLine": {
+          "en": "Toto: Hydro & shelter priorities clear.",
+          "es": "Toto: Prioridades de presa y refugio claras.",
+          "ar": "توتو: أولويات السد والملاجئ واضحة."
+        },
+        "transcript": {
+          "en": "Toto watches Tagus hydro controllers and Algarve coastal shelters share transparent priority rules before winter storms hit.",
+          "es": "Toto ve a gestores del Tajo y refugios del Algarve compartir prioridades abiertas antes de temporales.",
+          "ar": "يرى توتو مشغلي سدود تاجة وملاجئ ألغارف يتشاركون قواعد الأولوية بوضوح قبل وصول العواصف."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Automated drought alerts and hydro generation plans clash across Iberian basins without plain public explanation.",
+          "es": "Planes hidroeléctricos y alertas de sequía chocan en cuencas ibéricas sin explicación ciudadana clara.",
+          "ar": "تتعارض خطط التوليد المائي وتنبيهات الجفاف في الأحواض دون شرح عام مبسط للمواطنين."
+        },
+        "transcript": {
+          "en": "Automated drought alerts and hydro generation plans clash across Iberian basins without plain public explanation.",
+          "es": "Planes hidroeléctricos y alertas de sequía chocan en cuencas ibéricas sin explicación ciudadana clara.",
+          "ar": "تتعارض خطط التوليد المائي وتنبيهات الجفاف في الأحواض دون شرح عام مبسط للمواطنين."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How does Portugal align world-leading clean energy with transparent local governance?",
+          "es": "¿Cómo alinea Portugal su liderazgo renovable con gobernanza local transparente?",
+          "ar": "كيف توفق البرتغال بين ريادتها في الطاقة النظيفة وحوكمة محلية شفافة؟"
+        },
+        "transcript": {
+          "en": "How does Portugal align world-leading clean energy with transparent local governance?",
+          "es": "¿Cómo alinea Portugal su liderazgo renovable con gobernanza local transparente?",
+          "ar": "كيف توفق البرتغال بين ريادتها في الطاقة النظيفة وحوكمة محلية شفافة؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Publish clear daily REN grid and DGEG drought balance guides in plain Portuguese.",
+              "es": "Publicar guías claras diarias de red REN y sequía DGEG.",
+              "ar": "نشر أدلة يومية مبسطة لتوازن الشبكة والجفاف بلغة واضحة."
+            },
+            "light": "Clarity",
+            "shadow": "Power"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Empower municipal civil protection crews with local hydro shutoff protocols.",
+              "es": "Dar a protección civil municipal protocolos claros de seguridad.",
+              "ar": "تمكين فرق الحماية المدنية البلدية من بروتوكولات أمان محلية."
+            },
+            "light": "Fairness",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Preserve 9-day pumped hydro and rural fuel reserves independently audited.",
+              "es": "Auditar abiertamente reservas de bombeo de 9 días y rurales.",
+              "ar": "تدقيق احتياطيات الضخ المائي لـ 9 أيام والمخزون الريفي علناً."
+            },
+            "light": "Foresight",
+            "shadow": "Dependence"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Joining Portugal's clean Atlantic grid engineering with open parish notice boards keeps renewable leadership democratic.",
+          "es": "Unir la red limpia atlántica con información vecinal abierta mantiene democrático el liderazgo renovable.",
+          "ar": "يحافظ ربط هندسة الشبكة النظيفة بلوحات الإرشاد البلدية المفتوحة على ديمقراطية التحول الطاقي."
+        },
+        "actionCardTitle": {
+          "en": "Check live national renewable balance on ren.pt",
+          "es": "Consulta el balance renovable diario en ren.pt",
+          "ar": "اطلع على توازن الطاقة المتجددة اليومي في ren.pt"
+        },
+        "actionCardStep": {
+          "en": "Visit ren.pt to see Portugal's open electricity data alongside local Proteção Civile summer fire guidelines.",
+          "es": "Visita ren.pt para explorar generación limpia abierta junto a recomendaciones locales de Protección Civil.",
+          "ar": "زر موقع ren.pt لمتابعة بيانات الكهرباء النظيفة بجانب إرشادات السلامة من الحرائق."
+        },
+        "pledgeLabel": {
+          "en": "I'll support transparent clean-energy coordination",
+          "es": "Apoyaré coordinación transparente en energía limpia",
+          "ar": "سأدعم تنسيقاً شفافاً للطاقة النظيفة"
+        },
+        "transcript": {
+          "en": "Joining Portugal's clean Atlantic grid engineering with open parish notice boards keeps renewable leadership democratic.",
+          "es": "Unir la red limpia atlántica con información vecinal abierta mantiene democrático el liderazgo renovable.",
+          "ar": "يحافظ ربط هندسة الشبكة النظيفة بلوحات الإرشاد البلدية المفتوحة على ديمقراطية التحول الطاقي."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "REN and DGEG maintain transparent energy-transition statistics and grid operational reporting across Portugal today.",
+          "es": "REN y DGEG publican hoy estadísticas transparentes de transición energética y red en Portugal.",
+          "ar": "تنشر REN وDGEG إحصاءات تحول الطاقة وأداء الشبكة بشفافية في عموم البرتغال اليوم."
+        },
+        "observedMetric": null,
+        "source": "REN National Energy Data Hub",
+        "sourceUrl": "https://www.ren.pt/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "REN National Energy Data Hub",
+          "url": "https://www.ren.pt/",
+          "note": "Open grid data demonstrating multi-day clean electricity stewardship."
+        },
+        {
+          "title": "DGEG Public Energy Directorate",
+          "url": "https://www.dgeg.gov.pt/",
+          "note": "National oversight linking clean generation with community resilience."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Portugal civic & scholarly review",
+        "es": "Abierto a revisión cívica en Portugal",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Portugal"
+      },
+      "status": "review_open"
+    }
+  }
+}

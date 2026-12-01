@@ -3,13 +3,18 @@
   import { get } from 'svelte/store';
   import type { CountrySummaryItem } from '../lib/countryData';
   import { dict, activeLocale, storyOverlay, localeReady, resolveViewDict, getCountryDisplayName, type LocaleKey } from '../i18n/store';
-  import { resolveHeritageMeta, type StoryLocalePack } from '../i18n/storyTypes';
+  import { resolveCountryDomainMeta, resolveHeritageMeta, type StoryLocalePack } from '../i18n/storyTypes';
   import type { TranslationDict } from '../i18n/en';
   import { trackEvent } from '../lib/privacyStorage';
   import { completedWishList, setSelectedCountryForReadiness } from '../lib/readinessState';
   import { countryContextStore, syncCountryContext } from '../lib/countryContext';
   import { detectBrowserCountrySky, findCityById } from '../lib/countrySkies';
-  import { findAnyHeritageForCountry } from '../lib/heritageLoader';
+  import {
+    findAnyHeritageForCountry,
+    loadCountryDomainPack,
+    loadCountryLocaleHook
+  } from '../lib/heritageLoader';
+  import type { CountryDomainPack, CountryLocaleHook } from '../lib/heritageTypes';
   import ConceptVisualSvg from './ConceptVisualSvg.svelte';
 
   export let countries: CountrySummaryItem[] = [];
@@ -66,6 +71,35 @@
   $: activeCountryName = activeCountry
     ? getCountryDisplayName(activeCountry.iso, activeCountry.name, effectiveLocale)
     : fallbackCountryLabel;
+  let countryPacks: Record<string, CountryDomainPack | null> = {};
+  let countryHooks: Record<string, CountryLocaleHook | null> = {};
+
+  function ensureCountryBannerData(iso: string, loc: LocaleKey) {
+    if (typeof window === 'undefined' || !iso || iso === 'GLOBAL') return;
+    const code = iso.toUpperCase();
+    if (!(code in countryPacks)) {
+      loadCountryDomainPack(code, base).then((pack) => {
+        countryPacks = { ...countryPacks, [code]: pack };
+      });
+    }
+    if (loc !== 'en' && loc !== 'es' && loc !== 'ar' && loc !== 'rtl-stub') {
+      const hKey = `${loc}:${code}`;
+      if (!(hKey in countryHooks)) {
+        loadCountryLocaleHook(code, loc, base).then((hook) => {
+          countryHooks = { ...countryHooks, [hKey]: hook };
+        });
+      }
+    }
+  }
+
+  $: activeBannerIso = (activeCountry?.iso ?? selectedIso ?? '').toUpperCase();
+  $: if (typeof window !== 'undefined' && activeBannerIso && activeBannerIso !== 'GLOBAL') {
+    ensureCountryBannerData(activeBannerIso, effectiveLocale);
+  }
+  $: countryPackBanner = activeBannerIso ? (countryPacks[activeBannerIso] ?? null) : null;
+  $: countryHookBanner = activeBannerIso
+    ? (countryHooks[`${effectiveLocale}:${activeBannerIso}`] ?? null)
+    : null;
   $: countryHeritage =
     selectedIso && selectedIso !== 'GLOBAL'
       ? findAnyHeritageForCountry(activeCountry?.iso ?? selectedIso)
@@ -73,6 +107,30 @@
   $: countryHeritageMeta = countryHeritage
     ? resolveHeritageMeta(countryHeritage, effectiveLocale, effectiveOverlay)
     : null;
+  $: resolvedTraditionBanner = (() => {
+    if (countryPackBanner) {
+      const meta = resolveCountryDomainMeta(countryPackBanner, 'epic', effectiveLocale, countryHookBanner);
+      return {
+        visualVariant: countryPackBanner.domains.epic.id,
+        door: 'epic',
+        traditionLabel: meta.traditionLabel,
+        chipTitle: meta.chipTitle,
+        dependencyLabel: meta.dependencyLabel,
+        href: `${base}/countries/${activeBannerIso.toLowerCase()}/#cultural-horizons`
+      };
+    }
+    if (countryHeritage && countryHeritageMeta) {
+      return {
+        visualVariant: countryHeritage.id,
+        door: countryHeritage.door,
+        traditionLabel: countryHeritageMeta.traditionLabel,
+        chipTitle: countryHeritageMeta.chipTitle,
+        dependencyLabel: countryHeritageMeta.dependencyLabel,
+        href: `${base}/traditions/${countryHeritage.slug}/`
+      };
+    }
+    return null;
+  })();
   $: localizedCatchStatus =
     activeCountry?.kind === 'rated'
       ? activeCountry.catchStatus === 'Easily'
@@ -274,15 +332,15 @@
               </a>
             </div>
 
-            {#if countryHeritage && countryHeritageMeta}
+            {#if resolvedTraditionBanner}
               <div class="cc-tradition-banner">
-                <ConceptVisualSvg variant={countryHeritage.id} compact={true} />
+                <ConceptVisualSvg variant={resolvedTraditionBanner.visualVariant} door={resolvedTraditionBanner.door} compact={true} />
                 <div class="cct-copy">
-                  <span class="cct-label">{d.heritageUi.traditionTestsLabel} <strong>{countryHeritageMeta.traditionLabel}</strong></span>
-                  <p class="cct-title">{countryHeritageMeta.chipTitle}</p>
-                  <p class="cct-dep">{countryHeritageMeta.dependencyLabel}</p>
+                  <span class="cct-label">{d.heritageUi.traditionTestsLabel} <strong>{resolvedTraditionBanner.traditionLabel}</strong></span>
+                  <p class="cct-title">{resolvedTraditionBanner.chipTitle}</p>
+                  <p class="cct-dep">{resolvedTraditionBanner.dependencyLabel}</p>
                 </div>
-                <a href={`${base}/traditions/${countryHeritage.slug}/`} class="cct-link">
+                <a href={resolvedTraditionBanner.href} class="cct-link">
                   {d.heritageUi.readArchiveLink} <span class="arrow-flip" aria-hidden="true">&rarr;</span>
                 </a>
               </div>
@@ -351,15 +409,15 @@
               </a>
             </div>
 
-            {#if countryHeritage && countryHeritageMeta}
+            {#if resolvedTraditionBanner}
               <div class="cc-tradition-banner">
-                <ConceptVisualSvg variant={countryHeritage.id} compact={true} />
+                <ConceptVisualSvg variant={resolvedTraditionBanner.visualVariant} door={resolvedTraditionBanner.door} compact={true} />
                 <div class="cct-copy">
-                  <span class="cct-label">{d.heritageUi.traditionTestsLabel} <strong>{countryHeritageMeta.traditionLabel}</strong></span>
-                  <p class="cct-title">{countryHeritageMeta.chipTitle}</p>
-                  <p class="cct-dep">{countryHeritageMeta.dependencyLabel}</p>
+                  <span class="cct-label">{d.heritageUi.traditionTestsLabel} <strong>{resolvedTraditionBanner.traditionLabel}</strong></span>
+                  <p class="cct-title">{resolvedTraditionBanner.chipTitle}</p>
+                  <p class="cct-dep">{resolvedTraditionBanner.dependencyLabel}</p>
                 </div>
-                <a href={`${base}/traditions/${countryHeritage.slug}/`} class="cct-link">
+                <a href={resolvedTraditionBanner.href} class="cct-link">
                   {d.heritageUi.readArchiveLink} <span class="arrow-flip" aria-hidden="true">&rarr;</span>
                 </a>
               </div>

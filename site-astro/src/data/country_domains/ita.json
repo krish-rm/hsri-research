@@ -1,0 +1,971 @@
+{
+  "iso": "ITA",
+  "countryName": "Italy",
+  "countryTradition": {
+    "traditionLabel": {
+      "en": "Accademia dei Lincei & Bottega",
+      "es": "Accademia dei Lincei y bottega",
+      "ar": "أكاديمية دي لينتشي وتقليد الورشة الحرفية"
+    },
+    "era": "living",
+    "originRegion": {
+      "en": "Italy",
+      "es": "Italia",
+      "ar": "إيطاليا"
+    },
+    "originNote": {
+      "en": "Italy pairs the world's oldest scientific academy (Lincei) and living Bottega craft guilds with Terna power and Archivio Luce.",
+      "es": "Italia une la academia científica más antigua (Lincei) y el oficio bottega con la red Terna y Archivio Luce.",
+      "ar": "تجمع إيطاليا بين أقدم أكاديمية علمية (لينتشي) وحرفة الورشة الإيطالية وشبكة تيرنا للطاقة وأرشيف السينما."
+    },
+    "sources": [
+      {
+        "title": "Accademia Nazionale dei Lincei",
+        "url": "https://www.lincei.it/",
+        "note": "Historic scientific academy founded in 1603 advancing observational rigor and public science."
+      },
+      {
+        "title": "CNR Italian National Research Council",
+        "url": "https://www.cnr.it/en",
+        "note": "National public scientific network researching climate, energy, and digital reliability."
+      }
+    ]
+  },
+  "domains": {
+    "mysteries": {
+      "id": "ita-mysteries",
+      "door": "mysteries",
+      "icon": "chalkboard",
+      "doorTitle": {
+        "en": "Open Problems",
+        "es": "Problemas Abiertos",
+        "ar": "مشكلات مفتوحة"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Accademia dei Lincei & Bottega",
+        "es": "Accademia dei Lincei y bottega",
+        "ar": "أكاديمية دي لينتشي وتقليد الورشة الحرفية"
+      },
+      "chipTitle": {
+        "en": "Ground seismic and climate AI in open Lincei and CNR observation",
+        "es": "Anclar modelos sísmicos y climáticos en ciencia abierta",
+        "ar": "ترسيخ نماذج الزلازل والمناخ على رصد لينتشي المفتوح"
+      },
+      "title": {
+        "en": "Lincei & CNR observation: testing natural risk models",
+        "es": "Lincei y CNR: validar modelos ante riesgos reales",
+        "ar": "رصد لينتشي والمجلس الوطني: فحص نماذج المخاطر"
+      },
+      "summary": {
+        "en": "Forecasting algorithms scan Apennine fault data and Po Valley floods — until opaque certainty levels mislead municipal mayors.",
+        "es": "Modelos analizan fallas apeninas y crecidas del Po — hasta que certeza artificial confunde a alcaldías.",
+        "ar": "تحلل الخوارزميات صدوع الأبينيني وفيضانات نهر بو — حتى تضلل مستويات الثقة المصطنعة رؤساء البلديات."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Italy keeps 200h (8-day) offline endurance while discernment (39.2/100) lags behind benchmark bars, highlighting open science communication.",
+        "es": "Italia sostiene 200h (8 días) autónomas pero marca 39.2/100 en discernimiento, subrayando divulgación clara.",
+        "ar": "تحافظ إيطاليا على 200 ساعة صمود، غير أن التمحيص يسجل 39.2/100 ما يستدعي تواصلاً علمياً أوضح."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "discernment",
+        "secondary": "governance",
+        "dependencyLabel": {
+          "en": "Plain scientific error bars from CNR & Lincei for mayors and citizens",
+          "es": "Márgenes científicos claros de CNR y Lincei para ciudadanía",
+          "ar": "هوامش خطأ علمية واضحة للبلديات والمواطنين"
+        },
+        "safeguardChecklistIdx": 2
+      },
+      "atlasRefs": [
+        "SC-06",
+        "SC-14"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto listens to Galileo's Lincei heirs explain seismic probability honestly instead of selling fake earthquake countdown timers.",
+          "es": "Toto escucha a científicos explicar probabilidades sísmicas honestas en lugar de prometer cuentas atrás falsas.",
+          "ar": "يستمع توتو للعلماء يشرحون احتمالات الزلازل بصدق بدل تسويق مؤقتات تنبؤ وهمية."
+        },
+        "totoLine": {
+          "en": "Toto: Honest science beats fake certainty.",
+          "es": "Toto: Ciencia honesta vence certeza falsa.",
+          "ar": "توتو: العلم الصادق يتفوق على اليقين الزائف."
+        },
+        "transcript": {
+          "en": "Toto listens to Galileo's Lincei heirs explain seismic probability honestly instead of selling fake earthquake countdown timers.",
+          "es": "Toto escucha a científicos explicar probabilidades sísmicas honestas en lugar de prometer cuentas atrás falsas.",
+          "ar": "يستمع توتو للعلماء يشرحون احتمالات الزلازل بصدق بدل تسويق مؤقتات تنبؤ وهمية."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Sensationalist weather apps convert uncertain Mediterranean storm forecasts into viral panic charts for clicks.",
+          "es": "Aplicaciones sensacionalistas convierten previsiones inciertas en alertas virales alarmistas por clics.",
+          "ar": "تحوّل تطبيقات تجارية التوقعات الجوية غير المحسومة إلى إنذارات مثيرة للذعر سعياً وراء النقرات."
+        },
+        "transcript": {
+          "en": "Sensationalist weather apps convert uncertain Mediterranean storm forecasts into viral panic charts for clicks.",
+          "es": "Aplicaciones sensacionalistas convierten previsiones inciertas en alertas virales alarmistas por clics.",
+          "ar": "تحوّل تطبيقات تجارية التوقعات الجوية غير المحسومة إلى إنذارات مثيرة للذعر سعياً وراء النقرات."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do Italian research bodies uphold Lincei honesty during public hazard alerts?",
+          "es": "¿Cómo defienden las instituciones italianas la honestidad científica en alertas?",
+          "ar": "كيف تحافظ الهيئات البحثية الإيطالية على الأمانة العلمية في تنبيهات المخاطر؟"
+        },
+        "transcript": {
+          "en": "How do Italian research bodies uphold Lincei honesty during public hazard alerts?",
+          "es": "¿Cómo defienden las instituciones italianas la honestidad científica en alertas?",
+          "ar": "كيف تحافظ الهيئات البحثية الإيطالية على الأمانة العلمية في تنبيهات المخاطر؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Communicate clear probability intervals across CNR and civil briefings.",
+              "es": "Comunicar intervalos claros de probabilidad en boletines CNR.",
+              "ar": "عرض نطاقات احتمالية واضحة في نشرات المجلس الوطني للبحوث."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Open raw hydrological and seismic gauge records for independent review.",
+              "es": "Abrir registros brutos sísmicos e hídricos a revisión libre.",
+              "ar": "إتاحة سجلات الزلازل والأنهار الخام للمراجعة المستقلة."
+            },
+            "light": "Wisdom",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Include municipal school workshops explaining hazard uncertainty early.",
+              "es": "Sumar talleres escolares sobre cómo leer incertidumbre climática.",
+              "ar": "تنظيم ورش مدرسية مبكرة لفهم حدود عدم اليقين العلمي."
+            },
+            "light": "Foresight",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "In Galileo's Lincei spirit, stating clearly what science knows — and cannot yet predict — equips Italian towns to prepare wisely.",
+          "es": "Con el espíritu de Galileo en Lincei, decir qué sabe y qué aún ignora la ciencia prepara mejor cada municipio.",
+          "ar": "بروح غاليليو العلمية، يمكّن التصريح بما يعلمه العلم وما لا يزال قيد البحث البلدياتِ من الاستعداد الحكيم."
+        },
+        "actionCardTitle": {
+          "en": "Check official scientific bulletins behind weather headlines",
+          "es": "Consulta boletines científicos tras titulares de alerta",
+          "ar": "تحقق من النشرات العلمية وراء عناوين الطقس"
+        },
+        "actionCardStep": {
+          "en": "Look for CNR or Lincei explanatory notes rather than viral clickbait alerts before forwarding hazard messages.",
+          "es": "Busca notas explicativas del CNR o canales científicos públicos antes de reenviar alertas virales.",
+          "ar": "ابحث عن البيانات التفسيرية للمجلس الوطني للبحوث قبل إعادة نشر التحذيرات المثيرة."
+        },
+        "pledgeLabel": {
+          "en": "I'll verify scientific nuance before sharing alerts",
+          "es": "Verificaré matices científicos antes de reenviar avisos",
+          "ar": "سأتحقق من الدقة العلمية قبل مشاركة التنبيهات"
+        },
+        "transcript": {
+          "en": "In Galileo's Lincei spirit, stating clearly what science knows — and cannot yet predict — equips Italian towns to prepare wisely.",
+          "es": "Con el espíritu de Galileo en Lincei, decir qué sabe y qué aún ignora la ciencia prepara mejor cada municipio.",
+          "ar": "بروح غاليليو العلمية، يمكّن التصريح بما يعلمه العلم وما لا يزال قيد البحث البلدياتِ من الاستعداد الحكيم."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Accademia dei Lincei and CNR run open science education and geophysical research programs nationwide today.",
+          "es": "La Accademia dei Lincei y el CNR mantienen programas abiertos de educación e investigación en toda Italia hoy.",
+          "ar": "تُدير أكاديمية لينتشي والمجلس الوطني للبحوث برامج علمية وتثقيفية مفتوحة اليوم."
+        },
+        "observedMetric": null,
+        "source": "Accademia dei Lincei Science Stewardship",
+        "sourceUrl": "https://www.lincei.it/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "Accademia dei Lincei Science Stewardship",
+          "url": "https://www.lincei.it/",
+          "note": "National academy promoting honest empirical literacy since 1603."
+        },
+        {
+          "title": "CNR Research Infrastructure",
+          "url": "https://www.cnr.it/en",
+          "note": "National scientific network spanning Mediterranean earth, climate, and engineering labs."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Italy civic & scholarly review",
+        "es": "Abierto a revisión cívica en Italy",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Italy"
+      },
+      "status": "review_open"
+    },
+    "gadgets": {
+      "id": "ita-gadgets",
+      "door": "gadgets",
+      "icon": "pocket",
+      "doorTitle": {
+        "en": "Everyday Technologies",
+        "es": "Tecnologías Cotidianas",
+        "ar": "تقنيات يومية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Accademia dei Lincei & Bottega",
+        "es": "Accademia dei Lincei y bottega",
+        "ar": "أكاديمية دي لينتشي وتقليد الورشة الحرفية"
+      },
+      "chipTitle": {
+        "en": "Protect bottega machinery, trains, and island ferries offline",
+        "es": "Proteger talleres bottega, trenes y ferris sin red",
+        "ar": "حماية آلات الورش والقطارات والعبارات دون اتصال"
+      },
+      "title": {
+        "en": "Bottega & Terna backups: 200h local craft & grid agility",
+        "es": "Respaldo Bottega y Terna: 200h de oficio local",
+        "ar": "احتياطي الورشة وتيرنا: 200 ساعة مرونة محلية"
+      },
+      "summary": {
+        "en": "Precision CNC lathes in Emilia-Romagna and regional trains thrive on automation — until remote software locks stall workshop repairs.",
+        "es": "Tornos CNC en Emilia-Romaña y trenes rinden con cálculo — hasta que bloqueos remotos frenan talleres locales.",
+        "ar": "تعمل مخارط إميليا-رومانيا والقطارات الإقليمية بكفاءة — حتى تعيق الأقفال البعيدة صيانة الورش المحلية."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Italy sustains 200h (8-day) physical buffers while baseline infrastructure sits at 52.1/100 across north-south networks.",
+        "es": "Italia logra 200h (8 días) de respaldo físico, pero su infraestructura (52.1/100) exige equilibrio territorial.",
+        "ar": "تملك إيطاليا 200 ساعة صمود مادي، لكن البنية التحتية (52.1/100) تتطلب توازناً أقوى بين الأقاليم."
+      },
+      "shadowTag": "Dependence",
+      "binding": {
+        "primary": "infrastructure",
+        "secondary": "t_half",
+        "dependencyLabel": {
+          "en": "Local master-craft maintenance keys across Italian workshops and Terna hubs",
+          "es": "Llaves locales de mantenimiento en talleres italianos y nodos Terna",
+          "ar": "مفاتيح صيانة محلية داخل الورش الإيطالية ومحطات تيرنا"
+        },
+        "safeguardChecklistIdx": 1
+      },
+      "atlasRefs": [
+        "SC-19",
+        "SC-20"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto watches a Brescia toolmaker reload verified lathe curves from a local drive when regional fiber cables need splicing.",
+          "es": "Toto ve a un tornero en Brescia cargar planos verificados desde unidad local mientras reparan fibra óptica.",
+          "ar": "يشاهد توتو حرفياً في بريشيا يحمّل مخططات الخراطة من قرص محلي أثناء إصلاح كابل الألياف."
+        },
+        "totoLine": {
+          "en": "Toto: Bottega runs calmly offline.",
+          "es": "Toto: El taller opera estable offline.",
+          "ar": "توتو: الورشة تعمل بهدوء دون شبكة."
+        },
+        "transcript": {
+          "en": "Toto watches a Brescia toolmaker reload verified lathe curves from a local drive when regional fiber cables need splicing.",
+          "es": "Toto ve a un tornero en Brescia cargar planos verificados desde unidad local mientras reparan fibra óptica.",
+          "ar": "يشاهد توتو حرفياً في بريشيا يحمّل مخططات الخراطة من قرص محلي أثناء إصلاح كابل الألياف."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Vendor subscription locks disable precision workshop equipment and clinic dispensers if central billing links fail.",
+          "es": "Suscripciones en la nube desactivan tornos y dispensadores clínicos si falla el cobro o enlace remoto.",
+          "ar": "تعطل اشتراكات السحابة معدات الورش وصيدليات العيادات بمجرد انقطاع خادم التحقق المركزي."
+        },
+        "transcript": {
+          "en": "Vendor subscription locks disable precision workshop equipment and clinic dispensers if central billing links fail.",
+          "es": "Suscripciones en la nube desactivan tornos y dispensadores clínicos si falla el cobro o enlace remoto.",
+          "ar": "تعطل اشتراكات السحابة معدات الورش وصيدليات العيادات بمجرد انقطاع خادم التحقق المركزي."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How does Italy protect distributed Bottega ingenuity and transport hardware during outages?",
+          "es": "¿Cómo protege Italia el ingenio de sus botteghe y transporte ante cortes?",
+          "ar": "كيف تحمي إيطاليا إبداع ورشها اللامركزية ومعدات النقل وقت الانقطاع؟"
+        },
+        "transcript": {
+          "en": "How does Italy protect distributed Bottega ingenuity and transport hardware during outages?",
+          "es": "¿Cómo protege Italia el ingenio de sus botteghe y transporte ante cortes?",
+          "ar": "كيف تحمي إيطاليا إبداع ورشها اللامركزية ومعدات النقل وقت الانقطاع؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Ban remote kill-features on industrial machine tools and civic lifts.",
+              "es": "Prohibir bloqueos remotos en máquinas herramienta y transporte cívico.",
+              "ar": "حظر خاصية التعطيل عن بُعد في الآلات الصناعية والمواصلات."
+            },
+            "light": "Capability",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Pair small workshops and islands with battery storage via Terna guidelines.",
+              "es": "Dotar talleres e islas de almacenamiento con guía de red Terna.",
+              "ar": "دعم الورش والجزر ببطاريات تخزين متوافقة مع إرشادات الشبكة."
+            },
+            "light": "Foresight",
+            "shadow": "Power"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Preserve offline regional rail tickets and cash reserves in smaller towns.",
+              "es": "Conservar billetes físicos de tren y reservas locales en pueblos.",
+              "ar": "إبقاء التذاكر الورقية والدفع النقدي متاحين في البلدات."
+            },
+            "light": "Fairness",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Keeping tools repairable inside local botteghe ensures small family workshops remain engines of Italian endurance.",
+          "es": "Conservar máquinas reparables dentro de cada bottega vuelve a los talleres familiares pilares de resiliencia.",
+          "ar": "يحافظ إبقاء الأدوات قابلة للإصلاح داخل الورش المحلية على متانة الصناعة العائلية الإيطالية."
+        },
+        "actionCardTitle": {
+          "en": "Keep offline backup plans for family workshops & travel",
+          "es": "Prepara respaldo sin red para tu taller o viajes",
+          "ar": "أعدّ خطة بديلة دون اتصال لعملك وتنقلك"
+        },
+        "actionCardStep": {
+          "en": "Store manual tool guides, regional train numbers, and household emergency info on paper away from phone-only clouds.",
+          "es": "Guarda manuales básicos, teléfonos de transporte local y datos médicos fuera del móvil.",
+          "ar": "احتفظ بالأدلة الأساسية وأرقام الطوارئ والمواصلات ورقياً بعيداً عن الهاتف."
+        },
+        "pledgeLabel": {
+          "en": "I'll back local repairability in daily hardware",
+          "es": "Respaldaré equipos reparables localmente",
+          "ar": "سأدعم قابلية الإصلاح المحلية في المعدات اليومية"
+        },
+        "transcript": {
+          "en": "Keeping tools repairable inside local botteghe ensures small family workshops remain engines of Italian endurance.",
+          "es": "Conservar máquinas reparables dentro de cada bottega vuelve a los talleres familiares pilares de resiliencia.",
+          "ar": "يحافظ إبقاء الأدوات قابلة للإصلاح داخل الورش المحلية على متانة الصناعة العائلية الإيطالية."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Italy's Ministry of Infrastructure and Terna coordinate ongoing grid modernization and island storage reserves today.",
+          "es": "El Ministerio de Infraestructura y Terna impulsan modernización de red y reservas en islas hoy.",
+          "ar": "تنسق وزارة البنية التحتية وشبكة تيرنا تحديث الشبكة واحتياطيات الجزر اليوم."
+        },
+        "observedMetric": null,
+        "source": "Terna National Grid Resilience",
+        "sourceUrl": "https://www.terna.it/en",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "Terna National Grid Resilience",
+          "url": "https://www.terna.it/en",
+          "note": "Transmission operator reinforcing renewable storage and regional grid continuity."
+        },
+        {
+          "title": "MIT Ministry of Infrastructure & Transport",
+          "url": "https://www.mit.gov.it/",
+          "note": "Public authority governing rail, port, and resilient Italian transport networks."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Italy civic & scholarly review",
+        "es": "Abierto a revisión cívica en Italy",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Italy"
+      },
+      "status": "review_open"
+    },
+    "epic": {
+      "id": "ita-epic",
+      "door": "epic",
+      "icon": "eye",
+      "doorTitle": {
+        "en": "Transformative Powers",
+        "es": "Poderes Transformadores",
+        "ar": "قدرات تحولية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Accademia dei Lincei & Bottega",
+        "es": "Accademia dei Lincei y bottega",
+        "ar": "أكاديمية دي لينتشي وتقليد الورشة الحرفية"
+      },
+      "chipTitle": {
+        "en": "Upgrade SME craft districts rather than leaving family firms behind",
+        "es": "Actualizar distritos pymes cuidando empresas familiares",
+        "ar": "تحديث التجمعات الحرفية دون تهميش الشركات العائلية"
+      },
+      "title": {
+        "en": "Distretti industriali bridges: passing craft into new tools",
+        "es": "Puente de distritos: unir oficio y nueva técnica",
+        "ar": "جسور المناطق الصناعية: نقل الحرفة إلى أدوات المستقبل"
+      },
+      "summary": {
+        "en": "Italy's design, accounting, and legal networks face fast workflow automation — risking widening north-south livelihood gaps.",
+        "es": "Diseño, contabilidad y redes pymes enfrentan automatización rápida — con riesgo de ampliar brechas territoriales.",
+        "ar": "تواجه شبكات التصميم والمحاسبة والقانون أتمتة متسارعة — ما يهدد بتوسيع الفجوة بين المناطق."
+      },
+      "honestyLabel": "Possible soon",
+      "honestyNote": {
+        "en": "Italy clears the 200h endurance line yet sits below cutoffs on infrastructure, discernment, governance (31.8), and P8 cushion (17/100).",
+        "es": "Italia supera 200h pero está bajo umbrales en base, criterio, gobernanza (31.8) y colchón laboral (17/100).",
+        "ar": "تجتاز إيطاليا حاجز 200 ساعة، غير أن الحوكمة (31.8) ووسادة المعيشة (17/100) تحتاجان تحصيناً جاداً."
+      },
+      "shadowTag": "Control",
+      "binding": {
+        "primary": "p8_post_labor",
+        "secondary": "governance",
+        "dependencyLabel": {
+          "en": "Shared regional training consortia for Italian SMEs and apprentices",
+          "es": "Consorcios regionales de formación para pymes y aprendices",
+          "ar": "تجمعات تدريب إقليمية مشتركة للمؤسسات الصغيرة والمتدربين"
+        },
+        "safeguardChecklistIdx": 4
+      },
+      "atlasRefs": [
+        "SC-09",
+        "SC-12"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto watches a Naples textile cooperative pool public training grants so seamstresses direct precision pattern software instead of losing pay.",
+          "es": "Toto ve a un taller en Nápoles usar becas públicas para que modistas dirijan el diseño digital sin perder ingresos.",
+          "ar": "يرى توتو تعاونية نسيج في نابولي تستفيد من منحة عامة لتتولى الخياطات توجيه برامج القص بدل فقدان عملهن."
+        },
+        "totoLine": {
+          "en": "Toto: Craft guild leads the software.",
+          "es": "Toto: El taller dirige la herramienta.",
+          "ar": "توتو: الحرفيون يقودون الأداة."
+        },
+        "transcript": {
+          "en": "Toto watches a Naples textile cooperative pool public training grants so seamstresses direct precision pattern software instead of losing pay.",
+          "es": "Toto ve a un taller en Nápoles usar becas públicas para que modistas dirijan el diseño digital sin perder ingresos.",
+          "ar": "يرى توتو تعاونية نسيج في نابولي تستفيد من منحة عامة لتتولى الخياطات توجيه برامج القص بدل فقدان عملهن."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Fragmented public portals bury SME retraining vouchers behind complex jargon while layoffs hit smaller provinces first.",
+          "es": "Portales fragmentados esconden ayudas de formación pymes tras burocracia densa mientras caen empleos provinciales.",
+          "ar": "تُغرق البوابات المعقدة منح التدريب خلف إجراءات شاقة بينما يتضرر العاملون في المحافظات أولاً."
+        },
+        "transcript": {
+          "en": "Fragmented public portals bury SME retraining vouchers behind complex jargon while layoffs hit smaller provinces first.",
+          "es": "Portales fragmentados esconden ayudas de formación pymes tras burocracia densa mientras caen empleos provinciales.",
+          "ar": "تُغرق البوابات المعقدة منح التدريب خلف إجراءات شاقة بينما يتضرر العاملون في المحافظات أولاً."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do Italy's industrial districts keep generational craft workers leading technological change?",
+          "es": "¿Cómo mantienen los distritos italianos al artesano al frente del cambio técnico?",
+          "ar": "كيف تُبقي المناطق الصناعية الإيطالية الحرفيين المتوارثين في قيادة التغيير التقني؟"
+        },
+        "transcript": {
+          "en": "How do Italy's industrial districts keep generational craft workers leading technological change?",
+          "es": "¿Cómo mantienen los distritos italianos al artesano al frente del cambio técnico?",
+          "ar": "كيف تُبقي المناطق الصناعية الإيطالية الحرفيين المتوارثين في قيادة التغيير التقني؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Deliver simple single-stop transition vouchers through municipal guilds.",
+              "es": "Entregar bonos simples de transición vía gremios locales.",
+              "ar": "تقديم قسائم انتقال مبسطة عبر نقابات الحرف البلدية."
+            },
+            "light": "Fairness",
+            "shadow": "Control"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Pair youth digital apprenticeships with elder master artisans statewide.",
+              "es": "Unir aprendices digitales jóvenes con maestros artesanos.",
+              "ar": "ربط المتدربين الشباب بأساتذة الحرف المخضرمين في كل إقليم."
+            },
+            "light": "Wisdom",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Require plain-Italian human appeal channels for civic employment portals.",
+              "es": "Garantizar atención humana clara en portales públicos de empleo.",
+              "ar": "توفير مراجعة بشرية بلغة إيطالية واضحة في بوابات التوظيف."
+            },
+            "light": "Clarity",
+            "shadow": "Power"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Pairing young software skill with elder Bottega wisdom inside municipal guilds protects livelihoods north to south.",
+          "es": "Unir destreza joven y maestría bottega en gremios municipales protege el sustento de norte a sur.",
+          "ar": "يحفظ دمج مهارة الشباب بحكمة الأساتذة في النقابات المحلية الأرزاق من الشمال إلى الجنوب."
+        },
+        "actionCardTitle": {
+          "en": "Identify shared craft & digital skills in your town",
+          "es": "Conoce talleres locales donde compartir oficios",
+          "ar": "تعرّف على الورش المحلية التي تدمج الحرفة بالمهارة الرقمية"
+        },
+        "actionCardStep": {
+          "en": "Support neighborhood repair cafés, artisan cooperatives, or community adult classes bridging physical skill and new tech.",
+          "es": "Apoya talleres vecinales, cooperativas artesanales o aulas municipales que unan oficio y nuevas herramientas.",
+          "ar": "ادعم تعاونيات الحرفيين ومقاهي الإصلاح المحلية التي تجمع الخبرة اليدوية بالأدوات الحديثة."
+        },
+        "pledgeLabel": {
+          "en": "I'll back human-led craft and SME transitions",
+          "es": "Apoyaré transiciones lideradas por oficios y pymes",
+          "ar": "سأدعم تحولات تقنية تقودها الحرف والمنشآت الصغيرة"
+        },
+        "transcript": {
+          "en": "Pairing young software skill with elder Bottega wisdom inside municipal guilds protects livelihoods north to south.",
+          "es": "Unir destreza joven y maestría bottega en gremios municipales protege el sustento de norte a sur.",
+          "ar": "يحفظ دمج مهارة الشباب بحكمة الأساتذة في النقابات المحلية الأرزاق من الشمال إلى الجنوب."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Possible soon",
+        "reason": {
+          "en": "CNR socioeconomic research and Italian technical hubs actively examine SME craft adaptation across regions today.",
+          "es": "El CNR y centros técnicos italianos analizan hoy la adaptación de pymes y distritos en todas las regiones.",
+          "ar": "تدرس أبحاث المجلس الوطني والمراكز التقنية الإيطالية تكيف المؤسسات الصغيرة عبر الأقاليم اليوم."
+        },
+        "observedMetric": null,
+        "source": "CNR Economic & Industrial Transition",
+        "sourceUrl": "https://www.cnr.it/en",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "CNR Economic & Industrial Transition",
+          "url": "https://www.cnr.it/en",
+          "note": "Research studying Italy's regional SMEs, skills, and technological resilience."
+        },
+        {
+          "title": "MIT Territorial Infrastructure Access",
+          "url": "https://www.mit.gov.it/",
+          "note": "Connecting southern and northern provincial economies through reliable corridors."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Italy civic & scholarly review",
+        "es": "Abierto a revisión cívica en Italy",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Italy"
+      },
+      "status": "review_open"
+    },
+    "movie": {
+      "id": "ita-movie",
+      "door": "movie",
+      "icon": "frame",
+      "doorTitle": {
+        "en": "Culture & Creativity",
+        "es": "Cultura y Creatividad",
+        "ar": "الثقافة والإبداع"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Accademia dei Lincei & Bottega",
+        "es": "Accademia dei Lincei y bottega",
+        "ar": "أكاديمية دي لينتشي وتقليد الورشة الحرفية"
+      },
+      "chipTitle": {
+        "en": "Safeguard Archivio Luce and Italy's cinema heritage from deep distortion",
+        "es": "Cuidar Archivio Luce y cine italiano ante distorsiones",
+        "ar": "حماية أرشيف لوتشي والسينما الإيطالية من التزييف"
+      },
+      "title": {
+        "en": "Archivio Luce & Cinecittà: authentic historical film memory",
+        "es": "Archivio Luce y Cinecittà: memoria cinematográfica fiel",
+        "ar": "أرشيف لوتشي وشينيتشيتا: ذاكرة سينمائية موثقة"
+      },
+      "summary": {
+        "en": "Generative editors colorize, re-dub, and fabricate classic Italian newsreels — blurring documented civic history at Cinecittà.",
+        "es": "Editores generan noticiarios italianos falsos y redoblan clásicos — difuminando la historia real en Cinecittà.",
+        "ar": "تُلون الأدوات المقاطع وتعيد دبلجة واختلاق أخبار إيطالية كلاسيكية — ما يطمس التاريخ الموثق."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Cinecittà's Archivio Luce keeps verifiable reels; Italy's 39.2/100 discernment score shows why visual provenance badges matter.",
+        "es": "Archivio Luce preserva rollos verificables; el 39.2/100 en discernimiento muestra lo urgente del etiquetado visual.",
+        "ar": "يحفظ أرشيف لوتشي الأشرطة الموثقة، ويبين مؤشر التمحيص (39.2) أهمية شارات التوثيق البصري."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "discernment",
+        "secondary": "governance",
+        "dependencyLabel": {
+          "en": "Authentic Archivio Luce film reel Provenance Tags & school literacy",
+          "es": "Etiquetas reales Archivio Luce y lectura audiovisual escolar",
+          "ar": "وسوم مصدر أصلية من أرشيف لوتشي وتربية إعلامية مدرسية"
+        },
+        "safeguardChecklistIdx": 2
+      },
+      "atlasRefs": [
+        "SC-17",
+        "SC-18"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto screens a documentary clip where a corner seal shows exact Cinecittà archive catalog dates versus synthetic transitions.",
+          "es": "Toto proyecta un documental con sello claro de catálogo Cinecittà separando metraje real de recreación.",
+          "ar": "يعرض توتو فيلماً وثائقياً يحمل ختم فهرس شينيتشيتا ليميز اللقطة التاريخية الحقيقية عن أي محاكاة."
+        },
+        "totoLine": {
+          "en": "Toto: Original newsreel clearly marked.",
+          "es": "Toto: Noticiario real marcado con claridad.",
+          "ar": "توتو: الفيلم الوثائقي الأصلي مميّز بوضوح."
+        },
+        "transcript": {
+          "en": "Toto screens a documentary clip where a corner seal shows exact Cinecittà archive catalog dates versus synthetic transitions.",
+          "es": "Toto proyecta un documental con sello claro de catálogo Cinecittà separando metraje real de recreación.",
+          "ar": "يعرض توتو فيلماً وثائقياً يحمل ختم فهرس شينيتشيتا ليميز اللقطة التاريخية الحقيقية عن أي محاكاة."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Synthetic social clips pass off invented postwar street interviews as vintage Rome newsreels, misleading viewers online.",
+          "es": "Vídeos sintéticos hacen pasar entrevistas inventadas por noticiarios de Roma antiguos en redes sociales.",
+          "ar": "تُمرر مقاطع مصطنعة لقاءات وهمية على أنها شريط إخباري قديم من روما فتضلل المشاهدين."
+        },
+        "transcript": {
+          "en": "Synthetic social clips pass off invented postwar street interviews as vintage Rome newsreels, misleading viewers online.",
+          "es": "Vídeos sintéticos hacen pasar entrevistas inventadas por noticiarios de Roma antiguos en redes sociales.",
+          "ar": "تُمرر مقاطع مصطنعة لقاءات وهمية على أنها شريط إخباري قديم من روما فتضلل المشاهدين."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do cultural archives protect living visual journalism and regional Italian voices?",
+          "es": "¿Cómo protegen los archivos el periodismo visual y lenguas regionales italianas?",
+          "ar": "كيف تحمي الأرشيفات الصحافة البصرية واللهجات الإقليمية الإيطالية؟"
+        },
+        "transcript": {
+          "en": "How do cultural archives protect living visual journalism and regional Italian voices?",
+          "es": "¿Cómo protegen los archivos el periodismo visual y lenguas regionales italianas?",
+          "ar": "كيف تحمي الأرشيفات الصحافة البصرية واللهجات الإقليمية الإيطالية؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Require unmistakable visual tags separating archival Cinecittà reels from synthesis.",
+              "es": "Exigir sellos claros entre metraje real Cinecittà y síntesis.",
+              "ar": "اشتراط شارة لا لبس فيها تفصل لقطات الأرشيف الحقيقية عن المحاكاة."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Archive regional Sicilian, Neapolitan, and Venetian oral arts openly.",
+              "es": "Preservar artes orales en siciliano, napolitano y véneto.",
+              "ar": "توثيق الفنون الشفهية بالصقلية والنابولية والفينيسية علناً."
+            },
+            "light": "Wisdom",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Include source-checking games inside middle and high school media curricula.",
+              "es": "Incluir juegos de verificación de archivo en institutos.",
+              "ar": "إدراج تدريبات فحص المصادر البصرية في المدارس الثانوية."
+            },
+            "light": "Foresight",
+            "shadow": "Control"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Visible archive seals turn every screen — cinema or phone — into a school for visual truth rather than viral illusion.",
+          "es": "Sellos visibles de archivo vuelven cada pantalla escuela de verdad visual y no de ilusión viral.",
+          "ar": "تحول أختام الأرشيف الظاهرة كل شاشة إلى مدرسة للصدق البصري لا للخداع الشائع."
+        },
+        "actionCardTitle": {
+          "en": "Check provenance tags on historical clips online",
+          "es": "Comprueba sellos de archivo en vídeos históricos",
+          "ar": "تأكد من وسم الأرشيف في المقاطع التاريخية"
+        },
+        "actionCardStep": {
+          "en": "Before sharing historical clips online, trace the holding archive (such as Archivio Luce at cinecitta.com) for date and author.",
+          "es": "Antes de compartir clips históricos, comprueba fecha y archivo original en fuentes como cinecitta.com.",
+          "ar": "قبل مشاركة أي مقطع تاريخي، تحقق من تاريخه وأرشيفه المالك مثل موقع cinecitta.com."
+        },
+        "pledgeLabel": {
+          "en": "I'll verify vintage visuals against archives",
+          "es": "Contrastaré imágenes históricas con archivos reales",
+          "ar": "سأطابق المواد البصرية التاريخية بالأرشيفات الحقيقية"
+        },
+        "transcript": {
+          "en": "Visible archive seals turn every screen — cinema or phone — into a school for visual truth rather than viral illusion.",
+          "es": "Sellos visibles de archivo vuelven cada pantalla escuela de verdad visual y no de ilusión viral.",
+          "ar": "تحول أختام الأرشيف الظاهرة كل شاشة إلى مدرسة للصدق البصري لا للخداع الشائع."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Cinecittà's historic Archivio Luce maintains public visual archives safeguarding Italian cinema and memory today.",
+          "es": "El Archivio Luce en Cinecittà custodia hoy memoria fílmica y noticiarios históricos en toda Italia.",
+          "ar": "يصون أرشيف لوتشي التاريخي في شينيتشيتا ذاكرة السينما والأفلام الإيطالية علناً اليوم."
+        },
+        "observedMetric": null,
+        "source": "Cinecittà & Archivio Luce",
+        "sourceUrl": "https://cinecitta.com/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "Cinecittà & Archivio Luce",
+          "url": "https://cinecitta.com/",
+          "note": "Historic Italian film and documentary institution preserving visual provenance."
+        },
+        {
+          "title": "Accademia dei Lincei Cultural Heritage",
+          "url": "https://www.lincei.it/",
+          "note": "Scholarly stewardship defending historical documentary integrity."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Italy civic & scholarly review",
+        "es": "Abierto a revisión cívica en Italy",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Italy"
+      },
+      "status": "review_open"
+    },
+    "world": {
+      "id": "ita-world",
+      "door": "world",
+      "icon": "lamp",
+      "doorTitle": {
+        "en": "Public Good",
+        "es": "Bien Público",
+        "ar": "الصالح العام"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Accademia dei Lincei & Bottega",
+        "es": "Accademia dei Lincei y bottega",
+        "ar": "أكاديمية دي لينتشي وتقليد الورشة الحرفية"
+      },
+      "chipTitle": {
+        "en": "Modernize Italian aqueducts, rails, and Mediterranean grids openly",
+        "es": "Modernizar acueductos, trenes y red con control",
+        "ar": "تحديث قنوات المياه والسكك والشبكات المتوسطية بشفافية"
+      },
+      "title": {
+        "en": "Terna & Po river safety: transparent infrastructure renewal",
+        "es": "Terna y río Po: renovación transparente de red",
+        "ar": "أمان تيرنا ونهر بو: تجديد شفاف للبنية التحتية"
+      },
+      "summary": {
+        "en": "Smart leak sensors scan ancient aqueducts and Terna transmission lines — until opaque municipal contracts stall repairs.",
+        "es": "Sensores vigilan acueductos y líneas Terna — hasta que contratos opacos retrasan obras urgentes.",
+        "ar": "تراقب الحساسات القنوات المائية وخطوط تيرنا — حتى تعطل العقود غير الشفافة أعمال الصيانة العاجلة."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Italy pairs 200h physical durability with lower infrastructure (52.1) and governance (31.8) marks — making open works accountability essential.",
+        "es": "Italia une 200h autónomas con retos de base (52.1) y gobernanza (31.8): transparencia en obras es clave.",
+        "ar": "تجمع إيطاليا 200 ساعة صمود مع فجوات في البنية (52.1) والحوكمة (31.8)، مما يجعل شفافية المشاريع أساسية."
+      },
+      "shadowTag": "Power",
+      "binding": {
+        "primary": "governance",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "Open municipal procurement and civic maintenance dashboards across regions",
+          "es": "Contratación municipal abierta y paneles locales de mantenimiento",
+          "ar": "مشتريات بلدية مفتوحة ولوحات صيانة مدنية عبر الأقاليم"
+        },
+        "safeguardChecklistIdx": 3
+      },
+      "atlasRefs": [
+        "SC-19",
+        "SC-21"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto checks Palermo water-main sensor alerts published directly on municipal notice boards so neighbors trace actual repairs.",
+          "es": "Toto revisa avisos de fugas en Palermo publicados en tablones abiertos para que vecinos sigan cada reparación.",
+          "ar": "يتحقق توتو من نشر تنبيهات أعطال أنابيب المياه في باليرمو علناً ليتابع الجيران الإصلاح الفعلي."
+        },
+        "totoLine": {
+          "en": "Toto: Pipe repair progress visible locally.",
+          "es": "Toto: Avance de obra visible al barrio.",
+          "ar": "توتو: تقدم الإصلاح ظاهر للحي."
+        },
+        "transcript": {
+          "en": "Toto checks Palermo water-main sensor alerts published directly on municipal notice boards so neighbors trace actual repairs.",
+          "es": "Toto revisa avisos de fugas en Palermo publicados en tablones abiertos para que vecinos sigan cada reparación.",
+          "ar": "يتحقق توتو من نشر تنبيهات أعطال أنابيب المياه في باليرمو علناً ليتابع الجيران الإصلاح الفعلي."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Automated road and bridge scoring tools stay behind closed vendor dashboards, letting structural warnings age unread.",
+          "es": "Herramientas de inspección de puentes quedan en paneles privados y dejan envejecer avisos críticos.",
+          "ar": "تبقى تقارير فحص الجسور والطرق حبيسة لوحات خاصة فتتقادم التحذيرات الخطيرة دون تحرك."
+        },
+        "transcript": {
+          "en": "Automated road and bridge scoring tools stay behind closed vendor dashboards, letting structural warnings age unread.",
+          "es": "Herramientas de inspección de puentes quedan en paneles privados y dejan envejecer avisos críticos.",
+          "ar": "تبقى تقارير فحص الجسور والطرق حبيسة لوحات خاصة فتتقادم التحذيرات الخطيرة دون تحرك."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How can transparent governance strengthen Italy's bridges, water pipes, and Terna clean grids?",
+          "es": "¿Cómo fortalece la transparencia puentes, acueductos y redes Terna en Italia?",
+          "ar": "كيف تعزز الحوكمة الشفافة أمان الجسور وقنوات المياه وشبكة تيرنا في إيطاليا؟"
+        },
+        "transcript": {
+          "en": "How can transparent governance strengthen Italy's bridges, water pipes, and Terna clean grids?",
+          "es": "¿Cómo fortalece la transparencia puentes, acueductos y redes Terna en Italia?",
+          "ar": "كيف تعزز الحوكمة الشفافة أمان الجسور وقنوات المياه وشبكة تيرنا في إيطاليا؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Mandate public open repair logs across roads, aqueducts, and grid contractors.",
+              "es": "Exigir bitácoras públicas de reparación en agua, vías y red.",
+              "ar": "إلزام نشر سجلات الصيانة علناً لمقاولي الطرق والمياه والشبكات."
+            },
+            "light": "Clarity",
+            "shadow": "Power"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Ensure Protezione Civile volunteer networks keep independent FM radio.",
+              "es": "Asegurar radio FM independiente en redes de Protección Civil.",
+              "ar": "تأمين ترددات راديو مستقلة لشبكات الحماية المدنية التطوعية."
+            },
+            "light": "Capability",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Channel European transition funds transparently into southern pipe & rail renewal.",
+              "es": "Invertir fondos de transición con transparencia en redes del sur.",
+              "ar": "توجيه أموال التحديث بشفافية لتجديد شبكات المياه والسكك في الجنوب."
+            },
+            "light": "Fairness",
+            "shadow": "Control"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Opening infrastructure maintenance logs to civic scrutiny connects engineering pride with measurable everyday trust.",
+          "es": "Abrir bitácoras de mantenimiento al control cívico une orgullo técnico con confianza cotidiana medible.",
+          "ar": "يربط فتح سجلات صيانة البنية التحتية للرقابة المدنية الفخر الهندسي بالثقة اليومية."
+        },
+        "actionCardTitle": {
+          "en": "Track one local public works or civil alert portal",
+          "es": "Consulta un portal abierto de obras o Protección Civil",
+          "ar": "تابع بوابة محلية لصيانة المرافق أو الحماية المدنية"
+        },
+        "actionCardStep": {
+          "en": "Bookmark your city's civil protection notices and review Terna grid updates at terna.it or mit.gov.it.",
+          "es": "Guarda avisos municipales de Protección Civil y consulta transparencia de red en terna.it o mit.gov.it.",
+          "ar": "احفظ تنبيهات الحماية المدنية في مدينتك وتابع تحديثات الشبكة والنقل الرسمية."
+        },
+        "pledgeLabel": {
+          "en": "I'll back open accountability in public works",
+          "es": "Apoyaré transparencia abierta en obras públicas",
+          "ar": "سأدعم المساءلة المفتوحة في الأشغال العامة"
+        },
+        "transcript": {
+          "en": "Opening infrastructure maintenance logs to civic scrutiny connects engineering pride with measurable everyday trust.",
+          "es": "Abrir bitácoras de mantenimiento al control cívico une orgullo técnico con confianza cotidiana medible.",
+          "ar": "يربط فتح سجلات صيانة البنية التحتية للرقابة المدنية الفخر الهندسي بالثقة اليومية."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Terna and MIT publish national grid resilience and public transport infrastructure planning across Italy today.",
+          "es": "Terna y el Ministerio publican hoy planes abiertos de resiliencia eléctrica y de transporte en Italia.",
+          "ar": "تنشر تيرنا ووزارة النقل خطط مرونة الشبكة والمواصلات الوطنية علناً اليوم."
+        },
+        "observedMetric": null,
+        "source": "Terna Open Grid Development",
+        "sourceUrl": "https://www.terna.it/en",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "Terna Open Grid Development",
+          "url": "https://www.terna.it/en",
+          "note": "Transparent reporting on Italy's grid adequacy and Mediterranean interconnectors."
+        },
+        {
+          "title": "MIT Infrastructure Monitoring",
+          "url": "https://www.mit.gov.it/",
+          "note": "Public ministry standards governing bridges, waterworks, and rail continuity."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Italy civic & scholarly review",
+        "es": "Abierto a revisión cívica en Italy",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Italy"
+      },
+      "status": "review_open"
+    }
+  }
+}

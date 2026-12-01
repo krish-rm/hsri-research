@@ -12,6 +12,7 @@ import { buildCountryWidgetCatalog } from '../lib/countryData';
 import { COUNTRY_SKIES } from '../lib/countrySkies';
 import { ISO3_TO_ISO2, getLocaleMeta, type LocaleCode } from '../i18n/locales';
 import heritageIndex from '../data/heritage/index.json';
+import { getAllCountryDomainPacksServer, getCountryTraditionsMapForLocaleServer } from '../lib/countryDomainsServer';
 import { SERVER_DICTS, SERVER_STORIES } from '../i18n/registry';
 import {
   buildHomeJsonLd,
@@ -111,7 +112,7 @@ for (const c of fullCountryCatalog) {
 }
 const autoTraditions: Record<string, string> = {};
 for (const h of heritageIndex) {
-  const packLabel = activeStoryPack?.heritageMeta?.[h.id]?.traditionLabel;
+  const packLabel = activeStoryPack?.heritage?.[h.id]?.traditionLabel;
   const baseLabel =
     lang === 'es' ? h.traditionLabel.es : lang === 'ar' ? h.traditionLabel.ar : h.traditionLabel.en;
   const localizedLabel = packLabel || baseLabel || h.traditionLabel.en;
@@ -119,6 +120,12 @@ for (const h of heritageIndex) {
     if (!autoTraditions[iso]) autoTraditions[iso] = localizedLabel;
   }
 }
+const studiedCountryPacks = getAllCountryDomainPacksServer();
+const perCountryTraditions = getCountryTraditionsMapForLocaleServer(lang);
+for (const [iso, label] of Object.entries(perCountryTraditions)) {
+  if (label) autoTraditions[iso] = label;
+}
+const totalTraditionCount = studiedCountryPacks.length > 0 ? studiedCountryPacks.length : heritageIndex.length;
 const geoData = {
   lang,
   rows: autoSkyRows,
@@ -254,6 +261,7 @@ const geoData = {
       ssrLocale={lang}
       ssrDict={doorsSsrDict}
       ssrStoryOverlay={activeStoryPack}
+      traditionCount={totalTraditionCount}
     />
 
     <!-- STEP 3: COMPACT COUNTRY READINESS SNAPSHOT -->

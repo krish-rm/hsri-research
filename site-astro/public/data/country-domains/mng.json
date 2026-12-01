@@ -1,0 +1,976 @@
+{
+  "iso": "MNG",
+  "countryName": "Mongolia",
+  "countryTradition": {
+    "traditionLabel": {
+      "en": "Ger Felt Framing, Morin Khuur & Steppe Dzud Lore",
+      "es": "Armazón de ger, morin khuur y saber ante el dzud",
+      "ar": "خيمة الغير وآلة مورين خور ومعرفة شتاء الدزود"
+    },
+    "era": "living",
+    "originRegion": {
+      "en": "Mongolia",
+      "es": "Mongolia",
+      "ar": "منغوليا"
+    },
+    "originNote": {
+      "en": "Mongolia unites felt-wrapped timber Ger homes built for winter dzud freezes and Morin Khuur lore with 1212.mn statistics and National Library.",
+      "es": "Mongolia une viviendas de fieltro Ger contra heladas dzud y el laúd morin khuur con 1212.mn y la Biblioteca Nacional.",
+      "ar": "تجمع منغوليا خيام الغير العازلة لصقيع الدزود وآلة المورين خور مع إحصاءات 1212 والمكتبة الوطنية."
+    },
+    "sources": [
+      {
+        "title": "National Library of Mongolia",
+        "url": "https://www.nationallibrary.mn/",
+        "note": "Preserving vertical Mongolian scripts, woodblock sutras, and digital classics."
+      },
+      {
+        "title": "National Statistics Office of Mongolia (1212)",
+        "url": "https://www.1212.mn/",
+        "note": "Publishing aimag livestock, fodder reserves, energy, and winter-dzud data."
+      },
+      {
+        "title": "WHO Mongolia Health Overview",
+        "url": "https://www.who.int/countries/mng",
+        "note": "Supporting soum health centers, cold-weather maternal care, and safe water."
+      }
+    ]
+  },
+  "domains": {
+    "mysteries": {
+      "id": "mng-mysteries",
+      "door": "mysteries",
+      "icon": "chalkboard",
+      "doorTitle": {
+        "en": "Open Problems",
+        "es": "Problemas Abiertos",
+        "ar": "مشكلات مفتوحة"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Ger Felt Framing, Morin Khuur & Steppe Dzud Lore",
+        "es": "Armazón de ger, morin khuur y saber ante el dzud",
+        "ar": "خيمة الغير وآلة مورين خور ومعرفة شتاء الدزود"
+      },
+      "chipTitle": {
+        "en": "Verify dzud freezes, snow depth & stats via 1212.mn",
+        "es": "Validar heladas dzud, nieve y datos en 1212.mn y OMS",
+        "ar": "التحقق من موجات الدزود والثلوج عبر 1212 وWHO"
+      },
+      "title": {
+        "en": "Steppe Dzud & Selenge Physics: aimag truth first",
+        "es": "Física del dzud y Selengá: datos reales primero",
+        "ar": "فيزياء شتاء الدزود ونهر سيلينغي: القياس أولاً"
+      },
+      "summary": {
+        "en": "Severe winter dzud ice-crusts blocking grazing across Zavkhan and Sukhbaatar alongside dust winds demand crisp aimag records.",
+        "es": "Heladas severas dzud en Zavkhan y Sukhbaatar junto a vientos polvorientos exigen registros veraces por aimag.",
+        "ar": "يتطلب تجمد الدزود القاسي على المراعي وعواصف الغبار الربيعية سجلاتٍ واضحةً ودقيقةً على مستوى الأيماغ."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Regional Coverage (2 of 4 baseline pillars tracked in Mongolia); comprehensive empirical readiness scoring awaits testing.",
+        "es": "Cobertura regional (2 de 4 pilares base observados en Mongolia); la nota empírica integral aguarda evaluación.",
+        "ar": "تغطية إقليمية (ركيزتان من أربع في منغوليا)؛ والتقييم الشامل ينتظر الدراسة الكاملة."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "discernment",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "NSO 1212.mn aimag tables paired with soum emergency radio checks",
+          "es": "Series por aimag de 1212.mn junto a reportes radiales locales por soum",
+          "ar": "جداول 1212 الإقليمية مقترنةً بتقارير المراكز والراديو المحلي"
+        },
+        "safeguardChecklistIdx": 2
+      },
+      "atlasRefs": [
+        "SC-06",
+        "SC-14"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto reads a winter fodder reserve release at 1212.mn beside a Dornod herder logging real pasture snow crust cleanly.",
+          "es": "Toto consulta reservas invernales de forraje en 1212.mn junto a un pastor de Dornod midiendo hielo en pastos.",
+          "ar": "يراجع توتو نشرة احتياطي العلف في 1212.mn بجانب راعٍ في دورنود يفحص قشرة الثلج بالمراعي."
+        },
+        "totoLine": {
+          "en": "Toto: Aimag fodder stats & snow checks matched.",
+          "es": "Toto: Cifras de forraje 1212.mn y campo coincidieron.",
+          "ar": "توتو: تطابقت بيانات الأعلاف مع قياس المراعي بوضوح."
+        },
+        "transcript": {
+          "en": "Toto reads a winter fodder reserve release at 1212.mn beside a Dornod herder logging real pasture snow crust cleanly.",
+          "es": "Toto consulta reservas invernales de forraje en 1212.mn junto a un pastor de Dornod midiendo hielo en pastos.",
+          "ar": "يراجع توتو نشرة احتياطي العلف في 1212.mn بجانب راعٍ في دورنود يفحص قشرة الثلج بالمراعي."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Recycled blizzard photos and false highway-closure rumors race through messenger apps before herders check 1212.mn.",
+          "es": "Fotos viejas de ventiscas y cortes falsos de rutas corren en chats antes de abrir avisos en 1212.mn.",
+          "ar": "تسبق صور العواصف القديمة وشائعات إغلاق الطرق تحقق الأسر في موقع 1212.mn."
+        },
+        "transcript": {
+          "en": "Recycled blizzard photos and false highway-closure rumors race through messenger apps before herders check 1212.mn.",
+          "es": "Fotos viejas de ventiscas y cortes falsos de rutas corren en chats antes de abrir avisos en 1212.mn.",
+          "ar": "تسبق صور العواصف القديمة وشائعات إغلاق الطرق تحقق الأسر في موقع 1212.mn."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do Mongolian herders, soum doctors, and planners verify dzud snow threats and spring floods cleanly?",
+          "es": "¿Cómo verifican pastores mongoles, médicos de soum y planificadores amenazas dzud y deshielos con calma?",
+          "ar": "كيف يتحقق الرعاة والأطباء والمخططون في منغوليا من مخاطر الدزود والذوبان بهدوء؟"
+        },
+        "transcript": {
+          "en": "How do Mongolian herders, soum doctors, and planners verify dzud snow threats and spring floods cleanly?",
+          "es": "¿Cómo verifican pastores mongoles, médicos de soum y planificadores amenazas dzud y deshielos con calma?",
+          "ar": "كيف يتحقق الرعاة والأطباء والمخططون في منغوليا من مخاطر الدزود والذوبان بهدوء؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Anchor aimag population, hay-reserve, and weather-loss baselines openly at 1212.mn.",
+              "es": "Sustentar cifras de población, reservas de heno y pérdidas por aimag en 1212.mn.",
+              "ar": "الاستناد في معطيات الأيماغ للسكان واحتياطي العلف والخسائر إلى بيانات 1212.mn."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Cross-verify winter maternity waiting-home readiness and air safety via who.int/countries/mng.",
+              "es": "Contrastar casas maternas invernales y salud aérea en who.int/countries/mng.",
+              "ar": "التحقق من جاهزية دور رعاية الأمهات شتاءً والسلامة الصحية عبر who.int/countries/mng."
+            },
+            "light": "Wisdom",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Preserve soum bag elders, hay-brigade ledgers, and long-wave steppe radio announcements.",
+              "es": "Conservar registros de brigadas de heno y avisos radiales rurales de onda larga por soum.",
+              "ar": "صون دفاتر فرق العلف بالمناطق وإعلانات الراديو الريفي طويل الموجة."
+            },
+            "light": "Foresight",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Linking 1212.mn aimag fodder metrics with soum radio warnings and WHO clinic notes curbs storm rumors swiftly.",
+          "es": "Unir datos de 1212.mn con avisos radiales por soum y notas OMS frena pronto rumores invernales.",
+          "ar": "يُنهي ربط إحصاءات 1212.mn بإذاعات القرى ونشرات الصحة شائعاتِ الشتاء سريعاً."
+        },
+        "actionCardTitle": {
+          "en": "Check Mongolia 1212.mn baselines & WHO guidance",
+          "es": "Consulta datos en 1212.mn y salud OMS Mongolia",
+          "ar": "راجع إحصاءات 1212 وإرشادات الصحة بمنغوليا"
+        },
+        "actionCardStep": {
+          "en": "Verify aimag livestock, fodder, and infrastructure series at 1212.mn alongside health preparedness at who.int/countries/mng.",
+          "es": "Verifica ganado, heno e infraestructura en 1212.mn junto a salud invernal en who.int/countries/mng.",
+          "ar": "تحقق من سلاسل الثروة الحيوانية والأعلاف في 1212.mn والجاهزية الصحية في who.int/countries/mng."
+        },
+        "pledgeLabel": {
+          "en": "I'll verify steppe dzud & aimag stats at primary portals",
+          "es": "Confirmaré datos de dzud y aimags en fuentes oficiales",
+          "ar": "سأتحقق من أخبار الدزود والأقاليم من المصادر الرسمية"
+        },
+        "transcript": {
+          "en": "Linking 1212.mn aimag fodder metrics with soum radio warnings and WHO clinic notes curbs storm rumors swiftly.",
+          "es": "Unir datos de 1212.mn con avisos radiales por soum y notas OMS frena pronto rumores invernales.",
+          "ar": "يُنهي ربط إحصاءات 1212.mn بإذاعات القرى ونشرات الصحة شائعاتِ الشتاء سريعاً."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Mongolia's open 1212.mn portal publishes detailed aimag-by-aimag data while WHO backs soum clinic readiness today.",
+          "es": "El portal abierto 1212.mn publica datos por aimag mientras la OMS respalda hoy las postas rurales de soum.",
+          "ar": "تنشر منصة 1212 المفتوحة بياناتٍ مفصلةً لكل إقليم مع دعم صحي للعيادات الريفية اليوم."
+        },
+        "observedMetric": null,
+        "source": "National Statistics Office of Mongolia (1212)",
+        "sourceUrl": "https://www.1212.mn/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "National Statistics Office of Mongolia (1212)",
+          "url": "https://www.1212.mn/",
+          "note": "Publishing open aimag livestock, fodder stock, heating, and population tables."
+        },
+        {
+          "title": "WHO Mongolia Health Overview",
+          "url": "https://www.who.int/countries/mng",
+          "note": "Supporting winter soum hospital care and clean indoor air guidance."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Mongolia civic & scholarly review",
+        "es": "Abierto a revisión cívica en Mongolia",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Mongolia"
+      },
+      "status": "review_open"
+    },
+    "gadgets": {
+      "id": "mng-gadgets",
+      "door": "gadgets",
+      "icon": "pocket",
+      "doorTitle": {
+        "en": "Everyday Technologies",
+        "es": "Tecnologías Cotidianas",
+        "ar": "تقنيات يومية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Ger Felt Framing, Morin Khuur & Steppe Dzud Lore",
+        "es": "Armazón de ger, morin khuur y saber ante el dzud",
+        "ar": "خيمة الغير وآلة مورين خور ومعرفة شتاء الدزود"
+      },
+      "chipTitle": {
+        "en": "Keep soum clinic batteries, Tugrik cash & Ger solar kits",
+        "es": "Baterías en postas soum, Tugrik MNT y kits solares Ger",
+        "ar": "استمرار بطاريات عيادات السوم والتوغروغ النقدي وخيام الشمس"
+      },
+      "title": {
+        "en": "Soum Solar Gers & Tugrik Cash: -40C steadiness",
+        "es": "Gers solares de estepa y Tugrik: calma a -40 °C",
+        "ar": "خيام الغير الشمسية والتوغروغ: أمان في صقيع -40 مئوية"
+      },
+      "summary": {
+        "en": "Mobile transfers speed across Ulaanbaatar, yet herder Gers across endless steppes rely on portable roof solar and cash.",
+        "es": "Pagos móviles lideran en Ulán Bator, mientras Gers nómadas confían en paneles portátiles solares y efectivo.",
+        "ar": "تسود التحويلات الهاتفية في أولان باتور، بينما تعتمد الخيام في السهوب الواسعة على الألواح الشمسية المحمولة والنقد."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Soum clinic thermal batteries, Mongolian Tugrik notes, printed vaccination booklets, and thick sheep-felt Ger walls keep families warm.",
+        "es": "Baterías térmicas en clínicas soum, billetes Tugrik MNT, cartillas impresas y fieltro Ger abrigan cada invierno.",
+        "ar": "تحفظ بطاريات العيادات الحرارية وأوراق التوغروغ النقدية والسجلات الورقية وجدران اللباد الدافئة العائلات."
+      },
+      "shadowTag": "Dependence",
+      "binding": {
+        "primary": "t_half",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "Portable Ger solar-battery kits, MNT cash, and felt-insulated clinics",
+          "es": "Kits solares portátiles para Ger, efectivo MNT y clínicas aisladas",
+          "ar": "حقائب الطاقة الشمسية للخيام ونقد MNT وعيادات السوم المعزولة"
+        },
+        "safeguardChecklistIdx": 0
+      },
+      "atlasRefs": [
+        "SC-19",
+        "SC-20"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto drinks hot salted milk tea beside crisp Tugrik notes as a Bayankhongor herder family runs evening radio off portable Ger solar.",
+          "es": "Toto toma té con leche y sal pagado con billetes MNT mientras un Ger en Bayanjongor usa su panel solar portátil.",
+          "ar": "يشرب توتو الشاي الساخن المدفوع بأوراق التوغروغ بينما تشغّل أسرة راعية في بايانخونغور مذياعها ببطارية خيمتها الشمسية."
+        },
+        "totoLine": {
+          "en": "Toto: Portable Ger solar & Tugrik cash kept steppe calm.",
+          "es": "Toto: Panel solar portátil de Ger y Tugrik funcionaron bien.",
+          "ar": "توتو: صمدت شمسية الخيمة والتوغروغ النقدي بهدوء."
+        },
+        "transcript": {
+          "en": "Toto drinks hot salted milk tea beside crisp Tugrik notes as a Bayankhongor herder family runs evening radio off portable Ger solar.",
+          "es": "Toto toma té con leche y sal pagado con billetes MNT mientras un Ger en Bayanjongor usa su panel solar portátil.",
+          "ar": "يشرب توتو الشاي الساخن المدفوع بأوراق التوغروغ بينما تشغّل أسرة راعية في بايانخونغور مذياعها ببطارية خيمتها الشمسية."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Pure cloud payment gates stall distant trading posts whenever -35C frost freezes cell tower batteries across open valleys.",
+          "es": "Cajas solo en nube detienen postas lejanas cuando -35 °C congelan baterías de antenas en la estepa.",
+          "ar": "تعطل بوابات الدفع السحابية المراكز البعيدة متى جمّد البرد القارس بطاريات الأبراج."
+        },
+        "transcript": {
+          "en": "Pure cloud payment gates stall distant trading posts whenever -35C frost freezes cell tower batteries across open valleys.",
+          "es": "Cajas solo en nube detienen postas lejanas cuando -35 °C congelan baterías de antenas en la estepa.",
+          "ar": "تعطل بوابات الدفع السحابية المراكز البعيدة متى جمّد البرد القارس بطاريات الأبراج."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do herder camps from Khövsgöl taiga to Gobi dunes keep lamps bright, vaccines chilled, and supplies bought off-grid?",
+          "es": "¿Cómo mantienen campamentos de Khövsgöl al Gobi luces encendidas, vacunas frías y trueque vivo sin red?",
+          "ar": "كيف تُبقي المخيمات من غابات خوفسغول إلى صحراء غوبي الإنارة والتبريد والشراء متواصلةً دون شبكة؟"
+        },
+        "transcript": {
+          "en": "How do herder camps from Khövsgöl taiga to Gobi dunes keep lamps bright, vaccines chilled, and supplies bought off-grid?",
+          "es": "¿Cómo mantienen campamentos de Khövsgöl al Gobi luces encendidas, vacunas frías y trueque vivo sin red?",
+          "ar": "كيف تُبقي المخيمات من غابات خوفسغول إلى صحراء غوبي الإنارة والتبريد والشراء متواصلةً دون شبكة؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Equip every soum outpatient clinic and maternity post with insulated solar-battery storage.",
+              "es": "Dotar cada posta soum y casa materna con almacenamiento solar aislado y baterías para frío extremo.",
+              "ar": "تجهيز كل عيادة سوم ودار أمومة بتخزين شمسي وبطاريات معزولة للبرد الشديد."
+            },
+            "light": "Capability",
+            "shadow": "Control"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Keep Mongolian Tugrik banknotes and paper maternal-health books accepted everywhere.",
+              "es": "Aceptar billetes Tugrik MNT y cartillas médicas impresas junto a pagos móviles en todo el país.",
+              "ar": "إبقاء أوراق التوغروغ النقدية ودفاتر الأمومة الورقية مقبولةً في كل مكان."
+            },
+            "light": "Fairness",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Sustain multi-layer felt Ger insulation, portable solar kits, and soum hay-coal emergency reserves.",
+              "es": "Conservar fieltro Ger multicapa, paneles portátiles y depósitos vecinales de heno y reserva en cada soum.",
+              "ar": "صون عزل اللباد متعدد الطبقات وألواح الغير المحمولة واحتياطيات الأعلاف والطوارئ بكل منطقة."
+            },
+            "light": "Foresight",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Portable Ger solar packs joined with insulated soum clinic batteries and Tugrik cash protect vast rangelands gracefully.",
+          "es": "Kits solares portátiles de Ger junto a baterías médicas aisladas y efectivo Tugrik protegen estepas inmensas.",
+          "ar": "يحمي اقتران حقائب الشمس المحمولة ببطاريات العيادات المعزولة والتوغروغ النقدي السهوبَ الشاسعة."
+        },
+        "actionCardTitle": {
+          "en": "Keep paper health card, MNT cash & solar battery ready",
+          "es": "Lleva cartilla impresa, efectivo MNT y batería cargada",
+          "ar": "احتفظ بالملف الورقي والتوغروغ النقدي وشحن البطارية"
+        },
+        "actionCardStep": {
+          "en": "Verify winter clinic health readiness at who.int/countries/mng alongside soum energy indicators on 1212.mn.",
+          "es": "Revisa salud clínica invernal en who.int/countries/mng junto a indicadores energéticos en 1212.mn.",
+          "ar": "راجع جاهزية العيادات شتاءً في who.int/countries/mng ومؤشرات الطاقة في 1212.mn."
+        },
+        "pledgeLabel": {
+          "en": "I'll back portable Ger solar & soum clinic batteries",
+          "es": "Apoyaré kits solares de Ger y baterías clínicas de soum",
+          "ar": "سأدعم حقائب الشمس للخيام وبطاريات عيادات السوم"
+        },
+        "transcript": {
+          "en": "Portable Ger solar packs joined with insulated soum clinic batteries and Tugrik cash protect vast rangelands gracefully.",
+          "es": "Kits solares portátiles de Ger junto a baterías médicas aisladas y efectivo Tugrik protegen estepas inmensas.",
+          "ar": "يحمي اقتران حقائب الشمس المحمولة ببطاريات العيادات المعزولة والتوغروغ النقدي السهوبَ الشاسعة."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Mongolia's landmark portable solar-ger adoption paired with soum clinic upgrades gives nomadic herders real independence today.",
+          "es": "La adopción solar portátil en Gers junto a mejoras en clínicas soum da hoy autonomía real a pastores.",
+          "ar": "يمنح انتشار الطاقة الشمسية المحمولة بالخيام وتحديث العيادات الرعاةَ استقلالاً حقيقياً اليوم."
+        },
+        "observedMetric": null,
+        "source": "WHO Mongolia Soum Clinic Support",
+        "sourceUrl": "https://www.who.int/countries/mng",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "WHO Mongolia Soum Clinic Support",
+          "url": "https://www.who.int/countries/mng",
+          "note": "Backing cold-season rural clinics, maternal centers, and cold chains."
+        },
+        {
+          "title": "NSO 1212 Rural Electrification Metrics",
+          "url": "https://www.1212.mn/",
+          "note": "Tracking nationwide herder household solar coverage and utilities."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Mongolia civic & scholarly review",
+        "es": "Abierto a revisión cívica en Mongolia",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Mongolia"
+      },
+      "status": "review_open"
+    },
+    "epic": {
+      "id": "mng-epic",
+      "door": "epic",
+      "icon": "eye",
+      "doorTitle": {
+        "en": "Transformative Powers",
+        "es": "Poderes Transformadores",
+        "ar": "قدرات تحولية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Ger Felt Framing, Morin Khuur & Steppe Dzud Lore",
+        "es": "Armazón de ger, morin khuur y saber ante el dzud",
+        "ar": "خيمة الغير وآلة مورين خور ومعرفة شتاء الدزود"
+      },
+      "chipTitle": {
+        "en": "Connect Ulaanbaatar coders, cashmere herders & clear rules",
+        "es": "Unir código de Ulán Bator, pastores de cachemir y reglas claras",
+        "ar": "ربط مبرمجي أولان باتور ورعاة الكشمير بقواعد واضحة"
+      },
+      "title": {
+        "en": "Gobi Cashmere & Steppe Tech: fair rural value",
+        "es": "Cachemir del Gobi y tecnología: valor rural justo",
+        "ar": "كشمير غوبي وتقنية السهوب: قيمة ريفية عادلة"
+      },
+      "summary": {
+        "en": "Fast software engineers in Ulaanbaatar work alongside Gobi cashmere herding families, felt craft co-ops, and wind-solar crews.",
+        "es": "Jóvenes de software en Ulán Bator conviven con familias productoras de cachemir del Gobi, talleres y técnicos solares.",
+        "ar": "يعمل شباب البرمجيات في أولان باتور إلى جانب أسر رعاة الكشمير في غوبي وتعاونيات اللباد وفنيي الطاقة النظيفة."
+      },
+      "honestyLabel": "Possible soon",
+      "honestyNote": {
+        "en": "Regional Coverage (2 of 4 baseline pillars); clear Mongolian-Kazakh human review and cashmere-solar craft lift aimags evenly.",
+        "es": "Cobertura regional (2 de 4 pilares); revisión clara en mongol y kazajo más oficios limpios fortalecen cada aimag.",
+        "ar": "تغطية إقليمية (ركيزتان من أربع)؛ وتدعم المراجعة الواضحة بالمنغولية والكازاخية ومهارات الصوف والطاقة الأقاليم."
+      },
+      "shadowTag": "Control",
+      "binding": {
+        "primary": "p8_post_labor",
+        "secondary": "governance",
+        "dependencyLabel": {
+          "en": "Clear Mongolian-Kazakh appeals paired with cashmere grading & clean energy",
+          "es": "Apelación clara en mongol y kazajo más clasificación de cachemir y energía limpia",
+          "ar": "مراجعة واضحة بالمنغولية والكازاخية مع فرز الكشمير والطاقة النظيفة"
+        },
+        "safeguardChecklistIdx": 4
+      },
+      "atlasRefs": [
+        "SC-09",
+        "SC-12"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto watches young herders in Bayankhongor log combed cashmere quality on open shared co-op sheets boosting fair mill pay.",
+          "es": "Toto ve a jóvenes pastores en Bayanjongor registrar calidad de cachemir en listas abiertas de su cooperativa.",
+          "ar": "يشاهد توتو رعاةً شباباً في بايانخونغور يوثقون جودة صوف الكشمير في سجلات تعاونية مفتوحة."
+        },
+        "totoLine": {
+          "en": "Toto: Co-op cashmere grading raised herder pay fairly.",
+          "es": "Toto: Registro cooperativo dio pago justo al cachemir.",
+          "ar": "توتو: رفع توثيق الجودة التعاوني عائدات الرعاة بعدل."
+        },
+        "transcript": {
+          "en": "Toto watches young herders in Bayankhongor log combed cashmere quality on open shared co-op sheets boosting fair mill pay.",
+          "es": "Toto ve a jóvenes pastores en Bayanjongor registrar calidad de cachemir en listas abiertas de su cooperativa.",
+          "ar": "يشاهد توتو رعاةً شباباً في بايانخونغور يوثقون جودة صوف الكشمير في سجلات تعاونية مفتوحة."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Opaque courier-app bans and rigid remote loan rules lock out provincial families without clear Mongolian explanation.",
+          "es": "Bloqueos automáticos en apps y filtros crediticios excluyen familias rurales sin explicación clara en mongol.",
+          "ar": "تُقصي الحظورات الآلية ومرشحات القروض الأسرَ بالأقاليم دون تفسير واضح بالمنغولية."
+        },
+        "transcript": {
+          "en": "Opaque courier-app bans and rigid remote loan rules lock out provincial families without clear Mongolian explanation.",
+          "es": "Bloqueos automáticos en apps y filtros crediticios excluyen familias rurales sin explicación clara en mongol.",
+          "ar": "تُقصي الحظورات الآلية ومرشحات القروض الأسرَ بالأقاليم دون تفسير واضح بالمنغولية."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How can Mongolia pair Ulaanbaatar engineering talent with traceable Gobi cashmere cooperatives and clean rural grids?",
+          "es": "¿Cómo une Mongolia su talento digital urbano con cooperativas de cachemir del Gobi y redes limpias rurales?",
+          "ar": "كيف تجمع منغوليا بين الكفاءات التقنية الحضرية وتعاونيات كشمير غوبي والشبكات الريفية النظيفة؟"
+        },
+        "transcript": {
+          "en": "How can Mongolia pair Ulaanbaatar engineering talent with traceable Gobi cashmere cooperatives and clean rural grids?",
+          "es": "¿Cómo une Mongolia su talento digital urbano con cooperativas de cachemir del Gobi y redes limpias rurales?",
+          "ar": "كيف تجمع منغوليا بين الكفاءات التقنية الحضرية وتعاونيات كشمير غوبي والشبكات الريفية النظيفة؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Expand vocational craft tracks in portable solar servicing, wool combing-grading, and Ger joinery.",
+              "es": "Ampliar escuelas técnicas en mantenimiento solar portátil, peinado de fibra y carpintería de Ger.",
+              "ar": "توسيع التدريب المهني في صيانة الطاقة المحمولة وفرز الصوف ونجارة الخيام."
+            },
+            "light": "Capability",
+            "shadow": "Power"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Enforce readable Mongolian and Kazakh human review inside work apps, trade, and herd loans.",
+              "es": "Exigir revisión humana en mongol y kazajo dentro de apps laborales y créditos ganaderos.",
+              "ar": "إلزام المراجعة البشرية الواضحة بالمنغولية والكازاخية في التطبيقات والقروض الرعوية."
+            },
+            "light": "Clarity",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Promote soum cashmere, sea-buckthorn, and felt cooperatives sharing open quality ledgers.",
+              "es": "Respaldar cooperativas de cachemir, espino amarillo y fieltro compartiendo registros abiertos.",
+              "ar": "دعم تعاونيات الكشمير والنبق البحري واللباد بسجلات جودة مشتركة وشفافة."
+            },
+            "light": "Fairness",
+            "shadow": "Truth"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Traceable soum cashmere co-ops paired with clear Mongolian-Kazakh appeal rules anchor youth income outside the capital cleanly.",
+          "es": "Cooperativas trazables de cachemir junto a apelación clara en lenguas locales fijan ingresos dignos.",
+          "ar": "تثبّت تعاونيات الكشمير الموثوقة مع قواعد التظلم الواضحة دخولَ الشباب خارج العاصمة."
+        },
+        "actionCardTitle": {
+          "en": "Support clear Mongolian appeals & soum co-ops",
+          "es": "Apoya apelación clara local y cooperativas rurales",
+          "ar": "ادعم وضوح التظلم المحلي وتعاونيات الكشمير"
+        },
+        "actionCardStep": {
+          "en": "Check aimag workforce and herding cooperative data at 1212.mn alongside community health on who.int/countries/mng.",
+          "es": "Consulta empleo y cooperativas ganaderas por aimag en 1212.mn junto a salud rural en who.int/countries/mng.",
+          "ar": "راجع بيانات العمل والتعاونيات في 1212.mn والصحة الريفية في who.int/countries/mng."
+        },
+        "pledgeLabel": {
+          "en": "I'll back readable local appeals & cashmere co-ops",
+          "es": "Apoyaré revisión clara local y cooperativas de cachemir",
+          "ar": "سأدعم وضوح الاستئناف المحلي وتعاونيات الكشمير"
+        },
+        "transcript": {
+          "en": "Traceable soum cashmere co-ops paired with clear Mongolian-Kazakh appeal rules anchor youth income outside the capital cleanly.",
+          "es": "Cooperativas trazables de cachemir junto a apelación clara en lenguas locales fijan ingresos dignos.",
+          "ar": "تثبّت تعاونيات الكشمير الموثوقة مع قواعد التظلم الواضحة دخولَ الشباب خارج العاصمة."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Possible soon",
+        "reason": {
+          "en": "Traceable soum herder cooperatives, sea-buckthorn growers, and Gobi renewable workshops build steady livelihoods across aimags today.",
+          "es": "Cooperativas rurales trazables de cachemir, espino amarillo y talleres limpios generan ingresos hoy.",
+          "ar": "تبني تعاونيات الرعاة الموثوقة ومزارعو النبق البحري وورش الطاقة النظيفة سبلَ عيش راسخةً اليوم."
+        },
+        "observedMetric": null,
+        "source": "NSO 1212 Livestock & Cooperative Data",
+        "sourceUrl": "https://www.1212.mn/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "NSO 1212 Livestock & Cooperative Data",
+          "url": "https://www.1212.mn/",
+          "note": "Tracking regional herder households, wool yields, and rural jobs."
+        },
+        {
+          "title": "WHO Mongolia Rural Family Health",
+          "url": "https://www.who.int/countries/mng",
+          "note": "Supporting community health outreach across herding regions."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Mongolia civic & scholarly review",
+        "es": "Abierto a revisión cívica en Mongolia",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Mongolia"
+      },
+      "status": "review_open"
+    },
+    "movie": {
+      "id": "mng-movie",
+      "door": "movie",
+      "icon": "frame",
+      "doorTitle": {
+        "en": "Culture & Creativity",
+        "es": "Cultura y Creatividad",
+        "ar": "الثقافة والإبداع"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Ger Felt Framing, Morin Khuur & Steppe Dzud Lore",
+        "es": "Armazón de ger, morin khuur y saber ante el dzud",
+        "ar": "خيمة الغير وآلة مورين خور ومعرفة شتاء الدزود"
+      },
+      "chipTitle": {
+        "en": "Protect vertical Mongol script, Morin Khuur & Khoomei",
+        "es": "Proteger escritura vertical mongola, morin khuur y khoomei",
+        "ar": "صون الخط المنغولي العمودي ومورين خور وغناء الحلق خومي"
+      },
+      "title": {
+        "en": "Mongol Bichig & Morin Khuur: vertical ink honored",
+        "es": "Escritura vertical Bichig y morin khuur: voz viva",
+        "ar": "الخط المنغولي العمودي ومورين خور: ذاكرة موثقة"
+      },
+      "summary": {
+        "en": "Mongolia's National Library stewards centuries of vertical Mongol Bichig woodblocks alongside UNESCO Khoomei throat singing and fiddles.",
+        "es": "La Biblioteca Nacional custodia xilografías en escritura vertical Bichig junto al canto difónico Khoomei y el laúd.",
+        "ar": "تحفظ المكتبة الوطنية قروناً من مطبوعات الخط المنغولي العمودي إلى جانب غناء الحلق خومي والمورين خور."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Open nationallibrary.mn digital heritage and explicit naming of Khoomei lineages, Khalkha-Oirat-Buryat dialects stop flattening.",
+        "es": "Fondos abiertos de nationallibrary.mn y crédito a linajes Khoomei y variantes regionales frenan copias vacías.",
+        "ar": "تحمي مجموعات nationallibrary.mn المفتوحة وذكر مدارس الخومي واللهجات المنغولية والكازاخية التراثَ من التسطيح."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "governance",
+        "secondary": "discernment",
+        "dependencyLabel": {
+          "en": "Offline nationallibrary.mn books plus named Morin Khuur & Khoomei credits",
+          "es": "Libros locales en nationallibrary.mn y crédito exacto a escuelas Khoomei",
+          "ar": "مطبوعات nationallibrary.mn دون اتصال مع ذكر مدارس الخومي والمورين خور"
+        },
+        "safeguardChecklistIdx": 3
+      },
+      "atlasRefs": [
+        "SC-16",
+        "SC-17"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto listens to a Chandmani Khoomei master weave two notes over Morin Khuur beside digitized Bichig scrolls on nationallibrary.mn.",
+          "es": "Toto escucha un maestro Khoomei de Chandmani junto al morin khuur y códices digitales en nationallibrary.mn.",
+          "ar": "يستمع توتو لأستاذ خومي في تشاندماني مع المورين خور بجانب مخطوطات الخط العمودي في nationallibrary.mn."
+        },
+        "totoLine": {
+          "en": "Toto: Vertical Bichig script & Khoomei stayed cited.",
+          "es": "Toto: Escritura vertical Bichig y maestros brillaron.",
+          "ar": "توتو: بقي الخط العمودي والأساتذة مكرمين."
+        },
+        "transcript": {
+          "en": "Toto listens to a Chandmani Khoomei master weave two notes over Morin Khuur beside digitized Bichig scrolls on nationallibrary.mn.",
+          "es": "Toto escucha un maestro Khoomei de Chandmani junto al morin khuur y códices digitales en nationallibrary.mn.",
+          "ar": "يستمع توتو لأستاذ خومي في تشاندماني مع المورين خور بجانب مخطوطات الخط العمودي في nationallibrary.mn."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Audio filters generate pseudo-steppe overtone chants without crediting Chandmani elders, Oirat Urtiin Duu, or Bichig scribes.",
+          "es": "Filtros de audio sintetizan cantos difónicos sin acreditar maestros de Chandmani, cantos Urtiin Duu ni escribas.",
+          "ar": "تولد مرشحات الصوت أناشيد مشابهة دون ذكر أساتذة تشاندماني وأغاني أورتين دو والكتّاب."
+        },
+        "transcript": {
+          "en": "Audio filters generate pseudo-steppe overtone chants without crediting Chandmani elders, Oirat Urtiin Duu, or Bichig scribes.",
+          "es": "Filtros de audio sintetizan cantos difónicos sin acreditar maestros de Chandmani, cantos Urtiin Duu ni escribas.",
+          "ar": "تولد مرشحات الصوت أناشيد مشابهة دون ذكر أساتذة تشاندماني وأغاني أورتين دو والكتّاب."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How does Mongolia safeguard vertical Mongol Bichig literacy, Khoomei elders, and regional Urtiin Duu long-song masters?",
+          "es": "¿Cómo resguarda Mongolia la escritura vertical Mongol Bichig, maestros Khoomei y cantores largos Urtiin Duu?",
+          "ar": "كيف تصون منغوليا القراءة بالخط المنغولي العمودي وأساتذة الخومي وأغاني الأورتين دو الطويلة؟"
+        },
+        "transcript": {
+          "en": "How does Mongolia safeguard vertical Mongol Bichig literacy, Khoomei elders, and regional Urtiin Duu long-song masters?",
+          "es": "¿Cómo resguarda Mongolia la escritura vertical Mongol Bichig, maestros Khoomei y cantores largos Urtiin Duu?",
+          "ar": "كيف تصون منغوليا القراءة بالخط المنغولي العمودي وأساتذة الخومي وأغاني الأورتين دو الطويلة؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Expand open offline Mongol Bichig, Cyrillic classics, and woodblock scans via nationallibrary.mn.",
+              "es": "Ampliar lecturas abiertas sin conexión en Mongol Bichig, cirílico y xilografías en nationallibrary.mn.",
+              "ar": "توسيع القراءة المفتوحة دون اتصال بالخط المنغولي والسيريلي والمخطوطات عبر nationallibrary.mn."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Credit exact regional dialect, Khoomei master, Morin Khuur maker, and aimag everywhere.",
+              "es": "Citar dialecto regional, maestro Khoomei, lutier de morin khuur y aimag en toda obra.",
+              "ar": "ذكر اللهجة الإقليمية وأستاذ الخومي وصانع المورين خور والإقليم في كل عمل."
+            },
+            "light": "Wisdom",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Preserve town Ger calligraphy circles, long-song teaching, and bone-puzzle Naadam clubs.",
+              "es": "Cuidar círculos locales de caligrafía Bichig, canto largo Urtiin Duu y juegos Naadam.",
+              "ar": "صون حلقات خط البيتشغ الغنائي وأغاني الأورتين دو ونوادي التراث بالمدارس."
+            },
+            "light": "Fairness",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Open nationallibrary.mn vertical-script editions paired with explicit regional Khoomei and fiddle credits honor living masters.",
+          "es": "Ediciones abiertas en escritura vertical de nationallibrary.mn junto al crédito regional Khoomei honran maestros.",
+          "ar": "يكرم اقتران طبعات الخط العمودي في nationallibrary.mn بنسب أساتذة الخومي والمورين خور الإبداعَ الحي."
+        },
+        "actionCardTitle": {
+          "en": "Browse nationallibrary.mn & credit steppe masters",
+          "es": "Visita nationallibrary.mn y cita maestros Khoomei y Bichig",
+          "ar": "تصفح المكتبة الوطنية وانسب التراث لأساتذته"
+        },
+        "actionCardStep": {
+          "en": "Explore digitized books and rare vertical script collections at nationallibrary.mn alongside cultural counts at 1212.mn.",
+          "es": "Explora libros digitales y códices en nationallibrary.mn junto a datos culturales en 1212.mn.",
+          "ar": "استكشف الكتب الرقمية والمخطوطات العمودية في nationallibrary.mn وإحصاءات الثقافة في 1212.mn."
+        },
+        "pledgeLabel": {
+          "en": "I'll credit Mongolia's Bichig texts & Khoomei masters",
+          "es": "Citaré textos Bichig y maestros Khoomei de Mongolia",
+          "ar": "سأنسب النصوص العمودية وأساتذة الخومي لأهلها"
+        },
+        "transcript": {
+          "en": "Open nationallibrary.mn vertical-script editions paired with explicit regional Khoomei and fiddle credits honor living masters.",
+          "es": "Ediciones abiertas en escritura vertical de nationallibrary.mn junto al crédito regional Khoomei honran maestros.",
+          "ar": "يكرم اقتران طبعات الخط العمودي في nationallibrary.mn بنسب أساتذة الخومي والمورين خور الإبداعَ الحي."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "National Library digitization of rare wooden-block sutras alongside active Bichig school instruction keeps script literacy alive today.",
+          "es": "La digitalización de xilografías en la Biblioteca Nacional y clases escolares de Bichig mantienen vivo el legado hoy.",
+          "ar": "تحفظ رقمنة المكتبة الوطنية وتعليم الخط العمودي بالمدارس حيويةَ الكتابة والموسيقى اليوم."
+        },
+        "observedMetric": null,
+        "source": "National Library of Mongolia",
+        "sourceUrl": "https://www.nationallibrary.mn/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "National Library of Mongolia",
+          "url": "https://www.nationallibrary.mn/",
+          "note": "Digitizing vertical Mongol Bichig books, chronicles, and rare collections."
+        },
+        {
+          "title": "NSO 1212 Libraries & Heritage",
+          "url": "https://www.1212.mn/",
+          "note": "Tracking aimag public libraries, theaters, and cultural education."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Mongolia civic & scholarly review",
+        "es": "Abierto a revisión cívica en Mongolia",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Mongolia"
+      },
+      "status": "review_open"
+    },
+    "world": {
+      "id": "mng-world",
+      "door": "world",
+      "icon": "lamp",
+      "doorTitle": {
+        "en": "Public Good",
+        "es": "Bien Público",
+        "ar": "الصالح العام"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Ger Felt Framing, Morin Khuur & Steppe Dzud Lore",
+        "es": "Armazón de ger, morin khuur y saber ante el dzud",
+        "ar": "خيمة الغير وآلة مورين خور ومعرفة شتاء الدزود"
+      },
+      "chipTitle": {
+        "en": "Rotate steppe pastures, shade riverbanks & fight desert dust",
+        "es": "Rotar pastos esteparios, arroyos y cinturones verdes",
+        "ar": "تناوب مراعي السهوب وتشجير ضفاف الأنهار ومقاومة التصحر"
+      },
+      "title": {
+        "en": "Rotated Rangelands & Oasis Pines: dust-storm shield",
+        "es": "Pastos rotativos y pinares de oasis: escudo contra polvo",
+        "ar": "المراعي المتناوبة وأحزمة الأشجار: درع العواصف الترابية"
+      },
+      "summary": {
+        "en": "Resting fragile steppe sod through seasonal four-camp otor moves alongside pine-elm belts holds topsoil beneath fierce spring gales.",
+        "es": "Rotar pastos mediante traslados estacionales otor junto a cinturones de pino y olmo fija el suelo ante vientos.",
+        "ar": "تُثبت إراحة عشب السهوب عبر التنقل الموسمي وتدعيم أحزمة الصنوبر والدردار التربةَ أمام عواصف الربيع."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Herder pasture user groups resting grass plots, riparian willow-poplar thickets, and Gobi saxaul belts curb yellow dust storms measurably.",
+        "es": "Grupos de pastores rotando praderas, sauces ribereños y cinturones de saxaúl reducen tormentas de polvo.",
+        "ar": "تُقلل جمعيات الرعاة التي تريح المراعي وأشجار الصفصاف والحور على الضفاف وغابات الغضا عواصف الغبار."
+      },
+      "shadowTag": "Dependence",
+      "binding": {
+        "primary": "infrastructure",
+        "secondary": "discernment",
+        "dependencyLabel": {
+          "en": "Seasonal pasture rotation groups, riparian willow belts, and saxaul cover",
+          "es": "Grupos de rotación pastoral, sauces de ribera y cubierta de saxaúl",
+          "ar": "جمعيات تناوب المراعي وأحزمة الصفصاف على الضفاف وغطاء الغضا"
+        },
+        "safeguardChecklistIdx": 1
+      },
+      "atlasRefs": [
+        "SC-14",
+        "SC-18"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto walks beside young hardy Siberian elm and saxaul shelterbelts shielding a Bulgan spring and resting pasture turf.",
+          "es": "Toto camina junto a olmos siberianos y saxaúles jóvenes protegiendo un manantial en Bulgan y prados descansados.",
+          "ar": "يمشي توتو بجوار صفوف الدردار والغضا التي تحمي نبعاً في بولغان وعشبَ المرعى المستريح."
+        },
+        "totoLine": {
+          "en": "Toto: Rotated grass & elm belts calmed spring dust.",
+          "es": "Toto: Pastos descansados y olmos frenaron polvo primaveral.",
+          "ar": "توتو: هدّأت المراعي المستريحة وأحزمة الدردار غبار الربيع."
+        },
+        "transcript": {
+          "en": "Toto walks beside young hardy Siberian elm and saxaul shelterbelts shielding a Bulgan spring and resting pasture turf.",
+          "es": "Toto camina junto a olmos siberianos y saxaúles jóvenes protegiendo un manantial en Bulgan y prados descansados.",
+          "ar": "يمشي توتو بجوار صفوف الدردار والغضا التي تحمي نبعاً في بولغان وعشبَ المرعى المستريح."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Year-round crowding of goats on one riverbank tears tender roots and turns green steppe corridors into blowing dust.",
+          "es": "Concentrar rebaños todo el año en una misma ribera arranca raíces y convierte corredores verdes en polvo.",
+          "ar": "يمزق التكدس الرعوي المستمر على ضفة واحدة الجذورَ الطرية ويحول الممرات الخضراء إلى غبار متطاير."
+        },
+        "transcript": {
+          "en": "Year-round crowding of goats on one riverbank tears tender roots and turns green steppe corridors into blowing dust.",
+          "es": "Concentrar rebaños todo el año en una misma ribera arranca raíces y convierte corredores verdes en polvo.",
+          "ar": "يمزق التكدس الرعوي المستمر على ضفة واحدة الجذورَ الطرية ويحول الممرات الخضراء إلى غبار متطاير."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How can Mongolia balance herd numbers with pasture carrying cycles, guard Selenge rivers, and grow Billion-Tree belts?",
+          "es": "¿Cómo equilibra Mongolia rebaños con ciclos de pastura, protege el Selengá y amplía cinturones arbóreos?",
+          "ar": "كيف توازن منغوليا القطعان مع دورات تجدد المراعي وتصون نهر سيلينغي وتوسّع الأحزمة الشجرية؟"
+        },
+        "transcript": {
+          "en": "How can Mongolia balance herd numbers with pasture carrying cycles, guard Selenge rivers, and grow Billion-Tree belts?",
+          "es": "¿Cómo equilibra Mongolia rebaños con ciclos de pastura, protege el Selengá y amplía cinturones arbóreos?",
+          "ar": "كيف توازن منغوليا القطعان مع دورات تجدد المراعي وتصون نهر سيلينغي وتوسّع الأحزمة الشجرية؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Back herder Pasture User Groups resting overgrazed summer turf via traditional seasonal rotation.",
+              "es": "Apoyar grupos pastorales de uso común para descansar praderas estivales mediante rotación tradicional.",
+              "ar": "دعم جمعيات مستخدمي المراعي لإراحة العشب عبر التناوب الموسمي التقليدي."
+            },
+            "light": "Foresight",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Plant drought-tough elm, poplar, and saxaul strips along dry aimag sand corridors and springs.",
+              "es": "Plantar olmo, álamo y saxaúl resistentes en corredores arenosos secos y cabeceras de manantiales.",
+              "ar": "زراعة الدردار والحور والغضا المقاومة للجفاف على طول ممرات الرمال وحول الينابيع."
+            },
+            "light": "Capability",
+            "shadow": "Speed"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Publish aimag grazing, water-spring, and dust metrics openly at 1212.mn and WHO links.",
+              "es": "Publicar estado de pasturas, manantiales y calidad de aire en 1212.mn y avisos OMS.",
+              "ar": "نشر حالة المراعي والينابيع وجودة الهواء بشفافية عبر 1212.mn والصحة."
+            },
+            "light": "Wisdom",
+            "shadow": "Control"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Pasture User Groups resting fragile steppe turf alongside Siberian elm and saxaul belts protect rivers, herds, and clean skies.",
+          "es": "Grupos de pastores rotando el suelo junto a cinturones de olmo y saxaúl cuidan ríos, rebaños y aire.",
+          "ar": "يحمي اقتران جمعيات إراحة المراعي بأحزمة الدردار والغضا الأنهارَ والقطعان وصفاء السماء."
+        },
+        "actionCardTitle": {
+          "en": "Track pasture & forestry metrics at 1212.mn",
+          "es": "Sigue pastos, bosques en 1212.mn y aire limpio OMS",
+          "ar": "تابع المراعي والغابات في 1212 والهواء النظيف في WHO"
+        },
+        "actionCardStep": {
+          "en": "Inspect aimag land, livestock, and reforestation numbers at 1212.mn alongside clean air health briefs at who.int/countries/mng.",
+          "es": "Consulta tierra, ganado y reforestación en 1212.mn junto a salud del aire en who.int/countries/mng.",
+          "ar": "راجع بيانات الأراضي والثروة الحيوانية والتشجير في 1212.mn وإرشادات الهواء في who.int/countries/mng."
+        },
+        "pledgeLabel": {
+          "en": "I'll back seasonal pasture rest & steppe tree belts",
+          "es": "Apoyaré descanso estacional de pastos y cinturones arbóreos",
+          "ar": "سأدعم إراحة المراعي الموسمية والأحزمة الشجرية"
+        },
+        "transcript": {
+          "en": "Pasture User Groups resting fragile steppe turf alongside Siberian elm and saxaul belts protect rivers, herds, and clean skies.",
+          "es": "Grupos de pastores rotando el suelo junto a cinturones de olmo y saxaúl cuidan ríos, rebaños y aire.",
+          "ar": "يحمي اقتران جمعيات إراحة المراعي بأحزمة الدردار والغضا الأنهارَ والقطعان وصفاء السماء."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Herder Pasture User Group charters and national shelterbelt nurseries already stabilize spring sand corridors across aimags today.",
+          "es": "Cartas comunales de pastura y viveros de cinturones verdes estabilizan hoy corredores arenosos en aimags.",
+          "ar": "تُثبت مواثيق جمعيات المراعي ومشاتل الأحزمة الخضراء ممرات الرمال عبر الأقاليم اليوم."
+        },
+        "observedMetric": null,
+        "source": "NSO 1212 Environment & Rangelands",
+        "sourceUrl": "https://www.1212.mn/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "NSO 1212 Environment & Rangelands",
+          "url": "https://www.1212.mn/",
+          "note": "Tracking regional pasture status, rivers, and Billion Tree planting."
+        },
+        {
+          "title": "WHO Mongolia Air & Water Safety",
+          "url": "https://www.who.int/countries/mng",
+          "note": "Supporting rural clean water and dust-season health readiness."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Mongolia civic & scholarly review",
+        "es": "Abierto a revisión cívica en Mongolia",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Mongolia"
+      },
+      "status": "review_open"
+    }
+  }
+}

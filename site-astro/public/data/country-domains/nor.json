@@ -1,0 +1,971 @@
+{
+  "iso": "NOR",
+  "countryName": "Norway",
+  "countryTradition": {
+    "traditionLabel": {
+      "en": "Dugnad & Allemannsretten Commons",
+      "es": "Dugnad y acceso libre común",
+      "ar": "دوغنات والمشاع العام المفتوح"
+    },
+    "era": "living",
+    "originRegion": {
+      "en": "Norway",
+      "es": "Noruega",
+      "ar": "النرويج"
+    },
+    "originNote": {
+      "en": "Voluntary civic work (dugnad) paired with statutory outdoor access and DSB emergency planning keeps Norwegian neighborhoods ready when digital systems fail.",
+      "es": "El trabajo cívico voluntario (dugnad), el acceso común y los planes de DSB preparan a los barrios noruegos si fallan las redes.",
+      "ar": "يجمع تقليد دوغنات التطوعي مع حق المرور العام وخطط الحماية المدنية لإبقاء المجتمعات النرويجية متماسكة عند تعطل الشبكات."
+    },
+    "sources": [
+      {
+        "title": "Norwegian Directorate for Civil Protection (DSB)",
+        "url": "https://www.dsb.no/",
+        "note": "Coordinates national emergency planning, household preparedness, and civic resilience."
+      },
+      {
+        "title": "National Library of Norway (Nasjonalbiblioteket)",
+        "url": "https://www.nb.no/",
+        "note": "Preserves Norway's cultural records, open digital archives, and public literacy."
+      }
+    ]
+  },
+  "domains": {
+    "mysteries": {
+      "id": "nor-mysteries",
+      "door": "mysteries",
+      "icon": "chalkboard",
+      "doorTitle": {
+        "en": "Open Problems",
+        "es": "Problemas Abiertos",
+        "ar": "مشكلات مفتوحة"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Dugnad & Allemannsretten Commons",
+        "es": "Dugnad y acceso libre común",
+        "ar": "دوغنات والمشاع العام المفتوح"
+      },
+      "chipTitle": {
+        "en": "Map Arctic ocean currents without hiding uncertainty",
+        "es": "Trazar corrientes árticas sin ocultar la duda",
+        "ar": "رسم تيارات القطب الشمالي دون إخفاء الشك"
+      },
+      "title": {
+        "en": "Arctic seafloor currents: keeping models open to skippers",
+        "es": "Corrientes árticas: modelos abiertos para marinos",
+        "ar": "تيارات القطب الشمالي: نماذج مفتوحة للبحارة"
+      },
+      "summary": {
+        "en": "Ocean forecasts guide every fjord vessel — until coastal crews stop reading tides and raw buoys when screens disagree.",
+        "es": "Los mapas guían cada barco en los fiordos — hasta que las tripulaciones olvidan leer boyas y mareas.",
+        "ar": "ترشد التوقعات السفن في المضايق — حتى ينسى الطاقم قراءة المد والعوامات."
+      },
+      "honestyLabel": "Possible soon",
+      "honestyNote": {
+        "en": "Marine AI models fuse satellite and buoy streams today; sub-ice mixing still requires human fieldwork.",
+        "es": "Hoy los modelos combinan satélites y boyas; la mezcla bajo el hielo exige medición humana.",
+        "ar": "تدمج النماذج الأقمار والعوامات اليوم، لكن قياس ما تحت الجليد يتطلب عملاً ميدانياً."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "discernment",
+        "secondary": "p8_post_labor",
+        "dependencyLabel": {
+          "en": "Public capacity to verify automated ocean and climate models against raw field gauges",
+          "es": "Capacidad pública para verificar modelos oceánicos frente a sensores locales",
+          "ar": "قدرة الجمهور على تدقيق النماذج المناخية والبحرية عبر القياسات المحلية"
+        },
+        "safeguardChecklistIdx": 2
+      },
+      "atlasRefs": [
+        "SC-06",
+        "SC-20"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto maps deep Atlantic heat plumes beneath polar fjords in minutes, helping coastal towns plan fisheries and winter shipping lanes safely.",
+          "es": "Toto traza corrientes profundas bajo los fiordos árticos en minutos y ayuda a planificar pesca y rutas invernales.",
+          "ar": "يرسم توتو تيارات الأعماق تحت المضايق القطبية في دقائق لمساعدة البلدات الساحلية في الصيد والملاحة."
+        },
+        "totoLine": {
+          "en": "Toto: Currents mapped.",
+          "es": "Toto: Corrientes trazadas.",
+          "ar": "توتو: رُسمت التيارات."
+        },
+        "transcript": {
+          "en": "Deep blue fjord currents glow softly beside a wooden weather boat.",
+          "es": "Corrientes azules brillan suavemente junto a un barco pesquero.",
+          "ar": "تتوهج التيارات البحرية الزرقاء قرب قارب صيد خشبي."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Because every sea chart looks smooth and crisp, crews skip checking local tide poles and drifting ice logs when a sudden squall diverges from the model.",
+          "es": "Al ver mapas tan nítidos, las tripulaciones dejan de contrastar mareas locales cuando una borrasca se desvía.",
+          "ar": "بسبب دقة الخرائط الظاهرية، يتوقف البحارة عن فحص مؤشرات المد المحلية عند تغير العاصفة."
+        },
+        "transcript": {
+          "en": "A calm chart hides choppy cross-currents outside the harbor breakwater.",
+          "es": "Una carta serena oculta corrientes cruzadas tras el espigón.",
+          "ar": "خريطة هادئة تخفي تيارات متلاطمة خارج الميناء."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How should coastal science pair fast forecasts with human field checks?",
+          "es": "¿Cómo unir pronósticos rápidos con verificación humana costera?",
+          "ar": "كيف نجمع سرعة التوقعات البحرية مع الفحص الميداني؟"
+        },
+        "transcript": {
+          "en": "A marine researcher compares a tablet contour with a brass tide gauge.",
+          "es": "Una investigadora compara la tableta con un mareógrafo manual.",
+          "ar": "باحثة تقارن شاشة التوقعات بمقياس مد تقليدي."
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Display raw uncertainty bands and local buoy readings beside every forecast.",
+              "es": "Mostrar rangos de duda y datos crudos de boyas junto al mapa.",
+              "ar": "عرض هوامش الشك وقراءات العوامات الخام بجانب التوقعات."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Fund local skippers and coastal schools to run independent water checks.",
+              "es": "Financiar escuelas costeras y patrones para medir aguas por su cuenta.",
+              "ar": "دعم البحارة والمدارس الساحلية لإجراء قياسات مستقلة."
+            },
+            "light": "Capability",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Publish open source ocean code so Nordic towns can audit models.",
+              "es": "Publicar código oceánico abierto para auditoría pública.",
+              "ar": "نشر شيفرة النماذج علناً لتمكين تدقيقها محلياً."
+            },
+            "light": "Foresight",
+            "shadow": "Control"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Norway's research tradition keeps open field logs alive: raw weather station data stays public so coastal skippers always cross-check screens with sea and sky.",
+          "es": "La ciencia noruega mantiene registros abiertos para que cada marino contraste la pantalla con el mar real.",
+          "ar": "تحافظ الأبحاث النرويجية على سجلات الرصد المفتوحة ليقارن البحار الشاشة بالبحر والسماء."
+        },
+        "actionCardTitle": {
+          "en": "Check raw local sources before trusting smooth summaries",
+          "es": "Contrasta fuentes locales antes de confiar en resúmenes",
+          "ar": "راجع القياسات المحلية قبل الوثوق بالملخصات"
+        },
+        "actionCardStep": {
+          "en": "Compare one official local weather or public registry source against any summary app you use this week.",
+          "es": "Compara esta semana una fuente pública directa con cualquier resumen automático.",
+          "ar": "قارن هذا الأسبوع بياناً رسمياً مباشراً بأي ملخص آلي تستخدمه."
+        },
+        "pledgeLabel": {
+          "en": "I'll check raw local gauges alongside summaries",
+          "es": "Contrastaré datos locales junto al resumen",
+          "ar": "سأراجع البيانات المحلية بجانب الملخصات"
+        },
+        "transcript": {
+          "en": "Open field notebooks rest beside a coastal lighthouse window.",
+          "es": "Cuadernos abiertos reposan junto a la ventana de un faro.",
+          "ar": "دفاتر رصد مفتوحة بجانب نافذة منارة ساحلية."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Possible soon",
+        "reason": {
+          "en": "Regional ocean forecasting runs daily; open uncertainty logs and seamanship keep maritime crews safe.",
+          "es": "El pronóstico marino opera hoy; la pericia y datos abiertos protegen la navegación.",
+          "ar": "تعمل التوقعات البحرية يومياً، لكن البيانات المفتوحة وخبرة البحارة تحمي الملاحة."
+        },
+        "observedMetric": null,
+        "source": "The Research Council of Norway (Forskningsrådet)",
+        "sourceUrl": "https://www.forskningsradet.no/en/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "The Research Council of Norway (Forskningsrådet)",
+          "url": "https://www.forskningsradet.no/en/",
+          "note": "Funds open polar, marine, and climate verification science."
+        },
+        {
+          "title": "Government of Norway — Arctic & Ocean Policy",
+          "url": "https://www.regjeringen.no/",
+          "note": "Publishes open maritime monitoring and ocean management standards."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Norway civic & scholarly review",
+        "es": "Abierto a revisión cívica en Norway",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Norway"
+      },
+      "status": "review_open"
+    },
+    "gadgets": {
+      "id": "nor-gadgets",
+      "door": "gadgets",
+      "icon": "pocket",
+      "doorTitle": {
+        "en": "Everyday Technologies",
+        "es": "Tecnologías Cotidianas",
+        "ar": "تقنيات يومية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Dugnad & Allemannsretten Commons",
+        "es": "Dugnad y acceso libre común",
+        "ar": "دوغنات والمشاع العام المفتوح"
+      },
+      "chipTitle": {
+        "en": "Keep mountain rescue gear working in deep winter blackouts",
+        "es": "Equipos de rescate activos ante apagones bajo cero",
+        "ar": "تشغيل معدات الإنقاذ الجبلي أثناء انقطاع الشتاء"
+      },
+      "title": {
+        "en": "Winter emergency kits: simple radios beside smart beacons",
+        "es": "Equipos invernales: radios simples junto a balizas inteligentes",
+        "ar": "معدات الطوارئ الشتوية: أجهزة بسيطة بجانب الذكية"
+      },
+      "summary": {
+        "en": "Smart trail apps route hikers through snowfields — until minus-twenty frost drains sealed batteries in minutes.",
+        "es": "Las apps guían cada ruta nevada — hasta que el frío congela baterías selladas en minutos.",
+        "ar": "ترشد التطبيقات المتنزهين في الثلوج — حتى يفرغ الصقيع البطاريات في دقائق."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Mobile routing and satellite messengers work today; cold weather still breaks cloud-only tools.",
+        "es": "Las rutas digitales operan hoy; el frío extremo sigue venciendo equipos dependientes de red.",
+        "ar": "تعمل الخرائط والأقمار اليوم، لكن البرد الشديد يعطل الأجهزة المعتمدة على السحابة."
+      },
+      "shadowTag": "Dependence",
+      "binding": {
+        "primary": "t_half",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "72-hour offline battery, paper map, and emergency radio readiness during winter outages",
+          "es": "Autonomía de 72 horas con mapas en papel y radio en cortes invernales",
+          "ar": "جاهزية 72 ساعة دون اتصال بالخرائط الورقية والمذياع في الشتاء"
+        },
+        "safeguardChecklistIdx": 0
+      },
+      "atlasRefs": [
+        "SC-19",
+        "SC-20"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto pairs mountain trail sensors with lightweight pocket guides that whisper avalanche alerts and warm shelter routes across snowy valleys.",
+          "es": "Toto une sensores de montaña con guías de bolsillo que avisan sobre aludes y refugios seguros.",
+          "ar": "يربط توتو حساسات الجبال بأدلة جيب تنبه من الانهيارات وتدل على الملاجئ الدافئة."
+        },
+        "totoLine": {
+          "en": "Toto: Shelter route marked.",
+          "es": "Toto: Ruta al refugio lista.",
+          "ar": "توتو: طُبِع مسار الملجأ."
+        },
+        "transcript": {
+          "en": "A bright trail beacon points toward a warm timber mountain cabin.",
+          "es": "Una baliza señala un refugio de madera entre nieve.",
+          "ar": "منارة طريق تشير نحو كوخ جبلي دافئ."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Hikers stop packing paper contour maps and hand-crank radios. When an ice storm downs two valley masts, sealed gadgets show only a spinning grey wheel.",
+          "es": "Los viajeros dejan de llevar mapas impresos y radios manuales; cuando cae la señal en tormenta, el aparato solo gira.",
+          "ar": "يتوقف المتنزهون عن حمل الخرائط الورقية، وعند انقطاع الأبراج في العاصفة تجمد الشاشات."
+        },
+        "transcript": {
+          "en": "A frozen phone screen fades out over a snowy mountain pass.",
+          "es": "Una pantalla apagada reposa sobre un paso nevado.",
+          "ar": "شاشة هاتف متجمدة تنطفئ فوق ممر ثلجي."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "What makes smart mountain gear trustworthy in freezing weather?",
+          "es": "¿Qué hace confiable al equipo inteligente bajo heladas?",
+          "ar": "ما الذي يجعل معدات الجبال موثوقة في الصقيع؟"
+        },
+        "transcript": {
+          "en": "A hiker packs a compass and paper map next to an emergency beacon.",
+          "es": "Un excursionista guarda brújula y mapa junto a la baliza.",
+          "ar": "متجول يضع بوصلة وخريطة ورقية بجانب جهاز الإشارة."
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Keep printed maps, spare wool, and offline compass skills mandatory.",
+              "es": "Mantener mapas impresos, abrigo y uso de brújula obligatorios.",
+              "ar": "إلزامية الخرائط الورقية والبوصلة كمهارة أساسية."
+            },
+            "light": "Capability",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Require emergency shelters to unlock manually with physical keys.",
+              "es": "Exigir cerraduras manuales y llaves físicas en cada refugio.",
+              "ar": "تزويد الملاجئ بأقفال ومفاتيح ميكانيكية يدوية."
+            },
+            "light": "Foresight",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Share local weather radio checks across neighbor cabins.",
+              "es": "Compartir partes radiales locales entre cabañas vecinas.",
+              "ar": "تبادل نشرات الطقس اللاسلكية بين الأكواخ المجاورة."
+            },
+            "light": "Fairness",
+            "shadow": "Power"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "DSB's household preparedness checklist pairs modern tech with 72 hours of simple backup: water, battery radio, paper contacts, and local dugnad cabin networks.",
+          "es": "La guía de DSB une tecnología con 72 horas de respaldo simple: agua, radio a pilas y contactos en papel.",
+          "ar": "توصي هيئة الحماية النرويجية بالاحتفاظ بمؤونة 72 ساعة ومذياع يعمل بالبطارية وخرائط ورقية."
+        },
+        "actionCardTitle": {
+          "en": "Keep a 72-hour offline kit and paper map",
+          "es": "Prepara un kit de 72 horas y mapa en papel",
+          "ar": "احتفظ بحقيبة طوارئ 72 ساعة وخريطة ورقية"
+        },
+        "actionCardStep": {
+          "en": "Check your home drawer for a flashlight, battery radio, water reserve, and one printed neighborhood map.",
+          "es": "Revisa si tienes linterna, radio a pilas, agua y un mapa impreso en casa.",
+          "ar": "تأكد من وجود مصباح ومذياع ببطاريات ومياه وخريطة مطبوعة في المنزل."
+        },
+        "pledgeLabel": {
+          "en": "I'll keep a 72-hour offline kit ready",
+          "es": "Tendré listo mi kit de 72 horas",
+          "ar": "سأجهز حقيبة طوارئ لـ72 ساعة"
+        },
+        "transcript": {
+          "en": "A wooden shelf holds water flasks, a compass, and a folded paper map.",
+          "es": "Un estante guarda cantimploras, brújula y mapa doblado.",
+          "ar": "رف خشبي يحمل قوارير ماء وبوصلة وخريطة مطبوعة."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Offline preparedness guidelines from DSB already anchor Norwegian winter resilience today.",
+          "es": "Las guías de DSB sostienen hoy la resiliencia invernal noruega.",
+          "ar": "تعتمد النرويج فعلياً اليوم على إرشادات الطوارئ الميدانية لـ DSB."
+        },
+        "observedMetric": null,
+        "source": "DSB — Household Emergency Preparedness (Egenberedskap)",
+        "sourceUrl": "https://www.dsb.no/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "DSB — Household Emergency Preparedness (Egenberedskap)",
+          "url": "https://www.dsb.no/",
+          "note": "Official Norwegian 72-hour to 7-day offline self-preparedness standard."
+        },
+        {
+          "title": "Nordic Council of Ministers — Civil Preparedness",
+          "url": "https://www.norden.org/en",
+          "note": "Regional Nordic guidance on winter infrastructure and community resilience."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Norway civic & scholarly review",
+        "es": "Abierto a revisión cívica en Norway",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Norway"
+      },
+      "status": "review_open"
+    },
+    "epic": {
+      "id": "nor-epic",
+      "door": "epic",
+      "icon": "eye",
+      "doorTitle": {
+        "en": "Transformative Powers",
+        "es": "Poderes Transformadores",
+        "ar": "قدرات تحولية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Dugnad & Allemannsretten Commons",
+        "es": "Dugnad y acceso libre común",
+        "ar": "دوغنات والمشاع العام المفتوح"
+      },
+      "chipTitle": {
+        "en": "Share automation gains fairly across coastal and inland towns",
+        "es": "Compartir beneficios entre puertos y pueblos interiores",
+        "ar": "تقاسم ثمار الأتمتة بعدل بين السواحل والوديان"
+      },
+      "title": {
+        "en": "Dugnad economy: shared prosperity when automated systems speed up",
+        "es": "Economía dugnad: compartir beneficios cuando todo se acelera",
+        "ar": "اقتصاد دوغنات: تقاسم الثمار عند تسارع الأتمتة"
+      },
+      "summary": {
+        "en": "Automated ports and offices boost output overnight — until towns see regional taxes and apprenticeships lag behind.",
+        "es": "Puertos y oficinas producen el doble — hasta notar que impuestos locales y aprendizajes quedan atrás.",
+        "ar": "تتضاعف إنتاجية الموانئ والمكاتب — حتى تكتشف البلدات تراجع التلمذة والضرائب المحلية."
+      },
+      "honestyLabel": "Possible soon",
+      "honestyNote": {
+        "en": "Norway holds 5/5 baseline safeguards today, yet post-automation livelihood buffers remain its tightest constraint.",
+        "es": "Noruega cumple 5/5 salvaguardas base hoy, aunque el colchón laboral sigue siendo su reto central.",
+        "ar": "تحقق النرويج 5/5 ضوابط أساسية اليوم، لكن مرونة سبل العيش بعد الأتمتة تظل أبرز اختبار."
+      },
+      "shadowTag": "Power",
+      "binding": {
+        "primary": "p8_post_labor",
+        "secondary": "governance",
+        "dependencyLabel": {
+          "en": "Livelihood and public budget elasticity as automated workflows replace routine hours",
+          "es": "Colchón de ingresos y presupuestos públicos ante automatización laboral",
+          "ar": "مرونة الميزانيات العامة وسبل العيش مع اتساع الأتمتة"
+        },
+        "safeguardChecklistIdx": 4
+      },
+      "atlasRefs": [
+        "SC-19",
+        "SC-23"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto coordinates automated cranes, subsea maintenance, and clinic scheduling so coastal communities enjoy shorter shifts and deeper family time.",
+          "es": "Toto coordina grúas, mantenimiento marino y turnos médicos para regalar horas libres a cada familia.",
+          "ar": "ينسق توتو الموانئ والعيادات ليعمل الجميع ساعات أقصر ويقضوا وقتاً أطول مع عائلاتهم."
+        },
+        "totoLine": {
+          "en": "Toto: Shared surplus ready.",
+          "es": "Toto: Excedente compartido.",
+          "ar": "توتو: الفائض المشترك جاهز."
+        },
+        "transcript": {
+          "en": "Quiet automated cranes glow softly above sunlit coastal houses.",
+          "es": "Grúas silenciosas brillan sobre casas costeras al alba.",
+          "ar": "رافعات هادئة تضيء فوق منازل ساحلية مشمسة."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Junior apprenticeships vanish before councils update municipal revenue rules. Young tradespeople wonder where they will learn craft and earn dignity.",
+          "es": "Desaparecen plazas de aprendizaje antes de ajustar reglas fiscales y los jóvenes pierden su primer oficio.",
+          "ar": "تختفي فرص التدريب المهني قبل تحديث القواعد المالية، فيفقد الشباب طريقهم لتعلم الصنعة."
+        },
+        "transcript": {
+          "en": "An empty harbor workshop sits beside humming server racks.",
+          "es": "Un taller portuario vacío junto a servidores zumbando.",
+          "ar": "ورشة ميناء فارغة بجانب خوادم تعمل بصمت."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do communities keep livelihoods and craft strong as automation grows?",
+          "es": "¿Cómo sostener oficios e ingresos cuando crece la automatización?",
+          "ar": "كيف تحمي المجتمعات سبل العيش والحرف مع تسارع الأتمتة؟"
+        },
+        "transcript": {
+          "en": "Town councillors, union stewards, and apprentices review a community budget.",
+          "es": "Concejales, sindicatos y aprendices revisan el presupuesto local.",
+          "ar": "أعضاء المجلس والنقابة والمتدربون يراجعون الميزانية المحلية."
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Tie productivity gains to municipal funds, paid training, and shorter workweeks.",
+              "es": "Vincular ganancias a fondos locales, formación paga y semanas cortas.",
+              "ar": "ربط مكاسب الإنتاج بصناديق محلية وتدريب مدفوع وساعات عمل أقصر."
+            },
+            "light": "Fairness",
+            "shadow": "Power"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Protect hands-on apprenticeships alongside every automated port or clinic.",
+              "es": "Mantener aprendizaje práctico humano en cada puerto y clínica.",
+              "ar": "الحفاظ على التلمذة المهنية البشرية في كل ميناء وعيادة."
+            },
+            "light": "Wisdom",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Publish annual local wage and automation transitions openly.",
+              "es": "Publicar cada año cómo cambian salarios y tareas locales.",
+              "ar": "نشر تقارير سنوية علنية حول تحولات الأجور والمهن."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Dugnad economics means treating shared infrastructure gains as common wealth — protecting local tax bases, apprenticeships, and civic time together.",
+          "es": "La economía dugnad trata las ganancias tecnológicas como bien común con formación y tiempo cívico.",
+          "ar": "يعني اقتصاد دوغنات تحويل مكاسب الأتمتة إلى منفعة مشتركة تحمي التدريب والحياة المدنية."
+        },
+        "actionCardTitle": {
+          "en": "Support local craft apprenticeships in your town",
+          "es": "Apoya oficios locales y formación en tu comunidad",
+          "ar": "ادعم التلمذة المهنية والحرف المحلية"
+        },
+        "actionCardStep": {
+          "en": "Attend or support one local trade guild, union forum, or municipal budget session this season.",
+          "es": "Asiste o sigue una sesión de presupuesto local o escuela técnica en tu ciudad.",
+          "ar": "شارك أو تابع جلسة ميزانية بلدية أو مركز تدريب مهني محلي."
+        },
+        "pledgeLabel": {
+          "en": "I'll back local craft & fair transitions",
+          "es": "Apoyaré oficios y transición justa",
+          "ar": "سأدعم الحرف المحلية والتحول العادل"
+        },
+        "transcript": {
+          "en": "Craft tools and community ledgers share one sunlit workbench.",
+          "es": "Herramientas y libros comunitarios comparten la mesa.",
+          "ar": "أدوات حرفية وسجلات بلدية تجتمع على طاولة واحدة."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Possible soon",
+        "reason": {
+          "en": "HSRI ranks Norway #1 globally with 1440h offline buffers, yet P8 livelihood adaptation remains the tightest constraint.",
+          "es": "HSRI sitúa a Noruega en 1.º lugar mundial con 1440 h autónomas, siendo el empleo futuro su reto clave.",
+          "ar": "تتصدر النرويج المؤشر بمرونة 1440 ساعة، لكن تكيّف سبل العيش يبقى الاختبار الأهم."
+        },
+        "observedMetric": null,
+        "source": "Government of Norway — Labour & Social Dialogue",
+        "sourceUrl": "https://www.regjeringen.no/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "Government of Norway — Labour & Social Dialogue",
+          "url": "https://www.regjeringen.no/",
+          "note": "Tripartite wage bargaining and municipal social safety frameworks."
+        },
+        {
+          "title": "Nordic Council — Future of Work & Resilience",
+          "url": "https://www.norden.org/en",
+          "note": "Cross-Nordic analysis of collective bargaining and automation adaptation."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Norway civic & scholarly review",
+        "es": "Abierto a revisión cívica en Norway",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Norway"
+      },
+      "status": "review_open"
+    },
+    "movie": {
+      "id": "nor-movie",
+      "door": "movie",
+      "icon": "frame",
+      "doorTitle": {
+        "en": "Culture & Creativity",
+        "es": "Cultura y Creatividad",
+        "ar": "الثقافة والإبداع"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Dugnad & Allemannsretten Commons",
+        "es": "Dugnad y acceso libre común",
+        "ar": "دوغنات والمشاع العام المفتوح"
+      },
+      "chipTitle": {
+        "en": "Preserve Sami & regional dialects in living human voices",
+        "es": "Preservar lenguas sami y locales en voces vivas",
+        "ar": "حفظ لغات السامي واللهجات بأصوات بشرية حية"
+      },
+      "title": {
+        "en": "Fjord & Sami story archive: dialects kept by real speakers",
+        "es": "Archivo de fiordos y lenguas sami en voces vivas",
+        "ar": "أرشيف المضايق ولغات السامي بأصوات حية"
+      },
+      "summary": {
+        "en": "Instant dubbing translates every film into Oslo standards — until rare coastal dialects fade from daily cinema.",
+        "es": "El doblaje instantáneo lo traduce todo — hasta que los dialectos locales se apagan en pantalla.",
+        "ar": "تترجم الدبلجة الفورية كل فيلم — حتى تتلاشى اللهجات المحلية من الشاشات."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Neural speech synthesis clones dialects today; keeping minority idioms authentic relies on speaker communities.",
+        "es": "La síntesis de voz imita acentos hoy; preservar idiomas vivos depende de sus hablantes.",
+        "ar": "تقلد التقنية اللهجات اليوم، لكن حفظ اللغات الحية يعتمد على أهلها."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "discernment",
+        "secondary": "governance",
+        "dependencyLabel": {
+          "en": "Community consent and attribution over regional and Sámi language archives",
+          "es": "Consentimiento comunitario y autoría en archivos lingüísticos locales",
+          "ar": "موافقة المجتمعات المحلية وحقوقها على أرشيف اللهجات واللغات"
+        },
+        "safeguardChecklistIdx": 2
+      },
+      "atlasRefs": [
+        "SC-19",
+        "SC-22"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto adds crisp subtitles across Sámi, Nynorsk, and coastal dialects so grandparents and grandchildren share local cinema together.",
+          "es": "Toto subtitula en sami, nynorsk y dialectos locales para que abuelos y nietos compartan el cine.",
+          "ar": "يوفر توتو ترجمة فورية للغات السامي واللهجات الساحلية لتشارك الأجيال السينما معاً."
+        },
+        "totoLine": {
+          "en": "Toto: Subtitles tuned to home.",
+          "es": "Toto: Subtítulos en tu habla.",
+          "ar": "توتو: ترجمة بلهجة الدار."
+        },
+        "transcript": {
+          "en": "Elders and youth watch a warmly lit coastal documentary together.",
+          "es": "Mayores y jóvenes miran juntos un documental costero.",
+          "ar": "كبار وشباب يشاهدون فيلماً وثائقياً ساحلياً معاً."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Synthetic voice packs start rewriting local songs without asking storytellers, blending invented idioms into the national archive.",
+          "es": "Voces sintéticas reescriben cantos locales sin permiso y mezclan giros inventados en el archivo.",
+          "ar": "تعيد أصوات آلية صياغة الأغاني المحلية دون إذن، وتخلط تعابير مصطنعة بالأرشيف."
+        },
+        "transcript": {
+          "en": "An unattributed audio waveform covers a handwritten dialect songbook.",
+          "es": "Una onda sin autor tapa un cancionero escrito a mano.",
+          "ar": "موجة صوتية مجهولة تغطي دفتر أغانٍ مكتوباً باليد."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How should archives protect living voices when speech tools scale?",
+          "es": "¿Cómo proteger las voces vivas en los archivos digitales?",
+          "ar": "كيف تحمي الأرشيفات الأصوات الحية مع انتشار تقنيات الصوت؟"
+        },
+        "transcript": {
+          "en": "A librarian and elder review provenance tags on recorded folk tapes.",
+          "es": "Bibliotecaria y anciano revisan créditos de cintas tradicionales.",
+          "ar": "أمينة مكتبة وراوية تراجعان توثيق الأشرطة التراثية."
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Keep community consent, speaker credits, and original unedited tapes primary.",
+              "es": "Exigir permiso comunitario, crédito y cintas originales intactas.",
+              "ar": "حفظ الأشرطة الأصلية واشتراط موافقة المتحدثين وتوثيقهم."
+            },
+            "light": "Wisdom",
+            "shadow": "Truth"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Fund neighborhood oral-history nights alongside digital preservation.",
+              "es": "Financiar noches presenciales de narración junto al archivo digital.",
+              "ar": "تمويل أمسيات الحكايات الشعبية الحية بجانب الأرشفة الرقمية."
+            },
+            "light": "Fairness",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Label every synthetic dub clearly in public library catalogs.",
+              "es": "Etiquetar todo doblaje sintético en los catálogos públicos.",
+              "ar": "تمييز أي صوت مولّد آلياً بوضوح في فهارس المكتبات."
+            },
+            "light": "Clarity",
+            "shadow": "Control"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Nasjonalbiblioteket preserves authentic recordings with clear provenance; communities keep stories alive by gathering to sing and tell them in person.",
+          "es": "La Biblioteca Nacional conserva grabaciones con origen claro mientras las comunidades siguen cantándolas en vivo.",
+          "ar": "تحفظ المكتبة الوطنية النرويجية التسجيلات الموثقة، وتبقي المجتمعات الحكايات حية باللقاء والغناء."
+        },
+        "actionCardTitle": {
+          "en": "Record one elder's story with clear consent",
+          "es": "Graba la historia de un mayor con su permiso",
+          "ar": "وثّق حكاية أحد الكبار بموافقته الواضحة"
+        },
+        "actionCardStep": {
+          "en": "Ask a family elder to share one local story in their own dialect and note date, place, and speaker name.",
+          "es": "Pide a un mayor contar un relato en su habla local anotando fecha, lugar y nombre.",
+          "ar": "اطلب من أحد كبار العائلة رواية قصة بلهجته وسجّل الاسم والمكان والتاريخ."
+        },
+        "pledgeLabel": {
+          "en": "I'll record real voices with proper credit",
+          "es": "Guardaré voces reales con su autoría",
+          "ar": "سأوثّق الأصوات الحية مع ذكر أصحابها"
+        },
+        "transcript": {
+          "en": "A dated audio reel sits beside a handwritten family story notebook.",
+          "es": "Una cinta fechada reposa junto a un cuaderno familiar.",
+          "ar": "شريط صوتي مؤرخ بجانب دفتر حكايات عائلي."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "National libraries already preserve regional dialects; provenance labels protect living speech from synthetic drift.",
+          "es": "Las bibliotecas preservan dialectos hoy; el etiquetado protege el habla viva.",
+          "ar": "تحفظ المكتبات اللهجات اليوم، وتمنع بطاقات التوثيق اختلاطها بالمحتوى الآلي."
+        },
+        "observedMetric": null,
+        "source": "National Library of Norway — Language & Digitization",
+        "sourceUrl": "https://www.nb.no/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "National Library of Norway — Language & Digitization",
+          "url": "https://www.nb.no/",
+          "note": "Curates open Norwegian and Sámi oral, print, and broadcast heritage."
+        },
+        {
+          "title": "Nordic Council — Nordic Language Cooperation",
+          "url": "https://www.norden.org/en",
+          "note": "Supports living regional and minority language vitality."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Norway civic & scholarly review",
+        "es": "Abierto a revisión cívica en Norway",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Norway"
+      },
+      "status": "review_open"
+    },
+    "world": {
+      "id": "nor-world",
+      "door": "world",
+      "icon": "lamp",
+      "doorTitle": {
+        "en": "Public Good",
+        "es": "Bien Público",
+        "ar": "الصالح العام"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Dugnad & Allemannsretten Commons",
+        "es": "Dugnad y acceso libre común",
+        "ar": "دوغنات والمشاع العام المفتوح"
+      },
+      "chipTitle": {
+        "en": "Steward hydro reservoirs without blind automated drawdowns",
+        "es": "Cuidar embalses hidroeléctricos sin vaciados ciegos",
+        "ar": "رعاية خزانات المياه دون استنزاف آلي أعمى"
+      },
+      "title": {
+        "en": "Fjord hydro commons: transparent rules for winter water",
+        "es": "Hidroeléctrica común: reglas claras para el agua invernal",
+        "ar": "مشاع الطاقة المائية: قواعد شفافة لمياه الشتاء"
+      },
+      "summary": {
+        "en": "Automated grid bidding optimizes power exports — until mountain municipalities ask who set winter reservoir floors.",
+        "es": "La puja automática exporta energía — hasta que los municipios preguntan quién fija reservas de invierno.",
+        "ar": "تحسّن المزايدات الآلية تصدير الكهرباء — حتى تسأل البلدات من يحدد مخزون الشتاء."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Automated power markets balance European grids daily; winter reserve transparency remains a civic rulebook task.",
+        "es": "Los mercados eléctricos equilibran redes hoy; la transparencia invernal exige reglas cívicas claras.",
+        "ar": "تعمل شبكات التداول الآلي اليوم، لكن شفافية مخزون الشتاء قرار مدني."
+      },
+      "shadowTag": "Control",
+      "binding": {
+        "primary": "governance",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "Transparent public governance over municipal hydro reservoirs and winter price buffers",
+          "es": "Gobernanza pública transparente sobre embalses y reservas de invierno",
+          "ar": "حوكمة عامة شفافة لخزانات المياه ومخزون الكهرباء الشتوي"
+        },
+        "safeguardChecklistIdx": 3
+      },
+      "atlasRefs": [
+        "SC-16",
+        "SC-18"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto balances mountain snowmelt, turbine schedules, and district heating across valleys so winter homes stay warm at gentle rates.",
+          "es": "Toto equilibra deshielo, turbinas y calefacción urbana para mantener hogares cálidos en invierno.",
+          "ar": "يوازن توتو ذوبان الثلوج والتوربينات والتدفئة لتبقى البيوت دافئة طوال الشتاء."
+        },
+        "totoLine": {
+          "en": "Toto: Reservoirs balanced.",
+          "es": "Toto: Embalses equilibrados.",
+          "ar": "توتو: الخزانات متوازنة."
+        },
+        "transcript": {
+          "en": "Clean mountain hydro reservoirs reflect a calm winter sunrise.",
+          "es": "Embalses limpios reflejan un amanecer invernal tranquilo.",
+          "ar": "خزانات جبلية صافية تعكس شروقاً شتوياً هادئاً."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "A rapid pricing loop chases peak spot exports in autumn, draining reservoirs low before January frost arrives and forcing steep household bills.",
+          "es": "Un algoritmo busca ventas pico en otoño y vacía embalses antes de las heladas de enero.",
+          "ar": "تطارد الخوارزميات أسعار التصدير في الخريف فتستنزف الخزانات قبل صقيع يناير."
+        },
+        "transcript": {
+          "en": "Low waterline marks ring a stone dam as winter clouds gather.",
+          "es": "Marcas de nivel bajo rodean la presa antes del frío.",
+          "ar": "علامات انخفاض المياه تظهر على السد مع قدوم الغيوم الشتوية."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "What rule keeps automated hydro grids loyal to winter residents?",
+          "es": "¿Qué regla mantiene la red hidroeléctrica fiel a los vecinos?",
+          "ar": "أي قاعدة تضمن وفاء الشبكة المائية لسكان الشتاء؟"
+        },
+        "transcript": {
+          "en": "Hydro engineers and town mayors trace a winter reserve line on a reservoir gauge.",
+          "es": "Ingenieros y alcaldes marcan un límite de reserva invernal.",
+          "ar": "مهندسون ورؤساء بلديات يثبتون حد الأمان الشتوي على السد."
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Lock public winter reservoir floors in law before export bidding runs.",
+              "es": "Fijar reservas mínimas de invierno por ley antes de exportar.",
+              "ar": "تثبيت حد أدنى قانوني لمخزون الشتاء قبل المزايدات."
+            },
+            "light": "Foresight",
+            "shadow": "Control"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Publish daily reservoir levels and algorithm rules in open municipal reports.",
+              "es": "Publicar niveles diarios y reglas del sistema en abierto.",
+              "ar": "نشر مستويات السدود وقواعد التوزيع يومياً للجمهور."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Keep manual spillway and local micro-hydro overrides at every valley station.",
+              "es": "Conservar control manual de compuertas en cada estación del valle.",
+              "ar": "إبقاء التحكم اليدوي ببوابات المياه متاحاً في كل محطة."
+            },
+            "light": "Capability",
+            "shadow": "Dependence"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Norway's public hydro stewardship shows clean grids stay trusted when water floors are public law, locally audited, and manually steerable.",
+          "es": "La gestión pública hidroeléctrica funciona cuando los mínimos son ley abierta y auditable.",
+          "ar": "تحافظ الإدارة العامة للمياه على الثقة حين يكون الحد الأدنى قانوناً علنياً قابلاً للتدقيق."
+        },
+        "actionCardTitle": {
+          "en": "Inspect your local utility's winter reserve rule",
+          "es": "Revisa la regla de reserva de tu red eléctrica",
+          "ar": "اطلع على قاعدة احتياطي الشبكة في مدينتك"
+        },
+        "actionCardStep": {
+          "en": "Look up your municipal electricity or water utility's public reserve report and emergency cutoff policy.",
+          "es": "Consulta el informe público de reservas y cortes de emergencia de tu empresa de agua o luz.",
+          "ar": "راجع التقرير العام لاحتياطي المياه والكهرباء وخطة الطوارئ في بلديتك."
+        },
+        "pledgeLabel": {
+          "en": "I'll ask for open grid reserve floors",
+          "es": "Pediré reservas públicas abiertas",
+          "ar": "سأطالب بقواعد احتياطي علنية"
+        },
+        "transcript": {
+          "en": "A municipal water gauge stands beside an open public ledger.",
+          "es": "Un indicador hídrico municipal junto a un registro abierto.",
+          "ar": "مقياس مياه بلدي بجانب سجل عام مفتوح."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Hydropower grid automation is active today; statutory reservoir floors govern whether exports or homes come first.",
+          "es": "La automatización eléctrica opera hoy; los límites legales deciden la prioridad invernal.",
+          "ar": "أتمتة الشبكة المائية قائمة اليوم؛ والقوانين العامة هي ما يحفظ الأولوية للبيوت."
+        },
+        "observedMetric": null,
+        "source": "Government of Norway — Energy & Water Resources",
+        "sourceUrl": "https://www.regjeringen.no/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "Government of Norway — Energy & Water Resources",
+          "url": "https://www.regjeringen.no/",
+          "note": "Oversight of public hydropower stewardship and winter security of supply."
+        },
+        {
+          "title": "DSB — Critical Energy Infrastructure Resilience",
+          "url": "https://www.dsb.no/",
+          "note": "Monitors municipal power backup tolerances across Norway."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Norway civic & scholarly review",
+        "es": "Abierto a revisión cívica en Norway",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Norway"
+      },
+      "status": "review_open"
+    }
+  }
+}
