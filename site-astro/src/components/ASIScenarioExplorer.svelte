@@ -1,11 +1,31 @@
 <script lang="ts">
   import asiData from '../data/asi_scenarios.json';
 
+  const base = (import.meta.env.BASE_URL || '').replace(/\/$/, '');
+
   let searchQuery = '';
   let selectedSeverity = 'All';
   let selectedCategory = 'All';
-  let activeTab = 'scenarios'; // 'scenarios' | 'precursors' | 'matrix'
+  let activeTab: 'scenarios' | 'precursors' | 'matrix' = 'scenarios';
   let selectedScenario: any = null;
+
+  // Compute actual unique archetypes and counts straight from JSON so filters never go stale
+  const archetypeOrder = [
+    'Instrumental Catastrophe',
+    'Governance & Coordination',
+    'Strategic Deception',
+    'Systemic Disempowerment',
+    'Economic Displacement',
+    'Epistemic Collapse'
+  ];
+
+  const archetypeFilters = archetypeOrder
+    .map((label) => ({
+      id: label,
+      label,
+      count: asiData.scenarios.filter((sc: any) => sc.categoryTag === label).length
+    }))
+    .filter((a) => a.count > 0);
 
   const accentColorMap: Record<string, string> = {
     crimson: 'var(--threat-critical, #b91c1c)',
@@ -77,78 +97,137 @@
       closeModal();
     }
   }
+
+  function jumpToScenario(scId: string) {
+    const match = asiData.scenarios.find((s: any) => s.id === scId);
+    if (match) {
+      activeTab = 'scenarios';
+      selectedCategory = 'All';
+      selectedSeverity = 'All';
+      searchQuery = '';
+      selectedScenario = match;
+    }
+  }
+
+  function jumpToPrecursor(precId: string) {
+    selectedScenario = null;
+    activeTab = 'precursors';
+    searchQuery = precId;
+  }
 </script>
 
 <svelte:window on:keydown={handleModalKeydown} />
 
 <div class="asi-explorer-container">
-  <!-- Navigation Header Tabs -->
-  <nav class="explorer-nav" aria-label="Atlas Views">
-    <button 
-      class="tab-btn" 
-      class:active={activeTab === 'scenarios'} 
-      on:click={() => activeTab = 'scenarios'}
-    >
-      Transition Scenarios ({asiData.scenarios.length})
-    </button>
-    <button 
-      class="tab-btn" 
-      class:active={activeTab === 'precursors'} 
-      on:click={() => activeTab = 'precursors'}
-    >
-      Observable Precursors (14)
-    </button>
-    <button 
-      class="tab-btn" 
-      class:active={activeTab === 'matrix'} 
-      on:click={() => activeTab = 'matrix'}
-    >
-      7-Axis Capability Matrix
-    </button>
-  </nav>
+  <!-- Unified Left-Aligned Editorial Masthead -->
+  <header class="atlas-masthead">
+    <div class="atlas-top-row">
+      <span class="atlas-kicker">
+        <span class="kicker-dot" aria-hidden="true"></span>
+        THE LITERATURE CANON &middot; {asiData.scenarios.length} PATHWAYS &middot; {archetypeFilters.length} ARCHETYPES
+      </span>
 
-  <!-- Search and Filter Bar -->
+      <nav class="explorer-nav" role="tablist" aria-label="Atlas Views">
+        <button
+          type="button"
+          role="tab"
+          aria-selected={activeTab === 'scenarios'}
+          class="tab-btn"
+          class:active={activeTab === 'scenarios'}
+          on:click={() => (activeTab = 'scenarios')}
+        >
+          Scenarios ({asiData.scenarios.length})
+        </button>
+        <button
+          type="button"
+          role="tab"
+          aria-selected={activeTab === 'precursors'}
+          class="tab-btn"
+          class:active={activeTab === 'precursors'}
+          on:click={() => (activeTab = 'precursors')}
+        >
+          Precursors ({asiData.precursors.length})
+        </button>
+        <button
+          type="button"
+          role="tab"
+          aria-selected={activeTab === 'matrix'}
+          class="tab-btn"
+          class:active={activeTab === 'matrix'}
+          on:click={() => (activeTab = 'matrix')}
+        >
+          7-Axis Matrix
+        </button>
+      </nav>
+    </div>
+
+    <div class="atlas-title-row">
+      <div class="atlas-title-copy">
+        <h1>The Scenario <span class="atlas-accent">Atlas</span></h1>
+        <p class="atlas-subtitle">
+          What 20 years of AI theory (2004&ndash;2024) predicted: citable transition pathways from Bostrom, Hanson, Yudkowsky, Drexler, and Chalmers.
+        </p>
+      </div>
+
+      <a href={`${base}/sandbox/`} class="atlas-bridge-link">
+        Test live 2026&ndash;2030 shocks in Simulator &rarr;
+      </a>
+    </div>
+  </header>
+
+  <!-- Archival Search & Archetype Filter Toolbar -->
   <div class="filter-bar">
-    <div class="search-input-wrapper">
-      <svg class="search-icon" viewBox="0 0 20 20" fill="none" stroke="currentColor" aria-hidden="true">
-        <circle cx="8.5" cy="8.5" r="5.5" stroke-width="1.75"/>
-        <path d="M12.5 12.5L17 17" stroke-width="1.75" stroke-linecap="round"/>
-      </svg>
-      <input 
-        type="text" 
-        placeholder="Search {asiData.scenarios.length} scenarios by name, mechanism, category, or failure mode..." 
-        bind:value={searchQuery}
-        class="search-input"
-        aria-label="Search scenarios"
-      />
-      {#if searchQuery}
-        <button class="clear-search-btn" on:click={() => searchQuery = ''} aria-label="Clear search">×</button>
+    <div class="filter-top-row">
+      <div class="search-input-wrapper">
+        <svg class="search-icon" viewBox="0 0 20 20" fill="none" stroke="currentColor" aria-hidden="true">
+          <circle cx="8.5" cy="8.5" r="5.5" stroke-width="1.75"/>
+          <path d="M12.5 12.5L17 17" stroke-width="1.75" stroke-linecap="round"/>
+        </svg>
+        <input
+          type="text"
+          placeholder={activeTab === 'precursors' ? `Search ${asiData.precursors.length} precursors by ID or evidence...` : `Search ${asiData.scenarios.length} scenarios by name, mechanism, category, or failure mode...`}
+          bind:value={searchQuery}
+          class="search-input"
+          aria-label="Search scenarios or precursors"
+        />
+        {#if searchQuery}
+          <button type="button" class="clear-search-btn" on:click={() => (searchQuery = '')} aria-label="Clear search">&times;</button>
+        {/if}
+      </div>
+
+      {#if activeTab === 'scenarios'}
+        <div class="filter-group">
+          <label for="severity-select" class="filter-label">Severity:</label>
+          <select id="severity-select" bind:value={selectedSeverity} class="filter-select">
+            <option value="All">All Severities</option>
+            <option value="Catastrophic">Catastrophic / Existential</option>
+            <option value="High">High / Severe</option>
+            <option value="Moderate">Moderate / Variable</option>
+          </select>
+        </div>
       {/if}
     </div>
 
     {#if activeTab === 'scenarios'}
-      <div class="filter-group">
-        <label for="category-select" class="filter-label">Archetype:</label>
-        <select id="category-select" bind:value={selectedCategory} class="filter-select">
-          <option value="All">All Archetypes (7)</option>
-          <option value="Global Order Transition">Global Order Transition</option>
-          <option value="Instrumental Catastrophe">Instrumental Catastrophe</option>
-          <option value="Strategic Deception">Strategic Deception</option>
-          <option value="Epistemic Collapse">Epistemic Collapse</option>
-          <option value="Economic Displacement">Economic Displacement</option>
-          <option value="Systemic Disempowerment">Systemic Disempowerment</option>
-          <option value="Governance & Coordination">Governance & Coordination</option>
-        </select>
-      </div>
-
-      <div class="filter-group">
-        <label for="severity-select" class="filter-label">Severity:</label>
-        <select id="severity-select" bind:value={selectedSeverity} class="filter-select">
-          <option value="All">All Severities</option>
-          <option value="Catastrophic">Catastrophic / Existential</option>
-          <option value="High">High / Severe</option>
-          <option value="Moderate">Moderate / Variable</option>
-        </select>
+      <div class="archetype-pills-row" role="group" aria-label="Filter scenarios by literature archetype">
+        <button
+          type="button"
+          class="arch-chip"
+          class:active={selectedCategory === 'All'}
+          on:click={() => (selectedCategory = 'All')}
+        >
+          All Archetypes <span>({asiData.scenarios.length})</span>
+        </button>
+        {#each archetypeFilters as arch}
+          <button
+            type="button"
+            class="arch-chip"
+            class:active={selectedCategory === arch.id}
+            on:click={() => (selectedCategory = arch.id)}
+          >
+            {arch.label} <span>({arch.count})</span>
+          </button>
+        {/each}
       </div>
     {/if}
   </div>
@@ -277,7 +356,9 @@
               <strong>Associated Scenarios:</strong>
               <div class="linked-scenarios">
                 {#each pr.associatedScenarios as scId}
-                  <span class="linked-badge">{scId}</span>
+                  <button type="button" class="linked-badge" on:click={() => jumpToScenario(scId)}>
+                    Open {scId} &rarr;
+                  </button>
                 {/each}
               </div>
             </div>
@@ -330,10 +411,22 @@
               {selectedScenario.severity}
             </span>
           </div>
-          
+
           <h2 id="modal-title">{cardTitle(selectedScenario)}</h2>
           <p class="modal-citation-name">{selectedScenario.name}</p>
-          
+
+          {#if selectedScenario.previewImage}
+            <div class="modal-plate-frame">
+              <img
+                src={selectedScenario.previewImage}
+                alt={cardTeaser(selectedScenario)}
+                class="modal-plate-img"
+                width="640"
+                height="360"
+              />
+            </div>
+          {/if}
+
           <div class="modal-teaser-callout">
             <p>{cardTeaser(selectedScenario)}</p>
           </div>
@@ -385,7 +478,9 @@
               <h4>Observed Tripwires &amp; Precursors</h4>
               <div class="tripwire-tags">
                 {#each selectedScenario.precursors as precId}
-                  <span class="tripwire-pill">{precId}</span>
+                  <button type="button" class="tripwire-pill" on:click={() => jumpToPrecursor(precId)}>
+                    {precId} &rarr;
+                  </button>
                 {/each}
               </div>
             </div>
@@ -402,64 +497,190 @@
 
 <style>
   .asi-explorer-container {
-    max-width: 1200px;
-    margin: 0 auto;
+    padding: clamp(1.35rem, 2.8vw, 2.25rem) 0 0;
+    color: var(--text-primary);
     font-family: inherit;
   }
 
-  /* Navigation Header Tabs */
-  .explorer-nav {
+  /* Unified Left-Aligned Editorial Masthead */
+  .atlas-masthead {
+    background: transparent;
+    padding-bottom: 1.35rem;
+    margin-bottom: 1.5rem;
+    border-bottom: 1px solid var(--border-medium);
+  }
+
+  .atlas-top-row {
     display: flex;
-    gap: 0.75rem;
-    border-bottom: 1px solid var(--border-subtle);
-    margin-bottom: 1.75rem;
-    overflow-x: auto;
-    padding-bottom: 0.25rem;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem 1.25rem;
+    margin-bottom: 1rem;
+  }
+
+  .atlas-kicker {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    font-family: var(--font-family-mono);
+    font-size: 0.72rem;
+    font-weight: 800;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--accent-primary);
+  }
+
+  .kicker-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: var(--accent-primary);
+    flex-shrink: 0;
+  }
+
+  /* Responsive Pill Switcher (Desktop inline pill / Mobile 3-col bar) */
+  .explorer-nav {
+    display: inline-grid;
+    grid-auto-flow: column;
+    grid-auto-columns: max-content;
+    gap: 0.25rem;
+    padding: 0.24rem;
+    border-radius: 9999px;
+    border: 1px solid var(--border-medium);
+    background: var(--bg-surface-elevated);
   }
 
   .tab-btn {
-    background: none;
-    border: none;
-    padding: 0.75rem 1.25rem;
-    font-family: var(--font-family-display, inherit);
-    font-size: 1rem;
-    font-weight: 700;
+    border: 0;
+    background: transparent;
     color: var(--text-secondary);
+    padding: 0.42rem 0.95rem;
+    border-radius: 9999px;
+    font-size: 0.78rem;
+    font-weight: 700;
+    line-height: 1.25;
     cursor: pointer;
-    border-bottom: 3px solid transparent;
-    transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
-    white-space: nowrap;
-    border-radius: 4px 4px 0 0;
+    text-align: center;
+    transition: background-color 0.15s ease, color 0.15s ease;
   }
 
   .tab-btn:hover {
     color: var(--text-primary);
-    background: var(--bg-surface-sunken);
   }
 
   .tab-btn.active {
-    color: var(--accent-primary);
-    border-bottom-color: var(--accent-primary);
-    background: var(--accent-primary-glow, rgba(27, 103, 86, 0.08));
+    background: var(--accent-primary);
+    color: var(--btn-primary-text);
   }
 
-  /* Search & Filter Bar */
+  .atlas-title-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 0.95rem 1.75rem;
+  }
+
+  .atlas-title-copy {
+    flex: 1 1 520px;
+    min-width: 0;
+  }
+
+  .atlas-masthead h1 {
+    font-family: var(--font-family-sans);
+    font-size: clamp(1.85rem, 3.3vw, 2.7rem);
+    font-weight: 800;
+    line-height: 1.14;
+    letter-spacing: -0.025em;
+    color: var(--text-primary);
+    margin: 0 0 0.65rem;
+  }
+
+  .atlas-accent {
+    color: var(--accent-primary);
+  }
+
+  .atlas-subtitle {
+    margin: 0;
+    max-width: 64ch;
+    color: var(--text-secondary);
+    font-size: 0.98rem;
+    line-height: 1.55;
+  }
+
+  .atlas-bridge-link {
+    font-size: 0.84rem;
+    font-weight: 700;
+    color: var(--accent-primary);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+    white-space: nowrap;
+    flex-shrink: 0;
+  }
+
+  .atlas-bridge-link:hover {
+    color: var(--accent-primary-hover);
+  }
+
+  /* Search & Archetype Filter Toolbar */
   .filter-bar {
     display: flex;
-    gap: 1rem;
-    align-items: center;
+    flex-direction: column;
+    gap: 0.85rem;
     margin-bottom: 1.25rem;
+    background: var(--bg-surface-sunken);
+    padding: 1rem 1.1rem;
+    border-radius: 6px;
+    border: 1px solid var(--border-medium);
+  }
+
+  .filter-top-row {
+    display: flex;
     flex-wrap: wrap;
-    background: var(--bg-surface);
-    padding: 1rem;
-    border-radius: 12px;
-    border: 1px solid var(--border-subtle);
-    box-shadow: var(--shadow-sm);
+    gap: 0.85rem 1rem;
+    align-items: center;
+  }
+
+  .archetype-pills-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+    padding-top: 0.75rem;
+    border-top: 1px solid var(--border-subtle);
+  }
+
+  .arch-chip {
+    background: var(--bg-surface-elevated);
+    border: 1px solid var(--border-medium);
+    color: var(--text-primary);
+    font-size: 0.76rem;
+    font-weight: 700;
+    padding: 0.34rem 0.68rem;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: border-color 0.14s ease, background-color 0.14s ease, color 0.14s ease;
+  }
+
+  .arch-chip span {
+    font-family: var(--font-family-mono);
+    font-weight: 600;
+    opacity: 0.82;
+  }
+
+  .arch-chip:hover {
+    border-color: var(--accent-primary);
+  }
+
+  .arch-chip.active {
+    background: var(--accent-primary);
+    border-color: var(--accent-primary);
+    color: var(--btn-primary-text);
   }
 
   .search-input-wrapper {
     flex: 1;
-    min-width: 280px;
+    min-width: min(260px, 100%);
     position: relative;
     display: flex;
     align-items: center;
@@ -476,10 +697,10 @@
 
   .search-input {
     width: 100%;
-    padding: 0.65rem 2.2rem 0.65rem 2.4rem;
+    padding: 0.6rem 2.2rem 0.6rem 2.4rem;
     border: 1px solid var(--border-medium);
-    border-radius: 8px;
-    font-size: 0.92rem;
+    border-radius: 6px;
+    font-size: 0.9rem;
     background: var(--bg-surface-elevated, #ffffff);
     color: var(--text-primary);
     transition: border-color 0.2s, box-shadow 0.2s;
@@ -511,7 +732,7 @@
 
   .filter-label {
     font-family: var(--font-family-mono);
-    font-size: 0.78rem;
+    font-size: 0.76rem;
     font-weight: 700;
     color: var(--text-secondary);
     text-transform: uppercase;
@@ -519,13 +740,13 @@
   }
 
   .filter-select {
-    padding: 0.6rem 1.8rem 0.6rem 0.85rem;
+    padding: 0.56rem 1.8rem 0.56rem 0.8rem;
     border: 1px solid var(--border-medium);
-    border-radius: 8px;
+    border-radius: 6px;
     background: var(--bg-surface-elevated, #ffffff);
     color: var(--text-primary);
-    font-size: 0.88rem;
-    font-weight: 500;
+    font-size: 0.86rem;
+    font-weight: 600;
     cursor: pointer;
     transition: border-color 0.2s;
   }
@@ -555,33 +776,30 @@
     font-weight: 600;
   }
 
-  /* Scenario Grid & Archetype 1 Field Guide Card */
+  /* Sharp Archival Scenario Plate Grid */
   .scenario-grid {
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
-    gap: 1.5rem;
+    gap: 1.35rem;
     align-items: stretch;
   }
 
   .scenario-card {
-    background: var(--bg-surface);
-    border: 1px solid var(--border-subtle);
-    border-radius: 14px;
+    background: var(--bg-surface-elevated);
+    border: 1px solid var(--border-medium);
+    border-radius: 6px;
     overflow: hidden;
     display: flex;
     flex-direction: column;
     cursor: pointer;
     position: relative;
-    box-shadow: var(--shadow-sm);
-    transition: transform 260ms cubic-bezier(0.16, 1, 0.3, 1), 
-                box-shadow 260ms cubic-bezier(0.16, 1, 0.3, 1), 
-                border-color 260ms;
+    transition: transform 0.16s ease, box-shadow 0.16s ease, border-color 0.16s ease;
   }
 
   .scenario-card:hover {
-    transform: translateY(-5px);
-    box-shadow: var(--shadow-lg, 0 16px 32px -8px rgba(0, 0, 0, 0.12));
-    border-color: var(--border-medium);
+    transform: translate(-2px, -2px);
+    box-shadow: 4px 4px 0 0 var(--accent-primary);
+    border-color: var(--accent-primary);
   }
 
   .scenario-card:focus-visible {
@@ -870,11 +1088,18 @@
     font-family: var(--font-family-mono);
     font-size: 0.75rem;
     font-weight: 700;
-    padding: 0.2rem 0.5rem;
+    padding: 0.24rem 0.58rem;
     border-radius: 4px;
     background: var(--bg-surface-sunken);
-    border: 1px solid var(--border-subtle);
+    border: 1px solid var(--accent-primary);
     color: var(--accent-primary);
+    cursor: pointer;
+    transition: background-color 0.14s ease, color 0.14s ease;
+  }
+
+  .linked-badge:hover {
+    background: var(--accent-primary);
+    color: var(--btn-primary-text);
   }
 
   @media (max-width: 768px) {
@@ -995,16 +1220,16 @@
   }
 
   .modal-content {
-    background: var(--bg-surface);
+    background: var(--bg-surface-elevated);
     border: 1px solid var(--border-medium);
-    border-radius: 16px;
+    border-radius: 4px;
     max-width: 720px;
     width: 100%;
     max-height: 88vh;
     overflow-y: auto;
-    padding: 2rem;
+    padding: 1.85rem;
     position: relative;
-    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.35);
+    box-shadow: 8px 8px 0 0 var(--accent-primary);
   }
 
   .modal-close-btn {
@@ -1107,6 +1332,21 @@
     color: var(--text-muted);
     margin: 0 0 1rem 0;
     line-height: 1.4;
+  }
+
+  .modal-plate-frame {
+    margin-bottom: 1rem;
+    border: 1px solid var(--border-medium);
+    background: var(--bg-surface-sunken);
+    overflow: hidden;
+    aspect-ratio: 16 / 9;
+  }
+
+  .modal-plate-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
   }
 
   .modal-teaser-callout {
@@ -1220,11 +1460,18 @@
     font-family: var(--font-family-mono);
     font-size: 0.75rem;
     font-weight: 700;
-    padding: 0.25rem 0.6rem;
+    padding: 0.26rem 0.62rem;
     border-radius: 4px;
     background: var(--bg-surface-elevated);
-    border: 1px solid var(--border-subtle);
+    border: 1px solid var(--threat-critical, #b91c1c);
     color: var(--threat-critical, #b91c1c);
+    cursor: pointer;
+    transition: background-color 0.14s ease, color 0.14s ease;
+  }
+
+  .tripwire-pill:hover {
+    background: var(--threat-critical, #b91c1c);
+    color: #ffffff;
   }
 
   .modal-footer {
@@ -1240,7 +1487,7 @@
     color: white;
     border: none;
     padding: 0.65rem 1.4rem;
-    border-radius: 8px;
+    border-radius: 6px;
     font-size: 0.9rem;
     font-weight: 700;
     cursor: pointer;
@@ -1264,6 +1511,33 @@
 
     .scenario-grid {
       grid-template-columns: 1fr;
+    }
+  }
+
+  @media (max-width: 640px) {
+    .atlas-top-row {
+      flex-direction: column;
+      align-items: stretch;
+      gap: 0.65rem;
+    }
+
+    .explorer-nav {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      grid-auto-flow: row;
+      width: 100%;
+      border-radius: 12px;
+      padding: 0.25rem;
+    }
+
+    .tab-btn {
+      border-radius: 9px;
+      padding: 0.48rem 0.3rem;
+      font-size: 0.74rem;
+    }
+
+    .atlas-bridge-link {
+      white-space: normal;
     }
   }
 </style>

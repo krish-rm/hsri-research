@@ -8,21 +8,6 @@ import HSRIFooter from '../components/HSRIFooter.svelte';
 <HSRILayout title="ASI Transition Scenarios & Precursors - HSRI Benchmark">
   <div class="scenarios-page">
     <HSRIHeader client:load currentPath={Astro.url.pathname} />
-    
-    <header class="page-header">
-      <div class="container">
-        <div class="header-badge">THE LITERATURE CANON · 26 CANONICAL PATHWAYS</div>
-        <h1>The Scenario Atlas</h1>
-        <p class="subtitle">
-          What 20 years of AI theory (2004–2024) predicted: A citable taxonomic canon of 26 classical superintelligence transition scenarios from Bostrom, Hanson, Yudkowsky, Drexler, and Chalmers.
-        </p>
-        <div class="bridge-banner">
-          <span class="bridge-label">LOOKING FOR LIVE SIMULATION?</span>
-          <span class="bridge-text">To model real-world nation-state fractures under 2026–2030 superintelligence shocks, visit</span>
-          <a href="/sandbox/" class="bridge-link">The Civilizational Sandbox &rarr;</a>
-        </div>
-      </div>
-    </header>
 
     <main class="page-content container">
       <ASIScenarioExplorer client:load />
@@ -38,95 +23,18 @@ import HSRIFooter from '../components/HSRIFooter.svelte';
     display: flex;
     flex-direction: column;
     background: var(--bg-canvas);
+    color: var(--text-primary);
   }
 
   .container {
-    max-width: 1200px;
+    max-width: 1240px;
     margin: 0 auto;
-    padding: 0 1.25rem;
+    padding: 0 clamp(1rem, 3vw, 2.25rem);
     width: 100%;
-  }
-
-  .page-header {
-    text-align: center;
-    padding: clamp(2.5rem, 5vw, 4rem) var(--spacing-lg, 1.5rem) clamp(2rem, 4vw, 2.75rem);
-    background: radial-gradient(900px 400px at 50% 0%, var(--accent-primary-glow), transparent 65%),
-                linear-gradient(135deg, var(--bg-surface) 0%, var(--bg-surface-sunken) 100%);
-    border-bottom: 1px solid var(--border-subtle);
-    margin-bottom: 2rem;
-  }
-
-  .header-badge {
-    display: inline-block;
-    font-family: var(--font-family-mono);
-    font-size: 0.72rem;
-    font-weight: 700;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-    color: var(--accent-primary);
-    background: var(--accent-primary-glow);
-    padding: 0.25rem 0.75rem;
-    border-radius: 9999px;
-    border: 1px solid var(--border-subtle);
-    margin-bottom: 0.85rem;
-  }
-
-  .page-header h1 {
-    font-family: var(--font-family-display);
-    font-size: clamp(2rem, 4vw, 2.75rem);
-    font-weight: 800;
-    color: var(--text-primary) !important;
-    letter-spacing: -0.025em;
-    margin: 0 0 0.75rem 0;
-    line-height: 1.15;
-  }
-
-  .subtitle {
-    font-size: clamp(1rem, 1.6vw, 1.15rem);
-    color: var(--text-secondary) !important;
-    max-width: 800px;
-    margin: 0 auto 1.25rem auto;
-    line-height: 1.6;
-  }
-
-  .bridge-banner {
-    display: inline-flex;
-    align-items: center;
-    gap: 0.6rem;
-    flex-wrap: wrap;
-    justify-content: center;
-    padding: 0.5rem 1rem;
-    background: var(--bg-surface-sunken);
-    border: 1px solid var(--border-subtle);
-    border-radius: 8px;
-    font-size: 0.85rem;
-    color: var(--text-secondary);
-  }
-
-  .bridge-label {
-    font-family: var(--font-family-mono);
-    font-size: 0.68rem;
-    font-weight: 700;
-    color: var(--accent-primary);
-    background: var(--accent-primary-glow);
-    padding: 0.15rem 0.5rem;
-    border-radius: 4px;
-    letter-spacing: 0.05em;
-  }
-
-  .bridge-link {
-    font-weight: 600;
-    color: var(--accent-primary);
-    text-decoration: underline;
-    text-underline-offset: 3px;
-  }
-
-  .bridge-link:hover {
-    color: var(--accent-primary-hover, #2aa389);
   }
 
   .page-content {
     flex: 1;
-    padding-bottom: 3.5rem;
+    padding-bottom: clamp(2.5rem, 4vw, 3.75rem);
   }
 </style>
