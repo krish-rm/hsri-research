@@ -52,7 +52,7 @@
   let heritageCache: Record<string, PlayableHeritageWish> = {};
   let countryPacks: Record<string, CountryDomainPack | null> = {};
   let countryHooks: Record<string, CountryLocaleHook | null> = {};
-  let revealed = false;
+  let revealed = true;
   let activeDoorId = initialLocalHeritage ? initialLocalHeritage.door : 'epic';
   let activeWishId: string | null = null;
   let preferGlobal = false;
@@ -148,6 +148,7 @@
   $: activeWish =
     (activeWishId ? WISH_BY_ID.get(activeWishId) ?? heritageCache[activeWishId] : null) ?? null;
   $: completedIds = $readinessStore.wishes;
+  $: completedCount = Object.values(completedIds).filter(Boolean).length;
   $: domainDevItems = INCLUDE_DEV_BREAKTHROUGHS
     ? PLAYABLE_WISHES.filter((w) => w.door === selectedDoor.id)
     : [];
@@ -155,93 +156,144 @@
   $: primaryPlayableWish = selectedDoor.wishes.find((w) => 'id' in w && w.id && WISH_BY_ID.has(w.id));
   $: primaryPlayableObj = primaryPlayableWish?.id ? WISH_BY_ID.get(primaryPlayableWish.id) ?? null : null;
 
-  $: activeStoryCard = (() => {
-    if (showingCountryDomain && activeCountryPack && activeCountryDomain && activeCountryDomainMeta) {
-      const cId = `country-${activeCountryDomain.id}`;
+  interface DoorStoryModel {
+    doorId: DoorId;
+    doorTitle: string;
+    icon: string;
+    honesty: string;
+    kicker: string;
+    title: string;
+    summary: string;
+    safeguard: string | null;
+    visualVariant: string;
+    played: boolean;
+    isDraft: boolean;
+    disabled: boolean;
+    archiveHref: string | null;
+    toggleLabel: string;
+    toggleMode: 'toGlobal' | 'toLocal' | 'jumpDoor' | null;
+    playKind: 'country' | 'heritage' | 'global';
+    wishObj: WishItem | null;
+    heritageEntry: HeritageIndexEntry | null;
+  }
+
+  $: doorCards = d.doors.items.map((doorItem): DoorStoryModel => {
+    const dk = doorItem.id as DoorId;
+    const cDom = activeCountryPack?.domains?.[dk] ?? null;
+    const cMeta =
+      activeCountryPack && cDom
+        ? resolveCountryDomainMeta(activeCountryPack, dk, effectiveLocale, activeCountryHook)
+        : null;
+    const hEntry = findHeritageForCountryAndDoor(activeIso, doorItem.id);
+    const hMeta = hEntry ? resolveHeritageMeta(hEntry, effectiveLocale, effectiveOverlay) : null;
+    const pWish = doorItem.wishes.find((w) => 'id' in w && w.id && WISH_BY_ID.has(w.id));
+    const pObj = pWish?.id ? WISH_BY_ID.get(pWish.id) ?? null : null;
+
+    if (cDom && cMeta && activeCountryPack && !preferGlobal) {
+      const cId = `country-${cDom.id}`;
+      const honestyText = pickHonestyScale(cDom.honestyLabel, d);
       return {
-        tagLeft: `${selectedDoor.title} · ${pickHonestyScale(activeCountryDomain.honestyLabel, d)}`,
-        tagRight: activeCountryDomainMeta.traditionLabel,
-        title: activeCountryDomainMeta.chipTitle,
-        summary: activeCountryDomainMeta.summary,
-        safeguard: activeCountryDomainMeta.dependencyLabel,
+        doorId: dk,
+        doorTitle: doorItem.title,
+        icon: doorItem.icon,
+        honesty: honestyText,
+        kicker: `${doorItem.title} · ${honestyText}`,
+        title: cMeta.chipTitle,
+        summary: cMeta.summary,
+        safeguard: cMeta.dependencyLabel,
+        visualVariant: cDom.id,
         played: Boolean(completedIds[cId]),
         isDraft: false,
         disabled: false,
         archiveHref: `${base}/countries/${activeIso.toLowerCase()}/#cultural-horizons`,
         toggleLabel: d.heritageUi.seeGlobalBtn,
-        toggleMode: 'toGlobal' as const,
-        playKind: 'country' as const
+        toggleMode: 'toGlobal',
+        playKind: 'country',
+        wishObj: pObj,
+        heritageEntry: hEntry
       };
     }
 
-    if (showingHeritage && doorHeritage && doorHeritageMeta) {
-      const hId = `heritage-${doorHeritage.id}`;
+    if (!cDom && hEntry && hMeta && !preferGlobal) {
+      const hId = `heritage-${hEntry.id}`;
+      const honestyText = pickHonestyScale(hEntry.honestyLabel, d);
       return {
-        tagLeft: `${selectedDoor.title} · ${pickHonestyScale(doorHeritage.honestyLabel, d)}`,
-        tagRight: doorHeritageMeta.traditionLabel,
-        title: doorHeritageMeta.chipTitle,
-        summary: doorHeritageMeta.summary,
-        safeguard: doorHeritageMeta.dependencyLabel,
+        doorId: dk,
+        doorTitle: doorItem.title,
+        icon: doorItem.icon,
+        honesty: honestyText,
+        kicker: `${doorItem.title} · ${honestyText}`,
+        title: hMeta.chipTitle,
+        summary: hMeta.summary,
+        safeguard: hMeta.dependencyLabel,
+        visualVariant: hEntry.id,
         played: Boolean(completedIds[hId]),
         isDraft: false,
         disabled: loadingHeritage,
-        archiveHref: `${base}/traditions/${doorHeritage.slug}/`,
+        archiveHref: `${base}/traditions/${hEntry.slug}/`,
         toggleLabel: d.heritageUi.seeGlobalBtn,
-        toggleMode: 'toGlobal' as const,
-        playKind: 'heritage' as const
+        toggleMode: 'toGlobal',
+        playKind: 'heritage',
+        wishObj: pObj,
+        heritageEntry: hEntry
       };
     }
 
-    const toggleMode =
-      preferGlobal && (activeCountryDomain || doorHeritage)
+    const tMode =
+      preferGlobal && (cDom || hEntry)
         ? ('toLocal' as const)
-        : anyCountryHeritage && anyCountryHeritage.door !== selectedDoor.id
+        : anyCountryHeritage && anyCountryHeritage.door !== doorItem.id
           ? ('jumpDoor' as const)
           : null;
-    const toggleLabel = toggleMode
-      ? d.heritageUi.seeLocalBtn.replace('{country}', activeCountryLabel)
-      : '';
 
     return {
-      tagLeft: `${selectedDoor.title} · ${primaryPlayableWish?.honesty ?? ''}`,
-      tagRight: '',
-      title: primaryPlayableWish?.title ?? selectedDoor.title,
-      summary: primaryPlayableWish?.beatSummary ?? selectedDoor.lead,
-      safeguard: null as string | null,
-      played: Boolean(primaryPlayableObj && completedIds[primaryPlayableObj.id]),
-      isDraft: Boolean(SHOW_DRAFT_BADGE && primaryPlayableObj?.status === 'draft'),
-      disabled: !primaryPlayableObj,
-      archiveHref: null as string | null,
-      toggleLabel,
-      toggleMode,
-      playKind: 'global' as const
+      doorId: dk,
+      doorTitle: doorItem.title,
+      icon: doorItem.icon,
+      honesty: pWish?.honesty ?? '',
+      kicker: pWish?.honesty ? `${doorItem.title} · ${pWish.honesty}` : doorItem.title,
+      title: pWish?.title ?? doorItem.title,
+      summary: pWish?.beatSummary ?? doorItem.lead,
+      safeguard: null,
+      visualVariant: doorItem.id,
+      played: Boolean(pObj && completedIds[pObj.id]),
+      isDraft: Boolean(SHOW_DRAFT_BADGE && pObj?.status === 'draft'),
+      disabled: !pObj,
+      archiveHref: null,
+      toggleLabel: tMode ? d.heritageUi.seeLocalBtn.replace('{country}', activeCountryLabel) : '',
+      toggleMode: tMode,
+      playKind: 'global',
+      wishObj: pObj,
+      heritageEntry: hEntry
     };
-  })();
+  });
 
-  function handleStoryToggle() {
-    if (activeStoryCard.toggleMode === 'toGlobal') {
+  $: activeCardModel = doorCards.find((card) => card.doorId === activeDoorId) ?? doorCards[0];
+
+  function handleCardToggle(card: DoorStoryModel) {
+    if (card.toggleMode === 'toGlobal') {
       preferGlobal = true;
-    } else if (activeStoryCard.toggleMode === 'toLocal') {
+    } else if (card.toggleMode === 'toLocal') {
       preferGlobal = false;
-    } else if (activeStoryCard.toggleMode === 'jumpDoor' && anyCountryHeritage) {
+    } else if (card.toggleMode === 'jumpDoor' && anyCountryHeritage) {
       chooseDoor(anyCountryHeritage.door);
     }
   }
 
-  function handleStoryPlay() {
-    if (activeStoryCard.playKind === 'country' && activeCountryPack) {
-      launchCountryDomain(activeCountryPack, activeDoorKey);
-    } else if (activeStoryCard.playKind === 'heritage' && doorHeritage) {
-      launchHeritage(doorHeritage);
-    } else if (primaryPlayableObj) {
-      launchWish(primaryPlayableObj.id);
+  function handleCardPlay(card: DoorStoryModel) {
+    activeDoorId = card.doorId;
+    if (card.playKind === 'country' && activeCountryPack) {
+      launchCountryDomain(activeCountryPack, card.doorId);
+    } else if (card.playKind === 'heritage' && card.heritageEntry) {
+      launchHeritage(card.heritageEntry);
+    } else if (card.wishObj) {
+      launchWish(card.wishObj.id);
     }
   }
 
   function chooseDoor(id: string) {
     activeDoorId = id;
     activeWishId = null;
-    preferGlobal = false;
     hasExplicitDoorParam = true;
     trackEvent('door_preview_select', { door: id });
   }
@@ -293,26 +345,30 @@
   }
 </script>
 
-<!-- STEP 2: QUIET STORY BREAKTHROUGH EXPLORER -->
+<!-- STEP 2: EDITORIAL 5-DOMAIN INDEX & BREAKTHROUGH FEATURE -->
 <section id="wish-doors" class="story-section doors-section">
   <div class="section-wrap">
-    <!-- Calm Section Header + World Traditions Link -->
+    <!-- Clean Editorial Header Bar -->
     <header class="qs-head-bar">
       <div class="qs-head-copy">
         <div class="qs-kicker-row">
           {#if activeIso !== 'GLOBAL'}
-            <span class="persp-pill">
+            <span class="persp-kicker">
+              <span class="kicker-dot" aria-hidden="true"></span>
               {d.heritageUi.perspectiveBadge.replace('{country}', activeCountryLabel)}
             </span>
             <button
               type="button"
-              class="persp-reset-btn"
+              class="persp-reset-link"
               onclick={() => syncCountryContext(findCityById('neutral'), true)}
             >
               {d.heritageUi.resetGlobalBtn}
             </button>
           {:else}
-            <span class="persp-pill">{d.doors.doorsBadge}</span>
+            <span class="persp-kicker">
+              <span class="kicker-dot" aria-hidden="true"></span>
+              {d.player.doorsBadge}
+            </span>
           {/if}
         </div>
 
@@ -342,51 +398,6 @@
     </header>
 
     {#if revealed}
-      <!-- Clean 5 Domain Selector Pills -->
-      <div class="doors-tabs" role="tablist" aria-label={d.heritageUi.domainsTablistAria}>
-        {#each d.doors.items as door}
-          <button
-            type="button"
-            role="tab"
-            aria-selected={activeDoorId === door.id}
-            class="door-tab"
-            class:selected={activeDoorId === door.id}
-            onclick={() => chooseDoor(door.id)}
-          >
-            <span class="door-icon" aria-hidden="true">
-              {#if door.icon === 'chalkboard'}
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                  <rect x="3" y="4" width="18" height="13" rx="1.5" />
-                  <path d="M7 9h6M7 13h9M9 17l-1.5 3M15 17l1.5 3" stroke-linecap="round" />
-                </svg>
-              {:else if door.icon === 'pocket'}
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                  <path d="M5 6h14v7a7 7 0 0 1-14 0V6z" />
-                  <circle cx="12" cy="12" r="2.5" stroke="currentColor" />
-                </svg>
-              {:else if door.icon === 'eye'}
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                  <path d="M2 12s4-5.5 10-5.5S22 12 22 12s-4 5.5-10 5.5S2 12 2 12z" />
-                  <circle cx="12" cy="12" r="3" />
-                </svg>
-              {:else if door.icon === 'frame'}
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                  <rect x="3" y="5" width="18" height="14" rx="1.5" />
-                  <path d="M10 9l5 3-5 3V9z" stroke-linejoin="round" />
-                </svg>
-              {:else}
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                  <path d="M8 16h8l-1.5 4h-5L8 16z" />
-                  <circle cx="12" cy="11" r="3.5" />
-                </svg>
-              {/if}
-            </span>
-            <span class="door-title">{door.title}</span>
-          </button>
-        {/each}
-      </div>
-
-      <!-- Active Stage: Quiet Story Card OR Interactive 4-Beat Player -->
       <div bind:this={playerAnchorEl}>
         {#if activeWish}
           {#key activeWish.id}
@@ -399,14 +410,14 @@
             />
           {/key}
         {:else if !showingCountryDomain && !showingHeritage && INCLUDE_DEV_BREAKTHROUGHS && domainDevItems.length > 0}
-          <div class="door-preview-panel" role="tabpanel" aria-live="polite">
+          <div class="door-dev-panel" role="tabpanel" aria-live="polite">
             <div class="dp-wishes-grid">
               {#each domainDevItems as item}
                 <article class="dp-wish-card">
                   <div class="qs-meta-line">
                     <span class="qs-domain-tag">{selectedDoor.title} &middot; {pickHonestyScale(item.honestyLabel, d)}</span>
                   </div>
-                  <h4 class="qs-dev-title">{pickBaseLText(item.title, effectiveLocale)}</h4>
+                  <h3 class="qs-dev-title">{pickBaseLText(item.title, effectiveLocale)}</h3>
                   <p class="qs-summary">{pickBaseLText(item.wobble.text, effectiveLocale)}</p>
                   <button type="button" class="dp-play-btn" onclick={() => launchWish(item.id)}>
                     {completedIds[item.id] ? `✓ ${d.player.playedBadge} · ` : ''}{d.player.playBtn}
@@ -418,87 +429,154 @@
             </div>
           </div>
         {:else}
-          {@const visualVariant = showingCountryDomain && activeCountryDomain
-            ? activeCountryDomain.id
-            : showingHeritage && doorHeritage
-              ? doorHeritage.id
-              : selectedDoor.id}
-          <div class="door-preview-panel" role="tabpanel" aria-live="polite">
-            <div class="visual-stage-grid">
-              <!-- Left Visual Panel + Quiet 3-Beat Flow Strip -->
-              <div class="vs-art-col">
-                <div class="vs-art-canvas">
-                  <ConceptVisualSvg variant={visualVariant} door={selectedDoor.id} />
-                </div>
-                <div class="qs-flow-bar" aria-hidden="true">
-                  <span>{d.heritageUi.flowWonder}</span>
-                  <span class="flow-sep arrow-flip">&rarr;</span>
-                  <span class="flow-warn">{d.heritageUi.flowWobble}</span>
-                  <span class="flow-sep arrow-flip">&rarr;</span>
-                  <span class="flow-catch">
-                    {d.heritageUi.flowCatch.replace('{country}', activeIso === 'GLOBAL' ? 'HSRI' : activeCountryLabel)}
+          <!-- DESKTOP: 2-Column Interactive Index Split (5 Stacked Rows Left + Editorial Feature Right) -->
+          <div class="ed-split-grid">
+            <div class="ed-index-col" role="tablist" aria-label={d.heritageUi.domainsTablistAria}>
+              {#each doorCards as card}
+                <button
+                  type="button"
+                  role="tab"
+                  aria-selected={activeDoorId === card.doorId}
+                  class="ed-index-row"
+                  class:is-active={activeDoorId === card.doorId}
+                  onmouseenter={() => chooseDoor(card.doorId)}
+                  onfocus={() => chooseDoor(card.doorId)}
+                  onclick={() => chooseDoor(card.doorId)}
+                >
+                  <span class="ed-row-medallion" aria-hidden="true">
+                    {#if card.icon === 'chalkboard'}
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <rect x="3" y="4" width="18" height="13" rx="1.5" />
+                        <path d="M7 9h6M7 13h9M9 17l-1.5 3M15 17l1.5 3" stroke-linecap="round" />
+                      </svg>
+                    {:else if card.icon === 'pocket'}
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M5 6h14v7a7 7 0 0 1-14 0V6z" />
+                        <circle cx="12" cy="12" r="2.5" stroke="currentColor" />
+                      </svg>
+                    {:else if card.icon === 'eye'}
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M2 12s4-5.5 10-5.5S22 12 22 12s-4 5.5-10 5.5S2 12 2 12z" />
+                        <circle cx="12" cy="12" r="3" />
+                      </svg>
+                    {:else if card.icon === 'frame'}
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <rect x="3" y="5" width="18" height="14" rx="1.5" />
+                        <path d="M10 9l5 3-5 3V9z" stroke-linejoin="round" />
+                      </svg>
+                    {:else}
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M8 16h8l-1.5 4h-5L8 16z" />
+                        <circle cx="12" cy="11" r="3.5" />
+                      </svg>
+                    {/if}
                   </span>
+
+                  <span class="ed-row-text">
+                    <span class="ed-row-title">{card.doorTitle}</span>
+                    <span class="ed-row-preview">{card.title}</span>
+                  </span>
+
+                  <span class="ed-row-arrow arrow-flip" aria-hidden="true">&rarr;</span>
+                </button>
+              {/each}
+            </div>
+
+            <!-- Right Featured Preview Card (Borderless Editorial Surface + Hard Offset Media Shadow) -->
+            <article class="ed-feature-card" role="tabpanel" aria-live="polite">
+              <div class="ed-media-wrap">
+                <div class="ed-media-frame">
+                  <ConceptVisualSvg variant={activeCardModel.visualVariant} door={activeCardModel.doorId} uid="ed-feature" />
+                  {#if activeCardModel.honesty}
+                    <span class="ed-media-pill">{activeCardModel.honesty}</span>
+                  {/if}
                 </div>
               </div>
 
-              <!-- Right Clean Story Copy: Tag -> Title -> Summary/Safeguard -> Actions -->
-              <div class="vs-copy-col">
-                <div class="qs-copy-body">
-                  <div class="qs-meta-line">
-                    <span class="qs-domain-tag">{activeStoryCard.tagLeft}</span>
-                    {#if activeStoryCard.tagRight}
-                      <span class="qs-tradition-note">{activeStoryCard.tagRight}</span>
+              <div class="ed-feature-copy">
+                <span class="ed-feature-kicker">{activeCardModel.kicker}</span>
+                <h3 class="ed-feature-title">{activeCardModel.title}</h3>
+                <p class="ed-feature-summary">{activeCardModel.summary}</p>
+                {#if activeCardModel.safeguard}
+                  <p class="ed-feature-lens">
+                    <strong>{d.heritageUi.traditionTestsLabel}</strong> {activeCardModel.safeguard}
+                  </p>
+                {/if}
+              </div>
+
+              <div class="ed-feature-actions">
+                <button
+                  type="button"
+                  class="dp-play-btn"
+                  disabled={activeCardModel.disabled}
+                  onclick={() => handleCardPlay(activeCardModel)}
+                >
+                  {activeCardModel.played ? `✓ ${d.player.playedBadge} · ` : ''}{d.player.playBtn}
+                  {#if activeCardModel.isDraft} (DRAFT){/if}
+                  <span class="arrow-flip" aria-hidden="true">&rarr;</span>
+                </button>
+
+                {#if activeCardModel.archiveHref || activeCardModel.toggleMode}
+                  <div class="qs-secondary-links">
+                    {#if activeCardModel.archiveHref}
+                      <a href={activeCardModel.archiveHref} class="qs-text-link">
+                        {d.heritageUi.readArchiveLink} <span class="arrow-flip" aria-hidden="true">&rarr;</span>
+                      </a>
+                    {/if}
+                    {#if activeCardModel.toggleMode}
+                      <button type="button" class="qs-text-link" onclick={() => handleCardToggle(activeCardModel)}>
+                        {activeCardModel.toggleLabel}
+                      </button>
                     {/if}
                   </div>
+                {/if}
+              </div>
+            </article>
+          </div>
 
-                  <h3 class="qs-headline">{activeStoryCard.title}</h3>
-                  <p class="qs-summary">{activeStoryCard.summary}</p>
-
-                  {#if activeStoryCard.safeguard}
-                    <div class="qs-safeguard-box">
-                      <strong>{d.heritageUi.traditionTestsLabel}</strong>
-                      <span>{activeStoryCard.safeguard}</span>
-                    </div>
-                  {/if}
+          <!-- MOBILE (<860px): 5-Card Horizontal Swipe Rail with Next-Card Peek -->
+          <div class="ed-mobile-rail" aria-label={d.heritageUi.domainsTablistAria}>
+            {#each doorCards as card}
+              <article class="ed-swipe-card">
+                <div class="ed-swipe-media">
+                  <ConceptVisualSvg variant={card.visualVariant} door={card.doorId} uid={`ed-rail-${card.doorId}`} />
+                  <span class="ed-media-pill">{card.doorTitle}</span>
                 </div>
 
-                <div class="qs-actions-row">
+                <div class="ed-swipe-body">
+                  <span class="ed-feature-kicker">{card.honesty || card.doorTitle}</span>
+                  <h3 class="ed-swipe-title">{card.title}</h3>
+                  <p class="ed-swipe-summary">{card.summary}</p>
+                </div>
+
+                <div class="ed-swipe-foot">
                   <button
                     type="button"
-                    class="dp-play-btn"
-                    disabled={activeStoryCard.disabled}
-                    onclick={handleStoryPlay}
+                    class="dp-play-btn ed-swipe-play"
+                    disabled={card.disabled}
+                    onclick={() => handleCardPlay(card)}
                   >
-                    {activeStoryCard.played ? `✓ ${d.player.playedBadge} · ` : ''}{d.player.playBtn}
-                    {#if activeStoryCard.isDraft} (DRAFT){/if}
+                    {card.played ? `✓ ${d.player.playedBadge} · ` : ''}{d.player.playBtn}
                     <span class="arrow-flip" aria-hidden="true">&rarr;</span>
                   </button>
-
-                  {#if activeStoryCard.archiveHref || activeStoryCard.toggleMode}
-                    <div class="qs-secondary-links">
-                      {#if activeStoryCard.archiveHref}
-                        <a href={activeStoryCard.archiveHref} class="qs-text-link">
-                          {d.heritageUi.readArchiveLink} <span class="arrow-flip" aria-hidden="true">&rarr;</span>
-                        </a>
-                      {/if}
-                      {#if activeStoryCard.toggleMode}
-                        <button type="button" class="qs-text-link" onclick={handleStoryToggle}>
-                          {activeStoryCard.toggleLabel}
-                        </button>
-                      {/if}
-                    </div>
+                  {#if card.archiveHref}
+                    <a href={card.archiveHref} class="qs-text-link">
+                      {d.heritageUi.readArchiveLink} <span class="arrow-flip" aria-hidden="true">&rarr;</span>
+                    </a>
                   {/if}
                 </div>
-              </div>
-            </div>
+              </article>
+            {/each}
           </div>
         {/if}
       </div>
 
-      <!-- Quiet Collapsed Checks Strip (Expands smoothly once first story finishes) -->
-      <div id="five-lights" class="lights-inline-wrap">
-        <TrailAndShadowCard compact={true} {ssrLocale} {ssrDict} />
-      </div>
+      <!-- Progressive Disclosure: Only show Readiness Lights bar after 1+ completed or active playthrough -->
+      {#if completedCount > 0 || activeWish !== null}
+        <div id="five-lights" class="lights-inline-wrap">
+          <TrailAndShadowCard compact={true} {ssrLocale} {ssrDict} />
+        </div>
+      {/if}
     {/if}
   </div>
 </section>
@@ -506,14 +584,14 @@
 <style>
   .story-section {
     contain: layout style;
-    padding: clamp(1.5rem, 3.2vw, 2.5rem) 0;
+    padding: clamp(1.5rem, 3vw, 2.3rem) 0;
     scroll-margin-top: 90px;
   }
 
   .doors-section {
     background: var(--bg-canvas);
     border-bottom: 1px solid var(--border-subtle);
-    min-height: 410px;
+    min-height: 420px;
   }
 
   .section-wrap {
@@ -522,15 +600,16 @@
     padding: 0 clamp(1rem, 3vw, 2.25rem);
   }
 
-  /* Calm Header Row */
+  /* Clean Editorial Header */
   .qs-head-bar {
     display: flex;
     flex-wrap: wrap;
     align-items: flex-end;
     justify-content: space-between;
-    gap: 0.9rem 1.5rem;
-    padding-bottom: 1rem;
-    margin-bottom: 1rem;
+    gap: 0.8rem 1.5rem;
+    background: transparent;
+    padding-bottom: 0.9rem;
+    margin-bottom: 1.35rem;
     border-bottom: 1px solid var(--border-medium);
   }
 
@@ -543,53 +622,59 @@
     display: flex;
     flex-wrap: wrap;
     align-items: center;
-    gap: 0.45rem;
-    margin-bottom: 0.5rem;
+    gap: 0.6rem 0.9rem;
+    margin-bottom: 0.45rem;
   }
 
-  .persp-pill {
+  .persp-kicker {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.42rem;
     font-family: var(--font-family-mono);
-    font-size: 0.7rem;
+    font-size: 0.72rem;
     font-weight: 800;
-    letter-spacing: 0.05em;
+    letter-spacing: 0.08em;
     text-transform: uppercase;
-    padding: 0.2rem 0.65rem;
-    border-radius: 9999px;
-    background: var(--threat-sovereign-bg);
     color: var(--accent-primary);
-    border: 1px solid var(--threat-sovereign-border);
   }
 
-  :global([dir='rtl']) .persp-pill {
+  .kicker-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: var(--accent-primary);
+    flex-shrink: 0;
+  }
+
+  :global([dir='rtl']) .persp-kicker {
     font-family: var(--font-family-sans);
     letter-spacing: 0;
   }
 
-  .persp-reset-btn {
-    border: 1px solid var(--border-medium);
-    background: var(--bg-surface-elevated);
-    color: var(--text-secondary);
-    border-radius: 9999px;
-    padding: 0.18rem 0.62rem;
-    font-size: 0.72rem;
+  .persp-reset-link {
+    border: 0;
+    background: transparent;
+    padding: 0;
+    color: var(--text-muted);
+    font-size: 0.76rem;
     font-weight: 700;
+    text-decoration: underline;
+    text-underline-offset: 3px;
     cursor: pointer;
-    min-height: 26px;
   }
 
-  .persp-reset-btn:hover {
-    border-color: var(--accent-primary);
+  .persp-reset-link:hover {
     color: var(--accent-primary);
   }
 
   .sec-title {
-    font-family: var(--font-family-display);
-    font-size: clamp(1.45rem, 2.8vw, 2rem);
+    font-family: var(--font-family-sans);
+    font-size: clamp(1.45rem, 2.7vw, 2rem);
     font-weight: 800;
     color: var(--text-primary);
     margin: 0 0 0.35rem;
-    line-height: 1.24;
-    letter-spacing: -0.01em;
+    line-height: 1.22;
+    letter-spacing: -0.02em;
   }
 
   :global([dir='rtl']) .sec-title {
@@ -598,14 +683,14 @@
   }
 
   .sec-sub {
-    font-size: 0.94rem;
+    font-size: 0.96rem;
     color: var(--text-secondary);
     margin: 0;
     max-width: 60ch;
   }
 
   .qs-traditions-link {
-    font-size: 0.8rem;
+    font-size: 0.84rem;
     font-weight: 700;
     color: var(--accent-primary);
     text-decoration: underline;
@@ -618,199 +703,229 @@
     color: var(--accent-primary-hover);
   }
 
-  /* 5 Clean Domain Pills */
-  .doors-tabs {
+  /* Desktop 2-Column Interactive Index Split */
+  .ed-split-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr);
+    gap: clamp(1.5rem, 3.5vw, 3rem);
+    align-items: start;
+  }
+
+  .ed-index-col {
     display: flex;
-    flex-wrap: wrap;
-    justify-content: flex-start;
-    gap: 0.45rem;
-    margin-bottom: 0.95rem;
+    flex-direction: column;
+    border-top: 1px solid var(--border-subtle);
   }
 
-  .door-tab {
-    display: inline-flex;
+  .ed-index-row {
+    display: flex;
     align-items: center;
-    gap: 0.42rem;
-    min-height: 40px;
-    padding: 0.42rem 0.9rem;
-    border-radius: 9999px;
-    background: var(--bg-surface-elevated);
-    border: 1.5px solid var(--border-medium);
-    color: var(--text-secondary);
-    font-size: 0.84rem;
-    font-weight: 700;
+    gap: 1rem;
+    width: 100%;
+    padding: 0.95rem 0.75rem;
+    border: 0;
+    border-bottom: 1px solid var(--border-subtle);
+    background: transparent;
+    text-align: start;
     cursor: pointer;
-    transition: border-color 0.15s ease, background-color 0.15s ease, color 0.15s ease;
+    transition: background-color 0.16s ease, transform 0.16s ease;
   }
 
-  .door-tab:hover {
-    border-color: var(--accent-primary);
+  .ed-index-row:hover,
+  .ed-index-row.is-active {
+    background: var(--bg-surface-sunken);
+  }
+
+  .ed-index-row:hover .ed-row-title,
+  .ed-index-row.is-active .ed-row-title {
     color: var(--accent-primary);
   }
 
-  .door-tab.selected {
+  .ed-index-row:hover .ed-row-arrow,
+  .ed-index-row.is-active .ed-row-arrow {
+    transform: translateX(5px);
+    color: var(--accent-primary);
+  }
+
+  :global([dir='rtl']) .ed-index-row:hover .ed-row-arrow,
+  :global([dir='rtl']) .ed-index-row.is-active .ed-row-arrow {
+    transform: scaleX(-1) translateX(5px);
+  }
+
+  .ed-row-medallion {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--bg-surface-elevated);
+    border: 1px solid var(--border-medium);
+    color: var(--text-primary);
+    flex-shrink: 0;
+    transition: background-color 0.16s ease, color 0.16s ease, border-color 0.16s ease;
+  }
+
+  .ed-index-row.is-active .ed-row-medallion {
     background: var(--accent-primary);
     border-color: var(--accent-primary);
     color: var(--btn-primary-text);
   }
 
-  .door-icon {
-    width: 17px;
-    height: 17px;
-    display: inline-flex;
-    flex-shrink: 0;
+  .ed-row-medallion svg {
+    width: 20px;
+    height: 20px;
   }
 
-  .door-icon svg {
-    width: 100%;
-    height: 100%;
-  }
-
-  /* Quiet Story Card */
-  .door-preview-panel {
-    background: var(--bg-surface-elevated);
-    border: 1.5px solid var(--border-medium);
-    border-radius: 16px;
-    overflow: hidden;
-    box-shadow: var(--shadow-sm);
-  }
-
-  .visual-stage-grid {
-    display: grid;
-    grid-template-columns: minmax(0, 0.78fr) minmax(0, 1.22fr);
-    align-items: stretch;
-  }
-
-  .vs-art-col {
+  .ed-row-text {
     display: flex;
     flex-direction: column;
-    justify-content: space-between;
-    background: var(--bg-surface);
-    border-inline-end: 1px solid var(--border-subtle);
-  }
-
-  .vs-art-canvas {
-    flex: 1 1 auto;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    padding: 1.1rem 1rem;
-  }
-
-  .qs-flow-bar {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    justify-content: center;
-    gap: 0.3rem 0.45rem;
-    padding: 0.58rem 0.85rem;
-    border-top: 1px solid var(--border-subtle);
-    background: var(--bg-surface-elevated);
-    font-size: 0.74rem;
-    font-weight: 700;
-    color: var(--text-secondary);
-  }
-
-  .flow-sep {
-    color: var(--text-muted);
-  }
-
-  .flow-warn {
-    color: var(--threat-warning);
-  }
-
-  .flow-catch {
-    color: var(--accent-primary);
-  }
-
-  .vs-copy-col {
+    gap: 0.16rem;
     min-width: 0;
-    padding: 1.25rem 1.45rem;
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
-    gap: 1.05rem;
+    flex: 1 1 auto;
   }
 
-  .qs-copy-body {
-    display: flex;
-    flex-direction: column;
-    gap: 0.55rem;
-  }
-
-  .qs-meta-line {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    justify-content: space-between;
-    gap: 0.35rem 0.75rem;
-    font-size: 0.74rem;
-  }
-
-  .qs-domain-tag {
-    font-family: var(--font-family-mono);
+  .ed-row-title {
+    font-family: var(--font-family-display);
+    font-size: clamp(1.16rem, 1.85vw, 1.44rem);
     font-weight: 800;
+    line-height: 1.25;
+    letter-spacing: 0.015em;
+    color: var(--text-primary);
+    transition: color 0.16s ease;
+  }
+
+  :global([dir='rtl']) .ed-row-title {
+    font-family: var(--font-family-sans);
+  }
+
+  .ed-row-preview {
+    font-size: 0.84rem;
+    line-height: 1.35;
+    color: var(--text-secondary);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .ed-row-arrow {
+    font-size: 1.15rem;
+    font-weight: 800;
+    color: var(--text-muted);
+    flex-shrink: 0;
+    transition: transform 0.16s ease, color 0.16s ease;
+  }
+
+  /* Right Featured Editorial Card (Hard Offset Shadow Visual + 3-Element Copy) */
+  .ed-feature-card {
+    display: flex;
+    flex-direction: column;
+    gap: 1.15rem;
+    min-width: 0;
+  }
+
+  .ed-media-wrap {
+    padding-inline-end: 8px;
+    padding-bottom: 8px;
+  }
+
+  .ed-media-frame {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    aspect-ratio: 16 / 9;
+    padding: 0;
+    overflow: hidden;
+    background: linear-gradient(180deg, #e3f1eb 0%, #f9edd5 68%, #efe3ca 100%);
+    border: 1px solid var(--border-medium);
+    box-shadow: 8px 8px 0 0 var(--accent-primary);
+  }
+
+  .ed-media-frame :global(.concept-visual-svg) {
+    width: 100%;
+    max-width: none;
+    height: 100%;
+    border: 0;
+    border-radius: 0;
+  }
+
+  .ed-media-pill {
+    position: absolute;
+    top: 10px;
+    inset-inline-start: 10px;
+    padding: 0.22rem 0.72rem;
+    border-radius: 9999px;
+    background: var(--bg-glass, rgba(253, 251, 247, 0.92));
+    border: 1px solid var(--border-subtle);
+    font-size: 0.72rem;
+    font-weight: 700;
+    color: var(--text-primary);
+  }
+
+  .ed-feature-copy {
+    display: flex;
+    flex-direction: column;
+    gap: 0.42rem;
+  }
+
+  .ed-feature-kicker {
+    font-family: var(--font-family-mono);
+    font-size: 0.72rem;
+    font-weight: 800;
+    letter-spacing: 0.08em;
     text-transform: uppercase;
-    letter-spacing: 0.03em;
     color: var(--accent-primary);
   }
 
-  :global([dir='rtl']) .qs-domain-tag {
+  :global([dir='rtl']) .ed-feature-kicker {
     font-family: var(--font-family-sans);
     letter-spacing: 0;
   }
 
-  .qs-tradition-note {
-    font-size: 0.75rem;
-    font-weight: 600;
-    color: var(--text-muted);
-  }
-
-  .qs-headline {
+  .ed-feature-title {
     margin: 0;
-    font-family: var(--font-family-display);
-    font-size: clamp(1.18rem, 2vw, 1.45rem);
-    font-weight: 700;
-    line-height: 1.28;
+    font-family: var(--font-family-sans);
+    font-size: clamp(1.25rem, 2vw, 1.52rem);
+    font-weight: 800;
+    line-height: 1.25;
+    letter-spacing: -0.015em;
     color: var(--text-primary);
   }
 
-  :global([dir='rtl']) .qs-headline {
+  :global([dir='rtl']) .ed-feature-title {
     font-family: var(--font-family-sans);
   }
 
-  .qs-summary {
+  .ed-feature-summary {
     margin: 0;
-    font-size: 0.92rem;
+    font-size: 0.95rem;
     line-height: 1.56;
     color: var(--text-secondary);
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
   }
 
-  .qs-safeguard-box {
-    margin-top: 0.2rem;
-    padding: 0.65rem 0.85rem;
-    border-radius: 10px;
-    background: var(--bg-surface);
-    border: 1px solid var(--border-subtle);
-    border-inline-start: 4px solid var(--accent-primary);
-    font-size: 0.82rem;
+  .ed-feature-lens {
+    margin: 0.2rem 0 0;
+    font-size: 0.84rem;
     line-height: 1.48;
-    color: var(--text-primary);
+    color: var(--text-muted);
   }
 
-  .qs-safeguard-box strong {
+  .ed-feature-lens strong {
     color: var(--accent-primary);
-    margin-inline-end: 0.3rem;
+    font-weight: 700;
   }
 
-  .qs-actions-row {
+  .ed-feature-actions {
     display: flex;
     flex-wrap: wrap;
     align-items: center;
-    justify-content: space-between;
-    gap: 0.7rem 1rem;
-    padding-top: 0.85rem;
-    border-top: 1px solid var(--border-subtle);
+    gap: 0.75rem 1.15rem;
+    padding-top: 0.25rem;
   }
 
   .dp-play-btn {
@@ -855,7 +970,7 @@
     border: 0;
     background: transparent;
     padding: 0;
-    font-size: 0.78rem;
+    font-size: 0.8rem;
     font-weight: 700;
     color: var(--text-secondary);
     text-decoration: underline;
@@ -867,11 +982,23 @@
     color: var(--accent-primary);
   }
 
+  /* Mobile Horizontal Swipe Rail (Hidden on Desktop) */
+  .ed-mobile-rail {
+    display: none;
+  }
+
   .lights-inline-wrap {
-    margin-top: 0.9rem;
+    margin-top: 1.25rem;
   }
 
   /* Dev grid fallback */
+  .door-dev-panel {
+    background: var(--bg-surface-elevated);
+    border: 1px solid var(--border-medium);
+    border-radius: 16px;
+    overflow: hidden;
+  }
+
   .dp-wishes-grid {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
@@ -889,6 +1016,18 @@
     gap: 0.5rem;
   }
 
+  .qs-meta-line {
+    font-size: 0.74rem;
+  }
+
+  .qs-domain-tag {
+    font-family: var(--font-family-mono);
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+    color: var(--accent-primary);
+  }
+
   .qs-dev-title {
     margin: 0;
     font-size: 1.02rem;
@@ -896,60 +1035,108 @@
     color: var(--text-primary);
   }
 
+  .qs-summary {
+    margin: 0;
+    font-size: 0.88rem;
+    line-height: 1.5;
+    color: var(--text-secondary);
+  }
+
   :global([dir='rtl']) .arrow-flip {
     display: inline-block;
     transform: scaleX(-1);
   }
 
-  @media (max-width: 820px) {
-    .visual-stage-grid {
-      grid-template-columns: 1fr;
+  @media (max-width: 860px) {
+    .ed-split-grid {
+      display: none;
     }
 
-    .vs-art-col {
-      border-inline-end: 0;
-      border-bottom: 1px solid var(--border-subtle);
-    }
-
-    .vs-art-canvas :global(.concept-visual-svg) {
-      max-width: 240px;
-    }
-  }
-
-  @media (max-width: 640px) {
-    .doors-section {
-      min-height: 450px;
-    }
-
-    .qs-head-bar {
-      align-items: flex-start;
-    }
-
-    .doors-tabs {
-      flex-wrap: nowrap;
+    .ed-mobile-rail {
+      display: flex;
       overflow-x: auto;
-      padding-bottom: 0.35rem;
+      gap: 0.85rem;
+      padding-bottom: 0.5rem;
+      scroll-snap-type: x mandatory;
       -webkit-overflow-scrolling: touch;
       scrollbar-width: none;
     }
 
-    .doors-tabs::-webkit-scrollbar {
+    .ed-mobile-rail::-webkit-scrollbar {
       display: none;
     }
 
-    .door-tab {
-      flex: 0 0 auto;
+    .ed-swipe-card {
+      flex: 0 0 84%;
+      max-width: 340px;
+      scroll-snap-align: start;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 0.75rem;
+      background: var(--bg-surface-sunken);
+      border: 1px solid var(--border-subtle);
+      border-radius: 16px;
+      padding: 0.75rem;
+    }
+
+    .ed-swipe-media {
+      position: relative;
+      display: flex;
+      align-items: center;
       justify-content: center;
-      font-size: 0.8rem;
-      padding: 0.44rem 0.82rem;
-      white-space: nowrap;
+      height: 162px;
+      border-radius: 10px;
+      background: linear-gradient(180deg, #e3f1eb 0%, #f9edd5 68%, #efe3ca 100%);
+      overflow: hidden;
     }
 
-    .vs-copy-col {
-      padding: 1rem;
+    .ed-swipe-media :global(.concept-visual-svg) {
+      width: 100%;
+      max-width: none;
+      height: 100%;
+      border: 0;
+      border-radius: 0;
     }
 
-    .dp-play-btn {
+    .ed-swipe-body {
+      display: flex;
+      flex-direction: column;
+      gap: 0.3rem;
+    }
+
+    .ed-swipe-title {
+      margin: 0;
+      font-size: 1.04rem;
+      font-weight: 800;
+      line-height: 1.28;
+      color: var(--text-primary);
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    .ed-swipe-summary {
+      margin: 0;
+      font-size: 0.86rem;
+      line-height: 1.46;
+      color: var(--text-secondary);
+      display: -webkit-box;
+      -webkit-line-clamp: 3;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    .ed-swipe-foot {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 0.55rem;
+      margin-top: auto;
+    }
+
+    .ed-swipe-play {
       width: 100%;
     }
 

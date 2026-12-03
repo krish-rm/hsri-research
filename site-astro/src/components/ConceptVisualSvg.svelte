@@ -2,6 +2,11 @@
   export let variant = 'epic';
   export let door = 'epic';
   export let compact = false;
+  export let uid = 'cv';
+
+  $: skyId = `${uid}-sky`;
+  $: waterId = `${uid}-water`;
+  $: glowId = `${uid}-glow`;
 
   const CUSTOM_KEYS = new Set([
     'south-asia-healing-commons',
@@ -31,16 +36,16 @@
   aria-hidden="true"
 >
   <defs>
-    <linearGradient id="cv-sky" x1="0" y1="0" x2="0" y2="1">
+    <linearGradient id={skyId} x1="0" y1="0" x2="0" y2="1">
       <stop offset="0%" stop-color="#e3f1eb" />
       <stop offset="68%" stop-color="#f9edd5" />
       <stop offset="100%" stop-color="#efe3ca" />
     </linearGradient>
-    <linearGradient id="cv-water" x1="0" y1="0" x2="1" y2="1">
+    <linearGradient id={waterId} x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#2c8470" stop-opacity="0.72" />
       <stop offset="100%" stop-color="#1b6756" stop-opacity="0.9" />
     </linearGradient>
-    <radialGradient id="cv-glow" cx="50%" cy="50%" r="50%">
+    <radialGradient id={glowId} cx="50%" cy="50%" r="50%">
       <stop offset="0%" stop-color="#fffbeb" stop-opacity="0.95" />
       <stop offset="60%" stop-color="#fde68a" stop-opacity="0.45" />
       <stop offset="100%" stop-color="#fde68a" stop-opacity="0" />
@@ -48,11 +53,11 @@
   </defs>
 
   <!-- Soft Dawn Archival Frame Backdrop -->
-  <rect x="0" y="0" width="260" height="156" rx="12" fill="url(#cv-sky)" />
+  <rect x="0" y="0" width="260" height="156" rx="12" fill={`url(#${skyId})`} />
 
   {#if key === 'south-asia-healing-commons'}
     <!-- Radiant Sanjeevani leaf orb + 3 decentralized village clinic nodes -->
-    <circle cx="130" cy="54" r="36" fill="url(#cv-glow)" />
+    <circle cx="130" cy="54" r="36" fill={`url(#${glowId})`} />
     <path d="M130 22 C152 34 158 58 130 78 C102 58 108 34 130 22 Z" fill="#2e9378" stroke="#1b6756" stroke-width="2" />
     <path d="M130 30 L130 76 M130 48 L142 40 M130 56 L118 48" stroke="#e8f5f1" stroke-width="1.8" stroke-linecap="round" />
     <path d="M62 114 L130 88 L198 114 M62 114 L198 114" stroke="#1b6756" stroke-width="2" stroke-dasharray="4 4" fill="none" />
@@ -68,7 +73,7 @@
   {:else if key === 'polynesian-wayfinding'}
     <!-- Star Compass (Kaveinga) + double-hulled canoe + ocean swells -->
     <circle cx="130" cy="64" r="40" fill="none" stroke="#1b6756" stroke-width="1.6" stroke-dasharray="3 4" />
-    <circle cx="130" cy="64" r="24" fill="url(#cv-glow)" stroke="#b45309" stroke-width="1.2" />
+    <circle cx="130" cy="64" r="24" fill={`url(#${glowId})`} stroke="#b45309" stroke-width="1.2" />
     <path d="M130 18v12M130 98v12M84 64h12M164 64h12" stroke="#1b6756" stroke-width="2" stroke-linecap="round" />
     <circle cx="102" cy="36" r="2.6" fill="#d97706" />
     <circle cx="160" cy="34" r="2.8" fill="#d97706" />
@@ -80,17 +85,17 @@
 
   {:else if key === 'netherlands-delta-works'}
     <!-- Storm surge lock gates + green "room for the river" overflow basin -->
-    <path d="M0 108 L260 108 L260 156 L0 156 Z" fill="url(#cv-water)" />
+    <path d="M0 108 L260 108 L260 156 L0 156 Z" fill={`url(#${waterId})`} />
     <path d="M14 118 Q 52 94 94 118 L94 138 L14 138 Z" fill="#639a78" stroke="#1b6756" stroke-width="1.5" />
     <rect x="86" y="54" width="14" height="72" rx="3" fill="#fdfbf7" stroke="#1b6756" stroke-width="1.8" />
     <rect x="160" y="54" width="14" height="72" rx="3" fill="#fdfbf7" stroke="#1b6756" stroke-width="1.8" />
     <path d="M100 84 Q 130 98 160 84" fill="none" stroke="#b45309" stroke-width="4" stroke-linecap="round" />
     <path d="M180 96 Q 214 78 248 96" fill="none" stroke="#1b6756" stroke-width="2.6" stroke-linecap="round" />
-    <circle cx="130" cy="40" r="14" fill="url(#cv-glow)" />
+    <circle cx="130" cy="40" r="14" fill={`url(#${glowId})`} />
 
   {:else if key === 'china-river-stewardship'}
     <!-- Dujiangyan curved fish-mouth diversion weir splitting river gracefully -->
-    <path d="M18 136 Q 82 108 130 88 Q 178 68 244 76" fill="none" stroke="url(#cv-water)" stroke-width="18" stroke-linecap="round" />
+    <path d="M18 136 Q 82 108 130 88 Q 178 68 244 76" fill="none" stroke={`url(#${waterId})`} stroke-width="18" stroke-linecap="round" />
     <path d="M130 88 Q 186 106 244 128" fill="none" stroke="#32997f" stroke-width="12" stroke-linecap="round" />
     <path d="M116 84 Q 136 74 146 92 Q 128 98 116 84 Z" fill="#e5cfad" stroke="#5c4d3b" stroke-width="1.8" />
     <!-- Misty karst peaks above -->
@@ -100,7 +105,7 @@
 
   {:else if key === 'arab-house-of-wisdom'}
     <!-- Astrolabe precision ring + House of Wisdom arch + linked witness chain -->
-    <circle cx="130" cy="64" r="36" fill="url(#cv-glow)" stroke="#b45309" stroke-width="2" />
+    <circle cx="130" cy="64" r="36" fill={`url(#${glowId})`} stroke="#b45309" stroke-width="2" />
     <circle cx="130" cy="64" r="24" fill="none" stroke="#1b6756" stroke-width="1.6" stroke-dasharray="5 3" />
     <line x1="102" y1="92" x2="158" y2="36" stroke="#b45309" stroke-width="2" stroke-linecap="round" />
     <path d="M84 140 L84 96 Q 130 62 176 96 L176 140" fill="none" stroke="#1b6756" stroke-width="2.2" />
@@ -124,7 +129,7 @@
     <polygon points="108,34 128,58 92,58" fill="#fffdf8" />
     <path d="M68 84 H148 M54 102 H164 M40 120 H180" stroke="#fdfbf7" stroke-width="2.2" />
     <path d="M138 66 Q 190 92 232 130" fill="none" stroke="#2c8470" stroke-width="4" stroke-linecap="round" />
-    <circle cx="212" cy="48" r="16" fill="url(#cv-glow)" />
+    <circle cx="212" cy="48" r="16" fill={`url(#${glowId})`} />
 
   {:else if key === 'japan-craft-repair'}
     <!-- Openable Monozukuri vessel + precision gear + kintsugi repair join -->
@@ -132,7 +137,7 @@
     <circle cx="106" cy="80" r="14" fill="none" stroke="#b45309" stroke-width="2.2" stroke-dasharray="4 3" />
     <path d="M84 56 Q 106 80 126 104" stroke="#d97706" stroke-width="2.5" stroke-linecap="round" fill="none" />
     <path d="M160 54 L196 90 M188 46 Q 204 46 204 62 Q 188 64 188 46 Z" stroke="#1b6756" stroke-width="2.5" fill="#e8f5f1" stroke-linecap="round" />
-    <circle cx="160" cy="96" r="12" fill="url(#cv-glow)" stroke="#1b6756" stroke-width="1.8" />
+    <circle cx="160" cy="96" r="12" fill={`url(#${glowId})`} stroke="#1b6756" stroke-width="1.8" />
 
   {:else if key === 'nordic-right-to-roam'}
     <!-- Open wooden commons trail gate under aurora arc -->
@@ -144,14 +149,14 @@
 
   {:else if key === 'anatolia-mediterranean-crossroads'}
     <!-- Arched stone civic square beside harbor + backup plaza lantern -->
-    <path d="M0 120 H260 V156 H0 Z" fill="url(#cv-water)" />
+    <path d="M0 120 H260 V156 H0 Z" fill={`url(#${waterId})`} />
     <path d="M40 120 L40 80 L220 80 L220 120" fill="#fdfbf7" stroke="#5c4d3b" stroke-width="1.8" />
     <path d="M64 120 A 20 20 0 0 1 104 120 M110 120 A 20 20 0 0 1 150 120 M156 120 A 20 20 0 0 1 196 120" fill="#e3f1eb" stroke="#1b6756" stroke-width="1.8" />
-    <circle cx="130" cy="48" r="16" fill="url(#cv-glow)" stroke="#b45309" stroke-width="1.5" />
+    <circle cx="130" cy="48" r="16" fill={`url(#${glowId})`} stroke="#b45309" stroke-width="1.5" />
 
   {:else if key === 'mysteries'}
     <!-- Open Problems: constellation telescope + open book + proof prism -->
-    <circle cx="130" cy="64" r="38" fill="url(#cv-glow)" />
+    <circle cx="130" cy="64" r="38" fill={`url(#${glowId})`} />
     <path d="M74 114 Q 102 98 130 110 Q 158 98 186 114 L186 132 Q 158 118 130 130 Q 102 118 74 132 Z" fill="#fdfbf7" stroke="#1b6756" stroke-width="1.8" />
     <circle cx="94" cy="44" r="3" fill="#1b6756" />
     <circle cx="130" cy="32" r="4" fill="#d97706" />
@@ -160,7 +165,7 @@
 
   {:else if key === 'gadgets'}
     <!-- Everyday Technologies: pocket sphere + modular open cubes -->
-    <circle cx="130" cy="70" r="36" fill="url(#cv-glow)" stroke="#1b6756" stroke-width="1.8" />
+    <circle cx="130" cy="70" r="36" fill={`url(#${glowId})`} stroke="#1b6756" stroke-width="1.8" />
     <rect x="108" y="54" width="20" height="20" rx="4" fill="#fdfbf7" stroke="#1b6756" stroke-width="1.8" />
     <rect x="134" y="64" width="20" height="20" rx="4" fill="#e8f5f1" stroke="#b45309" stroke-width="1.8" />
     <path d="M88 122 H172" stroke="#1b6756" stroke-width="2" stroke-linecap="round" stroke-dasharray="4 4" />
@@ -175,7 +180,7 @@
 
   {:else}
     <!-- Global Epic / Public Good: glowing world horizon & shared human bridge -->
-    <circle cx="130" cy="68" r="42" fill="url(#cv-glow)" />
+    <circle cx="130" cy="68" r="42" fill={`url(#${glowId})`} />
     <circle cx="130" cy="68" r="28" fill="#fdfbf7" stroke="#1b6756" stroke-width="2" />
     <ellipse cx="130" cy="68" rx="13" ry="28" fill="none" stroke="#2c8470" stroke-width="1.4" />
     <line x1="102" y1="68" x2="158" y2="68" stroke="#2c8470" stroke-width="1.4" />
