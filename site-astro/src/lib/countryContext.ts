@@ -121,9 +121,11 @@ export function formatSkyOptionLabel(
   loc: LocaleKey
 ): string {
   if (city.iso === 'GLOBAL') return neutralOption;
-  if (loc === 'en' || loc === 'rtl-stub') return city.name;
   const countryLoc = getCountryDisplayName(city.iso, city.country, loc);
-  return `${countryLoc} · ${city.city}`;
+  if (!city.city || city.city === city.country || city.city === countryLoc) {
+    return countryLoc;
+  }
+  return `${city.city}, ${countryLoc}`;
 }
 
 export function bootstrapHeroCountrySky(currentCityId: string): {

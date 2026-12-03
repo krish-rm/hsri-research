@@ -81,7 +81,7 @@ export const pt: TranslationDict = {
       Oceania: 'Oceania',
       'Global view': 'Visão global'
     },
-    totoCaption: 'Toto: «peça-me um avanço e veja-o acontecer. ✨»',
+    totoCaption: 'Toto: «Peça-me um avanço e veja-o acontecer. »✨',
     ringTitle: 'A preparação da humanidade, segundo pessoas como você',
     ringEmptyHeadline: 'Seja uma das primeiras 200 pessoas participantes.',
     ringEmptySub: 'O anel coletivo se acende assim que 200 pessoas concluírem um percurso.'

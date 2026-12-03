@@ -96,7 +96,7 @@ const autoSkyRows = COUNTRY_SKIES.filter((s) => s.iso !== 'GLOBAL').map((s) => [
   getCountryNameInLocale(s.iso, s.country, lang),
   activeDict.hero.regionGroups[s.regionHint] ?? s.regionHint,
   s.painted ? 1 : 0,
-  s.city,
+  s.city && s.city !== s.country ? s.city : '',
   ...s.tzPrefixes
 ]);
 const autoIso2: Record<string, string> = { UK: 'gbr' };
@@ -252,7 +252,7 @@ const geoData = {
               cr = document.getElementById("hcr"),
               c1 = document.getElementById("hero-cta-primary-label"),
               c2 = document.getElementById("hero-cta-secondary-label");
-          var cityLbl = matched[5] ? (co + " · " + matched[5]) : co;
+          var cityLbl = matched[5] ? (matched[5] + ", " + co) : co;
           if (_isPageLocale) {
             if (selLbl) selLbl.textContent = cityLbl;
             if (cn) cn.textContent = cityLbl;

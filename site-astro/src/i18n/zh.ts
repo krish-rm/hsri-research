@@ -80,7 +80,7 @@ export const zh: TranslationDict = {
       Oceania: '大洋洲',
       'Global view': '全球视角'
     },
-    totoCaption: '托托：「向我提出一个突破，看它在眼前展开。✨」',
+    totoCaption: '托托：「向我提出一个突破，看它在眼前展开。」✨',
     ringTitle: '由像你一样的参与者共同点亮的人类准备度',
     ringEmptyHeadline: '成为首批 200 位参与者之一。',
     ringEmptySub: '当 200 位访客完成一次突破推演后，全球准备度星环将在此亮起。'

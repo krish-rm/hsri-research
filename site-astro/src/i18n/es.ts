@@ -84,7 +84,7 @@ export const es: TranslationDict = {
       Oceania: 'Oceanía',
       'Global view': 'Vista global'
     },
-    totoCaption: 'Toto: «pídeme un avance y observa cómo se despliega. ✨»',
+    totoCaption: 'Toto: «Pídeme un avance y observa cómo se despliega. »✨',
     ringTitle: 'La preparación de la humanidad, según personas como tú',
     ringEmptyHeadline: 'Sé una de las primeras 200 personas participantes.',
     ringEmptySub: 'El pulso colectivo aparecerá aquí cuando 200 personas hayan completado un avance.'
