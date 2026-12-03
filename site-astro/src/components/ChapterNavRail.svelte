@@ -176,23 +176,21 @@
 {/if}
 
 <style>
-  /* Desktop Top Sticky Rail */
+  /* Desktop Top Sticky Rail (Warm Archival Bar) */
   .chapter-nav-rail {
     position: sticky;
     top: 58px;
     z-index: 990;
-    background: var(--bg-glass);
-    backdrop-filter: blur(14px);
-    -webkit-backdrop-filter: blur(14px);
-    border-bottom: 1px solid var(--border-subtle);
-    padding: 0.5rem 0;
+    background: var(--bg-surface-sunken);
+    border-bottom: 1px solid var(--border-medium);
+    padding: 0.55rem 0;
     transition: background-color 0.25s ease, border-color 0.25s ease;
   }
 
   .rail-inner {
-    max-width: 1200px;
+    max-width: 1240px;
     margin: 0 auto;
-    padding: 0 1.25rem;
+    padding: 0 clamp(1rem, 3vw, 2.25rem);
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -238,36 +236,40 @@
     display: inline-flex;
     align-items: center;
     gap: 0.4rem;
-    padding: 0.35rem 0.65rem;
-    border-radius: 6px;
-    background: var(--bg-surface);
-    border: 1px solid var(--border-subtle);
+    padding: 0.36rem 0.68rem;
+    border-radius: 4px;
+    background: var(--bg-surface-elevated);
+    border: 1px solid var(--border-medium);
     color: var(--text-secondary);
     text-decoration: none;
     font-size: 0.78rem;
-    font-weight: 500;
+    font-weight: 600;
     white-space: nowrap;
     flex-shrink: 0;
-    transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+    transition: all 0.16s ease;
   }
 
   .chapter-pill:hover {
     color: var(--text-primary);
-    border-color: var(--border-medium);
-    background: var(--bg-surface-elevated);
+    border-color: var(--accent-primary);
+    background: var(--bg-surface);
   }
 
   .chapter-pill.active {
-    color: var(--text-primary);
-    background: var(--accent-primary-glow);
+    color: var(--btn-primary-text);
+    background: var(--accent-primary);
     border-color: var(--accent-primary);
     font-weight: 700;
-    box-shadow: 0 0 10px -2px var(--accent-primary-glow);
+  }
+
+  .chapter-pill.active .ch-num,
+  .chapter-pill.active .ch-time {
+    color: var(--btn-primary-text);
   }
 
   .chapter-pill.completed {
     border-color: var(--border-medium);
-    opacity: 0.85;
+    opacity: 0.9;
   }
 
   .ch-num {
@@ -299,13 +301,11 @@
     justify-content: space-between;
     width: 100%;
     background: var(--bg-surface-elevated);
-    border: 1px solid var(--border-medium);
-    border-radius: 12px;
-    padding: 0.65rem 1rem;
-    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+    border: 2px solid var(--text-primary);
+    border-radius: 6px;
+    padding: 0.65rem 0.95rem;
+    box-shadow: 4px 4px 0 0 var(--accent-primary);
     cursor: pointer;
-    backdrop-filter: blur(12px);
-    -webkit-backdrop-filter: blur(12px);
   }
 
   .dock-progress-ring {

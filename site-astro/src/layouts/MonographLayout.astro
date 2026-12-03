@@ -26,7 +26,7 @@ const {
   <ReadingProgressBar />
 
   <!-- Global Header with Theme Switcher -->
-  <HSRIHeader client:load />
+  <HSRIHeader client:load currentPath={Astro.url.pathname} />
 
   <!-- Sticky Chapter Navigation Rail -->
   <ChapterNavRail client:load />
@@ -47,13 +47,13 @@ const {
     background-color: var(--bg-canvas);
     color: var(--text-primary);
     min-height: 100vh;
-    padding: 2.5rem 1.25rem 6rem;
+    padding: clamp(1.35rem, 2.8vw, 2.25rem) clamp(1rem, 3vw, 2.25rem) 5rem;
     box-sizing: border-box;
     transition: background-color 0.25s ease, color 0.25s ease;
   }
 
   .monograph-shell {
-    max-width: 1200px;
+    max-width: 1240px;
     margin: 0 auto;
     width: 100%;
     box-sizing: border-box;
@@ -72,13 +72,13 @@ const {
   :global(.prose-block h2) {
     font-size: 2.25rem;
     font-weight: 800;
-    line-height: 1.2;
+    line-height: 1.18;
     letter-spacing: -0.028em;
     color: var(--text-primary);
-    margin-top: 4.5rem;
+    margin-top: 3.5rem;
     margin-bottom: 1.25rem;
-    padding-top: 2rem;
-    border-top: 1px solid var(--border-subtle);
+    padding-top: 1.75rem;
+    border-top: 1px solid var(--border-medium);
   }
 
   :global(.prose-block h3) {
@@ -104,10 +104,10 @@ const {
 
   :global(.prose-block blockquote) {
     margin: 2.25rem 0;
-    padding: 1rem 1.75rem;
-    border-left: 3px solid var(--accent-primary);
+    padding: 1.1rem 1.5rem;
+    border-left: 4px solid var(--accent-primary);
     background: var(--bg-surface-sunken);
-    border-radius: 0 8px 8px 0;
+    border-radius: 4px;
     font-style: italic;
     color: var(--text-primary);
   }

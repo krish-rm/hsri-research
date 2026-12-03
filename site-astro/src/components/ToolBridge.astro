@@ -34,23 +34,20 @@ const {
 
 <style>
   .tool-bridge-card {
-    margin: 2.5rem 0;
-    padding: 1.5rem 1.75rem;
-    background: var(--bg-surface-elevated);
+    margin: 2.25rem 0;
+    padding: 1.35rem 1.5rem;
+    background: var(--bg-surface-sunken);
     border: 1px solid var(--border-medium);
-    border-radius: 12px;
+    border-radius: 6px;
     display: flex;
     justify-content: space-between;
     align-items: center;
-    gap: 1.5rem;
-    box-shadow: var(--shadow-sm);
-    transition: border-color 0.2s ease, transform 0.2s ease;
+    gap: 1.35rem;
+    transition: border-color 0.2s ease;
   }
 
   .tool-bridge-card:hover {
     border-color: var(--accent-primary);
-    transform: translateY(-1px);
-    box-shadow: var(--shadow-md);
   }
 
   .bridge-content {
@@ -60,8 +57,8 @@ const {
   .bridge-eyebrow {
     display: block;
     font-family: var(--font-family-mono);
-    font-size: 0.68rem;
-    font-weight: 700;
+    font-size: 0.7rem;
+    font-weight: 800;
     color: var(--accent-primary);
     letter-spacing: 0.08em;
     margin-bottom: 0.35rem;
@@ -70,8 +67,8 @@ const {
 
   .bridge-title {
     margin: 0 0 0.35rem 0;
-    font-size: 1.25rem;
-    font-weight: 700;
+    font-size: 1.2rem;
+    font-weight: 800;
     color: var(--text-primary);
   }
 
@@ -90,20 +87,23 @@ const {
     display: inline-flex;
     align-items: center;
     gap: 0.4rem;
-    padding: 0.75rem 1.25rem;
-    background: var(--accent-primary);
-    color: #ffffff;
+    padding: 0.65rem 1.15rem;
+    background: var(--bg-surface-elevated);
+    color: var(--text-primary);
+    border: 2px solid var(--text-primary);
     font-family: var(--font-family-sans);
-    font-weight: 600;
-    font-size: 0.875rem;
-    border-radius: 8px;
+    font-weight: 800;
+    font-size: 0.85rem;
+    border-radius: 6px;
+    box-shadow: 4px 4px 0 0 var(--accent-primary);
     text-decoration: none;
-    transition: background 0.15s ease, box-shadow 0.15s ease;
+    transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
   }
 
   .btn-bridge:hover {
-    background: var(--accent-primary-hover);
-    box-shadow: 0 0 12px var(--accent-primary-glow);
+    background: var(--accent-primary);
+    border-color: var(--accent-primary);
+    color: var(--btn-primary-text);
   }
 
   /* Specific Variants */
