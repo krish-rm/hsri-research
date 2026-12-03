@@ -5,7 +5,6 @@
   import { trackEvent } from '../lib/privacyStorage';
 
   export let currentPath = '';
-  export let showStatsBar = true;
   export let ssrLocale: LocaleKey = 'en';
   export let ssrDict: Partial<TranslationDict> | undefined = undefined;
 
@@ -50,7 +49,6 @@
   let isUtilityOpen = false;
   let isUtilityMobileOpen = false;
   let isLangOpen = false;
-  let isScrolled = false;
   let currentTheme: 'dark' | 'light' = 'light';
 
   let utilityTriggerEl: HTMLButtonElement | null = null;
@@ -137,10 +135,6 @@
       if (!currentPath) {
         currentPath = window.location.pathname;
       }
-      const onScroll = () => { isScrolled = window.scrollY > 20; };
-      window.addEventListener('scroll', onScroll, { passive: true });
-      onScroll();
-      return () => window.removeEventListener('scroll', onScroll);
     }
   });
 </script>
@@ -314,18 +308,6 @@
         </button>
       </nav>
     </div>
-
-    <!-- Stats bar — research pages desktop only, hides on scroll -->
-    {#if showStatsBar}
-      <div class="stats-bar" class:hidden-on-scroll={isScrolled}>
-        <div class="stats-container">
-          <div class="stat-item"><span class="stat-label">Benchmark Scope</span><span class="stat-value">39 <small>Nations</small></span></div>
-          <div class="stat-item"><span class="stat-label">Benchmark Mean</span><span class="stat-value">53.8 <small>/ 100</small></span></div>
-          <div class="stat-item" title="Share of retained indicators observed across 39 benchmark countries (640 of 663 cells)"><span class="stat-label">Data Completeness</span><span class="stat-value">96.5% <small>Retained indicators · 39 countries</small></span></div>
-          <div class="stat-item"><span class="stat-label">Index Status</span><span class="stat-value" style="display:flex;align-items:center;gap:6px;"><span class="status-dot"></span><span style="font-size:0.85rem;color:#92400e;">Preview Release</span></span></div>
-        </div>
-      </div>
-    {/if}
   </div>
 
   <!-- Mobile Drawer -->
@@ -619,28 +601,6 @@
   /* Hamburger — hidden on desktop */
   .mobile-menu-button{ display: none; background: none; border: none; padding: var(--spacing-sm); cursor: pointer; color: var(--text-primary); margin-inline-start: auto; }
 
-  /* Stats bar */
-  .stats-bar{
-    background-color: var(--surface-color); border-top: 1px solid var(--border-color); padding: 0.5rem 0;
-    transition: max-height 0.28s cubic-bezier(0.4,0,0.2,1), opacity 0.22s ease, padding 0.28s ease, border-color 0.28s ease;
-    max-height: 80px; opacity: 1; overflow: hidden;
-  }
-  .stats-bar.hidden-on-scroll{ max-height: 0; opacity: 0; padding-top: 0; padding-bottom: 0; border-top: 1px solid transparent; pointer-events: none; }
-  .stats-container{ display: flex; justify-content: center; gap: clamp(1rem, 3.5vw, var(--spacing-xl)); align-items: center; }
-  .stat-item{ display: flex; flex-direction: column; align-items: center; }
-  .stat-label{ font-size: var(--font-size-xs); color: var(--text-secondary); margin-bottom: 2px; }
-  .stat-value {
-    font-family: var(--font-family-display, 'Boldonse', sans-serif);
-    font-size: 1.15rem;
-    font-weight: 700;
-    letter-spacing: 0.03em;
-    color: var(--primary-color);
-    direction: ltr;
-    unicode-bidi: isolate;
-  }
-  .stat-value small{ font-size: 0.72rem; font-weight: 400; opacity: 0.85; }
-  .status-dot{ display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: #f59e0b; flex-shrink: 0; }
-
   /* ── Responsive: keep 6 nav items + language selector + theme toggle cleanly inside 1280px ── */
   @media (max-width: 1380px){
     .site-tagline{ display: none; }
@@ -668,7 +628,6 @@
       cursor: pointer; box-shadow: var(--shadow-sm); transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
     }
     .mobile-menu-button:hover{ border-color: var(--accent-primary); color: var(--accent-primary); background-color: var(--bg-surface); }
-    .stats-bar{ display: none; }
     .mobile-menu{
       position: absolute; top: 100%; left: 0; right: 0;
       background-color: var(--bg-surface-elevated);
