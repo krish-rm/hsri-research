@@ -83,6 +83,7 @@
     display: flex;
     justify-content: space-between;
     align-items: center;
+    gap: 0.75rem;
     width: 100%;
     padding: 0.85rem 1.25rem;
     background: var(--bg-surface);
@@ -100,16 +101,21 @@
     display: flex;
     align-items: center;
     gap: 0.65rem;
+    min-width: 0;
+    flex: 1;
   }
 
   .proof-icon {
     font-size: 1rem;
+    flex-shrink: 0;
   }
 
   .drawer-title {
     font-size: 0.85rem;
     font-weight: 600;
     color: var(--text-primary);
+    overflow-wrap: break-word;
+    min-width: 0;
   }
 
   .toggle-indicator {
@@ -117,6 +123,7 @@
     font-size: 0.72rem;
     font-weight: 700;
     color: var(--accent-primary);
+    flex-shrink: 0;
   }
 
   .drawer-body {
@@ -125,6 +132,8 @@
     font-size: 0.875rem;
     color: var(--text-secondary);
     line-height: 1.6;
+    min-width: 0;
+    max-width: 100%;
   }
 
   .math-block {
@@ -133,7 +142,9 @@
     background: var(--bg-canvas);
     border: 1px solid var(--border-medium);
     border-radius: 6px;
+    max-width: 100%;
     overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
   }
 
   .math-code {
@@ -142,30 +153,36 @@
     font-size: 0.825rem;
     color: var(--text-primary);
     white-space: pre-wrap;
+    overflow-wrap: anywhere;
   }
 
   .assertion-strip {
     display: flex;
+    flex-wrap: wrap;
     align-items: center;
-    gap: 0.65rem;
+    gap: 0.5rem 0.65rem;
     margin-top: 0.75rem;
     padding: 0.45rem 0.75rem;
     background: var(--threat-sovereign-bg);
     border: 1px solid var(--threat-sovereign-border);
     border-radius: 6px;
     font-size: 0.78rem;
+    max-width: 100%;
   }
 
   .check-mark {
     font-family: var(--font-family-mono);
     font-weight: 700;
     color: var(--threat-sovereign);
+    flex-shrink: 0;
   }
 
   .assertion-text {
     font-family: var(--font-family-mono);
     color: var(--text-primary);
     font-size: 0.75rem;
+    min-width: 0;
+    overflow-wrap: anywhere;
   }
 
   .sources-strip {
@@ -195,6 +212,7 @@
     text-decoration: none;
     font-size: 0.78rem;
     font-weight: 500;
+    overflow-wrap: anywhere;
   }
 
   .source-link:hover {

@@ -166,6 +166,8 @@
   .radar-container {
     padding: 3.5rem 0;
     border-top: 1px solid var(--border-subtle);
+    min-width: 0;
+    max-width: 100%;
   }
 
   .radar-header {
@@ -178,7 +180,14 @@
   }
 
   .header-left {
+    flex: 1 1 320px;
     max-width: 680px;
+    min-width: 0;
+  }
+
+  .header-right {
+    max-width: 100%;
+    min-width: 0;
   }
 
   .eyebrow-pill {
@@ -197,11 +206,12 @@
   }
 
   .radar-title {
-    font-size: 2.25rem;
+    font-size: clamp(1.5rem, 4.5vw, 2.25rem);
     font-weight: 800;
     color: var(--text-primary);
     letter-spacing: -0.02em;
     margin: 0 0 0.5rem 0;
+    overflow-wrap: break-word;
   }
 
   .radar-desc {
@@ -213,6 +223,9 @@
 
   .layer-toggle-group {
     display: inline-flex;
+    flex-wrap: wrap;
+    gap: 4px;
+    max-width: 100%;
     background: var(--bg-surface-sunken);
     padding: 4px;
     border-radius: 10px;
@@ -241,12 +254,13 @@
   /* Stat Ribbon */
   .stat-ribbon {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr));
     gap: 1rem;
     margin-bottom: 2rem;
   }
 
   .stat-cell {
+    min-width: 0;
     background: var(--bg-surface);
     border: 1px solid var(--border-subtle);
     border-radius: 10px;
@@ -286,10 +300,14 @@
     margin-bottom: 1rem;
     gap: 1rem;
     flex-wrap: wrap;
+    min-width: 0;
+    max-width: 100%;
   }
 
   .search-input {
-    flex: 1;
+    flex: 1 1 220px;
+    width: 100%;
+    min-width: 0;
     max-width: 340px;
     padding: 0.6rem 1rem;
     border-radius: 8px;
@@ -299,8 +317,16 @@
     font-size: 0.875rem;
   }
 
+  .provenance-note {
+    font-size: 0.78rem;
+    color: var(--text-muted);
+    overflow-wrap: break-word;
+    max-width: 100%;
+  }
+
   .table-legend {
     display: flex;
+    flex-wrap: wrap;
     gap: 1rem;
     font-size: 0.75rem;
     color: var(--text-muted);
@@ -315,11 +341,14 @@
   }
 
   /* Table Container */
-  .table-outer {
+  .table-wrapper {
+    width: 100%;
+    max-width: 100%;
     background: var(--bg-surface);
     border: 1px solid var(--border-subtle);
     border-radius: 12px;
     overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
     box-shadow: var(--shadow-sm);
   }
 
@@ -446,5 +475,27 @@
 
   .action-link:hover {
     text-decoration: underline;
+  }
+
+  @media (max-width: 640px) {
+    .radar-container {
+      padding: 2.25rem 0;
+    }
+
+    .layer-toggle-group {
+      width: 100%;
+    }
+
+    .toggle-btn {
+      flex: 1 1 auto;
+      text-align: center;
+      padding: 0.5rem 0.75rem;
+      font-size: 0.8rem;
+    }
+
+    .radar-table th,
+    .radar-table td {
+      padding: 0.65rem 0.75rem;
+    }
   }
 </style>

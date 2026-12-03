@@ -741,6 +741,8 @@ Delta_pi >= 3.42 * sigma_standard, rendering conventional Gaussian insurance ins
     padding: 0 0 clamp(2rem, 4vw, 3rem);
     margin: 0 auto 1.5rem;
     border-bottom: 1px solid var(--border-medium);
+    min-width: 0;
+    max-width: 100%;
   }
 
   .cover-grid {
@@ -748,6 +750,13 @@ Delta_pi >= 3.42 * sigma_standard, rendering conventional Gaussian insurance ins
     grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.95fr);
     gap: clamp(1.5rem, 3.2vw, 2.5rem);
     align-items: center;
+    min-width: 0;
+    max-width: 100%;
+  }
+
+  .cover-grid > * {
+    min-width: 0;
+    max-width: 100%;
   }
 
   .cover-kicker {
@@ -773,12 +782,14 @@ Delta_pi >= 3.42 * sigma_standard, rendering conventional Gaussian insurance ins
 
   .cover-title {
     font-family: var(--font-family-sans);
-    font-size: clamp(2.15rem, 4.2vw, 3.35rem);
+    font-size: clamp(1.65rem, 5vw, 3.35rem);
     font-weight: 900;
     line-height: 1.08;
     letter-spacing: -0.03em;
     color: var(--text-primary);
     margin: 0 0 0.9rem;
+    overflow-wrap: break-word;
+    hyphens: auto;
   }
 
   .cover-amp {
@@ -853,6 +864,8 @@ Delta_pi >= 3.42 * sigma_standard, rendering conventional Gaussian insurance ins
   .rosetta-shadow-wrap {
     padding-inline-end: 8px;
     padding-bottom: 8px;
+    min-width: 0;
+    max-width: 100%;
   }
 
   .rosetta-stone-box {
@@ -861,6 +874,8 @@ Delta_pi >= 3.42 * sigma_standard, rendering conventional Gaussian insurance ins
     box-shadow: 8px 8px 0 0 var(--accent-primary);
     padding: 1.45rem 1.55rem;
     text-align: left;
+    min-width: 0;
+    max-width: 100%;
   }
 
   .rosetta-head {
@@ -940,6 +955,8 @@ Delta_pi >= 3.42 * sigma_standard, rendering conventional Gaussian insurance ins
   .chapter-container {
     padding: 2.25rem 0;
     position: relative;
+    min-width: 0;
+    max-width: 100%;
   }
 
   .lead-paragraph {
@@ -959,6 +976,7 @@ Delta_pi >= 3.42 * sigma_standard, rendering conventional Gaussian insurance ins
     border-radius: 6px;
     padding: 1.35rem 1.5rem;
     margin: 1.25rem 0;
+    min-width: 0;
     transition: border-color 0.2s ease;
   }
 
@@ -973,6 +991,10 @@ Delta_pi >= 3.42 * sigma_standard, rendering conventional Gaussian insurance ins
     color: var(--accent-primary);
     line-height: 1;
     flex-shrink: 0;
+  }
+
+  .m-content {
+    min-width: 0;
   }
 
   .m-content h4 {
@@ -997,6 +1019,9 @@ Delta_pi >= 3.42 * sigma_standard, rendering conventional Gaussian insurance ins
     border: 1px solid var(--border-medium);
     box-shadow: 8px 8px 0 0 var(--accent-primary);
     border-radius: 4px;
+    width: calc(100% - 8px);
+    max-width: 100%;
+    min-width: 0;
   }
 
   .hub-eyebrow {
@@ -1009,7 +1034,7 @@ Delta_pi >= 3.42 * sigma_standard, rendering conventional Gaussian insurance ins
   }
 
   .hub-title {
-    font-size: 1.75rem;
+    font-size: clamp(1.35rem, 4vw, 1.75rem);
     font-weight: 800;
     color: var(--text-primary);
     margin: 0 0 0.65rem;
@@ -1024,7 +1049,7 @@ Delta_pi >= 3.42 * sigma_standard, rendering conventional Gaussian insurance ins
 
   .hub-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr));
     gap: 0.9rem;
     margin-bottom: 1.5rem;
   }
@@ -1032,6 +1057,7 @@ Delta_pi >= 3.42 * sigma_standard, rendering conventional Gaussian insurance ins
   .hub-btn {
     display: flex;
     flex-direction: column;
+    min-width: 0;
     padding: 1.1rem;
     background: var(--bg-surface);
     border: 1px solid var(--border-medium);
@@ -1106,9 +1132,18 @@ Delta_pi >= 3.42 * sigma_standard, rendering conventional Gaussian insurance ins
       grid-template-columns: 1fr;
       gap: 0.65rem;
     }
-    .rosetta-stone-box,
+    .rosetta-shadow-wrap {
+      padding-inline-end: 5px;
+      padding-bottom: 5px;
+    }
+    .rosetta-stone-box {
+      padding: 1.25rem;
+      box-shadow: 5px 5px 0 0 var(--accent-primary);
+    }
     .closing-action-hub {
       padding: 1.25rem;
+      box-shadow: 5px 5px 0 0 var(--accent-primary);
+      width: calc(100% - 5px);
     }
     .mandate-card {
       flex-direction: column;
@@ -1122,6 +1157,7 @@ Delta_pi >= 3.42 * sigma_standard, rendering conventional Gaussian insurance ins
   /* Chapter Orientation Bar & Thesis Rule Plate */
   .chapter-orientation-bar {
     display: flex;
+    flex-wrap: wrap;
     align-items: center;
     gap: 0.65rem;
     margin-bottom: 0.75rem;

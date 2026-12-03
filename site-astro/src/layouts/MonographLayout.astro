@@ -47,26 +47,43 @@ const {
     background-color: var(--bg-canvas);
     color: var(--text-primary);
     min-height: 100vh;
+    width: 100%;
+    max-width: 100%;
+    overflow-x: clip;
     padding: clamp(1.35rem, 2.8vw, 2.25rem) clamp(1rem, 3vw, 2.25rem) 5rem;
     box-sizing: border-box;
     transition: background-color 0.25s ease, color 0.25s ease;
   }
 
   .monograph-shell {
-    max-width: 1240px;
+    max-width: min(1240px, 100%);
     margin: 0 auto;
     width: 100%;
+    min-width: 0;
     box-sizing: border-box;
   }
 
   /* Global typography for prose containers inside monograph (720px centered reading column) */
   :global(.prose-block) {
-    max-width: 720px;
+    width: 100%;
+    max-width: min(720px, 100%);
+    min-width: 0;
     margin-left: auto;
     margin-right: auto;
     font-size: 1.125rem;
     line-height: 1.72;
     color: var(--text-primary);
+    overflow-wrap: break-word;
+  }
+
+  :global(.prose-block a),
+  :global(.prose-block code) {
+    overflow-wrap: anywhere;
+  }
+
+  :global(.prose-block pre) {
+    max-width: 100%;
+    overflow-x: auto;
   }
 
   :global(.prose-block h2) {
@@ -129,18 +146,28 @@ const {
 
   /* Wide breakout containers for tables, radars, decks */
   :global(.breakout-wide) {
-    max-width: 1200px;
+    width: 100%;
+    max-width: min(1200px, 100%);
+    min-width: 0;
     margin: 3.5rem auto;
   }
 
   :global(.breakout-mid) {
-    max-width: 860px;
+    width: 100%;
+    max-width: min(860px, 100%);
+    min-width: 0;
     margin: 2.75rem auto;
   }
 
   @media (max-width: 768px) {
     .monograph-canvas {
       padding: 1.5rem 0.85rem 4rem;
+    }
+    :global(.breakout-wide) {
+      margin: 2.5rem auto;
+    }
+    :global(.breakout-mid) {
+      margin: 2rem auto;
     }
     :global(.prose-block) {
       font-size: 1.02rem;

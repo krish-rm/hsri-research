@@ -37,9 +37,10 @@
 
   .callout-header {
     display: flex;
+    flex-wrap: wrap;
     justify-content: space-between;
     align-items: center;
-    gap: 0.5rem;
+    gap: 0.35rem 0.5rem;
     margin-bottom: 0.35rem;
   }
 
@@ -49,6 +50,7 @@
     font-weight: 700;
     text-transform: uppercase;
     letter-spacing: 0.08em;
+    min-width: 0;
   }
 
   .callout-source {
@@ -59,14 +61,17 @@
     border: 1px solid var(--border-subtle);
     padding: 0.1rem 0.4rem;
     border-radius: 4px;
+    max-width: 100%;
+    overflow-wrap: anywhere;
   }
 
   .callout-value {
     font-family: var(--font-family-mono);
-    font-size: 2rem;
+    font-size: clamp(1.45rem, 4.5vw, 2rem);
     font-weight: 800;
     line-height: 1.1;
     font-variant-numeric: tabular-nums;
+    overflow-wrap: anywhere;
   }
 
   .callout-sub {

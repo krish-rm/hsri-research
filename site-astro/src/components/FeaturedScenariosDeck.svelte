@@ -147,10 +147,13 @@
     margin-bottom: 2rem;
     flex-wrap: wrap;
     gap: 1rem;
+    min-width: 0;
   }
 
   .header-left {
+    flex: 1 1 280px;
     max-width: 680px;
+    min-width: 0;
   }
 
   .eyebrow-pill {
@@ -169,11 +172,12 @@
   }
 
   .deck-title {
-    font-size: 2.25rem;
+    font-size: clamp(1.5rem, 4.5vw, 2.25rem);
     font-weight: 800;
     color: var(--text-primary);
     letter-spacing: -0.02em;
     margin: 0 0 0.5rem 0;
+    overflow-wrap: break-word;
   }
 
   .deck-desc {
@@ -191,6 +195,9 @@
     border-radius: 8px;
     padding: 0.75rem 1.25rem;
     cursor: pointer;
+    max-width: 100%;
+    white-space: normal;
+    text-align: center;
     transition: all 0.2s ease;
   }
 
@@ -202,8 +209,9 @@
 
   .featured-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr));
     gap: 1.5rem;
+    min-width: 0;
   }
 
   .scenario-card {
@@ -214,6 +222,7 @@
     box-shadow: var(--shadow-sm);
     display: flex;
     flex-direction: column;
+    min-width: 0;
     transition: transform 0.2s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.2s ease;
   }
 
@@ -317,6 +326,8 @@
     border: 1px solid var(--border-subtle);
     border-radius: 14px;
     padding: 1.75rem;
+    min-width: 0;
+    max-width: 100%;
   }
 
   .controls-bar {
@@ -325,11 +336,13 @@
     gap: 1rem;
     margin-bottom: 1.5rem;
     flex-wrap: wrap;
+    min-width: 0;
   }
 
   .search-input {
-    flex: 1;
-    min-width: 240px;
+    flex: 1 1 200px;
+    width: 100%;
+    min-width: 0;
     padding: 0.65rem 1rem;
     border-radius: 8px;
     border: 1px solid var(--border-medium);
@@ -386,5 +399,19 @@
     font-size: 0.825rem;
     color: var(--text-secondary);
     margin: 0;
+  }
+
+  @media (max-width: 640px) {
+    .scenario-card {
+      padding: 1.15rem;
+    }
+
+    .all-scenarios-panel {
+      padding: 1.15rem;
+    }
+
+    .toggle-all-btn {
+      width: 100%;
+    }
   }
 </style>
