@@ -23,6 +23,7 @@
   $: effectiveLocale = (!$localeReady && ssrLocale !== 'en' ? ssrLocale : $activeLocale) as LocaleKey;
 
   let activeCityId = initialSkyCtx.cityId || 'neutral';
+  let bgImgEl: HTMLImageElement | null = null;
 
   $: city = findCityById(activeCityId);
   $: cityImgSrc = `${base}${city.imagePath}`;
@@ -32,8 +33,18 @@
       : formatSkyOptionLabel(city, d.hero.cityNeutralOption, effectiveLocale);
   $: meetTotoLabel = d.totoCard.heading.replace(/[.。!！]+$/, '');
 
+  function syncBgImgSrc(nextUrl: string) {
+    if (!bgImgEl || !nextUrl) return;
+    if (bgImgEl.getAttribute('src') !== nextUrl) {
+      bgImgEl.setAttribute('src', nextUrl);
+    }
+    bgImgEl.style.opacity = '1';
+  }
+
   onMount(() => {
     activeCityId = bootstrapHeroCountrySky(activeCityId).cityId;
+    const targetCity = findCityById(activeCityId);
+    syncBgImgSrc(`${base}${targetCity.imagePath}`);
     setTimeout(() => {
       try {
         const preload = new Image();
@@ -44,6 +55,9 @@
 
   $: if ($countryContextStore.cityId && $countryContextStore.cityId !== activeCityId) {
     activeCityId = $countryContextStore.cityId;
+  }
+  $: if (typeof window !== 'undefined' && bgImgEl && cityImgSrc) {
+    syncBgImgSrc(cityImgSrc);
   }
 </script>
 
@@ -57,17 +71,16 @@
   <div class="cinema-frame-box">
     <!-- Animated Cityscape & Flying Toto Horizon -->
     <div class="cinema-viewport">
-      {#key cityImgSrc}
-        <img
-          id="hero-city-bg"
-          src={cityImgSrc}
-          alt={localizedCityDisplay}
-          width="760"
-          height="428"
-          decoding="async"
-          class="cinema-bg-img"
-        />
-      {/key}
+      <img
+        bind:this={bgImgEl}
+        id="hero-city-bg"
+        src={cityImgSrc}
+        alt={localizedCityDisplay}
+        width="760"
+        height="428"
+        decoding="async"
+        class="cinema-bg-img"
+      />
 
       {#if !city.painted}
         <CountrySkylineSvg archetype={city.archetype} />

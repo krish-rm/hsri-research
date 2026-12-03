@@ -270,15 +270,7 @@
   $: activeCardModel = doorCards.find((card) => card.doorId === activeDoorId) ?? doorCards[0];
   $: activeDoorIdx = Math.max(0, doorCards.findIndex((card) => card.doorId === activeCardModel.doorId));
 
-  let featureCardEl: HTMLElement | null = null;
   const formatDoorNum = (idx: number) => String(idx + 1).padStart(2, '0');
-
-  function selectDoorMobileJump(id: string) {
-    chooseDoor(id);
-    if (typeof window !== 'undefined' && window.innerWidth <= 860) {
-      featureCardEl?.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
-    }
-  }
 
   function handleCardToggle(card: DoorStoryModel) {
     if (card.toggleMode === 'toGlobal') {
@@ -456,19 +448,19 @@
             {/each}
           </div>
 
-          <!-- DESKTOP & MOBILE OPTION A SPLIT: Interactive 5-Domain Index + Featured Illustrated Card -->
+          <!-- DESKTOP: 2-Column Split; MOBILE (<860px): Top Pills + Featured Illustrated Card Only -->
           <div class="ed-split-grid">
             <div class="ed-index-col" role="tablist" aria-label={d.heritageUi.domainsTablistAria}>
-              {#each doorCards as card, idx}
+              {#each doorCards as card}
                 <button
                   type="button"
                   role="tab"
                   aria-selected={activeDoorId === card.doorId}
                   class="ed-index-row"
                   class:is-active={activeDoorId === card.doorId}
-                  onmouseenter={() => { if (typeof window === 'undefined' || window.innerWidth > 860) chooseDoor(card.doorId); }}
+                  onmouseenter={() => chooseDoor(card.doorId)}
                   onfocus={() => chooseDoor(card.doorId)}
-                  onclick={() => selectDoorMobileJump(card.doorId)}
+                  onclick={() => chooseDoor(card.doorId)}
                 >
                   <span class="ed-row-medallion" aria-hidden="true">
                     {#if card.icon === 'chalkboard'}
@@ -499,30 +491,18 @@
                     {/if}
                   </span>
 
-                  <img
-                    src={`${base}/assets/domains/${card.doorId}.webp`}
-                    alt=""
-                    width="56"
-                    height="34"
-                    loading="lazy"
-                    decoding="async"
-                    class="ed-row-thumb"
-                    aria-hidden="true"
-                  />
-
                   <span class="ed-row-text">
                     <span class="ed-row-title">{card.doorTitle}</span>
                     <span class="ed-row-preview">{card.title}</span>
                   </span>
 
-                  <span class="ed-row-num" aria-hidden="true">{formatDoorNum(idx)}</span>
                   <span class="ed-row-arrow arrow-flip" aria-hidden="true">&rarr;</span>
                 </button>
               {/each}
             </div>
 
             <!-- Featured Domain Preview Card (Hard Offset Shadow Visual + Full Country-Personalized Content) -->
-            <article class="ed-feature-card" bind:this={featureCardEl} role="tabpanel" aria-live="polite">
+            <article class="ed-feature-card" role="tabpanel" aria-live="polite">
               <div class="ed-media-wrap">
                 <div class="ed-media-frame">
                   <img
@@ -863,8 +843,6 @@
     object-position: center;
   }
 
-  .ed-row-thumb,
-  .ed-row-num,
   .mob-domain-pills {
     display: none;
   }
@@ -1115,48 +1093,10 @@
 
     .ed-split-grid {
       grid-template-columns: 1fr;
-      gap: 1.5rem;
-    }
-
-    .ed-feature-card {
-      order: 1;
     }
 
     .ed-index-col {
-      order: 2;
-      border-top: 1px solid var(--border-medium);
-    }
-
-    .ed-row-medallion {
       display: none;
-    }
-
-    .ed-row-thumb {
-      display: block;
-      width: 58px;
-      height: 36px;
-      object-fit: cover;
-      border-radius: 6px;
-      border: 1px solid var(--border-medium);
-      flex-shrink: 0;
-    }
-
-    .ed-index-row {
-      gap: 0.75rem;
-      padding: 0.75rem 0.5rem;
-    }
-
-    .ed-row-title {
-      font-size: 0.96rem;
-    }
-
-    .ed-row-num {
-      display: inline-block;
-      font-family: var(--font-family-mono);
-      font-size: 0.68rem;
-      font-weight: 800;
-      color: var(--text-muted);
-      flex-shrink: 0;
     }
 
     .ed-feature-summary {

@@ -133,8 +133,8 @@ const geoData = {
   iso2: autoIso2,
   full: autoFullNames,
   trad: autoTraditions,
-  exploreTpl: activeDict.heritageUi.exploreCountryBtn,
-  catchCtaTpl: activeDict.heritageUi.seeCatchCountryBtn,
+  exploreTpl: activeDict.hero.ctaCountryPrimary,
+  catchCtaTpl: activeDict.hero.ctaCountrySecondary,
   perspTradTpl: activeDict.heritageUi.countryHeadingTradition,
   perspGlobTpl: activeDict.heritageUi.countryHeadingGlobal,
   perspSubTpl: activeDict.heritageUi.countrySubhead,
@@ -257,8 +257,8 @@ const geoData = {
             if (selLbl) selLbl.textContent = cityLbl;
             if (cn) cn.textContent = cityLbl;
             if (bg) bg.setAttribute("alt", cityLbl);
-            if (c1) c1.textContent = geoData.exploreTpl.replace("{country}", co);
-            if (c2) c2.textContent = geoData.catchCtaTpl.replace("{country}", co);
+            if (c1 && geoData.exploreTpl) c1.textContent = geoData.exploreTpl.replace("{country}", co);
+            if (c2 && geoData.catchCtaTpl) c2.textContent = geoData.catchCtaTpl.replace("{country}", co);
           }
           if (_isPageLocale && cr) cr.textContent = regHint;
           if (bg) {
