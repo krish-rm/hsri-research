@@ -1496,8 +1496,9 @@ DOI: 10.5281/zenodo.23441742
   }
 
   .mode-toggle-group {
-    display: inline-flex;
-    flex-wrap: wrap;
+    display: inline-grid;
+    grid-auto-flow: column;
+    grid-auto-columns: max-content;
     gap: 0.25rem;
     padding: 0.24rem;
     border-radius: 9999px;
@@ -1509,10 +1510,12 @@ DOI: 10.5281/zenodo.23441742
     border: 0;
     background: transparent;
     color: var(--text-secondary);
-    padding: 0.38rem 0.9rem;
+    padding: 0.42rem 0.95rem;
     border-radius: 9999px;
     font-size: 0.78rem;
     font-weight: 700;
+    line-height: 1.25;
+    text-align: center;
     cursor: pointer;
     transition: background-color 0.15s ease, color 0.15s ease;
   }
@@ -2439,6 +2442,11 @@ DOI: 10.5281/zenodo.23441742
     align-items: start;
   }
 
+  .sandbox-viewport,
+  .viewport-section {
+    min-width: 0;
+  }
+
   .viewport-section {
     display: flex;
     flex-direction: column;
@@ -2496,6 +2504,7 @@ DOI: 10.5281/zenodo.23441742
 
   .search-input,
   .filter-select {
+    max-width: 100%;
     min-height: 40px;
     padding: 0.45rem 0.78rem;
     border-radius: 8px;
@@ -2622,7 +2631,9 @@ DOI: 10.5281/zenodo.23441742
 
   .slider-ticks {
     display: flex;
+    flex-wrap: wrap;
     justify-content: space-between;
+    gap: 0.25rem 0.65rem;
     font-size: 0.72rem;
     color: var(--text-muted);
     font-family: var(--font-family-mono);
@@ -2726,6 +2737,7 @@ DOI: 10.5281/zenodo.23441742
 
   /* Pinned Sovereign Dossier Sidebar */
   .inspector-shadow-wrap {
+    min-width: 0;
     padding-inline-end: 8px;
     padding-bottom: 8px;
   }
@@ -2815,6 +2827,39 @@ DOI: 10.5281/zenodo.23441742
   }
 
   @media (max-width: 640px) {
+    .sb-top-row {
+      flex-direction: column;
+      align-items: stretch;
+      gap: 0.65rem;
+    }
+
+    .mode-toggle-group {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      grid-auto-flow: row;
+      width: 100%;
+      border-radius: 12px;
+      padding: 0.25rem;
+    }
+
+    .mode-switch-btn {
+      border-radius: 9px;
+      padding: 0.5rem 0.55rem;
+      font-size: 0.75rem;
+    }
+
+    .sb-bridge-link {
+      white-space: normal;
+    }
+
+    .playback-controls {
+      width: 100%;
+    }
+
+    .sim-play-btn {
+      flex: 1;
+    }
+
     .preset-chips-row,
     .shock-buttons-grid,
     .trilemma-choices-row,
