@@ -263,7 +263,16 @@ const geoData = {
           if (_isPageLocale && cr) cr.textContent = regHint;
           if (bg) {
             var f = painted ? id : "dawn-sky-base";
-            bg.setAttribute("src", (bg.getAttribute("src") || "").replace(/\/assets\/cities\/[^.]+\.webp/, "/assets/cities/" + f + ".webp"));
+            var nextSrc = (bg.getAttribute("src") || "").replace(/\/assets\/cities\/[^.]+\.webp/, "/assets/cities/" + f + ".webp");
+            if (nextSrc && nextSrc !== bg.getAttribute("src")) {
+              bg.style.opacity = "0";
+              var revealBg = function () { bg.style.opacity = "1"; };
+              bg.addEventListener("load", revealBg, { once: true });
+              bg.addEventListener("error", revealBg, { once: true });
+              bg.setAttribute("src", nextSrc);
+              if (bg.complete) revealBg();
+              setTimeout(revealBg, 800);
+            }
           }
         }
       } catch (e) {}

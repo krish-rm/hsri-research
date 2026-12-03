@@ -33,7 +33,6 @@
   const INCLUDE_DEV_BREAKTHROUGHS = __HSRI_INCLUDE_DEV15__;
   import WishPlayer, { type WishItem } from './WishPlayer.svelte';
   import TrailAndShadowCard from './TrailAndShadowCard.svelte';
-  import ConceptVisualSvg from './ConceptVisualSvg.svelte';
 
   export let base = '';
   export let ssrLocale: LocaleKey = 'en';
@@ -269,6 +268,17 @@
   });
 
   $: activeCardModel = doorCards.find((card) => card.doorId === activeDoorId) ?? doorCards[0];
+  $: activeDoorIdx = Math.max(0, doorCards.findIndex((card) => card.doorId === activeCardModel.doorId));
+
+  let featureCardEl: HTMLElement | null = null;
+  const formatDoorNum = (idx: number) => String(idx + 1).padStart(2, '0');
+
+  function selectDoorMobileJump(id: string) {
+    chooseDoor(id);
+    if (typeof window !== 'undefined' && window.innerWidth <= 860) {
+      featureCardEl?.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    }
+  }
 
   function handleCardToggle(card: DoorStoryModel) {
     if (card.toggleMode === 'toGlobal') {
@@ -429,19 +439,36 @@
             </div>
           </div>
         {:else}
-          <!-- DESKTOP: 2-Column Interactive Index Split (5 Stacked Rows Left + Editorial Feature Right) -->
+          <!-- MOBILE (<860px) OPTION A: Immediate 5-Domain Pill Bar so all 5 domains are unmistakable -->
+          <div class="mob-domain-pills" role="tablist" aria-label={d.heritageUi.domainsTablistAria}>
+            {#each doorCards as card, idx}
+              <button
+                type="button"
+                role="tab"
+                aria-selected={activeDoorId === card.doorId}
+                class="mob-domain-pill"
+                class:is-active={activeDoorId === card.doorId}
+                onclick={() => chooseDoor(card.doorId)}
+              >
+                <span class="mob-pill-num">{formatDoorNum(idx)}</span>
+                <span>{card.doorTitle}</span>
+              </button>
+            {/each}
+          </div>
+
+          <!-- DESKTOP & MOBILE OPTION A SPLIT: Interactive 5-Domain Index + Featured Illustrated Card -->
           <div class="ed-split-grid">
             <div class="ed-index-col" role="tablist" aria-label={d.heritageUi.domainsTablistAria}>
-              {#each doorCards as card}
+              {#each doorCards as card, idx}
                 <button
                   type="button"
                   role="tab"
                   aria-selected={activeDoorId === card.doorId}
                   class="ed-index-row"
                   class:is-active={activeDoorId === card.doorId}
-                  onmouseenter={() => chooseDoor(card.doorId)}
+                  onmouseenter={() => { if (typeof window === 'undefined' || window.innerWidth > 860) chooseDoor(card.doorId); }}
                   onfocus={() => chooseDoor(card.doorId)}
-                  onclick={() => chooseDoor(card.doorId)}
+                  onclick={() => selectDoorMobileJump(card.doorId)}
                 >
                   <span class="ed-row-medallion" aria-hidden="true">
                     {#if card.icon === 'chalkboard'}
@@ -472,24 +499,45 @@
                     {/if}
                   </span>
 
+                  <img
+                    src={`${base}/assets/domains/${card.doorId}.webp`}
+                    alt=""
+                    width="56"
+                    height="34"
+                    loading="lazy"
+                    decoding="async"
+                    class="ed-row-thumb"
+                    aria-hidden="true"
+                  />
+
                   <span class="ed-row-text">
                     <span class="ed-row-title">{card.doorTitle}</span>
                     <span class="ed-row-preview">{card.title}</span>
                   </span>
 
+                  <span class="ed-row-num" aria-hidden="true">{formatDoorNum(idx)}</span>
                   <span class="ed-row-arrow arrow-flip" aria-hidden="true">&rarr;</span>
                 </button>
               {/each}
             </div>
 
-            <!-- Right Featured Preview Card (Borderless Editorial Surface + Hard Offset Media Shadow) -->
-            <article class="ed-feature-card" role="tabpanel" aria-live="polite">
+            <!-- Featured Domain Preview Card (Hard Offset Shadow Visual + Full Country-Personalized Content) -->
+            <article class="ed-feature-card" bind:this={featureCardEl} role="tabpanel" aria-live="polite">
               <div class="ed-media-wrap">
                 <div class="ed-media-frame">
-                  <ConceptVisualSvg variant={activeCardModel.visualVariant} door={activeCardModel.doorId} uid="ed-feature" />
-                  {#if activeCardModel.honesty}
-                    <span class="ed-media-pill">{activeCardModel.honesty}</span>
-                  {/if}
+                  <img
+                    src={`${base}/assets/domains/${activeCardModel.doorId}.webp`}
+                    alt={activeCardModel.doorTitle}
+                    width="640"
+                    height="360"
+                    loading="lazy"
+                    decoding="async"
+                    class="ed-domain-img"
+                  />
+                  <span class="ed-media-pill">
+                    {activeCardModel.doorTitle}{#if activeCardModel.honesty} &middot; {activeCardModel.honesty}{/if}
+                  </span>
+                  <span class="ed-count-pill">{activeDoorIdx + 1} / {doorCards.length}</span>
                 </div>
               </div>
 
@@ -532,41 +580,6 @@
                 {/if}
               </div>
             </article>
-          </div>
-
-          <!-- MOBILE (<860px): 5-Card Horizontal Swipe Rail with Next-Card Peek -->
-          <div class="ed-mobile-rail" aria-label={d.heritageUi.domainsTablistAria}>
-            {#each doorCards as card}
-              <article class="ed-swipe-card">
-                <div class="ed-swipe-media">
-                  <ConceptVisualSvg variant={card.visualVariant} door={card.doorId} uid={`ed-rail-${card.doorId}`} />
-                  <span class="ed-media-pill">{card.doorTitle}</span>
-                </div>
-
-                <div class="ed-swipe-body">
-                  <span class="ed-feature-kicker">{card.honesty || card.doorTitle}</span>
-                  <h3 class="ed-swipe-title">{card.title}</h3>
-                  <p class="ed-swipe-summary">{card.summary}</p>
-                </div>
-
-                <div class="ed-swipe-foot">
-                  <button
-                    type="button"
-                    class="dp-play-btn ed-swipe-play"
-                    disabled={card.disabled}
-                    onclick={() => handleCardPlay(card)}
-                  >
-                    {card.played ? `✓ ${d.player.playedBadge} · ` : ''}{d.player.playBtn}
-                    <span class="arrow-flip" aria-hidden="true">&rarr;</span>
-                  </button>
-                  {#if card.archiveHref}
-                    <a href={card.archiveHref} class="qs-text-link">
-                      {d.heritageUi.readArchiveLink} <span class="arrow-flip" aria-hidden="true">&rarr;</span>
-                    </a>
-                  {/if}
-                </div>
-              </article>
-            {/each}
           </div>
         {/if}
       </div>
@@ -842,25 +855,45 @@
     box-shadow: 8px 8px 0 0 var(--accent-primary);
   }
 
-  .ed-media-frame :global(.concept-visual-svg) {
+  .ed-domain-img {
+    display: block;
     width: 100%;
-    max-width: none;
     height: 100%;
-    border: 0;
-    border-radius: 0;
+    object-fit: cover;
+    object-position: center;
+  }
+
+  .ed-row-thumb,
+  .ed-row-num,
+  .mob-domain-pills {
+    display: none;
   }
 
   .ed-media-pill {
     position: absolute;
-    top: 10px;
+    bottom: 10px;
     inset-inline-start: 10px;
     padding: 0.22rem 0.72rem;
     border-radius: 9999px;
-    background: var(--bg-glass, rgba(253, 251, 247, 0.92));
-    border: 1px solid var(--border-subtle);
+    background: var(--bg-glass, rgba(253, 251, 247, 0.94));
+    border: 1px solid var(--border-medium);
     font-size: 0.72rem;
     font-weight: 700;
     color: var(--text-primary);
+  }
+
+  .ed-count-pill {
+    position: absolute;
+    top: 10px;
+    inset-inline-end: 10px;
+    padding: 0.2rem 0.55rem;
+    border-radius: 6px;
+    background: var(--accent-primary);
+    color: var(--btn-primary-text, #ffffff);
+    font-family: var(--font-family-mono);
+    font-size: 0.72rem;
+    font-weight: 800;
+    letter-spacing: 0.04em;
   }
 
   .ed-feature-copy {
@@ -982,11 +1015,6 @@
     color: var(--accent-primary);
   }
 
-  /* Mobile Horizontal Swipe Rail (Hidden on Desktop) */
-  .ed-mobile-rail {
-    display: none;
-  }
-
   .lights-inline-wrap {
     margin-top: 1.25rem;
   }
@@ -1048,95 +1076,105 @@
   }
 
   @media (max-width: 860px) {
-    .ed-split-grid {
-      display: none;
-    }
-
-    .ed-mobile-rail {
+    .mob-domain-pills {
       display: flex;
-      overflow-x: auto;
-      gap: 0.85rem;
-      padding-bottom: 0.5rem;
-      scroll-snap-type: x mandatory;
-      -webkit-overflow-scrolling: touch;
-      scrollbar-width: none;
+      flex-wrap: wrap;
+      gap: 0.42rem;
+      margin-bottom: 1.15rem;
     }
 
-    .ed-mobile-rail::-webkit-scrollbar {
-      display: none;
-    }
-
-    .ed-swipe-card {
-      flex: 0 0 84%;
-      max-width: 340px;
-      scroll-snap-align: start;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      gap: 0.75rem;
-      background: var(--bg-surface-sunken);
-      border: 1px solid var(--border-subtle);
-      border-radius: 16px;
-      padding: 0.75rem;
-    }
-
-    .ed-swipe-media {
-      position: relative;
-      display: flex;
+    .mob-domain-pill {
+      display: inline-flex;
       align-items: center;
-      justify-content: center;
-      height: 162px;
-      border-radius: 10px;
-      background: linear-gradient(180deg, #e3f1eb 0%, #f9edd5 68%, #efe3ca 100%);
-      overflow: hidden;
-    }
-
-    .ed-swipe-media :global(.concept-visual-svg) {
-      width: 100%;
-      max-width: none;
-      height: 100%;
-      border: 0;
-      border-radius: 0;
-    }
-
-    .ed-swipe-body {
-      display: flex;
-      flex-direction: column;
-      gap: 0.3rem;
-    }
-
-    .ed-swipe-title {
-      margin: 0;
-      font-size: 1.04rem;
-      font-weight: 800;
-      line-height: 1.28;
-      color: var(--text-primary);
-      display: -webkit-box;
-      -webkit-line-clamp: 2;
-      -webkit-box-orient: vertical;
-      overflow: hidden;
-    }
-
-    .ed-swipe-summary {
-      margin: 0;
-      font-size: 0.86rem;
-      line-height: 1.46;
+      gap: 0.35rem;
+      padding: 0.42rem 0.72rem;
+      min-height: 36px;
+      border-radius: 8px;
+      border: 1px solid var(--border-medium);
+      background: var(--bg-surface-elevated);
       color: var(--text-secondary);
-      display: -webkit-box;
-      -webkit-line-clamp: 3;
-      -webkit-box-orient: vertical;
-      overflow: hidden;
+      font-size: 0.78rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
     }
 
-    .ed-swipe-foot {
-      display: flex;
-      flex-direction: column;
-      align-items: flex-start;
-      gap: 0.55rem;
-      margin-top: auto;
+    .mob-domain-pill.is-active {
+      background: var(--accent-primary);
+      border-color: var(--accent-primary);
+      color: var(--btn-primary-text, #ffffff);
+      box-shadow: var(--shadow-sm);
     }
 
-    .ed-swipe-play {
+    .mob-pill-num {
+      font-family: var(--font-family-mono);
+      font-size: 0.68rem;
+      font-weight: 800;
+      opacity: 0.85;
+    }
+
+    .ed-split-grid {
+      grid-template-columns: 1fr;
+      gap: 1.5rem;
+    }
+
+    .ed-feature-card {
+      order: 1;
+    }
+
+    .ed-index-col {
+      order: 2;
+      border-top: 1px solid var(--border-medium);
+    }
+
+    .ed-row-medallion {
+      display: none;
+    }
+
+    .ed-row-thumb {
+      display: block;
+      width: 58px;
+      height: 36px;
+      object-fit: cover;
+      border-radius: 6px;
+      border: 1px solid var(--border-medium);
+      flex-shrink: 0;
+    }
+
+    .ed-index-row {
+      gap: 0.75rem;
+      padding: 0.75rem 0.5rem;
+    }
+
+    .ed-row-title {
+      font-size: 0.96rem;
+    }
+
+    .ed-row-num {
+      display: inline-block;
+      font-family: var(--font-family-mono);
+      font-size: 0.68rem;
+      font-weight: 800;
+      color: var(--text-muted);
+      flex-shrink: 0;
+    }
+
+    .ed-feature-summary {
+      display: block;
+      -webkit-line-clamp: unset;
+      overflow: visible;
+    }
+
+    .ed-media-wrap {
+      padding-inline-end: 5px;
+      padding-bottom: 5px;
+    }
+
+    .ed-media-frame {
+      box-shadow: 5px 5px 0 0 var(--accent-primary);
+    }
+
+    .ed-feature-actions .dp-play-btn {
       width: 100%;
     }
 

@@ -218,6 +218,7 @@
     object-position: center;
     transform-origin: center center;
     animation: kenBurns16s 16s ease-in-out infinite;
+    transition: opacity 0.18s ease;
   }
 
   .cinema-fx-svg {
