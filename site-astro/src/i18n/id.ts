@@ -81,7 +81,7 @@ export const id: TranslationDict = {
       Oceania: 'Oseania',
       'Global view': 'Pandangan global'
     },
-    totoCaption: 'Toto tiba di waktu fajar: «Saya bisa mewujudkan satu terobosan per orang. Mintalah dengan jelas.»',
+    totoCaption: 'Toto: «mintalah satu terobosan dariku, dan saksikan semuanya terwujud. ✨»',
     ringTitle: 'Kesiapan kemanusiaan, pilihan orang-orang seperti Anda',
     ringEmptyHeadline: 'Jadilah salah satu dari 200 peserta pertama.',
     ringEmptySub: 'Cincin kesiapan kolektif menyala setelah 200 orang menuntaskan satu alur terobosan.'

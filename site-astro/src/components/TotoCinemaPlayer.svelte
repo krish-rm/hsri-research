@@ -137,8 +137,6 @@
         <p class="qh-quote">{d.hero.totoCaption}</p>
         <p class="qh-place">
           <strong id="hcn">{localizedCityDisplay}</strong>
-          <span aria-hidden="true">&middot;</span>
-          <span>{d.totoBeats.speaker}</span>
         </p>
       </div>
       {#if compact}

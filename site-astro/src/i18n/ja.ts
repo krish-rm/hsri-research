@@ -81,7 +81,7 @@ export const ja: TranslationDict = {
       Oceania: 'オセアニア',
       'Global view': 'グローバル表示'
     },
-    totoCaption: '夜明けにトトが現れる：「一人につきひとつ、望む突破口を届けられます。言葉をはっきりと。」',
+    totoCaption: 'トト：「突破口をひとつ頼んでみて。目の前でひらいていくから。✨」',
     ringTitle: 'あなたと同じ一人ひとりの選択が映す人類の備え',
     ringEmptyHeadline: '最初の 200 人の参加者に加わりましょう。',
     ringEmptySub: '200 人がひとつの体験を終えると、ここに集合的な光の輪が灯ります。'

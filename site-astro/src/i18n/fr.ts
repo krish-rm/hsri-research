@@ -81,7 +81,7 @@ export const fr: TranslationDict = {
       Oceania: 'Océanie',
       'Global view': 'Vue mondiale'
     },
-    totoCaption: 'Toto arrive à l’aube : « Je peux offrir une avancée par personne. Formulez clairement votre demande. »',
+    totoCaption: 'Toto : « demandez-moi une avancée, et regardez-la se déployer. ✨ »',
     ringTitle: 'La préparation de l’humanité, éclairée par des gens comme vous',
     ringEmptyHeadline: 'Soyez parmi les 200 premiers participants.',
     ringEmptySub: 'L’anneau collectif s’allumera dès que 200 personnes auront terminé un parcours.'

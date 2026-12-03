@@ -91,7 +91,7 @@ export const en = {
       Oceania: 'Oceania',
       'Global view': 'Global view'
     } as Record<string, string>,
-    totoCaption: 'Toto arrives at dawn: "I can deliver one breakthrough per person. Ask clearly."',
+    totoCaption: 'Toto: "ask me for one breakthrough, and watch it unfold. ✨"',
     ringTitle: "Humanity's readiness, as chosen by people like you",
     ringEmptyHeadline: 'Be one of the first 200 participants.',
     ringEmptySub: 'Crowd readiness lights up here once 200 people have completed a breakthrough.'

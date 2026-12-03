@@ -81,7 +81,7 @@ export const de: TranslationDict = {
       Oceania: 'Ozeanien',
       'Global view': 'Globale Ansicht'
     },
-    totoCaption: 'Toto erscheint im Morgengrauen: „Ich kann jedem Menschen einen Durchbruch erfüllen. Bitten Sie klar.“',
+    totoCaption: 'Toto: „Bitte mich um einen Durchbruch und sieh zu, wie er sich entfaltet. ✨“',
     ringTitle: 'Menschliche Bereitschaft — gewählt von Menschen wie Ihnen',
     ringEmptyHeadline: 'Seien Sie unter den ersten 200 Teilnehmenden.',
     ringEmptySub: 'Der gemeinsame Lichtring leuchtet auf, sobald 200 Menschen einen Durchbruch durchlaufen haben.'

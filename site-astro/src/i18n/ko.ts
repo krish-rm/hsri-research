@@ -81,7 +81,7 @@ export const ko: TranslationDict = {
       Oceania: '오세아니아',
       'Global view': '전 세계'
     },
-    totoCaption: '동틀 녘 토토가 도착합니다: «한 사람당 하나의 도약을 건넬 수 있습니다. 분명하게 요청하세요.»',
+    totoCaption: '토토: «한 가지 도약을 청해 보세요, 그리고 펼쳐지는 모습을 지켜보세요. ✨»',
     ringTitle: '당신 같은 사람들이 함께 밝히는 인류의 대비도',
     ringEmptyHeadline: '첫 200명의 참여자가 되어 보세요.',
     ringEmptySub: '200명이 한 번의 여정을 마치면 이곳에 공동의 준비 링이 켜집니다.'

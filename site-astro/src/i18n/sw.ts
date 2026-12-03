@@ -81,7 +81,7 @@ export const sw: TranslationDict = {
       Oceania: 'Oceania',
       'Global view': 'Mtazamo wa dunia'
     },
-    totoCaption: 'Toto awasili alfajiri: «Naweza kuleta hatua moja kubwa kwa kila mtu. Omba kwa uwazi.»',
+    totoCaption: 'Toto: «niombe hatua moja kubwa, na uitazame ikitimia. ✨»',
     ringTitle: 'Utayari wa binadamu, kadiri unavyochaguliwa na watu kama wewe',
     ringEmptyHeadline: 'Kuwa miongoni mwa washiriki 200 wa kwanza.',
     ringEmptySub: 'Pete ya pamoja itawaka hapa mara tu watu 200 watakapokamilisha simulizi moja.'
