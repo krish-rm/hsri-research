@@ -1144,4 +1144,11 @@
       grid-template-columns: 1fr;
     }
   }
+
+  @media (max-width: 768px) {
+    .story-section {
+      padding-top: 2.35rem;
+      padding-bottom: 3rem;
+    }
+  }
 </style>

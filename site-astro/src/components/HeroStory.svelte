@@ -391,4 +391,20 @@
       min-height: 132px;
     }
   }
+
+  @media (max-width: 768px) {
+    .hero-story {
+      padding-top: 1.5rem;
+      padding-bottom: 3rem;
+    }
+
+    .hero-lead-band {
+      padding-bottom: 1.5rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .hero-mosaic-grid {
+      gap: 1.4rem;
+    }
+  }
 </style>

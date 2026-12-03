@@ -1438,4 +1438,16 @@
       flex-wrap: wrap;
     }
   }
+
+  @media (max-width: 768px) {
+    .seismo-masthead {
+      padding-bottom: 1.65rem;
+      margin-bottom: 2rem;
+    }
+
+    .chart-chapter + .chart-chapter {
+      margin-top: 2.35rem;
+      padding-top: 2.25rem;
+    }
+  }
 </style>

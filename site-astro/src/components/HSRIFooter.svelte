@@ -55,9 +55,9 @@
       <div class="footer-brand">
         <div class="brand-header">
           <svg class="logo" width="36" height="36" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <circle cx="20" cy="20" r="19" stroke="#34d399" stroke-width="2"/>
-            <path d="M20 5 L15 15 L5 20 L15 25 L20 35 L25 25 L35 20 L25 15 Z" fill="#34d399" opacity="0.88"/>
-            <circle cx="20" cy="20" r="8" fill="#142531"/>
+            <circle cx="20" cy="20" r="19" stroke="var(--primary-color, #1b6756)" stroke-width="2"/>
+            <path d="M20 5 L15 15 L5 20 L15 25 L20 35 L25 25 L35 20 L25 15 Z" fill="var(--primary-color, #1b6756)" opacity="0.88"/>
+            <circle cx="20" cy="20" r="8" fill="var(--bg-surface-sunken, #f5efe1)"/>
           </svg>
           <div>
             <h3 class="footer-title">{d.footerUi.brandTitle}</h3>
@@ -154,7 +154,6 @@
         <a href={`${base}/privacy/`} class="footer-link">{d.footerUi.privacyLink}</a>
         <a href={`${base}/toto/`} class="footer-link">{d.footerUi.totoLink}</a>
         <a href="#languages" class="footer-link">{d.footerUi.languagesLink}</a>
-        <a href={`${base}/#this-week`} class="footer-link">{d.footerUi.recapLink}</a>
         <a href="https://doi.org/10.5281/zenodo.23441742" class="footer-link" target="_blank" rel="noopener noreferrer">{d.footerUi.doiLink}</a>
         <a href={`${base}/methodology/#limitations`} class="footer-link">{d.footerUi.disclaimerLink}</a>
         <a href="https://creativecommons.org/licenses/by-sa/4.0/" class="footer-link" target="_blank" rel="noopener noreferrer">{d.footerUi.licenseLink}</a>
@@ -169,21 +168,14 @@
 
 <style>
   .hsri-footer {
-    background-color: #142531;
-    color: #fdfbf7;
+    background-color: var(--bg-surface-sunken, #f5efe1);
+    color: var(--text-primary);
     margin-top: 0;
     padding: var(--spacing-2xl, 3rem) 0 var(--spacing-xl, 2rem);
-    border-top: 1px solid rgba(255, 255, 255, 0.12);
-    --text-primary: #fdfbf7;
-    --text-secondary: rgba(253, 251, 247, 0.78);
-    --primary-color: #34d399;
-    --accent-color: #34d399;
-    --accent-primary: #34d399;
-    --border-color: rgba(255, 255, 255, 0.14);
-    --border-medium: rgba(255, 255, 255, 0.24);
-    --surface-color: #142531;
-    --bg-surface-elevated: #1c3140;
-    --btn-primary-text: #061d17;
+    border-top: 1px solid var(--border-medium);
+    --surface-color: var(--bg-surface-elevated);
+    --border-color: var(--border-medium);
+    transition: background-color 0.25s ease, color 0.25s ease, border-color 0.25s ease;
   }
 
   .footer-content {
@@ -327,9 +319,9 @@
   }
 
   .social-link:hover {
-    background-color: var(--accent-color, #2563eb);
-    color: #ffffff;
-    border-color: var(--accent-color, #2563eb);
+    background-color: var(--accent-color, #1b6756);
+    color: var(--btn-primary-text, #ffffff);
+    border-color: var(--accent-color, #1b6756);
   }
 
   .sr-only {

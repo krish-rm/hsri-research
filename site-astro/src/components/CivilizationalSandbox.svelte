@@ -2875,4 +2875,19 @@ DOI: 10.5281/zenodo.23441742
       grid-template-columns: repeat(3, 1fr);
     }
   }
+
+  @media (max-width: 768px) {
+    .explainer-section {
+      padding-bottom: 1.5rem;
+    }
+
+    .chapter-block {
+      margin-top: 2.75rem;
+      padding-top: 2.25rem;
+    }
+
+    .viewport-section + .viewport-section {
+      margin-top: 2.25rem;
+    }
+  }
 </style>

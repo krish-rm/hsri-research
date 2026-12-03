@@ -133,4 +133,11 @@
     display: inline-block;
     transform: scaleX(-1);
   }
+
+  @media (max-width: 768px) {
+    .foundation-section {
+      padding-top: 2.45rem;
+      padding-bottom: 3.15rem;
+    }
+  }
 </style>

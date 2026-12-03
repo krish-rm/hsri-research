@@ -1233,4 +1233,11 @@
       width: 100%;
     }
   }
+
+  @media (max-width: 768px) {
+    .country-section {
+      padding-top: 2.45rem;
+      padding-bottom: 3rem;
+    }
+  }
 </style>

@@ -1500,6 +1500,11 @@
 
   /* Responsive Adjustments */
   @media (max-width: 768px) {
+    .atlas-masthead {
+      padding-bottom: 1.75rem;
+      margin-bottom: 2rem;
+    }
+
     .modal-content {
       padding: 1.35rem;
     }

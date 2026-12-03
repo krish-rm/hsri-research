@@ -317,15 +317,34 @@
     display: inline-flex;
     align-items: center;
     gap: 0.24rem;
-    padding: 0.16rem 0.52rem;
-    border-radius: 9999px;
-    background: var(--threat-sovereign-bg);
-    border: 1px solid var(--threat-sovereign-border);
-    color: var(--accent-primary);
+    padding: 0.18rem 0.52rem;
+    border-radius: 6px;
+    background: #f3e8ff;
+    border: 1px solid #d8b4fe;
+    color: #6b21a8;
     font-size: 0.72rem;
     font-weight: 700;
     line-height: 1.2;
     flex-shrink: 0;
+    transition: background-color 0.16s ease, border-color 0.16s ease;
+  }
+
+  .country-trigger-btn:hover .cp-change-chip,
+  .country-trigger-btn:focus-visible .cp-change-chip {
+    background: #ede9fe;
+    border-color: #c084fc;
+  }
+
+  :global([data-theme='dark']) .cp-change-chip {
+    background: rgba(168, 85, 247, 0.2);
+    border-color: rgba(192, 132, 252, 0.45);
+    color: #e9d5ff;
+  }
+
+  :global([data-theme='dark']) .country-trigger-btn:hover .cp-change-chip,
+  :global([data-theme='dark']) .country-trigger-btn:focus-visible .cp-change-chip {
+    background: rgba(168, 85, 247, 0.3);
+    border-color: rgba(216, 180, 254, 0.65);
   }
 
   .cp-backdrop {
