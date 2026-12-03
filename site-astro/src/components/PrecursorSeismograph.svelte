@@ -74,6 +74,13 @@
     if (color === 'amber') return 'Early signs appearing';
     return 'Being watched';
   }
+
+  function openBackupTest() {
+    activeTab = 'backup';
+    if (typeof document !== 'undefined') {
+      document.getElementById('seismograph-root')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+  }
 </script>
 
 <div class="seismo-shell" id="seismograph-root">
@@ -335,23 +342,23 @@
             <div class="battery-compare">
               <div class="bat-row">
                 <span class="bat-country">Singapore (high digital reliance)</span>
-                <div class="bat-cells" aria-label="1 of 5 backup bars (~8 hours)">
+                <div class="bat-cells" aria-label={`1 of 5 backup bars (~${sgpEntry ? sgpEntry.t_half_hours : 24} hours)`}>
                   <span class="b-cell low"></span><span class="b-cell"></span><span class="b-cell"></span><span class="b-cell"></span><span class="b-cell"></span>
                 </div>
-                <strong>{sgpEntry ? `${sgpEntry.t_half_hours}h` : '8h'}</strong>
+                <strong>{sgpEntry ? `${sgpEntry.t_half_hours}h` : '24h'}</strong>
               </div>
               <div class="bat-row">
                 <span class="bat-country">Norway (deep offline reserves)</span>
-                <div class="bat-cells" aria-label="5 of 5 backup bars (30+ days)">
+                <div class="bat-cells" aria-label={`5 of 5 backup bars (${norEntry ? Math.round(norEntry.t_half_hours / 24) : 60} days)`}>
                   <span class="b-cell ok"></span><span class="b-cell ok"></span><span class="b-cell ok"></span><span class="b-cell ok"></span><span class="b-cell ok"></span>
                 </div>
-                <strong>{norEntry ? `${Math.round(norEntry.t_half_hours / 24)}d+` : '30d+'}</strong>
+                <strong>{norEntry ? `${Math.round(norEntry.t_half_hours / 24)}d` : '60d'}</strong>
               </div>
             </div>
           </div>
 
           <div class="bv-actions">
-            <button type="button" class="cta-offset-btn" on:click={() => (activeTab = 'backup')}>
+            <button type="button" class="cta-offset-btn" on:click={openBackupTest}>
               Run Cloud Backup Test &rarr;
             </button>
             <a href={`${base}/countries/`} class="btn-ghost">Explore Country Index</a>
@@ -442,9 +449,6 @@
 
   <!-- TAB 3: BACKUP SIMULATOR -->
   <div class="backup-wrap" role="tabpanel" hidden={activeTab !== 'backup'}>
-    <p class="backup-intro">
-      Choose a country and adjust pause duration to inspect which essential services hold offline human backups versus continuous cloud links.
-    </p>
     <CivilizationalAirGap />
   </div>
 </div>
@@ -1369,17 +1373,6 @@
     font-size: 0.84rem;
     color: var(--text-secondary);
     line-height: 1.45;
-  }
-
-  .backup-intro {
-    background: var(--bg-surface-sunken);
-    border: 1px solid var(--border-medium);
-    border-radius: 6px;
-    padding: 0.9rem 1.05rem;
-    font-size: 0.92rem;
-    color: var(--text-secondary);
-    margin: 0 0 1.15rem;
-    line-height: 1.5;
   }
 
   .charts-stream[hidden],

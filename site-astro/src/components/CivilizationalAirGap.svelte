@@ -40,20 +40,25 @@
     return nameA.localeCompare(nameB);
   });
 
+  // Quick-compare representative countries from hsri_layer2.json
+  const quickCountryIsos = ['SGP', 'USA', 'GBR', 'DEU', 'NOR'];
+
   // Selected state
   let selectedIso = 'SGP';
   let blackoutHours = 72;
 
   $: selectedCountry = countries.find(c => c.country_iso3 === selectedIso) || countries[0];
+  $: selectedName = countryNames[selectedCountry.country_iso3] || selectedCountry.country_iso3;
 
-  // Duration presets
+  // Duration presets synced identically with range slider (6h -> 720h)
   const presets = [
-    { label: '12 Hours', hours: 12 },
-    { label: '24 Hours', hours: 24 },
-    { label: '48 Hours', hours: 48 },
-    { label: '72 Hours (Default)', hours: 72 },
-    { label: '7 Days (168h)', hours: 168 },
-    { label: '30 Days (720h)', hours: 720 },
+    { label: '12h', hours: 12 },
+    { label: '24h (1d)', hours: 24 },
+    { label: '48h (2d)', hours: 48 },
+    { label: '72h (3d)', hours: 72 },
+    { label: '7d (168h)', hours: 168 },
+    { label: '14d (336h)', hours: 336 },
+    { label: '30d (720h)', hours: 720 },
   ];
 
   // Mathematical Decoupling Decay: 1 - 2^(-t / T_half)
@@ -62,7 +67,54 @@
   $: decayPercent = Math.min(100, Math.max(0, decayFraction * 100));
   $: survivalPercent = Math.max(0, 100 - decayPercent);
 
-  // Sector failure thresholds relative to T_half
+  function formatHours(h: number): string {
+    if (h >= 48) {
+      const days = Math.round((h / 24) * 10) / 10;
+      return `${days}d (${h}h)`;
+    }
+    return `${h}h`;
+  }
+
+  function formatHalfLife(h: number): string {
+    return h >= 48 ? `${Math.round(h / 24)} Days` : `${h} Hours`;
+  }
+
+  // Truthful structural classification distinguishing rapid cloud-cutoff fragility from high automation + strong buffers
+  function getProfileSummary(c: CountryLayer2, hours: number, survPct: number, decayPct: number) {
+    const name = countryNames[c.country_iso3] || c.country_iso3;
+    const rankPhrase =
+      c.rank_delta_sovereignty > 0
+        ? `rises +${c.rank_delta_sovereignty} places from adoption rank #${c.rank_layer1} to #${c.rank_layer2} offline`
+        : c.rank_delta_sovereignty < 0
+          ? `drops ${Math.abs(c.rank_delta_sovereignty)} places from adoption rank #${c.rank_layer1} to #${c.rank_layer2} offline`
+          : `holds steady at rank #${c.rank_layer2} both online and offline`;
+
+    if (c.rank_delta_sovereignty < 0 && c.t_half_hours < 240) {
+      return {
+        badge: 'CLOUD-RELIANT FRAGILITY',
+        tone: 'critical',
+        narrative: `${name} scores high on everyday software adoption (#${c.rank_layer1}), yet ${rankPhrase} because core services rely on continuous cloud connectivity (${c.t_half_hours}h buffer half-life). At ${formatHours(hours)} paused, ${decayPct.toFixed(1)}% of dependent coordination stalls, leaving ${survPct.toFixed(1)}% manual capacity.`
+      };
+    }
+
+    if (c.t_half_hours >= 480) {
+      return {
+        badge: c.rank_delta_sovereignty >= 0 ? 'DEEP OFFLINE RESERVES' : 'STRONG MANUAL BUFFER',
+        tone: 'sovereign',
+        narrative: `${name} maintains a resilient ${formatHalfLife(c.t_half_hours).toLowerCase()} decoupling buffer and ${rankPhrase}. At ${formatHours(hours)} offline, ${survPct.toFixed(1)}% of manual institutional continuity stays intact (bottleneck stays long-run ${c.layer2_bottleneck.toLowerCase()}).`
+      };
+    }
+
+    return {
+      badge: c.rank_delta_sovereignty < 0 ? 'MODERATE BUFFER / EXPOSED' : 'BALANCED RESERVES',
+      tone: survPct < 45 ? 'warning' : 'sovereign',
+      narrative: `${name} carries an intermediate ${c.t_half_hours}h manual buffer and ${rankPhrase}. After ${formatHours(hours)} without cloud routing, ${survPct.toFixed(1)}% manual capacity holds while ${decayPct.toFixed(1)}% of automated workflows face strain.`
+    };
+  }
+
+  $: profile = getProfileSummary(selectedCountry, blackoutHours, survivalPercent, decayPercent);
+
+  // Sector failure thresholds relative to T_half (ordered chronologically from earliest strain to latest)
   interface Sector {
     id: string;
     name: string;
@@ -73,101 +125,131 @@
   const sectors: Sector[] = [
     {
       id: 'finance',
-      name: 'Financial Settlement & Clearing',
+      name: 'Payments & Settlement Clearing',
       thresholdMultiplier: 0.5,
-      description: 'High-frequency algorithmic liquidity provision, clearing houses, and cross-border payment settlement.'
+      description: 'Card settlement rails, interbank clearing queues, and high-frequency digital payments.'
     },
     {
       id: 'telecom',
-      name: 'Telecommunications & Cloud Mesh',
+      name: 'Telecom Routing & Cloud APIs',
       thresholdMultiplier: 1.0,
-      description: 'Dynamic traffic routing, autonomous peering, edge microservices, and remote API gateways.'
+      description: 'Dynamic network routing, identity tokens, and remote software gateways.'
     },
     {
       id: 'energy',
       name: 'Smart Energy & Grid Dispatch',
       thresholdMultiplier: 1.5,
-      description: 'Renewable intermittency balancing, automated substation switching, and load forecasting.'
+      description: 'Automated substation switching, renewable load balancing, and dispatch forecasting.'
     },
     {
       id: 'health',
-      name: 'Emergency Health & Supply Chains',
+      name: 'Hospital Triage & Cold Chain',
       thresholdMultiplier: 2.0,
-      description: 'Hospital bed allocation triage, pharmaceutical cold-chain logistics, and automated dispatch.'
+      description: 'Emergency bed scheduling, pharmaceutical cold-chain tracking, and fleet dispatch.'
     },
     {
       id: 'governance',
-      name: 'Institutional & Civil Continuity',
+      name: 'Public Records & Civil Continuity',
       thresholdMultiplier: 3.0,
-      description: 'Administrative decision registries, emergency statutory enforcement, and judicial scheduling.'
+      description: 'Statutory benefit registries, administrative filings, and court dockets.'
     }
   ];
 
+  // Draining Manual Reserve %: 100% at cutoff -> 50% at manual limit hour -> tapers toward 0% when overloaded
   function getSectorStatus(multiplier: number, tHalfH: number, blackoutH: number) {
     const failureH = multiplier * tHalfH;
     const ratio = blackoutH / Math.max(0.1, failureH);
+    const remainingPct = Math.round(100 * Math.pow(2, -blackoutH / Math.max(0.5, failureH)));
 
-    if (ratio < 0.6) {
-      return { label: 'OPERATIONAL', color: '#10b981', badgeClass: 'badge-nominal', progress: ratio * 100 };
+    if (ratio < 0.55) {
+      return {
+        label: 'RUNNING SMOOTHLY',
+        color: 'var(--threat-sovereign)',
+        badgeClass: 'badge-nominal',
+        remainingPct
+      };
     } else if (ratio < 1.0) {
-      return { label: 'DEGRADED', color: '#f59e0b', badgeClass: 'badge-warning', progress: ratio * 100 };
-    } else if (ratio < 2.0) {
-      return { label: 'CRITICAL FAILURE', color: '#ef4444', badgeClass: 'badge-danger', progress: 100 };
+      return {
+        label: 'UNDER STRAIN',
+        color: 'var(--threat-warning)',
+        badgeClass: 'badge-warning',
+        remainingPct
+      };
+    } else if (ratio < 1.8) {
+      return {
+        label: 'FALLBACK OVERLOAD',
+        color: 'var(--threat-critical)',
+        badgeClass: 'badge-danger',
+        remainingPct
+      };
     } else {
-      return { label: 'CATASTROPHIC COLLAPSE', color: '#7f1d1d', badgeClass: 'badge-severe', progress: 100 };
+      return {
+        label: 'MANUAL LIMIT EXCEEDED',
+        color: 'var(--threat-critical)',
+        badgeClass: 'badge-severe',
+        remainingPct
+      };
     }
   }
 </script>
 
 <div class="airgap-simulator" id="airgap-simulator-root">
   <div class="sim-header">
-    <div class="header-titles">
-      <div class="badge-tag">LAYER 2 EMPIRICAL SIMULATOR</div>
-      <h3>Civilizational Air-Gap Decoupling Simulator</h3>
-      <p class="sim-desc">
-        Simulates an abrupt, zero-notice synthetic intelligence network severance (72-Hour Air-Gap Scenario).
-        Measures the empirical cascading collapse of critical institutional infrastructure under national
-        Decoupling Half-Life (T_half) constraints.
-      </p>
-    </div>
+    <span class="badge-tag">CLOUD &amp; AI OUTAGE SURVIVAL TEST &middot; 39 BENCHMARK NATIONS</span>
+    <h3>If automated cloud systems pause for {formatHours(blackoutHours)}, can {selectedName} keep running manually?</h3>
+    <p class="sim-desc">
+      Tests how fast essential public services hit their manual fallback limits when foreign AI APIs and cloud routing go offline &mdash; comparing fast digital adopters against deeply buffered economies.
+    </p>
   </div>
 
-  <!-- Control Controls Panel -->
+  <!-- Control Panel -->
   <div class="control-grid">
-    <!-- Country Selector -->
+    <!-- Country Selector + Quick Contrast Chips -->
     <div class="control-card">
-      <label for="country-select" class="control-label">Target Nation (39 Benchmark Nations):</label>
+      <div class="control-head-row">
+        <label for="country-select" class="control-label">Compare Nation ({countries.length} Rated)</label>
+        <span class="rank-pill" class:negative={selectedCountry.rank_delta_sovereignty < 0}>
+          Layer 1 #{selectedCountry.rank_layer1} &rarr; Offline #{selectedCountry.rank_layer2}
+          ({selectedCountry.rank_delta_sovereignty > 0 ? `+${selectedCountry.rank_delta_sovereignty}` : selectedCountry.rank_delta_sovereignty})
+        </span>
+      </div>
+
+      <div class="quick-nations" role="group" aria-label="Quick nation presets">
+        {#each quickCountryIsos as iso}
+          {@const item = countries.find(c => c.country_iso3 === iso)}
+          {#if item}
+            <button
+              type="button"
+              class="quick-chip"
+              class:active={selectedIso === iso}
+              on:click={() => (selectedIso = iso)}
+            >
+              {countryNames[iso]} <span>({item.t_half_hours >= 48 ? `${Math.round(item.t_half_hours / 24)}d` : `${item.t_half_hours}h`})</span>
+            </button>
+          {/if}
+        {/each}
+      </div>
+
       <select id="country-select" bind:value={selectedIso} class="styled-select">
         {#each countries as c}
           <option value={c.country_iso3}>
-            {countryNames[c.country_iso3] || c.country_iso3} ({c.country_iso3}) — T_half: {c.t_half_hours >= 720 ? `${Math.round(c.t_half_hours / 24)} days` : `${c.t_half_hours}h`}
+            {countryNames[c.country_iso3] || c.country_iso3} ({c.country_iso3}) &mdash; Manual half-life: {c.t_half_hours >= 48 ? `${Math.round(c.t_half_hours / 24)} days` : `${c.t_half_hours}h`}
           </option>
         {/each}
       </select>
-      <div class="country-meta">
-        <span class="meta-item">
-          <strong>Adoption Rank (Layer 1):</strong> #{selectedCountry.rank_layer1}
-        </span>
-        <span class="meta-item">
-          <strong>Sovereignty Rank (Layer 2):</strong> #{selectedCountry.rank_layer2}
-        </span>
-        <span class="meta-item rank-delta" class:negative={selectedCountry.rank_delta_sovereignty < 0}>
-          <strong>Rank Shift:</strong> {selectedCountry.rank_delta_sovereignty > 0 ? `+${selectedCountry.rank_delta_sovereignty}` : selectedCountry.rank_delta_sovereignty}
-        </span>
-      </div>
     </div>
 
-    <!-- Blackout Duration Slider -->
+    <!-- Outage Duration Slider (Full 6h-720h Synced with Presets) -->
     <div class="control-card">
       <div class="slider-title-row">
-        <span class="control-label">Synthetic Blackout Duration:</span>
-        <span class="duration-display">{blackoutHours} Hours ({Math.round((blackoutHours / 24) * 10) / 10} Days)</span>
+        <label for="blackout-slider" class="control-label">Cloud Pause Duration (6h &ndash; 30d)</label>
+        <span class="duration-display">{formatHours(blackoutHours)}</span>
       </div>
       <input
         type="range"
         id="blackout-slider"
         min="6"
-        max="336"
+        max="720"
         step="6"
         bind:value={blackoutHours}
         class="styled-range"
@@ -175,9 +257,10 @@
       <div class="presets-row">
         {#each presets as p}
           <button
+            type="button"
             class="preset-btn"
             class:active={blackoutHours === p.hours}
-            on:click={() => blackoutHours = p.hours}
+            on:click={() => (blackoutHours = p.hours)}
           >
             {p.label}
           </button>
@@ -186,98 +269,92 @@
     </div>
   </div>
 
-  <!-- Simulation KPI Banner -->
+  <!-- Offset-Shadow Verdict Dossier -->
   <div class="kpi-shadow-wrap">
-    <div class="kpi-banner" class:trap-active={selectedCountry.high_compute_trap}>
-    <div class="kpi-col">
-      <span class="kpi-label">Decoupling Half-Life (T_half)</span>
-      <span class="kpi-value text-accent">
-        {selectedCountry.t_half_hours >= 720 ? `${Math.round(selectedCountry.t_half_hours / 24)} Days` : `${selectedCountry.t_half_hours} Hours`}
-      </span>
-      <span class="kpi-sub">Critical institutional decay halving interval</span>
-    </div>
-
-    <div class="kpi-col">
-      <span class="kpi-label">Systemic Operational Decay</span>
-      <span class="kpi-value" class:text-danger={decayPercent > 50} class:text-warning={decayPercent > 20 && decayPercent <= 50} class:text-success={decayPercent <= 20}>
-        {decayPercent.toFixed(1)}%
-      </span>
-      <span class="kpi-sub">Autonomous functions rendered non-operational</span>
-    </div>
-
-    <div class="kpi-col">
-      <span class="kpi-label">Residual Unassisted Agency</span>
-      <span class="kpi-value" class:text-success={survivalPercent >= 70} class:text-warning={survivalPercent >= 30 && survivalPercent < 70} class:text-danger={survivalPercent < 30}>
-        {survivalPercent.toFixed(1)}%
-      </span>
-      <span class="kpi-sub">Human unassisted operational capacity</span>
-    </div>
-
-      <div class="kpi-col">
-        <span class="kpi-label">Vulnerability Trap Alert</span>
-        <span class="kpi-value" class:text-danger={selectedCountry.high_compute_trap}>
-          {selectedCountry.high_compute_trap ? 'TRAP DETECTED' : 'BALANCED BUFFER'}
-        </span>
-        <span class="kpi-sub">V_ASI: {selectedCountry.v_asi.toFixed(3)}</span>
+    <div class="kpi-banner" class:trap-active={profile.tone === 'critical'}>
+      <div class="kpi-dossier-head">
+        <span class="kpi-nation-title">{selectedName} ({selectedCountry.country_iso3}) &middot; Hour {blackoutHours} Assessment</span>
+        <span class="kpi-status-pill {profile.tone}">{profile.badge}</span>
       </div>
+
+      <div class="kpi-metrics-grid">
+        <div class="kpi-col">
+          <span class="kpi-label">Manual Buffer Half-Life</span>
+          <span class="kpi-value text-accent">{formatHalfLife(selectedCountry.t_half_hours)}</span>
+          <span class="kpi-sub">Hours until manual reserves halve</span>
+        </div>
+
+        <div class="kpi-col">
+          <span class="kpi-label">Manual Continuity Left</span>
+          <span class="kpi-value" class:text-success={survivalPercent >= 65} class:text-warning={survivalPercent >= 30 && survivalPercent < 65} class:text-danger={survivalPercent < 30}>
+            {survivalPercent.toFixed(1)}%
+          </span>
+          <span class="kpi-sub">At {formatHours(blackoutHours)} offline</span>
+        </div>
+
+        <div class="kpi-col">
+          <span class="kpi-label">Cloud Workflows Stalled</span>
+          <span class="kpi-value">{decayPercent.toFixed(1)}%</span>
+          <span class="kpi-sub">Automated functions paused</span>
+        </div>
+
+        <div class="kpi-col">
+          <span class="kpi-label">Offline Sovereignty Rank</span>
+          <span class="kpi-value">
+            #{selectedCountry.rank_layer2}
+            <small class:text-success={selectedCountry.rank_delta_sovereignty >= 0} class:text-danger={selectedCountry.rank_delta_sovereignty < 0}>
+              ({selectedCountry.rank_delta_sovereignty > 0 ? `+${selectedCountry.rank_delta_sovereignty}` : selectedCountry.rank_delta_sovereignty})
+            </small>
+          </span>
+          <span class="kpi-sub">vs. Adoption rank #{selectedCountry.rank_layer1}</span>
+        </div>
+      </div>
+
+      <p class="kpi-assessment-note">{profile.narrative}</p>
     </div>
   </div>
 
-  <!-- Sector Failure Cascading Breakdown -->
+  <!-- Chronological Draining Sector Cascade -->
   <div class="sectors-section">
     <div class="section-title-row">
-      <h4>Infrastructure Sector Failure Sequence (t = {blackoutHours}h)</h4>
-      <span class="legend-note">Calculated against T_half = {selectedCountry.t_half_hours}h</span>
+      <h4>What Breaks First? Remaining Manual Reserve at Hour {blackoutHours}</h4>
+      <span class="legend-note">Bars drain 100% &rarr; 0% against T_half = {formatHalfLife(selectedCountry.t_half_hours)}</span>
     </div>
 
-    <div class="sectors-grid">
-      {#each sectors as sec}
-        {@const status = getSectorStatus(sec.thresholdMultiplier, selectedCountry.t_half_hours, blackoutHours)}
+    <div class="sectors-list">
+      {#each sectors as sec, idx}
         {@const failThresholdH = sec.thresholdMultiplier * selectedCountry.t_half_hours}
-        <div class="sector-card" style="border-left: 4px solid {status.color};">
+        {@const status = getSectorStatus(sec.thresholdMultiplier, selectedCountry.t_half_hours, blackoutHours)}
+        <div class="sector-row" style="border-inline-start: 4px solid {status.color};">
           <div class="sector-card-top">
             <div class="sec-meta">
+              <span class="sec-step">0{idx + 1}</span>
               <span class="sec-name">{sec.name}</span>
-              <span class="sec-threshold">Failure Threshold: {failThresholdH >= 24 ? `${Math.round(failThresholdH / 24 * 10) / 10}d` : `${failThresholdH}h`}</span>
+              <span class="sec-threshold">Manual limit: {formatHours(failThresholdH)}</span>
             </div>
-            <span class="status-badge {status.badgeClass}">{status.label}</span>
+            <div class="sec-status-right">
+              <span class="sec-pct">{status.remainingPct}% left</span>
+              <span class="status-badge {status.badgeClass}">{status.label}</span>
+            </div>
           </div>
           <p class="sec-desc">{sec.description}</p>
-          <div class="stress-bar-wrapper">
-            <div class="stress-bar-fill" style="width: {Math.min(100, (blackoutHours / Math.max(0.1, failThresholdH)) * 100)}%; background-color: {status.color};"></div>
-          </div>
-          <div class="stress-bar-labels">
-            <span>0h (Cutoff)</span>
-            <span>Threshold: {failThresholdH}h</span>
-            <span>Active: {blackoutHours}h</span>
+          <div class="reserve-track" aria-hidden="true">
+            <div
+              class="reserve-fill"
+              style="width: {Math.max(3, status.remainingPct)}%; background-color: {status.color};"
+            ></div>
           </div>
         </div>
       {/each}
     </div>
   </div>
 
-  <!-- Analytical Takeaway Drawer -->
-  <div class="analysis-box">
-    <div class="analysis-header">
-      <span class="analysis-tag">ECONOMETRIC FINDING</span>
-      <h5>The High-Compute Decoupling Asymmetry</h5>
-    </div>
+  <details class="airgap-method">
+    <summary>&#9432; Model methodology &amp; formula details ({selectedCountry.country_iso3})</summary>
     <p>
-      {#if selectedCountry.high_compute_trap}
-        <strong>{countryNames[selectedCountry.country_iso3] || selectedCountry.country_iso3}</strong> exhibits an acute 
-        <em>High-Compute Vulnerability Trap</em>. While ranking <strong>#{selectedCountry.rank_layer1}</strong> in conventional AI adoption 
-        due to massive compute density and digital infrastructure, its Civilizational Decoupling Half-Life is only 
-        <strong>{selectedCountry.t_half_hours} hours</strong>. In an unannounced 72-hour air-gap scenario, over 
-        <strong>{decayPercent.toFixed(1)}%</strong> of systemic administrative and financial coordination fails, dropping it to 
-        <strong>#{selectedCountry.rank_layer2}</strong> in global sovereign survival capability.
-      {:else}
-        <strong>{countryNames[selectedCountry.country_iso3] || selectedCountry.country_iso3}</strong> maintains 
-        resilient sovereign reserves with a Decoupling Half-Life of <strong>{selectedCountry.t_half_hours >= 720 ? `${Math.round(selectedCountry.t_half_hours / 24)} days` : `${selectedCountry.t_half_hours} hours`}</strong>. 
-        Its deep analog fallback protocols, decentralized energy balancing, and robust unassisted human institutional agency 
-        limit 72-hour operational degradation to just <strong>{decayPercent.toFixed(1)}%</strong>, preserving sovereign continuity.
-      {/if}
+      Uses exponential decoupling decay <code>1 - 2^(-t / T_half)</code> from HSRI Layer 2 metrics (<code>T_half = {selectedCountry.t_half_hours}h</code>, <code>V_ASI = {selectedCountry.v_asi.toFixed(3)}</code>, Primary Bottleneck: <code>{selectedCountry.layer2_bottleneck}</code>).
     </p>
-  </div>
+  </details>
 </div>
 
 <style>
@@ -340,6 +417,59 @@
     gap: 0.7rem;
   }
 
+  .control-head-row {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.45rem;
+  }
+
+  .rank-pill {
+    font-family: var(--font-family-mono);
+    font-size: 0.72rem;
+    font-weight: 800;
+    color: var(--threat-sovereign);
+  }
+
+  .rank-pill.negative {
+    color: var(--threat-critical);
+  }
+
+  .quick-nations {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.35rem;
+  }
+
+  .quick-chip {
+    background: var(--bg-surface-elevated);
+    border: 1px solid var(--border-medium);
+    color: var(--text-primary);
+    font-size: 0.75rem;
+    font-weight: 700;
+    padding: 0.32rem 0.58rem;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: border-color 0.15s, background-color 0.15s, color 0.15s;
+  }
+
+  .quick-chip span {
+    font-family: var(--font-family-mono);
+    font-weight: 600;
+    opacity: 0.85;
+  }
+
+  .quick-chip:hover {
+    border-color: var(--accent-primary);
+  }
+
+  .quick-chip.active {
+    background: var(--accent-primary);
+    border-color: var(--accent-primary);
+    color: var(--btn-primary-text);
+  }
+
   .control-label {
     font-size: 0.84rem;
     font-weight: 700;
@@ -352,7 +482,7 @@
     border: 1px solid var(--border-medium);
     border-radius: 6px;
     padding: 0.55rem 0.75rem;
-    font-size: 0.9rem;
+    font-size: 0.86rem;
     font-weight: 600;
     cursor: pointer;
     outline: none;
@@ -361,23 +491,6 @@
 
   .styled-select:focus {
     border-color: var(--accent-primary);
-  }
-
-  .country-meta {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.65rem;
-    font-size: 0.78rem;
-    color: var(--text-secondary);
-  }
-
-  .rank-delta {
-    color: var(--threat-sovereign);
-    font-weight: 700;
-  }
-
-  .rank-delta.negative {
-    color: var(--threat-critical);
   }
 
   .slider-title-row {
@@ -403,16 +516,17 @@
   .presets-row {
     display: flex;
     flex-wrap: wrap;
-    gap: 0.4rem;
+    gap: 0.35rem;
   }
 
   .preset-btn {
     background: var(--bg-surface-elevated);
     border: 1px solid var(--border-medium);
     color: var(--text-secondary);
-    font-size: 0.75rem;
-    font-weight: 600;
-    padding: 0.28rem 0.55rem;
+    font-family: var(--font-family-mono);
+    font-size: 0.74rem;
+    font-weight: 700;
+    padding: 0.3rem 0.55rem;
     border-radius: 4px;
     cursor: pointer;
     transition: all 0.15s;
@@ -424,10 +538,9 @@
   }
 
   .preset-btn.active {
-    background: var(--accent-primary);
-    border-color: var(--accent-primary);
-    color: var(--btn-primary-text);
-    font-weight: 700;
+    background: var(--text-primary);
+    border-color: var(--text-primary);
+    color: var(--text-inverted);
   }
 
   .kpi-shadow-wrap {
@@ -437,40 +550,92 @@
   }
 
   .kpi-banner {
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
     background: var(--bg-surface-elevated);
     border: 1px solid var(--border-medium);
     box-shadow: 8px 8px 0 0 var(--accent-primary);
-    padding: 1.15rem 1.25rem;
+    padding: 1.2rem 1.25rem;
+    display: flex;
+    flex-direction: column;
     gap: 1rem;
-  }
-
-  @media (max-width: 900px) {
-    .kpi-banner {
-      grid-template-columns: 1fr 1fr;
-    }
-  }
-
-  @media (max-width: 500px) {
-    .kpi-banner {
-      grid-template-columns: 1fr;
-    }
   }
 
   .kpi-banner.trap-active {
     box-shadow: 8px 8px 0 0 var(--threat-critical);
   }
 
+  .kpi-dossier-head {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.5rem;
+    padding-bottom: 0.65rem;
+    border-bottom: 1px solid var(--border-subtle);
+  }
+
+  .kpi-nation-title {
+    font-family: var(--font-family-mono);
+    font-size: 0.76rem;
+    font-weight: 800;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--accent-primary);
+  }
+
+  .kpi-status-pill {
+    font-family: var(--font-family-mono);
+    font-size: 0.7rem;
+    font-weight: 800;
+    padding: 0.18rem 0.6rem;
+    border-radius: 4px;
+    border: 1px solid;
+  }
+
+  .kpi-status-pill.critical {
+    background: var(--threat-critical-bg);
+    color: var(--threat-critical);
+    border-color: var(--threat-critical);
+  }
+
+  .kpi-status-pill.warning {
+    background: var(--threat-warning-bg);
+    color: var(--threat-warning);
+    border-color: var(--threat-warning);
+  }
+
+  .kpi-status-pill.sovereign {
+    background: var(--threat-sovereign-bg);
+    color: var(--threat-sovereign);
+    border-color: var(--threat-sovereign);
+  }
+
+  .kpi-metrics-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1rem;
+  }
+
+  @media (max-width: 900px) {
+    .kpi-metrics-grid {
+      grid-template-columns: 1fr 1fr;
+    }
+  }
+
+  @media (max-width: 500px) {
+    .kpi-metrics-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+
   .kpi-col {
     display: flex;
     flex-direction: column;
-    gap: 0.25rem;
+    gap: 0.22rem;
   }
 
   .kpi-label {
     font-family: var(--font-family-mono);
-    font-size: 0.72rem;
+    font-size: 0.7rem;
     text-transform: uppercase;
     letter-spacing: 0.05em;
     color: var(--text-muted);
@@ -484,8 +649,24 @@
     color: var(--text-primary);
   }
 
+  .kpi-value small {
+    font-size: 0.84rem;
+    font-weight: 800;
+  }
+
   .kpi-sub {
     font-size: 0.76rem;
+    color: var(--text-secondary);
+  }
+
+  .kpi-assessment-note {
+    margin: 0;
+    padding: 0.8rem 0.95rem;
+    background: var(--bg-surface-sunken);
+    border: 1px solid var(--border-subtle);
+    border-radius: 4px;
+    font-size: 0.86rem;
+    line-height: 1.5;
     color: var(--text-secondary);
   }
 
@@ -495,7 +676,7 @@
   .text-success { color: var(--threat-sovereign); }
 
   .sectors-section {
-    margin-bottom: 1.75rem;
+    margin-bottom: 1.35rem;
   }
 
   .section-title-row {
@@ -504,7 +685,7 @@
     justify-content: space-between;
     align-items: baseline;
     gap: 0.5rem;
-    margin-bottom: 0.9rem;
+    margin-bottom: 0.85rem;
   }
 
   .section-title-row h4 {
@@ -516,24 +697,25 @@
 
   .legend-note {
     font-family: var(--font-family-mono);
-    font-size: 0.78rem;
+    font-size: 0.76rem;
     color: var(--text-muted);
   }
 
-  .sectors-grid {
-    display: flex;
-    flex-direction: column;
-    gap: 0.85rem;
+  .sectors-list {
+    border: 1px solid var(--border-medium);
+    background: var(--bg-surface);
   }
 
-  .sector-card {
-    background: var(--bg-surface);
-    border: 1px solid var(--border-subtle);
-    border-radius: 6px;
+  .sector-row {
     padding: 0.95rem 1.15rem;
+    border-bottom: 1px solid var(--border-subtle);
     display: flex;
     flex-direction: column;
-    gap: 0.45rem;
+    gap: 0.42rem;
+  }
+
+  .sector-row:last-child {
+    border-bottom: 0;
   }
 
   .sector-card-top {
@@ -548,7 +730,14 @@
     display: flex;
     flex-wrap: wrap;
     align-items: baseline;
-    gap: 0.65rem;
+    gap: 0.5rem;
+  }
+
+  .sec-step {
+    font-family: var(--font-family-mono);
+    font-size: 0.74rem;
+    font-weight: 800;
+    color: var(--accent-primary);
   }
 
   .sec-name {
@@ -563,6 +752,19 @@
     color: var(--text-muted);
   }
 
+  .sec-status-right {
+    display: flex;
+    align-items: center;
+    gap: 0.55rem;
+  }
+
+  .sec-pct {
+    font-family: var(--font-family-mono);
+    font-size: 0.78rem;
+    font-weight: 800;
+    color: var(--text-primary);
+  }
+
   .sec-desc {
     font-size: 0.84rem;
     color: var(--text-secondary);
@@ -575,7 +777,7 @@
     font-size: 0.7rem;
     font-weight: 700;
     letter-spacing: 0.04em;
-    padding: 0.2rem 0.55rem;
+    padding: 0.18rem 0.52rem;
     border-radius: 4px;
     text-transform: uppercase;
   }
@@ -601,76 +803,52 @@
     border: 1px solid var(--threat-critical);
   }
 
-  .stress-bar-wrapper {
-    height: 8px;
+  .reserve-track {
+    height: 9px;
     background: var(--bg-surface-sunken);
+    border: 1px solid var(--border-subtle);
     border-radius: 2px;
     overflow: hidden;
-    margin-top: 0.25rem;
+    margin-top: 0.2rem;
   }
 
-  .stress-bar-fill {
+  .reserve-fill {
     height: 100%;
-    transition: width 0.3s ease;
+    transition: width 0.25s ease, background-color 0.25s ease;
   }
 
-  .stress-bar-labels {
-    display: flex;
-    justify-content: space-between;
-    font-family: var(--font-family-mono);
-    font-size: 0.7rem;
-    color: var(--text-muted);
-  }
-
-  .analysis-box {
-    background: var(--bg-surface-sunken);
-    border: 1px solid var(--border-medium);
-    border-radius: 6px;
-    padding: 1.15rem;
-  }
-
-  .analysis-header {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    gap: 0.65rem;
-    margin-bottom: 0.5rem;
-  }
-
-  .analysis-tag {
-    font-family: var(--font-family-mono);
-    font-size: 0.7rem;
-    font-weight: 800;
-    color: var(--accent-primary);
-    background: var(--bg-surface-elevated);
-    border: 1px solid var(--border-medium);
-    padding: 0.16rem 0.5rem;
-    border-radius: 4px;
-  }
-
-  .analysis-header h5 {
-    font-size: 0.96rem;
-    font-weight: 800;
-    color: var(--text-primary);
-    margin: 0;
-  }
-
-  .analysis-box p {
-    font-size: 0.88rem;
+  .airgap-method {
+    font-size: 0.8rem;
     color: var(--text-secondary);
-    line-height: 1.55;
-    margin: 0;
   }
 
-  .analysis-box em {
-    color: var(--threat-critical);
-    font-style: normal;
+  .airgap-method summary {
+    cursor: pointer;
     font-weight: 700;
+    color: var(--text-secondary);
+  }
+
+  .airgap-method p {
+    margin: 0.5rem 0 0;
+    padding: 0.75rem 0.9rem;
+    background: var(--bg-surface-sunken);
+    border: 1px solid var(--border-subtle);
+    border-radius: 4px;
+    line-height: 1.5;
+  }
+
+  .airgap-method code {
+    font-family: var(--font-family-mono);
+    font-size: 0.76rem;
+    color: var(--text-primary);
   }
 
   @media (max-width: 640px) {
     .airgap-simulator {
       padding: 1rem;
+    }
+    .sector-row {
+      padding: 0.85rem;
     }
   }
 </style>
