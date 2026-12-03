@@ -18,8 +18,6 @@
       ? getCountryDisplayName($countryContextStore.iso, $countryContextStore.countryName, effectiveLocale)
       : '';
 
-  $: meetTotoHeading = d.totoCard.heading.replace(/[.。!！]+$/, '');
-
   function handleCta(target: 'breakthrough' | 'country' | 'toto' | 'sandbox') {
     trackEvent('hero_cta_click', { target });
   }
@@ -27,26 +25,22 @@
 
 <section class="hero-story">
   <div class="hero-container">
-    <div class="hero-magazine-grid">
-      <!-- COLUMN 1: LEAD EDITORIAL STORY (16:9 Toto Horizon + Kept Change Pill + H1 + CTA) -->
-      <div class="hero-lead-col">
-        <div class="lead-media-wrap">
-          <TotoCinemaPlayer base={base} compact={true} {ssrLocale} {ssrDict} />
-        </div>
+    <!-- BAND 1: Wide Editorial Lead Header (Story Kicker + Location Control -> Headline -> Subhead & CTA) -->
+    <div class="hero-lead-band">
+      <div class="hero-kicker-row">
+        <span class="eyebrow-kicker">
+          <span class="pulse-dot" aria-hidden="true"></span>
+          <span>{d.hero.eyebrow}</span>
+        </span>
 
-        <div class="hero-kicker-row">
-          <div class="eyebrow-pill">
-            <span class="pulse-dot" aria-hidden="true"></span>
-            <span>{d.hero.eyebrow}</span>
-          </div>
+        <CountrySkySelect {ssrLocale} {ssrDict} />
+      </div>
 
-          <CountrySkySelect {ssrLocale} {ssrDict} />
-        </div>
+      <h1 class="hero-title">
+        {d.hero.headlineLead}<span class="hero-title-accent">{d.hero.headlineAccent}</span>
+      </h1>
 
-        <h1 class="hero-title">
-          {d.hero.headlineLead}<span class="hero-title-accent">{d.hero.headlineAccent}</span>
-        </h1>
-
+      <div class="hero-lead-foot">
         <p class="hero-subhead">{d.hero.subhead}</p>
 
         <div class="cta-row">
@@ -60,61 +54,51 @@
           </a>
         </div>
       </div>
+    </div>
 
-      <!-- COLUMN 2: 3 STACKED FORMAT CARDS (Toto / Country Check / Shock Simulator) -->
-      <div class="hero-format-col" aria-label={d.hero.eyebrow}>
-        <a href={`${base}/toto/`} class="format-card fc-toto" onclick={() => handleCta('toto')}>
-          <svg class="fc-art" viewBox="0 0 320 240" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
-            <defs>
-              <radialGradient id="fc-orb" cx="50%" cy="46%" r="50%">
-                <stop offset="0%" stop-color="#fffbeb" stop-opacity="0.95" />
-                <stop offset="45%" stop-color="#5eead4" stop-opacity="0.45" />
-                <stop offset="100%" stop-color="#142531" stop-opacity="0" />
-              </radialGradient>
-            </defs>
-            <rect width="320" height="240" fill="#142531" />
-            <circle cx="160" cy="112" r="78" fill="url(#fc-orb)" />
-            <circle cx="160" cy="112" r="52" fill="none" stroke="#5eead4" stroke-opacity="0.55" stroke-width="1.6" stroke-dasharray="6 4" />
-            <circle cx="160" cy="112" r="21" fill="#fdfbf7" />
-          </svg>
-          <span class="fc-scrim" aria-hidden="true"></span>
-          <span class="fc-eyebrow">
-            <span class="fc-dot" aria-hidden="true"></span>
-            {d.totoCard.eyebrow}
-          </span>
-          <span class="fc-title">{meetTotoHeading}</span>
-        </a>
+    <!-- BAND 2: 3-Tile Editorial Mosaic (Wide Dawn Horizon + 2 Action Pathway Cards) -->
+    <div class="hero-mosaic-grid">
+      <div class="hero-cinema-tile">
+        <TotoCinemaPlayer base={base} compact={true} {ssrLocale} {ssrDict} />
+      </div>
 
+      <div class="hero-format-stack" aria-label={d.hero.eyebrow}>
         <a href="#country-check" class="format-card fc-country" onclick={() => handleCta('country')}>
-          <svg class="fc-art" viewBox="0 0 320 240" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
-            <rect width="320" height="240" fill="#1b6756" />
-            <path d="M0 175 L76 116 L142 154 L224 92 L320 144 L320 240 L0 240 Z" fill="#142531" fill-opacity="0.72" />
-            <circle cx="245" cy="64" r="24" fill="#fbf7ee" fill-opacity="0.82" />
+          <svg class="fc-art" viewBox="0 0 320 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+            <rect width="320" height="200" fill="#1b6756" />
+            <path d="M0 150 L76 96 L142 132 L224 76 L320 124 L320 200 L0 200 Z" fill="#142531" fill-opacity="0.72" />
+            <circle cx="245" cy="54" r="22" fill="#fbf7ee" fill-opacity="0.82" />
           </svg>
           <span class="fc-scrim" aria-hidden="true"></span>
           <span class="fc-eyebrow">
             <span class="fc-dot" aria-hidden="true"></span>
             {d.country.benchmarkBadge}
           </span>
-          <span id="hero-cta-secondary-label" class="fc-title">
-            {activeCountryName
-              ? d.hero.ctaCountrySecondary.replace('{country}', activeCountryName)
-              : d.hero.ctaSecondary}
+          <span class="fc-title-row">
+            <span id="hero-cta-secondary-label" class="fc-title">
+              {activeCountryName
+                ? d.hero.ctaCountrySecondary.replace('{country}', activeCountryName)
+                : d.hero.ctaSecondary}
+            </span>
+            <span class="fc-arrow arrow-flip" aria-hidden="true">&rarr;</span>
           </span>
         </a>
 
         <a href={`${base}/sandbox/`} class="format-card fc-sandbox" onclick={() => handleCta('sandbox')}>
-          <svg class="fc-art" viewBox="0 0 320 240" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
-            <rect width="320" height="240" fill="#1e1915" />
-            <path d="M0 155 Q72 86 144 150 T278 134 T320 112" fill="none" stroke="#5eead4" stroke-width="3" />
-            <path d="M0 185 Q88 140 170 178 T320 162" fill="none" stroke="#fbbf24" stroke-opacity="0.7" stroke-width="2" />
+          <svg class="fc-art" viewBox="0 0 320 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+            <rect width="320" height="200" fill="#1e1915" />
+            <path d="M0 130 Q72 68 144 126 T278 110 T320 92" fill="none" stroke="#5eead4" stroke-width="3" />
+            <path d="M0 160 Q88 120 170 154 T320 140" fill="none" stroke="#fbbf24" stroke-opacity="0.7" stroke-width="2" />
           </svg>
           <span class="fc-scrim" aria-hidden="true"></span>
           <span class="fc-eyebrow">
             <span class="fc-dot" aria-hidden="true"></span>
             {d.headerUi.nav.sandboxBadge}
           </span>
-          <span class="fc-title">{d.headerUi.nav.sandbox}</span>
+          <span class="fc-title-row">
+            <span class="fc-title">{d.headerUi.nav.sandbox}</span>
+            <span class="fc-arrow arrow-flip" aria-hidden="true">&rarr;</span>
+          </span>
         </a>
       </div>
     </div>
@@ -125,7 +109,7 @@
   .hero-story {
     position: relative;
     z-index: 30;
-    padding: clamp(1.35rem, 3vw, 2.75rem) 0 clamp(1.5rem, 3.2vw, 2.75rem);
+    padding: clamp(1.35rem, 2.8vw, 2.25rem) 0 clamp(1.5rem, 3vw, 2.35rem);
     background: var(--bg-surface-sunken);
     border-bottom: 1px solid var(--border-subtle);
   }
@@ -136,53 +120,34 @@
     padding: 0 clamp(1rem, 3vw, 2.25rem);
   }
 
-  .hero-magazine-grid {
-    display: grid;
-    grid-template-columns: minmax(0, 1.65fr) minmax(0, 0.95fr);
-    gap: 1.25rem;
-    align-items: stretch;
-  }
-
-  /* Column 1: Lead Story */
-  .hero-lead-col {
-    display: flex;
-    flex-direction: column;
-    min-width: 0;
-  }
-
-  .lead-media-wrap {
-    margin-bottom: 1rem;
-  }
-
-  .lead-media-wrap :global(.toto-cinema-card) {
-    max-width: none;
-    border-radius: 10px;
+  /* Band 1: Full-width Lead Editorial Header */
+  .hero-lead-band {
+    padding-bottom: 1.35rem;
+    margin-bottom: 1.35rem;
+    border-bottom: 1px solid var(--border-medium);
   }
 
   .hero-kicker-row {
     display: flex;
     flex-wrap: wrap;
     align-items: center;
-    gap: 0.45rem 0.65rem;
-    margin-bottom: 0.72rem;
+    gap: 0.5rem 0.9rem;
+    margin-bottom: 0.8rem;
   }
 
-  .eyebrow-pill {
+  .eyebrow-kicker {
     display: inline-flex;
     align-items: center;
-    gap: 0.42rem;
-    padding: 0.24rem 0.72rem;
-    border-radius: 9999px;
-    background: var(--bg-surface-elevated);
-    border: 1px solid var(--border-medium);
+    gap: 0.45rem;
     font-family: var(--font-family-mono);
-    font-size: 0.68rem;
+    font-size: 0.72rem;
     font-weight: 800;
     letter-spacing: 0.08em;
+    text-transform: uppercase;
     color: var(--accent-primary);
   }
 
-  :global([dir='rtl']) .eyebrow-pill {
+  :global([dir='rtl']) .eyebrow-kicker {
     font-family: var(--font-family-sans);
     letter-spacing: 0;
   }
@@ -196,14 +161,14 @@
   }
 
   .hero-title {
-    font-family: var(--font-family-display);
-    font-size: clamp(1.85rem, 3.1vw, 2.75rem);
-    font-weight: 900;
-    line-height: 1.15;
-    letter-spacing: -0.015em;
+    font-family: var(--font-family-sans);
+    font-size: clamp(1.95rem, 3.6vw, 3rem);
+    font-weight: 800;
+    line-height: 1.14;
+    letter-spacing: -0.025em;
     color: var(--text-primary);
-    max-width: 24ch;
-    margin: 0 0 0.72rem;
+    max-width: 32ch;
+    margin: 0 0 0.9rem;
   }
 
   .hero-title-accent {
@@ -211,26 +176,33 @@
   }
 
   :global([dir='rtl']) .hero-title {
-    font-family: var(--font-family-sans);
-    font-weight: 800;
     letter-spacing: 0;
     line-height: 1.24;
   }
 
+  .hero-lead-foot {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.95rem 1.75rem;
+  }
+
   .hero-subhead {
-    font-size: clamp(0.95rem, 1.3vw, 1.05rem);
-    line-height: 1.52;
+    font-size: clamp(0.96rem, 1.3vw, 1.06rem);
+    line-height: 1.54;
     color: var(--text-secondary);
-    max-width: 56ch;
-    margin: 0 0 1.15rem;
+    max-width: 58ch;
+    margin: 0;
+    flex: 1 1 320px;
   }
 
   .cta-row {
-    margin-top: auto;
     display: flex;
     flex-wrap: wrap;
     align-items: center;
     gap: 0.65rem;
+    flex-shrink: 0;
   }
 
   .btn-primary-hero {
@@ -239,13 +211,13 @@
     justify-content: center;
     gap: 0.5rem;
     min-height: 46px;
-    padding: 0.65rem 1.2rem;
+    padding: 0.68rem 1.3rem;
     border-radius: 8px;
     border: 2px solid var(--text-primary);
     background: var(--bg-surface-elevated);
     color: var(--text-primary);
     font-weight: 800;
-    font-size: 0.9rem;
+    font-size: 0.92rem;
     text-decoration: none;
     box-shadow: 4px 4px 0 0 var(--accent-primary);
     transition: transform 0.16s ease, background-color 0.16s ease, color 0.16s ease, border-color 0.16s ease;
@@ -258,24 +230,63 @@
     transform: translate(-1px, -1px);
   }
 
-  /* Column 2: 3 Stacked Visual Format Cards */
-  .hero-format-col {
+  /* Band 2: 3-Tile Mosaic Below Headline */
+  .hero-mosaic-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1.75fr) minmax(0, 1fr);
+    gap: 1.15rem;
+    align-items: stretch;
+  }
+
+  .hero-cinema-tile {
+    min-width: 0;
+    display: flex;
+  }
+
+  .hero-cinema-tile :global(.toto-cinema-card) {
+    max-width: none;
+    width: 100%;
+    height: 100%;
     display: flex;
     flex-direction: column;
-    gap: 1rem;
+    border-radius: 12px;
+  }
+
+  .hero-cinema-tile :global(.cinema-frame-box) {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .hero-cinema-tile :global(.cinema-viewport) {
+    flex: 1 1 auto;
+    aspect-ratio: 16 / 8.6;
+    min-height: 220px;
+  }
+
+  .hero-cinema-tile :global(.qh-caption-overlay) {
+    flex-wrap: wrap;
+    margin-top: auto;
+  }
+
+  /* Right 2-Card Stack */
+  .hero-format-stack {
+    display: flex;
+    flex-direction: column;
+    gap: 0.95rem;
     min-width: 0;
   }
 
   .format-card {
     position: relative;
     flex: 1 1 0;
-    min-height: 175px;
-    border-radius: 10px;
+    min-height: 164px;
+    border-radius: 12px;
     overflow: hidden;
     display: flex;
     flex-direction: column;
     justify-content: space-between;
-    padding: 0.9rem;
+    padding: 1rem 1.05rem;
     text-decoration: none;
     border: 1px solid var(--border-subtle);
     transition: transform 0.16s ease, border-color 0.16s ease;
@@ -297,7 +308,7 @@
   .fc-scrim {
     position: absolute;
     inset: 0;
-    background: linear-gradient(180deg, rgba(15, 23, 42, 0.36) 0%, rgba(15, 23, 42, 0.72) 100%);
+    background: linear-gradient(180deg, rgba(15, 23, 42, 0.34) 0%, rgba(15, 23, 42, 0.78) 100%);
   }
 
   .fc-eyebrow {
@@ -322,18 +333,31 @@
     flex-shrink: 0;
   }
 
-  .fc-title {
+  .fc-title-row {
     position: relative;
     z-index: 2;
-    font-family: var(--font-family-display);
-    font-size: 1.18rem;
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 0.75rem;
+  }
+
+  .fc-title {
+    font-family: var(--font-family-sans);
+    font-size: 1.15rem;
     font-weight: 800;
-    line-height: 1.22;
+    line-height: 1.24;
     color: #ffffff;
   }
 
-  :global([dir='rtl']) .fc-eyebrow,
-  :global([dir='rtl']) .fc-title {
+  .fc-arrow {
+    font-size: 1.1rem;
+    font-weight: 800;
+    color: #ffffff;
+    flex-shrink: 0;
+  }
+
+  :global([dir='rtl']) .fc-eyebrow {
     font-family: var(--font-family-sans);
     letter-spacing: 0;
   }
@@ -344,16 +368,27 @@
   }
 
   @media (max-width: 860px) {
-    .hero-magazine-grid {
+    .hero-mosaic-grid {
       grid-template-columns: 1fr;
     }
 
-    .format-card {
-      min-height: 138px;
+    .hero-cinema-tile :global(.cinema-viewport) {
+      aspect-ratio: 16 / 9;
+      min-height: 185px;
     }
 
+    .hero-lead-band {
+      padding-bottom: 1.1rem;
+      margin-bottom: 1.1rem;
+    }
+
+    .cta-row,
     .btn-primary-hero {
       width: 100%;
+    }
+
+    .format-card {
+      min-height: 132px;
     }
   }
 </style>
