@@ -85,11 +85,11 @@
   });
 </script>
 
-<section class="speed-visual-card" aria-label="AI speed versus human checking time visual comparison">
+<section class="speed-chapter" aria-label="AI speed versus human checking time visual comparison">
   <div class="sv-head">
     <div>
-      <span class="sv-kicker">1 · THE SPEED GAP AT A GLANCE</span>
-      <h3 class="sv-title">How fast AI finishes vs. how long a person needs to check</h3>
+      <span class="sv-kicker">1 &middot; THE SPEED GAP AT A GLANCE</span>
+      <h2 class="sv-title">How fast AI finishes vs. how long a person needs to check</h2>
       <p class="sv-sub">Tap any year below to compare how quickly software finishes one complex task versus how long an expert needs to verify every step.</p>
     </div>
     <button type="button" class="replay-btn" onclick={replayRace}>
@@ -116,62 +116,69 @@
   </div>
 
   {#if activeItem}
-    <!-- Side-by-Side 2-Lane Visual Race -->
-    <div class="race-box">
-      <div class="race-row">
-        <div class="race-meta">
-          <span class="race-actor ai-tag">AI finishes in</span>
-          <strong class="race-time ai-num">{formatDuration(activeItem.tau_gen_seconds)}</strong>
+    <!-- Side-by-Side 2-Lane Visual Race (Offset-Shadow Primary Dossier Frame) -->
+    <div class="race-shadow-wrap">
+      <div class="race-box">
+        <div class="race-box-head">
+          <span class="rb-kicker">VERIFICATION RACE &middot; {activeItem.date.slice(0, 4)}</span>
+          <span class="rb-ratio">{activeItem.wedge_ratio.toLocaleString()}&times; Speed Wedge</span>
         </div>
-        <div class="lane-track" aria-hidden="true">
-          <div class="lane-fill ai-fill" style="width: {Math.max(5, Math.min(100, (activeItem.tau_gen_seconds / 15) * (machineProgress / 100) * 18))}%"></div>
-          <span class="lane-note">Practically instant ({activeItem.tau_gen_seconds}s)</span>
-        </div>
-      </div>
 
-      <div class="race-row">
-        <div class="race-meta">
-          <span class="race-actor human-tag">Human check takes</span>
-          <strong class="race-time human-num">{formatDuration(activeItem.tau_verify_seconds)}</strong>
+        <div class="race-row">
+          <div class="race-meta">
+            <span class="race-actor ai-tag">AI finishes in</span>
+            <strong class="race-time ai-num">{formatDuration(activeItem.tau_gen_seconds)}</strong>
+          </div>
+          <div class="lane-track" aria-hidden="true">
+            <div class="lane-fill ai-fill" style="width: {Math.max(5, Math.min(100, (activeItem.tau_gen_seconds / 15) * (machineProgress / 100) * 18))}%"></div>
+            <span class="lane-note">Practically instant ({activeItem.tau_gen_seconds}s)</span>
+          </div>
         </div>
-        <div class="lane-track" aria-hidden="true">
-          <div class="lane-fill human-fill" style="width: {humanProgress}%"></div>
-        </div>
-      </div>
 
-      <!-- Visual Ratio Callout + Clock Icon -->
-      <div class="ratio-callout">
-        <div class="clock-svg-wrap" aria-hidden="true">
-          <svg viewBox="0 0 64 64" width="54" height="54">
-            <circle cx="32" cy="32" r="28" fill="var(--bg-surface-sunken)" stroke="var(--border-medium)" stroke-width="2" />
-            <!-- Highlighted arc scaling smoothly with verify minutes -->
-            <circle
-              cx="32"
-              cy="32"
-              r="21"
-              fill="none"
-              stroke="var(--threat-critical)"
-              stroke-width="6"
-              stroke-dasharray={`${Math.min(132, Math.max(8, (activeItem.tau_verify_seconds / 4800) * 132))} 132`}
-              transform="rotate(-90 32 32)"
-              stroke-linecap="round"
-            />
-            <line x1="32" y1="32" x2="32" y2="17" stroke="var(--text-primary)" stroke-width="2.5" stroke-linecap="round" />
-            <line x1="32" y1="32" x2="43" y2="32" stroke="var(--accent-primary)" stroke-width="2" stroke-linecap="round" />
-            <circle cx="32" cy="32" r="3" fill="var(--text-primary)" />
-          </svg>
+        <div class="race-row">
+          <div class="race-meta">
+            <span class="race-actor human-tag">Human check takes</span>
+            <strong class="race-time human-num">{formatDuration(activeItem.tau_verify_seconds)}</strong>
+          </div>
+          <div class="lane-track" aria-hidden="true">
+            <div class="lane-fill human-fill" style="width: {humanProgress}%"></div>
+          </div>
         </div>
-        <div class="callout-copy">
-          <strong class="callout-big">{activeItem.wedge_ratio.toLocaleString()}&times; gap</strong>
-          <span>
-            {#if activeItem.tau_verify_seconds >= 3600}
-              Checking <strong>1</strong> task takes an expert as long as watching a short film ({formatDuration(activeItem.tau_verify_seconds)}), while AI moves on in <strong>{activeItem.tau_gen_seconds}s</strong>.
-            {:else if activeItem.tau_verify_seconds >= 60}
-              Checking <strong>1</strong> task takes <strong>{formatDuration(activeItem.tau_verify_seconds)}</strong> compared to <strong>{activeItem.tau_gen_seconds}s</strong> of computer time.
-            {:else}
-              In {activeItem.date.slice(0, 4)}, a person could still read and verify an answer in seconds (<strong>{formatDuration(activeItem.tau_verify_seconds)}</strong>).
-            {/if}
-          </span>
+
+        <!-- Visual Ratio Callout + Clock Icon -->
+        <div class="ratio-callout">
+          <div class="clock-svg-wrap" aria-hidden="true">
+            <svg viewBox="0 0 64 64" width="54" height="54">
+              <circle cx="32" cy="32" r="28" fill="var(--bg-surface-sunken)" stroke="var(--border-medium)" stroke-width="2" />
+              <!-- Highlighted arc scaling smoothly with verify minutes -->
+              <circle
+                cx="32"
+                cy="32"
+                r="21"
+                fill="none"
+                stroke="var(--threat-critical)"
+                stroke-width="6"
+                stroke-dasharray={`${Math.min(132, Math.max(8, (activeItem.tau_verify_seconds / 4800) * 132))} 132`}
+                transform="rotate(-90 32 32)"
+                stroke-linecap="round"
+              />
+              <line x1="32" y1="32" x2="32" y2="17" stroke="var(--text-primary)" stroke-width="2.5" stroke-linecap="round" />
+              <line x1="32" y1="32" x2="43" y2="32" stroke="var(--accent-primary)" stroke-width="2" stroke-linecap="round" />
+              <circle cx="32" cy="32" r="3" fill="var(--text-primary)" />
+            </svg>
+          </div>
+          <div class="callout-copy">
+            <strong class="callout-big">{activeItem.wedge_ratio.toLocaleString()}&times; gap</strong>
+            <span>
+              {#if activeItem.tau_verify_seconds >= 3600}
+                Checking <strong>1</strong> task takes an expert as long as watching a short film ({formatDuration(activeItem.tau_verify_seconds)}), while AI moves on in <strong>{activeItem.tau_gen_seconds}s</strong>.
+              {:else if activeItem.tau_verify_seconds >= 60}
+                Checking <strong>1</strong> task takes <strong>{formatDuration(activeItem.tau_verify_seconds)}</strong> compared to <strong>{activeItem.tau_gen_seconds}s</strong> of computer time.
+              {:else}
+                In {activeItem.date.slice(0, 4)}, a person could still read and verify an answer in seconds (<strong>{formatDuration(activeItem.tau_verify_seconds)}</strong>).
+              {/if}
+            </span>
+          </div>
         </div>
       </div>
     </div>
@@ -234,79 +241,79 @@
 </section>
 
 <style>
-  .speed-visual-card {
-    background: var(--bg-surface-elevated);
-    border: 1px solid var(--border-medium);
-    border-radius: 16px;
-    padding: 1.35rem 1.45rem;
-    box-shadow: var(--shadow-sm);
-    margin-bottom: 1.35rem;
+  .speed-chapter {
+    padding: 0;
   }
 
   .sv-head {
     display: flex;
     flex-wrap: wrap;
     justify-content: space-between;
-    align-items: flex-start;
-    gap: 0.75rem 1rem;
+    align-items: flex-end;
+    gap: 0.75rem 1.25rem;
     margin-bottom: 1rem;
   }
 
   .sv-kicker {
     display: block;
     font-family: var(--font-family-mono);
-    font-size: 0.7rem;
+    font-size: 0.72rem;
     font-weight: 800;
-    letter-spacing: 0.06em;
+    letter-spacing: 0.08em;
     color: var(--accent-primary);
-    margin-bottom: 0.25rem;
+    margin-bottom: 0.3rem;
   }
 
   .sv-title {
-    margin: 0 0 0.28rem;
-    font-size: clamp(1.15rem, 2.2vw, 1.42rem);
+    margin: 0 0 0.35rem;
+    font-size: clamp(1.25rem, 2.3vw, 1.65rem);
     font-weight: 800;
+    line-height: 1.2;
+    letter-spacing: -0.02em;
     color: var(--text-primary);
   }
 
   .sv-sub {
     margin: 0;
-    font-size: 0.9rem;
+    font-size: 0.92rem;
     color: var(--text-secondary);
-    max-width: 680px;
+    max-width: 64ch;
     line-height: 1.5;
   }
 
   .replay-btn {
-    border: 1px solid var(--border-medium);
-    background: var(--bg-surface-sunken);
-    color: var(--accent-primary);
-    font-weight: 700;
-    font-size: 0.82rem;
-    padding: 0.5rem 0.9rem;
-    border-radius: 9999px;
+    border: 2px solid var(--text-primary);
+    background: var(--bg-surface-elevated);
+    color: var(--text-primary);
+    font-weight: 800;
+    font-size: 0.8rem;
+    padding: 0.48rem 0.95rem;
+    border-radius: 6px;
+    box-shadow: 3px 3px 0 0 var(--accent-primary);
     cursor: pointer;
     min-height: 38px;
     flex-shrink: 0;
+    transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
   }
 
   .replay-btn:hover {
     border-color: var(--accent-primary);
-    background: var(--threat-sovereign-bg);
+    background: var(--accent-primary);
+    color: var(--btn-primary-text);
   }
 
   .year-strip {
     display: grid;
     grid-template-columns: repeat(6, 1fr);
     gap: 0.45rem;
-    margin-bottom: 1rem;
+    margin-bottom: 1.05rem;
   }
 
   .year-pill {
-    border: 1px solid var(--border-subtle);
-    background: var(--bg-surface);
-    border-radius: 10px;
-    padding: 0.48rem 0.55rem;
+    border: 1px solid var(--border-medium);
+    background: var(--bg-surface-elevated);
+    border-radius: 6px;
+    padding: 0.48rem 0.58rem;
     text-align: start;
     cursor: pointer;
     display: flex;
@@ -322,7 +329,8 @@
 
   .year-pill.selected {
     border-color: var(--accent-primary);
-    background: var(--threat-sovereign-bg);
+    background: var(--bg-surface-sunken);
+    box-shadow: 2px 2px 0 0 var(--accent-primary);
   }
 
   .yp-year {
@@ -341,12 +349,40 @@
     text-overflow: ellipsis;
   }
 
-  .race-box {
-    background: var(--bg-surface);
-    border: 1px solid var(--border-subtle);
-    border-radius: 12px;
-    padding: 1rem;
+  .race-shadow-wrap {
+    padding-inline-end: 8px;
+    padding-bottom: 8px;
     margin-bottom: 1rem;
+  }
+
+  .race-box {
+    background: var(--bg-surface-elevated);
+    border: 1px solid var(--border-medium);
+    box-shadow: 8px 8px 0 0 var(--accent-primary);
+    padding: 1.1rem 1.2rem;
+  }
+
+  .race-box-head {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.5rem;
+    padding-bottom: 0.65rem;
+    margin-bottom: 0.85rem;
+    border-bottom: 1px solid var(--border-subtle);
+    font-family: var(--font-family-mono);
+    font-size: 0.72rem;
+    font-weight: 800;
+  }
+
+  .rb-kicker {
+    color: var(--accent-primary);
+    letter-spacing: 0.06em;
+  }
+
+  .rb-ratio {
+    color: var(--threat-critical);
   }
 
   .race-row {
@@ -381,7 +417,7 @@
   .lane-track {
     position: relative;
     height: 18px;
-    border-radius: 9999px;
+    border-radius: 4px;
     background: var(--bg-surface-sunken);
     border: 1px solid var(--border-subtle);
     overflow: hidden;
@@ -391,7 +427,6 @@
 
   .lane-fill {
     height: 100%;
-    border-radius: 9999px;
     transition: width 0.25s ease;
   }
 
@@ -433,10 +468,10 @@
   }
 
   .curve-wrap {
-    background: var(--bg-surface);
-    border: 1px solid var(--border-subtle);
-    border-radius: 12px;
-    padding: 0.85rem 0.9rem 0.55rem;
+    background: var(--bg-surface-elevated);
+    border: 1px solid var(--border-medium);
+    border-radius: 6px;
+    padding: 0.95rem 1rem 0.65rem;
     margin-bottom: 0.75rem;
   }
 
@@ -516,8 +551,9 @@
 
   .tech-grid {
     margin-top: 0.55rem;
-    padding: 0.7rem 0.85rem;
-    border-radius: 10px;
+    padding: 0.75rem 0.9rem;
+    border: 1px solid var(--border-subtle);
+    border-radius: 6px;
     background: var(--bg-surface-sunken);
     display: grid;
     grid-template-columns: repeat(2, 1fr);
@@ -540,8 +576,8 @@
   }
 
   @media (max-width: 540px) {
-    .speed-visual-card {
-      padding: 1rem;
+    .race-box {
+      padding: 0.9rem;
     }
     .year-strip {
       grid-template-columns: repeat(2, 1fr);

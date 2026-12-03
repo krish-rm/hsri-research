@@ -9,12 +9,6 @@ import HSRIFooter from '../components/HSRIFooter.svelte';
   <div class="seismograph-page">
     <HSRIHeader client:load currentPath={Astro.url.pathname} />
 
-    <div class="page-intro container">
-      <div class="breadcrumb">
-        <a href="/">Home</a> &rsaquo; <span>Live Pace Tracker</span>
-      </div>
-    </div>
-
     <main class="page-content container">
       <PrecursorSeismograph client:load />
     </main>
@@ -35,31 +29,12 @@ import HSRIFooter from '../components/HSRIFooter.svelte';
   .container {
     max-width: 1240px;
     margin: 0 auto;
-    padding: 0 1.25rem;
+    padding: 0 clamp(1rem, 3vw, 2.25rem);
     width: 100%;
-  }
-
-  .page-intro {
-    padding-top: 1.5rem;
-    padding-bottom: 0.5rem;
-  }
-
-  .breadcrumb {
-    font-size: 0.825rem;
-    color: var(--text-muted);
-  }
-
-  .breadcrumb a {
-    color: var(--accent-primary);
-    text-decoration: none;
-  }
-
-  .breadcrumb a:hover {
-    text-decoration: underline;
   }
 
   .page-content {
     flex: 1;
-    padding-bottom: 4rem;
+    padding-bottom: clamp(2.5rem, 4vw, 3.75rem);
   }
 </style>

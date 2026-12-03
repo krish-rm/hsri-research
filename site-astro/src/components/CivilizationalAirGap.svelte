@@ -126,8 +126,8 @@
       <h3>Civilizational Air-Gap Decoupling Simulator</h3>
       <p class="sim-desc">
         Simulates an abrupt, zero-notice synthetic intelligence network severance (72-Hour Air-Gap Scenario).
-        Measures the empirical cascading collapse of critical institutional infrastructure under national 
-        Decoupling Half-Life ($T_&#123;\text&#123;half&#125;&#125;$) constraints.
+        Measures the empirical cascading collapse of critical institutional infrastructure under national
+        Decoupling Half-Life (T_half) constraints.
       </p>
     </div>
   </div>
@@ -187,7 +187,8 @@
   </div>
 
   <!-- Simulation KPI Banner -->
-  <div class="kpi-banner" class:trap-active={selectedCountry.high_compute_trap}>
+  <div class="kpi-shadow-wrap">
+    <div class="kpi-banner" class:trap-active={selectedCountry.high_compute_trap}>
     <div class="kpi-col">
       <span class="kpi-label">Decoupling Half-Life (T_half)</span>
       <span class="kpi-value text-accent">
@@ -212,20 +213,21 @@
       <span class="kpi-sub">Human unassisted operational capacity</span>
     </div>
 
-    <div class="kpi-col">
-      <span class="kpi-label">Vulnerability Trap Alert</span>
-      <span class="kpi-value" class:text-danger={selectedCountry.high_compute_trap}>
-        {selectedCountry.high_compute_trap ? 'TRAP DETECTED' : 'BALANCED BUFFER'}
-      </span>
-      <span class="kpi-sub">V_ASI: {selectedCountry.v_asi.toFixed(3)}</span>
+      <div class="kpi-col">
+        <span class="kpi-label">Vulnerability Trap Alert</span>
+        <span class="kpi-value" class:text-danger={selectedCountry.high_compute_trap}>
+          {selectedCountry.high_compute_trap ? 'TRAP DETECTED' : 'BALANCED BUFFER'}
+        </span>
+        <span class="kpi-sub">V_ASI: {selectedCountry.v_asi.toFixed(3)}</span>
+      </div>
     </div>
   </div>
 
   <!-- Sector Failure Cascading Breakdown -->
   <div class="sectors-section">
     <div class="section-title-row">
-      <h4>Infrastructure Sector Failure Sequence ($t = {blackoutHours}\text&#123;h&#125;$)</h4>
-      <span class="legend-note">Calculated against $T_&#123;\text&#123;half&#125;&#125; = {selectedCountry.t_half_hours}\text&#123;h&#125;$</span>
+      <h4>Infrastructure Sector Failure Sequence (t = {blackoutHours}h)</h4>
+      <span class="legend-note">Calculated against T_half = {selectedCountry.t_half_hours}h</span>
     </div>
 
     <div class="sectors-grid">
@@ -280,49 +282,46 @@
 
 <style>
   .airgap-simulator {
-    background: #0f172a;
-    border: 1px solid #1e293b;
-    border-radius: 12px;
-    padding: 2rem;
-    color: #f1f5f9;
+    background: var(--bg-surface-elevated);
+    border: 1px solid var(--border-medium);
+    border-radius: 6px;
+    padding: 1.5rem;
+    color: var(--text-primary);
     font-family: inherit;
-    box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.3);
-    margin: 2rem 0;
+    margin: 0;
   }
 
   .badge-tag {
     display: inline-block;
-    font-size: 0.75rem;
-    font-weight: 700;
-    letter-spacing: 0.05em;
-    color: #38bdf8;
-    background: rgba(56, 189, 248, 0.1);
-    border: 1px solid rgba(56, 189, 248, 0.25);
-    padding: 0.25rem 0.6rem;
-    border-radius: 9999px;
-    margin-bottom: 0.5rem;
+    font-family: var(--font-family-mono);
+    font-size: 0.72rem;
+    font-weight: 800;
+    letter-spacing: 0.08em;
+    color: var(--accent-primary);
+    margin-bottom: 0.4rem;
   }
 
   .sim-header h3 {
-    font-size: 1.6rem;
+    font-size: clamp(1.25rem, 2.2vw, 1.65rem);
     font-weight: 800;
-    margin: 0 0 0.5rem 0;
-    color: #ffffff;
+    margin: 0 0 0.45rem 0;
+    color: var(--text-primary);
+    letter-spacing: -0.02em;
   }
 
   .sim-desc {
-    color: #94a3b8;
-    font-size: 0.95rem;
-    line-height: 1.5;
-    max-width: 900px;
+    color: var(--text-secondary);
+    font-size: 0.92rem;
+    line-height: 1.55;
+    max-width: 72ch;
     margin: 0;
   }
 
   .control-grid {
     display: grid;
     grid-template-columns: 1fr 1fr;
-    gap: 1.5rem;
-    margin: 1.75rem 0;
+    gap: 1.15rem;
+    margin: 1.5rem 0;
   }
 
   @media (max-width: 768px) {
@@ -332,68 +331,72 @@
   }
 
   .control-card {
-    background: #1e293b;
-    border: 1px solid #334155;
-    border-radius: 8px;
-    padding: 1.25rem;
+    background: var(--bg-surface-sunken);
+    border: 1px solid var(--border-medium);
+    border-radius: 6px;
+    padding: 1.1rem;
     display: flex;
     flex-direction: column;
-    gap: 0.75rem;
+    gap: 0.7rem;
   }
 
   .control-label {
-    font-size: 0.875rem;
-    font-weight: 600;
-    color: #cbd5e1;
+    font-size: 0.84rem;
+    font-weight: 700;
+    color: var(--text-primary);
   }
 
   .styled-select {
-    background: #0f172a;
-    color: #f8fafc;
-    border: 1px solid #475569;
+    background: var(--bg-surface-elevated);
+    color: var(--text-primary);
+    border: 1px solid var(--border-medium);
     border-radius: 6px;
-    padding: 0.6rem 0.75rem;
-    font-size: 0.95rem;
+    padding: 0.55rem 0.75rem;
+    font-size: 0.9rem;
+    font-weight: 600;
     cursor: pointer;
     outline: none;
     transition: border-color 0.15s;
   }
 
   .styled-select:focus {
-    border-color: #38bdf8;
+    border-color: var(--accent-primary);
   }
 
   .country-meta {
     display: flex;
     flex-wrap: wrap;
-    gap: 0.75rem;
-    font-size: 0.8rem;
-    color: #94a3b8;
+    gap: 0.65rem;
+    font-size: 0.78rem;
+    color: var(--text-secondary);
   }
 
   .rank-delta {
-    color: #34d399;
+    color: var(--threat-sovereign);
+    font-weight: 700;
   }
 
   .rank-delta.negative {
-    color: #f87171;
+    color: var(--threat-critical);
   }
 
   .slider-title-row {
     display: flex;
     justify-content: space-between;
     align-items: center;
+    gap: 0.5rem;
   }
 
   .duration-display {
-    font-size: 1rem;
-    font-weight: 700;
-    color: #38bdf8;
+    font-family: var(--font-family-mono);
+    font-size: 0.92rem;
+    font-weight: 800;
+    color: var(--accent-primary);
   }
 
   .styled-range {
     width: 100%;
-    accent-color: #38bdf8;
+    accent-color: var(--accent-primary);
     cursor: pointer;
   }
 
@@ -404,37 +407,43 @@
   }
 
   .preset-btn {
-    background: #0f172a;
-    border: 1px solid #334155;
-    color: #94a3b8;
+    background: var(--bg-surface-elevated);
+    border: 1px solid var(--border-medium);
+    color: var(--text-secondary);
     font-size: 0.75rem;
-    padding: 0.25rem 0.5rem;
+    font-weight: 600;
+    padding: 0.28rem 0.55rem;
     border-radius: 4px;
     cursor: pointer;
     transition: all 0.15s;
   }
 
   .preset-btn:hover {
-    color: #f8fafc;
-    border-color: #475569;
+    color: var(--text-primary);
+    border-color: var(--accent-primary);
   }
 
   .preset-btn.active {
-    background: rgba(56, 189, 248, 0.15);
-    border-color: #38bdf8;
-    color: #38bdf8;
-    font-weight: 600;
+    background: var(--accent-primary);
+    border-color: var(--accent-primary);
+    color: var(--btn-primary-text);
+    font-weight: 700;
+  }
+
+  .kpi-shadow-wrap {
+    padding-inline-end: 8px;
+    padding-bottom: 8px;
+    margin-bottom: 1.75rem;
   }
 
   .kpi-banner {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
-    background: #111827;
-    border: 1px solid #1f2937;
-    border-radius: 8px;
-    padding: 1.25rem;
+    background: var(--bg-surface-elevated);
+    border: 1px solid var(--border-medium);
+    box-shadow: 8px 8px 0 0 var(--accent-primary);
+    padding: 1.15rem 1.25rem;
     gap: 1rem;
-    margin-bottom: 2rem;
   }
 
   @media (max-width: 900px) {
@@ -450,8 +459,7 @@
   }
 
   .kpi-banner.trap-active {
-    border-color: rgba(239, 68, 68, 0.4);
-    background: linear-gradient(180deg, #111827 0%, rgba(239, 68, 68, 0.05) 100%);
+    box-shadow: 8px 8px 0 0 var(--threat-critical);
   }
 
   .kpi-col {
@@ -461,131 +469,142 @@
   }
 
   .kpi-label {
-    font-size: 0.75rem;
+    font-family: var(--font-family-mono);
+    font-size: 0.72rem;
     text-transform: uppercase;
     letter-spacing: 0.05em;
-    color: #94a3b8;
-    font-weight: 600;
+    color: var(--text-muted);
+    font-weight: 700;
   }
 
   .kpi-value {
-    font-size: 1.5rem;
+    font-family: var(--font-family-mono);
+    font-size: 1.4rem;
     font-weight: 800;
-    color: #f8fafc;
+    color: var(--text-primary);
   }
 
   .kpi-sub {
-    font-size: 0.75rem;
-    color: #64748b;
+    font-size: 0.76rem;
+    color: var(--text-secondary);
   }
 
-  .text-accent { color: #38bdf8; }
-  .text-danger { color: #ef4444; }
-  .text-warning { color: #f59e0b; }
-  .text-success { color: #10b981; }
+  .text-accent { color: var(--accent-primary); }
+  .text-danger { color: var(--threat-critical); }
+  .text-warning { color: var(--threat-warning); }
+  .text-success { color: var(--threat-sovereign); }
 
   .sectors-section {
-    margin-bottom: 2rem;
+    margin-bottom: 1.75rem;
   }
 
   .section-title-row {
     display: flex;
+    flex-wrap: wrap;
     justify-content: space-between;
     align-items: baseline;
-    margin-bottom: 1rem;
+    gap: 0.5rem;
+    margin-bottom: 0.9rem;
   }
 
   .section-title-row h4 {
-    font-size: 1.15rem;
-    font-weight: 700;
+    font-size: 1.1rem;
+    font-weight: 800;
     margin: 0;
-    color: #ffffff;
+    color: var(--text-primary);
   }
 
   .legend-note {
-    font-size: 0.8rem;
-    color: #64748b;
+    font-family: var(--font-family-mono);
+    font-size: 0.78rem;
+    color: var(--text-muted);
   }
 
   .sectors-grid {
     display: flex;
     flex-direction: column;
-    gap: 0.9rem;
+    gap: 0.85rem;
   }
 
   .sector-card {
-    background: #1e293b;
+    background: var(--bg-surface);
+    border: 1px solid var(--border-subtle);
     border-radius: 6px;
-    padding: 1rem 1.25rem;
+    padding: 0.95rem 1.15rem;
     display: flex;
     flex-direction: column;
-    gap: 0.5rem;
+    gap: 0.45rem;
   }
 
   .sector-card-top {
     display: flex;
+    flex-wrap: wrap;
     justify-content: space-between;
     align-items: center;
+    gap: 0.5rem;
   }
 
   .sec-meta {
     display: flex;
+    flex-wrap: wrap;
     align-items: baseline;
-    gap: 0.75rem;
+    gap: 0.65rem;
   }
 
   .sec-name {
-    font-size: 0.95rem;
-    font-weight: 700;
-    color: #f8fafc;
+    font-size: 0.94rem;
+    font-weight: 800;
+    color: var(--text-primary);
   }
 
   .sec-threshold {
-    font-size: 0.75rem;
-    color: #94a3b8;
+    font-family: var(--font-family-mono);
+    font-size: 0.74rem;
+    color: var(--text-muted);
   }
 
   .sec-desc {
-    font-size: 0.825rem;
-    color: #94a3b8;
+    font-size: 0.84rem;
+    color: var(--text-secondary);
     margin: 0;
-    line-height: 1.4;
+    line-height: 1.45;
   }
 
   .status-badge {
+    font-family: var(--font-family-mono);
     font-size: 0.7rem;
     font-weight: 700;
-    letter-spacing: 0.05em;
-    padding: 0.2rem 0.5rem;
+    letter-spacing: 0.04em;
+    padding: 0.2rem 0.55rem;
     border-radius: 4px;
     text-transform: uppercase;
   }
 
   .badge-nominal {
-    background: rgba(16, 185, 129, 0.2);
-    color: #34d399;
+    background: var(--threat-sovereign-bg);
+    color: var(--threat-sovereign);
   }
 
   .badge-warning {
-    background: rgba(245, 158, 11, 0.2);
-    color: #fbbf24;
+    background: var(--threat-warning-bg);
+    color: var(--threat-warning);
   }
 
   .badge-danger {
-    background: rgba(239, 68, 68, 0.25);
-    color: #f87171;
+    background: var(--threat-critical-bg);
+    color: var(--threat-critical);
   }
 
   .badge-severe {
-    background: rgba(127, 29, 29, 0.6);
-    color: #fca5a5;
-    border: 1px solid #ef4444;
+    background: var(--threat-critical-bg);
+    color: var(--threat-critical);
+    border: 1px solid var(--threat-critical);
   }
 
   .stress-bar-wrapper {
     height: 8px;
-    background: #0f172a;
-    border-radius: 4px;
+    background: var(--bg-surface-sunken);
+    border-radius: 2px;
     overflow: hidden;
     margin-top: 0.25rem;
   }
@@ -598,51 +617,60 @@
   .stress-bar-labels {
     display: flex;
     justify-content: space-between;
+    font-family: var(--font-family-mono);
     font-size: 0.7rem;
-    color: #64748b;
+    color: var(--text-muted);
   }
 
   .analysis-box {
-    background: rgba(15, 23, 42, 0.8);
-    border: 1px solid #334155;
-    border-radius: 8px;
-    padding: 1.25rem;
+    background: var(--bg-surface-sunken);
+    border: 1px solid var(--border-medium);
+    border-radius: 6px;
+    padding: 1.15rem;
   }
 
   .analysis-header {
     display: flex;
+    flex-wrap: wrap;
     align-items: center;
-    gap: 0.75rem;
+    gap: 0.65rem;
     margin-bottom: 0.5rem;
   }
 
   .analysis-tag {
+    font-family: var(--font-family-mono);
     font-size: 0.7rem;
-    font-weight: 700;
-    color: #f59e0b;
-    background: rgba(245, 158, 11, 0.1);
-    border: 1px solid rgba(245, 158, 11, 0.3);
-    padding: 0.15rem 0.4rem;
+    font-weight: 800;
+    color: var(--accent-primary);
+    background: var(--bg-surface-elevated);
+    border: 1px solid var(--border-medium);
+    padding: 0.16rem 0.5rem;
     border-radius: 4px;
   }
 
   .analysis-header h5 {
-    font-size: 0.95rem;
-    font-weight: 700;
-    color: #f8fafc;
+    font-size: 0.96rem;
+    font-weight: 800;
+    color: var(--text-primary);
     margin: 0;
   }
 
   .analysis-box p {
-    font-size: 0.875rem;
-    color: #cbd5e1;
-    line-height: 1.5;
+    font-size: 0.88rem;
+    color: var(--text-secondary);
+    line-height: 1.55;
     margin: 0;
   }
 
   .analysis-box em {
-    color: #f59e0b;
+    color: var(--threat-critical);
     font-style: normal;
-    font-weight: 600;
+    font-weight: 700;
+  }
+
+  @media (max-width: 640px) {
+    .airgap-simulator {
+      padding: 1rem;
+    }
   }
 </style>
