@@ -11,8 +11,12 @@ import { normalizeCanonicalUrl } from '../lib/seo';
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 const meta = (scoresData as any).metadata ?? {};
 const allCatalog = buildCountryWidgetCatalog();
-const ratedDirectory = allCatalog.filter((c): c is RatedCountrySummary => c.kind === 'rated').sort((a, b) => a.rank - b.rank);
-const coverageDirectory = allCatalog.filter((c): c is UnratedCountrySummary => c.kind === 'unrated').sort((a, b) => a.name.localeCompare(b.name));
+const ratedDirectory = allCatalog
+  .filter((c): c is RatedCountrySummary => c.kind === 'rated')
+  .sort((a, b) => a.rankL2 - b.rankL2);
+const coverageDirectory = allCatalog
+  .filter((c): c is UnratedCountrySummary => c.kind === 'unrated')
+  .sort((a, b) => a.name.localeCompare(b.name));
 const canonicalUrl = normalizeCanonicalUrl(Astro.url.href, Astro.url.pathname);
 ---
 
@@ -25,106 +29,212 @@ const canonicalUrl = normalizeCanonicalUrl(Astro.url.href, Astro.url.pathname);
   <div class="countries-page">
     <HSRIHeader client:load currentPath={Astro.url.pathname} />
 
-    <div class="page-header">
+    <main class="countries-main">
       <div class="container">
-        <div class="eyebrow">BASELINE COUNTRY DIRECTORY · NO SHOCKS APPLIED</div>
-        <h1>Country Scores &amp; All 148 Profiles</h1>
-        <p class="subtitle">
-          Look up how countries stand today before any crisis hits. Compare 39 benchmark nations on the interactive 3D globe or scoreboard, or open any of 148 country profiles to inspect local safeguards and missing survey data.
-        </p>
-        <div class="head-meta">
-          <span>HSRI Research Consortium</span>
-          <span>·</span>
-          <a href="https://doi.org/10.5281/zenodo.23441742" target="_blank" rel="noopener noreferrer">DOI 10.5281/zenodo.23441742</a>
-          <span>·</span>
-          <span>{meta.methodologyVersion ?? 'v2.0-dual-layer'} · {scoresData.countries.length} benchmark nations · {allCatalog.length} profiles</span>
-        </div>
-        <div class="bridge-banner">
-          <span class="bridge-text">Want to test what-if failures instead of static scores?</span>
-          <a href={`${base}/sandbox/`} class="bridge-link">Run crisis shocks in the Shock Simulator &rarr;</a>
-        </div>
-      </div>
-    </div>
+        <!-- Unified Left-Aligned Editorial Masthead -->
+        <header class="co-masthead">
+          <div class="co-top-row">
+            <span class="co-kicker">
+              <span class="kicker-dot" aria-hidden="true"></span>
+              BASELINE COUNTRY DIRECTORY &middot; NO SHOCKS APPLIED &middot; {allCatalog.length} PROFILES
+            </span>
 
-    <div class="container observatory" id="observatory">
-      <!-- Dual-View Switcher -->
-      <div class="view-switcher" role="tablist" aria-label="View toggle">
-        <button type="button" class="switch-btn active" data-view="globe" role="tab" aria-selected="true">
-          🌐 3D Interactive Globe
-        </button>
-        <button type="button" class="switch-btn" data-view="matrix" role="tab" aria-selected="false">
-          📊 Sovereign Scoreboard Matrix
-        </button>
-      </div>
+            <div class="view-switcher" role="tablist" aria-label="Observatory view switcher">
+              <button type="button" class="switch-btn active" data-view="globe" role="tab" aria-selected="true">
+                3D Globe
+              </button>
+              <button type="button" class="switch-btn" data-view="matrix" role="tab" aria-selected="false">
+                Scoreboard Matrix ({ratedDirectory.length})
+              </button>
+            </div>
+          </div>
 
-      <!-- GLOBE OBSERVATORY VIEW (default) -->
-      <section class="view view-globe active" data-view="globe" role="tabpanel">
-        <SovereignObservatory client:visible countries={scoresData.countries} />
-      </section>
+          <div class="co-title-row">
+            <div class="co-title-copy">
+              <h1>Country Scores &amp; <span class="co-accent">All {allCatalog.length} Profiles</span></h1>
+              <p class="subtitle">
+                Look up how nations stand today before any crisis arrives. Compare {ratedDirectory.length} benchmark economies on the interactive globe or scoreboard, and inspect non-imputed empirical coverage across all {allCatalog.length} countries.
+              </p>
+              <div class="head-meta">
+                <span>HSRI Research Consortium</span>
+                <span aria-hidden="true">&middot;</span>
+                <a href="https://doi.org/10.5281/zenodo.23441742" target="_blank" rel="noopener noreferrer">DOI 10.5281/zenodo.23441742</a>
+                <span aria-hidden="true">&middot;</span>
+                <span>{meta.methodologyVersion ?? 'v2.0-dual-layer'}</span>
+              </div>
+            </div>
 
-      <!-- MATRIX VIEW (dense comparative scoreboard) -->
-      <section class="view view-matrix" data-view="matrix" role="tabpanel" hidden>
-        <CountryList client:idle />
-      </section>
-    </div>
-
-    <section class="container all-nations-directory" aria-labelledby="all-nations-heading">
-      <div class="dir-header">
-        <h2 id="all-nations-heading">Complete 148-Country Directory</h2>
-        <p>Direct empirical dossiers for all 39 benchmark-rated nations and 109 honest non-imputed coverage audits.</p>
-      </div>
-
-      <div class="dir-block">
-        <h3>39-Nation Benchmark Profiles ({ratedDirectory.length})</h3>
-        <div class="dir-grid">
-          {ratedDirectory.map((c) => (
-            <a href={`${base}/countries/${c.id.toLowerCase()}/`} class="dir-chip is-rated">
-              <span class="dir-rank">#{c.rank}</span>
-              <span class="dir-name">{c.name}</span>
-              <span class="dir-iso">{c.iso}</span>
+            <a href={`${base}/sandbox/`} class="bridge-link">
+              Test shocks in Simulator &rarr;
             </a>
-          ))}
-        </div>
-      </div>
+          </div>
+        </header>
 
-      <div class="dir-block">
-        <h3>Global Empirical Coverage Audits — Not Yet Rated ({coverageDirectory.length})</h3>
-        <div class="dir-grid">
-          {coverageDirectory.map((c) => (
-            <a href={`${base}/countries/${c.iso.toLowerCase()}/`} class="dir-chip is-coverage">
-              <span class="dir-name">{c.name}</span>
-              <span class="dir-iso">{c.iso}</span>
-            </a>
-          ))}
+        <!-- Observatory Stage (3D Globe or Econometric Matrix) -->
+        <div class="observatory" id="observatory">
+          <section class="view view-globe active" data-view="globe" role="tabpanel">
+            <SovereignObservatory
+              client:visible
+              countries={scoresData.countries}
+              totalCount={allCatalog.length}
+            />
+          </section>
+
+          <section class="view view-matrix" data-view="matrix" role="tabpanel" hidden>
+            <CountryList client:idle />
+          </section>
         </div>
+
+        <!-- Complete Searchable 148-Country Index -->
+        <section class="all-nations-directory" aria-labelledby="all-nations-heading">
+          <div class="dir-head-bar">
+            <div>
+              <span class="co-kicker">
+                <span class="kicker-dot" aria-hidden="true"></span>
+                COMPLETE INDEX ({allCatalog.length})
+              </span>
+              <h2 id="all-nations-heading">Direct National Dossiers &amp; Empirical Coverage Audits</h2>
+              <p class="dir-sub">
+                Every {ratedDirectory.length} benchmark-rated nation and {coverageDirectory.length} honest non-imputed coverage profile.
+              </p>
+            </div>
+
+            <div class="dir-controls">
+              <label for="dir-search" class="sr-only">Filter all {allCatalog.length} countries</label>
+              <input
+                id="dir-search"
+                type="search"
+                placeholder={`Filter all ${allCatalog.length} countries...`}
+                class="dir-search-input"
+              />
+              <div class="dir-tabs" role="tablist" aria-label="Directory category filter">
+                <button type="button" class="dir-tab active" data-scope="all" role="tab" aria-selected="true">
+                  All ({allCatalog.length})
+                </button>
+                <button type="button" class="dir-tab" data-scope="rated" role="tab" aria-selected="false">
+                  Benchmark ({ratedDirectory.length})
+                </button>
+                <button type="button" class="dir-tab" data-scope="coverage" role="tab" aria-selected="false">
+                  Audits ({coverageDirectory.length})
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="dir-block" id="dir-block-rated">
+            <h3>{ratedDirectory.length}-Nation Benchmark Profiles (Ordered by Layer 2 Resilience)</h3>
+            <div class="dir-grid">
+              {ratedDirectory.map((c) => (
+                <a
+                  href={`${base}/countries/${c.id.toLowerCase()}/`}
+                  class="dir-chip is-rated"
+                  data-scope="rated"
+                  data-q={`${c.name} ${c.iso}`.toLowerCase()}
+                >
+                  <span class="dir-rank">#{c.rankL2}</span>
+                  <span class="dir-name">{c.name}</span>
+                  <span class="dir-iso">{c.iso}</span>
+                </a>
+              ))}
+            </div>
+          </div>
+
+          <div class="dir-block" id="dir-block-coverage">
+            <h3>Global Empirical Coverage Audits &mdash; Not Yet Rated ({coverageDirectory.length})</h3>
+            <div class="dir-grid">
+              {coverageDirectory.map((c) => {
+                const ratioMatch = c.observedSummary.match(/(\d+\/\d+)/);
+                const ratioBadge = ratioMatch ? ratioMatch[1] : 'Audit';
+                return (
+                  <a
+                    href={`${base}/countries/${c.iso.toLowerCase()}/`}
+                    class="dir-chip is-coverage"
+                    data-scope="coverage"
+                    data-q={`${c.name} ${c.iso}`.toLowerCase()}
+                  >
+                    <span class="dir-cov">{ratioBadge}</span>
+                    <span class="dir-name">{c.name}</span>
+                    <span class="dir-iso">{c.iso}</span>
+                  </a>
+                );
+              })}
+            </div>
+          </div>
+
+          <p id="dir-empty-msg" class="dir-empty" hidden>
+            No matching countries in this view. Try clearing the search filter.
+          </p>
+        </section>
       </div>
-    </section>
+    </main>
 
     <HSRIFooter />
   </div>
 
   <script>
-    // Dual-view toggle (vanilla, zero framework cost, preserves SSR)
+    // Dual-view toggle (3D Globe vs Benchmark Matrix)
     const btns = document.querySelectorAll<HTMLButtonElement>('.switch-btn');
     const views = document.querySelectorAll<HTMLElement>('.view');
-    btns.forEach(b =>
+    btns.forEach((b) =>
       b.addEventListener('click', () => {
         const v = b.dataset.view;
-        btns.forEach(x => {
+        btns.forEach((x) => {
           const isActive = x.dataset.view === v;
           x.classList.toggle('active', isActive);
           x.setAttribute('aria-selected', String(isActive));
         });
-        views.forEach(s => {
+        views.forEach((s) => {
           const active = s.dataset.view === v;
           s.classList.toggle('active', active);
-          if (active) {
-            s.removeAttribute('hidden');
-          } else {
-            s.setAttribute('hidden', '');
-          }
+          if (active) s.removeAttribute('hidden');
+          else s.setAttribute('hidden', '');
         });
-        document.getElementById('observatory')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      })
+    );
+
+    // 148-Country Directory filter & scope tabs (keeps all links in DOM for SEO)
+    const dirSearch = document.getElementById('dir-search') as HTMLInputElement | null;
+    const dirTabs = document.querySelectorAll<HTMLButtonElement>('.dir-tab');
+    const dirChips = document.querySelectorAll<HTMLElement>('.dir-chip');
+    const ratedBlock = document.getElementById('dir-block-rated');
+    const coverageBlock = document.getElementById('dir-block-coverage');
+    const emptyMsg = document.getElementById('dir-empty-msg');
+
+    let activeScope = 'all';
+
+    function applyDirectoryFilter() {
+      const q = (dirSearch?.value || '').trim().toLowerCase();
+      let ratedVisible = 0;
+      let coverageVisible = 0;
+
+      dirChips.forEach((chip) => {
+        const scope = chip.dataset.scope || '';
+        const text = chip.dataset.q || '';
+        const matchScope = activeScope === 'all' || scope === activeScope;
+        const matchSearch = !q || text.includes(q);
+        const show = matchScope && matchSearch;
+        chip.hidden = !show;
+        if (show) {
+          if (scope === 'rated') ratedVisible++;
+          else if (scope === 'coverage') coverageVisible++;
+        }
+      });
+
+      if (ratedBlock) ratedBlock.hidden = ratedVisible === 0;
+      if (coverageBlock) coverageBlock.hidden = coverageVisible === 0;
+      if (emptyMsg) emptyMsg.hidden = ratedVisible + coverageVisible > 0;
+    }
+
+    dirSearch?.addEventListener('input', applyDirectoryFilter);
+    dirTabs.forEach((t) =>
+      t.addEventListener('click', () => {
+        activeScope = t.dataset.scope || 'all';
+        dirTabs.forEach((x) => {
+          const on = (x.dataset.scope || 'all') === activeScope;
+          x.classList.toggle('active', on);
+          x.setAttribute('aria-selected', String(on));
+        });
+        applyDirectoryFilter();
       })
     );
   </script>
@@ -132,206 +242,376 @@ const canonicalUrl = normalizeCanonicalUrl(Astro.url.href, Astro.url.pathname);
   <style>
     .countries-page {
       min-height: 100vh;
+      display: flex;
+      flex-direction: column;
       background: var(--bg-canvas);
       color: var(--text-primary);
     }
-    .page-header {
-      text-align: center;
-      padding: 2.2rem 1.25rem 1.6rem;
-      background: radial-gradient(900px 400px at 50% 0%, var(--accent-primary-glow), transparent 60%),
-        linear-gradient(135deg, var(--bg-surface) 0%, var(--bg-surface-sunken) 100%);
-      border-bottom: 1px solid var(--border-subtle);
+
+    .countries-main {
+      flex: 1;
+      padding: clamp(1.35rem, 2.8vw, 2.25rem) 0 clamp(2.5rem, 4vw, 3.75rem);
     }
-    .eyebrow {
-      display: inline-block;
+
+    .container {
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 0 clamp(1rem, 3vw, 2.25rem);
+    }
+
+    /* Unified Left-Aligned Editorial Masthead */
+    .co-masthead {
+      background: transparent;
+      padding-bottom: 1.25rem;
+      margin-bottom: 1.5rem;
+      border-bottom: 1px solid var(--border-medium);
+    }
+
+    .co-top-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem 1.25rem;
+      margin-bottom: 0.9rem;
+    }
+
+    .co-kicker {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
       font-family: var(--font-family-mono);
-      font-size: 0.7rem;
+      font-size: 0.72rem;
       font-weight: 800;
       letter-spacing: 0.08em;
+      text-transform: uppercase;
       color: var(--accent-primary);
-      background: var(--threat-telemetry-bg);
-      border: 1px solid var(--threat-telemetry-border);
-      padding: 4px 12px;
+    }
+
+    .kicker-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--accent-primary);
+      flex-shrink: 0;
+    }
+
+    .view-switcher {
+      display: inline-grid;
+      grid-auto-flow: column;
+      grid-auto-columns: max-content;
+      gap: 0.25rem;
+      padding: 0.24rem;
       border-radius: 9999px;
-      margin-bottom: 12px;
+      border: 1px solid var(--border-medium);
+      background: var(--bg-surface-elevated);
     }
-    .page-header h1 {
-      font-size: clamp(1.9rem, 3.2vw, 2.6rem);
-      font-weight: 900;
-      letter-spacing: -0.03em;
-      color: var(--text-primary);
-      margin: 0 0 10px 0;
-    }
-    .subtitle {
-      max-width: 720px;
-      margin: 0 auto 12px auto;
+
+    .switch-btn {
+      border: 0;
+      background: transparent;
       color: var(--text-secondary);
-      font-size: 1rem;
+      padding: 0.42rem 0.95rem;
+      border-radius: 9999px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      line-height: 1.25;
+      text-align: center;
+      cursor: pointer;
+      transition: background-color 0.15s ease, color 0.15s ease;
+    }
+
+    .switch-btn:hover {
+      color: var(--text-primary);
+    }
+
+    .switch-btn.active {
+      background: var(--accent-primary);
+      color: var(--btn-primary-text);
+    }
+
+    .co-title-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 0.95rem 1.75rem;
+    }
+
+    .co-title-copy {
+      flex: 1 1 520px;
+      min-width: 0;
+    }
+
+    .co-masthead h1 {
+      font-family: var(--font-family-sans);
+      font-size: clamp(1.85rem, 3.3vw, 2.75rem);
+      font-weight: 800;
+      line-height: 1.15;
+      letter-spacing: -0.025em;
+      color: var(--text-primary);
+      margin: 0 0 0.65rem;
+    }
+
+    .co-accent {
+      color: var(--accent-primary);
+    }
+
+    .subtitle {
+      max-width: 66ch;
+      margin: 0 0 0.65rem;
+      color: var(--text-secondary);
+      font-size: 0.98rem;
       line-height: 1.55;
     }
+
     .head-meta {
       font-family: var(--font-family-mono);
       font-size: 0.72rem;
       color: var(--text-muted);
       display: flex;
-      gap: 8px;
+      gap: 0.45rem;
       align-items: center;
-      justify-content: center;
       flex-wrap: wrap;
     }
+
     .head-meta a {
       color: var(--accent-primary);
-      text-decoration: none;
-    }
-    .head-meta a:hover {
       text-decoration: underline;
+      text-underline-offset: 2px;
     }
-    .bridge-banner {
-      display: inline-flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: center;
-      gap: 8px;
-      margin-top: 14px;
-      padding: 8px 14px;
-      border-radius: 10px;
-      background: var(--bg-surface-sunken);
-      border: 1px solid var(--border-subtle);
-      font-size: 0.85rem;
-      color: var(--text-secondary);
-    }
+
     .bridge-link {
+      font-size: 0.84rem;
+      font-weight: 700;
       color: var(--accent-primary);
-      font-weight: 700;
-      text-decoration: none;
-    }
-    .bridge-link:hover {
       text-decoration: underline;
+      text-underline-offset: 3px;
+      white-space: nowrap;
+      flex-shrink: 0;
     }
-    .container {
-      max-width: 1320px;
-      margin: 0 auto;
-      padding: 0 1rem;
+
+    .bridge-link:hover {
+      color: var(--accent-primary-hover);
     }
+
+    /* Observatory Stage */
     .observatory {
-      padding: 18px 0 40px 0;
+      padding-bottom: 2.25rem;
     }
-    .view-switcher {
-      display: flex;
-      gap: 6px;
-      justify-content: flex-end;
-      margin-bottom: 16px;
-      background: var(--bg-surface-sunken);
-      border: 1px solid var(--border-subtle);
-      padding: 4px;
-      border-radius: 12px;
-      width: fit-content;
-      margin-left: auto;
-    }
-    .switch-btn {
-      padding: 8px 16px;
-      border-radius: 9px;
-      border: 1px solid transparent;
-      background: transparent;
-      color: var(--text-muted);
-      font-weight: 700;
-      font-size: 0.86rem;
-      cursor: pointer;
-      transition: all 0.15s ease;
-    }
-    .switch-btn.active {
-      background: var(--bg-surface-elevated);
-      color: var(--text-primary);
-      border-color: var(--border-subtle);
-      box-shadow: var(--shadow-sm);
-    }
+
     .view {
       display: none;
     }
+
     .view.active {
       display: block;
     }
-    @media (max-width: 980px) {
-      .view-switcher {
-        width: 100%;
-        box-sizing: border-box;
-      }
-      .switch-btn {
-        flex: 1;
-        text-align: center;
-      }
-    }
-    @media (max-width: 768px) {
-      .head-meta {
-        font-size: 0.68rem;
-      }
+
+    /* Filterable Complete 148-Country Directory */
+    .all-nations-directory {
+      margin-top: 1.25rem;
+      padding-top: 2rem;
+      border-top: 1px solid var(--border-medium);
     }
 
-    .all-nations-directory {
-      padding: 1rem 0 3.5rem;
-    }
-    .dir-header h2 {
-      font-size: 1.4rem;
-      font-weight: 800;
-      color: var(--text-primary, #0f172a);
-      margin-bottom: 0.3rem;
-    }
-    .dir-header p {
-      font-size: 0.92rem;
-      color: var(--text-secondary, #475569);
+    .dir-head-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 1rem 1.5rem;
       margin-bottom: 1.5rem;
     }
+
+    .dir-head-bar h2 {
+      font-family: var(--font-family-sans);
+      font-size: clamp(1.35rem, 2.4vw, 1.85rem);
+      font-weight: 800;
+      color: var(--text-primary);
+      margin: 0.3rem 0;
+      line-height: 1.2;
+    }
+
+    .dir-sub {
+      margin: 0;
+      font-size: 0.92rem;
+      color: var(--text-secondary);
+    }
+
+    .dir-controls {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.55rem;
+    }
+
+    .dir-search-input {
+      min-height: 38px;
+      width: min(240px, 100%);
+      padding: 0.38rem 0.78rem;
+      border-radius: 8px;
+      border: 1px solid var(--border-medium);
+      background: var(--bg-surface-elevated);
+      color: var(--text-primary);
+      font-size: 0.84rem;
+      font-family: var(--font-family-sans);
+    }
+
+    .dir-search-input:focus {
+      outline: none;
+      border-color: var(--accent-primary);
+    }
+
+    .dir-tabs {
+      display: inline-flex;
+      flex-wrap: wrap;
+      gap: 0.3rem;
+    }
+
+    .dir-tab {
+      padding: 0.36rem 0.72rem;
+      border-radius: 9999px;
+      border: 1px solid var(--border-medium);
+      background: var(--bg-surface-elevated);
+      color: var(--text-secondary);
+      font-size: 0.76rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .dir-tab.active {
+      background: var(--accent-primary);
+      border-color: var(--accent-primary);
+      color: var(--btn-primary-text);
+    }
+
     .dir-block {
       margin-bottom: 2rem;
     }
+
     .dir-block h3 {
-      font-size: 0.95rem;
-      font-weight: 700;
-      color: var(--text-secondary, #334155);
-      margin-bottom: 0.75rem;
+      font-family: var(--font-family-mono);
+      font-size: 0.78rem;
+      font-weight: 800;
+      color: var(--text-secondary);
+      margin: 0 0 0.75rem;
       text-transform: uppercase;
-      letter-spacing: 0.04em;
+      letter-spacing: 0.05em;
     }
+
     .dir-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
-      gap: 0.55rem;
+      grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+      gap: 0.5rem;
     }
+
     .dir-chip {
       display: flex;
       align-items: center;
-      gap: 0.45rem;
-      padding: 0.5rem 0.75rem;
-      border-radius: 0.5rem;
-      background: var(--bg-surface-elevated, #ffffff);
-      border: 1px solid var(--border-subtle, #e2e8f0);
+      gap: 0.5rem;
+      padding: 0.55rem 0.78rem;
+      border-radius: 8px;
+      background: var(--bg-surface-elevated);
+      border: 1px solid var(--border-medium);
       text-decoration: none;
-      color: var(--text-primary, #0f172a);
-      font-size: 0.85rem;
-      transition: border-color 0.15s ease, transform 0.15s ease;
+      color: var(--text-primary);
+      font-size: 0.84rem;
+      transition: border-color 0.14s ease, transform 0.14s ease, background-color 0.14s ease;
     }
+
+    .dir-chip[hidden],
+    .dir-block[hidden],
+    .dir-empty[hidden] {
+      display: none;
+    }
+
     .dir-chip:hover {
-      border-color: var(--accent-primary, #1b6756);
+      border-color: var(--accent-primary);
+      background: var(--bg-surface);
       transform: translateY(-1px);
     }
+
     .dir-rank {
-      font-size: 0.72rem;
+      font-family: var(--font-family-mono);
+      font-size: 0.74rem;
       font-weight: 800;
-      color: var(--accent-primary, #1b6756);
-      font-family: ui-monospace, monospace;
+      color: var(--accent-primary);
+      min-width: 24px;
     }
+
+    .dir-cov {
+      font-family: var(--font-family-mono);
+      font-size: 0.72rem;
+      font-weight: 700;
+      color: var(--threat-warning);
+      min-width: 26px;
+    }
+
     .dir-name {
       flex: 1;
-      font-weight: 600;
+      font-weight: 700;
       white-space: nowrap;
       overflow: hidden;
       text-overflow: ellipsis;
     }
+
     .dir-iso {
+      font-family: var(--font-family-mono);
       font-size: 0.72rem;
       font-weight: 700;
-      color: var(--text-muted, #64748b);
-      font-family: ui-monospace, monospace;
+      color: var(--text-muted);
+    }
+
+    .dir-empty {
+      padding: 1.5rem;
+      text-align: center;
+      background: var(--bg-surface-elevated);
+      border: 1px solid var(--border-medium);
+      border-radius: 10px;
+      color: var(--text-secondary);
+      font-size: 0.9rem;
+    }
+
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+    }
+
+    @media (max-width: 640px) {
+      .co-top-row {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0.65rem;
+      }
+
+      .view-switcher {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        grid-auto-flow: row;
+        width: 100%;
+        border-radius: 12px;
+        padding: 0.25rem;
+      }
+
+      .switch-btn {
+        border-radius: 9px;
+        padding: 0.5rem 0.55rem;
+        font-size: 0.75rem;
+      }
+
+      .bridge-link {
+        white-space: normal;
+      }
+
+      .dir-controls,
+      .dir-search-input {
+        width: 100%;
+      }
     }
   </style>
 </HSRILayout>

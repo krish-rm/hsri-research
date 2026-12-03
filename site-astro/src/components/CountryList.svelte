@@ -3,56 +3,67 @@
 
   export let countries = countryScoresData.countries;
 
-  // Aggregation Mode State
   let aggregationMode: 'linear' | 'geometric' | 'leontief' | 'choquet' = 'linear';
   let showTrapsOnly = false;
   let selectedFragilityTier = '';
 
-  // Standard filters
   let searchTerm = '';
   let selectedRegion = '';
   let selectedBand = '';
   let sortBy = 'rank';
 
-  // Helper functions for active model metrics
   function getActiveScore(country: any, mode: string): number {
     if (!country.variants) return country.score;
     switch (mode) {
-      case 'geometric': return country.variants.hsri_geometric;
-      case 'leontief': return country.variants.hsri_leontief;
-      case 'choquet': return country.variants.hsri_choquet;
-      default: return country.variants.hsri_linear || country.score;
+      case 'geometric':
+        return country.variants.hsri_geometric;
+      case 'leontief':
+        return country.variants.hsri_leontief;
+      case 'choquet':
+        return country.variants.hsri_choquet;
+      default:
+        return country.variants.hsri_linear || country.score;
     }
   }
 
   function getActiveRank(country: any, mode: string): number {
     if (!country.variants) return country.rank;
     switch (mode) {
-      case 'geometric': return country.variants.rank_geometric;
-      case 'leontief': return country.variants.rank_leontief;
-      case 'choquet': return country.variants.rank_choquet;
-      default: return country.variants.rank_linear || country.rank;
+      case 'geometric':
+        return country.variants.rank_geometric;
+      case 'leontief':
+        return country.variants.rank_leontief;
+      case 'choquet':
+        return country.variants.rank_choquet;
+      default:
+        return country.variants.rank_linear || country.rank;
     }
   }
 
   function getRankDelta(country: any, mode: string): number {
     if (!country.variants) return 0;
     switch (mode) {
-      case 'geometric': return country.variants.rank_delta_geo;
-      case 'leontief': return country.variants.rank_delta_leo;
-      case 'choquet': return country.variants.rank_delta_choq;
-      default: return 0;
+      case 'geometric':
+        return country.variants.rank_delta_geo;
+      case 'leontief':
+        return country.variants.rank_delta_leo;
+      case 'choquet':
+        return country.variants.rank_delta_choq;
+      default:
+        return 0;
     }
   }
 
-  // Filtered and sorted countries
-  $: filteredCountries = countries.filter(country => {
-    const matchesSearch = country.name.toLowerCase().includes(searchTerm.toLowerCase()) ||
-                         country.code.toLowerCase().includes(searchTerm.toLowerCase());
+  $: filteredCountries = countries.filter((country) => {
+    const matchesSearch =
+      country.name.toLowerCase().includes(searchTerm.toLowerCase()) ||
+      country.code.toLowerCase().includes(searchTerm.toLowerCase());
     const matchesRegion = !selectedRegion || country.region === selectedRegion;
     const matchesBand = !selectedBand || country.band === selectedBand;
     const matchesTrap = !showTrapsOnly || (country.variants && country.variants.high_compute_trap);
-    const matchesFragility = !selectedFragilityTier || (country.variants && country.variants.fragility_tier === selectedFragilityTier);
+    const matchesFragility =
+      !selectedFragilityTier ||
+      (country.variants && country.variants.fragility_tier === selectedFragilityTier);
     return matchesSearch && matchesRegion && matchesBand && matchesTrap && matchesFragility;
   });
 
@@ -70,71 +81,77 @@
         return (b.variants?.vulnerability_index || 0) - (a.variants?.vulnerability_index || 0);
       case 'delta-drop':
         return getRankDelta(b, aggregationMode) - getRankDelta(a, aggregationMode);
-      default: // rank
+      default:
         return getActiveRank(a, aggregationMode) - getActiveRank(b, aggregationMode);
     }
   });
 
-  // Get band color
   function getBandColor(band: string) {
     const colors: Record<string, string> = {
-      'A': '#10b981',
-      'B': '#3b82f6',
-      'C': '#f59e0b',
-      'D': '#ef4444',
-      'F': '#991b1b'
+      A: '#1b6756',
+      B: '#2563eb',
+      C: '#b45309',
+      D: '#dc2626',
+      F: '#991b1b'
     };
-    return colors[band] || '#6b7280';
+    return colors[band] || '#57534e';
   }
 
   const base = (import.meta.env.BASE_URL || '').replace(/\/$/, '');
 </script>
 
 <div class="country-list-container">
-  <!-- Aggregation Model Toggle Banner (Study 2) -->
+  <!-- Econometric Aggregation Switcher -->
   <div class="aggregation-mode-bar">
     <div class="mode-header">
       <div class="mode-badge-wrap">
-        <span class="mode-badge">STUDY 2 EVALUATION RATIFIED</span>
+        <span class="mode-badge">STUDY 2 RATIFIED</span>
         <span class="mode-title">Econometric Aggregation Model</span>
       </div>
       <p class="mode-description">
-        Compensatory linear averaging allows world-class digital infrastructure to mask critical discernment and governance deficits.
-        Toggle non-compensatory models to inspect institutional weakest-link bottlenecks.
+        Compensatory averaging allows digital infrastructure to mask discernment and governance deficits. Toggle non-compensatory models below to expose weakest-link bottlenecks.
       </p>
     </div>
 
     <div class="mode-buttons-group">
       <button
-        class="mode-btn {aggregationMode === 'linear' ? 'active' : ''}"
-        on:click={() => aggregationMode = 'linear'}
+        type="button"
+        class="mode-btn"
+        class:is-active={aggregationMode === 'linear'}
+        on:click={() => (aggregationMode = 'linear')}
       >
-        <span class="btn-name">Linear (Compensatory)</span>
-        <span class="btn-sub">HSRI Baseline ($0.25 \times 4$)</span>
+        <span class="btn-name">Linear Baseline</span>
+        <span class="btn-sub">Equal weight (0.25 &times; 4)</span>
       </button>
 
       <button
-        class="mode-btn {aggregationMode === 'geometric' ? 'active' : ''}"
-        on:click={() => aggregationMode = 'geometric'}
+        type="button"
+        class="mode-btn"
+        class:is-active={aggregationMode === 'geometric'}
+        on:click={() => (aggregationMode = 'geometric')}
       >
         <span class="btn-name">Geometric Mean</span>
-        <span class="btn-sub">AM-GM Discounting ($\epsilon=0.01$)</span>
+        <span class="btn-sub">AM-GM penalty (&epsilon; = 0.01)</span>
       </button>
 
       <button
-        class="mode-btn {aggregationMode === 'leontief' ? 'active' : ''}"
-        on:click={() => aggregationMode = 'leontief'}
+        type="button"
+        class="mode-btn"
+        class:is-active={aggregationMode === 'leontief'}
+        on:click={() => (aggregationMode = 'leontief')}
       >
-        <span class="btn-name">Leontief Floor (Weakest-Link)</span>
-        <span class="btn-sub">Critical Bottleneck ($\beta=0.5$)</span>
+        <span class="btn-name">Leontief Floor</span>
+        <span class="btn-sub">Weakest-link bottleneck (&beta; = 0.50)</span>
       </button>
 
       <button
-        class="mode-btn {aggregationMode === 'choquet' ? 'active' : ''}"
-        on:click={() => aggregationMode = 'choquet'}
+        type="button"
+        class="mode-btn"
+        class:is-active={aggregationMode === 'choquet'}
+        on:click={() => (aggregationMode = 'choquet')}
       >
         <span class="btn-name">Choquet Integral</span>
-        <span class="btn-sub">Infra-Discernment 2-Additive Synergy</span>
+        <span class="btn-sub">Infra-discernment 2-additive synergy</span>
       </button>
     </div>
 
@@ -142,29 +159,30 @@
       <div class="mode-active-alert">
         <strong>Active Non-Compensatory Model:</strong>
         {#if aggregationMode === 'leontief'}
-          <span>Leontief Floor penalizes countries whose weakest pillar collapses below system baseline. Countries with balanced capacity (e.g. Germany, Austria) rise in rank, while unbalanced nations (e.g. Hong Kong, USA, UK) drop.</span>
+          <span>Leontief Floor penalizes nations whose weakest pillar drops below baseline. Balanced nations rise while heavily skewed adopters drop.</span>
         {:else if aggregationMode === 'geometric'}
-          <span>Geometric mean strictly enforces the AM-GM inequality, penalizing uneven investments across the four pillars.</span>
+          <span>Geometric mean strictly enforces the AM-GM inequality across unequal pillar investments.</span>
         {:else}
-          <span>Choquet 2-additive capacity penalizes uncoordinated digital infrastructure built without concurrent cognitive discernment defenses.</span>
+          <span>Choquet capacity penalizes rapid digital rollout built without concurrent cognitive discernment safeguards.</span>
         {/if}
       </div>
     {/if}
   </div>
 
-  <!-- Interactive Filters Bar -->
+  <!-- Search & Filters Toolbar -->
   <div class="list-filters-bar">
     <div class="search-box">
       <input
-        type="text"
-        placeholder="Search countries by name or ISO code..."
+        type="search"
+        placeholder="Search 39 benchmark countries by name or ISO3..."
         bind:value={searchTerm}
+        aria-label="Search benchmark countries"
         class="search-input"
       />
     </div>
 
     <div class="filter-dropdowns">
-      <select bind:value={selectedRegion} class="filter-select">
+      <select bind:value={selectedRegion} aria-label="Filter by region" class="filter-select">
         <option value="">All Regions</option>
         <option value="europe">Europe</option>
         <option value="north-america">North America</option>
@@ -172,97 +190,104 @@
         <option value="oceania">Oceania</option>
       </select>
 
-      <select bind:value={selectedBand} class="filter-select">
+      <select bind:value={selectedBand} aria-label="Filter by score band" class="filter-select">
         <option value="">All Bands</option>
-        <option value="A">Band A (80-100)</option>
-        <option value="B">Band B (70-79)</option>
-        <option value="C">Band C (60-69)</option>
-        <option value="D">Band D (50-59)</option>
+        <option value="A">Band A (80&ndash;100)</option>
+        <option value="B">Band B (70&ndash;79)</option>
+        <option value="C">Band C (60&ndash;69)</option>
+        <option value="D">Band D (50&ndash;59)</option>
         <option value="F">Band F (&lt;50)</option>
       </select>
 
-      <select bind:value={selectedFragilityTier} class="filter-select">
+      <select bind:value={selectedFragilityTier} aria-label="Filter by fragility tier" class="filter-select">
         <option value="">All Fragility Tiers</option>
-        <option value="Low">Resilience: Low Fragility</option>
-        <option value="Moderate">Resilience: Moderate</option>
-        <option value="High">Resilience: High Fragility</option>
-        <option value="Critical">Resilience: Critical Bottleneck</option>
+        <option value="Low">Low Fragility</option>
+        <option value="Moderate">Moderate</option>
+        <option value="High">High Fragility</option>
+        <option value="Critical">Critical Bottleneck</option>
       </select>
 
-      <select bind:value={sortBy} class="filter-select">
-        <option value="rank">Sort: By Active Rank</option>
-        <option value="score">Sort: Active Score (High-Low)</option>
-        <option value="score-low">Sort: Active Score (Low-High)</option>
-        <option value="vulnerability">Sort: By Vulnerability Index</option>
-        <option value="delta-drop">Sort: By Rank Drop (Worst)</option>
-        <option value="exposure">Sort: By Macro Exposure</option>
-        <option value="name">Sort: Name (A-Z)</option>
+      <select bind:value={sortBy} aria-label="Sort countries" class="filter-select">
+        <option value="rank">Sort: Active Rank</option>
+        <option value="score">Sort: Active Score (High&ndash;Low)</option>
+        <option value="score-low">Sort: Active Score (Low&ndash;High)</option>
+        <option value="vulnerability">Sort: Vulnerability Index</option>
+        <option value="delta-drop">Sort: Worst Rank Drop</option>
+        <option value="exposure">Sort: Macro Exposure</option>
+        <option value="name">Sort: Name (A&ndash;Z)</option>
       </select>
     </div>
 
-    <div class="trap-toggle-box">
-      <label class="trap-checkbox-label">
-        <input type="checkbox" bind:checked={showTrapsOnly} />
-        <span class="trap-label-text">⚠️ High-Compute Traps Only</span>
-      </label>
-    </div>
+    <label class="trap-checkbox-label">
+      <input type="checkbox" bind:checked={showTrapsOnly} />
+      <span>High-Compute Traps Only</span>
+    </label>
   </div>
 
-  <!-- Summary Stats Bar -->
+  <!-- Hairline Summary KPI Strip -->
   <div class="country-stats">
     <div class="stat-item">
-      <div class="stat-number">{sortedCountries.length}</div>
       <div class="stat-label">Filtered Nations</div>
+      <div class="stat-number">{sortedCountries.length}</div>
     </div>
     <div class="stat-item">
-      <div class="stat-number">
-        {sortedCountries.length > 0 ? (sortedCountries.reduce((sum, c) => sum + getActiveScore(c, aggregationMode), 0) / sortedCountries.length).toFixed(1) : '0.0'}
-      </div>
       <div class="stat-label">Avg Active Score</div>
+      <div class="stat-number accent">
+        {sortedCountries.length > 0
+          ? (sortedCountries.reduce((sum, c) => sum + getActiveScore(c, aggregationMode), 0) / sortedCountries.length).toFixed(1)
+          : '0.0'}
+      </div>
     </div>
     <div class="stat-item">
-      <div class="stat-number">
-        {sortedCountries.filter(c => c.variants?.high_compute_trap).length}
+      <div class="stat-label">Fragility Traps</div>
+      <div class="stat-number warn">
+        {sortedCountries.filter((c) => c.variants?.high_compute_trap).length}
       </div>
-      <div class="stat-label">High-Compute Traps Flagged</div>
     </div>
     <div class="stat-item">
+      <div class="stat-label">High/Critical Vn</div>
       <div class="stat-number">
-        {sortedCountries.filter(c => (c.variants?.vulnerability_index || 0) >= 0.02).length}
+        {sortedCountries.filter((c) => (c.variants?.vulnerability_index || 0) >= 0.02).length}
       </div>
-      <div class="stat-label">High/Critical Fragility</div>
     </div>
   </div>
 
-  <!-- Cards Grid -->
+  <!-- Editorial Cards Grid -->
   <div class="countries-grid">
     {#each sortedCountries as country}
       {@const activeRank = getActiveRank(country, aggregationMode)}
       {@const activeScore = getActiveScore(country, aggregationMode)}
       {@const rankDelta = getRankDelta(country, aggregationMode)}
-      <a href={`${base}/countries/${country.id.toLowerCase()}/`} class="country-card {country.variants?.high_compute_trap ? 'trap-border' : ''}">
+      <a
+        href={`${base}/countries/${country.id.toLowerCase()}/`}
+        class="country-card"
+        class:trap-border={country.variants?.high_compute_trap}
+      >
         <div class="card-header">
           <div class="country-info">
             <div class="rank-container">
               <span class="rank-badge">#{activeRank}</span>
               {#if aggregationMode !== 'linear' && rankDelta !== 0}
                 <span class="delta-badge {rankDelta > 0 ? 'delta-down' : 'delta-up'}">
-                  {rankDelta > 0 ? `▼ -${rankDelta}` : `▲ +${Math.abs(rankDelta)}`}
+                  {rankDelta > 0 ? `-${rankDelta}` : `+${Math.abs(rankDelta)}`}
                 </span>
               {/if}
             </div>
             <div class="name-group">
               <h3>{country.name}</h3>
-              <span class="country-code">{country.code}</span>
-              {#if country.variants?.high_compute_trap}
-                <span class="trap-badge-card" title="High digital infrastructure masks acute human or governance deficits">
-                  ⚠️ Trap
-                </span>
-              {/if}
+              <div class="code-row">
+                <span class="country-code">{country.code}</span>
+                {#if country.variants?.high_compute_trap}
+                  <span class="trap-badge-card" title="High digital infrastructure masks governance or discernment deficits">
+                    FRAGILITY TRAP
+                  </span>
+                {/if}
+              </div>
             </div>
           </div>
+
           <div class="country-score">
-            <div class="score-value" style="background-color: {getBandColor(country.band)}">
+            <div class="score-value" style="color: {getBandColor(country.band)}">
               {activeScore.toFixed(1)}
             </div>
             <span class="score-band" style="background-color: {getBandColor(country.band)}">
@@ -271,14 +296,11 @@
           </div>
         </div>
 
-        <!-- Vulnerability & Bottleneck Row -->
         {#if country.variants}
           <div class="bottleneck-row">
-            <span class="bottleneck-tag">
-              Bottleneck: <strong>{country.variants.bottleneck_pillar}</strong>
-            </span>
+            <span class="bottleneck-tag">Bottleneck: <strong>{country.variants.bottleneck_pillar}</strong></span>
             <span class="fragility-tag tier-{country.variants.fragility_tier.toLowerCase()}">
-              Vn: {country.variants.vulnerability_index.toFixed(3)} ({country.variants.fragility_tier})
+              Vn {country.variants.vulnerability_index.toFixed(3)} &middot; {country.variants.fragility_tier}
             </span>
           </div>
         {/if}
@@ -290,7 +312,7 @@
               <span class="metric-value">{country.pillars.ai_literacy}%</span>
             </div>
             <div class="bar-container">
-              <div class="bar-fill" style="width: {country.pillars.ai_literacy}%; background-color: #3b82f6"></div>
+              <div class="bar-fill" style="width: {country.pillars.ai_literacy}%; background-color: var(--accent-primary);"></div>
             </div>
           </div>
 
@@ -300,7 +322,7 @@
               <span class="metric-value">{country.pillars.critical_discernment}%</span>
             </div>
             <div class="bar-container">
-              <div class="bar-fill" style="width: {country.pillars.critical_discernment}%; background-color: #8b5cf6"></div>
+              <div class="bar-fill" style="width: {country.pillars.critical_discernment}%; background-color: #2c8470;"></div>
             </div>
           </div>
 
@@ -310,7 +332,7 @@
               <span class="metric-value">{country.pillars.institutional_governance}%</span>
             </div>
             <div class="bar-container">
-              <div class="bar-fill" style="width: {country.pillars.institutional_governance}%; background-color: #10b981"></div>
+              <div class="bar-fill" style="width: {country.pillars.institutional_governance}%; background-color: var(--threat-warning, #b45309);"></div>
             </div>
           </div>
 
@@ -320,20 +342,20 @@
               <span class="metric-value">{country.pillars.digital_infrastructure}%</span>
             </div>
             <div class="bar-container">
-              <div class="bar-fill" style="width: {country.pillars.digital_infrastructure}%; background-color: #f59e0b"></div>
+              <div class="bar-fill" style="width: {country.pillars.digital_infrastructure}%; background-color: var(--text-secondary);"></div>
             </div>
           </div>
         </div>
 
         <div class="card-footer">
           <div class="country-exposure">
-            <span class="exposure-label">Macro Exposure:</span>
+            <span class="exposure-label">Macro Exposure</span>
             <div class="exposure-bar">
               <div class="exposure-fill" style="width: {country.exposure}%"></div>
             </div>
             <span class="exposure-value">{country.exposure}%</span>
           </div>
-          <span class="view-profile-cta">View Profile &rarr;</span>
+          <span class="view-profile-cta">Open Dossier &rarr;</span>
         </div>
       </a>
     {/each}
@@ -341,9 +363,19 @@
 
   {#if sortedCountries.length === 0}
     <div class="no-results">
-      <p>No countries match your current filter parameters.</p>
-      <button class="reset-filters-btn" on:click={() => { searchTerm = ''; selectedRegion = ''; selectedBand = ''; showTrapsOnly = false; selectedFragilityTier = ''; }}>
-        Reset Filters
+      <p>No countries match your current filter criteria.</p>
+      <button
+        type="button"
+        class="reset-filters-btn"
+        on:click={() => {
+          searchTerm = '';
+          selectedRegion = '';
+          selectedBand = '';
+          showTrapsOnly = false;
+          selectedFragilityTier = '';
+        }}
+      >
+        Reset All Filters
       </button>
     </div>
   {/if}
@@ -351,234 +383,233 @@
 
 <style>
   .country-list-container {
-    max-width: 1300px;
-    margin: 0 auto;
+    width: 100%;
   }
 
-  /* Aggregation Toggle Bar */
+  /* Aggregation Bar */
   .aggregation-mode-bar {
-    background: #ffffff;
-    border: 1px solid #cbd5e1;
-    border-radius: 0.75rem;
-    padding: 1.5rem;
-    margin-bottom: 1.5rem;
-    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.04);
+    background: var(--bg-surface-sunken);
+    border: 1px solid var(--border-medium);
+    border-radius: 12px;
+    padding: 1.1rem 1.25rem;
+    margin-bottom: 1.25rem;
   }
 
   .mode-header {
-    margin-bottom: 1.25rem;
+    margin-bottom: 0.9rem;
   }
 
   .mode-badge-wrap {
     display: flex;
+    flex-wrap: wrap;
     align-items: center;
-    gap: 0.75rem;
-    margin-bottom: 0.4rem;
+    gap: 0.6rem;
+    margin-bottom: 0.35rem;
   }
 
   .mode-badge {
-    background: #0f172a;
-    color: #38bdf8;
-    font-size: 0.7rem;
+    font-family: var(--font-family-mono);
+    background: var(--accent-primary);
+    color: var(--btn-primary-text);
+    font-size: 0.66rem;
     font-weight: 800;
-    padding: 0.2rem 0.5rem;
-    border-radius: 0.25rem;
-    letter-spacing: 0.05em;
+    padding: 0.16rem 0.5rem;
+    border-radius: 9999px;
+    letter-spacing: 0.06em;
   }
 
   .mode-title {
-    font-size: 1.15rem;
+    font-size: 1.08rem;
     font-weight: 800;
-    color: #0f172a;
+    color: var(--text-primary);
   }
 
   .mode-description {
-    font-size: 0.85rem;
-    color: #475569;
+    font-size: 0.84rem;
+    color: var(--text-secondary);
     margin: 0;
-    line-height: 1.45;
+    line-height: 1.48;
+    max-width: 72ch;
   }
 
   .mode-buttons-group {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-    gap: 0.75rem;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 0.55rem;
   }
 
   .mode-btn {
-    background: #f8fafc;
-    border: 1px solid #cbd5e1;
-    border-radius: 0.5rem;
-    padding: 0.75rem 1rem;
-    text-align: left;
+    background: var(--bg-surface-elevated);
+    border: 1px solid var(--border-medium);
+    border-radius: 10px;
+    padding: 0.65rem 0.85rem;
+    text-align: start;
     cursor: pointer;
-    transition: all 0.15s ease;
     display: flex;
     flex-direction: column;
+    gap: 0.14rem;
+    transition: border-color 0.15s ease, background-color 0.15s ease;
   }
 
   .mode-btn:hover {
-    background: #f1f5f9;
-    border-color: #94a3b8;
+    border-color: var(--accent-primary);
   }
 
-  .mode-btn.active {
-    background: #0f172a;
-    border-color: #0f172a;
-    color: #ffffff;
-    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.15);
+  .mode-btn.is-active {
+    background: var(--accent-primary);
+    border-color: var(--accent-primary);
+    color: var(--btn-primary-text);
   }
 
   .btn-name {
-    font-size: 0.85rem;
-    font-weight: 700;
-    margin-bottom: 0.2rem;
+    font-size: 0.84rem;
+    font-weight: 800;
+    color: var(--text-primary);
   }
 
-  .mode-btn.active .btn-name {
-    color: #38bdf8;
+  .mode-btn.is-active .btn-name {
+    color: var(--btn-primary-text);
   }
 
   .btn-sub {
     font-size: 0.72rem;
-    color: #64748b;
+    color: var(--text-muted);
   }
 
-  .mode-btn.active .btn-sub {
-    color: #cbd5e1;
+  .mode-btn.is-active .btn-sub {
+    color: var(--btn-primary-text);
+    opacity: 0.9;
   }
 
   .mode-active-alert {
-    margin-top: 1rem;
-    background: #f0fdf4;
-    border: 1px solid #bbf7d0;
-    border-radius: 0.5rem;
-    padding: 0.75rem 1rem;
-    font-size: 0.82rem;
-    color: #166534;
-    line-height: 1.4;
+    margin-top: 0.85rem;
+    background: var(--bg-surface-elevated);
+    border-inline-start: 3px solid var(--accent-primary);
+    padding: 0.6rem 0.85rem;
+    font-size: 0.8rem;
+    color: var(--text-secondary);
+    line-height: 1.45;
   }
 
   .mode-active-alert strong {
-    color: #14532d;
-    margin-right: 0.35rem;
+    color: var(--text-primary);
+    margin-inline-end: 0.35rem;
   }
 
-  /* Filters Bar */
+  /* Filter Toolbar */
   .list-filters-bar {
     display: flex;
-    justify-content: space-between;
-    align-items: center;
     flex-wrap: wrap;
-    gap: 1rem;
-    background: #ffffff;
-    padding: 1.25rem;
-    border-radius: 0.75rem;
-    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
-    border: 1px solid #e2e8f0;
-    margin-bottom: 1.5rem;
+    align-items: center;
+    gap: 0.65rem;
+    margin-bottom: 1.15rem;
   }
 
   .search-box {
-    flex: 1;
-    min-width: 240px;
+    flex: 1 1 220px;
+    min-width: 0;
   }
 
   .search-input {
     width: 100%;
-    padding: 0.65rem 1rem;
-    border: 1px solid #cbd5e1;
-    border-radius: 0.5rem;
-    font-size: 0.9rem;
-    outline: none;
-    transition: border-color 0.15s;
+    min-height: 40px;
+    padding: 0.45rem 0.8rem;
+    border: 1px solid var(--border-medium);
+    border-radius: 8px;
+    background: var(--bg-surface-elevated);
+    color: var(--text-primary);
+    font-size: 0.86rem;
+    font-family: var(--font-family-sans);
   }
 
   .search-input:focus {
-    border-color: #2563eb;
+    outline: none;
+    border-color: var(--accent-primary);
   }
 
   .filter-dropdowns {
     display: flex;
-    gap: 0.65rem;
     flex-wrap: wrap;
+    gap: 0.5rem;
   }
 
   .filter-select {
-    padding: 0.6rem 0.85rem;
-    border: 1px solid #cbd5e1;
-    border-radius: 0.5rem;
-    font-size: 0.82rem;
-    background: white;
-    color: #334155;
+    min-height: 40px;
+    max-width: 100%;
+    padding: 0.42rem 0.75rem;
+    border: 1px solid var(--border-medium);
+    border-radius: 8px;
+    font-size: 0.8rem;
+    background: var(--bg-surface-elevated);
+    color: var(--text-primary);
+    font-family: var(--font-family-sans);
     cursor: pointer;
-  }
-
-  .trap-toggle-box {
-    display: flex;
-    align-items: center;
   }
 
   .trap-checkbox-label {
-    display: flex;
+    display: inline-flex;
     align-items: center;
-    gap: 0.5rem;
+    gap: 0.45rem;
+    min-height: 40px;
     cursor: pointer;
-    font-size: 0.82rem;
+    font-size: 0.78rem;
     font-weight: 700;
-    color: #b45309;
-    background: #fef3c7;
-    padding: 0.5rem 0.75rem;
-    border-radius: 0.5rem;
-    border: 1px solid #fde68a;
+    color: var(--threat-warning);
+    background: var(--threat-warning-bg);
+    padding: 0.35rem 0.75rem;
+    border-radius: 8px;
+    border: 1px solid var(--threat-warning-border);
   }
 
-  /* Country Stats */
+  /* Hairline Summary KPI Strip */
   .country-stats {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
-    gap: 1rem;
-    margin-bottom: 2rem;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 0.85rem;
+    padding: 0.8rem 0;
+    border-top: 1px solid var(--border-medium);
+    border-bottom: 1px solid var(--border-medium);
+    margin-bottom: 1.5rem;
   }
 
   .stat-item {
-    background: #ffffff;
-    padding: 1.25rem;
-    border-radius: 0.75rem;
-    border: 1px solid #e2e8f0;
-    text-align: center;
-    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
-  }
-
-  .stat-number {
-    font-size: 1.75rem;
-    font-weight: 800;
-    color: #0f172a;
-    line-height: 1;
-    margin-bottom: 0.35rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.14rem;
   }
 
   .stat-label {
-    font-size: 0.72rem;
-    color: #64748b;
+    font-family: var(--font-family-mono);
+    font-size: 0.68rem;
+    color: var(--text-muted);
     text-transform: uppercase;
     letter-spacing: 0.05em;
-    font-weight: 600;
+    font-weight: 700;
   }
 
-  /* Grid & Cards */
+  .stat-number {
+    font-family: var(--font-family-mono);
+    font-size: 1.45rem;
+    font-weight: 800;
+    color: var(--text-primary);
+    line-height: 1.1;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .stat-number.accent { color: var(--accent-primary); }
+  .stat-number.warn { color: var(--threat-warning); }
+
+  /* Country Grid */
   .countries-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
-    gap: 1.5rem;
+    grid-template-columns: repeat(auto-fill, minmax(min(320px, 100%), 1fr));
+    gap: 1.15rem;
   }
 
   .country-card {
-    background: #ffffff;
-    border-radius: 0.75rem;
-    padding: 1.5rem;
-    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
-    border: 1px solid #e2e8f0;
+    background: var(--bg-surface-elevated);
+    padding: 1.15rem 1.2rem;
+    border: 1px solid var(--border-medium);
     display: flex;
     flex-direction: column;
     text-decoration: none;
@@ -587,245 +618,273 @@
   }
 
   .country-card:hover {
-    transform: translateY(-3px);
-    box-shadow: 0 10px 20px -5px rgba(0, 0, 0, 0.1);
-    border-color: #93c5fd;
+    transform: translate(-2px, -2px);
+    box-shadow: 6px 6px 0 0 var(--accent-primary);
+    border-color: var(--accent-primary);
   }
 
   .country-card.trap-border {
-    border-left: 4px solid #f59e0b;
+    border-inline-start: 4px solid var(--threat-warning);
   }
 
   .card-header {
     display: flex;
     justify-content: space-between;
     align-items: flex-start;
-    margin-bottom: 0.85rem;
+    gap: 0.75rem;
+    margin-bottom: 0.75rem;
   }
 
   .country-info {
     display: flex;
     align-items: flex-start;
-    gap: 0.75rem;
+    gap: 0.65rem;
+    min-width: 0;
   }
 
   .rank-container {
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: 0.25rem;
+    gap: 0.2rem;
+    flex-shrink: 0;
   }
 
   .rank-badge {
-    font-size: 0.85rem;
+    font-family: var(--font-family-mono);
+    font-size: 0.8rem;
     font-weight: 800;
-    color: #64748b;
-    background: #f1f5f9;
-    padding: 0.25rem 0.5rem;
-    border-radius: 0.35rem;
+    color: var(--text-primary);
+    background: var(--bg-surface-sunken);
+    border: 1px solid var(--border-subtle);
+    padding: 0.2rem 0.48rem;
+    border-radius: 6px;
   }
 
   .delta-badge {
-    font-size: 0.65rem;
+    font-family: var(--font-family-mono);
+    font-size: 0.66rem;
     font-weight: 800;
-    padding: 0.1rem 0.35rem;
-    border-radius: 0.25rem;
-    line-height: 1.2;
+    padding: 0.08rem 0.35rem;
+    border-radius: 4px;
   }
 
   .delta-down {
-    background: #fee2e2;
-    color: #b91c1c;
+    color: var(--threat-critical);
   }
 
   .delta-up {
-    background: #dcfce7;
-    color: #15803d;
+    color: var(--threat-sovereign);
   }
 
   .name-group h3 {
-    font-size: 1.15rem;
-    font-weight: 700;
-    color: #0f172a;
-    margin: 0 0 0.15rem 0;
+    font-size: 1.08rem;
+    font-weight: 800;
+    color: var(--text-primary);
+    margin: 0 0 0.22rem;
+    line-height: 1.22;
+  }
+
+  .code-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.35rem;
   }
 
   .country-code {
-    font-size: 0.75rem;
+    font-family: var(--font-family-mono);
+    font-size: 0.72rem;
     font-weight: 700;
-    color: #64748b;
-    background: #f8fafc;
-    border: 1px solid #e2e8f0;
-    padding: 0.1rem 0.35rem;
-    border-radius: 0.25rem;
+    color: var(--text-muted);
   }
 
   .trap-badge-card {
-    font-size: 0.65rem;
+    font-family: var(--font-family-mono);
+    font-size: 0.62rem;
     font-weight: 800;
-    color: #b45309;
-    background: #fef3c7;
-    border: 1px solid #fde68a;
-    padding: 0.1rem 0.4rem;
-    border-radius: 0.25rem;
-    margin-left: 0.35rem;
+    color: var(--threat-warning);
+    background: var(--threat-warning-bg);
+    border: 1px solid var(--threat-warning-border);
+    padding: 0.08rem 0.38rem;
+    border-radius: 4px;
   }
 
   .country-score {
-    text-align: right;
+    text-align: end;
+    flex-shrink: 0;
   }
 
   .score-value {
-    color: white;
+    font-family: var(--font-family-mono);
     font-weight: 800;
-    font-size: 1.15rem;
-    padding: 0.2rem 0.6rem;
-    border-radius: 0.35rem;
-    margin-bottom: 0.25rem;
-    display: inline-block;
+    font-size: 1.28rem;
+    line-height: 1;
+    margin-bottom: 0.22rem;
   }
 
   .score-band {
-    display: block;
-    font-size: 0.7rem;
-    font-weight: 700;
-    color: white;
-    padding: 0.1rem 0.4rem;
-    border-radius: 0.25rem;
-    text-align: center;
+    display: inline-block;
+    font-family: var(--font-family-mono);
+    font-size: 0.66rem;
+    font-weight: 800;
+    color: #ffffff;
+    padding: 0.12rem 0.42rem;
+    border-radius: 4px;
   }
 
   .bottleneck-row {
     display: flex;
+    flex-wrap: wrap;
     justify-content: space-between;
     align-items: center;
-    gap: 0.5rem;
-    background: #f8fafc;
-    border: 1px solid #e2e8f0;
-    border-radius: 0.35rem;
-    padding: 0.35rem 0.65rem;
-    margin-bottom: 1rem;
+    gap: 0.4rem;
+    background: var(--bg-surface-sunken);
+    border-radius: 6px;
+    padding: 0.38rem 0.65rem;
+    margin-bottom: 0.85rem;
     font-size: 0.72rem;
   }
 
   .bottleneck-tag {
-    color: #475569;
+    color: var(--text-secondary);
   }
 
   .fragility-tag {
+    font-family: var(--font-family-mono);
     font-weight: 700;
-    padding: 0.05rem 0.35rem;
-    border-radius: 0.2rem;
   }
 
-  .tier-critical { background: #fee2e2; color: #991b1b; }
-  .tier-high { background: #fed7aa; color: #9a3412; }
-  .tier-moderate { background: #fef08a; color: #854d0e; }
-  .tier-low { background: #dcfce7; color: #166534; }
+  .tier-critical { color: var(--threat-critical); }
+  .tier-high { color: var(--threat-warning); }
+  .tier-moderate { color: var(--text-secondary); }
+  .tier-low { color: var(--threat-sovereign); }
 
-  /* Metric Bars */
   .country-metrics {
     display: flex;
     flex-direction: column;
-    gap: 0.6rem;
-    margin-bottom: 1.25rem;
+    gap: 0.5rem;
+    margin-bottom: 0.95rem;
   }
 
   .metric-bar {
     display: flex;
     flex-direction: column;
-    gap: 0.25rem;
+    gap: 0.2rem;
   }
 
   .bar-labels {
     display: flex;
     justify-content: space-between;
-    font-size: 0.75rem;
+    font-size: 0.74rem;
   }
 
   .metric-label {
-    color: #64748b;
+    color: var(--text-secondary);
   }
 
   .metric-value {
-    font-weight: 600;
-    color: #1e293b;
+    font-family: var(--font-family-mono);
+    font-weight: 700;
+    color: var(--text-primary);
   }
 
   .bar-container {
     height: 6px;
-    background: #e2e8f0;
-    border-radius: 3px;
+    background: var(--bg-surface-sunken);
+    border-radius: 9999px;
     overflow: hidden;
   }
 
   .bar-fill {
     height: 100%;
-    border-radius: 3px;
+    border-radius: 9999px;
   }
 
-  /* Card Footer */
   .card-footer {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    border-top: 1px solid #f1f5f9;
-    padding-top: 0.85rem;
+    gap: 0.65rem;
+    border-top: 1px solid var(--border-subtle);
+    padding-top: 0.7rem;
     margin-top: auto;
   }
 
   .country-exposure {
     display: flex;
     align-items: center;
-    gap: 0.5rem;
-    font-size: 0.75rem;
+    gap: 0.45rem;
+    font-size: 0.74rem;
   }
 
   .exposure-label {
-    color: #64748b;
+    color: var(--text-muted);
   }
 
   .exposure-bar {
-    width: 50px;
-    height: 6px;
-    background: #e2e8f0;
-    border-radius: 3px;
+    width: 44px;
+    height: 5px;
+    background: var(--bg-surface-sunken);
+    border-radius: 9999px;
     overflow: hidden;
   }
 
   .exposure-fill {
     height: 100%;
-    background: #64748b;
-    border-radius: 3px;
+    background: var(--text-muted);
+    border-radius: 9999px;
   }
 
   .exposure-value {
-    font-weight: 600;
-    color: #475569;
+    font-family: var(--font-family-mono);
+    font-weight: 700;
+    color: var(--text-secondary);
   }
 
   .view-profile-cta {
-    font-size: 0.75rem;
-    font-weight: 600;
-    color: #2563eb;
+    font-size: 0.78rem;
+    font-weight: 800;
+    color: var(--accent-primary);
   }
 
   .no-results {
     text-align: center;
-    padding: 3rem;
-    background: #ffffff;
-    border-radius: 0.75rem;
-    border: 1px solid #e2e8f0;
+    padding: 2.5rem 1.25rem;
+    background: var(--bg-surface-elevated);
+    border: 1px solid var(--border-medium);
+    border-radius: 12px;
   }
 
   .reset-filters-btn {
-    background: #2563eb;
-    color: white;
-    border: none;
+    border: 2px solid var(--text-primary);
+    background: var(--bg-surface-elevated);
+    color: var(--text-primary);
     padding: 0.5rem 1rem;
-    border-radius: 0.35rem;
+    border-radius: 8px;
     cursor: pointer;
-    font-weight: 600;
-    margin-top: 0.5rem;
+    font-weight: 800;
+    font-size: 0.82rem;
+    box-shadow: 3px 3px 0 0 var(--accent-primary);
+  }
+
+  @media (max-width: 900px) {
+    .mode-buttons-group {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+
+  @media (max-width: 640px) {
+    .mode-buttons-group {
+      grid-template-columns: 1fr;
+    }
+
+    .country-stats {
+      grid-template-columns: repeat(2, 1fr);
+    }
+
+    .filter-select {
+      flex: 1 1 calc(50% - 0.5rem);
+    }
   }
 </style>
