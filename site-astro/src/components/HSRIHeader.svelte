@@ -74,6 +74,12 @@
     isLangOpen = false;
     if (typeof window !== 'undefined') {
       window.dispatchEvent(new Event('hr:hydrate'));
+      // If user landed on a pre-rendered /<lang>/ page and switches back to English (or another locale),
+      // navigate to that route so SSR-only elements (page title, pulse strip, inline geoData) also reset cleanly.
+      if (ssrLocale !== 'en' && loc !== ssrLocale && loc !== 'rtl-stub') {
+        const targetPath = loc === 'en' ? '/' : `/${loc}/`;
+        window.location.assign(withBase(targetPath));
+      }
     }
   }
 
@@ -266,8 +272,15 @@
                   aria-selected={effectiveLocale === locOpt.code}
                   on:click={() => chooseLocale(locOpt.code)}
                 >
-                  <span class="lang-opt-native">{locOpt.label}</span>
-                  <span class="lang-opt-meta">{locOpt.englishName}</span>
+                  <span class="lang-opt-row">
+                    <span class="lang-opt-native">{locOpt.label}</span>
+                    {#if effectiveLocale === locOpt.code}
+                      <span class="lang-opt-check" aria-hidden="true">✓</span>
+                    {/if}
+                  </span>
+                  <span class="lang-opt-meta">
+                    {locOpt.code === 'en' ? 'English (Default)' : locOpt.englishName}
+                  </span>
                 </button>
               {/each}
             </div>
@@ -539,22 +552,26 @@
     position: absolute;
     top: calc(100% + 10px);
     inset-inline-end: 0;
-    width: min(360px, calc(100vw - 24px));
+    width: min(260px, calc(100vw - 24px));
+    max-height: min(72vh, 460px);
+    overflow-y: auto;
+    overscroll-behavior: contain;
     background: var(--bg-surface-elevated, #ffffff);
     border: 1.5px solid var(--border-medium, #d4caa8);
     border-radius: 12px;
     box-shadow: var(--shadow-lg, 0 12px 28px rgba(45, 35, 20, 0.14));
-    padding: 8px;
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 4px;
+    padding: 6px;
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
     z-index: 1002;
   }
   .lang-option {
     display: flex;
     flex-direction: column;
-    align-items: flex-start;
+    align-items: stretch;
     gap: 1px;
+    width: 100%;
     padding: 7px 10px;
     border-radius: 8px;
     border: 1px solid transparent;
@@ -563,6 +580,18 @@
     cursor: pointer;
     color: var(--text-primary);
     transition: background-color 0.15s ease, border-color 0.15s ease;
+  }
+  .lang-opt-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+  }
+  .lang-opt-check {
+    font-size: 0.78rem;
+    font-weight: 800;
+    color: var(--accent-primary);
+    flex-shrink: 0;
   }
   .lang-option:hover {
     background: var(--accent-primary-glow);
@@ -623,6 +652,13 @@
     .nav-list{ display: none; }
     .nav-divider{ display: none; }
     .theme-toggle-btn{ padding: 0.35rem 0.5rem; }
+    .lang-menu {
+      position: fixed;
+      top: 58px;
+      inset-inline-end: 12px;
+      width: min(280px, calc(100vw - 24px));
+      max-height: min(72dvh, 460px);
+    }
     
     .mobile-menu-button{
       display: inline-flex !important; align-items: center; justify-content: center; width: 40px; height: 40px; padding: 0;

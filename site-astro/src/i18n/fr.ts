@@ -483,7 +483,7 @@ export const fr: TranslationDict = {
   footerUi: {
     brandTitle: 'Indice de Préparation Humaine à la Superintelligence (HSRI)',
     tagline: 'Consortium de Recherche Ouverte · DOI permanent : 10.5281/zenodo.23441742',
-    brandDesc: 'Un étalon empirique ouvert mesurant le jugement humain, la préparation institutionnelle et l’autonomie en cas d’arrêt des systèmes cloud.',
+    brandDesc: 'Un portail mondial ouvert associant les avancées d’IA propres à chaque pays à des données nationales réelles de préparation, afin d’aider citoyens, gouvernements et laboratoires d’IA à déployer ces technologies en toute sécurité.',
     researchHeading: 'Recherche',
     scienceHeading: 'Science Ouverte',
     researchLinks: [

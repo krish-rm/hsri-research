@@ -474,7 +474,7 @@ export const de: TranslationDict = {
   footerUi: {
     brandTitle: 'Menschheits-Bereitschaftsindex für Superintelligenz (HSRI)',
     tagline: 'Offenes Forschungskonsortium · Dauerhafter DOI: 10.5281/zenodo.23441742',
-    brandDesc: 'Ein offener empirischer Maßstab für menschliches Urteil, institutionelle Vorbereitung und Eigenständigkeit bei Cloud-Ausfällen.',
+    brandDesc: 'Ein offenes globales Portal, das länderspezifische KI-Durchbrüche mit realen nationalen Bereitschaftsdaten verbindet – damit Bürger, Regierungen und KI-Labore transformative Technologie sicher über Ländergrenzen hinweg einsetzen können.',
     researchHeading: 'Forschung',
     scienceHeading: 'Offene Wissenschaft',
     researchLinks: [

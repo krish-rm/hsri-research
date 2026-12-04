@@ -474,7 +474,7 @@ export const id: TranslationDict = {
   footerUi: {
     brandTitle: 'Indeks Kesiapan Umat Manusia Menghadapi Superinteligensi (HSRI)',
     tagline: 'Konsorsium Riset Terbuka · DOI Permanen: 10.5281/zenodo.23441742',
-    brandDesc: 'Tolok ukur empiris terbuka untuk menilai penilaian manusia, kesiapan lembaga, dan kemandirian warga saat layanan awan berhenti.',
+    brandDesc: 'Portal global terbuka yang memadukan terobosan AI khas tiap negara dengan data kesiapan nasional yang nyata—membantu warga, pemerintah, dan laboratorium AI menerapkan teknologi transformatif secara aman di berbagai negara.',
     researchHeading: 'Riset & Eksplorasi',
     scienceHeading: 'Sains Terbuka',
     researchLinks: [

@@ -502,7 +502,7 @@ export const zh: TranslationDict = {
   footerUi: {
     brandTitle: '人类超级智能准备度指数 (HSRI)',
     tagline: '开放研究联盟 · 永久 DOI：10.5281/zenodo.23441742',
-    brandDesc: '一项开放实证研究框架，衡量当云端自动化系统暂停运转时，人类判断力、制度准备与社会独立运转的能力。',
+    brandDesc: '一个开放的全球研究门户，将各国具体的 AI 突破与真实的国家准备度数据相结合，帮助公民、政府和 AI 实验室在各国安全地部署变革性技术。',
     researchHeading: '研究与探索',
     scienceHeading: '开放科学与透明问责',
     researchLinks: [
