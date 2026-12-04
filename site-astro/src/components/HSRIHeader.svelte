@@ -146,13 +146,15 @@
     <div class="header-content">
       <!-- Brand — sole Home affordance -->
       <a href={withBase('/')} class="header-brand" aria-label={d.headerUi.homeAria}>
-        <svg class="logo" width="38" height="38" viewBox="0 0 40 40" fill="none" aria-hidden="true">
-          <circle cx="20" cy="20" r="19" stroke="var(--primary-color)" stroke-width="2"/>
-          <path d="M20 5 L15 15 L5 20 L15 25 L20 35 L25 25 L35 20 L25 15 Z" fill="var(--primary-color)" opacity="0.8"/>
-          <circle cx="20" cy="20" r="8" fill="var(--bg-canvas, #fbf7ee)"/>
+        <svg class="logo" width="38" height="38" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+          <circle cx="32" cy="32" r="28" fill="var(--bg-canvas, #fbf7ee)"/>
+          <path d="M6.25 43 C14 36.5 23 34 32 34 C41 34 50 36.5 57.75 43 A28 28 0 0 1 6.25 43 Z" fill="var(--primary-color, #1b6756)"/>
+          <circle cx="32" cy="32" r="28" stroke="var(--primary-color, #1b6756)" stroke-width="4"/>
+          <path d="M32 10 L35.2 21.8 L47 25 L35.2 28.2 L32 40 L28.8 28.2 L17 25 L28.8 21.8 Z" fill="var(--threat-warning, #d97706)"/>
+          <circle cx="32" cy="25" r="3" fill="var(--bg-canvas, #fbf7ee)"/>
         </svg>
         <div class="brand-text">
-          <h1 class="site-title">HSRI</h1>
+          <span class="site-title">HSRI</span>
           <p class="site-tagline">{d.headerUi.tagline}</p>
         </div>
       </a>

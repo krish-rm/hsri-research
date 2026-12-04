@@ -54,10 +54,12 @@
       <!-- Brand section -->
       <div class="footer-brand">
         <div class="brand-header">
-          <svg class="logo" width="36" height="36" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <circle cx="20" cy="20" r="19" stroke="var(--primary-color, #1b6756)" stroke-width="2"/>
-            <path d="M20 5 L15 15 L5 20 L15 25 L20 35 L25 25 L35 20 L25 15 Z" fill="var(--primary-color, #1b6756)" opacity="0.88"/>
-            <circle cx="20" cy="20" r="8" fill="var(--bg-surface-sunken, #f5efe1)"/>
+          <svg class="logo" width="36" height="36" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <circle cx="32" cy="32" r="28" fill="var(--bg-surface-sunken, #f1ebd9)"/>
+            <path d="M6.25 43 C14 36.5 23 34 32 34 C41 34 50 36.5 57.75 43 A28 28 0 0 1 6.25 43 Z" fill="var(--primary-color, #1b6756)"/>
+            <circle cx="32" cy="32" r="28" stroke="var(--primary-color, #1b6756)" stroke-width="4"/>
+            <path d="M32 10 L35.2 21.8 L47 25 L35.2 28.2 L32 40 L28.8 28.2 L17 25 L28.8 21.8 Z" fill="var(--threat-warning, #d97706)"/>
+            <circle cx="32" cy="25" r="3" fill="var(--bg-surface-sunken, #f1ebd9)"/>
           </svg>
           <div>
             <h3 class="footer-title">{d.footerUi.brandTitle}</h3>

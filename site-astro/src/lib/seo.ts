@@ -126,10 +126,10 @@ export function buildSiteGraphJsonLd(): Record<string, unknown> {
         '@type': 'WebSite',
         '@id': `${SITE_ORIGIN}/#website`,
         url: `${SITE_ORIGIN}/`,
-        name: 'Humanity Superintelligence Readiness Index (HSRI)',
+        name: 'Humanity Readiness',
         description:
           'Plain-language open research portal showing how prepared 148 countries are for advanced AI across everyday life domains, public governance, and offline resilience.',
-        alternateName: ['Humanity Readiness', 'HSRI'],
+        alternateName: ['Humanity Superintelligence Readiness Index', 'HSRI'],
         publisher: { '@id': `${SITE_ORIGIN}/#organization` },
         inLanguage: [...LOCALE_CODES]
       }
