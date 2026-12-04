@@ -24,7 +24,7 @@
   export let ssrLocale: LocaleKey = 'en';
   export let ssrDict: Partial<TranslationDict> | undefined = undefined;
 
-  const QUICK_CITY_IDS = ['mumbai', 'usa', 'gbr', 'jpn', 'nor', 'saopaulo', 'nairobi', 'neutral'] as const;
+  const QUICK_CITY_IDS = ['mumbai', 'usa', 'gbr', 'jpn', 'nor', 'dubai', 'saopaulo', 'nairobi', 'neutral'] as const;
 
   $: d = resolveViewDict($dict, $localeReady, ssrLocale, ssrDict);
   $: effectiveLocale = (!$localeReady && ssrLocale !== 'en' ? ssrLocale : $activeLocale) as LocaleKey;
