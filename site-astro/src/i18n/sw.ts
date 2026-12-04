@@ -474,7 +474,7 @@ export const sw: TranslationDict = {
   footerUi: {
     brandTitle: 'Kipimo cha Utayari wa Binadamu kwa Akili Kuu (HSRI)',
     tagline: 'Muungano wa Utafiti Wazi · DOI ya Kudumu: 10.5281/zenodo.23441742',
-    brandDesc: 'Lango wazi la kimataifa linalounganisha mafanikio ya AI ya kila nchi na data halisi ya utayari wa kitaifa—kuwasaidia raia, serikali, na maabara za AI kutumia teknolojia ya mabadiliko kwa usalama katika mataifa mbalimbali.',
+    brandDesc: 'Kipimo cha utafiti wa chanzo wazi na mfumo wa ufuatiliaji unaounganisha mifano ya kila nchi na data ya utayari wa kitaifa ili kuimarisha ulinzi wa umma, usimamizi wa kitaasisi, na ustahimilivu wa jamii katika enzi ya AI ya hali ya juu.',
     researchHeading: 'Uchunguzi na Utafiti',
     scienceHeading: 'Sayansi Wazi',
     researchLinks: [

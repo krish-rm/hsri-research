@@ -600,7 +600,7 @@ export const en = {
     brandTitle: 'Humanity Superintelligence Readiness Index',
     tagline: 'Open Research Consortium · Permanent DOI: 10.5281/zenodo.23441742',
     brandDesc:
-      'An open global portal pairing country-specific AI breakthroughs with real national readiness data—helping citizens, governments, and AI labs deploy transformative technology safely across nations.',
+      'Open-source research benchmark and monitoring framework pairing country-specific scenarios with national readiness data to strengthen public safeguards, institutional oversight, and societal resilience in the era of advanced AI.',
     researchHeading: 'Inquiry & Research',
     scienceHeading: 'Open Science & Accountability',
     researchLinks: [

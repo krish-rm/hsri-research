@@ -483,7 +483,7 @@ export const fr: TranslationDict = {
   footerUi: {
     brandTitle: 'Indice de Préparation Humaine à la Superintelligence (HSRI)',
     tagline: 'Consortium de Recherche Ouverte · DOI permanent : 10.5281/zenodo.23441742',
-    brandDesc: 'Un portail mondial ouvert associant les avancées d’IA propres à chaque pays à des données nationales réelles de préparation, afin d’aider citoyens, gouvernements et laboratoires d’IA à déployer ces technologies en toute sécurité.',
+    brandDesc: 'Référentiel de recherche open source et cadre de suivi associant des scénarios propres à chaque pays à des données nationales de préparation afin de renforcer les garanties publiques, le contrôle institutionnel et la résilience sociétale à l’ère de l’IA avancée.',
     researchHeading: 'Recherche',
     scienceHeading: 'Science Ouverte',
     researchLinks: [

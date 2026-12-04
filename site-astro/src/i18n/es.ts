@@ -592,7 +592,7 @@ export const es: TranslationDict = {
     brandTitle: 'Índice de Preparación ante la Superinteligencia (HSRI)',
     tagline: 'Consorcio de Investigación Abierta · DOI permanente: 10.5281/zenodo.23441742',
     brandDesc:
-      'Un portal global abierto que conecta avances de IA propios de cada país con datos reales de preparación nacional, ayudando a ciudadanos, gobiernos y laboratorios de IA a desplegar tecnología transformadora de forma segura entre naciones.',
+      'Referencia de investigación de código abierto y marco de seguimiento que combina escenarios específicos por país con datos nacionales de preparación para fortalecer las salvaguardias públicas, la supervisión institucional y la resiliencia social en la era de la IA avanzada.',
     researchHeading: 'Investigación',
     scienceHeading: 'Ciencia Abierta y Control',
     researchLinks: [

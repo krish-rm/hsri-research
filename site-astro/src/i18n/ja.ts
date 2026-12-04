@@ -474,7 +474,7 @@ export const ja: TranslationDict = {
   footerUi: {
     brandTitle: '人類超知能備え指数（HSRI）',
     tagline: 'オープン研究コンソーシアム · 恒久 DOI: 10.5281/zenodo.23441742',
-    brandDesc: '各国の現場に即した AI の進展と実際の国家準備データを結びつけるオープンな国際ポータル——市民、政府、AI 研究機関が各国で革新技術を安全に社会実装できるよう支援します。',
+    brandDesc: '高度な AI 時代における公的セーフガード、制度的監督、社会のレジリエンスを強化するため、国別のシナリオと国家準備データを組み合わせたオープンソースの研究ベンチマーク兼モニタリング基盤です。',
     researchHeading: '調査とラボ',
     scienceHeading: 'オープンサイエンス',
     researchLinks: [

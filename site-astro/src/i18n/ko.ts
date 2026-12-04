@@ -474,7 +474,7 @@ export const ko: TranslationDict = {
   footerUi: {
     brandTitle: '인류 초지능 대비 지수 (HSRI)',
     tagline: '오픈 연구 컨소시엄 · 영구 DOI: 10.5281/zenodo.23441742',
-    brandDesc: '국가별 AI 혁신과 실제 국가 대비 데이터를 연결하는 열린 글로벌 포털—시민, 정부, AI 연구소가 여러 나라에서 혁신 기술을 안전하게 도입할 수 있도록 돕습니다.',
+    brandDesc: '고도화된 AI 시대에 공공 안전장치, 제도적 감독, 사회적 회복탄력성을 강화하기 위해 국가별 시나리오와 국가 대비 데이터를 결합한 오픈소스 연구 벤치마크이자 모니터링 프레임워크입니다.',
     researchHeading: '연구와 탐색',
     scienceHeading: '오픈 사이언스',
     researchLinks: [
