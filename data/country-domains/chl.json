@@ -1,0 +1,971 @@
+{
+  "iso": "CHL",
+  "countryName": "Chile",
+  "countryTradition": {
+    "traditionLabel": {
+      "en": "Andean Seismic Craft & Biblioteca Nacional",
+      "es": "Rigor sísmico andino y Biblioteca Nacional",
+      "ar": "يقظة الزلازل الأنديزية والمكتبة الوطنية التشيلية"
+    },
+    "era": "living",
+    "originRegion": {
+      "en": "Chile",
+      "es": "Chile",
+      "ar": "تشيلي"
+    },
+    "originNote": {
+      "en": "Chile blends century-tested Andean seismic building standards and desert water craft with Meteochile stations and Biblioteca Nacional archives.",
+      "es": "Chile une códigos sísmicos andinos centenarios y cultura del agua con estaciones Meteochile y la Biblioteca Nacional.",
+      "ar": "تجمع تشيلي بين معايير البناء الزلزالي الأنديزي وإدارة المياه الصحراوية مع محطات الأرصاد والمكتبة الوطنية."
+    },
+    "sources": [
+      {
+        "title": "Dirección Meteorológica de Chile (Meteochile)",
+        "url": "https://www.meteochile.gob.cl/",
+        "note": "Monitoring Atacama aridity, Humboldt currents, and Andean snowpack storms."
+      },
+      {
+        "title": "Biblioteca Nacional de Chile (Memoria Chilena)",
+        "url": "https://www.bibliotecanacional.gob.cl/",
+        "note": "Preserving historical archives, regional dialects, and public documentary memory."
+      }
+    ]
+  },
+  "domains": {
+    "mysteries": {
+      "id": "chl-mysteries",
+      "door": "mysteries",
+      "icon": "chalkboard",
+      "doorTitle": {
+        "en": "Open Problems",
+        "es": "Problemas Abiertos",
+        "ar": "مشكلات مفتوحة"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Andean Seismic Craft & Biblioteca Nacional",
+        "es": "Rigor sísmico andino y Biblioteca Nacional",
+        "ar": "يقظة الزلازل الأنديزية والمكتبة الوطنية التشيلية"
+      },
+      "chipTitle": {
+        "en": "Verify Atacama snowpack, coastal tsunamis, and climate at Meteochile",
+        "es": "Validar nieve andina, mares y clima en Meteochile",
+        "ar": "التحقق المفتوح من ثلوج الأنديز والتيارات البحرية في الأرصاد التشيلية"
+      },
+      "title": {
+        "en": "Atacama & Humboldt Science: climate verified along 4,300km",
+        "es": "Atacama y Humboldt: clima verificado en 4.300 km",
+        "ar": "علوم أتاكاما وهومبولت: مناخ يتحقق عبر طول الساحل"
+      },
+      "summary": {
+        "en": "Coastal Humboldt atmospheric rivers and sudden Altiplano snows turn in hours across 4,300 km — rough models blur desert and fjord peaks.",
+        "es": "Ríos atmosféricos costeros y nevadas del Altiplano cambian en horas — modelos simples confunden desierto y fiordos.",
+        "ar": "تتغير الأنهار الجوية الساحلية وثلوج الهضاب سريعاً — وتخلط النماذج الخشنة بين الصحراء والمضايق."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Context-Only Coverage: 4 of 9 readiness flags are observed across Chile; full national composite rating awaits standardized calibration.",
+        "es": "Cobertura contextual: 4 de 9 señales observadas en Chile; la nota compuesta nacional sigue sin cerrarse aún.",
+        "ar": "تغطية سياقية: رُصدت 4 من 9 إشارات جاهزية في تشيلي بينما ينتظر التصنيف المركب الكامل المعايرة الموحدة."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "discernment",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "Open Meteochile synoptic stations alongside university and archival series",
+          "es": "Estaciones sinópticas abiertas Meteochile junto a series históricas y académicas",
+          "ar": "محطات الأرصاد المفتوحة مقترنة بالسلاسل التاريخية والأكاديمية"
+        },
+        "safeguardChecklistIdx": 2
+      },
+      "atlasRefs": [
+        "SC-06",
+        "SC-14"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto checks an Atacama fog-harvest forecast beside live coastal anemometers and century-old rainfall registers in Santiago.",
+          "es": "Toto coteja un pronóstico de niebla en Atacama con anemómetros costeros reales y registros de lluvia de hace un siglo.",
+          "ar": "يقارن توتو توقعات ضباب أتاكاما بمقاييس الرياح الساحلية وسجلات الأمطار التاريخية الممتدة لقرن."
+        },
+        "totoLine": {
+          "en": "Toto: Coastal logs verified Atacama fog shifts.",
+          "es": "Toto: Registros costeros probaron giros de niebla.",
+          "ar": "توتو: السجلات الساحلية تحققت من تحولات الضباب."
+        },
+        "transcript": {
+          "en": "Toto checks an Atacama fog-harvest forecast beside live coastal anemometers and century-old rainfall registers in Santiago.",
+          "es": "Toto coteja un pronóstico de niebla en Atacama con anemómetros costeros reales y registros de lluvia de hace un siglo.",
+          "ar": "يقارن توتو توقعات ضباب أتاكاما بمقاييس الرياح الساحلية وسجلات الأمطار التاريخية الممتدة لقرن."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Commercial snow and copper mining weather bots ignore high Andean wind shear measured directly on Chilean mountain stations.",
+          "es": "Bots comerciales de minería o nieve omiten cizalladura andina extrema registrada por estaciones chilenas reales.",
+          "ar": "تُهمل برمجيات تجارية قص الرياح الأنديزي الشديد المرصود مباشرة في المحطات الجبلية التشيلية."
+        },
+        "transcript": {
+          "en": "Commercial snow and copper mining weather bots ignore high Andean wind shear measured directly on Chilean mountain stations.",
+          "es": "Bots comerciales de minería o nieve omiten cizalladura andina extrema registrada por estaciones chilenas reales.",
+          "ar": "تُهمل برمجيات تجارية قص الرياح الأنديزي الشديد المرصود مباشرة في المحطات الجبلية التشيلية."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do Chilean earth scientists keep predictions accurate across desert, mountain spine, and southern fjords?",
+          "es": "¿Cómo mantienen los científicos chilenos precisión desde el desierto hasta la cordillera y los fiordos?",
+          "ar": "كيف يحافظ علماء الأرض التشيليون على الدقة من الصحراء إلى سلسلة الجبال والمضايق؟"
+        },
+        "transcript": {
+          "en": "How do Chilean earth scientists keep predictions accurate across desert, mountain spine, and southern fjords?",
+          "es": "¿Cómo mantienen los científicos chilenos precisión desde el desierto hasta la cordillera y los fiordos?",
+          "ar": "كيف يحافظ علماء الأرض التشيليون على الدقة من الصحراء إلى سلسلة الجبال والمضايق؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Cross-verify storm, fog, and extreme wind bulletins directly on meteochile.gob.cl.",
+              "es": "Contrastar avisos de viento, lluvia y marejada directamente en meteochile.gob.cl.",
+              "ar": "مطابقة نشرات العواصف والضباب والرياح مباشرة عبر meteochile.gob.cl."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Calibrate watershed models using multi-decade archives at bibliotecanacional.gob.cl.",
+              "es": "Calibrar modelos con series centenarias guardadas en bibliotecanacional.gob.cl.",
+              "ar": "معايرة نماذج الأحواض بالرجوع إلى السلاسل التاريخية في المكتبة الوطنية."
+            },
+            "light": "Wisdom",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Preserve local Andean arrieros and harbor pilot weather observations publicly.",
+              "es": "Mantener abiertas observaciones de arrieros andinos y prácticos portuarios.",
+              "ar": "صون ملاحظات الرعاة الأنديزيين ومرشدي الموانئ علناً."
+            },
+            "light": "Fairness",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Pairing Meteochile's real stations with century-old documentary weather series guards science against noisy shortcuts.",
+          "es": "Unir estaciones Meteochile con series documentales centenarias protege la ciencia ante atajos imprecisos.",
+          "ar": "يحمي اقتران محطات الأرصاد المباشرة بسجلات الطقس التاريخية العلمَ من التقديرات المتسرعة."
+        },
+        "actionCardTitle": {
+          "en": "Check official storms & historical records safely",
+          "es": "Revisa clima oficial Meteochile e historia en Biblioteca Nacional",
+          "ar": "تحقق من الطقس الرسمي والأرشيف الوطني التشيلي"
+        },
+        "actionCardStep": {
+          "en": "Verify storm and mountain advisories at meteochile.gob.cl and browse historical climate records at bibliotecanacional.gob.cl.",
+          "es": "Verifica alertas en meteochile.gob.cl y consulta crónicas climáticas reales en bibliotecanacional.gob.cl.",
+          "ar": "راجع نشرات الجبال والعواصف في meteochile.gob.cl وتصفح السجلات التاريخية في bibliotecanacional.gob.cl."
+        },
+        "pledgeLabel": {
+          "en": "I'll verify Chilean climate & archives directly",
+          "es": "Contrastaré alertas climáticas en Meteochile y archivos BN",
+          "ar": "سأتحقق من المناخ والأرشيف التشيلي مباشرة"
+        },
+        "transcript": {
+          "en": "Pairing Meteochile's real stations with century-old documentary weather series guards science against noisy shortcuts.",
+          "es": "Unir estaciones Meteochile con series documentales centenarias protege la ciencia ante atajos imprecisos.",
+          "ar": "يحمي اقتران محطات الأرصاد المباشرة بسجلات الطقس التاريخية العلمَ من التقديرات المتسرعة."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Meteochile and Biblioteca Nacional provide open scientific observations and historical series across Chile today.",
+          "es": "Meteochile y la Biblioteca Nacional ofrecen hoy datos abiertos meteorológicos y series históricas en todo Chile.",
+          "ar": "تُوفر هيئة الأرصاد والمكتبة الوطنية اليوم بيانات مناخية وسلاسل تاريخية مفتوحة في تشيلي."
+        },
+        "observedMetric": null,
+        "source": "Meteochile Synoptic & Mountain Advisories",
+        "sourceUrl": "https://www.meteochile.gob.cl/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "Meteochile Synoptic & Mountain Advisories",
+          "url": "https://www.meteochile.gob.cl/",
+          "note": "Monitoring wind, frost, rain, and ultraviolet safety from Arica to Punta Arenas."
+        },
+        {
+          "title": "Biblioteca Nacional Historical Collections",
+          "url": "https://www.bibliotecanacional.gob.cl/",
+          "note": "Preserving centuries of Chilean cartography, earthquakes, and weather logs."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Chile civic & scholarly review",
+        "es": "Abierto a revisión cívica en Chile",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Chile"
+      },
+      "status": "review_open"
+    },
+    "gadgets": {
+      "id": "chl-gadgets",
+      "door": "gadgets",
+      "icon": "pocket",
+      "doorTitle": {
+        "en": "Everyday Technologies",
+        "es": "Tecnologías Cotidianas",
+        "ar": "تقنيات يومية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Andean Seismic Craft & Biblioteca Nacional",
+        "es": "Rigor sísmico andino y Biblioteca Nacional",
+        "ar": "يقظة الزلازل الأنديزية والمكتبة الوطنية التشيلية"
+      },
+      "chipTitle": {
+        "en": "Keep Bip! cards, coastal clinics, and seismic lifelines working offline",
+        "es": "Tarjetas Bip!, clínicas costeras y red sísmica firmes offline",
+        "ar": "استمرار بطاقة بيب والعيادات الساحلية والاتصالات الزلزالية دون شبكة"
+      },
+      "title": {
+        "en": "Bip! Cards & Seismic Lifelines: calm after big quakes",
+        "es": "Tarjeta Bip! y resiliencia sísmica: calma en emergencias",
+        "ar": "بطاقة بيب وخطوط الطوارئ: ثبات هادئ بعد الزلازل"
+      },
+      "summary": {
+        "en": "Urban subways depend on Bip! tap cards while coastal earthquake sirens and island clinics from Chiloé to Juan Fernández bridge rugged seas.",
+        "es": "El metro usa tarjeta Bip! mientras sirenas costeras y clínicas desde Chiloé a Juan Fernández cruzan mares bravos.",
+        "ar": "يعتمد المترو على بطاقة بيب بينما تربط صفارات الزلازل وعيادات الجزر مناطق بحرية وعرة."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Enabling Infrastructure is tracked among Chile's 4/9 context flags; building-level seismic codes and battery sirens anchor offline resilience.",
+        "es": "Infraestructura integra los 4/9 indicadores en Chile; códigos sísmicos y sirenas a batería sostienen la calma local.",
+        "ar": "تندرج البنية التحتية ضمن الإشارات الأربع؛ وترسخ قوانين الزلازل وصفارات البطاريات الصمود المحلي."
+      },
+      "shadowTag": "Dependence",
+      "binding": {
+        "primary": "t_half",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "Offline transit stored-value readers, crank quake radios, and paper triage logs",
+          "es": "Lectores Bip! locales con saldo, radios sísmicas manuales y fichas en papel",
+          "ar": "قارئات بطاقات نقل مخزنة محلياً وراديو زلازل يدوي وسجلات فرز ورقية"
+        },
+        "safeguardChecklistIdx": 0
+      },
+      "atlasRefs": [
+        "SC-19",
+        "SC-20"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto rides Santiago Metro using a stored-value Bip! card and checks a Valparaíso clinic keeping solar lamps and paper charts ready.",
+          "es": "Toto viaja en Metro con tarjeta Bip! física y revisa una clínica en Valparaíso lista con lámparas solares y fichas de papel.",
+          "ar": "يستقل توتو المترو ببطاقة بيب المادية ويتفقد عيادةً في فالبارايسو جاهزةً بمصابيح شمسية وسجلات ورقية."
+        },
+        "totoLine": {
+          "en": "Toto: Offline transit cards & clinic lamps stood ready.",
+          "es": "Toto: Tarjetas offline y lámparas clínicas respondieron.",
+          "ar": "توتو: البطاقات غير المتصلة ومصابيح العيادة جاهزة."
+        },
+        "transcript": {
+          "en": "Toto rides Santiago Metro using a stored-value Bip! card and checks a Valparaíso clinic keeping solar lamps and paper charts ready.",
+          "es": "Toto viaja en Metro con tarjeta Bip! física y revisa una clínica en Valparaíso lista con lámparas solares y fichas de papel.",
+          "ar": "يستقل توتو المترو ببطاقة بيب المادية ويتفقد عيادةً في فالبارايسو جاهزةً بمصابيح شمسية وسجلات ورقية."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "App-only transit barcodes and cloud clinic intake freeze lines rapidly whenever major coastal tremors knock out cellular relays.",
+          "es": "Pasajes solo QR en celular y clínicas en nube detienen filas si un sismo fuerte apaga antenas móviles.",
+          "ar": "تُعطل تذاكر الهاتف وحدها وتسجيلات السحابة الصفوف إذا أوقفت هزة قوية أبراج الاتصال."
+        },
+        "transcript": {
+          "en": "App-only transit barcodes and cloud clinic intake freeze lines rapidly whenever major coastal tremors knock out cellular relays.",
+          "es": "Pasajes solo QR en celular y clínicas en nube detienen filas si un sismo fuerte apaga antenas móviles.",
+          "ar": "تُعطل تذاكر الهاتف وحدها وتسجيلات السحابة الصفوف إذا أوقفت هزة قوية أبراج الاتصال."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do Chilean towns preserve earthquake poise across clinics, subways, and southern islands when mobile links snap?",
+          "es": "¿Cómo conservan pueblos chilenos calma sísmica en clínicas, metro e islas del sur si caen antenas?",
+          "ar": "كيف تحفظ البلدات التشيلية هدوءها بعد الزلازل في العيادات والمترو والجزر عند انقطاع الشبكة؟"
+        },
+        "transcript": {
+          "en": "How do Chilean towns preserve earthquake poise across clinics, subways, and southern islands when mobile links snap?",
+          "es": "¿Cómo conservan pueblos chilenos calma sísmica en clínicas, metro e islas del sur si caen antenas?",
+          "ar": "كيف تحفظ البلدات التشيلية هدوءها بعد الزلازل في العيادات والمترو والجزر عند انقطاع الشبكة؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Preserve offline stored-value chip balances on physical Bip! cards and cash options.",
+              "es": "Mantener saldo offline en chips físicos Bip! junto a efectivo en pesos chilenos.",
+              "ar": "الحفاظ على الرصيد المخزن محلياً على بطاقات بيب المادية بجانب النقد."
+            },
+            "light": "Fairness",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Equip all municipal clinics and tsunami sirens with solar batteries and VHF radio.",
+              "es": "Dotar consultorios y sirenas costeras con baterías solares y respaldo radio VHF.",
+              "ar": "تجهيز المراكز الصحية وصفارات الساحل ببطاريات شمسية ولاسلكي VHF."
+            },
+            "light": "Capability",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Require home emergency backpacks with battery FM radios and printed family lists.",
+              "es": "Promover mochila familiar sísmica con radio FM a pilas y lista médica impresa.",
+              "ar": "تعزيز ثقافة حقيبة الطوارئ المنزلية براديو FM وقائمة طبية ورقية."
+            },
+            "light": "Foresight",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Chile's world-leading earthquake discipline grows even stronger when physical Bip! balances and clinic solar batteries sit right beside apps.",
+          "es": "La disciplina sísmica chilena se fortalece aún más sumando saldo físico Bip! y baterías clínicas solares.",
+          "ar": "يزداد انضباط تشيلي الزلزالي رسوخاً بجمع أرصدة البطاقات غير المتصلة مع بطاريات العيادات الشمسية."
+        },
+        "actionCardTitle": {
+          "en": "Keep home quake backpack, Bip! card & AM/FM radio ready",
+          "es": "Conserva mochila de sismo, tarjeta física y radio FM",
+          "ar": "احتفظ بحقيبة الزلازل والبطاقة المادية وراديو FM"
+        },
+        "actionCardStep": {
+          "en": "Maintain an emergency quake kit with water, small Chilean peso cash, a physical Bip! transit card, and crank/battery radio.",
+          "es": "Guarda mochila de emergencia con agua, efectivo menor en pesos, tarjeta física de transporte y radio a pilas.",
+          "ar": "جهز حقيبة طوارئ الزلازل بالماء والنقد وبطاقة النقل المادية وراديو يعمل بالبطاريات."
+        },
+        "pledgeLabel": {
+          "en": "I'll uphold offline transit & home quake kits",
+          "es": "Mantendré tarjetas offline y mochila familiar lista",
+          "ar": "سأحافظ على بدائل النقل غير المتصلة وحقيبة الزلازل"
+        },
+        "transcript": {
+          "en": "Chile's world-leading earthquake discipline grows even stronger when physical Bip! balances and clinic solar batteries sit right beside apps.",
+          "es": "La disciplina sísmica chilena se fortalece aún más sumando saldo físico Bip! y baterías clínicas solares.",
+          "ar": "يزداد انضباط تشيلي الزلزالي رسوخاً بجمع أرصدة البطاقات غير المتصلة مع بطاريات العيادات الشمسية."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Meteochile weather advisories and Chilean municipal emergency plans sustain practical quake-and-storm family readiness today.",
+          "es": "Boletines Meteochile y planes vecinales mantienen hoy cultura práctica de mochila de emergencia en todo Chile.",
+          "ar": "تدعم نشرات الأرصاد والخطط البلدية اليوم جاهزية الأسر للزلازل والعواصف."
+        },
+        "observedMetric": null,
+        "source": "Meteochile Storm & Coastal Tide Bulletins",
+        "sourceUrl": "https://www.meteochile.gob.cl/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "Meteochile Storm & Coastal Tide Bulletins",
+          "url": "https://www.meteochile.gob.cl/",
+          "note": "Guiding fishing coves (Caletas) and mountain towns during cold fronts."
+        },
+        {
+          "title": "Biblioteca Nacional Civic Emergency History",
+          "url": "https://www.bibliotecanacional.gob.cl/",
+          "note": "Documenting lessons from century-long Chilean earthquake community resilience."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Chile civic & scholarly review",
+        "es": "Abierto a revisión cívica en Chile",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Chile"
+      },
+      "status": "review_open"
+    },
+    "epic": {
+      "id": "chl-epic",
+      "door": "epic",
+      "icon": "eye",
+      "doorTitle": {
+        "en": "Transformative Powers",
+        "es": "Poderes Transformadores",
+        "ar": "قدرات تحولية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Andean Seismic Craft & Biblioteca Nacional",
+        "es": "Rigor sísmico andino y Biblioteca Nacional",
+        "ar": "يقظة الزلازل الأنديزية والمكتبة الوطنية التشيلية"
+      },
+      "chipTitle": {
+        "en": "Guide copper, lithium, clean hydrogen, and agricultural crews fairly",
+        "es": "Guiar equipos de cobre, litio, energía limpia y agro con equidad",
+        "ar": "تمكين عمال النحاس والليثيوم والطاقة النظيفة والزراعة بإنصاف"
+      },
+      "title": {
+        "en": "Cordillera Craft & Clean Grids: solar & ocean skills",
+        "es": "Oficio andino y redes limpias: futuro solar",
+        "ar": "مهارة الأنديز والشبكات النظيفة: كفاءات شمسية وبحرية"
+      },
+      "summary": {
+        "en": "Automated mine haulage, algorithmic bank scoring, and seasonal fruit sorting accelerate swiftly from Antofagasta to Maule.",
+        "es": "Camiones mineros autónomos, filtros bancarios y empaque frutícola avanzan rápido desde Antofagasta hasta el Maule.",
+        "ar": "تتسارع الشاحنات الآلية والفرز البنكي وتعبئة الفاكهة بسرعة من أنتوفاغاستا إلى مولي."
+      },
+      "honestyLabel": "Possible soon",
+      "honestyNote": {
+        "en": "Chile holds 4/9 context flags including Decision Agency; connecting northern clean solar & lithium engineering to transparent training cushions workers.",
+        "es": "Chile muestra 4 de 9 señales incluida Agencia; unir energía solar norteña con capacitación transparente fortalece al trabajador.",
+        "ar": "ترصد تشيلي 4 من 9 إشارات تشمل وكالة القرار؛ ويعزز ربط الطاقة الشمسية بالتدريب الشفاف حقوقَ العاملين."
+      },
+      "shadowTag": "Control",
+      "binding": {
+        "primary": "p8_post_labor",
+        "secondary": "governance",
+        "dependencyLabel": {
+          "en": "Regional technical certifications plus plain Chilean Spanish appeal desks",
+          "es": "Certificaciones técnicas regionales más mesas claras de apelación en español",
+          "ar": "شهادات تقنية إقليمية مقترنة بمكاتب مراجعة واضحة بالإسبانية"
+        },
+        "safeguardChecklistIdx": 4
+      },
+      "atlasRefs": [
+        "SC-09",
+        "SC-12"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto watches a Copiapó desert maintenance mechanic and an Osorno dairy co-op lead use open solar-grid maintenance workshops directly.",
+          "es": "Toto ve a un mecánico en Copiapó y una cooperativa lechera en Osorno formarse en mantenimiento solar y agua limpia.",
+          "ar": "يشاهد توتو ميكانيكياً في كوبيابو ورئيسة تعاونية في أوسورنو يتدربان على صيانة الشبكات الشمسية والمياه."
+        },
+        "totoLine": {
+          "en": "Toto: Solar & water trades shifted skills locally.",
+          "es": "Toto: Oficios solares y de agua fortalecieron regiones.",
+          "ar": "توتو: المهن الشمسية والمائية رسخت العمل المحلي."
+        },
+        "transcript": {
+          "en": "Toto watches a Copiapó desert maintenance mechanic and an Osorno dairy co-op lead use open solar-grid maintenance workshops directly.",
+          "es": "Toto ve a un mecánico en Copiapó y una cooperativa lechera en Osorno formarse en mantenimiento solar y agua limpia.",
+          "ar": "يشاهد توتو ميكانيكياً في كوبيابو ورئيسة تعاونية في أوسورنو يتدربان على صيانة الشبكات الشمسية والمياه."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Closed automated hiring and pension-credit filters screen seasonal fruit pickers and older miners without readable grounds.",
+          "es": "Filtros opacos de empleo y crédito excluyen a temporeros agrícolas y mineros veteranos sin dar motivo claro.",
+          "ar": "تستبعد مرشحات التوظيف والائتمان المغلقة عمال الفاكهة الموسميين والعمال المخضرمين دون تعليل مفهوم."
+        },
+        "transcript": {
+          "en": "Closed automated hiring and pension-credit filters screen seasonal fruit pickers and older miners without readable grounds.",
+          "es": "Filtros opacos de empleo y crédito excluyen a temporeros agrícolas y mineros veteranos sin dar motivo claro.",
+          "ar": "تستبعد مرشحات التوظيف والائتمان المغلقة عمال الفاكهة الموسميين والعمال المخضرمين دون تعليل مفهوم."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How can Chile channel Atacama solar abundance and ocean wind into broad human-centered crafts?",
+          "es": "¿Cómo canaliza Chile la riqueza solar de Atacama y vientos australes hacia oficios centrados en personas?",
+          "ar": "كيف توجّه تشيلي وفرة طاقة أتاكاما الشمسية ورياح الجنوب نحو مهارات تتمحور حول الإنسان؟"
+        },
+        "transcript": {
+          "en": "How can Chile channel Atacama solar abundance and ocean wind into broad human-centered crafts?",
+          "es": "¿Cómo canaliza Chile la riqueza solar de Atacama y vientos australes hacia oficios centrados en personas?",
+          "ar": "كيف توجّه تشيلي وفرة طاقة أتاكاما الشمسية ورياح الجنوب نحو مهارات تتمحور حول الإنسان؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Expand regional dual-education bridges in solar microgrids, desalination, and forestry.",
+              "es": "Ampliar formación técnica regional en microrredes solares, agua y manejo forestal.",
+              "ar": "توسيع التعليم التقني الإقليمي في الشبكات الشمسية والتحلية وإدارة الغابات."
+            },
+            "light": "Capability",
+            "shadow": "Power"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Enforce plain written Spanish explanations across credit, hiring, and insurance apps.",
+              "es": "Exigir explicación escrita clara en español en apps de crédito, empleo y seguros.",
+              "ar": "إلزام التفسير المكتوب بالإسبانية الواضحة في الائتمان والتوظيف والتأمين."
+            },
+            "light": "Clarity",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Back southern artisanal fishing coves (caletas) with transparent cold-chain data.",
+              "es": "Apoyar caletas pesqueras artesanales del sur con información climática abierta.",
+              "ar": "دعم مجمعات الصيد التقليدي بالبيانات المناخية المفتوحة وسلاسل التبريد."
+            },
+            "light": "Fairness",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Linking northern clean-energy innovation directly with southern caletas and fruit valleys spreads capability evenly across 4,300 km.",
+          "es": "Unir innovación solar del norte con caletas sureñas y valles frutícolas reparte capacidades por todo el país.",
+          "ar": "ينشر ربط الابتكار الشمسي بقرى الصيد والوديان الجنوبية الكفاءاتِ بعدالة على امتداد البلاد."
+        },
+        "actionCardTitle": {
+          "en": "Browse open historical labor & climate archives",
+          "es": "Explora archivos laborales, científicos y culturales en Memoria Chilena",
+          "ar": "استكشف أرشيف العمل والعلوم والذاكرة التشيلي"
+        },
+        "actionCardStep": {
+          "en": "Consult public archives on agricultural cooperatives, engineering, and weather history at bibliotecanacional.gob.cl.",
+          "es": "Consulta fondos históricos sobre cooperativas, ingeniería y clima en la Biblioteca Nacional (bibliotecanacional.gob.cl).",
+          "ar": "تصفح السجلات التاريخية للتعاونيات والهندسة والمناخ في bibliotecanacional.gob.cl."
+        },
+        "pledgeLabel": {
+          "en": "I'll support clean-grid training & caleta fairness",
+          "es": "Apoyaré formación energética justa y caletas abiertas",
+          "ar": "سأدعم التدريب في الطاقة النظيفة وإنصاف مجتمعات الصيد"
+        },
+        "transcript": {
+          "en": "Linking northern clean-energy innovation directly with southern caletas and fruit valleys spreads capability evenly across 4,300 km.",
+          "es": "Unir innovación solar del norte con caletas sureñas y valles frutícolas reparte capacidades por todo el país.",
+          "ar": "ينشر ربط الابتكار الشمسي بقرى الصيد والوديان الجنوبية الكفاءاتِ بعدالة على امتداد البلاد."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Possible soon",
+        "reason": {
+          "en": "Biblioteca Nacional Memoria Chilena and Meteochile open outreach equip students and regional communes across provinces today.",
+          "es": "Memoria Chilena de la Biblioteca Nacional y Meteochile respaldan hoy formación pública en todas las regiones.",
+          "ar": "تدعم المكتبة الوطنية ومبادرات الأرصاد اليوم التعلم العام في جميع الأقاليم."
+        },
+        "observedMetric": null,
+        "source": "Biblioteca Nacional Memoria Chilena Open Portal",
+        "sourceUrl": "https://www.bibliotecanacional.gob.cl/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "Biblioteca Nacional Memoria Chilena Open Portal",
+          "url": "https://www.bibliotecanacional.gob.cl/",
+          "note": "Providing rich regional social, scientific, and craft archives freely online."
+        },
+        {
+          "title": "Meteochile Coastal Caletas Advisories",
+          "url": "https://www.meteochile.gob.cl/",
+          "note": "Supporting artisanal fishers along the Pacific coastline with reliable swell alerts."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Chile civic & scholarly review",
+        "es": "Abierto a revisión cívica en Chile",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Chile"
+      },
+      "status": "review_open"
+    },
+    "movie": {
+      "id": "chl-movie",
+      "door": "movie",
+      "icon": "frame",
+      "doorTitle": {
+        "en": "Culture & Creativity",
+        "es": "Cultura y Creatividad",
+        "ar": "الثقافة والإبداع"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Andean Seismic Craft & Biblioteca Nacional",
+        "es": "Rigor sísmico andino y Biblioteca Nacional",
+        "ar": "يقظة الزلازل الأنديزية والمكتبة الوطنية التشيلية"
+      },
+      "chipTitle": {
+        "en": "Protect Mapudungun, Rapa Nui, Mistral-Neruda letters & Memoria Chilena",
+        "es": "Cuidar mapudungun, rapanui, literatura y Memoria Chilena",
+        "ar": "حفظ لغات المابودونغون ورابا نوي والأدب وأرشيف الذاكرة التشيلية"
+      },
+      "title": {
+        "en": "Memoria Chilena Commons: from Atacama to Rapa Nui",
+        "es": "Memoria Chilena: de Atacama a Rapa Nui fiel",
+        "ar": "مشاع الذاكرة التشيلية: من أتاكاما إلى رابا نوي"
+      },
+      "summary": {
+        "en": "Automated text tools neglect Indigenous Mapudungun, Aymara, and Rapa Nui heritage alongside distinct Chilote island storytelling.",
+        "es": "Motores automáticos ignoran mapudungun, aimara y rapanui junto a la rica narración insular de Chiloé.",
+        "ar": "تُهمل الأدوات الآلية لغات مابودونغون وأيمارا ورابا نوي بجانب التراث السردي الثري لجزيرة شيلوي."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Chile's Biblioteca Nacional (bibliotecanacional.gob.cl) runs Memoria Chilena, safeguarding century-long literature, press, and native archives openly.",
+        "es": "La Biblioteca Nacional (bibliotecanacional.gob.cl) opera Memoria Chilena protegiendo prensa, literatura y acervos nativos.",
+        "ar": "تُدير المكتبة الوطنية التشيلية مشروع الذاكرة التشيلية لحفظ الأدب والصحافة وأرشيف الشعوب الأصلية."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "discernment",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "Memoria Chilena primary document scans alongside Indigenous community consent",
+          "es": "Escaneos primarios de Memoria Chilena junto al consentimiento indígena comunitario",
+          "ar": "مسوحات الذاكرة التشيلية الأولية مقترنة بموافقة المجتمعات الأصلية"
+        },
+        "safeguardChecklistIdx": 2
+      },
+      "atlasRefs": [
+        "SC-17",
+        "SC-18"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto verifies an authentic Gabriela Mistral countryside school essay and Chiloé wooden church archive directly at Biblioteca Nacional Chile.",
+          "es": "Toto verifica un ensayo escolar real de Gabriela Mistral y archivos de iglesias de Chiloé en bibliotecanacional.gob.cl.",
+          "ar": "يتحقق توتو من مقال تربوي أصيل لغابرييلا ميسترال وسجلات كنائس شيلوي الخشبية في المكتبة الوطنية."
+        },
+        "totoLine": {
+          "en": "Toto: Letters & Chiloé archives traced in Biblioteca.",
+          "es": "Toto: Cartas y archivos validados en la Biblioteca.",
+          "ar": "توتو: الرسائل والأرشيف موثقة في المكتبة."
+        },
+        "transcript": {
+          "en": "Toto verifies an authentic Gabriela Mistral countryside school essay and Chiloé wooden church archive directly at Biblioteca Nacional Chile.",
+          "es": "Toto verifica un ensayo escolar real de Gabriela Mistral y archivos de iglesias de Chiloé en bibliotecanacional.gob.cl.",
+          "ar": "يتحقق توتو من مقال تربوي أصيل لغابرييلا ميسترال وسجلات كنائس شيلوي الخشبية في المكتبة الوطنية."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Generic audio engines misattribute false poetry lines to Neruda or Mistral and monetize Mapuche Kultrun motifs without consent.",
+          "es": "Motores inventan versos falsos atribuidos a Mistral o Neruda y usan iconografía mapuche sin autorización comunitaria.",
+          "ar": "تنسب محركات الصوت أبياتاً مختلقة للشعراء وتستخدم الرموز الثقافية للمابوتشي دون إذن."
+        },
+        "transcript": {
+          "en": "Generic audio engines misattribute false poetry lines to Neruda or Mistral and monetize Mapuche Kultrun motifs without consent.",
+          "es": "Motores inventan versos falsos atribuidos a Mistral o Neruda y usan iconografía mapuche sin autorización comunitaria.",
+          "ar": "تنسب محركات الصوت أبياتاً مختلقة للشعراء وتستخدم الرموز الثقافية للمابوتشي دون إذن."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How can Chile keep Gabriela Mistral's rural literacy dream and Indigenous Rapa Nui and Mapuche voices honest?",
+          "es": "¿Cómo protege Chile el sueño lector de Gabriela Mistral y las voces mapuche, aimara y rapanui?",
+          "ar": "كيف تصون تشيلي حلم غابرييلا ميسترال التعليمي وأصوات المابوتشي والأيمارا ورابا نوي؟"
+        },
+        "transcript": {
+          "en": "How can Chile keep Gabriela Mistral's rural literacy dream and Indigenous Rapa Nui and Mapuche voices honest?",
+          "es": "¿Cómo protege Chile el sueño lector de Gabriela Mistral y las voces mapuche, aimara y rapanui?",
+          "ar": "كيف تصون تشيلي حلم غابرييلا ميسترال التعليمي وأصوات المابوتشي والأيمارا ورابا نوي؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Cite verified literature and history scans at bibliotecanacional.gob.cl directly.",
+              "es": "Citar obras literarias e históricas verificadas directamente en bibliotecanacional.gob.cl.",
+              "ar": "الاستشهاد بالنصوص الأدبية والتاريخية الموثقة في bibliotecanacional.gob.cl."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Honor community consent & bilingual rigor across Mapudungun, Aymara, and Rapa Nui.",
+              "es": "Respetar consentimiento comunitario y rigor bilingüe en mapudungun, aimara y rapanui.",
+              "ar": "احترام الموافقة المجتمعية والدقة اللغوية في مابودونغون وأيمارا ورابا نوي."
+            },
+            "light": "Fairness",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Preserve local Chilote wooden craft guides, community presses, and vinyl offline.",
+              "es": "Conservar manuales locales de carpintería chilota, imprentas y discos fuera de nube.",
+              "ar": "حفظ أدلة الحرف الخشبية والمطبوعات المحلية والتسجيلات دون سحابة."
+            },
+            "light": "Wisdom",
+            "shadow": "Dependence"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Memoria Chilena stands among the world's finest open national heritage shelves — quoting it keeps poetry and native wisdom true.",
+          "es": "Memoria Chilena es uno de los mejores estantes abiertos del mundo: citarlo conserva fieles poesía y saberes.",
+          "ar": "تُعد الذاكرة التشيلية من أرقى الرفوف التراثية المفتوحة؛ والرجوع إليها يحفظ الشعر والحكمة المحلية بأمانة."
+        },
+        "actionCardTitle": {
+          "en": "Verify Chilean writers & history at BN",
+          "es": "Explora Memoria Chilena en bibliotecanacional.gob.cl",
+          "ar": "تحقق من الأدب والتاريخ التشيلي في المكتبة الوطنية"
+        },
+        "actionCardStep": {
+          "en": "Look up verified original letters, regional newspapers, and literary essays directly inside bibliotecanacional.gob.cl.",
+          "es": "Consulta cartas originales, diarios regionales y ensayos reales dentro de bibliotecanacional.gob.cl.",
+          "ar": "تصفح الرسائل الأصلية والصحف الإقليمية والمقالات الموثقة في bibliotecanacional.gob.cl."
+        },
+        "pledgeLabel": {
+          "en": "I'll trace Chilean quotes to Memoria Chilena",
+          "es": "Rastrearé citas chilenas directo a Memoria Chilena",
+          "ar": "سأتتبع الاقتباسات حتى الذاكرة التشيلية الموثقة"
+        },
+        "transcript": {
+          "en": "Memoria Chilena stands among the world's finest open national heritage shelves — quoting it keeps poetry and native wisdom true.",
+          "es": "Memoria Chilena es uno de los mejores estantes abiertos del mundo: citarlo conserva fieles poesía y saberes.",
+          "ar": "تُعد الذاكرة التشيلية من أرقى الرفوف التراثية المفتوحة؛ والرجوع إليها يحفظ الشعر والحكمة المحلية بأمانة."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Biblioteca Nacional de Chile provides unrestricted digitized heritage downloads protecting poetic, historical, and oral records today.",
+          "es": "La Biblioteca Nacional ofrece hoy descargas gratuitas digitalizadas que protegen historia, poesía y oralidad.",
+          "ar": "تُتيح المكتبة الوطنية اليوم وصولاً مجانياً للمصادر الرقمية التي تصون التاريخ والشعر والرواية الشفهية."
+        },
+        "observedMetric": null,
+        "source": "Biblioteca Nacional Memoria Chilena",
+        "sourceUrl": "https://www.bibliotecanacional.gob.cl/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "Biblioteca Nacional Memoria Chilena",
+          "url": "https://www.bibliotecanacional.gob.cl/",
+          "note": "Stewarding open digitized works of poetry, cartography, and indigenous history."
+        },
+        {
+          "title": "Meteochile Regional Toponymy Standards",
+          "url": "https://www.meteochile.gob.cl/",
+          "note": "Honoring accurate local place names from Atacama oases to Tierra del Fuego."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Chile civic & scholarly review",
+        "es": "Abierto a revisión cívica en Chile",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Chile"
+      },
+      "status": "review_open"
+    },
+    "world": {
+      "id": "chl-world",
+      "door": "world",
+      "icon": "lamp",
+      "doorTitle": {
+        "en": "Public Good",
+        "es": "Bien Público",
+        "ar": "الصالح العام"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Andean Seismic Craft & Biblioteca Nacional",
+        "es": "Rigor sísmico andino y Biblioteca Nacional",
+        "ar": "يقظة الزلازل الأنديزية والمكتبة الوطنية التشيلية"
+      },
+      "chipTitle": {
+        "en": "Hold earthquakes, tsunamis, and Valparaiso wildfire canyons steady",
+        "es": "Sismos, tsunamis y quebradas de incendio bajo resguardo",
+        "ar": "ضبط الزلازل والتسونامي وحرائق الوديان الحضرية باستعداد هادئ"
+      },
+      "title": {
+        "en": "Ring-of-Fire & Quebrada Firebreak Shield: high poise",
+        "es": "Cinturón sísmico y quebradas: temple frente a extremos",
+        "ar": "حزام الزلازل ومصدات الوديان: رباطة جأش أمام الأزمات"
+      },
+      "summary": {
+        "en": "Subduction megathrust tsunamis strike coastal caletas inside fifteen minutes while summer canyon winds rush wildfires into Valparaíso & Viña hills.",
+        "es": "Tsunamis golpean caletas en quince minutos mientras vientos estivales empujan incendios por quebradas de Valparaíso.",
+        "ar": "تضرب موجات التسونامي السواحل في غضون 15 دقيقة بينما تدفع رياح الصيف الحرائق نحو التلال السكنية."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Chile's stringent seismic building code keeps towers standing in M8+ quakes while urban hillside firebreaks and tsunami paths stay vital.",
+        "es": "El estricto código sísmico sostiene torres en sismos M8+, mientras cortafuegos urbanos y rutas de tsunami son clave.",
+        "ar": "تحفظ قوانين البناء الزلزالي الأبراج في الهزات الكبرى بينما تبقى مصدات الحرائق وطرق التسونامي حيوية."
+      },
+      "shadowTag": "Power",
+      "binding": {
+        "primary": "governance",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "Physical hillside tsunami trails & wildfire breaks paired with VHF & Meteochile",
+          "es": "Senderos físicos de tsunami y cortafuegos limpios con radio VHF y Meteochile",
+          "ar": "مسارات تسونامي ومصدات حرائق ميدانية مقترنة بلا سلكي VHF والأرصاد"
+        },
+        "safeguardChecklistIdx": 3
+      },
+      "atlasRefs": [
+        "SC-19",
+        "SC-21"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto watches Talcahuano fishing crews march smoothly up illuminated tsunami stairs when coastal sirens sound offline battery chimes.",
+          "es": "Toto ve a pescadores de Talcahuano subir con calma escaleras de tsunami guiados por sirenas con batería propia.",
+          "ar": "يشاهد توتو صيادي تالكاهوانو يصعدون بهدوء سلالم النجاة من التسونامي فور دوي صفارات البطاريات المستقلة."
+        },
+        "totoLine": {
+          "en": "Toto: Tsunami stairs & hillside firebreaks cleared.",
+          "es": "Toto: Escaleras costeras y cortafuegos respondieron.",
+          "ar": "توتو: سلالم التسونامي ومصدات الحرائق جاهزة."
+        },
+        "transcript": {
+          "en": "Toto watches Talcahuano fishing crews march smoothly up illuminated tsunami stairs when coastal sirens sound offline battery chimes.",
+          "es": "Toto ve a pescadores de Talcahuano subir con calma escaleras de tsunami guiados por sirenas con batería propia.",
+          "ar": "يشاهد توتو صيادي تالكاهوانو يصعدون بهدوء سلالم النجاة من التسونامي فور دوي صفارات البطاريات المستقلة."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Water hydrants lose pressure in hill neighborhoods during wildfire surges if electric pumps drop when high-tension corridors disconnect.",
+          "es": "Grifos pierden presión en cerros durante incendios si bombas eléctricas caen al desconectarse líneas de alta tensión.",
+          "ar": "تفقد فوهات الحريق الضغط على التلال أثناء الحرائق إذا انقطعت الكهرباء عن المضخات الرئيسية."
+        },
+        "transcript": {
+          "en": "Water hydrants lose pressure in hill neighborhoods during wildfire surges if electric pumps drop when high-tension corridors disconnect.",
+          "es": "Grifos pierden presión en cerros durante incendios si bombas eléctricas caen al desconectarse líneas de alta tensión.",
+          "ar": "تفقد فوهات الحريق الضغط على التلال أثناء الحرائق إذا انقطعت الكهرباء عن المضخات الرئيسية."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do Chilean towns hold strict quake discipline while strengthening wildfire canyon water and solar sirens?",
+          "es": "¿Cómo sostienen pueblos chilenos disciplina sísmica reforzando agua en quebradas y sirenas solares?",
+          "ar": "كيف تحافظ البلدات التشيلية على انضباطها الزلزالي مع تعزيز مياه الإطفاء وصفارات البطاريات؟"
+        },
+        "transcript": {
+          "en": "How do Chilean towns hold strict quake discipline while strengthening wildfire canyon water and solar sirens?",
+          "es": "¿Cómo sostienen pueblos chilenos disciplina sísmica reforzando agua en quebradas y sirenas solares?",
+          "ar": "كيف تحافظ البلدات التشيلية على انضباطها الزلزالي مع تعزيز مياه الإطفاء وصفارات البطاريات؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Clear neighborhood quebrada firebreaks seasonally and stock gravity water tanks uphill.",
+              "es": "Limpiar quebradas vecinales antes del verano y mantener estanques altos por gravedad.",
+              "ar": "تنظيف مصدات الوديان موسمياً وتخزين خزانات مياه مرتفعة تعمل بالجاذبية."
+            },
+            "light": "Foresight",
+            "shadow": "Power"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Keep coastal tsunami sirens battery-backed with illuminated concrete evacuation stairs.",
+              "es": "Mantener sirenas costeras de tsunami con batería propia y escaleras despejadas.",
+              "ar": "إبقاء صفارات التسونامي الساحلية ببطاريات مستقلة وسلالم إخلاء مضاءة ومفتوحة."
+            },
+            "light": "Capability",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Preserve clear multilingual & local radio wind/fire warnings at meteochile.gob.cl.",
+              "es": "Difundir alertas claras de viento cálido y fuego por radio local desde meteochile.gob.cl.",
+              "ar": "بث تحذيرات الرياح الحارة والحرائق بوضوح عبر الإذاعات من meteochile.gob.cl."
+            },
+            "light": "Clarity",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Gravity-fed hilltop water cisterns plus cleared canyon firebreaks match Chile's legendary seismic code with wildfire readiness.",
+          "es": "Estanques altos por gravedad y cortafuegos limpios igualan el código sísmico en defensa contra incendios.",
+          "ar": "تُكمل خزانات المياه المرتفعة ومصدات الحرائق النظيفة معيارَ البناء الزلزالي التشيلي الرائد."
+        },
+        "actionCardTitle": {
+          "en": "Check extreme wind, fire & swell bulletins on Meteochile",
+          "es": "Sigue alertas de viento cálido, fuego y marejadas en Meteochile",
+          "ar": "تابع تحذيرات الرياح والحرائق والأمواج في Meteochile"
+        },
+        "actionCardStep": {
+          "en": "Verify coastal swell, wind, and frost advisories directly at meteochile.gob.cl and walk your nearest tsunami hill route.",
+          "es": "Revisa avisos de marejadas, viento y heladas directamente en meteochile.gob.cl y ubica tu ruta alta más cercana.",
+          "ar": "راجع نشرات الأمواج والرياح والصقيع مباشرة في meteochile.gob.cl وتعرف على أقرب طريق مرتفع."
+        },
+        "pledgeLabel": {
+          "en": "I'll back hillside cisterns & coastal tsunami readiness",
+          "es": "Apoyaré estanques altos y rutas limpias de tsunami",
+          "ar": "سأدعم الخزانات المرتفعة وجاهزية مسارات التسونامي"
+        },
+        "transcript": {
+          "en": "Gravity-fed hilltop water cisterns plus cleared canyon firebreaks match Chile's legendary seismic code with wildfire readiness.",
+          "es": "Estanques altos por gravedad y cortafuegos limpios igualan el código sísmico en defensa contra incendios.",
+          "ar": "تُكمل خزانات المياه المرتفعة ومصدات الحرائق النظيفة معيارَ البناء الزلزالي التشيلي الرائد."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Meteochile tracks dangerous warm Puelche downslope winds and coastal storm swells supporting preparedness daily today.",
+          "es": "Meteochile monitorea hoy vientos cálidos Puelche y marejadas costeras ayudando a prevenir emergencias.",
+          "ar": "تراقب هيئة الأرصاد اليوم الرياح الدافئة والأمواج الساحلية العاتية لدعم الاستعداد الوقائي."
+        },
+        "observedMetric": null,
+        "source": "Meteochile Fire-Weather & Swell Warnings",
+        "sourceUrl": "https://www.meteochile.gob.cl/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "Meteochile Fire-Weather & Swell Warnings",
+          "url": "https://www.meteochile.gob.cl/",
+          "note": "Alerting hillside communes and harbors ahead of Puelche winds and coastal swells."
+        },
+        {
+          "title": "Biblioteca Nacional Seismic Heritage",
+          "url": "https://www.bibliotecanacional.gob.cl/",
+          "note": "Documenting historic preparedness lessons shaping resilient urban design."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Chile civic & scholarly review",
+        "es": "Abierto a revisión cívica en Chile",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Chile"
+      },
+      "status": "review_open"
+    }
+  }
+}

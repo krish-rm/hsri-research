@@ -1,0 +1,971 @@
+{
+  "iso": "AUS",
+  "countryName": "Australia",
+  "countryTradition": {
+    "traditionLabel": {
+      "en": "CSIRO Science & Outback Care",
+      "es": "Ciencia CSIRO y cuidado interior",
+      "ar": "علوم سيرو ورعاية المناطق النائية"
+    },
+    "era": "living",
+    "originRegion": {
+      "en": "Australia",
+      "es": "Australia",
+      "ar": "أستراليا"
+    },
+    "originNote": {
+      "en": "Australia blends CSIRO public scientific inquiry and Trove open heritage with Royal Flying Doctor Outback mutual aid and BOM weather commons.",
+      "es": "Australia une la investigación pública CSIRO y el archivo abierto Trove con el Royal Flying Doctor rural y alertas BOM.",
+      "ar": "تجمع أستراليا بين أبحاث منظمة سيرو العلمية وأرشيف تروف المفتوح وخدمة الطبيب الطائر للأرياف ونشرات الأرصاد."
+    },
+    "sources": [
+      {
+        "title": "CSIRO National Science Agency",
+        "url": "https://www.csiro.au/",
+        "note": "Public scientific institution driving bushfire behavior verification, grid, and water discovery."
+      },
+      {
+        "title": "Royal Flying Doctor Service (RFDS)",
+        "url": "https://www.flyingdoctor.org.au/",
+        "note": "Over 95 years of rural medical continuity pioneered via pedal-radio and local airfields."
+      }
+    ]
+  },
+  "domains": {
+    "mysteries": {
+      "id": "aus-mysteries",
+      "door": "mysteries",
+      "icon": "chalkboard",
+      "doorTitle": {
+        "en": "Open Problems",
+        "es": "Problemas Abiertos",
+        "ar": "مشكلات مفتوحة"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "CSIRO Science & Outback Care",
+        "es": "Ciencia CSIRO y cuidado interior",
+        "ar": "علوم سيرو ورعاية المناطق النائية"
+      },
+      "chipTitle": {
+        "en": "Keep bushfire, coral reef, and drought science grounded in field checks",
+        "es": "Ciencia de incendios y arrecifes anclada al campo",
+        "ar": "ترسيخ علوم الحرائق والشعاب والجفاف في الفحص الميداني"
+      },
+      "title": {
+        "en": "CSIRO open field verification: bushfire & reef reality",
+        "es": "Verificación CSIRO: fuego, arrecifes y sequía reales",
+        "ar": "التحقق الميداني لسيرو: واقع الحرائق والشعاب والجفاف"
+      },
+      "summary": {
+        "en": "Predictive bushfire-spread and marine heatwave models guide decisions — until coarse grids erase local paddock wind shifts.",
+        "es": "Modelos prevén fuegos y olas marinas — hasta que mallas gruesas pasan por alto vientos locales en cada valle.",
+        "ar": "توجه نماذج الحرائق وموجات الحر البحرية القرارات — حتى تمحو الشبكات الخشنة تقلبات الرياح المحلية."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Australia clears offline buffers (220h) and public discernment (74.8/100) cleanly while infrastructure (56.9) needs regional hardening.",
+        "es": "Australia supera 220h autónomas y discernimiento (74.8/100), pero infraestructura (56.9) exige refuerzo regional.",
+        "ar": "تجتاز أستراليا عتبة الصمود (220 ساعة) والتمحيص (74.8/100)، بينما تحتاج البنية (56.9) لتعزيز إقليمي."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "discernment",
+        "secondary": "governance",
+        "dependencyLabel": {
+          "en": "CSIRO empirical fire behavior logs alongside First Nations cultural burning",
+          "es": "Registros empíricos CSIRO junto a quemas culturales indígenas",
+          "ar": "سجلات سلوك الحرائق التجريبية مع الحرق الوقائي التراثي"
+        },
+        "safeguardChecklistIdx": 2
+      },
+      "atlasRefs": [
+        "SC-06",
+        "SC-14"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto matches a seasonal bushfire forecast beside CSIRO field burn measurements and Indigenous ranger patch-burn calendars.",
+          "es": "Toto coteja un pronóstico estacional con mediciones CSIRO de terreno y calendarios de quema cultural indígena.",
+          "ar": "يقارن توتو توقع الحرائق الموسمي بقياسات سيرو الميدانية وتقويمات الحرق الوقائي لحراس الأرض الأصليين."
+        },
+        "totoLine": {
+          "en": "Toto: Field burn tests matched forecast.",
+          "es": "Toto: Pruebas de campo confirman pronóstico.",
+          "ar": "توتو: تجارب الميدان طابقت التوقعات."
+        },
+        "transcript": {
+          "en": "Toto matches a seasonal bushfire forecast beside CSIRO field burn measurements and Indigenous ranger patch-burn calendars.",
+          "es": "Toto coteja un pronóstico estacional con mediciones CSIRO de terreno y calendarios de quema cultural indígena.",
+          "ar": "يقارن توتو توقع الحرائق الموسمي بقياسات سيرو الميدانية وتقويمات الحرق الوقائي لحراس الأرض الأصليين."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Generic overseas weather apps predict quiet dry weather across the Mallee while dusty southerly wind shifts spark spot fires.",
+          "es": "Aplicaciones foráneas marcan tiempo tranquilo mientras cambios bruscos de viento del sur avivan focos.",
+          "ar": "تتنبأ تطبيقات أجنبية بطقس هادئ بينما تشعل هبات رياح جنوبية مغبرة بؤر اشتعال متفرقة."
+        },
+        "transcript": {
+          "en": "Generic overseas weather apps predict quiet dry weather across the Mallee while dusty southerly wind shifts spark spot fires.",
+          "es": "Aplicaciones foráneas marcan tiempo tranquilo mientras cambios bruscos de viento del sur avivan focos.",
+          "ar": "تتنبأ تطبيقات أجنبية بطقس هادئ بينما تشعل هبات رياح جنوبية مغبرة بؤر اشتعال متفرقة."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do Australian field scientists and rangers keep climate models accurate across vast spaces?",
+          "es": "¿Cómo mantienen precisos modelos climáticos los científicos y guardas australianos?",
+          "ar": "كيف يحافظ العلماء والحراس الأستراليون على دقة النماذج المناخية عبر المساحات الشاسعة؟"
+        },
+        "transcript": {
+          "en": "How do Australian field scientists and rangers keep climate models accurate across vast spaces?",
+          "es": "¿Cómo mantienen precisos modelos climáticos los científicos y guardas australianos?",
+          "ar": "كيف يحافظ العلماء والحراس الأستراليون على دقة النماذج المناخية عبر المساحات الشاسعة؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Cross-verify automated fire & cyclone charts via BOM & CSIRO field sensors.",
+              "es": "Cruzar mapas automáticos con sensores reales BOM y CSIRO.",
+              "ar": "مطابقة خرائط الحرائق والأعاصير مع مجسات الأرصاد وسيرو الميدانية."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Embed Aboriginal & Torres Strait ranger seasonal stewardship inside research.",
+              "es": "Integrar saberes estacionales de guardas indígenas en la investigación.",
+              "ar": "دمج التقويمات الموسمية للحراس الأصليين في الأبحاث المناخية."
+            },
+            "light": "Wisdom",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Teach primary and country schools how to inspect raw BOM radar maps.",
+              "es": "Enseñar en escuelas rurales a leer radares directos del BOM.",
+              "ar": "تدريب المدارس الريفية على قراءة رادارات الأرصاد المباشرة."
+            },
+            "light": "Foresight",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Pairing CSIRO experimental testing with BOM stations and Indigenous ranger observation makes continent-scale models trustworthy.",
+          "es": "Unir ensayos CSIRO, estaciones BOM y guardas indígenas vuelve confiables los modelos a escala continental.",
+          "ar": "يجعل اقتران تجارب سيرو بمحطات الأرصاد ورصد الحراس النماذجَ القارية موثوقة."
+        },
+        "actionCardTitle": {
+          "en": "Compare weather headlines against raw BOM radar maps",
+          "es": "Compara titulares climáticos con radares directos del BOM",
+          "ar": "قارن أخبار الطقس بخرائط رادار الأرصاد المباشرة"
+        },
+        "actionCardStep": {
+          "en": "Open bom.gov.au directly to inspect wind shifts, rainfall gauges, and cyclone advisories instead of generic phone widgets.",
+          "es": "Abre bom.gov.au para mirar vientos, pluviómetros y alertas ciclónicas en lugar de widgets genéricos.",
+          "ar": "تصفح bom.gov.au للاطلاع على تغير الرياح والأمطار وتحذيرات الأعاصير مباشرة."
+        },
+        "pledgeLabel": {
+          "en": "I'll verify continental warnings with primary data",
+          "es": "Contrastaré alertas climáticas con datos primarios BOM",
+          "ar": "سأتحقق من تحذيرات الطقس بالبيانات الرصدية المباشرة"
+        },
+        "transcript": {
+          "en": "Pairing CSIRO experimental testing with BOM stations and Indigenous ranger observation makes continent-scale models trustworthy.",
+          "es": "Unir ensayos CSIRO, estaciones BOM y guardas indígenas vuelve confiables los modelos a escala continental.",
+          "ar": "يجعل اقتران تجارب سيرو بمحطات الأرصاد ورصد الحراس النماذجَ القارية موثوقة."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "CSIRO and the Bureau of Meteorology (BOM) maintain open climate verification across Australia today.",
+          "es": "CSIRO y el Buró de Meteorología (BOM) sostienen hoy verificación climática abierta en toda Australia.",
+          "ar": "تواصل منظمة سيرو ومكتب الأرصاد الرصد والتحقق المناخي المفتوح اليوم."
+        },
+        "observedMetric": null,
+        "source": "BOM Bureau of Meteorology",
+        "sourceUrl": "https://www.bom.gov.au/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "BOM Bureau of Meteorology",
+          "url": "https://www.bom.gov.au/",
+          "note": "Authoritative public weather radar, bushfire, flood, and cyclone observation network."
+        },
+        {
+          "title": "CSIRO Environmental Verification",
+          "url": "https://www.csiro.au/",
+          "note": "Open empirical research validating bushfire physics and Great Barrier Reef ecology."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Australia civic & scholarly review",
+        "es": "Abierto a revisión cívica en Australia",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Australia"
+      },
+      "status": "review_open"
+    },
+    "gadgets": {
+      "id": "aus-gadgets",
+      "door": "gadgets",
+      "icon": "pocket",
+      "doorTitle": {
+        "en": "Everyday Technologies",
+        "es": "Tecnologías Cotidianas",
+        "ar": "تقنيات يومية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "CSIRO Science & Outback Care",
+        "es": "Ciencia CSIRO y cuidado interior",
+        "ar": "علوم سيرو ورعاية المناطق النائية"
+      },
+      "chipTitle": {
+        "en": "Keep Outback airstrips, clinic dispensers, and solar microgrids active…",
+        "es": "Pistas rurales, clínicas y microrredes activas 220h",
+        "ar": "إبقاء مهابط الأرياف والعيادات والشبكات الشمسية عاملة 220 ساعة"
+      },
+      "title": {
+        "en": "Flying Doctor pedal-radio spirit: 220h remote hardware shield",
+        "es": "Espíritu Flying Doctor: 220h de autonomía rural",
+        "ar": "روح الطبيب الطائر: 220 ساعة حماية للأجهزة الريفية"
+      },
+      "summary": {
+        "en": "Telehealth and NBN satellite bring care across the Nullarbor — until cyclones or fiber cuts leave pastoral towns relying on local kits.",
+        "es": "Telemedicina y satélite llegan al interior — hasta que ciclones o cortes obligan a valerse de equipos locales.",
+        "ar": "يصل الطب عن بُعد والاتصال الفضائي إلى الداخل الأسترالي — حتى تضطر الأعاصير البلدات للاعتماد على التجهيزات المحلية."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Australia holds 220h (9-day) offline capacity while infrastructure lags slightly at 56.9/100 across immense rural distances.",
+        "es": "Australia mantiene 220h (9 días) autónomas, pero su infraestructura (56.9/100) enfrenta enormes distancias rurales.",
+        "ar": "تملك أستراليا 220 ساعة صمود، فيما تسجل البنية التحتية 56.9/100 بسبب اتساع المسافات الريفية."
+      },
+      "shadowTag": "Dependence",
+      "binding": {
+        "primary": "infrastructure",
+        "secondary": "t_half",
+        "dependencyLabel": {
+          "en": "RFDS emergency medical chests, UHF radio repeaters, and community solar microgrids",
+          "es": "Botiquines médicos RFDS, repetidores UHF y microrredes solares",
+          "ar": "حقائب الطبيب الطائر وأجهزة اتصال لاسلكية وشبكات شمسية محلية"
+        },
+        "safeguardChecklistIdx": 1
+      },
+      "atlasRefs": [
+        "SC-19",
+        "SC-20"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto inspects a Kimberley station carrying an RFDS numbered medicine chest and UHF radio ready even when floodwaters cover roads.",
+          "es": "Toto revisa una estancia en Kimberley con botiquín numerado RFDS y radio UHF operativa aun bajo carreteras inundadas.",
+          "ar": "يتفحص توتو محطة نائية تحتفظ بحقيبة دواء مرقمة للطبيب الطائر وراديو UHF يعمل حتى عندما تغمر المياه الطرق."
+        },
+        "totoLine": {
+          "en": "Toto: Outback medicine chest & radio clear.",
+          "es": "Toto: Botiquín rural y radio listos.",
+          "ar": "توتو: حقيبة الدواء والراديو جاهزان."
+        },
+        "transcript": {
+          "en": "Toto inspects a Kimberley station carrying an RFDS numbered medicine chest and UHF radio ready even when floodwaters cover roads.",
+          "es": "Toto revisa una estancia en Kimberley con botiquín numerado RFDS y radio UHF operativa aun bajo carreteras inundadas.",
+          "ar": "يتفحص توتو محطة نائية تحتفظ بحقيبة دواء مرقمة للطبيب الطائر وراديو UHF يعمل حتى عندما تغمر المياه الطرق."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Cloud-dependent clinic pharmacies in regional towns lock out repeat scripts whenever flood outages sever fiber backhauls.",
+          "es": "Farmacias regionales en la nube bloquean recetas repetidas cuando inundaciones cortan la fibra troncal.",
+          "ar": "تغلق صيدليات البلدات المعتمدة على السحابة صرف الوصفات المتكررة بمجرد انقطاع الألياف بالفيضانات."
+        },
+        "transcript": {
+          "en": "Cloud-dependent clinic pharmacies in regional towns lock out repeat scripts whenever flood outages sever fiber backhauls.",
+          "es": "Farmacias regionales en la nube bloquean recetas repetidas cuando inundaciones cortan la fibra troncal.",
+          "ar": "تغلق صيدليات البلدات المعتمدة على السحابة صرف الوصفات المتكررة بمجرد انقطاع الألياف بالفيضانات."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How does Australia's RFDS legacy keep nine-day rural health resilient when networks drop?",
+          "es": "¿Cómo mantiene vivo el legado RFDS nueve días de salud rural si cae la red?",
+          "ar": "كيف يحافظ إرث الطبيب الطائر الأسترالي على صمود الرعاية الريفية تسعة أيام عند انقطاع الشبكة؟"
+        },
+        "transcript": {
+          "en": "How does Australia's RFDS legacy keep nine-day rural health resilient when networks drop?",
+          "es": "¿Cómo mantiene vivo el legado RFDS nueve días de salud rural si cae la red?",
+          "ar": "كيف يحافظ إرث الطبيب الطائر الأسترالي على صمود الرعاية الريفية تسعة أيام عند انقطاع الشبكة؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Keep RFDS offline medical-chest numbering alongside UHF/satellite redundancy.",
+              "es": "Unir botiquines offline RFDS con redundancia UHF y satelital.",
+              "ar": "الإبقاء على حقائب الطوارئ الطبية المرقمة مع بدائل اللاسلكي والأقمار."
+            },
+            "light": "Capability",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Build solar-battery town microgrids in fire- and flood-prone shires.",
+              "es": "Instalar microrredes solares con batería en comarcas de riesgo.",
+              "ar": "بناء شبكات شمسية صغرى مزودة ببطاريات في المناطق المعرضة للحرائق والسيول."
+            },
+            "light": "Foresight",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Preserve offline cash, paper prescriptions, and ABC Emergency AM/FM radio.",
+              "es": "Conservar efectivo, recetas en papel y radio ABC Emergency AM/FM.",
+              "ar": "الإبقاء على النقد والوصفات الورقية وإذاعة الطوارئ الإقليمية."
+            },
+            "light": "Fairness",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Traeger's 1929 pedal-radio insight lives on: put simple offline medical kits and sun batteries directly inside remote towns.",
+          "es": "La radio a pedales de 1929 sigue viva: dejar botiquines simples y baterías solares en cada pueblo remoto.",
+          "ar": "تستمر حكمة راديو الدواسة لعام 1929: وضع أدوات طبية بسيطة وبطاريات شمسية داخل البلدات البعيدة نفسها."
+        },
+        "actionCardTitle": {
+          "en": "Pack an ABC Emergency radio & offline medicine slip",
+          "es": "Prepara radio de emergencia ABC y ficha médica en papel",
+          "ar": "جهّز راديو طوارئ ABC وسجلاً ورقياً للأدوية"
+        },
+        "actionCardStep": {
+          "en": "Store essential family prescriptions, UHF/AM emergency frequencies, and 3 days of drinking water off-grid.",
+          "es": "Guarda recetas familiares, frecuencias de emergencia AM/UHF y agua para 3 días sin depender del móvil.",
+          "ar": "احتفظ ببيانات الأدوية العائلية وترددات الطوارئ الإذاعية وماء 3 أيام دون اعتماد على الهاتف."
+        },
+        "pledgeLabel": {
+          "en": "I'll back local rural microgrids & offline clinics",
+          "es": "Respaldaré microrredes rurales y clínicas sin red",
+          "ar": "سأدعم الشبكات الريفية الصغرى والعيادات غير المتصلة"
+        },
+        "transcript": {
+          "en": "Traeger's 1929 pedal-radio insight lives on: put simple offline medical kits and sun batteries directly inside remote towns.",
+          "es": "La radio a pedales de 1929 sigue viva: dejar botiquines simples y baterías solares en cada pueblo remoto.",
+          "ar": "تستمر حكمة راديو الدواسة لعام 1929: وضع أدوات طبية بسيطة وبطاريات شمسية داخل البلدات البعيدة نفسها."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Royal Flying Doctor Service operates 24/7 aeromedical and remote chest systems across Australia's outback today.",
+          "es": "El Royal Flying Doctor Service opera hoy atención aérea y botiquines rurales en todo el interior australiano.",
+          "ar": "تشغّل خدمة الطبيب الطائر الملكية اليوم منظومة الرعاية الجوية وحقائب الطوارئ عبر أستراليا."
+        },
+        "observedMetric": null,
+        "source": "RFDS Remote Medical Continuity",
+        "sourceUrl": "https://www.flyingdoctor.org.au/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "RFDS Remote Medical Continuity",
+          "url": "https://www.flyingdoctor.org.au/",
+          "note": "Delivering rural clinics, numbered medical chests, and remote emergency support."
+        },
+        {
+          "title": "CSIRO Energy Storage & Microgrids",
+          "url": "https://www.csiro.au/",
+          "note": "Developing bushfire-resilient stand-alone renewable town power systems."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Australia civic & scholarly review",
+        "es": "Abierto a revisión cívica en Australia",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Australia"
+      },
+      "status": "review_open"
+    },
+    "epic": {
+      "id": "aus-epic",
+      "door": "epic",
+      "icon": "eye",
+      "doorTitle": {
+        "en": "Transformative Powers",
+        "es": "Poderes Transformadores",
+        "ar": "قدرات تحولية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "CSIRO Science & Outback Care",
+        "es": "Ciencia CSIRO y cuidado interior",
+        "ar": "علوم سيرو ورعاية المناطق النائية"
+      },
+      "chipTitle": {
+        "en": "Support regional service, mining, and office workers fairly through…",
+        "es": "Apoyar empleo regional, minero y administrativo en cambios",
+        "ar": "دعم عمال الخدمات والتعدين والمكاتب في التحولات التقنية بعدالة"
+      },
+      "title": {
+        "en": "Fair Go transitions: TAFE upskilling & clear AI rules",
+        "es": "Transición Fair Go: formación TAFE y reglas claras",
+        "ar": "تحولات عادلة: تأهيل مهني وقواعد واضحة للأتمتة"
+      },
+      "summary": {
+        "en": "Office automation and remote autonomous haulage transform jobs rapidly across capitals and regions faster than budgets adapt.",
+        "es": "Oficinas y minería autónoma transforman empleos en capitales y regiones más rápido de lo que se adapta la fiscalidad.",
+        "ar": "تعيد أتمتة المكاتب والشاحنات الذاتية تشكيل الوظائف سريعاً بين المدن والأقاليم قبل تكيف الميزانيات."
+      },
+      "honestyLabel": "Possible soon",
+      "honestyNote": {
+        "en": "Australia shows strong discernment (74.8) yet misses governance (69.8), infrastructure (56.9), and livelihood cushion (21/100).",
+        "es": "Australia destaca en criterio (74.8), pero gobernanza (69.8), base técnica (56.9) y colchón laboral (21/100) piden atención.",
+        "ar": "تتميز أستراليا في التمحيص (74.8)، لكنها تحتاج لتعزيز الحوكمة (69.8) والبنية (56.9) ووسادة الأمان (21/100)."
+      },
+      "shadowTag": "Control",
+      "binding": {
+        "primary": "p8_post_labor",
+        "secondary": "governance",
+        "dependencyLabel": {
+          "en": "Accessible TAFE regional retraining paired with transparent welfare rules",
+          "es": "Formación accesible en TAFE regional unida a reglas sociales claras",
+          "ar": "برامج تأهيل إقليمية ميسورة مع قواعد واضحة للحماية الاجتماعية"
+        },
+        "safeguardChecklistIdx": 4
+      },
+      "atlasRefs": [
+        "SC-09",
+        "SC-12"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto watches a Perth logistics dispatcher use fee-free TAFE training to oversee town battery microgrids across Western Australia.",
+          "es": "Toto sigue a un coordinador en Perth usar TAFE para operar microrredes de baterías en pueblos de Australia Occidental.",
+          "ar": "يشاهد توتو منسق لوجستيات في بيرث يتأهل عبر معاهد TAFE لإدارة شبكات البطاريات الصغرى في البلدات."
+        },
+        "totoLine": {
+          "en": "Toto: TAFE linked regions with clean power jobs.",
+          "es": "Toto: TAFE conectó regiones con empleo limpio.",
+          "ar": "توتو: المعاهد التقنية ربطت الأقاليم بوظائف نظيفة."
+        },
+        "transcript": {
+          "en": "Toto watches a Perth logistics dispatcher use fee-free TAFE training to oversee town battery microgrids across Western Australia.",
+          "es": "Toto sigue a un coordinador en Perth usar TAFE para operar microrredes de baterías en pueblos de Australia Occidental.",
+          "ar": "يشاهد توتو منسق لوجستيات في بيرث يتأهل عبر معاهد TAFE لإدارة شبكات البطاريات الصغرى في البلدات."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Opaque automated welfare debt systems harm vulnerable families years before courts restore human verification.",
+          "es": "Sistemas automáticos opacos de deudas públicas dañan familias años antes de restituirse la revisión humana.",
+          "ar": "تضر أنظمة تحصيل الديون الآلية غير الشفافة بأسر هشة لسنوات قبل استعادة المراجعة البشرية."
+        },
+        "transcript": {
+          "en": "Opaque automated welfare debt systems harm vulnerable families years before courts restore human verification.",
+          "es": "Sistemas automáticos opacos de deudas públicas dañan familias años antes de restituirse la revisión humana.",
+          "ar": "تضر أنظمة تحصيل الديون الآلية غير الشفافة بأسر هشة لسنوات قبل استعادة المراجعة البشرية."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do Australians turn the 'Fair Go' ethos into firm guardrails for automated public & workplace tools?",
+          "es": "¿Cómo convierte Australia su ideal del «trato justo» en reglas firmes para sistemas públicos y laborales?",
+          "ar": "كيف يحول الأستراليون مبدأ «الفرصة العادلة» إلى ضمانات حقيقية في العمل والخدمات العامة؟"
+        },
+        "transcript": {
+          "en": "How do Australians turn the 'Fair Go' ethos into firm guardrails for automated public & workplace tools?",
+          "es": "¿Cómo convierte Australia su ideal del «trato justo» en reglas firmes para sistemas públicos y laborales?",
+          "ar": "كيف يحول الأستراليون مبدأ «الفرصة العادلة» إلى ضمانات حقيقية في العمل والخدمات العامة؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Ban unverified automated welfare debt notices without human officer sign-off.",
+              "es": "Prohibir cobros sociales automáticos sin revisión ni firma humana.",
+              "ar": "حظر إشعارات الديون الاجتماعية الآلية دون تدقيق وتوقيع موظف بشري."
+            },
+            "light": "Fairness",
+            "shadow": "Control"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Invest mining and service gains into fee-free regional TAFE apprenticeships.",
+              "es": "Invertir excedentes en aprendizaje gratuito TAFE en regiones.",
+              "ar": "استثمار العوائد في التلمذة المهنية المجانية بالأقاليم."
+            },
+            "light": "Capability",
+            "shadow": "Speed"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Require plain-English reasons whenever hiring or loan software scores citizens.",
+              "es": "Exigir razones claras cuando software evalúa empleos o créditos.",
+              "ar": "إلزام تقديم أسباب بلغة إنجليزية واضحة عند أي تقييم مهني أو مالي."
+            },
+            "light": "Clarity",
+            "shadow": "Power"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Heeding hard lessons against automated welfare harm keeps human review and TAFE training anchored to Australia's Fair Go.",
+          "es": "Aprender de errores automáticos pasados mantiene la revisión humana y TAFE anclados al «trato justo».",
+          "ar": "يحفظ التعلم من أخطاء الأتمتة السابقة المراجعة البشرية والتأهيل التقني مرتبطين بالعدالة."
+        },
+        "actionCardTitle": {
+          "en": "Learn your human-review rights & local TAFE pathways",
+          "es": "Conoce tu derecho de revisión humana y cursos TAFE locales",
+          "ar": "تعرّف على حقك في المراجعة البشرية ومسارات التدريب المحلية"
+        },
+        "actionCardStep": {
+          "en": "Check public citizen review rights for Centrelink/public portals and browse regional TAFE clean-tech courses.",
+          "es": "Consulta derechos de revisión humana en servicios públicos y cursos técnicos locales TAFE en tu estado.",
+          "ar": "اطلع على حقوق المراجعة البشرية في الخدمات العامة وتصفح مسارات معاهد التوظيف الإقليمية."
+        },
+        "pledgeLabel": {
+          "en": "I'll stand for human appeal & fair TAFE transitions",
+          "es": "Defenderé apelación humana y transición TAFE justa",
+          "ar": "سأتمسك بحق الطعن البشري وبرامج التأهيل العادلة"
+        },
+        "transcript": {
+          "en": "Heeding hard lessons against automated welfare harm keeps human review and TAFE training anchored to Australia's Fair Go.",
+          "es": "Aprender de errores automáticos pasados mantiene la revisión humana y TAFE anclados al «trato justo».",
+          "ar": "يحفظ التعلم من أخطاء الأتمتة السابقة المراجعة البشرية والتأهيل التقني مرتبطين بالعدالة."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Possible soon",
+        "reason": {
+          "en": "CSIRO workforce transition research and public audit inquiries guide responsible Australian automated governance today.",
+          "es": "Estudios CSIRO de transición laboral y auditorías públicas guían hoy la gobernanza responsable en Australia.",
+          "ar": "توجه أبحاث التحول العمالي ولجان التدقيق العامة الحوكمة المسؤولة اليوم."
+        },
+        "observedMetric": null,
+        "source": "CSIRO Future Work & Regional Resilience",
+        "sourceUrl": "https://www.csiro.au/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "CSIRO Future Work & Regional Resilience",
+          "url": "https://www.csiro.au/",
+          "note": "Evidence-based research guiding fair energy and digital adaptation across regions."
+        },
+        {
+          "title": "BOM & Regional Emergency Careers",
+          "url": "https://www.bom.gov.au/",
+          "note": "Expanding high-trust technical forecasting and operational observation roles."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Australia civic & scholarly review",
+        "es": "Abierto a revisión cívica en Australia",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Australia"
+      },
+      "status": "review_open"
+    },
+    "movie": {
+      "id": "aus-movie",
+      "door": "movie",
+      "icon": "frame",
+      "doorTitle": {
+        "en": "Culture & Creativity",
+        "es": "Cultura y Creatividad",
+        "ar": "الثقافة والإبداع"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "CSIRO Science & Outback Care",
+        "es": "Ciencia CSIRO y cuidado interior",
+        "ar": "علوم سيرو ورعاية المناطق النائية"
+      },
+      "chipTitle": {
+        "en": "Anchor Australian history and Indigenous languages inside open Trove…",
+        "es": "Anclar historia australiana y lenguas en el archivo Trove",
+        "ar": "تأصيل التاريخ الأسترالي واللغات الأصلية في أرشيف تروف المفتوح"
+      },
+      "title": {
+        "en": "Trove National Library: open witness for generations",
+        "es": "Archivo Trove: testigo abierto para generaciones",
+        "ar": "أرشيف المكتبة الوطنية تروف: شاهد مفتوح للأجيال"
+      },
+      "summary": {
+        "en": "Summary bots recycle distorted colonial myths and invent regional newspaper citations instead of citing real historic pages.",
+        "es": "Bots reciclan mitos coloniales distorsionados e inventan citas periodísticas en lugar de enlazar páginas reales.",
+        "ar": "تعيد الروبوتات تدوير أساطير مشوهة وتختلق اقتباسات صحفية بدل الرجوع إلى الصفحات التاريخية الحقيقية."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Trove (trove.nla.gov.au) makes hundreds of millions of verified Australian newspapers, gazettes, maps, and books open today.",
+        "es": "Trove (trove.nla.gov.au) abre hoy cientos de millones de periódicos, mapas y libros verificados en Australia.",
+        "ar": "تُتيح منصة تروف (trove.nla.gov.au) اليوم مئات الملايين من الصحف والخرائط والكتب الأسترالية الموثقة مجاناً."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "discernment",
+        "secondary": "governance",
+        "dependencyLabel": {
+          "en": "Crowd-verified Trove newspaper scans plus Indigenous cultural protocols",
+          "es": "Escaneos Trove revisados por lectores y protocolos indígenas",
+          "ar": "مسوحات صحفية مدققة مجتمعياً مع بروتوكولات ثقافية أصلية"
+        },
+        "safeguardChecklistIdx": 2
+      },
+      "atlasRefs": [
+        "SC-17",
+        "SC-18"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto reads a 1928 Cloncurry pedal-radio story right on Trove's scanned page with volunteer text corrections beside the ink.",
+          "es": "Toto lee una crónica de 1928 en Cloncurry directo en Trove con correcciones de voluntarios junto al facsímil.",
+          "ar": "يقرأ توتو خبر راديو الدواسة لعام 1928 مباشرة من صفحة تروف المصورة مع تصحيحات المتطوعين بجانب الحبر الأصلي."
+        },
+        "totoLine": {
+          "en": "Toto: Trove original newspaper scan matched.",
+          "es": "Toto: Portada original en Trove comprobada.",
+          "ar": "توتو: صفحة الصحيفة الأصلية في تروف مطابقة."
+        },
+        "transcript": {
+          "en": "Toto reads a 1928 Cloncurry pedal-radio story right on Trove's scanned page with volunteer text corrections beside the ink.",
+          "es": "Toto lee una crónica de 1928 en Cloncurry directo en Trove con correcciones de voluntarios junto al facsímil.",
+          "ar": "يقرأ توتو خبر راديو الدواسة لعام 1928 مباشرة من صفحة تروف المصورة مع تصحيحات المتطوعين بجانب الحبر الأصلي."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Unchecked generative history apps summarize town histories with fabricated gold-rush figures and misuse restricted sacred songs.",
+          "es": "Apps históricas inventan cifras de fiebre del oro y reproducen cantos sagrados restringidos sin permiso comunitario.",
+          "ar": "تختلق تطبيقات تاريخية أرقاماً وهمية وتستخدم أناشيد مقدسة محظورة دون إذن المجتمعات المالكة لها."
+        },
+        "transcript": {
+          "en": "Unchecked generative history apps summarize town histories with fabricated gold-rush figures and misuse restricted sacred songs.",
+          "es": "Apps históricas inventan cifras de fiebre del oro y reproducen cantos sagrados restringidos sin permiso comunitario.",
+          "ar": "تختلق تطبيقات تاريخية أرقاماً وهمية وتستخدم أناشيد مقدسة محظورة دون إذن المجتمعات المالكة لها."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do Trove volunteers and Indigenous custodians keep Australian cultural history truthful online?",
+          "es": "¿Cómo mantienen fiel la historia australiana los voluntarios de Trove y custodios indígenas?",
+          "ar": "كيف يحافظ متطوعو تروف وأمناء التراث الأصليون على صدق التاريخ الأسترالي رقمياً؟"
+        },
+        "transcript": {
+          "en": "How do Trove volunteers and Indigenous custodians keep Australian cultural history truthful online?",
+          "es": "¿Cómo mantienen fiel la historia australiana los voluntarios de Trove y custodios indígenas?",
+          "ar": "كيف يحافظ متطوعو تروف وأمناء التراث الأصليون على صدق التاريخ الأسترالي رقمياً؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Route Australian historical queries straight to Trove verified newspaper scans.",
+              "es": "Enlazar consultas históricas a facsímiles reales en trove.nla.gov.au.",
+              "ar": "ربط الاستعلامات التاريخية مباشرة بمسوحات الصحف في تروف."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Apply community Indigenous Cultural & Intellectual Property (ICIP) locks on sacred heritage.",
+              "es": "Respetar protocolos indígenas ICIP sobre patrimonio sagrado y lenguas.",
+              "ar": "تطبيق قواعد الملكية الثقافية للأصليين لحماية التراث المقدس واللغات."
+            },
+            "light": "Fairness",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Ensure sustainable public funding keeps Trove free and fast offline-archived.",
+              "es": "Sostener financiación pública para que Trove siga gratuito y respaldado.",
+              "ar": "ضمان تمويل عام مستدام يبقي منصة تروف مجانية ومؤرشفة."
+            },
+            "light": "Wisdom",
+            "shadow": "Dependence"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Connecting Australia's beloved volunteer Trove proofreaders with Indigenous ICIP care guards memory with both warmth and accuracy.",
+          "es": "Unir los voluntarios de Trove con respeto ICIP cuida la memoria australiana con calidez y exactitud.",
+          "ar": "يصون الجمع بين متطوعي تروف وبروتوكولات الملكية الثقافية الذاكرة الأسترالية بدفء ودقة."
+        },
+        "actionCardTitle": {
+          "en": "Fix one line or read an old town paper on Trove",
+          "es": "Corrige una línea o lee un diario antiguo en Trove",
+          "ar": "صحّح سطراً أو اقرأ صحيفة بلدة قديمة في تروف"
+        },
+        "actionCardStep": {
+          "en": "Visit trove.nla.gov.au to verify a historical event from primary regional newspapers rather than synthetic summaries.",
+          "es": "Entra en trove.nla.gov.au para comprobar un suceso histórico en periódicos regionales reales.",
+          "ar": "زر trove.nla.gov.au للتحقق من حدث تاريخي من الصحف الإقليمية الأصلية."
+        },
+        "pledgeLabel": {
+          "en": "I'll verify stories against Trove's open newspapers",
+          "es": "Contrastaré relatos con diarios abiertos en Trove",
+          "ar": "سأطابق القصص التاريخية مع صحف تروف المفتوحة"
+        },
+        "transcript": {
+          "en": "Connecting Australia's beloved volunteer Trove proofreaders with Indigenous ICIP care guards memory with both warmth and accuracy.",
+          "es": "Unir los voluntarios de Trove con respeto ICIP cuida la memoria australiana con calidez y exactitud.",
+          "ar": "يصون الجمع بين متطوعي تروف وبروتوكولات الملكية الثقافية الذاكرة الأسترالية بدفء ودقة."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "National Library of Australia's Trove platform remains a global gold standard of citizen-verified open archives today.",
+          "es": "La plataforma Trove de la Biblioteca Nacional sigue siendo referente mundial de archivo abierto ciudadano hoy.",
+          "ar": "تبقى منصة تروف التابعة للمكتبة الوطنية نموذجاً عالمياً للأرشيف المفتوح المدقق مجتمعياً اليوم."
+        },
+        "observedMetric": null,
+        "source": "Trove National Library of Australia",
+        "sourceUrl": "https://trove.nla.gov.au/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "Trove National Library of Australia",
+          "url": "https://trove.nla.gov.au/",
+          "note": "World-leading community-corrected historical newspaper and book commons."
+        },
+        {
+          "title": "CSIRO Indigenous Science & Collaboration",
+          "url": "https://www.csiro.au/",
+          "note": "Upholding respectful Indigenous Knowledge partnerships across Australian regions."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Australia civic & scholarly review",
+        "es": "Abierto a revisión cívica en Australia",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Australia"
+      },
+      "status": "review_open"
+    },
+    "world": {
+      "id": "aus-world",
+      "door": "world",
+      "icon": "lamp",
+      "doorTitle": {
+        "en": "Public Good",
+        "es": "Bien Público",
+        "ar": "الصالح العام"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "CSIRO Science & Outback Care",
+        "es": "Ciencia CSIRO y cuidado interior",
+        "ar": "علوم سيرو ورعاية المناطق النائية"
+      },
+      "chipTitle": {
+        "en": "Coordinate bushfire alerts, Murray-Darling water, and rooftop solar…",
+        "es": "Coordinar alertas de fuego, cuenca Murray-Darling y solar",
+        "ar": "تنسيق إنذار الحرائق ومياه موراي-دارلينغ والشبكات الشمسية"
+      },
+      "title": {
+        "en": "BOM, bushfire & rooftop solar commons: safe grid balance",
+        "es": "BOM, fuego y solar doméstico: equilibrio seguro",
+        "ar": "الأرصاد والحرائق والشمس المنزلية: توازن شبكي آمن"
+      },
+      "summary": {
+        "en": "Millions of Australian rooftops export solar noon power while Black Summer bushfire smoke and floods strain interstate poles and wires.",
+        "es": "Millones de tejados exportan sol al mediodía mientras humo estival e inundaciones tensan redes entre estados.",
+        "ar": "تصدّر ملايين الأسطح الطاقة الشمسية ظهراً بينما ترهق حرائق الصيف والفيضانات الأعمدة والأسلاك بين الولايات."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Australia pairs massive household solar uptake and BOM hazard science with infrastructure (56.9) needing resilient storage upgrades.",
+        "es": "Australia combina enorme solar residencial y ciencia BOM con redes (56.9) que urgen mayor almacenamiento.",
+        "ar": "تجمع أستراليا بين انتشار الطاقة الشمسية وعلوم الأرصاد مع حاجة الشبكة (56.9) لترقية التخزين."
+      },
+      "shadowTag": "Power",
+      "binding": {
+        "primary": "governance",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "Transparent state-federal BOM warnings and fair neighborhood battery sharing",
+          "es": "Alertas transparentes BOM y baterías vecinales con reglas claras",
+          "ar": "تحذيرات أرصاد شفافة وتقاسم عادل لبطاريات الأحياء"
+        },
+        "safeguardChecklistIdx": 3
+      },
+      "atlasRefs": [
+        "SC-19",
+        "SC-21"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto watches South Australian town batteries stabilize afternoon solar peaks while rural CFA fire crews track live BOM wind shifts.",
+          "es": "Toto ve baterías vecinales en Australia del Sur estabilizar picos solares mientras bomberos CFA siguen vientos BOM.",
+          "ar": "يشاهد توتو بطاريات البلدات في جنوب أستراليا تثبت ذروة الشمس بينما تتابع فرق الإطفاء تحول رياح الأرصاد."
+        },
+        "totoLine": {
+          "en": "Toto: Solar towns & fire crews aligned.",
+          "es": "Toto: Solar vecinal y bomberos coordinados.",
+          "ar": "توتو: البلدات الشمسية وفرق الإطفاء متناغمة."
+        },
+        "transcript": {
+          "en": "Toto watches South Australian town batteries stabilize afternoon solar peaks while rural CFA fire crews track live BOM wind shifts.",
+          "es": "Toto ve baterías vecinales en Australia del Sur estabilizar picos solares mientras bomberos CFA siguen vientos BOM.",
+          "ar": "يشاهد توتو بطاريات البلدات في جنوب أستراليا تثبت ذروة الشمس بينما تتابع فرق الإطفاء تحول رياح الأرصاد."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Private solar aggregators throttle neighborhood rooftop panels arbitrarily without letting councils verify voltage fairness.",
+          "es": "Agregadores privados recortan paneles solares vecinales sin dejar auditar equidad de voltaje a los municipios.",
+          "ar": "تخفض شركات خاصة إنتاج الألواح الشمسية المنزلية دون تمكين المجالس المحلية من التحقق من عدالة التوزيع."
+        },
+        "transcript": {
+          "en": "Private solar aggregators throttle neighborhood rooftop panels arbitrarily without letting councils verify voltage fairness.",
+          "es": "Agregadores privados recortan paneles solares vecinales sin dejar auditar equidad de voltaje a los municipios.",
+          "ar": "تخفض شركات خاصة إنتاج الألواح الشمسية المنزلية دون تمكين المجالس المحلية من التحقق من عدالة التوزيع."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do Australian towns govern rooftop solar booms, Murray-Darling flows, and volunteer fire crews together?",
+          "es": "¿Cómo gobiernan juntas ciudades solares, cuencas fluviales y bomberos voluntarios en Australia?",
+          "ar": "كيف تدير البلدات الأسترالية طفرة الشمس المنزلي وتدفق الأنهار وفرق الإطفاء التطوعية معاً؟"
+        },
+        "transcript": {
+          "en": "How do Australian towns govern rooftop solar booms, Murray-Darling flows, and volunteer fire crews together?",
+          "es": "¿Cómo gobiernan juntas ciudades solares, cuencas fluviales y bomberos voluntarios en Australia?",
+          "ar": "كيف تدير البلدات الأسترالية طفرة الشمس المنزلي وتدفق الأنهار وفرق الإطفاء التطوعية معاً؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Keep BOM fire-weather warnings and river gauge public data 100% open.",
+              "es": "Mantener 100 % gratuitos y abiertos avisos de fuego y ríos del BOM.",
+              "ar": "إبقاء تحذيرات حرائق الأرصاد ومقاييس الأنهار عامة ومجانية تماماً."
+            },
+            "light": "Clarity",
+            "shadow": "Power"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Invest in community neighborhood batteries sharing solar buffers fairly.",
+              "es": "Invertir en baterías de barrio compartidas con equidad vecinal.",
+              "ar": "الاستثمار في بطاريات أحياء مجتمعية توزع الفائض بعدالة."
+            },
+            "light": "Fairness",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Back Rural Fire & SES volunteer radio networks ahead of summer storms.",
+              "es": "Reforzar redes de radio de voluntarios Rural Fire y SES ante verano.",
+              "ar": "دعم شبكات راديو متطوعي الإطفاء والطوارئ قبل عواصف الصيف."
+            },
+            "light": "Capability",
+            "shadow": "Dependence"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Combining millions of household solar roofs with community batteries and volunteer RFS/CFA brigades builds genuine grid democracy.",
+          "es": "Combinar millones de tejados solares con baterías de barrio y voluntarios RFS/CFA crea democracia eléctrica.",
+          "ar": "يبني دمج ملايين الأسطح الشمسية ببطاريات الأحياء وفرق المتطوعين ديمقراطية طاقية حقيقية."
+        },
+        "actionCardTitle": {
+          "en": "Bookmark BOM fire & flood warnings for your postcode",
+          "es": "Guarda avisos BOM de incendios e inundaciones locales",
+          "ar": "احفظ تنبيهات الأرصاد للحرائق والفيضانات لمنطقتك"
+        },
+        "actionCardStep": {
+          "en": "Check bom.gov.au warnings and confirm your household bushfire/flood plan and offline battery radio before summer peaks.",
+          "es": "Revisa alertas en bom.gov.au y confirma tu plan familiar de incendios o riadas antes del verano.",
+          "ar": "راجع تحذيرات bom.gov.au وتأكد من خطة أسرتك للحرائق أو السيول مع راديو بطاريات."
+        },
+        "pledgeLabel": {
+          "en": "I'll back community batteries & open BOM safety",
+          "es": "Apoyaré baterías comunitarias y avisos abiertos BOM",
+          "ar": "سأدعم بطاريات المجتمع وإنذارات الأرصاد المفتوحة"
+        },
+        "transcript": {
+          "en": "Combining millions of household solar roofs with community batteries and volunteer RFS/CFA brigades builds genuine grid democracy.",
+          "es": "Combinar millones de tejados solares con baterías de barrio y voluntarios RFS/CFA crea democracia eléctrica.",
+          "ar": "يبني دمج ملايين الأسطح الشمسية ببطاريات الأحياء وفرق المتطوعين ديمقراطية طاقية حقيقية."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Bureau of Meteorology (BOM) and CSIRO guide Australia's clean-grid storage and severe fire forecasting today.",
+          "es": "BOM y CSIRO guían hoy el almacenamiento limpio en red y previsión extrema de incendios en Australia.",
+          "ar": "يقود مكتب الأرصاد ومنظمة سيرو اليوم التخطيط لتخزين الشبكة والتنبؤ بالحرائق الشديدة."
+        },
+        "observedMetric": null,
+        "source": "BOM Severe Weather & Fire Alerts",
+        "sourceUrl": "https://www.bom.gov.au/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "BOM Severe Weather & Fire Alerts",
+          "url": "https://www.bom.gov.au/",
+          "note": "Universal open emergency weather tracking across mainland Australia and Tasmania."
+        },
+        {
+          "title": "CSIRO Grid & Neighborhood Storage",
+          "url": "https://www.csiro.au/",
+          "note": "Researching equitable rooftop-solar integration and regional battery resilience."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Australia civic & scholarly review",
+        "es": "Abierto a revisión cívica en Australia",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Australia"
+      },
+      "status": "review_open"
+    }
+  }
+}

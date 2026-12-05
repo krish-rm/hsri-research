@@ -1,0 +1,971 @@
+{
+  "iso": "SWE",
+  "countryName": "Sweden",
+  "countryTradition": {
+    "traditionLabel": {
+      "en": "Offentlighetsprincipen & Folkbildning",
+      "es": "Acceso público y educación Folkbildning",
+      "ar": "مبدأ العلنية وتعليم فولكبيلدنينغ"
+    },
+    "era": "living",
+    "originRegion": {
+      "en": "Sweden",
+      "es": "Suecia",
+      "ar": "السويد"
+    },
+    "originNote": {
+      "en": "Sweden roots readiness in the 1766 Principle of Public Access (Offentlighetsprincipen), Folkbildning study circles, and civil-defense planning.",
+      "es": "Suecia basa su preparación en el acceso público de 1766, círculos de estudio Folkbildning y protección civil abierta.",
+      "ar": "تؤصّل السويد جاهزيتها في مبدأ علنية الوثائق منذ 1766 وحلقات التعلم الشعبي والدفاع المدني."
+    },
+    "sources": [
+      {
+        "title": "Swedish Parliament (Sveriges Riksdag)",
+        "url": "https://www.riksdagen.se/",
+        "note": "Stewards the 1766 Freedom of the Press Act and Principle of Public Access."
+      },
+      {
+        "title": "Swedish Civil Defence and Resilience Agency (MCF / formerly MSB)",
+        "url": "https://www.mcf.se/",
+        "note": "Coordinates national civil preparedness and household crisis brochures."
+      }
+    ]
+  },
+  "domains": {
+    "mysteries": {
+      "id": "swe-mysteries",
+      "door": "mysteries",
+      "icon": "chalkboard",
+      "doorTitle": {
+        "en": "Open Problems",
+        "es": "Problemas Abiertos",
+        "ar": "مشكلات مفتوحة"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Offentlighetsprincipen & Folkbildning",
+        "es": "Acceso público y educación Folkbildning",
+        "ar": "مبدأ العلنية وتعليم فولكبيلدنينغ"
+      },
+      "chipTitle": {
+        "en": "Track Baltic Sea oxygen recovery with open hydrological stations",
+        "es": "Seguir oxígeno del Báltico con estaciones abiertas",
+        "ar": "رصد تعافي أكسجين بحر البلطيق بمحطات مفتوحة"
+      },
+      "title": {
+        "en": "Baltic water balance: models checked by open gauges",
+        "es": "Balance del Báltico: modelos verificados con medidores",
+        "ar": "توازن بحر البلطيق: نماذج تُفحص بمقاييس مفتوحة"
+      },
+      "summary": {
+        "en": "Basin forecasts track every Baltic plume — until coastal towns stop funding physical oxygen sensors.",
+        "es": "Los pronósticos siguen cada corriente — hasta reducir la financiación de sensores físicos.",
+        "ar": "تتبع النماذج كل تيار — حتى يتراجع تمويل مجسات الأكسجين الفيزيائية الساحلية."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "SMHI combines ocean buoys and climate models today; physical coastal gauges stay indispensable for verification.",
+        "es": "SMHI combina boyas y modelos hoy; los medidores físicos siguen siendo indispensables.",
+        "ar": "تجمع هيئة SMHI العوامات والنماذج اليوم، وتبقى القياسات الميدانية أساسية للتحقق."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "discernment",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "Open scientific verification of marine forecasts against public SMHI field measurements",
+          "es": "Verificación científica abierta frente a mediciones de campo de SMHI",
+          "ar": "التدقيق العلمي المفتوح لتوقعات البحر عبر قياسات SMHI الميدانية"
+        },
+        "safeguardChecklistIdx": 2
+      },
+      "atlasRefs": [
+        "SC-06",
+        "SC-20"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto connects Baltic river inflows, salinity, and wind patterns to spot coastal dead zones months ahead.",
+          "es": "Toto conecta ríos bálticos, salinidad y vientos para prever zonas sin oxígeno meses antes.",
+          "ar": "يربط توتو مصبات الأنهار والملوحة والرياح لرصد المناطق المختنقة قبل أشهر."
+        },
+        "totoLine": {
+          "en": "Toto: Baltic circulation mapped.",
+          "es": "Toto: Circulación báltica trazada.",
+          "ar": "توتو: رُسمت حركة بحر البلطيق."
+        },
+        "transcript": {
+          "en": "Toto connects Baltic river inflows, salinity, and wind patterns to spot coastal dead zones months ahead.",
+          "es": "Toto conecta ríos bálticos, salinidad y vientos para prever zonas sin oxígeno meses antes.",
+          "ar": "يربط توتو مصبات الأنهار والملوحة والرياح لرصد المناطق المختنقة قبل أشهر."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Automated dashboard projections mask calibration gaps after budget cuts retire three physical hydrographic vessels.",
+          "es": "Los paneles automáticos ocultan brechas tras recortar tres buques hidrográficos físicos.",
+          "ar": "تخفي اللوحات الآلية فجوات المعايرة بعد إيقاف ثلاث سفن مسح مائي."
+        },
+        "transcript": {
+          "en": "Automated dashboard projections mask calibration gaps after budget cuts retire three physical hydrographic vessels.",
+          "es": "Los paneles automáticos ocultan brechas tras recortar tres buques hidrográficos físicos.",
+          "ar": "تخفي اللوحات الآلية فجوات المعايرة بعد إيقاف ثلاث سفن مسح مائي."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do environmental forecasts stay accurate as monitoring scales?",
+          "es": "¿Cómo mantienen precisión las previsiones ambientales?",
+          "ar": "كيف تحافظ التوقعات البيئية على دقتها مع التوسع الرقمي؟"
+        },
+        "transcript": {
+          "en": "How do environmental forecasts stay accurate as monitoring scales?",
+          "es": "¿Cómo mantienen precisión las previsiones ambientales?",
+          "ar": "كيف تحافظ التوقعات البيئية على دقتها مع التوسع الرقمي؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Keep physical research vessels and coastal station data legally public.",
+              "es": "Mantener buques de medición y estaciones abiertas por ley.",
+              "ar": "حماية سفن المسح الميداني وعلنية محطات السواحل بالقانون."
+            },
+            "light": "Foresight",
+            "shadow": "Truth"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Pair every Baltic forecast map with direct links to raw SMHI files.",
+              "es": "Enlazar cada mapa con los archivos crudos de SMHI.",
+              "ar": "ربط كل خريطة تنبؤ بالملفات الخام للرصد الجوي."
+            },
+            "light": "Clarity",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Engage local archipelago schools in water sampling circles.",
+              "es": "Sumar escuelas del archipiélago en círculos de muestreo.",
+              "ar": "إشراك مدارس الأرخبيل في حلقات فحص المياه."
+            },
+            "light": "Capability",
+            "shadow": "Dependence"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Sweden's Royal Academy and SMHI pair open models with public records under Offentlighetsprincipen so independent scientists audit every sea curve.",
+          "es": "La Academia y SMHI unen modelos con archivos públicos para que cualquiera audite los datos.",
+          "ar": "تجمع الأكاديمية الملكية و SMHI النماذج بالسجلات العلنية ليدقق الباحثون كل منحنى."
+        },
+        "actionCardTitle": {
+          "en": "Look up one open environmental dataset directly",
+          "es": "Consulta directamente un dato ambiental público",
+          "ar": "اطلع مباشرة على قاعدة بيانات بيئية مفتوحة"
+        },
+        "actionCardStep": {
+          "en": "Visit your national weather or water agency and download or inspect one raw station table.",
+          "es": "Visita tu agencia climática o hídrica nacional y revisa una tabla real de estación.",
+          "ar": "زر موقع هيئة الأرصاد أو المياه الوطنية وعاين جدول محطة رصد خام."
+        },
+        "pledgeLabel": {
+          "en": "I'll verify environmental claims via raw station records",
+          "es": "Contrastaré datos ambientales en registros reales",
+          "ar": "سأتحقق من الأخبار البيئية عبر السجلات الخام"
+        },
+        "transcript": {
+          "en": "Sweden's Royal Academy and SMHI pair open models with public records under Offentlighetsprincipen so independent scientists audit every sea curve.",
+          "es": "La Academia y SMHI unen modelos con archivos públicos para que cualquiera audite los datos.",
+          "ar": "تجمع الأكاديمية الملكية و SMHI النماذج بالسجلات العلنية ليدقق الباحثون كل منحنى."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "SMHI publishes hydrological datasets openly under Swedish transparency rules today.",
+          "es": "SMHI publica datos hidrológicos abiertos bajo la transparencia sueca hoy.",
+          "ar": "تنشر SMHI البيانات المائية علناً وفق قواعد الشفافية السويدية اليوم."
+        },
+        "observedMetric": null,
+        "source": "Swedish Meteorological and Hydrological Institute (SMHI)",
+        "sourceUrl": "https://www.smhi.se/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "Swedish Meteorological and Hydrological Institute (SMHI)",
+          "url": "https://www.smhi.se/",
+          "note": "Publishes open Baltic marine, hydrology, and climate station series."
+        },
+        {
+          "title": "Royal Swedish Academy of Sciences (KVA)",
+          "url": "https://www.kva.se/",
+          "note": "Supports independent marine, climate, and Baltic ecosystem research."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Sweden civic & scholarly review",
+        "es": "Abierto a revisión cívica en Sweden",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Sweden"
+      },
+      "status": "review_open"
+    },
+    "gadgets": {
+      "id": "swe-gadgets",
+      "door": "gadgets",
+      "icon": "pocket",
+      "doorTitle": {
+        "en": "Everyday Technologies",
+        "es": "Tecnologías Cotidianas",
+        "ar": "تقنيات يومية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Offentlighetsprincipen & Folkbildning",
+        "es": "Acceso público y educación Folkbildning",
+        "ar": "مبدأ العلنية وتعليم فولكبيلدنينغ"
+      },
+      "chipTitle": {
+        "en": "Keep printed crisis guides and radios beside smartphone alerts",
+        "es": "Guías impresas y radio junto a las alertas del móvil",
+        "ar": "إبقاء الأدلة المطبوعة والمذياع بجانب تنبيهات الهاتف"
+      },
+      "title": {
+        "en": "If crisis comes: paper booklet behind instant alerts",
+        "es": "Si llega la crisis: folleto en papel tras las alertas",
+        "ar": "إذا حلت الأزمة: الكتيب الورقي خلف التنبيهات الفورية"
+      },
+      "summary": {
+        "en": "Phones flash civil warnings across Sweden instantly — until power cuts silence towers in rural forest counties.",
+        "es": "Los móviles avisan en segundos — hasta que un corte eléctrico silencia antenas rurales.",
+        "ar": "تومض الهواتف بالتحذيرات فوراً — حتى يقطع انقطاع الكهرباء أبراج الغابات النائية."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Sweden mails printed preparedness booklets to every home while holding 1,200h offline buffers.",
+        "es": "Suecia reparte manuales impresos en cada hogar y sostiene 1.200 h autónomas.",
+        "ar": "توزع السويد كتيبات الاستعداد الورقية على كل منزل مع صمود 1200 ساعة دون اتصال."
+      },
+      "shadowTag": "Dependence",
+      "binding": {
+        "primary": "t_half",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "Offline household radio, paper crisis handbook, and backup battery capacity (1,200h baseline)",
+          "es": "Radio doméstica, manual impreso y reserva offline (1.200 h base)",
+          "ar": "مذياع منزلي وكتيب طوارئ ورقي واحتياطي بطاريات"
+        },
+        "safeguardChecklistIdx": 0
+      },
+      "atlasRefs": [
+        "SC-19",
+        "SC-20"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto links emergency weather feeds to municipal water, clinic, and shelter displays across northern counties.",
+          "es": "Toto enlaza alertas climáticas con agua, clínicas y refugios en provincias del norte.",
+          "ar": "يربط توتو تنبيهات الطقس بإمدادات المياه والعيادات والملاجئ في المقاطعات الشمالية."
+        },
+        "totoLine": {
+          "en": "Toto: Crisis alerts synced.",
+          "es": "Toto: Alertas sincronizadas.",
+          "ar": "توتو: التنبيهات متزامنة."
+        },
+        "transcript": {
+          "en": "Toto links emergency weather feeds to municipal water, clinic, and shelter displays across northern counties.",
+          "es": "Toto enlaza alertas climáticas con agua, clínicas y refugios en provincias del norte.",
+          "ar": "يربط توتو تنبيهات الطقس بإمدادات المياه والعيادات والملاجئ في المقاطعات الشمالية."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Households assume phones hold every instruction and discard the paper crisis booklet before an autumn storm cuts grid substations.",
+          "es": "Los hogares confían solo en el móvil y desechan el folleto antes de una tormenta otoñal.",
+          "ar": "يفترض السكان أن الهاتف يحفظ كل التعليمات ويهملون الكتيب الورقي قبل عاصفة الخريف."
+        },
+        "transcript": {
+          "en": "Households assume phones hold every instruction and discard the paper crisis booklet before an autumn storm cuts grid substations.",
+          "es": "Los hogares confían solo en el móvil y desechan el folleto antes de una tormenta otoñal.",
+          "ar": "يفترض السكان أن الهاتف يحفظ كل التعليمات ويهملون الكتيب الورقي قبل عاصفة الخريف."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do printed booklets and smart apps work best together?",
+          "es": "¿Cómo conviven mejor los folletos impresos y las apps?",
+          "ar": "كيف يعمل الكتيب المطبوع والتطبيق الذكي معاً بأفضل صورة؟"
+        },
+        "transcript": {
+          "en": "How do printed booklets and smart apps work best together?",
+          "es": "¿Cómo conviven mejor los folletos impresos y las apps?",
+          "ar": "كيف يعمل الكتيب المطبوع والتطبيق الذكي معاً بأفضل صورة؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Keep the physical preparedness guide, cash, water, and FM radio at home.",
+              "es": "Guardar la guía física, efectivo, agua y radio FM en casa.",
+              "ar": "الاحتفاظ بالدليل المطبوع والنقد والماء ومذياع FM في البيت."
+            },
+            "light": "Capability",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Ensure local shelter maps appear on public noticeboards, not only apps.",
+              "es": "Mostrar mapas de refugios en tablones físicos del barrio.",
+              "ar": "عرض خرائط الملاجئ على اللوحات العامة لا التطبيقات فقط."
+            },
+            "light": "Fairness",
+            "shadow": "Power"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Test emergency sirens and battery radio broadcasts regularly.",
+              "es": "Probar sirenas de aviso y emisoras de emergencia con regularidad.",
+              "ar": "اختبار صفارات الإنذار وبث الإذاعة الاحتياطية بانتظام."
+            },
+            "light": "Foresight",
+            "shadow": "Control"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Sweden's printed civil-preparedness guide proves simple paper and crank-radio habits remain the finest partner to fast digital warnings.",
+          "es": "La guía impresa sueca demuestra que el papel y la radio completan los avisos rápidos.",
+          "ar": "يثبت دليل الاستعداد الورقي السويدي أن الورق والمذياع هما الشريك الأوثق للتنبيهات السريعة."
+        },
+        "actionCardTitle": {
+          "en": "Keep one printed emergency sheet and FM radio ready",
+          "es": "Ten a mano una hoja impresa y radio FM",
+          "ar": "احتفظ بورقة طوارئ مطبوعة ومذياع FM"
+        },
+        "actionCardStep": {
+          "en": "Print or write key clinic numbers, shelter addresses, and emergency FM stations on one card near your doorway.",
+          "es": "Escribe o imprime teléfonos médicos, refugios y emisoras FM de emergencia en una tarjeta.",
+          "ar": "دوّن أرقام العيادات وعناوين الملاجئ وترددات الإذاعة على بطاقة قرب باب المنزل."
+        },
+        "pledgeLabel": {
+          "en": "I'll keep a printed emergency card at home",
+          "es": "Tendré una ficha de emergencia impresa en casa",
+          "ar": "سأحتفظ ببطاقة طوارئ مطبوعة في بيتي"
+        },
+        "transcript": {
+          "en": "Sweden's printed civil-preparedness guide proves simple paper and crank-radio habits remain the finest partner to fast digital warnings.",
+          "es": "La guía impresa sueca demuestra que el papel y la radio completan los avisos rápidos.",
+          "ar": "يثبت دليل الاستعداد الورقي السويدي أن الورق والمذياع هما الشريك الأوثق للتنبيهات السريعة."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Sweden distributes physical crisis preparedness guides nationally via MCF (formerly MSB).",
+          "es": "Suecia distribuye guías impresas de preparación civil en todo el país mediante MCF.",
+          "ar": "توزع السويد أدلة الاستعداد المطبوعة وطنياً عبر وكالة الطوارئ المدنية."
+        },
+        "observedMetric": null,
+        "source": "Swedish Civil Defence and Resilience Agency (MCF)",
+        "sourceUrl": "https://www.mcf.se/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "Swedish Civil Defence and Resilience Agency (MCF)",
+          "url": "https://www.mcf.se/",
+          "note": "Issues national household crisis readiness booklets and resilience standards."
+        },
+        {
+          "title": "Sweden.se — Society & Preparedness",
+          "url": "https://sweden.se/",
+          "note": "Official overview of Swedish civic trust and total-defense culture."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Sweden civic & scholarly review",
+        "es": "Abierto a revisión cívica en Sweden",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Sweden"
+      },
+      "status": "review_open"
+    },
+    "epic": {
+      "id": "swe-epic",
+      "door": "epic",
+      "icon": "eye",
+      "doorTitle": {
+        "en": "Transformative Powers",
+        "es": "Poderes Transformadores",
+        "ar": "قدرات تحولية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Offentlighetsprincipen & Folkbildning",
+        "es": "Acceso público y educación Folkbildning",
+        "ar": "مبدأ العلنية وتعليم فولكبيلدنينغ"
+      },
+      "chipTitle": {
+        "en": "Steer workplace AI shifts through Folkbildning study circles",
+        "es": "Guiar cambios laborales con círculos Folkbildning",
+        "ar": "توجيه تحولات العمل عبر حلقات التعلم الشعبي"
+      },
+      "title": {
+        "en": "Folkbildning transition: study circles for rapid job shifts",
+        "es": "Transición Folkbildning: círculos de estudio ante cambios rápidos",
+        "ar": "تحول فولكبيلدنينغ: حلقات تعلم لمواكبة تغير الوظائف"
+      },
+      "summary": {
+        "en": "Automated logistics and code tools lift Stockholm productivity — until mid-career workers seek fast bridges into new fields.",
+        "es": "La automatización eleva la productividad — hasta que trabajadores medios buscan puentes hacia nuevos oficios.",
+        "ar": "ترفع الأتمتة الإنتاجية في ستوكهولم — حتى يحتاج العاملون إلى جسور سريعة لمهن جديدة."
+      },
+      "honestyLabel": "Possible soon",
+      "honestyNote": {
+        "en": "Sweden meets 5/5 core safeguards; post-automation job elasticity (P8) remains its primary tight margin.",
+        "es": "Suecia cumple 5/5 salvaguardas; la adaptación laboral futura es su principal margen estrecho.",
+        "ar": "تحقق السويد 5/5 ضوابط؛ وتبقى مرونة الوظائف والميزانيات التحدي الأضيق."
+      },
+      "shadowTag": "Power",
+      "binding": {
+        "primary": "p8_post_labor",
+        "secondary": "governance",
+        "dependencyLabel": {
+          "en": "Livelihood elasticity and adult education access when automation reshapes office work",
+          "es": "Elasticidad laboral y educación adulta cuando cambia el trabajo de oficina",
+          "ar": "مرونة سبل العيش وإتاحة تعليم الكبار عند تغير العمل المكتبي"
+        },
+        "safeguardChecklistIdx": 4
+      },
+      "atlasRefs": [
+        "SC-19",
+        "SC-23"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto clears routine municipal forms across towns while adult study circles redesign workflows with local workers.",
+          "es": "Toto agiliza trámites municipales mientras círculos de adultos rediseñan procesos junto a empleados.",
+          "ar": "ينجز توتو المعاملات الروتينية بينما تعيد حلقات الكبار تصميم سير العمل مع الموظفين."
+        },
+        "totoLine": {
+          "en": "Toto: Study circle briefs ready.",
+          "es": "Toto: Guías del círculo listas.",
+          "ar": "توتو: مواد حلقة الدراسة جاهزة."
+        },
+        "transcript": {
+          "en": "Toto clears routine municipal forms across towns while adult study circles redesign workflows with local workers.",
+          "es": "Toto agiliza trámites municipales mientras círculos de adultos rediseñan procesos junto a empleados.",
+          "ar": "ينجز توتو المعاملات الروتينية بينما تعيد حلقات الكبار تصميم سير العمل مع الموظفين."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Remote platforms deploy automated scheduling across clinics and warehouses before Swedish labor councils agree on worker pacing.",
+          "es": "Plataformas externas imponen horarios automáticos antes de pactar ritmos con los consejos laborales.",
+          "ar": "تفرض منصات بعيدة جداول آلية في العيادات والمستودعات قبل اتفاق النقابات على الإيقاع."
+        },
+        "transcript": {
+          "en": "Remote platforms deploy automated scheduling across clinics and warehouses before Swedish labor councils agree on worker pacing.",
+          "es": "Plataformas externas imponen horarios automáticos antes de pactar ritmos con los consejos laborales.",
+          "ar": "تفرض منصات بعيدة جداول آلية في العيادات والمستودعات قبل اتفاق النقابات على الإيقاع."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do study circles and labor councils keep workers steering automation?",
+          "es": "¿Cómo mantienen los círculos laborales el timón ante la automatización?",
+          "ar": "كيف تبقي حلقات الدراسة والنقابات العمال في مقعد القيادة؟"
+        },
+        "transcript": {
+          "en": "How do study circles and labor councils keep workers steering automation?",
+          "es": "¿Cómo mantienen los círculos laborales el timón ante la automatización?",
+          "ar": "كيف تبقي حلقات الدراسة والنقابات العمال في مقعد القيادة؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Fund peer-led Folkbildning AI literacy circles in every municipality.",
+              "es": "Financiar círculos vecinales de comprensión tecnológica en cada municipio.",
+              "ar": "تمويل حلقات تعلم شعبي بقيادة الأقران في كل بلدية."
+            },
+            "light": "Wisdom",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Require co-determination talks before deploying workplace scoring software.",
+              "es": "Exigir diálogo laboral previo antes de medir ritmos con software.",
+              "ar": "اشتراط تشاور مهني مسبق قبل تشغيل برامج التقييم."
+            },
+            "light": "Fairness",
+            "shadow": "Power"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Tie transition stipends cleanly to multi-month study leaves.",
+              "es": "Vincular becas de transición a licencias de estudio de varios meses.",
+              "ar": "ربط منح التحول المهني بإجازات دراسية لعدة أشهر."
+            },
+            "light": "Capability",
+            "shadow": "Control"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Sweden's century-old Folkbildning study circles turn unfamiliar technology into a calm shared inquiry rather than private anxiety.",
+          "es": "Los círculos Folkbildning convierten nuevas tecnologías en indagación compartida y serena.",
+          "ar": "تحوّل حلقات التعلم الشعبي السويدية التقنية الجديدة إلى بحث جماعي هادئ."
+        },
+        "actionCardTitle": {
+          "en": "Start or join a peer learning circle on new tools",
+          "es": "Únete o crea un grupo entre pares sobre nuevas herramientas",
+          "ar": "شارك أو أنشئ حلقة تعلم بين الأقران"
+        },
+        "actionCardStep": {
+          "en": "Invite three colleagues or neighbors to compare how automated tools affect your work and what should stay human.",
+          "es": "Invita a tres colegas o vecinos a conversar qué tareas deben seguir siendo humanas.",
+          "ar": "ادعُ ثلاثة زملاء أو جيران لمناقشة ما يجب أن يبقى بشرياً في عملكم."
+        },
+        "pledgeLabel": {
+          "en": "I'll learn and evaluate new tools with peers",
+          "es": "Aprenderé y evaluaré nuevas herramientas en grupo",
+          "ar": "سأتعلم وأقيّم الأدوات الجديدة مع أقراني"
+        },
+        "transcript": {
+          "en": "Sweden's century-old Folkbildning study circles turn unfamiliar technology into a calm shared inquiry rather than private anxiety.",
+          "es": "Los círculos Folkbildning convierten nuevas tecnologías en indagación compartida y serena.",
+          "ar": "تحوّل حلقات التعلم الشعبي السويدية التقنية الجديدة إلى بحث جماعي هادئ."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Possible soon",
+        "reason": {
+          "en": "Sweden pairs 1,200h resilience with active adult transition support; collective bargaining guards P8.",
+          "es": "Suecia une 1.200 h de resiliencia con formación adulta y pacto laboral activo.",
+          "ar": "تجمع السويد صمود 1200 ساعة مع دعم تعليم الكبار والمفاوضة الجماعية."
+        },
+        "observedMetric": null,
+        "source": "Sweden.se — Education & Folkbildning",
+        "sourceUrl": "https://sweden.se/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "Sweden.se — Education & Folkbildning",
+          "url": "https://sweden.se/",
+          "note": "Overview of Sweden's non-formal adult study circles and civic participation."
+        },
+        {
+          "title": "Sveriges Riksdag — Labour & Transparency Framework",
+          "url": "https://www.riksdagen.se/",
+          "note": "Legislative basis for co-determination and open public oversight."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Sweden civic & scholarly review",
+        "es": "Abierto a revisión cívica en Sweden",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Sweden"
+      },
+      "status": "review_open"
+    },
+    "movie": {
+      "id": "swe-movie",
+      "door": "movie",
+      "icon": "frame",
+      "doorTitle": {
+        "en": "Culture & Creativity",
+        "es": "Cultura y Creatividad",
+        "ar": "الثقافة والإبداع"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Offentlighetsprincipen & Folkbildning",
+        "es": "Acceso público y educación Folkbildning",
+        "ar": "مبدأ العلنية وتعليم فولكبيلدنينغ"
+      },
+      "chipTitle": {
+        "en": "Verify news and archives through 1766 public-access rules",
+        "es": "Verificar prensa y archivos con acceso público desde 1766",
+        "ar": "توثيق الأخبار والأرشيف بقواعد العلنية منذ 1766"
+      },
+      "title": {
+        "en": "Kungliga biblioteket & press commons: checking the source",
+        "es": "Biblioteca Real y prensa abierta: comprobar la fuente",
+        "ar": "المكتبة الملكية ومشاع الصحافة: التحقق من المصدر"
+      },
+      "summary": {
+        "en": "Synthetic news clips mimic Swedish public broadcasts — until citizens demand cryptographic and archival source trails.",
+        "es": "Clips sintéticos imitan noticieros suecos — hasta exigir trazabilidad pública en archivo.",
+        "ar": "تحاكي المقاطع الآلية نشرات الأخبار السويدية — حتى يطالب المواطنون بسلسلة التوثيق."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Kungliga biblioteket preserves centuries of Swedish print and film under the world's oldest press-access law.",
+        "es": "Kungliga biblioteket conserva siglos de prensa y cine bajo la ley de acceso público de 1766.",
+        "ar": "تحفظ المكتبة الملكية قروناً من الصحافة والسينما بموجب أقدم قانون علنية في العالم."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "discernment",
+        "secondary": "governance",
+        "dependencyLabel": {
+          "en": "Public discernment and archival verification against synthetic media clips",
+          "es": "Discernimiento público y verificación documental frente a medios sintéticos",
+          "ar": "التمييز العام والتدقيق الأرشيفي أمام المقاطع المصطنعة"
+        },
+        "safeguardChecklistIdx": 2
+      },
+      "atlasRefs": [
+        "SC-04",
+        "SC-20"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto links historic cinema newsreels and parliament speeches to original manuscripts at Kungliga biblioteket.",
+          "es": "Toto conecta noticieros históricos y discursos con actas originales en la Biblioteca Real.",
+          "ar": "يربط توتو الأرشيف السينمائي والخطابات البرلمانية بالوثائق الأصلية في المكتبة الملكية."
+        },
+        "totoLine": {
+          "en": "Toto: Newsreel trace verified.",
+          "es": "Toto: Traza fílmica verificada.",
+          "ar": "توتو: تم التحقق من الشريط الإخباري."
+        },
+        "transcript": {
+          "en": "Toto links historic cinema newsreels and parliament speeches to original manuscripts at Kungliga biblioteket.",
+          "es": "Toto conecta noticieros históricos y discursos con actas originales en la Biblioteca Real.",
+          "ar": "يربط توتو الأرشيف السينمائي والخطابات البرلمانية بالوثائق الأصلية في المكتبة الملكية."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "A slick viral video splices fabricated quotes onto a familiar public archivist; viewers share it before checking the KB catalog.",
+          "es": "Un video viral pega citas falsas a un archivo conocido y circula antes de comprobar el catálogo.",
+          "ar": "يركّب فيديو متداول اقتباسات ملفقة على لقطة معروفة وينتشر قبل مراجعة الفهرس."
+        },
+        "transcript": {
+          "en": "A slick viral video splices fabricated quotes onto a familiar public archivist; viewers share it before checking the KB catalog.",
+          "es": "Un video viral pega citas falsas a un archivo conocido y circula antes de comprobar el catálogo.",
+          "ar": "يركّب فيديو متداول اقتباسات ملفقة على لقطة معروفة وينتشر قبل مراجعة الفهرس."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do public archives defend shared truth against synthetic remixes?",
+          "es": "¿Cómo defienden los archivos públicos la verdad ante remezclas sintéticas?",
+          "ar": "كيف تحمي الأرشيفات العامة الحقيقة المشتركة أمام التزييف السهل؟"
+        },
+        "transcript": {
+          "en": "How do public archives defend shared truth against synthetic remixes?",
+          "es": "¿Cómo defienden los archivos públicos la verdad ante remezclas sintéticas?",
+          "ar": "كيف تحمي الأرشيفات العامة الحقيقة المشتركة أمام التزييف السهل؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Anchor every official clip to open public-record hashes in national libraries.",
+              "es": "Anclar cada clip oficial a registros públicos en la biblioteca nacional.",
+              "ar": "ربط كل مقطع رسمي بسجل مفتوح موثق في المكتبة الوطنية."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Teach source tracing in school media classes and study circles.",
+              "es": "Enseñar rastreo de fuentes en escuelas y círculos vecinales.",
+              "ar": "تعليم تتبع المصادر في المدارس وحلقات الدراسة."
+            },
+            "light": "Wisdom",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Preserve original unedited film masters offline in physical vaults.",
+              "es": "Conservar copias fílmicas originales intactas en bóvedas físicas.",
+              "ar": "حفظ النسخ الأصلية غير المعدلة في خزائن مادية."
+            },
+            "light": "Foresight",
+            "shadow": "Control"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Under Sweden's 1766 Principle of Public Access, anyone can ask to see the primary record behind any public statement.",
+          "es": "Bajo el principio de 1766, cualquier persona puede pedir y verificar el acta original.",
+          "ar": "بموجب مبدأ العلنية منذ 1766، يحق لأي فرد طلب السجل الأصلي والتحقق منه."
+        },
+        "actionCardTitle": {
+          "en": "Trace one dramatic quote back to its original recording",
+          "es": "Rastrea una cita llamativa hasta su grabación original",
+          "ar": "تتبع اقتباساً مثيراً حتى تسجيله الأصلي"
+        },
+        "actionCardStep": {
+          "en": "Before sharing a viral clip or quote, locate the primary speech, archive record, or press transcript behind it.",
+          "es": "Antes de compartir una cita viral, localiza el discurso completo o acta oficial de origen.",
+          "ar": "قبل مشاركة أي مقطع متداول، ابحث عن الخطاب الكامل أو الوثيقة الأصلية."
+        },
+        "pledgeLabel": {
+          "en": "I'll trace viral clips to primary records",
+          "es": "Rastrearé citas virales hasta su fuente",
+          "ar": "سأتتبع المقاطع المتداولة إلى مصادرها الأصلية"
+        },
+        "transcript": {
+          "en": "Under Sweden's 1766 Principle of Public Access, anyone can ask to see the primary record behind any public statement.",
+          "es": "Bajo el principio de 1766, cualquier persona puede pedir y verificar el acta original.",
+          "ar": "بموجب مبدأ العلنية منذ 1766، يحق لأي فرد طلب السجل الأصلي والتحقق منه."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Kungliga biblioteket maintains Sweden's legal deposit media archive for public inspection today.",
+          "es": "Kungliga biblioteket mantiene hoy el archivo legal de prensa y cine abierto al público.",
+          "ar": "تتيح المكتبة الملكية اليوم أرشيف الصحافة والأفلام للتحقق العام."
+        },
+        "observedMetric": null,
+        "source": "National Library of Sweden (Kungliga biblioteket)",
+        "sourceUrl": "https://www.kb.se/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "National Library of Sweden (Kungliga biblioteket)",
+          "url": "https://www.kb.se/",
+          "note": "Custodian of Sweden's legal deposit print, audio, and audiovisual collections."
+        },
+        {
+          "title": "Sveriges Riksdag — 1766 Freedom of the Press Act",
+          "url": "https://www.riksdagen.se/",
+          "note": "Constitutional public right to inspect official records."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Sweden civic & scholarly review",
+        "es": "Abierto a revisión cívica en Sweden",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Sweden"
+      },
+      "status": "review_open"
+    },
+    "world": {
+      "id": "swe-world",
+      "door": "world",
+      "icon": "lamp",
+      "doorTitle": {
+        "en": "Public Good",
+        "es": "Bien Público",
+        "ar": "الصالح العام"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Offentlighetsprincipen & Folkbildning",
+        "es": "Acceso público y educación Folkbildning",
+        "ar": "مبدأ العلنية وتعليم فولكبيلدنينغ"
+      },
+      "chipTitle": {
+        "en": "Keep municipal decisions auditable under Offentlighetsprincipen",
+        "es": "Mantener auditorías municipales bajo acceso público",
+        "ar": "إبقاء قرارات البلديات خاضعة للعلنية"
+      },
+      "title": {
+        "en": "Open municipal decisions: no hidden automated rules",
+        "es": "Decisiones municipales abiertas: sin reglas ocultas",
+        "ar": "قرارات بلدية مفتوحة: بلا قواعد آلية خفية"
+      },
+      "summary": {
+        "en": "City councils automate school bus routes and welfare checks — until citizens demand to read the exact scoring rules.",
+        "es": "Ayuntamientos automatizan rutas y ayudas — hasta que los vecinos piden leer las reglas exactas.",
+        "ar": "تؤتمت البلديات مسارات الحافلات والإعانات — حتى يطالب المواطنون بقراءة قواعد الحساب."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Swedish municipalities already face public-access requests over algorithmic decision tools today.",
+        "es": "Municipios suecos ya reciben solicitudes de acceso público sobre algoritmos hoy.",
+        "ar": "تخضع خوارزميات البلديات السويدية فعلياً اليوم لطلبات الاطلاع العام."
+      },
+      "shadowTag": "Control",
+      "binding": {
+        "primary": "governance",
+        "secondary": "discernment",
+        "dependencyLabel": {
+          "en": "Constitutional public-access rights over automated municipal rules and eligibility logic",
+          "es": "Derecho público de acceso a reglas automatizadas en municipios",
+          "ar": "حق الاطلاع الدستوري على القواعد الآلية في البلديات"
+        },
+        "safeguardChecklistIdx": 3
+      },
+      "atlasRefs": [
+        "SC-16",
+        "SC-18"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto plans inclusive school transit and library outreach across snow-bound rural parishes with zero wasted miles.",
+          "es": "Toto traza rutas escolares y bibliobuses por parroquias nevadas sin desperdiciar kilómetros.",
+          "ar": "يخطط توتو مسارات الحافلات المدرسية والمكتبات المتنقلة في الأرياف بكفاءة عالية."
+        },
+        "totoLine": {
+          "en": "Toto: Municipal plan open.",
+          "es": "Toto: Plan municipal abierto.",
+          "ar": "توتو: الخطة البلدية مفتوحة."
+        },
+        "transcript": {
+          "en": "Toto plans inclusive school transit and library outreach across snow-bound rural parishes with zero wasted miles.",
+          "es": "Toto traza rutas escolares y bibliobuses por parroquias nevadas sin desperdiciar kilómetros.",
+          "ar": "يخطط توتو مسارات الحافلات المدرسية والمكتبات المتنقلة في الأرياف بكفاءة عالية."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "A private contractor wraps a municipal welfare tool in trade-secrecy clauses, blocking citizens from seeing why a family was declined.",
+          "es": "Un contratista oculta bajo secreto comercial la regla municipal y bloquea la revisión ciudadana.",
+          "ar": "يحجب متعاقد قواعد التقييم خلف بنود السرية التجارية، فيمنع المواطنين من معرفة سبب الرفض."
+        },
+        "transcript": {
+          "en": "A private contractor wraps a municipal welfare tool in trade-secrecy clauses, blocking citizens from seeing why a family was declined.",
+          "es": "Un contratista oculta bajo secreto comercial la regla municipal y bloquea la revisión ciudadana.",
+          "ar": "يحجب متعاقد قواعد التقييم خلف بنود السرية التجارية، فيمنع المواطنين من معرفة سبب الرفض."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "What ensures public-access law still works when municipalities buy software?",
+          "es": "¿Qué garantiza que el acceso público siga vivo cuando el municipio compra software?",
+          "ar": "ما الذي يضمن بقاء مبدأ العلنية فاعلاً عند شراء البلديات للبرمجيات؟"
+        },
+        "transcript": {
+          "en": "What ensures public-access law still works when municipalities buy software?",
+          "es": "¿Qué garantiza que el acceso público siga vivo cuando el municipio compra software?",
+          "ar": "ما الذي يضمن بقاء مبدأ العلنية فاعلاً عند شراء البلديات للبرمجيات؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Ban trade-secret NDAs on public eligibility rules and municipal scoring.",
+              "es": "Prohibir cláusulas secretas sobre reglas públicas de decisión.",
+              "ar": "حظر بنود السرية التجارية في قواعد الاستحقاق العامة."
+            },
+            "light": "Clarity",
+            "shadow": "Control"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Keep written human appeal officers reachable in every town hall.",
+              "es": "Mantener defensores humanos accesibles en cada ayuntamiento.",
+              "ar": "توفير موظفي مراجعة وتظلم بشريين في كل بلدية."
+            },
+            "light": "Fairness",
+            "shadow": "Power"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Require full open-source audit trails for municipal software tenders.",
+              "es": "Exigir código auditable en licitaciones municipales de software.",
+              "ar": "اشتراط شيفرة قابلة للتدقيق في مناقصات البلديات."
+            },
+            "light": "Foresight",
+            "shadow": "Truth"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Offentlighetsprincipen means no software vendor stands above public scrutiny: every rule affecting a citizen's rights belongs in daylight.",
+          "es": "Offentlighetsprincipen exige que toda regla sobre derechos ciudadanos permanezca a la luz del día.",
+          "ar": "يعني مبدأ العلنية أن كل قاعدة تمس حقوق المواطن يجب أن تبقى واضحة في ضوء النهار."
+        },
+        "actionCardTitle": {
+          "en": "Use public record rights to inspect civic rules",
+          "es": "Ejerce tu derecho a consultar reglas públicas",
+          "ar": "استخدم حق الاطلاع العام لفحص القواعد المدنية"
+        },
+        "actionCardStep": {
+          "en": "Find out how citizens request public documents or algorithmic criteria from your city council.",
+          "es": "Averigua cómo solicitar actas o criterios de decisión públicos en tu ayuntamiento.",
+          "ar": "تعرّف على آلية طلب الوثائق العامة ومعايير القرار من مجلس مدينتك."
+        },
+        "pledgeLabel": {
+          "en": "I'll stand for open public-record rules",
+          "es": "Defenderé reglas públicas abiertas y auditables",
+          "ar": "سأطالب بقواعد عامة مفتوحة وقابلة للتدقيق"
+        },
+        "transcript": {
+          "en": "Offentlighetsprincipen means no software vendor stands above public scrutiny: every rule affecting a citizen's rights belongs in daylight.",
+          "es": "Offentlighetsprincipen exige que toda regla sobre derechos ciudadanos permanezca a la luz del día.",
+          "ar": "يعني مبدأ العلنية أن كل قاعدة تمس حقوق المواطن يجب أن تبقى واضحة في ضوء النهار."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Swedish courts and municipalities actively apply the Freedom of the Press Act to software transparency.",
+          "es": "Tribunales y municipios aplican hoy la ley de acceso público al software cívico.",
+          "ar": "تُطبّق المحاكم والبلديات السويدية مبدأ العلنية على شفافية البرمجيات العامة اليوم."
+        },
+        "observedMetric": null,
+        "source": "Sveriges Riksdag — Public Access to Documents",
+        "sourceUrl": "https://www.riksdagen.se/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "Sveriges Riksdag — Public Access to Documents",
+          "url": "https://www.riksdagen.se/",
+          "note": "Constitutional right of citizens to inspect public administrative records."
+        },
+        {
+          "title": "MCF — Resilient Local Governance",
+          "url": "https://www.mcf.se/",
+          "note": "Supports transparent municipal preparedness and accountability."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Sweden civic & scholarly review",
+        "es": "Abierto a revisión cívica en Sweden",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Sweden"
+      },
+      "status": "review_open"
+    }
+  }
+}

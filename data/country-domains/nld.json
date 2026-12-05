@@ -1,0 +1,971 @@
+{
+  "iso": "NLD",
+  "countryName": "Netherlands",
+  "countryTradition": {
+    "traditionLabel": {
+      "en": "Waterschappen & Delta Polder Commons",
+      "es": "Waterschappen y comunes del Delta",
+      "ar": "مجالس المياه ومشاع الدلتا الهولندية"
+    },
+    "era": "living",
+    "originRegion": {
+      "en": "Netherlands",
+      "es": "Países Bajos",
+      "ar": "هولندا"
+    },
+    "originNote": {
+      "en": "The Netherlands blends democratic Waterschappen water boards and Delta dyke governance with CWI math and Rathenau technology assessment.",
+      "es": "Países Bajos combina consejos democráticos del agua Waterschappen con el programa Delta, CWI y el Instituto Rathenau.",
+      "ar": "تجمع هولندا بين مجالس المياه الديمقراطية وحوكمة سدود الدلتا وعلم الحساب في CWI وتقييم معهد راثينو."
+    },
+    "sources": [
+      {
+        "title": "Dutch Delta Programme",
+        "url": "https://english.deltaprogramma.nl/",
+        "note": "Long-term national flood defense and freshwater consensus architecture across municipalities and water boards."
+      },
+      {
+        "title": "Rijkswaterstaat Mobility & Water",
+        "url": "https://www.rijkswaterstaat.nl/en",
+        "note": "National public works agency stewarding dykes, storm surge barriers, and trunk infrastructure."
+      }
+    ]
+  },
+  "domains": {
+    "mysteries": {
+      "id": "nld-mysteries",
+      "door": "mysteries",
+      "icon": "chalkboard",
+      "doorTitle": {
+        "en": "Open Problems",
+        "es": "Problemas Abiertos",
+        "ar": "مشكلات مفتوحة"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Waterschappen & Delta Polder Commons",
+        "es": "Waterschappen y comunes del Delta",
+        "ar": "مجالس المياه ومشاع الدلتا الهولندية"
+      },
+      "chipTitle": {
+        "en": "Verify climate and hydrology models before altering sea barriers",
+        "es": "Verificar modelos hidrológicos antes de mover diques",
+        "ar": "التحقق من نماذج المياه قبل تعديل حواجز البحر"
+      },
+      "title": {
+        "en": "CWI & KNMI clarity: peer-tested math behind sea level rises",
+        "es": "CWI y KNMI: matemática abierta frente al mar",
+        "ar": "سي دبليو آي والأرصاد: رياضيات شفافة للبحر"
+      },
+      "summary": {
+        "en": "Automated climate and hydrology solvers forecast storm surges decades ahead — until hidden tuning obscures uncertainty.",
+        "es": "Modelos climáticos proyectan marejadas décadas adelante — hasta que ajustes ocultos esconden su incertidumbre.",
+        "ar": "تتنبأ النماذج بعواصف البحار لعقود قادمة — حتى يخفي الضبط الآلي حدود اليقين الفعلية."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Netherlands clears 4/5 safeguards including 360h readiness and high discernment (70+/100); mathematical transparency sustains trust.",
+        "es": "Países Bajos supera 4 de 5 pilares y 360h autónomas; la transparencia matemática sostiene la confianza.",
+        "ar": "تحقق هولندا 4 من 5 معايير و360 ساعة صمود، وتدعم الشفافية الرياضية ثقة المجتمع."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "discernment",
+        "secondary": "governance",
+        "dependencyLabel": {
+          "en": "Open scientific code linking KNMI weather data and CWI math models",
+          "es": "Código científico abierto entre KNMI y modelos CWI",
+          "ar": "شيفرة علمية مفتوحة تربط بيانات الأرصاد والرياضيات"
+        },
+        "safeguardChecklistIdx": 2
+      },
+      "atlasRefs": [
+        "SC-06",
+        "SC-14"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto checks tide height bounds in CWI notebooks against live North Sea gauge logs without smoothing outliers.",
+          "es": "Toto compara cotas de marea en cuadernos de CWI con boyas del mar del Norte sin suavizar extremos.",
+          "ar": "يفحص توتو ارتفاع المد في نماذج الحساب أمام قراءات بحر الشمال المباشرة دون طمس القيم الشاذة."
+        },
+        "totoLine": {
+          "en": "Toto: Sea gauge tails preserved cleanly.",
+          "es": "Toto: Extremos de marea preservados.",
+          "ar": "توتو: القيم القصوى للبحر محفوظة بدقة."
+        },
+        "transcript": {
+          "en": "Toto checks tide height bounds in CWI notebooks against live North Sea gauge logs without smoothing outliers.",
+          "es": "Toto compara cotas de marea en cuadernos de CWI con boyas del mar del Norte sin suavizar extremos.",
+          "ar": "يفحص توتو ارتفاع المد في نماذج الحساب أمام قراءات بحر الشمال المباشرة دون طمس القيم الشاذة."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Slick synthetic climate summaries trim worst-case North Sea surge tails so reports look falsely reassuring.",
+          "es": "Resúmenes sintéticos recortan los peores picos de marejada para que los informes parezcan tranquilos.",
+          "ar": "تقصّ الملخصات الآلية ذرى العواصف الحادة فتبدو التقارير مطمئنة على نحو مضلل."
+        },
+        "transcript": {
+          "en": "Slick synthetic climate summaries trim worst-case North Sea surge tails so reports look falsely reassuring.",
+          "es": "Resúmenes sintéticos recortan los peores picos de marejada para que los informes parezcan tranquilos.",
+          "ar": "تقصّ الملخصات الآلية ذرى العواصف الحادة فتبدو التقارير مطمئنة على نحو مضلل."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do Dutch water scientists keep extreme uncertainty legible to citizens?",
+          "es": "¿Cómo mantienen legible la incertidumbre extrema los hidrólogos neerlandeses?",
+          "ar": "كيف يُبقي علماء المياه الهولنديون مخاطر التطرف المناخي واضحة للناس؟"
+        },
+        "transcript": {
+          "en": "How do Dutch water scientists keep extreme uncertainty legible to citizens?",
+          "es": "¿Cómo mantienen legible la incertidumbre extrema los hidrólogos neerlandeses?",
+          "ar": "كيف يُبقي علماء المياه الهولنديون مخاطر التطرف المناخي واضحة للناس؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Show KNMI extreme surge bands openly alongside median projections.",
+              "es": "Mostrar bandas extremas KNMI junto a promedios esperados.",
+              "ar": "عرض نطاقات العواصف القصوى بجانب التوقعات المتوسطة."
+            },
+            "light": "Foresight",
+            "shadow": "Truth"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Keep independent Rathenau social audits on flood algorithms.",
+              "es": "Mantener auditorías sociales del Instituto Rathenau.",
+              "ar": "إبقاء تدقيق معهد راثينو الاجتماعي على خوارزميات الفيضان."
+            },
+            "light": "Clarity",
+            "shadow": "Power"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Pair CWI computer proofs with physical wave-tank testing.",
+              "es": "Combinar pruebas CWI con ensayos físicos en canal de olas.",
+              "ar": "قرن البراهين الحسابية باختبارات أحواض الأمواج الفعلية."
+            },
+            "light": "Wisdom",
+            "shadow": "Dependence"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Polder science never trusts averages alone: open KNMI tails and wave tanks keep barrier design honest.",
+          "es": "La ciencia del pólder nunca confía en medias solas: extremos visibles y tanques físicos cuidan los diques.",
+          "ar": "علم السدود لا يكتفي بالمتوسطات، فكشف القيم المتطرفة والاختبار المادي يصونان التصميم."
+        },
+        "actionCardTitle": {
+          "en": "Check worst-case bounds on one climate or flood map",
+          "es": "Revisa cotas máximas en un mapa oficial de inundación",
+          "ar": "تفقد الحد الأقصى في خريطة مخاطر الفيضان"
+        },
+        "actionCardStep": {
+          "en": "Inspect official flood-risk bands at deltaprogramma.nl or knmi.nl rather than relying on one headline average.",
+          "es": "Consulta franjas oficiales en deltaprogramma.nl o knmi.nl en vez de quedarte con un promedio.",
+          "ar": "راجع النطاقات الرسمية على مواقع الأرصاد وبرامج الدلتا بدل الاكتفاء بمتوسط واحد."
+        },
+        "pledgeLabel": {
+          "en": "I'll demand uncertainty bands on climate tools",
+          "es": "Pediré rangos de riesgo en mapas climáticos",
+          "ar": "سأطالب ببيان هوامش المخاطر في خرائط المناخ"
+        },
+        "transcript": {
+          "en": "Polder science never trusts averages alone: open KNMI tails and wave tanks keep barrier design honest.",
+          "es": "La ciencia del pólder nunca confía en medias solas: extremos visibles y tanques físicos cuidan los diques.",
+          "ar": "علم السدود لا يكتفي بالمتوسطات، فكشف القيم المتطرفة والاختبار المادي يصونان التصميم."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "CWI, KNMI, and the Dutch Delta Programme model extreme sea-level uncertainty publicly today.",
+          "es": "CWI, KNMI y el Programa Delta publican hoy escenarios de riesgo extremo ante el mar.",
+          "ar": "تنشر معاهد البحث والأرصاد وبرنامج الدلتا سيناريوهات المخاطر القصوى علناً اليوم."
+        },
+        "observedMetric": null,
+        "source": "KNMI Royal Meteorological Institute",
+        "sourceUrl": "https://www.knmi.nl/home",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "KNMI Royal Meteorological Institute",
+          "url": "https://www.knmi.nl/home",
+          "note": "National weather and climate institute publishing open extreme-event scenarios."
+        },
+        {
+          "title": "CWI Centrum Wiskunde & Informatica",
+          "url": "https://www.cwi.nl/en/",
+          "note": "National mathematics and computer science center supporting rigorous modeling."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Netherlands civic & scholarly review",
+        "es": "Abierto a revisión cívica en Netherlands",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Netherlands"
+      },
+      "status": "review_open"
+    },
+    "gadgets": {
+      "id": "nld-gadgets",
+      "door": "gadgets",
+      "icon": "pocket",
+      "doorTitle": {
+        "en": "Everyday Technologies",
+        "es": "Tecnologías Cotidianas",
+        "ar": "تقنيات يومية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Waterschappen & Delta Polder Commons",
+        "es": "Waterschappen y comunes del Delta",
+        "ar": "مجالس المياه ومشاع الدلتا الهولندية"
+      },
+      "chipTitle": {
+        "en": "Operate polder pumps, rail switches, and bike transit smoothly offline",
+        "es": "Bombas de pólder y trenes activos sin conexión",
+        "ar": "تشغيل مضخات الأراضي والسكك بسلاسة دون اتصال"
+      },
+      "title": {
+        "en": "Rijkswaterstaat local mode: 360h polder & transit continuity",
+        "es": "Modo local Rijkswaterstaat: 360h de continuidad",
+        "ar": "تشغيل محلي: 360 ساعة استمرارية للمضخات والنقل"
+      },
+      "summary": {
+        "en": "Sensors balance polder water pumps and commuter bicycles — until external cloud faults stall local barrier gates.",
+        "es": "Sensores regulan bombas y carriles bici — hasta que fallos de nube externa bloquean compuertas locales.",
+        "ar": "توازن الحساسات مضخات التجفيف وحركة التنقل — حتى توقف الأعطال السحابية البوابات المحلية."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Netherlands delivers 360h (15-day) backup and passes infrastructure checks cleanly across dyke and rail corridors.",
+        "es": "Países Bajos suma 360h (15 días) autónomas y supera controles de infraestructura física.",
+        "ar": "تمتلك هولندا 360 ساعة صمود وتجتاز معايير البنية التحتية في السدود والسكك بكفاءة."
+      },
+      "shadowTag": "Dependence",
+      "binding": {
+        "primary": "infrastructure",
+        "secondary": "t_half",
+        "dependencyLabel": {
+          "en": "Offline programmable pump relays and local control desks at storm surge barriers",
+          "es": "Relés autónomos en bombas y puestos manuales en diques",
+          "ar": "مرحلات ضخ مستقلة ولوحات تحكم محلية عند الحواجز"
+        },
+        "safeguardChecklistIdx": 1
+      },
+      "atlasRefs": [
+        "SC-19",
+        "SC-20"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto checks a Zeeland storm gate closing cleanly on local radar water heights without needing remote Wi-Fi.",
+          "es": "Toto comprueba una compuerta de Zelanda cerrando por radar local sin depender de red remota.",
+          "ar": "يفحص توتو بوابة عاصفة تغلق بدقة اعتماداً على رادار محلي لمستوى المياه دون الحاجة لشبكة بعيدة."
+        },
+        "totoLine": {
+          "en": "Toto: Barrier gate responds locally.",
+          "es": "Toto: Compuerta responde en local.",
+          "ar": "توتو: البوابة تستجيب محلياً بدقة."
+        },
+        "transcript": {
+          "en": "Toto checks a Zeeland storm gate closing cleanly on local radar water heights without needing remote Wi-Fi.",
+          "es": "Toto comprueba una compuerta de Zelanda cerrando por radar local sin depender de red remota.",
+          "ar": "يفحص توتو بوابة عاصفة تغلق بدقة اعتماداً على رادار محلي لمستوى المياه دون الحاجة لشبكة بعيدة."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "A regional contractor links field sluice panels through external vendor clouds, leaving crews stuck when licenses expire.",
+          "es": "Un contratista enlaza compuertas a la nube externa y deja a los operarios sin acceso si expira la clave.",
+          "ar": "يربط مقاول لوحات السدود بسحابة تجارية فتُحجب الفرق الميدانية عند انقطاع أو انتهاء الترخيص."
+        },
+        "transcript": {
+          "en": "A regional contractor links field sluice panels through external vendor clouds, leaving crews stuck when licenses expire.",
+          "es": "Un contratista enlaza compuertas a la nube externa y deja a los operarios sin acceso si expira la clave.",
+          "ar": "يربط مقاول لوحات السدود بسحابة تجارية فتُحجب الفرق الميدانية عند انقطاع أو انتهاء الترخيص."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How should vital polder hardware bridge a 15-day network disconnect cleanly?",
+          "es": "¿Cómo debe operar la maquinaria del pólder durante 15 días sin red?",
+          "ar": "كيف تعمل أجهزة الأراضي المنخفضة بسلاسة طوال 15 يوماً دون شبكة؟"
+        },
+        "transcript": {
+          "en": "How should vital polder hardware bridge a 15-day network disconnect cleanly?",
+          "es": "¿Cómo debe operar la maquinaria del pólder durante 15 días sin red?",
+          "ar": "كيف تعمل أجهزة الأراضي المنخفضة بسلاسة طوال 15 يوماً دون شبكة؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Hardwire local storm-surge logic inside mechanical & sealed station controllers.",
+              "es": "Fijar lógica local de marejada dentro del puesto físico de la presa.",
+              "ar": "تثبيت منطق طوارئ المد محلياً داخل وحدات التحكم المادية بالسد."
+            },
+            "light": "Capability",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Ensure all municipal water boards drill manual sluice cranks twice yearly.",
+              "es": "Practicar apertura manual en consejos del agua dos veces al año.",
+              "ar": "تدريب مجالس المياه على التدوير اليدوي للبوابات مرتين سنوياً."
+            },
+            "light": "Foresight",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Preserve offline neighborhood cash and pharmacy cards nationwide.",
+              "es": "Conservar tarjetas médicas y reservas en efectivo sin conexión.",
+              "ar": "الإبقاء على بدائل دفع وصرف دوائي غير متصلة بالإنترنت."
+            },
+            "light": "Fairness",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Every Netherlands dyke works like an autonomous island first: digital dashboards assist crews, never replace local keys.",
+          "es": "Cada dique neerlandés opera primero como isla autónoma: el panel ayuda, nunca quita llaves locales.",
+          "ar": "يعمل كل سد هولندي كجزيرة مستقلة أولاً: الشاشات تساعد الطاقم ولا تصادر مفاتيحه اليدوية."
+        },
+        "actionCardTitle": {
+          "en": "Locate emergency elevation & local dyke notices",
+          "es": "Consulta cota del terreno y avisos locales del agua",
+          "ar": "تحقق من منسوب منطقتك وتنبيهات مجلس المياه"
+        },
+        "actionCardStep": {
+          "en": "Check your municipal Waterschap channel and note offline meeting points for severe coastal or river warnings.",
+          "es": "Revisa tu consejo local del agua Waterschap y anota puntos de encuentro sin red.",
+          "ar": "تابع صفحة مجلس المياه المحلي وسجل نقاط التجمع البديلة لحالات الطوارئ."
+        },
+        "pledgeLabel": {
+          "en": "I'll expect offline reliability in vital tools",
+          "es": "Exigiré operación sin red en equipos vitales",
+          "ar": "سأطالب باعتمادية دون اتصال في الأدوات الحيوية"
+        },
+        "transcript": {
+          "en": "Every Netherlands dyke works like an autonomous island first: digital dashboards assist crews, never replace local keys.",
+          "es": "Cada dique neerlandés opera primero como isla autónoma: el panel ayuda, nunca quita llaves locales.",
+          "ar": "يعمل كل سد هولندي كجزيرة مستقلة أولاً: الشاشات تساعد الطاقم ولا تصادر مفاتيحه اليدوية."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Rijkswaterstaat maintains local fail-safe engineering on Dutch storm barriers and waterways today.",
+          "es": "Rijkswaterstaat opera hoy sistemas de cierre autónomos locales en barreras y canales.",
+          "ar": "تشغّل هيئة Rijkswaterstaat اليوم منظومات تحكم محلية آمنة في الحواجز والمجاري المائية."
+        },
+        "observedMetric": null,
+        "source": "Rijkswaterstaat Storm Barrier Operations",
+        "sourceUrl": "https://www.rijkswaterstaat.nl/en",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "Rijkswaterstaat Storm Barrier Operations",
+          "url": "https://www.rijkswaterstaat.nl/en",
+          "note": "Infrastructure safety standards for Maeslantkering and coastal storm defenses."
+        },
+        {
+          "title": "Dutch Delta Programme Preparedness",
+          "url": "https://english.deltaprogramma.nl/",
+          "note": "Multilayer water safety planning combining dikes, spatial buffers, and response."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Netherlands civic & scholarly review",
+        "es": "Abierto a revisión cívica en Netherlands",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Netherlands"
+      },
+      "status": "review_open"
+    },
+    "epic": {
+      "id": "nld-epic",
+      "door": "epic",
+      "icon": "eye",
+      "doorTitle": {
+        "en": "Transformative Powers",
+        "es": "Poderes Transformadores",
+        "ar": "قدرات تحولية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Waterschappen & Delta Polder Commons",
+        "es": "Waterschappen y comunes del Delta",
+        "ar": "مجالس المياه ومشاع الدلتا الهولندية"
+      },
+      "chipTitle": {
+        "en": "Share productivity fairly across knowledge cities in the Randstad",
+        "es": "Compartir productividad justa en ciudades del Randstad",
+        "ar": "تقاسم ثمار الإنتاجية بعدالة في مدن هولندا"
+      },
+      "title": {
+        "en": "Polder consensus economics: bridging office speed",
+        "es": "Consenso pólder: proteger ingresos en el cambio",
+        "ar": "إجماع بولدر الاقتصادي: حماية الدخل في التحول"
+      },
+      "summary": {
+        "en": "Automated legal, logistics, and finance workflows expand across Rotterdam and Amsterdam faster than social tax cushions adjust.",
+        "es": "Flujos digitales en logística, derecho y finanzas crecen en el Randstad más rápido que los colchones sociales.",
+        "ar": "تتسارع أتمتة القانون واللوجستيات والمال في روتردام وأمستردام أسرع من تكيف الضرائب وشبكات الأمان."
+      },
+      "honestyLabel": "Possible soon",
+      "honestyNote": {
+        "en": "Netherlands scores 4/5 across resilience safeguards — its single gap sits in economic shock cushion (22/100, below 25 bar).",
+        "es": "Países Bajos cumple 4 de 5 pilares — su única brecha está en el colchón económico (22/100).",
+        "ar": "تجتاز هولندا 4 من 5 معايير، وتنحصر فجوتها في وسادة صدمة العمل (22/100 دون العتبة 25)."
+      },
+      "shadowTag": "Control",
+      "binding": {
+        "primary": "p8_post_labor",
+        "secondary": "governance",
+        "dependencyLabel": {
+          "en": "Tripartite labor-employer-public polder pacts funding rapid skill bridges",
+          "es": "Pactos tripartitos tipo pólder que financian transiciones",
+          "ar": "اتفاقات بولدر ثلاثية لتمويل جسور المهارات السريعة"
+        },
+        "safeguardChecklistIdx": 4
+      },
+      "atlasRefs": [
+        "SC-09",
+        "SC-12"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto maps Rotterdam port planners and back-office staff stepping smoothly into clean-freight auditing and dyke monitoring.",
+          "es": "Toto muestra a administrativos de Róterdam pasando con apoyo a auditoría de carga limpia y vigilancia hídrica.",
+          "ar": "يرصد توتو انتقال موظفي إدارة الموانئ بسلاسة إلى تدقيق الشحن النظيف ومراقبة السدود."
+        },
+        "totoLine": {
+          "en": "Toto: Polder dialogue balanced change.",
+          "es": "Toto: El diálogo pólder equilibró el cambio.",
+          "ar": "توتو: حوار التوافق الثلاثي وازن التحول."
+        },
+        "transcript": {
+          "en": "Toto maps Rotterdam port planners and back-office staff stepping smoothly into clean-freight auditing and dyke monitoring.",
+          "es": "Toto muestra a administrativos de Róterdam pasando con apoyo a auditoría de carga limpia y vigilancia hídrica.",
+          "ar": "يرصد توتو انتقال موظفي إدارة الموانئ بسلاسة إلى تدقيق الشحن النظيف ومراقبة السدود."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Platform scheduling shifts clerical staff into erratic on-call gigs without social contribution safety nets.",
+          "es": "Plataformas pasan a empleados administrativos a turnos intermitentes sin aportes sociales estables.",
+          "ar": "تحول المنصات موظفي المكاتب إلى عقود متقطعة بلا شبكات مساهمة وتأمين مستقرة."
+        },
+        "transcript": {
+          "en": "Platform scheduling shifts clerical staff into erratic on-call gigs without social contribution safety nets.",
+          "es": "Plataformas pasan a empleados administrativos a turnos intermitentes sin aportes sociales estables.",
+          "ar": "تحول المنصات موظفي المكاتب إلى عقود متقطعة بلا شبكات مساهمة وتأمين مستقرة."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How can Dutch society protect middle livelihoods when office roles automate quickly?",
+          "es": "¿Cómo protege Países Bajos los ingresos medios ante la automatización de oficinas?",
+          "ar": "كيف تحمي هولندا الأرزاق الوسطى حين تتسارع أتمتة الوظائف المكتبية؟"
+        },
+        "transcript": {
+          "en": "How can Dutch society protect middle livelihoods when office roles automate quickly?",
+          "es": "¿Cómo protege Países Bajos los ingresos medios ante la automatización de oficinas?",
+          "ar": "كيف تحمي هولندا الأرزاق الوسطى حين تتسارع أتمتة الوظائف المكتبية؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Use Rathenau public technology assessments inside wage and pension councils.",
+              "es": "Llevar evaluaciones del Instituto Rathenau a mesas salariales.",
+              "ar": "إدخال تقييمات معهد راثينو في مفاوضات الأجور والتقاعد."
+            },
+            "light": "Fairness",
+            "shadow": "Control"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Tie corporate compute gains to lifelong municipal education vouchers.",
+              "es": "Vincular ahorros tecnológicos a vales municipales de aprendizaje.",
+              "ar": "ربط مكاسب التقنية بقسائم تعليم محلية مستمرة مدى الحياة."
+            },
+            "light": "Capability",
+            "shadow": "Speed"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Ensure tax agencies maintain clear human appeal advisors.",
+              "es": "Garantizar asesores humanos visibles en agencias fiscales.",
+              "ar": "الإبقاء على مستشارين بشريين في هيئات الضرائب والرعاية."
+            },
+            "light": "Wisdom",
+            "shadow": "Power"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Bringing the classic polder table of employers, unions, and civic auditors together closes the Netherlands' sole shortfall cleanly.",
+          "es": "Sentar a empresas, sindicatos y auditores en mesa de pólder cierra la única brecha neerlandesa.",
+          "ar": "يغلق جمع أرباب العمل والنقابات والخبراء على طاولة بولدر الفجوة الوحيدة في مؤشر هولندا."
+        },
+        "actionCardTitle": {
+          "en": "Read a technology impact review before supporting policy",
+          "es": "Lee un informe de impacto tecnológico ciudadano",
+          "ar": "اقرأ تقريراً مجتمعياً حول أثر التقنية في العمل"
+        },
+        "actionCardStep": {
+          "en": "Check Rathenau Instituut public briefs on how digital automation reshapes everyday professions and rights.",
+          "es": "Consulta análisis del Instituto Rathenau sobre automatización, empleos y derechos cotidianos.",
+          "ar": "اطلع على تقارير معهد راثينو حول أثر الأتمتة على المهن والحقوق اليومية."
+        },
+        "pledgeLabel": {
+          "en": "I'll champion inclusive social-dialogue transitions",
+          "es": "Defenderé transiciones con diálogo social abierto",
+          "ar": "سأدعم تحولات مهنية قائمة على الحوار الاجتماعي"
+        },
+        "transcript": {
+          "en": "Bringing the classic polder table of employers, unions, and civic auditors together closes the Netherlands' sole shortfall cleanly.",
+          "es": "Sentar a empresas, sindicatos y auditores en mesa de pólder cierra la única brecha neerlandesa.",
+          "ar": "يغلق جمع أرباب العمل والنقابات والخبراء على طاولة بولدر الفجوة الوحيدة في مؤشر هولندا."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Possible soon",
+        "reason": {
+          "en": "Rathenau Instituut advises the Dutch parliament openly on technological transition and labor equity today.",
+          "es": "El Instituto Rathenau asesora abiertamente al parlamento neerlandés sobre impacto laboral hoy.",
+          "ar": "يقدم معهد راثينو استشارات عامة للبرلمان الهولندي حول عدالة التحول التقني اليوم."
+        },
+        "observedMetric": null,
+        "source": "Rathenau Instituut Technology & Society",
+        "sourceUrl": "https://www.rathenau.nl/en",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "Rathenau Instituut Technology & Society",
+          "url": "https://www.rathenau.nl/en",
+          "note": "Dutch independent institute evaluating social, labor, and democratic impacts of technology."
+        },
+        {
+          "title": "CWI Computing & Society Initiatives",
+          "url": "https://www.cwi.nl/en/",
+          "note": "Public research bridging mathematical innovation and societal readiness."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Netherlands civic & scholarly review",
+        "es": "Abierto a revisión cívica en Netherlands",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Netherlands"
+      },
+      "status": "review_open"
+    },
+    "movie": {
+      "id": "nld-movie",
+      "door": "movie",
+      "icon": "frame",
+      "doorTitle": {
+        "en": "Culture & Creativity",
+        "es": "Cultura y Creatividad",
+        "ar": "الثقافة والإبداع"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Waterschappen & Delta Polder Commons",
+        "es": "Waterschappen y comunes del Delta",
+        "ar": "مجالس المياه ومشاع الدلتا الهولندية"
+      },
+      "chipTitle": {
+        "en": "Keep Frisian, regional dialects, and Dutch civic archives alive",
+        "es": "Mantener vivo el frisón y acervos cívicos locales",
+        "ar": "صون الفريزية واللهجات والأرشيف المدني الهولندي"
+      },
+      "title": {
+        "en": "Open cultural commons: multilingual preservation & provenance",
+        "es": "Común cultural abierto: lenguas y trazabilidad",
+        "ar": "المشاع الثقافي المفتوح: صون اللغات والتوثيق"
+      },
+      "summary": {
+        "en": "Automated captioners flatten Frisian, Limburgish, and maritime Dutch idioms — while generative graphics remix Golden Age masters unsourced.",
+        "es": "Subtituladores aplanan frisón y giros locales — mientras gráficos mezclan maestros clásicos sin citar origen.",
+        "ar": "تُسطح أدوات الترجمة اللغة الفريزية واللهجات — بينما تعيد الرسوم مزج التراث دون إسناد."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "High discernment (70+/100) helps Dutch schools and cultural stewards spot unsourced synthesis before it replaces archives.",
+        "es": "El alto discernimiento (70+/100) ayuda a escuelas y archivos a detectar síntesis sin origen.",
+        "ar": "يساعد ارتفاع التمحيص العام (70+/100) المدارس والأرشيفات على كشف المحتوى غير الموثق."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "discernment",
+        "secondary": "governance",
+        "dependencyLabel": {
+          "en": "Persistent cultural provenance alongside regional Frisian and local language tools",
+          "es": "Trazabilidad cultural persistente y soporte en frisón y lenguas locales",
+          "ar": "توثيق مصدري دائم مع دعم الفريزية واللغات المحلية"
+        },
+        "safeguardChecklistIdx": 2
+      },
+      "atlasRefs": [
+        "SC-17",
+        "SC-18"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto checks an interactive maritime story ensuring Frisian harbor songs keep real singer credits and audio waveforms.",
+          "es": "Toto revisa un relato marino asegurando créditos reales de cantores frisones y sus audios originales.",
+          "ar": "يتحقق توتو من قصة بحرية تحفظ أسماء مغني الموانئ الفريزيين وتسجيلاتهم الصوتية الأصلية."
+        },
+        "totoLine": {
+          "en": "Toto: Harbor recordings verified honestly.",
+          "es": "Toto: Cantos locales con crédito intacto.",
+          "ar": "توتو: تسجيلات الموانئ موثقة بأمانة."
+        },
+        "transcript": {
+          "en": "Toto checks an interactive maritime story ensuring Frisian harbor songs keep real singer credits and audio waveforms.",
+          "es": "Toto revisa un relato marino asegurando créditos reales de cantores frisones y sus audios originales.",
+          "ar": "يتحقق توتو من قصة بحرية تحفظ أسماء مغني الموانئ الفريزيين وتسجيلاتهم الصوتية الأصلية."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Search summaries rank glossy synthetic timelines above regional museum records, burying local contributors.",
+          "es": "Resúmenes promocionan líneas temporales sintéticas por encima de museos locales e historiadores reales.",
+          "ar": "تُظهر ملخصات البحث جداول مصطنعة برّاقة قبل سجلات المتاحف المحلية والمساهمين الحقيقيين."
+        },
+        "transcript": {
+          "en": "Search summaries rank glossy synthetic timelines above regional museum records, burying local contributors.",
+          "es": "Resúmenes promocionan líneas temporales sintéticas por encima de museos locales e historiadores reales.",
+          "ar": "تُظهر ملخصات البحث جداول مصطنعة برّاقة قبل سجلات المتاحف المحلية والمساهمين الحقيقيين."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do Dutch archives preserve living regional languages and honest visual credit?",
+          "es": "¿Cómo preservan los archivos neerlandeses hablas vivas y crédito visual?",
+          "ar": "كيف تحفظ الأرشيفات الهولندية اللغات المحلية الحية وحقوق الإسناد البصري؟"
+        },
+        "transcript": {
+          "en": "How do Dutch archives preserve living regional languages and honest visual credit?",
+          "es": "¿Cómo preservan los archivos neerlandeses hablas vivas y crédito visual?",
+          "ar": "كيف تحفظ الأرشيفات الهولندية اللغات المحلية الحية وحقوق الإسناد البصري؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Display clear original archive citations beside every educational tool.",
+              "es": "Mostrar citas de archivo originales junto a cada herramienta.",
+              "ar": "إظهار استشهادات الأرشيف الأصلي بجانب كل أداة تعليمية."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Fund regional community recordings in Friesland, Zeeland, and Limburg.",
+              "es": "Financiar grabaciones comunitarias en Frisia, Zelanda y Limburgo.",
+              "ar": "تمويل تسجيلات مجتمعية للغات واللهجات في الأقاليم."
+            },
+            "light": "Wisdom",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Require visible provenance labels whenever museums display synthetic reconstructions.",
+              "es": "Etiquetar reconstrucciones sintéticas frente a piezas originales.",
+              "ar": "وضع علامات وضوح عند عرض أي محاكاة رقمية بالمتاحف."
+            },
+            "light": "Foresight",
+            "shadow": "Control"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "High media discernment plus open regional recordings ensure machine translation enriches local diversity instead of ironing it out.",
+          "es": "Discernimiento crítico más grabaciones regionales aseguran que la técnica enriquezca la diversidad.",
+          "ar": "يضمن اقتران الوعي النقدي بالتسجيلات المحلية أن تثري التقنية التنوع لا أن تطمسه."
+        },
+        "actionCardTitle": {
+          "en": "Check original artist & museum credit on artworks",
+          "es": "Comprueba el crédito original en museos o archivos",
+          "ar": "تحقق من توثيق الفنان والمتحف الأصلي للأعمال"
+        },
+        "actionCardStep": {
+          "en": "When exploring historic paintings or regional songs online, click through to the holding institution's catalog record.",
+          "es": "Al explorar obras históricas o cantos locales en red, abre la ficha del museo o archivo que los custodia.",
+          "ar": "عند تصفح لوحات أو أغانٍ تراثية، انتقل إلى سجل المتحف أو الأرشيف المالك للعمل."
+        },
+        "pledgeLabel": {
+          "en": "I'll credit regional voices and original archives",
+          "es": "Daré crédito a voces regionales y archivos reales",
+          "ar": "سأوثّق الأصوات المحلية والأرشيفات الأصلية"
+        },
+        "transcript": {
+          "en": "High media discernment plus open regional recordings ensure machine translation enriches local diversity instead of ironing it out.",
+          "es": "Discernimiento crítico más grabaciones regionales aseguran que la técnica enriquezca la diversidad.",
+          "ar": "يضمن اقتران الوعي النقدي بالتسجيلات المحلية أن تثري التقنية التنوع لا أن تطمسه."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Dutch civic discernment and Rathenau transparency guidance anchor museum and language stewardship today.",
+          "es": "El discernimiento cívico y el Instituto Rathenau guían hoy la custodia cultural transparente.",
+          "ar": "يرتكز الإشراف الثقافي اليوم على التمحيص المدني وتوجيهات معهد راثينو الشفافة."
+        },
+        "observedMetric": null,
+        "source": "Rathenau Institute Digital Culture",
+        "sourceUrl": "https://www.rathenau.nl/en",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "Rathenau Institute Digital Culture",
+          "url": "https://www.rathenau.nl/en",
+          "note": "Research into public trust, copyright, and authentic provenance in automated media."
+        },
+        {
+          "title": "CWI Heritage & Information Science",
+          "url": "https://www.cwi.nl/en/",
+          "note": "Multimedia retrieval research supporting truthful archival discovery."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Netherlands civic & scholarly review",
+        "es": "Abierto a revisión cívica en Netherlands",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Netherlands"
+      },
+      "status": "review_open"
+    },
+    "world": {
+      "id": "nld-world",
+      "door": "world",
+      "icon": "lamp",
+      "doorTitle": {
+        "en": "Public Good",
+        "es": "Bien Público",
+        "ar": "الصالح العام"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Waterschappen & Delta Polder Commons",
+        "es": "Waterschappen y comunes del Delta",
+        "ar": "مجالس المياه ومشاع الدلتا الهولندية"
+      },
+      "chipTitle": {
+        "en": "Govern national flood barriers through democratic Waterschappen…",
+        "es": "Gobernar barreras marinas mediante consenso Waterschappen",
+        "ar": "إدارة حواجز الفيضان عبر توافق مجالس المياه الديمقراطية"
+      },
+      "title": {
+        "en": "Waterschappen commons: democratic flood & freshwater oversight",
+        "es": "Waterschappen: gestión democrática del agua",
+        "ar": "مشاع مجالس المياه: رقابة ديمقراطية للفيضان والعذب"
+      },
+      "summary": {
+        "en": "Automated sluice optimizers balance Rhine salinity, shipping locks, and storm surges — until black-box rules exclude voters.",
+        "es": "Optimizadores regulan salinidad del Rin y compuertas — hasta que reglas cerradas dejan fuera al ciudadano.",
+        "ar": "توازن برمجيات السدود ملوحة الراين وحركة السفن والعواصف — حتى تُقصي القواعد المغلقة مشاركة الناس."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "The Netherlands passes infrastructure, discernment, and governance safeguards (4/5), proving democracy and engineering co-evolve.",
+        "es": "Países Bajos supera base técnica, discernimiento y gobernanza (4/5): democracia e ingeniería avanzan juntas.",
+        "ar": "تجتاز هولندا معايير البنية والتمحيص والحوكمة (4/5)، مثبِتة أن الديمقراطية والهندسة تتكاملان."
+      },
+      "shadowTag": "Power",
+      "binding": {
+        "primary": "governance",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "Elected Waterschappen oversight of Delta Programme water models",
+          "es": "Supervisión democrática Waterschappen sobre modelos Delta",
+          "ar": "رقابة منتخبة من مجالس المياه على نماذج برنامج الدلتا"
+        },
+        "safeguardChecklistIdx": 3
+      },
+      "atlasRefs": [
+        "SC-19",
+        "SC-21"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto walks through a Water Board budget meeting where farmers, urban renters, and hydrologists review model assumptions aloud.",
+          "es": "Toto asiste a un consejo donde agricultores, vecinos e hidrólogos debaten en voz alta las hipótesis de compuertas.",
+          "ar": "يحضر توتو اجتماع مجلس مياه يناقش فيه المزارعون وسكان المدن والمهندسون افتراضات النموذج علناً."
+        },
+        "totoLine": {
+          "en": "Toto: Water board trade-offs decided openly.",
+          "es": "Toto: Prioridades del agua decididas en público.",
+          "ar": "توتو: أولويات المياه مقررة علناً."
+        },
+        "transcript": {
+          "en": "Toto walks through a Water Board budget meeting where farmers, urban renters, and hydrologists review model assumptions aloud.",
+          "es": "Toto asiste a un consejo donde agricultores, vecinos e hidrólogos debaten en voz alta las hipótesis de compuertas.",
+          "ar": "يحضر توتو اجتماع مجلس مياه يناقش فيه المزارعون وسكان المدن والمهندسون افتراضات النموذج علناً."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Automated drought dispatch prioritizes industrial cooling over polder agriculture before elected water boards ever vote.",
+          "es": "El reparto automático prioriza usos industriales antes de consultar al consejo democrático del agua.",
+          "ar": "يعطي التوزيع الآلي الأولوية لمبردات المصانع على مزارع البولدر قبل أن يصوت مجلس المياه."
+        },
+        "transcript": {
+          "en": "Automated drought dispatch prioritizes industrial cooling over polder agriculture before elected water boards ever vote.",
+          "es": "El reparto automático prioriza usos industriales antes de consultar al consejo democrático del agua.",
+          "ar": "يعطي التوزيع الآلي الأولوية لمبردات المصانع على مزارع البولدر قبل أن يصوت مجلس المياه."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do democratic Waterschappen steer high-speed water automation?",
+          "es": "¿Cómo dirigen los consejos democráticos Waterschappen la gestión rápida del agua?",
+          "ar": "كيف تقود مجالس المياه الديمقراطية أتمتة توزيع المياه السريعة؟"
+        },
+        "transcript": {
+          "en": "How do democratic Waterschappen steer high-speed water automation?",
+          "es": "¿Cómo dirigen los consejos democráticos Waterschappen la gestión rápida del agua?",
+          "ar": "كيف تقود مجالس المياه الديمقراطية أتمتة توزيع المياه السريعة؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Keep Waterschappen boards legally empowered over seasonal allocation thresholds.",
+              "es": "Mantener potestad legal de consejos Waterschappen en reparto de agua.",
+              "ar": "إبقاء مجالس المياه صاحبة القرار القانوني في حصص المياه الموسمية."
+            },
+            "light": "Fairness",
+            "shadow": "Power"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Require public dry-run scenarios before summer drought rules engage.",
+              "es": "Publicar simulacros abiertos antes de activar reglas de sequía.",
+              "ar": "نشر سيناريوهات تجريبية علنية قبل تفعيل قواعد الجفاف."
+            },
+            "light": "Foresight",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Share open Delta metrics in plain language for every household.",
+              "es": "Compartir indicadores del Programa Delta en lenguaje cotidiano.",
+              "ar": "مشاركة مؤشرات الدلتا بلغة يومية مبسطة لكل أسرة."
+            },
+            "light": "Clarity",
+            "shadow": "Dependence"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Centuries-old Waterschappen democracy proves even hyper-technical flood algorithms thrive when communities inspect priorities aloud.",
+          "es": "Siglos de democracia hidráulica demuestran que hasta modelos complejos mejoran cuando la comunidad decide prioridades.",
+          "ar": "تثبت قرون من ديمقراطية المياه أن أعقد الخوارزميات تزدهر حين يناقش المواطنون أولوياتها علناً."
+        },
+        "actionCardTitle": {
+          "en": "Look up your regional watershed governance body",
+          "es": "Identifica quién gestiona el agua y ríos en tu comarca",
+          "ar": "تعرّف على الجهة المشرفة على حوض المياه في منطقتك"
+        },
+        "actionCardStep": {
+          "en": "Read the latest Delta Programme summary at english.deltaprogramma.nl to see cooperative water adaptation in practice.",
+          "es": "Explora english.deltaprogramma.nl para ver cómo conviven ingeniería hidráulica y consenso vecinal.",
+          "ar": "اطلع على ملخص برنامج الدلتا الهولندي لترى نموذج التوافق المائي التعاوني."
+        },
+        "pledgeLabel": {
+          "en": "I'll back transparent watershed democracy",
+          "es": "Apoyaré gobernanza transparente y local del agua",
+          "ar": "سأدعم حوكمة مائية محلية وشفافة"
+        },
+        "transcript": {
+          "en": "Centuries-old Waterschappen democracy proves even hyper-technical flood algorithms thrive when communities inspect priorities aloud.",
+          "es": "Siglos de democracia hidráulica demuestran que hasta modelos complejos mejoran cuando la comunidad decide prioridades.",
+          "ar": "تثبت قرون من ديمقراطية المياه أن أعقد الخوارزميات تزدهر حين يناقش المواطنون أولوياتها علناً."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "The Dutch Delta Programme and Rijkswaterstaat operate jointly under statutory Waterschappen democracy today.",
+          "es": "El Programa Delta y Rijkswaterstaat operan hoy bajo la institucionalidad democrática de los Waterschappen.",
+          "ar": "يعمل برنامج الدلتا وهيئة Rijkswaterstaat اليوم تحت المظلة الديمقراطية لمجالس المياه."
+        },
+        "observedMetric": null,
+        "source": "Delta Programme Democratic Consensus",
+        "sourceUrl": "https://english.deltaprogramma.nl/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "Delta Programme Democratic Consensus",
+          "url": "https://english.deltaprogramma.nl/",
+          "note": "Statutory framework coordinating national flood safety and freshwater stewardship."
+        },
+        {
+          "title": "Rijkswaterstaat Public Water Stewardship",
+          "url": "https://www.rijkswaterstaat.nl/en",
+          "note": "Operational public agency reporting openly to water boards and ministries."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Netherlands civic & scholarly review",
+        "es": "Abierto a revisión cívica en Netherlands",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Netherlands"
+      },
+      "status": "review_open"
+    }
+  }
+}

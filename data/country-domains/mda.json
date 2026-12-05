@@ -1,0 +1,976 @@
+{
+  "iso": "MDA",
+  "countryName": "Moldova",
+  "countryTradition": {
+    "traditionLabel": {
+      "en": "Nistru Limestone Vaults & Codru Village Commons",
+      "es": "Bóvedas calizas del Nistru y bosques del Codru",
+      "ar": "أقبية الحجر الجيري وغابات كودرو في مولدوفا"
+    },
+    "era": "living",
+    "originRegion": {
+      "en": "Moldova",
+      "es": "Moldavia",
+      "ar": "مولدوفا"
+    },
+    "originNote": {
+      "en": "Moldova blends subterranean limestone thermal vaults, Nistru watershed care, and Mărțișor craft guilds with BNS data and BNRM archives.",
+      "es": "Moldavia une bóvedas subterráneas calizas, cuenca del Nistru y gremios Mărțișor con datos BNS y archivos BNRM.",
+      "ar": "تجمع مولدوفا أقبية الحجر الجيري العازلة وحوض الدنيستر والحرف الشعبية مع الإحصاء الوطني والمكتبة الوطنية."
+    },
+    "sources": [
+      {
+        "title": "National Library of Moldova (BNRM)",
+        "url": "https://www.bnrm.md/",
+        "note": "Preserving Romanian, Gagauz, and regional printed books and digital archives."
+      },
+      {
+        "title": "National Bureau of Statistics of Moldova",
+        "url": "https://statistica.gov.md/",
+        "note": "Publishing open district data on harvests, energy, clinics, and demography."
+      },
+      {
+        "title": "WHO Moldova Health Overview",
+        "url": "https://www.who.int/countries/mda",
+        "note": "Supporting primary rural clinics, immunization logistics, and public health."
+      }
+    ]
+  },
+  "domains": {
+    "mysteries": {
+      "id": "mda-mysteries",
+      "door": "mysteries",
+      "icon": "chalkboard",
+      "doorTitle": {
+        "en": "Open Problems",
+        "es": "Problemas Abiertos",
+        "ar": "مشكلات مفتوحة"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Nistru Limestone Vaults & Codru Village Commons",
+        "es": "Bóvedas calizas del Nistru y bosques del Codru",
+        "ar": "أقبية الحجر الجيري وغابات كودرو في مولدوفا"
+      },
+      "chipTitle": {
+        "en": "Verify Nistru drought, grain & stats via BNS & WHO",
+        "es": "Validar sequías del Nistru, cosechas y cifras en BNS y OMS",
+        "ar": "التحقق من جفاف الدنيستر والمحاصيل عبر BNS وWHO"
+      },
+      "title": {
+        "en": "Nistru & Prut Physics: sober basin verification",
+        "es": "Cuencas del Nistru y Prut: medición verificada",
+        "ar": "فيزياء دنيستر وبروت: التحقق الميداني أولاً"
+      },
+      "summary": {
+        "en": "Dry summer soils across southern steppe farms, ice jams along the Nistru and Prut, and storm surges ask for verified basin records.",
+        "es": "Suelos secos en la estepa sur, deshielos del Nistru y Prut y tormentas exigen mediciones locales claras.",
+        "ar": "تتطلب تربة السهوب الجافة وذوبان الدنيستر وبروت وعواصف الصيف تقاريرَ حوضيةً دقيقةً ومفتوحة."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Regional Coverage (2 of 4 baseline pillars tracked in Moldova); comprehensive empirical readiness scoring awaits testing.",
+        "es": "Cobertura regional (2 de 4 pilares base observados en Moldavia); la nota empírica integral aguarda evaluación.",
+        "ar": "تغطية إقليمية (ركيزتان من أربع في مولدوفا)؛ والتقييم الشامل ينتظر الدراسة الكاملة."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "discernment",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "BNS regional harvest logs paired with river gauges and clinic briefs",
+          "es": "Series regionales de statistica.gov.md junto a medidores fluviales y clínicas",
+          "ar": "سجلات الحصاد والمياه في statistica.gov.md مع مقاييس الأنهار"
+        },
+        "safeguardChecklistIdx": 2
+      },
+      "atlasRefs": [
+        "SC-06",
+        "SC-14"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto reads a district agriculture release at statistica.gov.md beside a vineyard steward checking limestone cellar moisture.",
+          "es": "Toto consulta una serie agrícola en statistica.gov.md junto a un viticultor midiendo humedad en bodega caliza.",
+          "ar": "يراجع توتو نشرة زراعية في statistica.gov.md بجوار مزارع يفحص رطوبة قبو من الحجر الجيري."
+        },
+        "totoLine": {
+          "en": "Toto: Open BNS records and river checks agreed.",
+          "es": "Toto: Datos oficiales y control fluvial coincidieron.",
+          "ar": "توتو: تطابقت بيانات statistica.gov.md وفحص النهر."
+        },
+        "transcript": {
+          "en": "Toto reads a district agriculture release at statistica.gov.md beside a vineyard steward checking limestone cellar moisture.",
+          "es": "Toto consulta una serie agrícola en statistica.gov.md junto a un viticultor midiendo humedad en bodega caliza.",
+          "ar": "يراجع توتو نشرة زراعية في statistica.gov.md بجوار مزارع يفحص رطوبة قبو من الحجر الجيري."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Rumored reservoir failures and doctored frost alerts jump through messaging threads before cooperatives check official tables.",
+          "es": "Rumores de embalses y falsas alertas de helada corren por chats antes de consultar boletines públicos oficiales.",
+          "ar": "تنتشر شائعات الخزانات وتنبيهات الصقيع المفبركة في الدردشات قبل مراجعة البيانات الرسمية."
+        },
+        "transcript": {
+          "en": "Rumored reservoir failures and doctored frost alerts jump through messaging threads before cooperatives check official tables.",
+          "es": "Rumores de embalses y falsas alertas de helada corren por chats antes de consultar boletines públicos oficiales.",
+          "ar": "تنتشر شائعات الخزانات وتنبيهات الصقيع المفبركة في الدردشات قبل مراجعة البيانات الرسمية."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do Moldovan agronomists, Nistru river monitors, and town clinics verify heatwaves and yields soberly?",
+          "es": "¿Cómo verifican agrónomos moldavos, vigilantes del Nistru y clínicas locales olas de calor y cosechas?",
+          "ar": "كيف يتحقق الزراعيون ومراقبو الدنيستر والعيادات في مولدوفا من الجفاف والمحاصيل بهدوء؟"
+        },
+        "transcript": {
+          "en": "How do Moldovan agronomists, Nistru river monitors, and town clinics verify heatwaves and yields soberly?",
+          "es": "¿Cómo verifican agrónomos moldavos, vigilantes del Nistru y clínicas locales olas de calor y cosechas?",
+          "ar": "كيف يتحقق الزراعيون ومراقبو الدنيستر والعيادات في مولدوفا من الجفاف والمحاصيل بهدوء؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Anchor district crop, water, and utility claims in open releases at statistica.gov.md.",
+              "es": "Basar datos distritales de cosecha, agua y servicios en cifras de statistica.gov.md.",
+              "ar": "الاستناد في معطيات المحاصيل والمياه بالمحافظات إلى البيانات المفتوحة في statistica.gov.md."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Cross-verify clinical heat advisories and safe rural water notices via who.int/countries/mda.",
+              "es": "Contrastar avisos clínicos de calor y agua rural en who.int/countries/mda.",
+              "ar": "التحقق من إرشادات الحر وسلامة المياه بالقرى عبر who.int/countries/mda."
+            },
+            "light": "Wisdom",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Keep local agronomists and Nistru-Prut bridge observers logging physical rain gauges daily.",
+              "es": "Sostener agrónomos distritales y observadores de puentes midiendo lluvia física diaria.",
+              "ar": "دعم الزراعيين المحليين ومراقبي الجسور لقراءة مقاييس المطر الميدانية يومياً."
+            },
+            "light": "Foresight",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Combining BNS municipal series with physical Nistru rain logs and WHO clinic briefs prevents harvest panic.",
+          "es": "Unir series de statistica.gov.md con pluviómetros locales del Nistru y avisos OMS evita alarmas agrícolas.",
+          "ar": "يمنع الجمع بين سلسلة statistica.gov.md ومقاييس المطر المحلية ونشرات الصحة ذعرَ المواسم."
+        },
+        "actionCardTitle": {
+          "en": "Check Moldova BNS tables & WHO public health briefs",
+          "es": "Consulta datos en statistica.gov.md y OMS Moldavia",
+          "ar": "راجع إحصاءات مولدوفا في BNS وإرشادات الصحة"
+        },
+        "actionCardStep": {
+          "en": "Compare regional infrastructure series at statistica.gov.md with rural clinic preparedness notes at who.int/countries/mda.",
+          "es": "Compara series regionales en statistica.gov.md con notas rurales sanitarias en who.int/countries/mda.",
+          "ar": "قارن البيانات الإقليمية في statistica.gov.md بمذكرات الجاهزية الصحية في who.int/countries/mda."
+        },
+        "pledgeLabel": {
+          "en": "I'll verify Nistru & district facts from primary portals",
+          "es": "Verificaré datos distritales del Nistru en fuentes oficiales",
+          "ar": "سأتحقق من معطيات الدنيستر والمناطق من المصادر الرسمية"
+        },
+        "transcript": {
+          "en": "Combining BNS municipal series with physical Nistru rain logs and WHO clinic briefs prevents harvest panic.",
+          "es": "Unir series de statistica.gov.md con pluviómetros locales del Nistru y avisos OMS evita alarmas agrícolas.",
+          "ar": "يمنع الجمع بين سلسلة statistica.gov.md ومقاييس المطر المحلية ونشرات الصحة ذعرَ المواسم."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Moldova publishes open statistical baselines on statistica.gov.md alongside active WHO primary clinic coordination today.",
+          "es": "Moldavia publica bases estadísticas abiertas en statistica.gov.md junto a coordinación clínica OMS hoy.",
+          "ar": "تنشر مولدوفا سلاسل إحصائية مفتوحة على statistica.gov.md بالتوازي مع تنسيق العيادات الريفية اليوم."
+        },
+        "observedMetric": null,
+        "source": "National Bureau of Statistics of Moldova",
+        "sourceUrl": "https://statistica.gov.md/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "National Bureau of Statistics of Moldova",
+          "url": "https://statistica.gov.md/",
+          "note": "Providing district-level farm, demographic, water, and energy records."
+        },
+        {
+          "title": "WHO Moldova Health Overview",
+          "url": "https://www.who.int/countries/mda",
+          "note": "Supporting primary healthcare outreach and water safety advisories."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Moldova civic & scholarly review",
+        "es": "Abierto a revisión cívica en Moldova",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Moldova"
+      },
+      "status": "review_open"
+    },
+    "gadgets": {
+      "id": "mda-gadgets",
+      "door": "gadgets",
+      "icon": "pocket",
+      "doorTitle": {
+        "en": "Everyday Technologies",
+        "es": "Tecnologías Cotidianas",
+        "ar": "تقنيات يومية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Nistru Limestone Vaults & Codru Village Commons",
+        "es": "Bóvedas calizas del Nistru y bosques del Codru",
+        "ar": "أقبية الحجر الجيري وغابات كودرو في مولدوفا"
+      },
+      "chipTitle": {
+        "en": "Protect clinic batteries, Moldovan Leu cash & cellar stores",
+        "es": "Resguardar baterías clínicas, Leu MDL y despensas frescas",
+        "ar": "حماية بطاريات العيادات والليو النقدي والمخازن"
+      },
+      "title": {
+        "en": "Village Clinic Solar & Leu Cash: storm independence",
+        "es": "Solar clínico aldeano y efectivo Leu: calma en tormentas",
+        "ar": "طاقة العيادات القروية والليو النقدي: ثبات في العواصف"
+      },
+      "summary": {
+        "en": "Instant mobile transfers thrive from Chișinău to Comrat, while freezing ice storms and winter gusts challenge overhead rural feeders.",
+        "es": "Pagos móviles crecen de Chișinău a Comrat, pero nevadas heladas aún ponen a prueba tendidos rurales.",
+        "ar": "تزدهر المدفوعات الهاتفية من كيشيناو إلى كومرات، بينما تختبر العواصف الجليدية الخطوط الريفية شتاءً."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Health-post solar batteries, Moldovan Leu banknotes, paper registries, and deep cool limestone cellars keep staples safe off-grid.",
+        "es": "Baterías clínicas, billetes Leu MDL, libretas impresas y frescas bodegas de piedra mantienen alimentos estables.",
+        "ar": "تحفظ بطاريات المراكز الصحية وأوراق الليو النقدية والسجلات الورقية والأقبية الحجرية الباردة الغذاء والدواء."
+      },
+      "shadowTag": "Dependence",
+      "binding": {
+        "primary": "t_half",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "Primary clinic batteries, MDL cash reserves, and cool cellar storage",
+          "es": "Baterías en postas rurales, efectivo MDL y bodegas frescas de caliza",
+          "ar": "بطاريات المراكز الصحية ونقد MDL وأقبية التخزين الجيرية"
+        },
+        "safeguardChecklistIdx": 0
+      },
+      "atlasRefs": [
+        "SC-19",
+        "SC-20"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto buys bread with Leu cash in Orhei while the medical point preserves chilled vaccines off steady battery storage.",
+          "es": "Toto compra pan con billetes Leu en Orhei mientras la posta médica conserva vacunas con respaldo propio.",
+          "ar": "يشتري توتو الخبز بأوراق الليو في أورهي فيما تحفظ النقطة الطبية اللقاحات ببطاريتها المستقلة."
+        },
+        "totoLine": {
+          "en": "Toto: Clinic batteries and Leu cash stayed smooth.",
+          "es": "Toto: Batería médica y billetes Leu operaron sin pausas.",
+          "ar": "توتو: بطارية العيادة والليو النقدي عملا بانتظام."
+        },
+        "transcript": {
+          "en": "Toto buys bread with Leu cash in Orhei while the medical point preserves chilled vaccines off steady battery storage.",
+          "es": "Toto compra pan con billetes Leu en Orhei mientras la posta médica conserva vacunas con respaldo propio.",
+          "ar": "يشتري توتو الخبز بأوراق الليو في أورهي فيما تحفظ النقطة الطبية اللقاحات ببطاريتها المستقلة."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Cloud-dependent tills and remote pharmacy lookup fail rural grandparents whenever ice storms knock down relay masts.",
+          "es": "Cajas ligadas a la nube y consultas remotas frenan a mayores cuando el hielo derriba antenas locales.",
+          "ar": "تعطل صناديق الدفع السحابية والربط البعيد كبار السن متى أسقط الجليد أبراجَ الإرسال."
+        },
+        "transcript": {
+          "en": "Cloud-dependent tills and remote pharmacy lookup fail rural grandparents whenever ice storms knock down relay masts.",
+          "es": "Cajas ligadas a la nube y consultas remotas frenan a mayores cuando el hielo derriba antenas locales.",
+          "ar": "تعطل صناديق الدفع السحابية والربط البعيد كبار السن متى أسقط الجليد أبراجَ الإرسال."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do towns from Bălți to Cahul keep vaccines chilled, grain warm-dried, and village shops open offline?",
+          "es": "¿Cómo mantienen pueblos de Bălți a Cahul vacunas frías, bodegas seguras y tiendas abiertas sin red?",
+          "ar": "كيف تحفظ البلدات من بالتسي إلى كاهول تبريد اللقاحات والمخازن والمتاجر مفتوحة دون شبكة؟"
+        },
+        "transcript": {
+          "en": "How do towns from Bălți to Cahul keep vaccines chilled, grain warm-dried, and village shops open offline?",
+          "es": "¿Cómo mantienen pueblos de Bălți a Cahul vacunas frías, bodegas seguras y tiendas abiertas sin red?",
+          "ar": "كيف تحفظ البلدات من بالتسي إلى كاهول تبريد اللقاحات والمخازن والمتاجر مفتوحة دون شبكة؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Equip every village medical point with solar-hybrid battery backup and cold loggers.",
+              "es": "Equipar cada posta médica aldeana con batería solar híbrida y registrador térmico.",
+              "ar": "تجهيز كل نقطة طبية قروية ببطارية شمسية هجينة ومسجل حرارة محلي."
+            },
+            "light": "Capability",
+            "shadow": "Control"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Keep Moldovan Leu banknotes and paper clinic booklets accepted alongside digital cards.",
+              "es": "Conservar billetes Leu MDL y libretas clínicas impresas junto a tarjetas digitales.",
+              "ar": "إبقاء أوراق الليو النقدية والدفاتر الطبية الورقية مقبولة مع البطاقات."
+            },
+            "light": "Fairness",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Maintain communal stone storage cellars and neighborhood grain-water emergency hubs.",
+              "es": "Cuidar bodegas comunales de piedra y puntos vecinales de agua y alimento.",
+              "ar": "صون الأقبية الحجرية المشتركة ونقاط الإمداد الغذائي والمائي بالأحياء."
+            },
+            "light": "Foresight",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Combining health-post battery storage with Moldovan Leu cash and traditional cool cellars gives winters quiet steadiness.",
+          "es": "Unir baterías clínicas, efectivo Leu y bodegas frescas tradicionales da serenidad práctica en invierno.",
+          "ar": "يمنح اقتران بطاريات العيادات بالليو النقدي والأقبية الباردة الريفَ هدوءاً عملياً في الشتاء."
+        },
+        "actionCardTitle": {
+          "en": "Keep paper health card, Leu notes & winter prep",
+          "es": "Conserva libreta médica impresa, Leu MDL y despensa",
+          "ar": "احتفظ بالدفتر الطبي الورقي والليو ومخزون الشتاء"
+        },
+        "actionCardStep": {
+          "en": "Review primary health logistics on who.int/countries/mda alongside rural utility data at statistica.gov.md.",
+          "es": "Revisa logística clínica rural en who.int/countries/mda junto a servicios en statistica.gov.md.",
+          "ar": "راجع جاهزية العيادات الريفية في who.int/countries/mda وبيانات الخدمات في statistica.gov.md."
+        },
+        "pledgeLabel": {
+          "en": "I'll support village clinic backup & cash resilience",
+          "es": "Apoyaré baterías clínicas de aldea y efectivo disponible",
+          "ar": "سأدعم طاقة العيادات القروية واستمرار الدفع النقدي"
+        },
+        "transcript": {
+          "en": "Combining health-post battery storage with Moldovan Leu cash and traditional cool cellars gives winters quiet steadiness.",
+          "es": "Unir baterías clínicas, efectivo Leu y bodegas frescas tradicionales da serenidad práctica en invierno.",
+          "ar": "يمنح اقتران بطاريات العيادات بالليو النقدي والأقبية الباردة الريفَ هدوءاً عملياً في الشتاء."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "National health-point resilience upgrades and household winter-cellar habits work side by side in rural communities today.",
+          "es": "Mejoras en postas rurales y el hábito vivo de despensas en bodega protegen hoy los hogares del campo.",
+          "ar": "يتكامل تحديث النقاط الصحية الريفية مع ثقافة التخزين الشتوي في الأقبية اليوم."
+        },
+        "observedMetric": null,
+        "source": "WHO Moldova Primary Care Logistics",
+        "sourceUrl": "https://www.who.int/countries/mda",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "WHO Moldova Primary Care Logistics",
+          "url": "https://www.who.int/countries/mda",
+          "note": "Supporting immunization cold chains and family medicine clinics."
+        },
+        {
+          "title": "BNS Moldova Household Services",
+          "url": "https://statistica.gov.md/",
+          "note": "Publishing rural heating, electricity, and clinic access tables."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Moldova civic & scholarly review",
+        "es": "Abierto a revisión cívica en Moldova",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Moldova"
+      },
+      "status": "review_open"
+    },
+    "epic": {
+      "id": "mda-epic",
+      "door": "epic",
+      "icon": "eye",
+      "doorTitle": {
+        "en": "Transformative Powers",
+        "es": "Poderes Transformadores",
+        "ar": "قدرات تحولية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Nistru Limestone Vaults & Codru Village Commons",
+        "es": "Bóvedas calizas del Nistru y bosques del Codru",
+        "ar": "أقبية الحجر الجيري وغابات كودرو في مولدوفا"
+      },
+      "chipTitle": {
+        "en": "Link Chișinău engineers, Gagauzia orchards & clear rules",
+        "es": "Unir ingenieros de Chișinău, huertas de Gagauzia y reglas claras",
+        "ar": "ربط مهندسي كيشيناو وبساتين غاغاوزيا بقواعد واضحة"
+      },
+      "title": {
+        "en": "Chișinău Tech & Orchard Co-ops: fair regional lift",
+        "es": "Tecnología y huertas cooperativas: impulso justo",
+        "ar": "تقنية كيشيناو وتعاونيات البساتين: نهوض عادل"
+      },
+      "summary": {
+        "en": "Fast software teams in Chișinău coexist with small walnut, orchard, and vineyard growers seeking fair moisture-wise upgrades.",
+        "es": "Equipos de software en Chișinău conviven con pequeños nogales, huertos y cooperativas buscando riego eficiente.",
+        "ar": "تعمل فرق البرمجيات النشطة في كيشيناو إلى جانب مزارعي الجوز والبساتين والكروم الساعين لريٍ كفء."
+      },
+      "honestyLabel": "Possible soon",
+      "honestyNote": {
+        "en": "Regional Coverage (2 of 4 baseline pillars); plain Romanian, Gagauz, and regional-language appeals uplift countryside artisans evenly.",
+        "es": "Cobertura regional (2 de 4 pilares); apelación clara y formación en riego solar y poda benefician cada aldea.",
+        "ar": "تغطية إقليمية (ركيزتان من أربع)؛ وتدعم المراجعة الواضحة وتدريب الري الشمسي مزارعي القرى بعدالة."
+      },
+      "shadowTag": "Control",
+      "binding": {
+        "primary": "p8_post_labor",
+        "secondary": "governance",
+        "dependencyLabel": {
+          "en": "Readable Romanian-Gagauz appeals paired with solar drip-irrigation trade skills",
+          "es": "Apelación clara en rumano y gagauzo más formación práctica en riego solar",
+          "ar": "مراجعة واضحة بالرومانية والغاغاوزية مع تدريب الري بالتنقيط الشمسي"
+        },
+        "safeguardChecklistIdx": 4
+      },
+      "atlasRefs": [
+        "SC-09",
+        "SC-12"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto watches young technicians and village growers test solar soil sensors feeding orchard roots with half the well water.",
+          "es": "Toto ve a jóvenes técnicos y agricultores probar sondas solares que riegan nogales gastando la mitad de agua.",
+          "ar": "يشاهد توتو فنيين شباباً ومزارعين يختبرون مجسات تربة شمسية تروي البساتين بنصف كمية المياه."
+        },
+        "totoLine": {
+          "en": "Toto: Solar drip irrigation cut orchard water waste.",
+          "es": "Toto: Riego solar redujo a la mitad el gasto hídrico.",
+          "ar": "توتو: قلّص الري الشمسي هدر المياه إلى النصف."
+        },
+        "transcript": {
+          "en": "Toto watches young technicians and village growers test solar soil sensors feeding orchard roots with half the well water.",
+          "es": "Toto ve a jóvenes técnicos y agricultores probar sondas solares que riegan nogales gastando la mitad de agua.",
+          "ar": "يشاهد توتو فنيين شباباً ومزارعين يختبرون مجسات تربة شمسية تروي البساتين بنصف كمية المياه."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Automated farm-loan filters and sudden delivery-platform blocks sideline small orchardists without transparent local review.",
+          "es": "Filtros rígidos de crédito agrícola y bloqueos en apps apartan a productores sin revisión local clara.",
+          "ar": "تُقصي مرشحات القروض الآلية والتجميدات الفجائية صغار المزارعين دون مراجعة محلية واضحة."
+        },
+        "transcript": {
+          "en": "Automated farm-loan filters and sudden delivery-platform blocks sideline small orchardists without transparent local review.",
+          "es": "Filtros rígidos de crédito agrícola y bloqueos en apps apartan a productores sin revisión local clara.",
+          "ar": "تُقصي مرشحات القروض الآلية والتجميدات الفجائية صغار المزارعين دون مراجعة محلية واضحة."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How can Moldova connect Chișinău technical talent with orchard, wine, and craft cooperatives across districts?",
+          "es": "¿Cómo conecta Moldavia el talento técnico de Chișinău con cooperativas frutales y artesanales del país?",
+          "ar": "كيف تربط مولدوفا الكفاءات الهندسية في كيشيناو بتعاونيات البساتين والحرف عبر المناطق؟"
+        },
+        "transcript": {
+          "en": "How can Moldova connect Chișinău technical talent with orchard, wine, and craft cooperatives across districts?",
+          "es": "¿Cómo conecta Moldavia el talento técnico de Chișinău con cooperativas frutales y artesanales del país?",
+          "ar": "كيف تربط مولدوفا الكفاءات الهندسية في كيشيناو بتعاونيات البساتين والحرف عبر المناطق؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Expand vocational polytechnic programs in solar drip-irrigation, cold storage, and repair.",
+              "es": "Ampliar escuelas técnicas en riego solar por goteo, frío agrícola y mantenimiento.",
+              "ar": "توسيع المعاهد المهنية في الري بالتنقيط الشمسي والتبريد الزراعي والصيانة."
+            },
+            "light": "Capability",
+            "shadow": "Power"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Mandate readable Romanian and Gagauz written reasons inside lending and work platforms.",
+              "es": "Exigir motivos escritos en rumano y gagauzo en plataformas laborales y crédito rural.",
+              "ar": "إلزام تبيان الأسباب بوضوح بالرومانية والغاغاوزية في منصات العمل والائتمان."
+            },
+            "light": "Clarity",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Promote open cooperative packing and solar cold-room ledgers shared among villages.",
+              "es": "Fomentar empaque cooperativo y cámaras frías solares compartidas entre aldeas.",
+              "ar": "تشجيع غرف التبريد الشمسية التعاونية ودفاتر الفرز المشتركة بين القرى."
+            },
+            "light": "Fairness",
+            "shadow": "Truth"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Readable written review in local languages plus polytechnic solar-cooling skills give every rural district sturdy incomes.",
+          "es": "Revisión escrita clara en lenguas locales junto a formación en frío solar consolida ingresos rurales firmes.",
+          "ar": "تضمن المراجعة الواضحة باللغات المحلية وتدريب التبريد الشمسي دخولاً مستقرة للقرى."
+        },
+        "actionCardTitle": {
+          "en": "Back local-language appeals & orchard tech skills",
+          "es": "Apoya apelación clara local y técnica solar agrícola",
+          "ar": "ادعم وضوح التظلم المحلي وتقنية البساتين الشمسية"
+        },
+        "actionCardStep": {
+          "en": "Review regional farm and workforce indicators at statistica.gov.md alongside printed craft training archives at bnrm.md.",
+          "es": "Consulta cifras de empleo agrícola en statistica.gov.md y archivos técnicos en bnrm.md.",
+          "ar": "راجع مؤشرات الزراعة والعمل في statistica.gov.md وأرشيف التدريب في bnrm.md."
+        },
+        "pledgeLabel": {
+          "en": "I'll back clear rural reviews & solar farm craft",
+          "es": "Apoyaré revisión rural justa y oficios solares agrícolas",
+          "ar": "سأدعم المراجعة الريفية العادلة ومهارات الزراعة الشمسية"
+        },
+        "transcript": {
+          "en": "Readable written review in local languages plus polytechnic solar-cooling skills give every rural district sturdy incomes.",
+          "es": "Revisión escrita clara en lenguas locales junto a formación en frío solar consolida ingresos rurales firmes.",
+          "ar": "تضمن المراجعة الواضحة باللغات المحلية وتدريب التبريد الشمسي دخولاً مستقرة للقرى."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Possible soon",
+        "reason": {
+          "en": "Regional agricultural schools, cooperative packing houses, and urban developer mentorship already build practical ties today.",
+          "es": "Escuelas agrarias regionales, cooperativas de empaque y mentores técnicos crean lazos reales hoy.",
+          "ar": "تبني المدارس الزراعية الإقليمية وتعاونيات الفرز وموجهو التقنية روابطَ عمليةً اليوم."
+        },
+        "observedMetric": null,
+        "source": "BNS Moldova Agricultural & Labor Data",
+        "sourceUrl": "https://statistica.gov.md/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "BNS Moldova Agricultural & Labor Data",
+          "url": "https://statistica.gov.md/",
+          "note": "Publishing district workforce, orchard, and farm cooperative trends."
+        },
+        {
+          "title": "National Library of Moldova Technical Collections",
+          "url": "https://www.bnrm.md/",
+          "note": "Preserving agricultural manuals, handbooks, and regional craft editions."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Moldova civic & scholarly review",
+        "es": "Abierto a revisión cívica en Moldova",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Moldova"
+      },
+      "status": "review_open"
+    },
+    "movie": {
+      "id": "mda-movie",
+      "door": "movie",
+      "icon": "frame",
+      "doorTitle": {
+        "en": "Culture & Creativity",
+        "es": "Cultura y Creatividad",
+        "ar": "الثقافة والإبداع"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Nistru Limestone Vaults & Codru Village Commons",
+        "es": "Bóvedas calizas del Nistru y bosques del Codru",
+        "ar": "أقبية الحجر الجيري وغابات كودرو في مولدوفا"
+      },
+      "chipTitle": {
+        "en": "Keep BNRM books, Mărțișor & Gagauz voices proudly credited",
+        "es": "Acreditar archivos BNRM, Mărțișor y voces locales con rigor",
+        "ar": "نسبة أرشيف BNRM وحرفة مارتيسور ولهجات الشعب لأهلها"
+      },
+      "title": {
+        "en": "BNRM & Mărțișor Looms: multilingual craft honored",
+        "es": "BNRM y telares Mărțișor: memoria con nombre propio",
+        "ar": "المكتبة الوطنية وحرفة مارتيسور: ذاكرة منسوبة"
+      },
+      "summary": {
+        "en": "The National Library of Moldova stewards centuries of printed Romanian, Gagauz, Ukrainian, and Bulgarian books alongside folk weaves.",
+        "es": "La Biblioteca Nacional BNRM resguarda siglos de impresos rumanos, gagauzos y eslavos junto al tejido Mărțișor.",
+        "ar": "تحفظ المكتبة الوطنية في مولدوفا قروناً من المطبوعات بالرومانية والغاغاوزية ولغات الجوار وفن المنسوجات."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Public bnrm.md digital mirrors and named village weavers from Orhei to Comrat keep generative pattern tools accountable.",
+        "es": "Copias abiertas en bnrm.md y crédito a tejedoras de Orhei a Comrat impiden copias culturales anónimas.",
+        "ar": "تحول نسخ bnrm.md المفتوحة وذكر النساجات من أورهي إلى كومرات دون سرقة النقوش والألحان."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "governance",
+        "secondary": "discernment",
+        "dependencyLabel": {
+          "en": "Open offline bnrm.md collections paired with named folk ensemble credits",
+          "es": "Colecciones abiertas de bnrm.md junto al crédito a ensambles y tejedoras",
+          "ar": "مجموعات bnrm.md المفتوحة دون إنترنت مع ذكر الفرق والحرفيات"
+        },
+        "safeguardChecklistIdx": 3
+      },
+      "atlasRefs": [
+        "SC-16",
+        "SC-17"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto compares handmade red-and-white Mărțișor cords in Călărași with nineteenth-century motif books cataloged at bnrm.md.",
+          "es": "Toto compara cordones Mărțișor tejidos en Călărași con álbumes gráficos antiguos catalogados en bnrm.md.",
+          "ar": "يقارن توتو خيوط مارتيسور المنسوجة في كالاراشي بألبومات النقوش القديمة المفهرسة في bnrm.md."
+        },
+        "totoLine": {
+          "en": "Toto: Handloom patterns & bnrm.md citations matched cleanly.",
+          "es": "Toto: Tejidos locales y registro bnrm.md brillaron.",
+          "ar": "توتو: تطابقت المنسوجات المحلية وتوثيق bnrm.md."
+        },
+        "transcript": {
+          "en": "Toto compares handmade red-and-white Mărțișor cords in Călărași with nineteenth-century motif books cataloged at bnrm.md.",
+          "es": "Toto compara cordones Mărțișor tejidos en Călărași con álbumes gráficos antiguos catalogados en bnrm.md.",
+          "ar": "يقارن توتو خيوط مارتيسور المنسوجة في كالاراشي بألبومات النقوش القديمة المفهرسة في bnrm.md."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Pattern generators copy Moldovan carpet geometry and folk violin motifs into generic stock packs without village attribution.",
+          "es": "Generadores copian motivos de alfombras moldavas y violín folclórico sin nombrar aldeas ni artesanas.",
+          "ar": "تنسخ أدوات التصميم نقوش السجاد المولدوفي وألحان الكمان دون ذكر القرى أو الحرفيات."
+        },
+        "transcript": {
+          "en": "Pattern generators copy Moldovan carpet geometry and folk violin motifs into generic stock packs without village attribution.",
+          "es": "Generadores copian motivos de alfombras moldavas y violín folclórico sin nombrar aldeas ni artesanas.",
+          "ar": "تنسخ أدوات التصميم نقوش السجاد المولدوفي وألحان الكمان دون ذكر القرى أو الحرفيات."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How does Moldova preserve Romanian, Gagauz, and multi-community books, carpets, and Mărțișor craft with full credit?",
+          "es": "¿Cómo preserva Moldavia libros plurilingües, alfombras y tejido Mărțișor con autoría reconocida?",
+          "ar": "كيف تصون مولدوفا الكتب متعددة اللغات والسجاد وحرفة مارتيسور مع كامل الاعتراف؟"
+        },
+        "transcript": {
+          "en": "How does Moldova preserve Romanian, Gagauz, and multi-community books, carpets, and Mărțișor craft with full credit?",
+          "es": "¿Cómo preserva Moldavia libros plurilingües, alfombras y tejido Mărțișor con autoría reconocida?",
+          "ar": "كيف تصون مولدوفا الكتب متعددة اللغات والسجاد وحرفة مارتيسور مع كامل الاعتراف؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Expand downloadable public reading packs and bilingual indexes via bnrm.md.",
+              "es": "Ampliar lecturas públicas descargables e índices multilingües mediante bnrm.md.",
+              "ar": "توسيع حزم القراءة القابلة للتحميل والفهارس متعددة اللغات عبر bnrm.md."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Credit weaver guilds, carpet villages, and Gagauz storytellers on every digital showcase.",
+              "es": "Citar gremios tejedores, aldeas de alfombras y narradores gagauzos en cada muestra.",
+              "ar": "نسبة التعاونيات وقرى السجاد ورواة غاغاوزيا في كل عرض رقمي."
+            },
+            "light": "Wisdom",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Store mirrored community oral histories in district schools and town libraries offline.",
+              "es": "Resguardar historias orales comunitarias sin conexión en escuelas y bibliotecas locales.",
+              "ar": "حفظ التاريخ الشفهي للمجتمعات دون اتصال في المدارس ومكتبات المدن."
+            },
+            "light": "Fairness",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Public bnrm.md collections paired with explicit naming of villages and minority tongues defend living folk craft fairly.",
+          "es": "Fondos abiertos en bnrm.md junto al nombre explícito de aldeas y lenguas protegen la autoría viva.",
+          "ar": "يصون اقتران مجموعات bnrm.md المفتوحة بذكر القرى واللغات الحيةَ إبداعَ الحرفيين."
+        },
+        "actionCardTitle": {
+          "en": "Browse BNRM archives & credit folk weaver towns",
+          "es": "Consulta archivos en bnrm.md y nombra pueblos artesanos",
+          "ar": "تصفح أرشيف bnrm.md وانسب الحرف لقراها"
+        },
+        "actionCardStep": {
+          "en": "Explore digitized publications and heritage bibliographies at bnrm.md alongside community statistics on statistica.gov.md.",
+          "es": "Explora impresos y bibliografías en bnrm.md junto a datos comunitarios en statistica.gov.md.",
+          "ar": "تصفح المنشورات الرقمية والفهارس التراثية في bnrm.md إلى جانب إحصاءات statistica.gov.md."
+        },
+        "pledgeLabel": {
+          "en": "I'll credit Moldovan weavers, voices & BNRM books",
+          "es": "Citaré tejedoras locales, voces y archivos de bnrm.md",
+          "ar": "سأنسب الحرفيات والأصوات المحلية لمكتبة bnrm.md"
+        },
+        "transcript": {
+          "en": "Public bnrm.md collections paired with explicit naming of villages and minority tongues defend living folk craft fairly.",
+          "es": "Fondos abiertos en bnrm.md junto al nombre explícito de aldeas y lenguas protegen la autoría viva.",
+          "ar": "يصون اقتران مجموعات bnrm.md المفتوحة بذكر القرى واللغات الحيةَ إبداعَ الحرفيين."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "BNRM open catalogs, UNESCO carpet traditions, and village Mărțișor circles transmit craft lineage actively today.",
+          "es": "Catálogos de BNRM, alfombras UNESCO y círculos Mărțișor transmiten el oficio activo de generación en generación.",
+          "ar": "تنقل فهارس BNRM المفتوحة وتقاليد السجاد وحلقات مارتيسور الحرفَ حيةً اليوم."
+        },
+        "observedMetric": null,
+        "source": "National Library of Moldova (BNRM)",
+        "sourceUrl": "https://www.bnrm.md/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "National Library of Moldova (BNRM)",
+          "url": "https://www.bnrm.md/",
+          "note": "Digitizing Moldovan books, periodicals, and multicultural bibliographic records."
+        },
+        {
+          "title": "National Bureau of Statistics Cultural Metrics",
+          "url": "https://statistica.gov.md/",
+          "note": "Tracking regional libraries, museums, and cultural centers nationwide."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Moldova civic & scholarly review",
+        "es": "Abierto a revisión cívica en Moldova",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Moldova"
+      },
+      "status": "review_open"
+    },
+    "world": {
+      "id": "mda-world",
+      "door": "world",
+      "icon": "lamp",
+      "doorTitle": {
+        "en": "Public Good",
+        "es": "Bien Público",
+        "ar": "الصالح العام"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Nistru Limestone Vaults & Codru Village Commons",
+        "es": "Bóvedas calizas del Nistru y bosques del Codru",
+        "ar": "أقبية الحجر الجيري وغابات كودرو في مولدوفا"
+      },
+      "chipTitle": {
+        "en": "Protect Codru oak forests, black chernozem soil & shelterbelts",
+        "es": "Cuidar robledales del Codru, suelo chernozem y cortavientos",
+        "ar": "حماية غابات كودرو والتربة السوداء والأحزمة الشجرية"
+      },
+      "title": {
+        "en": "Codru Forests & Chernozem Shield: living steppe soil",
+        "es": "Bosques del Codru y chernozem: escudo de suelo vivo",
+        "ar": "غابات كودرو والتربة السوداء: درع الخصوبة والمياه"
+      },
+      "summary": {
+        "en": "Dense Codru oak canopies, wind-breaking farm shelterbelts, and deep black chernozem soils anchor water across hilly valleys.",
+        "es": "Robledales del Codru, cortinas arbóreas y el fértil suelo negro chernozem retienen lluvia en lomas y valles.",
+        "ar": "تثبت غابات بلوط كودرو ومصدات الرياح والتربة السوداء الخصبة مياهَ المطر عبر التلال والوديان."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Rebuilt farm windbreaks, unplowed ravine buffers, and Nistru-Prut wetlands protect crops from hot steppe winds and flash mud.",
+        "es": "Cortavientos renovados, quebradas verdes y humedales del Nistru-Prut frenan vientos secos y lodo.",
+        "ar": "تحمي مصدات الرياح المتجددة والشعاب المشجرة وأهوار دنيستر-بروت المحاصيلَ من الرياح والانجراف."
+      },
+      "shadowTag": "Dependence",
+      "binding": {
+        "primary": "infrastructure",
+        "secondary": "discernment",
+        "dependencyLabel": {
+          "en": "Field tree windbreaks, steep gully grass buffers, and Codru oak tracts",
+          "es": "Cortavientos agrícolas, barrancos con hierba y bosques de roble del Codru",
+          "ar": "مصدات الرياح الشجرية والأخاديد المعشبة وغابات بلوط كودرو"
+        },
+        "safeguardChecklistIdx": 1
+      },
+      "atlasRefs": [
+        "SC-14",
+        "SC-18"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto walks along a green oak-and-acacia farm shelterbelt outside Ungheni holding damp soil safe beneath dry summer wind.",
+          "es": "Toto camina junto a una cortina verde de robles en Ungheni que mantiene húmedo el suelo ante el viento seco.",
+          "ar": "يسير توتو بمحاذاة حزام أشجار بلوط قرب أونغيني يحفظ رطوبة التربة السوداء تحت الرياح الجافة."
+        },
+        "totoLine": {
+          "en": "Toto: Green windbreaks held moisture under summer wind.",
+          "es": "Toto: Cortavientos guardaron humedad ante el viento seco.",
+          "ar": "توتو: حفظت مصدات الأشجار رطوبة التربة."
+        },
+        "transcript": {
+          "en": "Toto walks along a green oak-and-acacia farm shelterbelt outside Ungheni holding damp soil safe beneath dry summer wind.",
+          "es": "Toto camina junto a una cortina verde de robles en Ungheni que mantiene húmedo el suelo ante el viento seco.",
+          "ar": "يسير توتو بمحاذاة حزام أشجار بلوط قرب أونغيني يحفظ رطوبة التربة السوداء تحت الرياح الجافة."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Stripping windbreak trees for short harvests opens fertile black hills directly to gully erosion and drying winds.",
+          "es": "Talar cortavientos en lomas fértiles expone el chernozem a zanjas de erosión y vientos abrasadores.",
+          "ar": "يعرّض قطع مصدات الرياح التربةَ السوداء للتآكل السريع والجفاف الشديد."
+        },
+        "transcript": {
+          "en": "Stripping windbreak trees for short harvests opens fertile black hills directly to gully erosion and drying winds.",
+          "es": "Talar cortavientos en lomas fértiles expone el chernozem a zanjas de erosión y vientos abrasadores.",
+          "ar": "يعرّض قطع مصدات الرياح التربةَ السوداء للتآكل السريع والجفاف الشديد."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How can rural districts keep rich chernozem soils moist, Codru oaks standing, and springs flowing through dry summers?",
+          "es": "¿Cómo conservan los distritos humedad del suelo chernozem, robles del Codru y manantiales limpios?",
+          "ar": "كيف تحفظ المناطق رطوبة التربة السوداء وغابات كودرو وجريان الينابيع في الصيف الجاف؟"
+        },
+        "transcript": {
+          "en": "How can rural districts keep rich chernozem soils moist, Codru oaks standing, and springs flowing through dry summers?",
+          "es": "¿Cómo conservan los distritos humedad del suelo chernozem, robles del Codru y manantiales limpios?",
+          "ar": "كيف تحفظ المناطق رطوبة التربة السوداء وغابات كودرو وجريان الينابيع في الصيف الجاف؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Expand native oak-ash field shelterbelts and grass-covered ravine water traps.",
+              "es": "Ampliar cortavientos nativos de roble-fresno y franjas herbáceas en cárcavas.",
+              "ar": "توسيع مصدات البلوط والمران المحلية والأشرطة العشبية في الأخاديد."
+            },
+            "light": "Foresight",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Track district drinking-water safety and well monitoring openly via WHO and BNS.",
+              "es": "Vigilar calidad del agua potable y pozos abiertos mediante OMS y statistica.gov.md.",
+              "ar": "مراقبة جودة مياه الشرب والآبار بشفافية عبر الصحة وBNS."
+            },
+            "light": "Wisdom",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Reward smallholder mulching and no-till practices that guard black topsoil depth.",
+              "es": "Fomentar acolchado agrícola y siembra directa que protejan la tierra negra.",
+              "ar": "تشجيع التغطية النباتية والزراعة الحافظة لصون خصوبة التربة السوداء."
+            },
+            "light": "Capability",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Healthy farm shelterbelts paired with Codru oak conservation protect topsoil, moisture, and rural drinking wells cleanly.",
+          "es": "Cortavientos vivos junto a la conservación del Codru protegen suelo fértil, humedad y pozos rurales.",
+          "ar": "يصون التلازم بين أحزمة الأشجار الحقلية وصون غابات كودرو التربةَ السوداء ومخزون المياه."
+        },
+        "actionCardTitle": {
+          "en": "Track forest cover & safe water bulletins cleanly",
+          "es": "Sigue cobertura arbórea en BNS y agua segura OMS",
+          "ar": "تابع غطاء الغابات ونشرات المياه الصحية"
+        },
+        "actionCardStep": {
+          "en": "Inspect land, forestry, and municipal water tables at statistica.gov.md with WHO rural water guidance at who.int/countries/mda.",
+          "es": "Revisa datos forestales e hídricos en statistica.gov.md y guías rurales OMS en who.int/countries/mda.",
+          "ar": "اطلع على بيانات الغابات والمياه في statistica.gov.md وإرشادات الصحة في who.int/countries/mda."
+        },
+        "pledgeLabel": {
+          "en": "I'll back shelterbelts, soil cover & rural springs",
+          "es": "Apoyaré cortavientos, suelo cubierto y manantiales",
+          "ar": "سأدعم أحزمة الأشجار وحماية التربة والينابيع الريفية"
+        },
+        "transcript": {
+          "en": "Healthy farm shelterbelts paired with Codru oak conservation protect topsoil, moisture, and rural drinking wells cleanly.",
+          "es": "Cortavientos vivos junto a la conservación del Codru protegen suelo fértil, humedad y pozos rurales.",
+          "ar": "يصون التلازم بين أحزمة الأشجار الحقلية وصون غابات كودرو التربةَ السوداء ومخزون المياه."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "National afforestation programs and community ravine buffers actively rebuild tree shelterbelts across hilly districts today.",
+          "es": "Campañas nacionales de forestación y cuidado vecinal de laderas reconstruyen hoy cortavientos verdes.",
+          "ar": "تعيد حملات التشجير الوطنية ورعاية المجتمعات للأودية بناءَ الأحزمة الخضراء اليوم."
+        },
+        "observedMetric": null,
+        "source": "National Bureau of Statistics Land & Forest Data",
+        "sourceUrl": "https://statistica.gov.md/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "National Bureau of Statistics Land & Forest Data",
+          "url": "https://statistica.gov.md/",
+          "note": "Monitoring forested area, soil protection, and municipal water access."
+        },
+        {
+          "title": "WHO Moldova Safe Water Advisories",
+          "url": "https://www.who.int/countries/mda",
+          "note": "Backing rural well testing and climate health preparedness."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Moldova civic & scholarly review",
+        "es": "Abierto a revisión cívica en Moldova",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Moldova"
+      },
+      "status": "review_open"
+    }
+  }
+}

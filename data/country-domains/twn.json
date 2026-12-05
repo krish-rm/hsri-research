@@ -1,0 +1,971 @@
+{
+  "iso": "TWN",
+  "countryName": "Taiwan",
+  "countryTradition": {
+    "traditionLabel": {
+      "en": "Civic Hackers, CWA Alerts & Open Academia",
+      "es": "Cultura cívica g0v, CWA y Academia Sinica",
+      "ar": "المجتمع المدني الرقمي والأرصاد وأكاديمية سينيكا"
+    },
+    "era": "living",
+    "originRegion": {
+      "en": "Taiwan",
+      "es": "Taiwan",
+      "ar": "تايوان"
+    },
+    "originNote": {
+      "en": "Taiwan pairs g0v open civic participation and rapid neighborhood earthquake drills with CWA meteorological data, Academia Sinica science, and NLPI public libraries.",
+      "es": "Taiwán une participación cívica abierta y simulacros sísmicos rápidos con datos CWA, Academia Sinica y bibliotecas NLPI.",
+      "ar": "تجمع تايوان بين المشاركة المدنية المفتوحة وتدريبات الزلازل السريعة مع بيانات الأرصاد وأكاديمية سينيكا والمكتبات العامة."
+    },
+    "sources": [
+      {
+        "title": "Central Weather Administration (CWA) Taiwan",
+        "url": "https://www.cwa.gov.tw/",
+        "note": "Operating island-wide seismic early warning, Pacific typhoon tracks, and open public sensors."
+      },
+      {
+        "title": "Academia Sinica Taiwan",
+        "url": "https://www.sinica.edu.tw/",
+        "note": "Leading independent physical, biological, and open-scholarship research campus in Taipei."
+      }
+    ]
+  },
+  "domains": {
+    "mysteries": {
+      "id": "twn-mysteries",
+      "door": "mysteries",
+      "icon": "chalkboard",
+      "doorTitle": {
+        "en": "Open Problems",
+        "es": "Problemas Abiertos",
+        "ar": "مشكلات مفتوحة"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Civic Hackers, CWA Alerts & Open Academia",
+        "es": "Cultura cívica g0v, CWA y Academia Sinica",
+        "ar": "المجتمع المدني الرقمي والأرصاد وأكاديمية سينيكا"
+      },
+      "chipTitle": {
+        "en": "Verify faultlines, typhoons, and biomedical models at Academia Sinica…",
+        "es": "Validar fallas, tifones y ciencia en Academia Sinica y CWA",
+        "ar": "التحقق المفتوح من الصدوع والأعاصير والطب في أكاديمية سينيكا"
+      },
+      "title": {
+        "en": "CWA & Academia Sinica: open nature checks in steep peaks",
+        "es": "CWA y Academia Sinica: prueba abierta en montañas",
+        "ar": "الأرصاد وأكاديمية سينيكا: برهان أمام الجبال والأعاصير"
+      },
+      "summary": {
+        "en": "Cross-mountain typhoons and offshore subduction quakes change in seconds — simplified models miss steep Central Range orographic rain and aftershock clusters.",
+        "es": "Tifones de montaña y sismos cambian en segundos — modelos simples omiten lluvia orográfica de la Cordillera Central.",
+        "ar": "تتغير الأعاصير الجبلية والزلازل البحرية في ثوانٍ — وتُغفل النماذج المبسطة أمطار السلاسل الجبلية العالية."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Partial Rating: 8 of 9 coverage flags are tracked cleanly across Taiwan while full standalone offline/governance calibration awaits inclusion.",
+        "es": "Evaluación parcial: 8 de 9 indicadores de cobertura observados en Taiwán; la calibración autónoma integral sigue pendiente.",
+        "ar": "تقييم جزئي: رُصدت 8 من 9 إشارات تغطية في تايوان بينما ينتظر القياس المستقل الكامل الاستكمال."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "discernment",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "Open CWA seismograph stations paired with Academia Sinica peer modeling",
+          "es": "Sismógrafos abiertos del CWA unidos a revisión científica en Academia Sinica",
+          "ar": "محطات رصد الزلازل المفتوحة مقترنة بمراجعة أكاديمية سينيكا"
+        },
+        "safeguardChecklistIdx": 2
+      },
+      "atlasRefs": [
+        "SC-06",
+        "SC-14"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto checks a Hualien mountain landslide forecast against raw CWA station accelerographs and river-gauge logs before road gates close.",
+          "es": "Toto coteja una alerta de deslizamiento en Hualien con acelerógrafos reales de CWA antes de cerrar caminos de montaña.",
+          "ar": "يقارن توتو توقع انهيار أرضي في هوالين بقراءات مقاييس التسارع الفعلية للأرصاد قبل إغلاق الطريق الجبلي."
+        },
+        "totoLine": {
+          "en": "Toto: CWA mountain gauges audited landslide lag.",
+          "es": "Toto: Sensores CWA comprobaron deslizamiento.",
+          "ar": "توتو: مستشعرات الجبل فحصت الانزلاق الأرضي."
+        },
+        "transcript": {
+          "en": "Toto checks a Hualien mountain landslide forecast against raw CWA station accelerographs and river-gauge logs before road gates close.",
+          "es": "Toto coteja una alerta de deslizamiento en Hualien con acelerógrafos reales de CWA antes de cerrar caminos de montaña.",
+          "ar": "يقارن توتو توقع انهيار أرضي في هوالين بقراءات مقاييس التسارع الفعلية للأرصاد قبل إغلاق الطريق الجبلي."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Proprietary supply-chain weather apps recycle stale typhoon cone graphics without exposing CWA's live Central Range rain-gauge spikes.",
+          "es": "Apps comerciales de logística reciclan conos viejos de tifón ocultando picos vivos de lluvia registrados por CWA.",
+          "ar": "تُعيد تطبيقات تجارية تدوير مسارات قديمة متجاهلة قمم الأمطار الجبلية المسجلة مباشرة في الأرصاد."
+        },
+        "transcript": {
+          "en": "Proprietary supply-chain weather apps recycle stale typhoon cone graphics without exposing CWA's live Central Range rain-gauge spikes.",
+          "es": "Apps comerciales de logística reciclan conos viejos de tifón ocultando picos vivos de lluvia registrados por CWA.",
+          "ar": "تُعيد تطبيقات تجارية تدوير مسارات قديمة متجاهلة قمم الأمطار الجبلية المسجلة مباشرة في الأرصاد."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How can Taiwan's engineers keep fast Pacific forecasts aligned cleanly with live seismic and rain physics?",
+          "es": "¿Cómo mantienen los equipos taiwaneses la previsión rápida fiel a la física sísmica y pluvial?",
+          "ar": "كيف يُبقي الباحثون والمهندسون تنبؤات المحيط الهادئ وفيةً لفيزياء الزلازل والأمطار؟"
+        },
+        "transcript": {
+          "en": "How can Taiwan's engineers keep fast Pacific forecasts aligned cleanly with live seismic and rain physics?",
+          "es": "¿Cómo mantienen los equipos taiwaneses la previsión rápida fiel a la física sísmica y pluvial?",
+          "ar": "كيف يُبقي الباحثون والمهندسون تنبؤات المحيط الهادئ وفيةً لفيزياء الزلازل والأمطار؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Cross-verify typhoon cones and seismic P-wave alerts directly at cwa.gov.tw.",
+              "es": "Contrastar rutas de tifón y ondas sísmicas directamente en cwa.gov.tw.",
+              "ar": "مطابقة مسارات الأعاصير وإنذارات الزلازل مباشرة في موقع cwa.gov.tw."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Anchor hazard & biomedical claims to independent open studies at sinica.edu.tw.",
+              "es": "Anclar modelos de riesgo y biomedicina en estudios abiertos de sinica.edu.tw.",
+              "ar": "ربط دراسات المخاطر والطب الحيوي بأبحاث أكاديمية سينيكا sinica.edu.tw."
+            },
+            "light": "Wisdom",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Preserve civic volunteer sensor networks alongside official CWA stations.",
+              "es": "Mantener redes cívicas ciudadanas de sensores junto a estaciones oficiales CWA.",
+              "ar": "صون شبكات الاستشعار التطوعية المدنية بجانب محطات الأرصاد الرسمية."
+            },
+            "light": "Fairness",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Combining g0v-style open sensor citizens with CWA and Academia Sinica ensures rapid emergency calls always show raw evidence.",
+          "es": "Unir sensores abiertos ciudadanos con CWA y Academia Sinica garantiza que cada alerta muestre su evidencia cruda.",
+          "ar": "يضمن اقتران شبكات الاستشعار المدنية بالأرصاد وأكاديمية سينيكا وضوح الدليل المباشر وراء كل إنذار."
+        },
+        "actionCardTitle": {
+          "en": "Check quake & typhoon live gauges at cwa.gov.tw",
+          "es": "Consulta sismógrafos y tifones reales en cwa.gov.tw",
+          "ar": "تحقق من مقاييس الزلازل والأعاصير في cwa.gov.tw"
+        },
+        "actionCardStep": {
+          "en": "Check live Central Weather Administration alerts at cwa.gov.tw and explore open research briefs at sinica.edu.tw.",
+          "es": "Revisa alertas reales de lluvia y sismos en cwa.gov.tw y notas abiertas de ciencia en sinica.edu.tw.",
+          "ar": "راجع تحذيرات الأرصاد المباشرة في cwa.gov.tw واستكشف ملخصات البحث في sinica.edu.tw."
+        },
+        "pledgeLabel": {
+          "en": "I'll verify typhoon & quake feeds at cwa.gov.tw",
+          "es": "Contrastaré tifones y sismos en cwa.gov.tw",
+          "ar": "سأتحقق من الأعاصير والزلازل عبر cwa.gov.tw"
+        },
+        "transcript": {
+          "en": "Combining g0v-style open sensor citizens with CWA and Academia Sinica ensures rapid emergency calls always show raw evidence.",
+          "es": "Unir sensores abiertos ciudadanos con CWA y Academia Sinica garantiza que cada alerta muestre su evidencia cruda.",
+          "ar": "يضمن اقتران شبكات الاستشعار المدنية بالأرصاد وأكاديمية سينيكا وضوح الدليل المباشر وراء كل إنذار."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "CWA Taiwan and Academia Sinica publish real-time Pacific meteorological logs and peer findings openly today.",
+          "es": "CWA y Academia Sinica publican hoy datos sísmicos, pluviales y estudios revisados abiertos al público.",
+          "ar": "تُتيح إدارة الأرصاد وأكاديمية سينيكا اليوم سجلات الرصد الزلزالي والمطري والأبحاث علناً."
+        },
+        "observedMetric": null,
+        "source": "Central Weather Administration Live Quake & Rain",
+        "sourceUrl": "https://www.cwa.gov.tw/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "Central Weather Administration Live Quake & Rain",
+          "url": "https://www.cwa.gov.tw/",
+          "note": "Real-time island seismic accelerographs, radar rainfall, and typhoon warnings."
+        },
+        {
+          "title": "Academia Sinica Open Research Portal",
+          "url": "https://www.sinica.edu.tw/",
+          "note": "Transparent scientific scholarship across earth sciences, physics, and life sciences."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Taiwan civic & scholarly review",
+        "es": "Abierto a revisión cívica en Taiwan",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Taiwan"
+      },
+      "status": "review_open"
+    },
+    "gadgets": {
+      "id": "twn-gadgets",
+      "door": "gadgets",
+      "icon": "pocket",
+      "doorTitle": {
+        "en": "Everyday Technologies",
+        "es": "Tecnologías Cotidianas",
+        "ar": "تقنيات يومية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Civic Hackers, CWA Alerts & Open Academia",
+        "es": "Cultura cívica g0v, CWA y Academia Sinica",
+        "ar": "المجتمع المدني الرقمي والأرصاد وأكاديمية سينيكا"
+      },
+      "chipTitle": {
+        "en": "Keep fab clusters, rail lines, and convenience-store tools steady…",
+        "es": "Fabs, trenes HSR y tiendas estables sin conexión",
+        "ar": "استمرار المصانع والقطارات ومتاجر الأحياء دون انقطاع"
+      },
+      "title": {
+        "en": "EasyCard & Neighborhood Convenience: analog island grace",
+        "es": "EasyCard y barrios: resiliencia cotidiana insular",
+        "ar": "بطاقات النقل والمتاجر المحلية: مرونة يومية جزيرية"
+      },
+      "summary": {
+        "en": "Taiwan's ultra-dense convenience stores, High Speed Rail, and EasyCards move seamlessly — yet subsea cable cuts test cloud-dependent kiosks.",
+        "es": "Tiendas 24h, tren rápido HSR y tarjetas EasyCard vuelan — pero cortes de cables submarinos prueban la nube local.",
+        "ar": "تعمل المتاجر والقطارات السريعة وبطاقات EasyCard بسلاسة — غير أن أعطال الكابلات البحرية تختبر الاعتماد السحابي."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "8/9 readiness context flags are observed in Taiwan including Enabling Infrastructure; exact offline endurance hours remain outside the full benchmark cohort.",
+        "es": "8 de 9 señales de cobertura observadas incluyendo Infraestructura; las horas exactas de autonomía siguen fuera del corte numérico completo.",
+        "ar": "رُصدت 8 من 9 إشارات تشمل البنية التحتية؛ بينما تبقى ساعات الصمود المنفصلة خارج القياس الكمي الكامل."
+      },
+      "shadowTag": "Dependence",
+      "binding": {
+        "primary": "t_half",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "Offline NFC EasyCard balances, convenience-store batteries, and local clinic files",
+          "es": "Saldo local EasyCard NFC, baterías vecinales y fichas clínicas locales",
+          "ar": "رصيد بطاقات محلي غير متصل وبطاريات متاجر الأحياء وملفات العيادات المحلية"
+        },
+        "safeguardChecklistIdx": 0
+      },
+      "atlasRefs": [
+        "SC-19",
+        "SC-20"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto tests a Tainan neighborhood clinic and MRT gate running offline stored-value EasyCard taps and paper NHI notes after a typhoon snaps coastal power lines.",
+          "es": "Toto prueba una clínica en Tainan y tornos con EasyCard offline y recetas impresas mientras reparan líneas tras un tifón.",
+          "ar": "يتفحص توتو عيادة في تاينان وبوابات مترو تعمل ببطاقات EasyCard غير المتصلة وسجلات ورقية بعد إعصار."
+        },
+        "totoLine": {
+          "en": "Toto: Offline EasyCards & paper charts ran calm.",
+          "es": "Toto: EasyCard offline y recetas sostuvieron calma.",
+          "ar": "توتو: البطاقات المحلية والملفات الورقية حفظت الهدوء."
+        },
+        "transcript": {
+          "en": "Toto tests a Tainan neighborhood clinic and MRT gate running offline stored-value EasyCard taps and paper NHI notes after a typhoon snaps coastal power lines.",
+          "es": "Toto prueba una clínica en Tainan y tornos con EasyCard offline y recetas impresas mientras reparan líneas tras un tifón.",
+          "ar": "يتفحص توتو عيادة في تاينان وبوابات مترو تعمل ببطاقات EasyCard غير المتصلة وسجلات ورقية بعد إعصار."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Cashless-only cloud ordering tablets lock corner services and rural bus kiosks whenever external submarine cables slow down.",
+          "es": "Pagos exclusivamente en nube bloquean mostradores y autobuses rurales si los cables submarinos sufren cortes.",
+          "ar": "تعطل أنظمة الدفع السحابية وحدها الخدمات المحلية وحافلات الريف إذا تضررت الكابلات البحرية."
+        },
+        "transcript": {
+          "en": "Cashless-only cloud ordering tablets lock corner services and rural bus kiosks whenever external submarine cables slow down.",
+          "es": "Pagos exclusivamente en nube bloquean mostradores y autobuses rurales si los cables submarinos sufren cortes.",
+          "ar": "تعطل أنظمة الدفع السحابية وحدها الخدمات المحلية وحافلات الريف إذا تضررت الكابلات البحرية."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How does Taiwan keep hospitals, convenience-store pickups, and MRT gates working calmly without offshore servers?",
+          "es": "¿Cómo mantiene Taiwán clínicas, tiendas 24h y trenes activos cuando caen servidores externos?",
+          "ar": "كيف تُبقي تايوان المستشفيات والمتاجر والقطارات عاملة بهدوء عند تعطل الخوادم الخارجية؟"
+        },
+        "transcript": {
+          "en": "How does Taiwan keep hospitals, convenience-store pickups, and MRT gates working calmly without offshore servers?",
+          "es": "¿Cómo mantiene Taiwán clínicas, tiendas 24h y trenes activos cuando caen servidores externos?",
+          "ar": "كيف تُبقي تايوان المستشفيات والمتاجر والقطارات عاملة بهدوء عند تعطل الخوادم الخارجية؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Preserve offline stored-value EasyCard transit/shop readers and basic cash reserves.",
+              "es": "Mantener lectores EasyCard de valor local offline y reserva mínima en efectivo.",
+              "ar": "الإبقاء على قارئات EasyCard المخزنة محلياً غير المتصلة والاحتياط النقدي."
+            },
+            "light": "Fairness",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Ensure municipal hospitals and water pumps run >= 72-hour solar/battery backups.",
+              "es": "Dotar hospitales municipales y bombeos con baterías solares para >= 72 horas.",
+              "ar": "تزويد المستشفيات البلدية ومحطات المياه ببطاريات شمسية لـ 72 ساعة."
+            },
+            "light": "Capability",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Require neighborhood stores and pharmacy counters to cache printed supply ledgers.",
+              "es": "Pedir a farmacias y comercios locales guardar listas impresas de suministro clave.",
+              "ar": "حث الصيدليات والمراكز على حفظ قوائم الإمدادات الأساسية مطبوعة."
+            },
+            "light": "Foresight",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Merging Taiwan's ubiquitous neighborhood store network with offline stored-value cards and local clinic power keeps islands calm.",
+          "es": "Unir la red de tiendas vecinales con tarjetas de saldo local y energía clínica mantiene serena la isla.",
+          "ar": "يحافظ الجمع بين شبكة المتاجر المحلية وبطاقات الرصيد غير المتصلة وطاقة العيادات على هدوء الجزيرة."
+        },
+        "actionCardTitle": {
+          "en": "Keep offline EasyCard, cash & household emergency bag",
+          "es": "Lleva tarjeta EasyCard física, efectivo y mochila de sismo",
+          "ar": "احتفظ ببطاقة EasyCard مادية ونقد وحقيبة طوارئ الزلازل"
+        },
+        "actionCardStep": {
+          "en": "Keep a charged physical EasyCard, emergency cash, drinking water, and printed health cards ready in your home quake bag.",
+          "es": "Guarda tarjeta EasyCard cargada, efectivo, agua y tarjetas médicas impresas en tu mochila sísmica familiar.",
+          "ar": "ضع بطاقة نقل مادية مشحونة ونقداً ومياهاً وبطاقات صحية ورقية في حقيبة الطوارئ المنزلية."
+        },
+        "pledgeLabel": {
+          "en": "I'll keep physical cards & 72h quake kit stocked",
+          "es": "Mantendré tarjeta física y mochila de 72h lista",
+          "ar": "سأحفظ البطاقة المادية وعدة الطوارئ جاهزة دائماً"
+        },
+        "transcript": {
+          "en": "Merging Taiwan's ubiquitous neighborhood store network with offline stored-value cards and local clinic power keeps islands calm.",
+          "es": "Unir la red de tiendas vecinales con tarjetas de saldo local y energía clínica mantiene serena la isla.",
+          "ar": "يحافظ الجمع بين شبكة المتاجر المحلية وبطاقات الرصيد غير المتصلة وطاقة العيادات على هدوء الجزيرة."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "CWA preparedness guides and local borough offices maintain everyday family earthquake & typhoon kits across Taiwan today.",
+          "es": "Guías CWA y oficinas locales mantienen hoy cultura activa de mochila sísmica familiar en todo Taiwán.",
+          "ar": "تواظب إرشادات الأرصاد والمكاتب المحلية اليوم على ثقافة جاهزية الأسر للزلازل والأعاصير."
+        },
+        "observedMetric": null,
+        "source": "CWA Disaster Preparedness Resources",
+        "sourceUrl": "https://www.cwa.gov.tw/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "CWA Disaster Preparedness Resources",
+          "url": "https://www.cwa.gov.tw/",
+          "note": "Promoting island-wide earthquake and typhoon household readiness."
+        },
+        {
+          "title": "NLPI Public Community Learning Network",
+          "url": "https://www.nlpi.edu.tw/",
+          "note": "Supporting resilient civic literacy and local community centers."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Taiwan civic & scholarly review",
+        "es": "Abierto a revisión cívica en Taiwan",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Taiwan"
+      },
+      "status": "review_open"
+    },
+    "epic": {
+      "id": "twn-epic",
+      "door": "epic",
+      "icon": "eye",
+      "doorTitle": {
+        "en": "Transformative Powers",
+        "es": "Poderes Transformadores",
+        "ar": "قدرات تحولية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Civic Hackers, CWA Alerts & Open Academia",
+        "es": "Cultura cívica g0v, CWA y Academia Sinica",
+        "ar": "المجتمع المدني الرقمي والأرصاد وأكاديمية سينيكا"
+      },
+      "chipTitle": {
+        "en": "Pair world semiconductor leadership with open g0v dialogue across SMEs",
+        "es": "Unir liderazgo en chips con diálogo abierto g0v en pymes",
+        "ar": "قرن ريادة أشباه الموصلات بالحوار المدني المفتوح للمنشآت"
+      },
+      "title": {
+        "en": "g0v Consensus & Craft Fabs: balanced transition shields",
+        "es": "Consenso g0v y talleres: transición equilibrada",
+        "ar": "توافق المجتمع المدني والورش الصناعية: تحول متوازن"
+      },
+      "summary": {
+        "en": "Cleanroom fabs and logistics platforms sprint ahead — risking deeper divides for small machining shops, fishers, and mid-career clerks.",
+        "es": "Fabs de chips y logística avanzan velozmente — arriesgando brechas para pequeños talleres, pesca y oficinas.",
+        "ar": "تتسارع مصانع الرقائق والمنصات — ما قد يعمق التفاوت أمام الورش الصغيرة والصيادين والموظفين."
+      },
+      "honestyLabel": "Possible soon",
+      "honestyNote": {
+        "en": "Taiwan covers 8 of 9 readiness flags including Decision Agency and Attentional Context while full comparative metrics remain unrated.",
+        "es": "Taiwán cubre 8 de 9 señales incluyendo Agencia y Contexto Atencional, sin calificación comparativa completa aún.",
+        "ar": "تغطي تايوان 8 من 9 إشارات تشمل وكالة القرار بينما يظل التصنيف المقارن الشامل غير مكتمل."
+      },
+      "shadowTag": "Control",
+      "binding": {
+        "primary": "p8_post_labor",
+        "secondary": "governance",
+        "dependencyLabel": {
+          "en": "Open participatory consultation plus portable SME engineering reskilling",
+          "es": "Consulta participativa abierta más formación técnica portátil en pymes",
+          "ar": "مشاورة مجتمعية مفتوحة وتأهيل هندسي متنقل للمنشآت الصغيرة"
+        },
+        "safeguardChecklistIdx": 4
+      },
+      "atlasRefs": [
+        "SC-09",
+        "SC-12"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto watches a Kaohsiung metal-shop machinist join a neighborhood polytechnic lab to program and maintain solar-inverter boards cleanly.",
+          "es": "Toto ve a un tornero de Kaohsiung formarse en un taller local para reparar e inspeccionar inversores solares.",
+          "ar": "يشاهد توتو فني معادن في كاوشيونغ يتعلم في ورشة مجتمعية صيانة وفحص محولات الطاقة الشمسية."
+        },
+        "totoLine": {
+          "en": "Toto: Open training carried craft skills cleanly.",
+          "es": "Toto: Formación abierta renovó oficios locales.",
+          "ar": "توتو: التدريب المفتوح طوّر المهارات الحرفية."
+        },
+        "transcript": {
+          "en": "Toto watches a Kaohsiung metal-shop machinist join a neighborhood polytechnic lab to program and maintain solar-inverter boards cleanly.",
+          "es": "Toto ve a un tornero de Kaohsiung formarse en un taller local para reparar e inspeccionar inversores solares.",
+          "ar": "يشاهد توتو فني معادن في كاوشيونغ يتعلم في ورشة مجتمعية صيانة وفحص محولات الطاقة الشمسية."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Opaque automated recruitment and supply-chain penalties squeeze family subcontractors who lack dedicated compliance teams.",
+          "es": "Filtros automáticos y penalizaciones opacas de cadena presionan a talleres familiares sin equipo legal propio.",
+          "ar": "تضغط مرشحات التوظيف والغرامات البرمجية المبهمة على الورش العائلية الصغيرة دون فرق قانونية مخصصة."
+        },
+        "transcript": {
+          "en": "Opaque automated recruitment and supply-chain penalties squeeze family subcontractors who lack dedicated compliance teams.",
+          "es": "Filtros automáticos y penalizaciones opacas de cadena presionan a talleres familiares sin equipo legal propio.",
+          "ar": "تضغط مرشحات التوظيف والغرامات البرمجية المبهمة على الورش العائلية الصغيرة دون فرق قانونية مخصصة."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How can Taiwan turn semiconductor and digital skill into widely shared civic prosperity?",
+          "es": "¿Cómo convierte Taiwán su talento digital y en chips en bienestar compartido para pymes y oficios?",
+          "ar": "كيف تحوّل تايوان ريادتها في الرقائق والتقنية إلى ازدهار مشترك للورش والأسر؟"
+        },
+        "transcript": {
+          "en": "How can Taiwan turn semiconductor and digital skill into widely shared civic prosperity?",
+          "es": "¿Cómo convierte Taiwán su talento digital y en chips en bienestar compartido para pymes y oficios?",
+          "ar": "كيف تحوّل تايوان ريادتها في الرقائق والتقنية إلى ازدهار مشترك للورش والأسر؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Expand open civic-tech consultations so workers co-design workplace automation rules.",
+              "es": "Ampliar consultas cívicas abiertas para codiseñar reglas laborales justas.",
+              "ar": "توسيع المشاورات المدنية المفتوحة ليشارك العاملون في صياغة قواعد الأتمتة."
+            },
+            "light": "Fairness",
+            "shadow": "Control"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Provide SME machining shops with shared open testbeds via universities and Sinica.",
+              "es": "Dar a talleres pymes acceso abierto a bancos de prueba vía universidades.",
+              "ar": "تزويد الورش الصغيرة بمختبرات اختبار مفتوحة بالتعاون مع الجامعات."
+            },
+            "light": "Capability",
+            "shadow": "Power"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Require plain Mandarin/Taiwanese-Hokkien appeal rights in finance & hiring tools.",
+              "es": "Exigir apelación clara en lengua local para decisiones de crédito y empleo.",
+              "ar": "إلزام حق التفسير والتظلم بلغة واضحة في قرارات الائتمان والتوظيف."
+            },
+            "light": "Clarity",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Bringing Taiwan's participatory civic-consensus culture directly into workplace reskilling keeps SMEs and high-tech anchored together.",
+          "es": "Llevar el consenso cívico abierto a la reconversión laboral mantiene unidos a talleres pymes y alta tecnología.",
+          "ar": "يُبقي إدخال ثقافة التوافق المدني في التأهيل المهني الورش الصغيرة والصناعات المتقدمة متلاحمتين."
+        },
+        "actionCardTitle": {
+          "en": "Join local skills & open civic literacy programs",
+          "es": "Explora cursos abiertos y diálogo cívico en bibliotecas",
+          "ar": "استكشف الدورات المفتوحة وبرامج المعرفة بالمكتبات"
+        },
+        "actionCardStep": {
+          "en": "Check open public lectures and digital workshops hosted through National Library of Public Information (nlpi.edu.tw).",
+          "es": "Consulta talleres abiertos y formación ciudadana en la Biblioteca Nacional de Información Pública (nlpi.edu.tw).",
+          "ar": "اطلع على ورش العمل والمحاضرات المفتوحة في المكتبة الوطنية للمعلومات العامة nlpi.edu.tw."
+        },
+        "pledgeLabel": {
+          "en": "I'll back participatory rules & SME skill bridges",
+          "es": "Apoyaré reglas participativas y puentes para pymes",
+          "ar": "سأدعم القواعد التشاركية وجسور المهارات للمنشآت"
+        },
+        "transcript": {
+          "en": "Bringing Taiwan's participatory civic-consensus culture directly into workplace reskilling keeps SMEs and high-tech anchored together.",
+          "es": "Llevar el consenso cívico abierto a la reconversión laboral mantiene unidos a talleres pymes y alta tecnología.",
+          "ar": "يُبقي إدخال ثقافة التوافق المدني في التأهيل المهني الورش الصغيرة والصناعات المتقدمة متلاحمتين."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Possible soon",
+        "reason": {
+          "en": "National Library of Public Information and Academia Sinica open outreach anchor lifelong learning across counties today.",
+          "es": "NLPI y Academia Sinica impulsan hoy aprendizaje continuo abierto y gratuito en todo Taiwán.",
+          "ar": "تقود المكتبة الوطنية وأكاديمية سينيكا اليوم مبادرات تعلم مفتوح في كافة المقاطعات."
+        },
+        "observedMetric": null,
+        "source": "NLPI Digital Literacy Commons",
+        "sourceUrl": "https://www.nlpi.edu.tw/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "NLPI Digital Literacy Commons",
+          "url": "https://www.nlpi.edu.tw/",
+          "note": "Providing free island-wide workshops on digital verification and community technology."
+        },
+        {
+          "title": "Academia Sinica Public Outreach",
+          "url": "https://www.sinica.edu.tw/",
+          "note": "Connecting researchers with rural teachers, civic groups, and small industries."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Taiwan civic & scholarly review",
+        "es": "Abierto a revisión cívica en Taiwan",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Taiwan"
+      },
+      "status": "review_open"
+    },
+    "movie": {
+      "id": "twn-movie",
+      "door": "movie",
+      "icon": "frame",
+      "doorTitle": {
+        "en": "Culture & Creativity",
+        "es": "Cultura y Creatividad",
+        "ar": "الثقافة والإبداع"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Civic Hackers, CWA Alerts & Open Academia",
+        "es": "Cultura cívica g0v, CWA y Academia Sinica",
+        "ar": "المجتمع المدني الرقمي والأرصاد وأكاديمية سينيكا"
+      },
+      "chipTitle": {
+        "en": "Safeguard Taiwanese Hokkien, Hakka, Indigenous tongues, and NLPI…",
+        "es": "Cuidar hokkien, hakka, lenguas indígenas y fondos NLPI",
+        "ar": "صون لغات الهوكين والهاكا والسكان الأصليين وأرشيف المكتبة"
+      },
+      "title": {
+        "en": "Multilingual NLPI Commons: island voices preserved accurately",
+        "es": "Archivo NLPI multilingüe: voces de la isla fieles",
+        "ar": "المشاع اللغوي بالمكتبة الوطنية: حفظ أصوات الجزيرة بأمانة"
+      },
+      "summary": {
+        "en": "Standardized text generators replace Taiwanese Hokkien, Hakka, and Austronesian Indigenous expressions with generic phrases devoid of local elders.",
+        "es": "Motores genéricos borran modismos hokkien, hakka y lenguas austronesias indígenas en favor de frases planas.",
+        "ar": "تستبدل المولدات النمطية تعابير الهوكين والهاكا ولغات السكان الأصليين بعبارات جافة بلا روح."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "NLPI (nlpi.edu.tw) and Academia Sinica linguistic archives preserve Taiwan's rich Traditional Chinese, Hokkien, Hakka, and Indigenous memory.",
+        "es": "NLPI (nlpi.edu.tw) y archivos lingüísticos de Academia Sinica custodian hoy chino tradicional, hokkien, hakka y lenguas indígenas.",
+        "ar": "تصون المكتبة الوطنية للمعلومات العامة وأكاديمية سينيكا التراث بالصينية التقليدية والهوكين والهاكا واللغات الأصلية."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "discernment",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "Academia Sinica linguistic corpora paired with NLPI verified digital holdings",
+          "es": "Corpus lingüísticos de Academia Sinica junto a fondos verificados en NLPI",
+          "ar": "مدونات أكاديمية سينيكا اللغوية مقترنة بأرشيفات المكتبة الوطنية الموثقة"
+        },
+        "safeguardChecklistIdx": 2
+      },
+      "atlasRefs": [
+        "SC-17",
+        "SC-18"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto checks an Amis oral harvest song and Traditional Chinese woodcut history directly inside Academia Sinica and NLPI collections.",
+          "es": "Toto verifica un canto oral amis y grabados antiguos directo en colecciones verificadas de Academia Sinica y NLPI.",
+          "ar": "يتحقق توتو من أغنية حصاد شفهية ومطبوعة تقليدية مباشرة داخل مجموعات أكاديمية سينيكا والمكتبة الوطنية."
+        },
+        "totoLine": {
+          "en": "Toto: Indigenous oral & Hokkien sources credited.",
+          "es": "Toto: Fuentes orales locales acreditadas en claro.",
+          "ar": "توتو: المصادر الشفهية المحلية موثقة بوضوح."
+        },
+        "transcript": {
+          "en": "Toto checks an Amis oral harvest song and Traditional Chinese woodcut history directly inside Academia Sinica and NLPI collections.",
+          "es": "Toto verifica un canto oral amis y grabados antiguos directo en colecciones verificadas de Academia Sinica y NLPI.",
+          "ar": "يتحقق توتو من أغنية حصاد شفهية ومطبوعة تقليدية مباشرة داخل مجموعات أكاديمية سينيكا والمكتبة الوطنية."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Cloned narration tools invent misattributed temple histories and strip community consent from mountain tribal recordings.",
+          "es": "Voces clonadas inventan historias de templos sin fuentes y usan grabaciones comunitarias sin autorización.",
+          "ar": "تختلق أصوات مستنسخة قصصاً تراثية بلا سند وتستغل التسجيلات القبلية دون إذن أصحابها."
+        },
+        "transcript": {
+          "en": "Cloned narration tools invent misattributed temple histories and strip community consent from mountain tribal recordings.",
+          "es": "Voces clonadas inventan historias de templos sin fuentes y usan grabaciones comunitarias sin autorización.",
+          "ar": "تختلق أصوات مستنسخة قصصاً تراثية بلا سند وتستغل التسجيلات القبلية دون إذن أصحابها."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How can Taiwan's schools and digital libraries protect diverse island languages alongside Traditional script?",
+          "es": "¿Cómo protegen bibliotecas y escuelas la diversidad lingüística y la escritura tradicional en la isla?",
+          "ar": "كيف تحمي المكتبات والمدارس التنوع اللغوي والخط التقليدي للجزيرة بأمانة؟"
+        },
+        "transcript": {
+          "en": "How can Taiwan's schools and digital libraries protect diverse island languages alongside Traditional script?",
+          "es": "¿Cómo protegen bibliotecas y escuelas la diversidad lingüística y la escritura tradicional en la isla?",
+          "ar": "كيف تحمي المكتبات والمدارس التنوع اللغوي والخط التقليدي للجزيرة بأمانة؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Cite primary Traditional Chinese, Hakka, and Indigenous collections via nlpi.edu.tw.",
+              "es": "Citar fondos primarios en chino tradicional, hakka e indígenas mediante nlpi.edu.tw.",
+              "ar": "توثيق المصادر الأولية بالخط التقليدي والهاكا واللغات الأصلية عبر nlpi.edu.tw."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Honor community consent & attribution on Academia Sinica linguistic archives.",
+              "es": "Exigir consentimiento y crédito comunitario en archivos de Academia Sinica.",
+              "ar": "احترام موافقة المجتمعات وإسنادها في الأرشيفات اللغوية بالأكاديمية."
+            },
+            "light": "Fairness",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Preserve local puppet-theater scripts, community printings, and tapes offline.",
+              "es": "Conservar libretos de teatro tradicional, impresos y cintas localmente sin nube.",
+              "ar": "حفظ نصوص المسرح الشعبي والمطبوعات والتسجيلات محلياً دون سحابة."
+            },
+            "light": "Wisdom",
+            "shadow": "Dependence"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Honoring community consent on Taiwan's Austronesian, Hakka, and Hokkien archives keeps every mountain and harbor story living.",
+          "es": "Respetar el consentimiento comunitario en archivos austronesios, hakka y hokkien mantiene viva cada voz insular.",
+          "ar": "يُبقي احترام موافقة المجتمعات في أرشيفات الهوكين والهاكا والسكان الأصليين كل صوت حياً."
+        },
+        "actionCardTitle": {
+          "en": "Browse verified cultural collections at nlpi.edu.tw",
+          "es": "Explora patrimonio digital en nlpi.edu.tw",
+          "ar": "تصفح المجموعات الثقافية الموثقة في nlpi.edu.tw"
+        },
+        "actionCardStep": {
+          "en": "Explore Traditional Chinese and regional digital collections at nlpi.edu.tw and open language studies at sinica.edu.tw.",
+          "es": "Explora fondos culturales en nlpi.edu.tw y estudios lingüísticos abiertos en sinica.edu.tw.",
+          "ar": "استكشف المجموعات الرقمية في nlpi.edu.tw والدراسات اللغوية المفتوحة في sinica.edu.tw."
+        },
+        "pledgeLabel": {
+          "en": "I'll respect community consent & verify Taiwan archives",
+          "es": "Respetaré consentimiento cultural y verificaré en NLPI",
+          "ar": "سأحترم موافقة المجتمعات وأتحقق عبر المكتبة الوطنية"
+        },
+        "transcript": {
+          "en": "Honoring community consent on Taiwan's Austronesian, Hakka, and Hokkien archives keeps every mountain and harbor story living.",
+          "es": "Respetar el consentimiento comunitario en archivos austronesios, hakka y hokkien mantiene viva cada voz insular.",
+          "ar": "يُبقي احترام موافقة المجتمعات في أرشيفات الهوكين والهاكا والسكان الأصليين كل صوت حياً."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "NLPI and Academia Sinica steward digital libraries and linguistic preservation across Taiwan communities today.",
+          "es": "NLPI y Academia Sinica custodian hoy bibliotecas digitales y preservación lingüística comunitaria.",
+          "ar": "ترعى المكتبة الوطنية وأكاديمية سينيكا اليوم المكتبات الرقمية وحفظ اللغات المحلية."
+        },
+        "observedMetric": null,
+        "source": "National Library of Public Information Digital Holdings",
+        "sourceUrl": "https://www.nlpi.edu.tw/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "National Library of Public Information Digital Holdings",
+          "url": "https://www.nlpi.edu.tw/",
+          "note": "Curating regional Taiwanese history, press archives, and multilingual literacy."
+        },
+        {
+          "title": "Academia Sinica Cultural & Language Archives",
+          "url": "https://www.sinica.edu.tw/",
+          "note": "Supporting ethical digital archiving of Hakka, Hokkien, and Formosan languages."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Taiwan civic & scholarly review",
+        "es": "Abierto a revisión cívica en Taiwan",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Taiwan"
+      },
+      "status": "review_open"
+    },
+    "world": {
+      "id": "twn-world",
+      "door": "world",
+      "icon": "lamp",
+      "doorTitle": {
+        "en": "Public Good",
+        "es": "Bien Público",
+        "ar": "الصالح العام"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Civic Hackers, CWA Alerts & Open Academia",
+        "es": "Cultura cívica g0v, CWA y Academia Sinica",
+        "ar": "المجتمع المدني الرقمي والأرصاد وأكاديمية سينيكا"
+      },
+      "chipTitle": {
+        "en": "Safeguard mountain roads, dams, and grids against quakes &…",
+        "es": "Proteger rutas de montaña, represas y redes ante tifones",
+        "ar": "حماية طرق الجبال والسدود والشبكات أمام الزلازل والأعاصير"
+      },
+      "title": {
+        "en": "Central Range & Grid Shield: seismic & typhoon poise",
+        "es": "Cordillera Central: temple ante sismos y tifones",
+        "ar": "سلسلة الجبال الوسطى: صمود هادئ للزلازل والأعاصير"
+      },
+      "summary": {
+        "en": "Eastern subduction quakes and brutal mountain typhoons cut cross-island tunnels, rail lines, and substation transformers in hours.",
+        "es": "Sismos en la costa este y supertifones ponen a prueba túneles de montaña, trenes y subestaciones en horas.",
+        "ar": "تختبر زلازل الساحل الشرقي والأعاصير القوية أنفاق الجبال والسكك والمحطات الكهربائية في ساعات."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "CWA's seismic warning network sets global standards while 8/9 readiness flags underscore vigilance against subsea outages.",
+        "es": "La red sísmica CWA marca referentes globales mientras 8/9 indicadores recuerdan vigilar cortes de cables submarinos.",
+        "ar": "تضع شبكة إنذار الزلازل معايير رفيعة بينما تذكّر المؤشرات بأهمية اليقظة لانقطاعات الكابلات."
+      },
+      "shadowTag": "Power",
+      "binding": {
+        "primary": "governance",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "CWA seconds-ahead P-wave cutoffs paired with manual dam/substation switches",
+          "es": "Corte rápido sísmico de onda P unido a mando manual en presas y subestaciones",
+          "ar": "إيقاف الزلازل الفوري بالموجة الأولية مقترناً بمفاتيح يدوية في السدود والمحطات"
+        },
+        "safeguardChecklistIdx": 3
+      },
+      "atlasRefs": [
+        "SC-19",
+        "SC-21"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto watches Taiwan High Speed Rail quake-breakers halt trains safely as reservoir teams inspect spillway gates in person after tremors.",
+          "es": "Toto ve frenos sísmicos detener trenes con seguridad mientras operarios inspeccionan en persona compuertas de embalses.",
+          "ar": "يرى توتو مكابح الزلازل توقف القطارات السريعة بأمان بينما يفحص الفنيون بوابات السدود ميدانياً بعد الهزة."
+        },
+        "totoLine": {
+          "en": "Toto: Quake stops & physical gate checks synced cleanly.",
+          "es": "Toto: Freno sísmico e inspección física sincronizados.",
+          "ar": "توتو: توقف القطار والفحص الميداني عملا بتناسق."
+        },
+        "transcript": {
+          "en": "Toto watches Taiwan High Speed Rail quake-breakers halt trains safely as reservoir teams inspect spillway gates in person after tremors.",
+          "es": "Toto ve frenos sísmicos detener trenes con seguridad mientras operarios inspeccionan en persona compuertas de embalses.",
+          "ar": "يرى توتو مكابح الزلازل توقف القطارات السريعة بأمان بينما يفحص الفنيون بوابات السدود ميدانياً بعد الهزة."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Over-automated remote substation breakers slow manual islanding restoration when quake aftershocks scramble fiber relays.",
+          "es": "Interruptores remotos excesivamente acoplados retrasan reconexión manual si réplicas dañan relés de fibra.",
+          "ar": "تُؤخر القواطع المدارة عن بُعد استعادة الشبكات المعزولة يدوياً إذا أربكت الهزات الارتدادية الألياف الضوئية."
+        },
+        "transcript": {
+          "en": "Over-automated remote substation breakers slow manual islanding restoration when quake aftershocks scramble fiber relays.",
+          "es": "Interruptores remotos excesivamente acoplados retrasan reconexión manual si réplicas dañan relés de fibra.",
+          "ar": "تُؤخر القواطع المدارة عن بُعد استعادة الشبكات المعزولة يدوياً إذا أربكت الهزات الارتدادية الألياف الضوئية."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How can island infrastructure turn sharp tremors and typhoons into fast local recovery?",
+          "es": "¿Cómo convierte la infraestructura insular sismos fuertes y tifones en recuperación rápida?",
+          "ar": "كيف تحوّل البنية التحتية الجزرية الزلازل القوية والأعاصير إلى تعافٍ محلي سريع؟"
+        },
+        "transcript": {
+          "en": "How can island infrastructure turn sharp tremors and typhoons into fast local recovery?",
+          "es": "¿Cómo convierte la infraestructura insular sismos fuertes y tifones en recuperación rápida?",
+          "ar": "كيف تحوّل البنية التحتية الجزرية الزلازل القوية والأعاصير إلى تعافٍ محلي سريع؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Expand microgrid battery islanding for rural mountain villages along typhoon routes.",
+              "es": "Ampliar microrredes con batería aislable en aldeas de montaña ante cortes de ruta.",
+              "ar": "توسيع الشبكات الشمسية المعزولة بالبطاريات لقرى الجبال على مسارات الأعاصير."
+            },
+            "light": "Capability",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Ensure reservoir spillways and tunnel doors stay physically operable without cloud links.",
+              "es": "Asegurar manejo manual directo en compuertas de presas y túneles sin enlace nube.",
+              "ar": "ضمان تشغيل بوابات السدود والأنفاق يدوياً ومباشرة دون الحاجة للسحابة."
+            },
+            "light": "Foresight",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Broadcast multilingual emergency & water-ration bulletins via FM radio and cell broadcast.",
+              "es": "Transmitir avisos sísmicos y de agua por radio FM y difusión celular multilingüe.",
+              "ar": "بث تحذيرات الطوارئ وترشيد المياه عبر إذاعة FM والبث الخلوي بعدة لغات."
+            },
+            "light": "Clarity",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Pairing Taiwan's ultra-fast P-wave quake brakes with mountain village microgrids and manual reservoir controls shields every county.",
+          "es": "Unir frenos sísmicos de onda P con microrredes de montaña y compuertas manuales protege cada condado.",
+          "ar": "يحمي اقتران مكابح الزلازل السريعة بالشبكات الجبلية المعزولة وبوابات السدود اليدوية جميعَ المناطق."
+        },
+        "actionCardTitle": {
+          "en": "Verify quake readiness & hazard maps at cwa.gov.tw",
+          "es": "Consulta avisos sísmicos y mapas de riesgo en cwa.gov.tw",
+          "ar": "تحقق من استعداد الزلازل والخرائط في cwa.gov.tw"
+        },
+        "actionCardStep": {
+          "en": "Follow live earthquake, rainfall, and typhoon shelter advisories at cwa.gov.tw and check neighborhood assembly points.",
+          "es": "Revisa reportes de sismo, lluvia y refugios en cwa.gov.tw y confirma el punto vecinal de reunión más cercano.",
+          "ar": "راجع تقارير الزلازل والأمطار والملاجئ في cwa.gov.tw وتأكد من نقطة التجمع المجاورة."
+        },
+        "pledgeLabel": {
+          "en": "I'll back village microgrids & quake preparedness drills",
+          "es": "Apoyaré microrredes rurales y simulacros de sismo",
+          "ar": "سأدعم الشبكات الريفية الصغيرة وتدريبات الزلازل"
+        },
+        "transcript": {
+          "en": "Pairing Taiwan's ultra-fast P-wave quake brakes with mountain village microgrids and manual reservoir controls shields every county.",
+          "es": "Unir frenos sísmicos de onda P con microrredes de montaña y compuertas manuales protege cada condado.",
+          "ar": "يحمي اقتران مكابح الزلازل السريعة بالشبكات الجبلية المعزولة وبوابات السدود اليدوية جميعَ المناطق."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "CWA operates dense island-wide seismic and typhoon sensor stations protecting cities and mountain towns today.",
+          "es": "El CWA opera hoy densas estaciones sísmicas y meteorológicas que protegen costas y pueblos de montaña.",
+          "ar": "تُدير هيئة الأرصاد اليوم محطات رصد زلزالي وجوي كثيفة تحمي المدن والبلدات الجبلية."
+        },
+        "observedMetric": null,
+        "source": "CWA Seismic & Typhoon Monitoring",
+        "sourceUrl": "https://www.cwa.gov.tw/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "CWA Seismic & Typhoon Monitoring",
+          "url": "https://www.cwa.gov.tw/",
+          "note": "Delivering seconds-ahead earthquake early warnings and Pacific typhoon advisories."
+        },
+        {
+          "title": "Academia Sinica Earth Sciences",
+          "url": "https://www.sinica.edu.tw/",
+          "note": "Advancing active fault and subduction resilience research across Taiwan."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Taiwan civic & scholarly review",
+        "es": "Abierto a revisión cívica en Taiwan",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Taiwan"
+      },
+      "status": "review_open"
+    }
+  }
+}

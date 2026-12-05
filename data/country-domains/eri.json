@@ -1,0 +1,976 @@
+{
+  "iso": "ERI",
+  "countryName": "Eritrea",
+  "countryTradition": {
+    "traditionLabel": {
+      "en": "Highland Stone Terraces, Asmara Crafts & Massawa Bays",
+      "es": "Terrazas serranas de piedra, Asmara y bahías de Massawa",
+      "ar": "مدرجات المرتفعات الحجرية وحرف أسمرا وخلجان مصوع"
+    },
+    "era": "living",
+    "originRegion": {
+      "en": "Eritrea",
+      "es": "Eritrea",
+      "ar": "إريتريا"
+    },
+    "originNote": {
+      "en": "Eritrea pairs highland contour stone terraces, Asmara repair-and-bike guilds, and Massawa Red Sea bays with WMO, World Bank, and WHO.",
+      "es": "Eritrea une terrazas serranas en piedra, talleres y bicis de Asmara y bahías del mar Rojo con OMM, Banco Mundial y OMS.",
+      "ar": "تجمع إريتريا مدرجات المرتفعات الحجرية وورش أسمرا وخلجان مصوع بالبحر الأحمر مع المنظمة العالمية للأرصاد والبنك الدولي والصحة."
+    },
+    "sources": [
+      {
+        "title": "WMO World Weather Information — Eritrea",
+        "url": "https://worldweather.wmo.int/en/country.html?country=196",
+        "note": "Providing Asmara, Massawa, and Assab climatological baselines and seasonal alerts."
+      },
+      {
+        "title": "World Bank Eritrea Overview",
+        "url": "https://www.worldbank.org/en/country/eritrea",
+        "note": "Documenting soil conservation terraces, rural solar irrigation, and fishery livelihoods."
+      },
+      {
+        "title": "WHO Eritrea Health Overview",
+        "url": "https://www.who.int/countries/eri",
+        "note": "Supporting primary clinic solar cold chains, maternal health, and malaria control."
+      }
+    ]
+  },
+  "domains": {
+    "mysteries": {
+      "id": "eri-mysteries",
+      "door": "mysteries",
+      "icon": "chalkboard",
+      "doorTitle": {
+        "en": "Open Problems",
+        "es": "Problemas Abiertos",
+        "ar": "مشكلات مفتوحة"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Highland Stone Terraces, Asmara Crafts & Massawa Bays",
+        "es": "Terrazas serranas de piedra, Asmara y bahías de Massawa",
+        "ar": "مدرجات المرتفعات الحجرية وحرف أسمرا وخلجان مصوع"
+      },
+      "chipTitle": {
+        "en": "Verify Kremti highland rains & Red Sea weather via WMO",
+        "es": "Validar lluvias Kremti y clima del mar Rojo vía OMM",
+        "ar": "التحقق من أمطار كريمي والبحر الأحمر عبر الأرصاد العالمية"
+      },
+      "title": {
+        "en": "Highland Kremti Rains & Massawa Swells: gauges first",
+        "es": "Lluvias Kremti en sierra y costa Massawa: datos antes",
+        "ar": "أمطار كريمي الجبلية وسواحل مصوع: القياس أولاً"
+      },
+      "summary": {
+        "en": "Short intense Kremti summer rains on the Asmara plateau alongside hot Massawa-Dahlak monsoons need calm local gauge data.",
+        "es": "Lluvias breves e intensas Kremti en la meseta de Asmara junto al calor costero en Massawa-Dahlak exigen datos fiables.",
+        "ar": "تتطلب أمطار كريمي القصيرة والغزيرة على هضبة أسمرا وحر سواحل مصوع ودهلك بياناتٍ مناخية وميدانية واضحة."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Regional Coverage (1 of 4 baseline pillars tracked in Eritrea); comprehensive empirical readiness awaits testing.",
+        "es": "Cobertura regional (1 de 4 pilares base observados en Eritrea); la nota empírica integral aguarda evaluación.",
+        "ar": "تغطية إقليمية (ركيزة واحدة من أربع في إريتريا)؛ والتقييم التجريبي الشامل ينتظر الدراسة الكاملة."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "discernment",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "WMO Eritrea station data paired with WHO alerts & valley rain posts",
+          "es": "Datos de estación OMM en WMO junto a avisos OMS y pluviómetros locales",
+          "ar": "بيانات محطات الأرصاد العالمية مع تنبيهات الصحة ومقاييس الأمطار بالأودية"
+        },
+        "safeguardChecklistIdx": 2
+      },
+      "atlasRefs": [
+        "SC-06",
+        "SC-14"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto watches a highland agro-monitor near Adi Keyh record rain-gauge depth beside WMO Asmara climatology charts cleanly.",
+          "es": "Toto ve cerca de Adi Keyh anotar la altura del pluviómetro junto a series climáticas oficiales de la OMM para Asmara.",
+          "ar": "يشاهد توتو راصداً قرب عدي قيح يسجل عمق المطر بجانب جداول مناخ أسمرا لدى المنظمة العالمية للأرصاد."
+        },
+        "totoLine": {
+          "en": "Toto: Adi Keyh rain gauge & WMO table aligned.",
+          "es": "Toto: Pluviómetro de Adi Keyh y OMM coincidieron.",
+          "ar": "توتو: تطابق مقياس عدي قيح وجدول الأرصاد بوضوح."
+        },
+        "transcript": {
+          "en": "Toto watches a highland agro-monitor near Adi Keyh record rain-gauge depth beside WMO Asmara climatology charts cleanly.",
+          "es": "Toto ve cerca de Adi Keyh anotar la altura del pluviómetro junto a series climáticas oficiales de la OMM para Asmara.",
+          "ar": "يشاهد توتو راصداً قرب عدي قيح يسجل عمق المطر بجانب جداول مناخ أسمرا لدى المنظمة العالمية للأرصاد."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Alarming unverified flood clips or false locust rumors race past mobile chats before checking valley check-dams or WMO charts.",
+          "es": "Videos sin verificar o rumores falsos de langosta corren antes de revisar presas locales de valle o tablas de la OMM.",
+          "ar": "تنتشر مقاطع غير موثقة أو شائعات كاذبة قبل مراجعة سدود الأودية أو نشرات المنظمة العالمية للأرصاد."
+        },
+        "transcript": {
+          "en": "Alarming unverified flood clips or false locust rumors race past mobile chats before checking valley check-dams or WMO charts.",
+          "es": "Videos sin verificar o rumores falsos de langosta corren antes de revisar presas locales de valle o tablas de la OMM.",
+          "ar": "تنتشر مقاطع غير موثقة أو شائعات كاذبة قبل مراجعة سدود الأودية أو نشرات المنظمة العالمية للأرصاد."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do Hamasien plateau grain growers, Keren orchardists, and Massawa boat crews verify storm rains and weather reliably?",
+          "es": "¿Cómo comprueban agricultores de Hamasien, huertos de Keren y marinos de Massawa lluvias y clima sin sobresaltos?",
+          "ar": "كيف يتحقق مزارعو هضبة حماسيين وبساتين كيرين وقوارب مصوع من الأمطار والطقس بدقة؟"
+        },
+        "transcript": {
+          "en": "How do Hamasien plateau grain growers, Keren orchardists, and Massawa boat crews verify storm rains and weather reliably?",
+          "es": "¿Cómo comprueban agricultores de Hamasien, huertos de Keren y marinos de Massawa lluvias y clima sin sobresaltos?",
+          "ar": "كيف يتحقق مزارعو هضبة حماسيين وبساتين كيرين وقوارب مصوع من الأمطار والطقس بدقة؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Anchor Asmara, Massawa, and Assab climatology and seasonal alerts at worldweather.wmo.int.",
+              "es": "Basar climatología oficial de Asmara, Massawa y Assab y avisos estacionales en worldweather.wmo.int.",
+              "ar": "الاعتماد في مناخ أسمرا ومصوع وعصب وتنبيهات المواسم على منصة المنظمة العالمية للأرصاد."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Cross-verify clinic water safety, malaria prevention, and rural care updates via who.int/countries/eri.",
+              "es": "Contrastar agua segura, prevención antipalúdica y salud comunitaria directamente en who.int/countries/eri.",
+              "ar": "مطابقة مؤشرات المياه الآمنة والوقاية الصحية والعيادات الريفية عبر who.int/countries/eri."
+            },
+            "light": "Wisdom",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Preserve town radio bulletins in Tigrinya, Tigre, Arabic, and Saho beside terrace rain posts.",
+              "es": "Conservar avisos radiales en tigriña, tigré, árabe y saho junto a pluviómetros en terrazas y presas.",
+              "ar": "صون النشرات الإذاعية المحلية بالتغرينية والتغرية والعربية والساهو بجانب مقاييس المدرجات والسدود."
+            },
+            "light": "Foresight",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "WMO station baselines joined with hillside rain gauges and Tigrinya-Tigre-Arabic radio turn short intense storms into calm readiness.",
+          "es": "Series de la OMM junto a pluviómetros serranos y radio en tigriña, tigré y árabe transforman tormentas en previsión.",
+          "ar": "يحوّل اقتران بيانات الأرصاد العالمية بمقاييس التلال والإذاعات المحلية العواصفَ القصيرة إلى استعدادٍ هادئ."
+        },
+        "actionCardTitle": {
+          "en": "Check WMO Eritrea & WHO health alerts",
+          "es": "Consulta OMM Eritrea y avisos OMS",
+          "ar": "راجع أرصاد إريتريا العالمية وتنبيهات الصحة"
+        },
+        "actionCardStep": {
+          "en": "Check station climate figures at worldweather.wmo.int/en/country.html?country=196 alongside who.int/countries/eri and worldbank.org/en/country/eritrea.",
+          "es": "Consulta datos en worldweather.wmo.int junto a who.int/countries/eri y worldbank.org/en/country/eritrea.",
+          "ar": "راجع محطات المناخ في worldweather.wmo.int ومستجدات الصحة في who.int/countries/eri والبنك الدولي."
+        },
+        "pledgeLabel": {
+          "en": "I'll verify Kremti rains via WMO & rain posts",
+          "es": "Validaré lluvias Kremti vía OMM y pluviómetros",
+          "ar": "سأتحقق من أمطار كريمي عبر الأرصاد والمقاييس"
+        },
+        "transcript": {
+          "en": "WMO station baselines joined with hillside rain gauges and Tigrinya-Tigre-Arabic radio turn short intense storms into calm readiness.",
+          "es": "Series de la OMM junto a pluviómetros serranos y radio en tigriña, tigré y árabe transforman tormentas en previsión.",
+          "ar": "يحوّل اقتران بيانات الأرصاد العالمية بمقاييس التلال والإذاعات المحلية العواصفَ القصيرة إلى استعدادٍ هادئ."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Asmara, Massawa, and Assab meteorological records, community catchment committees, and multi-language FM broadcasts inform towns today.",
+          "es": "Registros de Asmara, Massawa y Assab, juntas de cuenca y radios multilingües informan con regularidad hoy.",
+          "ar": "توفر محطات أسمرا ومصوع وعصب ولجان المستجمعات والإذاعات المحلية إرشاداً موثوقاً اليوم."
+        },
+        "observedMetric": null,
+        "source": "WMO Eritrea Station Climatology",
+        "sourceUrl": "https://worldweather.wmo.int/en/country.html?country=196",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "WMO Eritrea Station Climatology",
+          "url": "https://worldweather.wmo.int/en/country.html?country=196",
+          "note": "Providing temperature and seasonal rainfall normals for Asmara, Massawa, and Assab."
+        },
+        {
+          "title": "WHO Eritrea Clinic & Safe Water",
+          "url": "https://www.who.int/countries/eri",
+          "note": "Coordinating community malaria control and clinic readiness."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Eritrea civic & scholarly review",
+        "es": "Abierto a revisión cívica en Eritrea",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Eritrea"
+      },
+      "status": "review_open"
+    },
+    "gadgets": {
+      "id": "eri-gadgets",
+      "door": "gadgets",
+      "icon": "pocket",
+      "doorTitle": {
+        "en": "Everyday Technologies",
+        "es": "Tecnologías Cotidianas",
+        "ar": "تقنيات يومية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Highland Stone Terraces, Asmara Crafts & Massawa Bays",
+        "es": "Terrazas serranas de piedra, Asmara y bahías de Massawa",
+        "ar": "مدرجات المرتفعات الحجرية وحرف أسمرا وخلجان مصوع"
+      },
+      "chipTitle": {
+        "en": "Keep clinic solar, Nakfa cash & bike workshops",
+        "es": "Solar clínico, efectivo Nakfa y talleres de bicis",
+        "ar": "بقاء شمسية العيادات ونقد النقفة وورش الدراجات"
+      },
+      "title": {
+        "en": "Solar Clinic Cold Rooms, Nakfa & Bicycle Repair: calm",
+        "es": "Solar clínico, Nakfa y reparación ciclista: firmeza",
+        "ar": "شمسية العيادات ونقد النقفة وإصلاح الدراجات: ثبات"
+      },
+      "summary": {
+        "en": "Neighborhood mechanics and bicycles keep Asmara and Keren streets calm while distant Gash-Barka and Red Sea clinics use solar cold rooms.",
+        "es": "Talleres vecinales y bicicletas mantienen serenas Asmara y Keren mientras postas de Gash-Barka usan frío solar.",
+        "ar": "تحافظ ورش الصيانة والدراجات على هدوء أسمرا وكيرين فيما تعتمد عيادات غاش بركة والبحر الأحمر على التبريد الشمسي."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Solar-battery health-center chillers, Nakfa banknotes, printed immunization cards, and shaded clay cooling jars hold steady off-grid.",
+        "es": "Neveras solares médicas, billetes Nakfa, cartillas impresas y vasijas de agua fresca resisten apagones con serenidad.",
+        "ar": "تصمد الثلاجات الشمسية بالعيادات وأوراق النقفة ERN وبطاقات التطعيم الورقية وأواني الفخار بثباتٍ تام."
+      },
+      "shadowTag": "Dependence",
+      "binding": {
+        "primary": "t_half",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "Clinic solar cold-chains, Nakfa banknotes & bicycle repair craft",
+          "es": "Cadena solar en clínicas, billetes Nakfa y talleres de reparación",
+          "ar": "تبريد شمسي بالعيادات وأوراق النقفة وورش إصلاح الدراجات"
+        },
+        "safeguardChecklistIdx": 0
+      },
+      "atlasRefs": [
+        "SC-19",
+        "SC-20"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto watches a bicycle mechanic in Asmara true a steel wheel cleanly beside a neighborhood solar water-heater and Nakfa change.",
+          "es": "Toto ve a un mecánico en Asmara centrar una rueda metálica junto a un calentador solar y efectivo en Nakfa.",
+          "ar": "يشاهد توتو ميكانيكياً في أسمرا يضبط عجلة دراجةٍ بإتقان بجانب سخانٍ شمسي وفكة أوراق النقفة."
+        },
+        "totoLine": {
+          "en": "Toto: Solar heater & neighborhood bike shop held firm.",
+          "es": "Toto: Calentador solar y taller ciclista rindieron bien.",
+          "ar": "توتو: السخان الشمسي وورشة الحي عملا بثبات وكفاءة."
+        },
+        "transcript": {
+          "en": "Toto watches a bicycle mechanic in Asmara true a steel wheel cleanly beside a neighborhood solar water-heater and Nakfa change.",
+          "es": "Toto ve a un mecánico en Asmara centrar una rueda metálica junto a un calentador solar y efectivo en Nakfa.",
+          "ar": "يشاهد توتو ميكانيكياً في أسمرا يضبط عجلة دراجةٍ بإتقان بجانب سخانٍ شمسي وفكة أوراق النقفة."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Single-vendor electronics shortages or sparse spare parts stall modern machines unless local repair shops keep parts, tools, and manuals open.",
+          "es": "Falta de repuestos exclusivos o fallos eléctricos frenan equipos si talleres locales pierden manuales o herramientas.",
+          "ar": "يعطل احتكار قطع الغيار ونقص الشروح الميكانيكية المعداتِ ما لم تحفظ الورش المحلية مهارات الإصلاح."
+        },
+        "transcript": {
+          "en": "Single-vendor electronics shortages or sparse spare parts stall modern machines unless local repair shops keep parts, tools, and manuals open.",
+          "es": "Falta de repuestos exclusivos o fallos eléctricos frenan equipos si talleres locales pierden manuales o herramientas.",
+          "ar": "يعطل احتكار قطع الغيار ونقص الشروح الميكانيكية المعداتِ ما لم تحفظ الورش المحلية مهارات الإصلاح."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do Gash-Barka clinics, Keren fruit growers, and Dahlak island dispensaries keep power, tools, and care steady?",
+          "es": "¿Cómo mantienen postas de Gash-Barka, huertos de Keren y dispensarios en Dahlak frío, herramientas y atención?",
+          "ar": "كيف تحافظ عيادات غاش بركة وبساتين كيرين ومستوصفات جزر دهلك على الطاقة والأدوات والرعاية؟"
+        },
+        "transcript": {
+          "en": "How do Gash-Barka clinics, Keren fruit growers, and Dahlak island dispensaries keep power, tools, and care steady?",
+          "es": "¿Cómo mantienen postas de Gash-Barka, huertos de Keren y dispensarios en Dahlak frío, herramientas y atención?",
+          "ar": "كيف تحافظ عيادات غاش بركة وبساتين كيرين ومستوصفات جزر دهلك على الطاقة والأدوات والرعاية؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Equip rural health centers and island clinics from Gash-Barka to Dahlak with autonomous solar chillers.",
+              "es": "Equipar centros de salud rurales e isleños de Gash-Barka a Dahlak con neveras solares autónomas.",
+              "ar": "تجهيز المراكز الصحية الريفية والجزرية من غاش بركة إلى دهلك بثلاجاتٍ شمسية مستقلة."
+            },
+            "light": "Capability",
+            "shadow": "Control"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Keep Eritrean Nakfa banknotes and printed child-health booklets central alongside clear accounting.",
+              "es": "Mantener billetes Nakfa y cartillas infantiles impresas en uso claro junto a registros ordenados.",
+              "ar": "إبقاء أوراق النقفة الإريترية وبطاقات صحة الأطفال الورقية في التداول المنظم بوضوح."
+            },
+            "light": "Fairness",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Preserve local repair manuals, spare steel bearings for bicycles, solar water heaters, and clay coolers.",
+              "es": "Conservar manuales abiertos de reparación, repuestos de bicicleta, termos solares y vasijas frescas.",
+              "ar": "صون كتيبات الإصلاح المحلية وقطع الدراجات والسخانات الشمسية وأواني التبريد الفخارية."
+            },
+            "light": "Foresight",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Right-to-repair town workshops combined with autonomous solar clinic cold rooms and Nakfa cash make local resilience durable.",
+          "es": "Talleres locales de reparación junto a frío solar clínico y efectivo Nakfa hacen duradera la autonomía vecinal.",
+          "ar": "يجعل اقتران ورش الإصلاح المحلية بتبريد العيادات الشمسي ونقد النقفة الصمودَ اليومي راسخاً."
+        },
+        "actionCardTitle": {
+          "en": "Keep paper card, Nakfa cash & local repair skills",
+          "es": "Conserva cartilla impresa, Nakfa y saber de taller",
+          "ar": "احتفظ بالبطاقة الورقية ونقد النقفة ومهارات الإصلاح"
+        },
+        "actionCardStep": {
+          "en": "Review clinic cold-chain coverage at who.int/countries/eri alongside rural resilience on worldbank.org/en/country/eritrea.",
+          "es": "Revisa frío clínico en who.int/countries/eri junto a desarrollo rural en worldbank.org/en/country/eritrea.",
+          "ar": "راجع دعم التبريد العيادي في who.int/countries/eri وبرامج الريف لدى البنك الدولي."
+        },
+        "pledgeLabel": {
+          "en": "I'll back autonomous clinic solar & local repair craft",
+          "es": "Apoyaré solar clínico autónomo y talleres locales",
+          "ar": "سأدعم شمسية العيادات وورش الإصلاح المحلية"
+        },
+        "transcript": {
+          "en": "Right-to-repair town workshops combined with autonomous solar clinic cold rooms and Nakfa cash make local resilience durable.",
+          "es": "Talleres locales de reparación junto a frío solar clínico y efectivo Nakfa hacen duradera la autonomía vecinal.",
+          "ar": "يجعل اقتران ورش الإصلاح المحلية بتبريد العيادات الشمسي ونقد النقفة الصمودَ اليومي راسخاً."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "WHO-backed rural solar clinic units, Asmara-Keren precision metal-and-bicycle repair guilds, and cash markets operate steadily today.",
+          "es": "Unidades médicas solares OMS, talleres ciclistas y metálicos de Asmara-Keren y mercados en efectivo operan hoy.",
+          "ar": "تعمل الوحدات الصحية الشمسية وورش المعادن والدراجات في أسمرا وكيرين والأسواق النقدية بثبات اليوم."
+        },
+        "observedMetric": null,
+        "source": "WHO Eritrea Immunization Cold Chains",
+        "sourceUrl": "https://www.who.int/countries/eri",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "WHO Eritrea Immunization Cold Chains",
+          "url": "https://www.who.int/countries/eri",
+          "note": "Maintaining solar vaccine cold storage across lowland and highland health zones."
+        },
+        {
+          "title": "World Bank Eritrea Rural Resilience",
+          "url": "https://www.worldbank.org/en/country/eritrea",
+          "note": "Supporting rural livelihoods, water infrastructure, and agricultural skills."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Eritrea civic & scholarly review",
+        "es": "Abierto a revisión cívica en Eritrea",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Eritrea"
+      },
+      "status": "review_open"
+    },
+    "epic": {
+      "id": "eri-epic",
+      "door": "epic",
+      "icon": "eye",
+      "doorTitle": {
+        "en": "Transformative Powers",
+        "es": "Poderes Transformadores",
+        "ar": "قدرات تحولية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Highland Stone Terraces, Asmara Crafts & Massawa Bays",
+        "es": "Terrazas serranas de piedra, Asmara y bahías de Massawa",
+        "ar": "مدرجات المرتفعات الحجرية وحرف أسمرا وخلجان مصوع"
+      },
+      "chipTitle": {
+        "en": "Connect Asmara metalwork, Massawa fishers & farms",
+        "es": "Unir metalistería de Asmara, pesca en Massawa y fincas",
+        "ar": "ربط حدادة أسمرا وصيادي مصوع ومزارع المدرجات"
+      },
+      "title": {
+        "en": "Asmara Craft Repair, Highland Growers & Fishers: lift",
+        "es": "Talleres de Asmara, huertos y pesca: alza justa",
+        "ar": "ورش أسمرا وبساتين المرتفعات والصيادون: نمو عادل"
+      },
+      "summary": {
+        "en": "Skilled Asmara-Mendefera machine-and-solar repair artisans meet Gash-Barka sorghum growers and Massawa-Assab fishing collectives.",
+        "es": "Artesanos expertos en maquinaria y solar en Asmara-Mendefera colaboran con agricultores de Gash-Barka y pescadores.",
+        "ar": "يلتقي حرفيو إصلاح الآلات والطاقة الشمسية في أسمرا ومندفيرا بمزارعي غاش بركة وتعاونيات صيادي مصوع وعصب."
+      },
+      "honestyLabel": "Possible soon",
+      "honestyNote": {
+        "en": "Regional Coverage (1 of 4 baseline pillars); transparent multilingual appeals and solar irrigation co-ops lift shared harvests.",
+        "es": "Cobertura regional (1 de 4 pilares); reglas transparentes multilingües y riego solar amplían cosechas.",
+        "ar": "تغطية إقليمية (ركيزة واحدة من أربع)؛ وتدعم الشفافية متعددة اللغات والري الشمسي المحاصيلَ المشتركة."
+      },
+      "shadowTag": "Control",
+      "binding": {
+        "primary": "p8_post_labor",
+        "secondary": "governance",
+        "dependencyLabel": {
+          "en": "Clear Tigrinya-Tigre-Arabic-Saho rules plus solar irrigation & craft repair",
+          "es": "Reglas claras en tigriña, tigré, árabe y saho más riego solar y talleres",
+          "ar": "لوائح واضحة بالتغرينية والتغرية والعربية والساهو مع الري الشمسي وورش الصيانة"
+        },
+        "safeguardChecklistIdx": 4
+      },
+      "atlasRefs": [
+        "SC-09",
+        "SC-12"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto watches young technicians in Keren service a solar drip pump lifting well water cleanly onto citrus trees and tomato rows.",
+          "es": "Toto ve en Keren a jóvenes técnicos calibrar una bomba solar por goteo regando hileras de cítricos y tomates.",
+          "ar": "يشاهد توتو فنيين شباباً في كيرين يضبطون مضخة ريٍّ شمسية بالتنقيط تسقي بساتين الحمضيات والطماطم بنظام."
+        },
+        "totoLine": {
+          "en": "Toto: Solar drip pump irrigated Keren orchards.",
+          "es": "Toto: Bomba solar por goteo regó huertos de Keren.",
+          "ar": "توتو: روت مضخة التنقيط الشمسية بساتين كيرين بكفاءة."
+        },
+        "transcript": {
+          "en": "Toto watches young technicians in Keren service a solar drip pump lifting well water cleanly onto citrus trees and tomato rows.",
+          "es": "Toto ve en Keren a jóvenes técnicos calibrar una bomba solar por goteo regando hileras de cítricos y tomates.",
+          "ar": "يشاهد توتو فنيين شباباً في كيرين يضبطون مضخة ريٍّ شمسية بالتنقيط تسقي بساتين الحمضيات والطماطم بنظام."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Closed technical manuals and opaque single-buyer permits slow independent repair mechanics, women weavers, and boat crews.",
+          "es": "Manuales cerrados y permisos poco claros frenan mecánicos independientes, tejedoras y tripulaciones pesqueras.",
+          "ar": "تُبطئ أدلة الصيانة المغلقة والتصاريح الغامضة عملَ الميكانيكيين المستقلين والنساجات وأطقم الصيد."
+        },
+        "transcript": {
+          "en": "Closed technical manuals and opaque single-buyer permits slow independent repair mechanics, women weavers, and boat crews.",
+          "es": "Manuales cerrados y permisos poco claros frenan mecánicos independientes, tejedoras y tripulaciones pesqueras.",
+          "ar": "تُبطئ أدلة الصيانة المغلقة والتصاريح الغامضة عملَ الميكانيكيين المستقلين والنساجات وأطقم الصيد."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How can Eritrea link Asmara precision repair schools with Keren-Gash solar drip farms, Massawa fisheries, and women guilds?",
+          "es": "¿Cómo enlaza Eritrea escuelas de oficio en Asmara con riego solar en Keren-Gash, pesca en Massawa y cooperativas?",
+          "ar": "كيف تربط إريتريا مدارس الصيانة الدقيقة في أسمرا بمزارع الري الشمسي ومصايد مصوع وتعاونيات النساء؟"
+        },
+        "transcript": {
+          "en": "How can Eritrea link Asmara precision repair schools with Keren-Gash solar drip farms, Massawa fisheries, and women guilds?",
+          "es": "¿Cómo enlaza Eritrea escuelas de oficio en Asmara con riego solar en Keren-Gash, pesca en Massawa y cooperativas?",
+          "ar": "كيف تربط إريتريا مدارس الصيانة الدقيقة في أسمرا بمزارع الري الشمسي ومصايد مصوع وتعاونيات النساء؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Expand vocational craft tracks in solar pump mechanics, marine diesel-electric care, and horticulture.",
+              "es": "Ampliar escuelas técnicas en bombas solares, mantenimiento marino y horticultura de precisión.",
+              "ar": "توسيع المسارات المهنية في صيانة المضخات الشمسية والمحركات البحرية والبستنة الحديثة."
+            },
+            "light": "Capability",
+            "shadow": "Power"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Keep licensing, farm credit, and repair guides clear in Tigrinya, Tigre, Arabic, Saho, and Afar.",
+              "es": "Mantener licencias, créditos rurales y guías claras en tigriña, tigré, árabe, saho y afar.",
+              "ar": "إبقاء التراخيص والقروض الزراعية وأدلة الإصلاح واضحةً بالتغرينية والتغرية والعربية والساهو والعفرية."
+            },
+            "light": "Clarity",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Back women basket-weaving, dairy-sesame, and coastal salted-fish cooperatives with open pricing.",
+              "es": "Apoyar cooperativas femeninas de cestería, sésamo-lácteos y pesca costera con precios transparentes.",
+              "ar": "دعم تعاونيات النساء في السلال والسمسم والألبان والأسماك الساحلية بتسعيرٍ شفاف."
+            },
+            "light": "Fairness",
+            "shadow": "Truth"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Open-manual craftsmanship joined with clear nine-community credit rules strengthens self-reliant farms and workshops together.",
+          "es": "Oficios con manual abierto junto a reglas claras multilingües fortalecen granjas y talleres propios.",
+          "ar": "يقوّي اقتران الحرفية المفتوحة بوضوح القواعد متعددة اللغات المزارعَ والورشَ المستقلة معاً."
+        },
+        "actionCardTitle": {
+          "en": "Back local repair schools & clear solar farm loans",
+          "es": "Apoya escuelas de taller y crédito solar rural claro",
+          "ar": "ادعم مدارس الصيانة ووضوح قروض الري الشمسي"
+        },
+        "actionCardStep": {
+          "en": "Check agricultural livelihoods and solar developments at worldbank.org/en/country/eritrea alongside who.int/countries/eri.",
+          "es": "Consulta desarrollo agrícola y solar en worldbank.org/en/country/eritrea junto a who.int/countries/eri.",
+          "ar": "راجع برامج الزراعة والطاقة الشمسية لدى البنك الدولي لإريتريا والملف الصحي في who.int/countries/eri."
+        },
+        "pledgeLabel": {
+          "en": "I'll back open-manual repair & women farm co-ops",
+          "es": "Apoyaré talleres abiertos y cooperativas femeninas",
+          "ar": "سأدعم ورش الإصلاح المفتوحة وتعاونيات النساء"
+        },
+        "transcript": {
+          "en": "Open-manual craftsmanship joined with clear nine-community credit rules strengthens self-reliant farms and workshops together.",
+          "es": "Oficios con manual abierto junto a reglas claras multilingües fortalecen granjas y talleres propios.",
+          "ar": "يقوّي اقتران الحرفية المفتوحة بوضوح القواعد متعددة اللغات المزارعَ والورشَ المستقلة معاً."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Possible soon",
+        "reason": {
+          "en": "Asmara-Keren vocational workshops, women agricultural and craft unions, and Massawa coastal fishing groups work steadily today.",
+          "es": "Escuelas de taller en Asmara-Keren, uniones agrícolas femeninas y pescadores de Massawa operan con constancia hoy.",
+          "ar": "تعمل ورش التدريب في أسمرا وكيرين واتحادات النساء الزراعيات وصيادو مصوع بانتظام اليوم."
+        },
+        "observedMetric": null,
+        "source": "World Bank Eritrea Agriculture & Skills",
+        "sourceUrl": "https://www.worldbank.org/en/country/eritrea",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "World Bank Eritrea Agriculture & Skills",
+          "url": "https://www.worldbank.org/en/country/eritrea",
+          "note": "Documenting community agriculture, fishery livelihoods, and solar development."
+        },
+        {
+          "title": "WHO Eritrea Community Health & Women",
+          "url": "https://www.who.int/countries/eri",
+          "note": "Engaging community groups across highlands and lowlands."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Eritrea civic & scholarly review",
+        "es": "Abierto a revisión cívica en Eritrea",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Eritrea"
+      },
+      "status": "review_open"
+    },
+    "movie": {
+      "id": "eri-movie",
+      "door": "movie",
+      "icon": "frame",
+      "doorTitle": {
+        "en": "Culture & Creativity",
+        "es": "Cultura y Creatividad",
+        "ar": "الثقافة والإبداع"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Highland Stone Terraces, Asmara Crafts & Massawa Bays",
+        "es": "Terrazas serranas de piedra, Asmara y bahías de Massawa",
+        "ar": "مدرجات المرتفعات الحجرية وحرف أسمرا وخلجان مصوع"
+      },
+      "chipTitle": {
+        "en": "Credit Ge'ez scribes, Asmara crafts & 9 tongues",
+        "es": "Citar escribas Ge'ez, oficios de Asmara y 9 lenguas",
+        "ar": "نسبة نساخ الجعز وحرف أسمرا ولغات إريتريا التسع لأهلها"
+      },
+      "title": {
+        "en": "Ge'ez Scrolls, Keren Silver & Nine-Tongue Songs",
+        "es": "Manuscritos Ge'ez, plata de Keren y nueve lenguas: cita",
+        "ar": "مخطوطات الجعز وفضة كيرين وأغاني اللغات التسع: توثيق"
+      },
+      "summary": {
+        "en": "Ancient Debre Bizen Ge'ez parchment traditions and UNESCO-honored Asmara craftsmanship shine alongside nine distinct national tongues.",
+        "es": "Los pergaminos Ge'ez de Debre Bizen y la artesanía de Asmara brillan junto a nueve lenguas nacionales vivas.",
+        "ar": "تتألق مخطوطات الجعز في ديبري بيزن وحرف أسمرا المعمارية إلى جانب تسع لغاتٍ وطنية حيّة."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Explicit naming of Ge'ez-Tigrinya scribes, Keren-Barentu silversmiths, and all nine Eritrean communities prevents flat copying.",
+        "es": "Citar escribas ge'ez-tigriña, orfebres de Keren-Barentu y las nueve comunidades evita copias planas.",
+        "ar": "يمنع ذكر نساخ الجعز والتغرينية وصاغة كيرين وبارينتو والمجتمعات التسعة النسخَ السطحي."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "governance",
+        "secondary": "discernment",
+        "dependencyLabel": {
+          "en": "Offline Ge'ez/Latin/Arabic scripts plus nine-community credits",
+          "es": "Textos en escrituras ge'ez, latina y árabe con mención comunitaria",
+          "ar": "كتب دون اتصال بخط الجعز واللاتيني والعربي مع نسبة كل مجتمع وإقليم"
+        },
+        "safeguardChecklistIdx": 3
+      },
+      "atlasRefs": [
+        "SC-16",
+        "SC-17"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto admires a multilingual schoolbook table printing Tigrinya Ge'ez script, Arabic Tigre, and Kunama Latin side by side cleanly.",
+          "es": "Toto admira libros escolares que imprimen con nitidez tigriña en escritura ge'ez, tigré en árabe y kunama latino.",
+          "ar": "يتأمل توتو كتباً مدرسيةً تطبع بوضوحٍ التغرينية بخط الجعز والتغرية بالعربية والكوناما باللاتينية جنباً إلى جنب."
+        },
+        "totoLine": {
+          "en": "Toto: Ge'ez script & all 9 tongues stayed credited.",
+          "es": "Toto: Escritura ge'ez y nueve lenguas mantuvieron cita.",
+          "ar": "توتو: حُفظ خط الجعز وتوثيق اللغات التسع بوضوح."
+        },
+        "transcript": {
+          "en": "Toto admires a multilingual schoolbook table printing Tigrinya Ge'ez script, Arabic Tigre, and Kunama Latin side by side cleanly.",
+          "es": "Toto admira libros escolares que imprimen con nitidez tigriña en escritura ge'ez, tigré en árabe y kunama latino.",
+          "ar": "يتأمل توتو كتباً مدرسيةً تطبع بوضوحٍ التغرينية بخط الجعز والتغرية بالعربية والكوناما باللاتينية جنباً إلى جنب."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Generic models mash Ethiopian-Eritrean styles blindly, scramble Ge'ez Fidel letters, or erase Kunama, Nara, Saho, and Rashaida voices.",
+          "es": "Modelos mezclan estilos sin distinguir orígenes, deforman letras ge'ez u omiten voces kunama, nara, saho y rashaida.",
+          "ar": "تخلط الأدوات الآلية التراث أو تشوّه حروف الجعز أو تُغفل أصوات الكوناما والنارا والساهو والرشايدة."
+        },
+        "transcript": {
+          "en": "Generic models mash Ethiopian-Eritrean styles blindly, scramble Ge'ez Fidel letters, or erase Kunama, Nara, Saho, and Rashaida voices.",
+          "es": "Modelos mezclan estilos sin distinguir orígenes, deforman letras ge'ez u omiten voces kunama, nara, saho y rashaida.",
+          "ar": "تخلط الأدوات الآلية التراث أو تشوّه حروف الجعز أو تُغفل أصوات الكوناما والنارا والساهو والرشايدة."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How does Eritrea guard Debre Bizen manuscripts, Asmara artisan heritage, Massawa coral stone craft, and nine mother tongues?",
+          "es": "¿Cómo protege Eritrea manuscritos de Debre Bizen, arquitectura de Asmara, coral de Massawa y nueve lenguas?",
+          "ar": "كيف تصون إريتريا مخطوطات ديبري بيزن وحرف أسمرا وعمارة مرجان مصوع ولغاتها التسع؟"
+        },
+        "transcript": {
+          "en": "How does Eritrea guard Debre Bizen manuscripts, Asmara artisan heritage, Massawa coral stone craft, and nine mother tongues?",
+          "es": "¿Cómo protege Eritrea manuscritos de Debre Bizen, arquitectura de Asmara, coral de Massawa y nueve lenguas?",
+          "ar": "كيف تصون إريتريا مخطوطات ديبري بيزن وحرف أسمرا وعمارة مرجان مصوع ولغاتها التسع؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Credit exact Eritrean communities—Asmara guilds, Massawa coral-masons, Barentu Kunama-Nara elders, Keren.",
+              "es": "Citar comunidades exactas —gremios de Asmara, albañiles de coral en Massawa, mayores kunama-nara, Keren—.",
+              "ar": "نسبة الإبداع بدقة — نقابات أسمرا، بناؤو مرجان مصوع، شيوخ كوناما ونارا في بارينتو، وصاغة كيرين."
+            },
+            "light": "Wisdom",
+            "shadow": "Control"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Keep offline primers open in all nine languages: Tigrinya, Tigre, Saho, Kunama, Nara, Afar, Bilen, Hidareb, Rashaida.",
+              "es": "Mantener cartillas abiertas en las nueve lenguas: tigriña, tigré, saho, kunama, nara, afar, bilén, hidareb y rashaida.",
+              "ar": "حفظ الكتب مفتوحةً دون اتصال باللغات التسع: التغرينية والتغرية والساهو والكوناما والنارا والعفرية والبيلين والهيدارب والرشايدة."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Preserve Ge'ez Fidel calligraphy, *krar* lyre circles, and Massawa coastal heritage preservation.",
+              "es": "Cuidar caligrafía ge'ez fidel, círculos de lira krar y restauración patrimonial en Massawa.",
+              "ar": "صون خط الجعز وحلقات قيثارة الكرار وترميم التراث الساحلي في مصوع."
+            },
+            "light": "Fairness",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Clean nine-language primer preservation paired with exact Eritrean town and craft citations protects every household voice.",
+          "es": "Libros en las nueve lenguas junto a citas exactas de ciudades y oficios eritreos protegen cada voz comunitaria.",
+          "ar": "يحفظ صون كتب اللغات التسع مع توثيق مدن إريتريا وحرفها صوتَ كل مجتمعٍ بإنصاف."
+        },
+        "actionCardTitle": {
+          "en": "Credit Ge'ez scribes, Asmara & all 9 tongues",
+          "es": "Cita escribas ge'ez, Asmara y las nueve lenguas",
+          "ar": "انسب خط الجعز وأسمرا ولغات إريتريا التسع لأهلها"
+        },
+        "actionCardStep": {
+          "en": "Review multilingual community health outreach at who.int/countries/eri alongside national context on worldbank.org/en/country/eritrea.",
+          "es": "Consulta difusión multilingüe en who.int/countries/eri junto a datos nacionales en worldbank.org/en/country/eritrea.",
+          "ar": "راجع التواصل متعدد اللغات في who.int/countries/eri والموجز الوطني في البنك الدولي."
+        },
+        "pledgeLabel": {
+          "en": "I'll credit Asmara guilds, Massawa & all 9 tongues",
+          "es": "Citaré talleres de Asmara, Massawa y nueve lenguas",
+          "ar": "سأنسب التراث لحرفيي أسمرا ومصوع ولغات إريتريا التسع"
+        },
+        "transcript": {
+          "en": "Clean nine-language primer preservation paired with exact Eritrean town and craft citations protects every household voice.",
+          "es": "Libros en las nueve lenguas junto a citas exactas de ciudades y oficios eritreos protegen cada voz comunitaria.",
+          "ar": "يحفظ صون كتب اللغات التسع مع توثيق مدن إريتريا وحرفها صوتَ كل مجتمعٍ بإنصاف."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Debre Bizen library keepers, nine-language mother-tongue schools nationwide, and Asmara preservationists sustain heritage today.",
+          "es": "Bibliotecarios de Debre Bizen, escuelas en las nueve lenguas maternas y preservadores de Asmara cuidan hoy su legado.",
+          "ar": "تواصل مدارس اللغات الأم التسع وحفظة مكتبة ديبري بيزن ومختصو أسمرا صون التراث اليوم."
+        },
+        "observedMetric": null,
+        "source": "WHO Eritrea Multilingual Community Health",
+        "sourceUrl": "https://www.who.int/countries/eri",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "WHO Eritrea Multilingual Community Health",
+          "url": "https://www.who.int/countries/eri",
+          "note": "Delivering mother-tongue community health materials nationwide."
+        },
+        {
+          "title": "World Bank Eritrea Community Context",
+          "url": "https://www.worldbank.org/en/country/eritrea",
+          "note": "Supporting rural schools, towns, and coastal preservation."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Eritrea civic & scholarly review",
+        "es": "Abierto a revisión cívica en Eritrea",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Eritrea"
+      },
+      "status": "review_open"
+    },
+    "world": {
+      "id": "eri-world",
+      "door": "world",
+      "icon": "lamp",
+      "doorTitle": {
+        "en": "Public Good",
+        "es": "Bien Público",
+        "ar": "الصالح العام"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Highland Stone Terraces, Asmara Crafts & Massawa Bays",
+        "es": "Terrazas serranas de piedra, Asmara y bahías de Massawa",
+        "ar": "مدرجات المرتفعات الحجرية وحرف أسمرا وخلجان مصوع"
+      },
+      "chipTitle": {
+        "en": "Scale highland stone terraces, check-dams & Semenawi",
+        "es": "Ampliar terrazas pétreas serranas, diques y Semenawi",
+        "ar": "توسيع مدرجات الحجر الجبلية والسدود وغابات سيمنواي"
+      },
+      "title": {
+        "en": "Stone Terraces, Greenbelts & Dahlak Coral: water held",
+        "es": "Terrazas de piedra, cinturones y coral Dahlak: agua",
+        "ar": "مدرجات الحجر وأحزمة الغابات وشعاب دهلك: حفظ المياه"
+      },
+      "summary": {
+        "en": "Centuries-honored highland contour stone bunds trap brief Kremti rains beside Semenawi Bahri mist forests and Dahlak coral reefs.",
+        "es": "Terrazas de piedra en contorno retienen lluvias Kremti junto al bosque de niebla Semenawi Bahri y arrecifes de Dahlak.",
+        "ar": "تحجز مدرجات الحجر على سفوح المرتفعات أمطارَ كريمي السريعة بجانب غابة ضباب سيمنواي بحري وشعاب دهلك المرجانية."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Community stone check-dams (*gebre*), highland contour stone walls, and Dahlak island mangrove-coral zones hold water and soil cleanly.",
+        "es": "Diques comunales de piedra, muros de contorno en laderas y manglares-coral de Dahlak retienen agua y suelo.",
+        "ar": "تحبس سدود الحجر المجتمعية وجدران الكنتور الجبلية ومانغروف وشعاب دهلك التربةَ والمياهَ بنجاح."
+      },
+      "shadowTag": "Dependence",
+      "binding": {
+        "primary": "infrastructure",
+        "secondary": "discernment",
+        "dependencyLabel": {
+          "en": "Highland stone contour terraces, Semenawi Bahri & Dahlak reefs",
+          "es": "Terrazas pétreas en contorno, bosque Semenawi Bahri y arrecifes Dahlak",
+          "ar": "مدرجات الكنتور الحجرية وغابات سيمنواي بحري وشعاب دهلك"
+        },
+        "safeguardChecklistIdx": 1
+      },
+      "atlasRefs": [
+        "SC-14",
+        "SC-18"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto walks along neat dry-stone hillside contour terraces above Adi Quala brimming with moist dark soil and olive-acacia seedlings.",
+          "es": "Toto camina por terrazas de piedra seca sobre Adi Quala colmadas de tierra húmeda y brotes de olivo silvestre y acacia.",
+          "ar": "يمشي توتو على مدرجات الحجر الجاف فوق عدي كوالا وقد احتفظت بتربةٍ رطبة خصبة وشتلات الزيتون البري والسنط."
+        },
+        "totoLine": {
+          "en": "Toto: Dry-stone contour terraces held brief rain.",
+          "es": "Toto: Terrazas en piedra seca retuvieron lluvia breve.",
+          "ar": "توتو: حجزت المدرجات الحجرية مياهَ المطر القصير."
+        },
+        "transcript": {
+          "en": "Toto walks along neat dry-stone hillside contour terraces above Adi Quala brimming with moist dark soil and olive-acacia seedlings.",
+          "es": "Toto camina por terrazas de piedra seca sobre Adi Quala colmadas de tierra húmeda y brotes de olivo silvestre y acacia.",
+          "ar": "يمشي توتو على مدرجات الحجر الجاف فوق عدي كوالا وقد احتفظت بتربةٍ رطبة خصبة وشتلات الزيتون البري والسنط."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Broken contour stone walls and hillside fuelwood cutting let brief torrential Kremti showers wash fertile soil down to dry gullies.",
+          "es": "Muros de piedra rotos y tala en laderas dejan que lluvias torrenciales Kremti arrastren suelo fértil a barrancos secos.",
+          "ar": "يؤدي تهدم الجدران الكنتورية وقطع أشجار المنحدرات إلى جرف الأمطار الغزيرة للتربة الخصبة نحو الوديان."
+        },
+        "transcript": {
+          "en": "Broken contour stone walls and hillside fuelwood cutting let brief torrential Kremti showers wash fertile soil down to dry gullies.",
+          "es": "Muros de piedra rotos y tala en laderas dejan que lluvias torrenciales Kremti arrastren suelo fértil a barrancos secos.",
+          "ar": "يؤدي تهدم الجدران الكنتورية وقطع أشجار المنحدرات إلى جرف الأمطار الغزيرة للتربة الخصبة نحو الوديان."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How can Eritrea expand stone contour terraces and check-dams, protect Semenawi Bahri mist woods, and guard Dahlak coral reefs?",
+          "es": "¿Cómo amplía Eritrea terrazas de piedra y diques, protege el bosque Semenawi Bahri y cuida arrecifes de Dahlak?",
+          "ar": "كيف توسع إريتريا المدرجات الحجرية والسدود وتحمي غابة سيمنواي بحري الضبابية وشعاب دهلك المرجانية؟"
+        },
+        "transcript": {
+          "en": "How can Eritrea expand stone contour terraces and check-dams, protect Semenawi Bahri mist woods, and guard Dahlak coral reefs?",
+          "es": "¿Cómo amplía Eritrea terrazas de piedra y diques, protege el bosque Semenawi Bahri y cuida arrecifes de Dahlak?",
+          "ar": "كيف توسع إريتريا المدرجات الحجرية والسدود وتحمي غابة سيمنواي بحري الضبابية وشعاب دهلك المرجانية؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Maintain and rebuild community dry-stone contour terraces and micro-dams across Central, Anseba, and Southern highlands.",
+              "es": "Mantener y reconstruir terrazas comunales de piedra seca y micro-presas en sierras de Central, Anseba y Sur.",
+              "ar": "صيانة وإعادة بناء مدرجات الكنتور الحجرية والسدود الصغيرة مجتمعياً في المرتفعات الوسطى وأنسابا والجنوب."
+            },
+            "light": "Capability",
+            "shadow": "Speed"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Protect Semenawi Bahri mist forests, wild olive groves, and Dahlak Archipelago coastal mangroves and reefs.",
+              "es": "Proteger bosques de niebla Semenawi Bahri, acebuches y manglares-arrecifes del archipiélago de Dahlak.",
+              "ar": "حماية غابات ضباب سيمنواي بحري وأشجار الزيتون البري ومانغروف وشعاب أرخبيل دهلك."
+            },
+            "light": "Foresight",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Pair seasonal catchment water monitoring with WMO rainfall records and WHO rural well safety.",
+              "es": "Unir vigilancia de agua en cuencas con registros OMM de lluvia y seguridad de pozos rurales OMS.",
+              "ar": "ربط مراقبة مياه الأحواض بسجلات أمطار الأرصاد العالمية وسلامة الآبار الريفية."
+            },
+            "light": "Wisdom",
+            "shadow": "Control"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Dry-stone contour walls combined with Semenawi Bahri mist canopies and Dahlak coral reefs preserve scarce highland rain cleanly.",
+          "es": "Muros de piedra seca junto a nieblas de Semenawi Bahri y arrecifes de Dahlak aprovechan cada gota de lluvia.",
+          "ar": "تحفظ الجدران الحجرية مع غابات ضباب سيمنواي بحري وشعاب دهلك كلَّ قطرة مطر في المرتفعات والبحر."
+        },
+        "actionCardTitle": {
+          "en": "Follow WMO rainfall & World Bank terrace notes",
+          "es": "Sigue datos OMM de lluvia y terrazas Banco Mundial",
+          "ar": "تابع أمطار الأرصاد العالمية وبرامج المدرجات"
+        },
+        "actionCardStep": {
+          "en": "Monitor station rainfall normals at worldweather.wmo.int/en/country.html?country=196 alongside soil resilience at worldbank.org/en/country/eritrea.",
+          "es": "Consulta lluvias en worldweather.wmo.int junto a conservación de suelos en worldbank.org/en/country/eritrea.",
+          "ar": "راقب معدلات الأمطار في worldweather.wmo.int وبرامج حفظ التربة والمياه لدى البنك الدولي."
+        },
+        "pledgeLabel": {
+          "en": "I'll back dry-stone terraces & Semenawi mist woods",
+          "es": "Apoyaré terrazas en piedra seca y bosque Semenawi",
+          "ar": "سأدعم المدرجات الحجرية وغابات ضباب سيمنواي"
+        },
+        "transcript": {
+          "en": "Dry-stone contour walls combined with Semenawi Bahri mist canopies and Dahlak coral reefs preserve scarce highland rain cleanly.",
+          "es": "Muros de piedra seca junto a nieblas de Semenawi Bahri y arrecifes de Dahlak aprovechan cada gota de lluvia.",
+          "ar": "تحفظ الجدران الحجرية مع غابات ضباب سيمنواي بحري وشعاب دهلك كلَّ قطرة مطر في المرتفعات والبحر."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Highland community terrace maintenance groups, Semenawi Bahri greenbelt guards, and Dahlak-Massawa reef fishers operate today.",
+          "es": "Brigadas comunales de terrazas, guardas de Semenawi Bahri y pescadores de Dahlak-Massawa cuidan hoy agua y costa.",
+          "ar": "تعمل فرق صيانة المدرجات المجتمعية وحراس غابة سيمنواي بحري وصيادو دهلك ومصوع على صون الموارد اليوم."
+        },
+        "observedMetric": null,
+        "source": "World Bank Eritrea Soil & Water Terraces",
+        "sourceUrl": "https://www.worldbank.org/en/country/eritrea",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "World Bank Eritrea Soil & Water Terraces",
+          "url": "https://www.worldbank.org/en/country/eritrea",
+          "note": "Supporting stone terracing, community check-dams, and rural watersheds."
+        },
+        {
+          "title": "WMO Eritrea Climate & Seasonal Rain",
+          "url": "https://worldweather.wmo.int/en/country.html?country=196",
+          "note": "Tracking highland Kremti rain and coastal Bahri winter mist regimes."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Eritrea civic & scholarly review",
+        "es": "Abierto a revisión cívica en Eritrea",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Eritrea"
+      },
+      "status": "review_open"
+    }
+  }
+}

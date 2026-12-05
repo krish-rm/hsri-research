@@ -1,0 +1,981 @@
+{
+  "iso": "LSO",
+  "countryName": "Lesotho",
+  "countryTradition": {
+    "traditionLabel": {
+      "en": "Maloti Sponge Wetlands, Basotho Blankets & Litema",
+      "es": "Humedales Maloti, mantas basotho y murales litema",
+      "ar": "أراضي مالوتي الإسفنجية وبطانيات باسوتو وليتيما"
+    },
+    "era": "living",
+    "originRegion": {
+      "en": "Lesotho",
+      "es": "Lesotho",
+      "ar": "ليسوتو"
+    },
+    "originNote": {
+      "en": "Lesotho pairs high-altitude Maloti peat sponge wetlands, stone keyhole gardens, and litema earth-mural craft with BOS Lesotho, UNESCO, WHO, and World Bank.",
+      "es": "Lesotho une turberas esponja del Maloti, huertos circulares de piedra y murales litema con BOS Lesotho, UNESCO, OMS y Banco Mundial.",
+      "ar": "تجمع ليسوتو أراضي مالوتي الخثية الإسفنجية وحدائق الحجر المستديرة وجداريات ليتيما مع الإحصاء واليونسكو والصحة."
+    },
+    "sources": [
+      {
+        "title": "Bureau of Statistics Lesotho (BOS)",
+        "url": "https://www.bos.gov.ls/",
+        "note": "Publishing national census, mountain district agriculture, and price statistics."
+      },
+      {
+        "title": "UNESCO Lesotho Heritage & Science",
+        "url": "https://www.unesco.org/en/countries/ls",
+        "note": "Supporting Maloti mountain ecology, Basotho traditions, and mother-tongue learning."
+      },
+      {
+        "title": "WHO Lesotho Health Overview",
+        "url": "https://www.who.int/countries/lso",
+        "note": "Backing high-altitude clinic solar cold rooms and safe-water programs."
+      },
+      {
+        "title": "World Bank Lesotho Country Profile",
+        "url": "https://www.worldbank.org/en/country/lesotho",
+        "note": "Tracking alpine watershed protection, clean energy, and rural resilience."
+      }
+    ]
+  },
+  "domains": {
+    "mysteries": {
+      "id": "lso-mysteries",
+      "door": "mysteries",
+      "icon": "chalkboard",
+      "doorTitle": {
+        "en": "Open Problems",
+        "es": "Problemas Abiertos",
+        "ar": "مشكلات مفتوحة"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Maloti Sponge Wetlands, Basotho Blankets & Litema",
+        "es": "Humedales Maloti, mantas basotho y murales litema",
+        "ar": "أراضي مالوتي الإسفنجية وبطانيات باسوتو وليتيما"
+      },
+      "chipTitle": {
+        "en": "Verify highland snow, drought & BOS data calmly",
+        "es": "Validar nieve alta, sequía y datos en bos.gov.ls",
+        "ar": "التحقق من ثلوج المرتفعات والجفاف وإحصاء ليسوتو"
+      },
+      "title": {
+        "en": "Maloti Snows, Senqu Springs & Drought: data first",
+        "es": "Nieve del Maloti, río Senqu y sequía: datos claros",
+        "ar": "ثلوج مالوتي وينابيع سينكو والجفاف: البيانات أولاً"
+      },
+      "summary": {
+        "en": "Heavy alpine snowfalls in Mokhotlong and sharp frosts or droughts in Senqu valleys demand verified highland data first.",
+        "es": "Fuertes nevadas en Mokhotlong y heladas o sequías en valles del Senqu exigen cifras abiertas antes de actuar.",
+        "ar": "تتطلب ثلوج موخوتلونغ والصقيع والجفاف في وديان سينكو بياناتٍ جبليةً موثوقة قبل تناقل الشائعات."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Regional Coverage (1 of 4 baseline pillars tracked in Lesotho); comprehensive empirical readiness awaits testing.",
+        "es": "Cobertura regional (1 de 4 pilares base observados en Lesotho); la evaluación integral aguarda pruebas.",
+        "ar": "تغطية إقليمية (ركيزة واحدة من أربع في ليسوتو)؛ والتقييم التجريبي الشامل ينتظر الدراسة الكاملة."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "discernment",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "BOS Lesotho district data paired with WHO & Sesotho radio",
+          "es": "Tablas bos.gov.ls junto a avisos OMS y radio en sesotho",
+          "ar": "بيانات bos.gov.ls مع تنبيهات الصحة وإذاعة السيسوتو"
+        },
+        "safeguardChecklistIdx": 2
+      },
+      "atlasRefs": [
+        "SC-06",
+        "SC-14"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto listens in Thaba-Tseka as village radio checks official bos.gov.ls food-price tables beside mountain pass notices.",
+          "es": "Toto oye en Thaba-Tseka la radio contrastar precios oficiales de bos.gov.ls con avisos reales de pasos de montaña.",
+          "ar": "يستمع توتو في ثابا-تسيكا لإذاعةٍ تطابق أسعار الغذاء الرسمية في bos.gov.ls ببلاغات الممرات الجبلية."
+        },
+        "totoLine": {
+          "en": "Toto: BOS district brief & pass check aligned.",
+          "es": "Toto: Nota de bos.gov.ls y paso coincidieron.",
+          "ar": "توتو: تطابقت نشرة الإحصاء وحالة الممر الجبلي."
+        },
+        "transcript": {
+          "en": "Toto listens in Thaba-Tseka as village radio checks official bos.gov.ls food-price tables beside mountain pass notices.",
+          "es": "Toto oye en Thaba-Tseka la radio contrastar precios oficiales de bos.gov.ls con avisos reales de pasos de montaña.",
+          "ar": "يستمع توتو في ثابا-تسيكا لإذاعةٍ تطابق أسعار الغذاء الرسمية في bos.gov.ls ببلاغات الممرات الجبلية."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Old blizzard-blockade photos and false river-dam clips run across phone groups faster than checking bos.gov.ls.",
+          "es": "Fotos viejas de pasos cerrados por nieve y falsos avisos corren por teléfonos antes de revisar bos.gov.ls.",
+          "ar": "تنتشر صور قديمة لإغلاق الثلوج ومقاطع سدود مفبركة عبر الهواتف قبل مراجعة bos.gov.ls."
+        },
+        "transcript": {
+          "en": "Old blizzard-blockade photos and false river-dam clips run across phone groups faster than checking bos.gov.ls.",
+          "es": "Fotos viejas de pasos cerrados por nieve y falsos avisos corren por teléfonos antes de revisar bos.gov.ls.",
+          "ar": "تنتشر صور قديمة لإغلاق الثلوج ومقاطع سدود مفبركة عبر الهواتف قبل مراجعة bos.gov.ls."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do Mokhotlong herders, Maseru commuters, and Quthing clinics confirm mountain passes, water, and prices calmly?",
+          "es": "¿Cómo confirman pastores de Mokhotlong, Maseru y clínicas de Quthing pasos nevados, aguas y precios?",
+          "ar": "كيف يتحقق رعاة موخوتلونغ ومواطنو ماسيرو وعيادات قوثينغ من الممرات والمياه والأسعار؟"
+        },
+        "transcript": {
+          "en": "How do Mokhotlong herders, Maseru commuters, and Quthing clinics confirm mountain passes, water, and prices calmly?",
+          "es": "¿Cómo confirman pastores de Mokhotlong, Maseru y clínicas de Quthing pasos nevados, aguas y precios?",
+          "ar": "كيف يتحقق رعاة موخوتلونغ ومواطنو ماسيرو وعيادات قوثينغ من الممرات والمياه والأسعار؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Anchor national census, food prices, livestock, and agricultural releases at bos.gov.ls.",
+              "es": "Basar censos nacionales, precios alimentarios, ganadería y estadísticas agrícolas en bos.gov.ls.",
+              "ar": "الاعتماد في التعداد وأسعار الغذاء والثروة الحيوانية والزراعة على موقع bos.gov.ls."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Cross-verify mountain clinic preparedness, safe water, and resilience data via who.int/countries/lso and worldbank.org.",
+              "es": "Contrastar preparación clínica, agua y resiliencia hídrica en who.int/countries/lso y worldbank.org.",
+              "ar": "مطابقة جاهزية العيادات وسلامة المياه والمرونة المناخية عبر منظمة الصحة والبنك الدولي."
+            },
+            "light": "Wisdom",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Preserve Sesotho mountain radio bulletins and village chief *pitso* noticeboards for weather and pass updates.",
+              "es": "Conservar avisos radiales en sesotho y tablones locales de pitso comunitario sobre tiempo y pasos altos.",
+              "ar": "صون نشرات إذاعة السيسوتو ولوحات اجتماعات بيتسو القروية لأحوال الطقس والممرات."
+            },
+            "light": "Foresight",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Open bos.gov.ls crop and price releases joined with Sesotho radio and village *pitso* notices stop snow-rumor panic fast.",
+          "es": "Boletines abiertos de bos.gov.ls junto a radio en sesotho y avisos locales de pitso frenan alarmas infundadas.",
+          "ar": "توقف نشرات bos.gov.ls المفتوحة مع إذاعة السيسوتو وإعلانات القرى الشائعاتِ سريعاً."
+        },
+        "actionCardTitle": {
+          "en": "Check bos.gov.ls stats & WHO Lesotho updates",
+          "es": "Consulta cifras bos.gov.ls y avisos OMS Lesotho",
+          "ar": "تحقق من بيانات bos.gov.ls وتنبيهات الصحة لليسوتو"
+        },
+        "actionCardStep": {
+          "en": "Verify district household prices and farm reports at bos.gov.ls alongside public health at who.int/countries/lso.",
+          "es": "Revisa precios y censos en bos.gov.ls junto a salud de montaña en who.int/countries/lso.",
+          "ar": "راجع أسعار المناطق وتقارير الزراعة في bos.gov.ls والصحة الجبلية في who.int/countries/lso."
+        },
+        "pledgeLabel": {
+          "en": "I'll verify bos.gov.ls stats before sharing warnings",
+          "es": "Confirmaré datos en bos.gov.ls antes de alertar",
+          "ar": "سأتحقق من bos.gov.ls قبل مشاركة التحذيرات"
+        },
+        "transcript": {
+          "en": "Open bos.gov.ls crop and price releases joined with Sesotho radio and village *pitso* notices stop snow-rumor panic fast.",
+          "es": "Boletines abiertos de bos.gov.ls junto a radio en sesotho y avisos locales de pitso frenan alarmas infundadas.",
+          "ar": "توقف نشرات bos.gov.ls المفتوحة مع إذاعة السيسوتو وإعلانات القرى الشائعاتِ سريعاً."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "BOS Lesotho district officers, Sesotho community broadcasters, and Maloti weather observers share reliable updates today.",
+          "es": "Oficinas distritales del BOS, radios comunitarias en sesotho y observadores del Maloti informan con calma hoy.",
+          "ar": "تعمل مكاتب الإحصاء المحلية وإذاعات السيسوتو وراصدو جبال مالوتي لخدمة الناس اليوم."
+        },
+        "observedMetric": null,
+        "source": "BOS Lesotho Statistical Bulletins",
+        "sourceUrl": "https://www.bos.gov.ls/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "BOS Lesotho Statistical Bulletins",
+          "url": "https://www.bos.gov.ls/",
+          "note": "Publishing consumer prices, agricultural surveys, and population tables."
+        },
+        {
+          "title": "WHO Lesotho Mountain Health & Water",
+          "url": "https://www.who.int/countries/lso",
+          "note": "Supporting rural clinic preparedness and high-altitude water sanitation."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Lesotho civic & scholarly review",
+        "es": "Abierto a revisión cívica en Lesotho",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Lesotho"
+      },
+      "status": "review_open"
+    },
+    "gadgets": {
+      "id": "lso-gadgets",
+      "door": "gadgets",
+      "icon": "pocket",
+      "doorTitle": {
+        "en": "Everyday Technologies",
+        "es": "Tecnologías Cotidianas",
+        "ar": "تقنيات يومية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Maloti Sponge Wetlands, Basotho Blankets & Litema",
+        "es": "Humedales Maloti, mantas basotho y murales litema",
+        "ar": "أراضي مالوتي الإسفنجية وبطانيات باسوتو وليتيما"
+      },
+      "chipTitle": {
+        "en": "Keep clinic solar, LSL cash & keyhole gardens",
+        "es": "Solar clínico, efectivo LSL y huertos piedra",
+        "ar": "بقاء شمسية العيادات ونقد اللوتي والحدائق الحجرية"
+      },
+      "title": {
+        "en": "Alpine Solar, Loti Cash & Keyhole Beds: enduring",
+        "es": "Clínicas solares, efectivo LSL y huertos de piedra: firmes",
+        "ar": "عيادات مالوتي الشمسية واللوتي والحدائق الحجرية: صمود"
+      },
+      "summary": {
+        "en": "Snowbound bridle paths across Mokhotlong and Thaba-Tseka mean solar vaccine coolers, warm stone homes, and cash stay vital.",
+        "es": "Senderos altos aislados por nieve vuelven indispensables neveras solares clínicas, efectivo LSL y huertos abrigados.",
+        "ar": "تُحتم المسالك الجبلية الثلجية في موخوتلونغ وثابا-تسيكا الاعتماد على التبريد الشمسي والنقد والحدائق الحجرية."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Mountain clinic solar cold chains, Loti notes (LSL), paper *bukana* health booklets, and raised keyhole gardens endure winters.",
+        "es": "Neveras solares de montaña, billetes Loti (LSL), cartillas bukana de papel y huertos circulares resisten el invierno.",
+        "ar": "تصمد ثلاجات العيادات الجبلية الشمسية وأوراق اللوتي LSL ودفاتر بوكونا الورقية والحدائق الدائرية طوال الشتاء."
+      },
+      "shadowTag": "Dependence",
+      "binding": {
+        "primary": "t_half",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "Highland solar cold chains, LSL notes & raised keyhole beds",
+          "es": "Frío solar de montaña, efectivo LSL y huertos circulares de piedra",
+          "ar": "تبريد العيادات الجبلية وأوراق اللوتي والحدائق الحجرية المرتفعة"
+        },
+        "safeguardChecklistIdx": 0
+      },
+      "atlasRefs": [
+        "SC-19",
+        "SC-20"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto watches a grandmother near Butha-Buthe harvest fresh spinach inside a stone-walled keyhole garden after a frosty night.",
+          "es": "Toto ve cerca de Butha-Buthe cosechar espinaca fresca de un huerto circular de piedra tras una helada nocturna.",
+          "ar": "يشاهد توتو جدةً قرب بوثا-بوثي تقطف سبانخَ طازجةً من حديقة ثقب-المفتاح الحجرية بعد ليلة صقيع."
+        },
+        "totoLine": {
+          "en": "Toto: Stone keyhole bed & solar fridge held warmth.",
+          "es": "Toto: Huerto de piedra y frío solar resistieron.",
+          "ar": "توتو: حفظت الحديقة الحجرية وثلاجة العيادة كفاءتهما."
+        },
+        "transcript": {
+          "en": "Toto watches a grandmother near Butha-Buthe harvest fresh spinach inside a stone-walled keyhole garden after a frosty night.",
+          "es": "Toto ve cerca de Butha-Buthe cosechar espinaca fresca de un huerto circular de piedra tras una helada nocturna.",
+          "ar": "يشاهد توتو جدةً قرب بوثا-بوثي تقطف سبانخَ طازجةً من حديقة ثقب-المفتاح الحجرية بعد ليلة صقيع."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Winter ice storms snap mountain power poles and knock valley phone towers down, halting app-only transfers across highlands.",
+          "es": "Tormentas invernales rompen líneas altas y apagan torres celulares, frenando pagos digitales en valles remotos.",
+          "ar": "تكسر عواصف الشتاء أعمدة الكهرباء وأبراج الهاتف الجبلية وتعطل التطبيقات الرقمية في الوديان البعيدة."
+        },
+        "transcript": {
+          "en": "Winter ice storms snap mountain power poles and knock valley phone towers down, halting app-only transfers across highlands.",
+          "es": "Tormentas invernales rompen líneas altas y apagan torres celulares, frenando pagos digitales en valles remotos.",
+          "ar": "تكسر عواصف الشتاء أعمدة الكهرباء وأبراج الهاتف الجبلية وتعطل التطبيقات الرقمية في الوديان البعيدة."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do Qacha's Nek clinics, Semonkong villages, and Mafeteng farms protect cold medicine, warm harvests, and daily pay?",
+          "es": "¿Cómo protegen clínicas de Qacha's Nek, Semonkong y Mafeteng vacunas, cultivos y pagos diarios en invierno?",
+          "ar": "كيف تحمي عيادات قاشاس نيك وسيمونكونغ ومافيتينغ اللقاحات والمحاصيل والمدفوعات في الشتاء؟"
+        },
+        "transcript": {
+          "en": "How do Qacha's Nek clinics, Semonkong villages, and Mafeteng farms protect cold medicine, warm harvests, and daily pay?",
+          "es": "¿Cómo protegen clínicas de Qacha's Nek, Semonkong y Mafeteng vacunas, cultivos y pagos diarios en invierno?",
+          "ar": "كيف تحمي عيادات قاشاس نيك وسيمونكونغ ومافيتينغ اللقاحات والمحاصيل والمدفوعات في الشتاء؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Equip every high-altitude clinic and maternity wing with frost-rated solar-battery vaccine refrigeration.",
+              "es": "Equipar cada clínica de altura con cámaras solares de vacunas y baterías aisladas para frío intenso.",
+              "ar": "تجهيز كل عيادة مرتفعات وأقسام الولادة بتبريدٍ شمسي وبطارياتٍ معزولة لمقاومة الصقيع الشديد."
+            },
+            "light": "Capability",
+            "shadow": "Control"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Keep Lesotho Loti (LSL) cash and printed *bukana* family health booklets accepted across highlands and towns.",
+              "es": "Mantener billetes Loti (LSL) y cartillas familiares bukana impresas aceptados junto a billeteras telefónicas.",
+              "ar": "إبقاء أوراق اللوتي LSL ودفاتر بوكونا الصحية الورقية مقبولةً مع الدفع الهاتفي في الجبال والمدن."
+            },
+            "light": "Fairness",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Expand stone-built keyhole vegetable gardens, passive-solar home heating, and efficient biomass/solar stoves.",
+              "es": "Ampliar huertos circulares de piedra, diseño solar pasivo en viviendas y cocinas eficientes.",
+              "ar": "توسيع حدائق الخضار الحجرية الدائرية والتصميم الشمسي السلبي للمنازل والمواقد الموفرة للطاقة."
+            },
+            "light": "Foresight",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Frost-insulated solar clinics joined with LSL cash and stone keyhole gardens keep mountain families warm, fed, and safe.",
+          "es": "Clínicas solares aisladas junto a efectivo LSL y huertos de piedra protegen salud y alimento en la alta montaña.",
+          "ar": "تحمي العيادات الشمسية المعزولة مع نقد اللوتي والحدائق الحجرية صحة الأسر الجبلية وغذاءها."
+        },
+        "actionCardTitle": {
+          "en": "Keep bukana booklet, LSL cash & keyhole garden",
+          "es": "Conserva cartilla bukana, efectivo LSL y huerto piedra",
+          "ar": "احتفظ بدفتر بوكونا ونقد اللوتي وحديقة الحجر"
+        },
+        "actionCardStep": {
+          "en": "Check highland clinic readiness on who.int/countries/lso alongside living conditions on bos.gov.ls.",
+          "es": "Revisa apoyo clínico de montaña en who.int/countries/lso junto a estadísticas en bos.gov.ls.",
+          "ar": "راجع جاهزية العيادات الجبلية في who.int/countries/lso والإحصاءات في bos.gov.ls."
+        },
+        "pledgeLabel": {
+          "en": "I'll back alpine clinic solar & stone keyhole beds",
+          "es": "Apoyaré frío solar de altura y huertos de piedra",
+          "ar": "سأدعم شمسية عيادات الجبال والحدائق الحجرية"
+        },
+        "transcript": {
+          "en": "Frost-insulated solar clinics joined with LSL cash and stone keyhole gardens keep mountain families warm, fed, and safe.",
+          "es": "Clínicas solares aisladas junto a efectivo LSL y huertos de piedra protegen salud y alimento en la alta montaña.",
+          "ar": "تحمي العيادات الشمسية المعزولة مع نقد اللوتي والحدائق الحجرية صحة الأسر الجبلية وغذاءها."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Thousands of Basotho stone keyhole gardens, high-altitude WHO solar clinics, and *bukana* booklets operate across winters today.",
+          "es": "Miles de huertos piedra basotho, clínicas solares en altura y cartillas bukana operan cada invierno hoy.",
+          "ar": "تعمل آلاف حدائق الحجر الدائرية وعيادات الجبال الشمسية ودفاتر بوكونا في فصول الشتاء اليوم."
+        },
+        "observedMetric": null,
+        "source": "WHO Lesotho Alpine Cold-Chain Support",
+        "sourceUrl": "https://www.who.int/countries/lso",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "WHO Lesotho Alpine Cold-Chain Support",
+          "url": "https://www.who.int/countries/lso",
+          "note": "Maintaining off-grid clinic vaccine storage in hard-to-reach mountain districts."
+        },
+        {
+          "title": "BOS Lesotho Agriculture & Rural Resilience",
+          "url": "https://www.bos.gov.ls/",
+          "note": "Documenting winter crops, homestead gardens, and mountain energy access."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Lesotho civic & scholarly review",
+        "es": "Abierto a revisión cívica en Lesotho",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Lesotho"
+      },
+      "status": "review_open"
+    },
+    "epic": {
+      "id": "lso-epic",
+      "door": "epic",
+      "icon": "eye",
+      "doorTitle": {
+        "en": "Transformative Powers",
+        "es": "Poderes Transformadores",
+        "ar": "قدرات تحولية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Maloti Sponge Wetlands, Basotho Blankets & Litema",
+        "es": "Humedales Maloti, mantas basotho y murales litema",
+        "ar": "أراضي مالوتي الإسفنجية وبطانيات باسوتو وليتيما"
+      },
+      "chipTitle": {
+        "en": "Join mohair weaving guilds, clean solar & Maseru",
+        "es": "Unir gremios de mohair, solar limpio y Maseru",
+        "ar": "ربط نقابات الموهير والطاقة النظيفة وشباب ماسيرو"
+      },
+      "title": {
+        "en": "Basotho Mohair Co-ops, Clean Solar & Keyholes: lift",
+        "es": "Mohair basotho, energía solar y huertos: impulso",
+        "ar": "تعاونيات موهير باسوتو والطاقة النظيفة: نمو"
+      },
+      "summary": {
+        "en": "Lesotho connects highland wool and mohair herding associations, clean micro-solar builders, and village keyhole-garden trainers.",
+        "es": "Lesotho une asociaciones de lana y mohair de altura, técnicos en micro-solar y formadores en huertos de piedra.",
+        "ar": "تربط ليسوتو جمعيات الصوف والموهير الجبلية ببناة الطاقة الشمسية ومدربي الحدائق الحجرية في القرى."
+      },
+      "honestyLabel": "Possible soon",
+      "honestyNote": {
+        "en": "Regional Coverage (1 of 4 baseline pillars); readable Sesotho appeals and local wool-mohair grading protect rural households.",
+        "es": "Cobertura regional (1 de 4 pilares); apelación clara en sesotho y clasificación justa de mohair elevan ingresos.",
+        "ar": "تغطية إقليمية (ركيزة واحدة من أربع)؛ وتدعم مراجعة التظلم بالسيسوتو وفرز الموهير العادل دخل الأسر."
+      },
+      "shadowTag": "Control",
+      "binding": {
+        "primary": "p8_post_labor",
+        "secondary": "governance",
+        "dependencyLabel": {
+          "en": "Readable Sesotho-English appeals plus mohair & solar craft skills",
+          "es": "Apelación clara en sesotho e inglés más oficio en mohair y micro-solar",
+          "ar": "مراجعة واضحة بالسيسوتو والإنجليزية مع مهارات الموهير والشمسية"
+        },
+        "safeguardChecklistIdx": 4
+      },
+      "atlasRefs": [
+        "SC-09",
+        "SC-12"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto watches herders near Mokhotlong grade clean white mohair fleeces on open transparent scales beside solar shearing sheds.",
+          "es": "Toto ve en Mokhotlong clasificar vellón limpio de mohair con básculas abiertas junto a cobertizos solares de esquila.",
+          "ar": "يشاهد توتو رعاةً قرب موخوتلونغ يفرزون صوف الموهير الأبيض على موازين شفافة بجانب حظيرة جزٍ شمسية."
+        },
+        "totoLine": {
+          "en": "Toto: Open scale & mohair grading kept income fair.",
+          "es": "Toto: Báscula abierta y clasificación dieron pago justo.",
+          "ar": "توتو: حفظ الميزان المفتوح وفرز الموهير الأجر العادل."
+        },
+        "transcript": {
+          "en": "Toto watches herders near Mokhotlong grade clean white mohair fleeces on open transparent scales beside solar shearing sheds.",
+          "es": "Toto ve en Mokhotlong clasificar vellón limpio de mohair con básculas abiertas junto a cobertizos solares de esquila.",
+          "ar": "يشاهد توتو رعاةً قرب موخوتلونغ يفرزون صوف الموهير الأبيض على موازين شفافة بجانب حظيرة جزٍ شمسية."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Opaque automated app penalties and unclear cross-border remittance freezes hit Maseru drivers and weavers with zero Sesotho recourse.",
+          "es": "Sanciones opacas en apps y bloqueos automáticos de giros afectan a choferes y tejedoras sin recurso claro en sesotho.",
+          "ar": "تضر العقوبات التطبيقية الغامضة وتعليق الحوالات الآلي السائقين والنساجات دون تظلم واضح بالسيسوتو."
+        },
+        "transcript": {
+          "en": "Opaque automated app penalties and unclear cross-border remittance freezes hit Maseru drivers and weavers with zero Sesotho recourse.",
+          "es": "Sanciones opacas en apps y bloqueos automáticos de giros afectan a choferes y tejedoras sin recurso claro en sesotho.",
+          "ar": "تضر العقوبات التطبيقية الغامضة وتعليق الحوالات الآلي السائقين والنساجات دون تظلم واضح بالسيسوتو."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How can Lesotho link mountain mohair co-ops, solar pump builders, *stokvel* mutuals, and readable Sesotho safeguards?",
+          "es": "¿Cómo enlaza Lesotho cooperativas de mohair, técnicos solares, mutuas stokvel y apelación clara en sesotho?",
+          "ar": "كيف تصل ليسوتو تعاونيات الموهير الجبلية بفنيي الشمسية وجمعيات ستوكفيل بضمانات السيسوتو؟"
+        },
+        "transcript": {
+          "en": "How can Lesotho link mountain mohair co-ops, solar pump builders, *stokvel* mutuals, and readable Sesotho safeguards?",
+          "es": "¿Cómo enlaza Lesotho cooperativas de mohair, técnicos solares, mutuas stokvel y apelación clara en sesotho?",
+          "ar": "كيف تصل ليسوتو تعاونيات الموهير الجبلية بفنيي الشمسية وجمعيات ستوكفيل بضمانات السيسوتو؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Expand vocational craft in alpine micro-solar installation, clean wool scouring, and stone-garden hydrology.",
+              "es": "Ampliar formación técnica en micro-solar alpino, lavado limpio de lana y huertos circulares resistentes.",
+              "ar": "توسيع التدريب في تركيب الطاقة الشمسية الجبلية وغسل الصوف وتقنيات الحدائق الحجرية."
+            },
+            "light": "Capability",
+            "shadow": "Power"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Require readable Sesotho and English human review and appeal steps across mobile pay, loans, and gig platforms.",
+              "es": "Exigir revisión y apelación humana clara en sesotho e inglés en billeteras, créditos y plataformas laborales.",
+              "ar": "إلزام وجود مراجعة وتظلم بشري مفهوم بالسيسوتو والإنجليزية في المحافظ والقروض والمنصات."
+            },
+            "light": "Clarity",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Back mountain wool-mohair cooperatives, women's *mokorotlo* weave guilds, and transparent remittance fees.",
+              "es": "Apoyar cooperativas de lana-mohair de altura, tejedoras de mokorotlo y comisiones claras en remesas familiares.",
+              "ar": "دعم تعاونيات الصوف والموهير الجبلية ونساجات موكوروتلو وشفافية رسوم التحويلات."
+            },
+            "light": "Fairness",
+            "shadow": "Truth"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Transparent Sesotho appeals joined with alpine mohair grading and micro-solar guilds retain proud livelihoods inside villages.",
+          "es": "Apelaciones claras en sesotho junto a clasificación justa de mohair y oficio solar sostienen ingresos en aldeas.",
+          "ar": "تحفظ وضوح التظلم بالسيسوتو مع فرز الموهير العادل ومهارات الشمسية أرزاقاً كريمة في القرى."
+        },
+        "actionCardTitle": {
+          "en": "Back Sesotho-clear appeals & mohair co-ops",
+          "es": "Apoya apelación en sesotho y cooperativas de mohair",
+          "ar": "ادعم وضوح التظلم بالسيسوتو وتعاونيات الموهير"
+        },
+        "actionCardStep": {
+          "en": "Explore national livestock, youth jobs, and clean-energy gains on worldbank.org/en/country/lesotho and bos.gov.ls.",
+          "es": "Consulta ganadería, empleo y energía limpia en worldbank.org/en/country/lesotho y bos.gov.ls.",
+          "ar": "راجع بيانات الثروة الحيوانية وفرص الشباب والطاقة النظيفة في البنك الدولي وbos.gov.ls."
+        },
+        "pledgeLabel": {
+          "en": "I'll back Sesotho clarity & mountain mohair guilds",
+          "es": "Apoyaré claridad en sesotho y gremios de mohair",
+          "ar": "سأدعم وضوح السيسوتو ونقابات موهير الجبال"
+        },
+        "transcript": {
+          "en": "Transparent Sesotho appeals joined with alpine mohair grading and micro-solar guilds retain proud livelihoods inside villages.",
+          "es": "Apelaciones claras en sesotho junto a clasificación justa de mohair y oficio solar sostienen ingresos en aldeas.",
+          "ar": "تحفظ وضوح التظلم بالسيسوتو مع فرز الموهير العادل ومهارات الشمسية أرزاقاً كريمة في القرى."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Possible soon",
+        "reason": {
+          "en": "Lesotho wool-mohair farmers associations, women weaving collectives, and highland solar youth technicians work across districts today.",
+          "es": "Asociaciones de lana y mohair, cooperativas femeninas textiles y técnicos solares actúan hoy en todo el país.",
+          "ar": "تعمل جمعيات مربي الصوف والموهير وتعاونيات النسيج النسائية وفنيو الشمسية في الأقاليم اليوم."
+        },
+        "observedMetric": null,
+        "source": "World Bank Lesotho Rural Enterprise & Energy",
+        "sourceUrl": "https://www.worldbank.org/en/country/lesotho",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "World Bank Lesotho Rural Enterprise & Energy",
+          "url": "https://www.worldbank.org/en/country/lesotho",
+          "note": "Supporting wool-mohair value chains, clean cooking, and mountain off-grid solar."
+        },
+        {
+          "title": "BOS Lesotho Livestock & Cooperative Trade",
+          "url": "https://www.bos.gov.ls/",
+          "note": "Tracking mohair clip volumes, district employment, and household enterprises."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Lesotho civic & scholarly review",
+        "es": "Abierto a revisión cívica en Lesotho",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Lesotho"
+      },
+      "status": "review_open"
+    },
+    "movie": {
+      "id": "lso-movie",
+      "door": "movie",
+      "icon": "frame",
+      "doorTitle": {
+        "en": "Culture & Creativity",
+        "es": "Cultura y Creatividad",
+        "ar": "الثقافة والإبداع"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Maloti Sponge Wetlands, Basotho Blankets & Litema",
+        "es": "Humedales Maloti, mantas basotho y murales litema",
+        "ar": "أراضي مالوتي الإسفنجية وبطانيات باسوتو وليتيما"
+      },
+      "chipTitle": {
+        "en": "Credit *litema* murals, *lesiba* & Sesotho lore",
+        "es": "Citar murales litema, lesiba y literatura sesotho",
+        "ar": "نسبة جداريات ليتيما وموسيقى ليسيبا وأدب السيسوتو"
+      },
+      "title": {
+        "en": "*Litema* Earth Art, *Mokorotlo* & *Lesiba*: honored",
+        "es": "Murales litema, sombrero mokorotlo y lesiba: cita",
+        "ar": "فنون ليتيما وموكوروتلو وموسيقى ليسيبا: توثيق أصيل"
+      },
+      "summary": {
+        "en": "Women's *litema* carved clay earth murals, *mokorotlo* grass hats, *lesiba* string-wind horns, and Sesotho classics belong to their towns.",
+        "es": "Murales femeninos litema en barro tallado, sombreros mokorotlo, arcos lesiba y libros sesotho honran sus aldeas.",
+        "ar": "تجسد جداريات ليتيما الطينية النسائية وقبعات موكوروتلو وآلة ليسيبا وكلاسيكيات السيسوتو هويةً راسخة لقراها."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Naming exact Leribe-Berea *litema* muralists, *Basotho* weavers, and open Sesotho libraries preserves true cultural authorship.",
+        "es": "Citar muralistas litema de Leribe y Berea, tejedoras de mokorotlo y bibliotecas sesotho resguarda la autoría.",
+        "ar": "يمنع ذكر فنانات ليتيما في ليريبي وبيريا ونساجات موكوروتلو ومكتبات السيسوتو الاستيلاءَ مجهول المصدر."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "governance",
+        "secondary": "discernment",
+        "dependencyLabel": {
+          "en": "Open offline Sesotho books paired with village muralist credits",
+          "es": "Libros sesotho abiertos sin conexión con cita exacta de artesanas",
+          "ar": "كتب السيسوتو المفتوحة مع توثيق فنانات القرى بدقة"
+        },
+        "safeguardChecklistIdx": 3
+      },
+      "atlasRefs": [
+        "SC-16",
+        "SC-17"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto watches women in Berea comb sharp wave ridges across fresh clay-ochre earth walls into gleaming *litema* geometry.",
+          "es": "Toto ve en Berea peinar arcilla fresca ocre en ondas geométricas litema sobre muros soleados con orgullo familiar.",
+          "ar": "يشاهد توتو نساءً في بيريا يمشطن الطين والمغرة الطازجة على الجدران بنقوش ليتيما الهندسية البديعة."
+        },
+        "totoLine": {
+          "en": "Toto: Berea *litema* mural & village guild cited.",
+          "es": "Toto: Mural litema de Berea y gremio conservaron cita.",
+          "ar": "توتو: حُفظ توثيق جدارية ليتيما ونقابتها في بيريا."
+        },
+        "transcript": {
+          "en": "Toto watches women in Berea comb sharp wave ridges across fresh clay-ochre earth walls into gleaming *litema* geometry.",
+          "es": "Toto ve en Berea peinar arcilla fresca ocre en ondas geométricas litema sobre muros soleados con orgullo familiar.",
+          "ar": "يشاهد توتو نساءً في بيريا يمشطن الطين والمغرة الطازجة على الجدران بنقوش ليتيما الهندسية البديعة."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Automated graphic and fashion packs copy *litema* diamond grids and Basotho blanket patterns while stripping village and Sesotho names.",
+          "es": "Bancos gráficos copian rejillas litema y motivos de mantas basotho omitiendo aldeas, artesanas y lengua sesotho.",
+          "ar": "تنسخ حزم التصاميم الآلية نقوش ليتيما وأنماط بطانيات باسوتو دون ذكر القرى والفنانات واللغة."
+        },
+        "transcript": {
+          "en": "Automated graphic and fashion packs copy *litema* diamond grids and Basotho blanket patterns while stripping village and Sesotho names.",
+          "es": "Bancos gráficos copian rejillas litema y motivos de mantas basotho omitiendo aldeas, artesanas y lengua sesotho.",
+          "ar": "تنسخ حزم التصاميم الآلية نقوش ليتيما وأنماط بطانيات باسوتو دون ذكر القرى والفنانات واللغة."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How can Lesotho defend *litema* earth murals, *mokorotlo* weaving, *lesiba* herder music, and open Sesotho literature?",
+          "es": "¿Cómo defiende Lesotho murales litema, tejeduría mokorotlo, música lesiba y la literatura abierta en sesotho?",
+          "ar": "كيف تصون ليسوتو جداريات ليتيما وحياكة موكوروتلو وموسيقى ليسيبا وأدب السيسوتو المفتوح؟"
+        },
+        "transcript": {
+          "en": "How can Lesotho defend *litema* earth murals, *mokorotlo* weaving, *lesiba* herder music, and open Sesotho literature?",
+          "es": "¿Cómo defiende Lesotho murales litema, tejeduría mokorotlo, música lesiba y la literatura abierta en sesotho?",
+          "ar": "كيف تصون ليسوتو جداريات ليتيما وحياكة موكوروتلو وموسيقى ليسيبا وأدب السيسوتو المفتوح؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Credit exact districts and masters—Berea-Leribe litema artists, Mokorotlo grass weavers, Maloti lesiba players.",
+              "es": "Citar distritos y maestros —muralistas litema de Berea-Leribe, tejedoras de mokorotlo y músicos lesiba—.",
+              "ar": "توثيق المناطق والرواد بدقة — فنانات ليتيما في بيريا وليريبي، نساجات موكوروتلو، وعازفو ليسيبا."
+            },
+            "light": "Wisdom",
+            "shadow": "Control"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Keep offline Sesotho storybooks, Mofolo classics, and Phuthi heritage readers open in rural school libraries.",
+              "es": "Mantener cuentos en sesotho, clásicos de Mofolo y lecturas en phuthi abiertos en bibliotecas rurales sin red.",
+              "ar": "حفظ قصص السيسوتو وكلاسيكيات موفولو ونصوص الفوثي مفتوحةً في مكتبات القرى دون إنترنت."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Preserve Morija archives, village *litema* festivals, and UNESCO living-heritage registries openly.",
+              "es": "Apoyar archivos de Morija, festivales litema vecinales y registros abiertos junto a UNESCO Lesotho.",
+              "ar": "دعم أرشيف موريخا ومهرجانات ليتيما وسجلات التراث الحي المفتوحة مع اليونسكو."
+            },
+            "light": "Fairness",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Exact village credits paired with offline Sesotho books keep Lesotho's mural craft, literature, and mountain music unmistakable.",
+          "es": "Cita aldeana exacta junto a libros en sesotho sin conexión mantiene vivo el arte mural y literario basotho.",
+          "ar": "يصون التوثيق الدقيق للقرى مع كتب السيسوتو المفتوحة فنَّ الجداريات والأدب والموسيقى الجبلية."
+        },
+        "actionCardTitle": {
+          "en": "Credit litema murals, lesiba & Sesotho lore",
+          "es": "Cita murales litema, lesiba y literatura sesotho",
+          "ar": "انسب جداريات ليتيما وليسيبا وأدب السيسوتو لأهلها"
+        },
+        "actionCardStep": {
+          "en": "Explore national heritage programs on unesco.org/en/countries/ls alongside literacy demographics at bos.gov.ls.",
+          "es": "Consulta patrimonio vivo en unesco.org/en/countries/ls junto a alfabetización en bos.gov.ls.",
+          "ar": "استكشف برامج التراث في unesco.org/en/countries/ls وبيانات التعليم في bos.gov.ls."
+        },
+        "pledgeLabel": {
+          "en": "I'll credit Berea litema artists & Sesotho books",
+          "es": "Citaré muralistas litema de Berea y libros sesotho",
+          "ar": "سأنسب فنون ليتيما والكتب السيسوتوية لأصحابها"
+        },
+        "transcript": {
+          "en": "Exact village credits paired with offline Sesotho books keep Lesotho's mural craft, literature, and mountain music unmistakable.",
+          "es": "Cita aldeana exacta junto a libros en sesotho sin conexión mantiene vivo el arte mural y literario basotho.",
+          "ar": "يصون التوثيق الدقيق للقرى مع كتب السيسوتو المفتوحة فنَّ الجداريات والأدب والموسيقى الجبلية."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Morija archives, Berea-Leribe women *litema* artists, and Sesotho mother-tongue school teachers preserve living heritage today.",
+          "es": "Archivos de Morija, artistas litema de Berea-Leribe y escuelas en lengua sesotho enseñan hoy.",
+          "ar": "يواصل أرشيف موريخا وفنانات ليتيما ومدرسو اللغة السيسوتوية صونَ التراث اليوم."
+        },
+        "observedMetric": null,
+        "source": "UNESCO Lesotho Heritage & Mother-Tongue Culture",
+        "sourceUrl": "https://www.unesco.org/en/countries/ls",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "UNESCO Lesotho Heritage & Mother-Tongue Culture",
+          "url": "https://www.unesco.org/en/countries/ls",
+          "note": "Supporting Basotho cultural documentation, archives, and language learning."
+        },
+        {
+          "title": "BOS Lesotho Education & Cultural Profile",
+          "url": "https://www.bos.gov.ls/",
+          "note": "Documenting school literacy across all ten mountain and lowland districts."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Lesotho civic & scholarly review",
+        "es": "Abierto a revisión cívica en Lesotho",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Lesotho"
+      },
+      "status": "review_open"
+    },
+    "world": {
+      "id": "lso-world",
+      "door": "world",
+      "icon": "lamp",
+      "doorTitle": {
+        "en": "Public Good",
+        "es": "Bien Público",
+        "ar": "الصالح العام"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Maloti Sponge Wetlands, Basotho Blankets & Litema",
+        "es": "Humedales Maloti, mantas basotho y murales litema",
+        "ar": "أراضي مالوتي الإسفنجية وبطانيات باسوتو وليتيما"
+      },
+      "chipTitle": {
+        "en": "Guard Maloti sponge bogs, Senqu & terrace soils",
+        "es": "Cuidar turberas Maloti, río Senqu y laderas",
+        "ar": "حماية مستنقعات مالوتي الإسفنجية وسينكو"
+      },
+      "title": {
+        "en": "Maloti Sponge Bogs, Senqu & Gabions: living tank",
+        "es": "Turberas esponja Maloti, Senqu y gaviones: reserva",
+        "ar": "أراضي مالوتي الإسفنجية وسينكو والمدرجات: خزان حي"
+      },
+      "summary": {
+        "en": "High-altitude Maloti peat *sponge* bogs absorb summer storms and slowly release clear Senqu headwaters across dry southern winter.",
+        "es": "Las turberas esponja de alta montaña del Maloti retienen lluvias estivales y liberan aguas limpias al Senqu todo el año.",
+        "ar": "تمتص مستنقعات الخث الإسفنجية في مرتفعات مالوتي أمطار الصيف وتطلق مياه نهر سينكو صافيةً طوال السنة."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Fencing alpine peat wetlands from overgrazing plus stone donga *gabions* stops gully erosion and restores downstream springs.",
+        "es": "Cercar turberas alpinas frente al sobrepastoreo junto a gaviones de piedra en cárcavas frena erosión y recupera fuentes.",
+        "ar": "يوقف تسييج المستنقعات الجبلية مع مصاطب الحجارة انجراف التربة ويعيد الينابيع في أسفل الوديان."
+      },
+      "shadowTag": "Dependence",
+      "binding": {
+        "primary": "infrastructure",
+        "secondary": "discernment",
+        "dependencyLabel": {
+          "en": "Maloti alpine peat wetlands, Senqu headwaters & stone gabions",
+          "es": "Turberas alpinas Maloti, nacientes del Senqu y gaviones de piedra",
+          "ar": "أراضي مالوتي الخثية وينابيع سينكو والحواجز الحجرية"
+        },
+        "safeguardChecklistIdx": 1
+      },
+      "atlasRefs": [
+        "SC-14",
+        "SC-18"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto walks quietly along Bokong's lush alpine sponge bog where clear spring droplets seep into snow-fed Senqu streams.",
+          "es": "Toto camina junto a una turbera alpina en Bokong donde gotas cristalinas alimentan arroyos limpios del Senqu.",
+          "ar": "يمشي توتو بهدوء عند مستنقع بوكونغ الجبلي الإسفنجي حيث تتقطر الينابيع الصافية نحو روافد سينكو."
+        },
+        "totoLine": {
+          "en": "Toto: Alpine sponge bog stored snowmelt cleanly.",
+          "es": "Toto: Turbera alpina retuvo deshielo con pureza.",
+          "ar": "توتو: حفظ المستنقع الجبلي مياه الذوبان بنقاء."
+        },
+        "transcript": {
+          "en": "Toto walks quietly along Bokong's lush alpine sponge bog where clear spring droplets seep into snow-fed Senqu streams.",
+          "es": "Toto camina junto a una turbera alpina en Bokong donde gotas cristalinas alimentan arroyos limpios del Senqu.",
+          "ar": "يمشي توتو بهدوء عند مستنقع بوكونغ الجبلي الإسفنجي حيث تتقطر الينابيع الصافية نحو روافد سينكو."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Severe overgrazing on alpine bogs and steep *donga* gullies strip topsoil fast, choking mountain springs and summer reservoirs.",
+          "es": "Sobrepastoreo en turberas altas y cárcavas donga desprotegidas barren suelo fértil y secan manantiales estacionales.",
+          "ar": "يجرف الرعي الجائر على المستنقعات والأخاديد الحادة التربةَ الخصبة ويسد الينابيع الجبلية."
+        },
+        "transcript": {
+          "en": "Severe overgrazing on alpine bogs and steep *donga* gullies strip topsoil fast, choking mountain springs and summer reservoirs.",
+          "es": "Sobrepastoreo en turberas altas y cárcavas donga desprotegidas barren suelo fértil y secan manantiales estacionales.",
+          "ar": "يجرف الرعي الجائر على المستنقعات والأخاديد الحادة التربةَ الخصبة ويسد الينابيع الجبلية."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How can Lesotho safeguard Bokong-Maloti peat sponges, rotational alpine grazing, and stone *donga* conservation terraces?",
+          "es": "¿Cómo protege Lesotho turberas esponja de Bokong-Maloti, pastoreo rotativo y gaviones de piedra en laderas?",
+          "ar": "كيف تصون ليسوتو مستنقعات بوكونغ ومالوتي الرطبة والرعي التناوبي وحواجز الحجارة في المنحدرات؟"
+        },
+        "transcript": {
+          "en": "How can Lesotho safeguard Bokong-Maloti peat sponges, rotational alpine grazing, and stone *donga* conservation terraces?",
+          "es": "¿Cómo protege Lesotho turberas esponja de Bokong-Maloti, pastoreo rotativo y gaviones de piedra en laderas?",
+          "ar": "كيف تصون ليسوتو مستنقعات بوكونغ ومالوتي الرطبة والرعي التناوبي وحواجز الحجارة في المنحدرات؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Expand village stone *donga* check-dams, contour grass strips, and mountain watershed agroforestry belts.",
+              "es": "Ampliar diques de piedra en cárcavas donga, franjas de pasto en contorno y arboledas de cuenca serrana.",
+              "ar": "توسيع سدود الحجارة في الأخاديد وأحزمة الأعشاب الكنتورية وزراعة أشجار المنحدرات."
+            },
+            "light": "Capability",
+            "shadow": "Speed"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Protect Bokong and Lets'eng-la-Letsie Maloti peat sponge wetlands via community rotational grazing accords.",
+              "es": "Proteger turberas esponja de Bokong y Lets'eng-la-Letsie mediante acuerdos comunales de pastoreo rotativo.",
+              "ar": "حماية مستنقعات بوكونغ وليتسينغ-لا-ليتسي الإسفنجية عبر اتفاقات الرعي التناوبي المجتمعي."
+            },
+            "light": "Foresight",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Monitor alpine springs, soil recovery, and water quality openly with UNESCO, WHO, and World Bank updates.",
+              "es": "Vigilar manantiales alpinos, recuperación de suelos y agua limpia junto a UNESCO, OMS y Banco Mundial.",
+              "ar": "مراقبة الينابيع الجبلية وتعافي التربة ونقاء المياه بشفافية مع اليونسكو والصحة والبنك الدولي."
+            },
+            "light": "Wisdom",
+            "shadow": "Control"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Rotational highland grazing paired with Maloti peat-bog protection and stone *donga* check-dams keeps Senqu headwaters pure.",
+          "es": "Pastoreo rotativo junto a cuidado de turberas del Maloti y gaviones de piedra mantiene limpias nacientes del Senqu.",
+          "ar": "يصون الرعي التناوبي وحماية مستنقعات مالوتي وحواجز الحجارة نقاء ينابيع نهر سينكو."
+        },
+        "actionCardTitle": {
+          "en": "Follow UNESCO, WHO & World Bank Maloti briefs",
+          "es": "Sigue informes hídricos de UNESCO, OMS y BM",
+          "ar": "تابع تقارير اليونسكو والصحة والبنك الدولي لجبال مالوتي"
+        },
+        "actionCardStep": {
+          "en": "Track highland watershed stewardship and clean water on unesco.org/en/countries/ls, who.int/countries/lso, and worldbank.org.",
+          "es": "Consulta gestión de cuencas de altura y agua limpia en unesco.org/en/countries/ls y worldbank.org/en/country/lesotho.",
+          "ar": "راجع بيانات صون المستجمعات والمياه في اليونسكو ومنظمة الصحة والبنك الدولي."
+        },
+        "pledgeLabel": {
+          "en": "I'll back Maloti sponge bogs & donga stone dams",
+          "es": "Apoyaré turberas del Maloti y diques de piedra",
+          "ar": "سأدعم مستنقعات مالوتي الإسفنجية وحواجز الحجارة"
+        },
+        "transcript": {
+          "en": "Rotational highland grazing paired with Maloti peat-bog protection and stone *donga* check-dams keeps Senqu headwaters pure.",
+          "es": "Pastoreo rotativo junto a cuidado de turberas del Maloti y gaviones de piedra mantiene limpias nacientes del Senqu.",
+          "ar": "يصون الرعي التناوبي وحماية مستنقعات مالوتي وحواجز الحجارة نقاء ينابيع نهر سينكو."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Maloti-Drakensberg watershed rangers, village grazing associations, and UNESCO hydrology teams steward bogs today.",
+          "es": "Guardas de cuencas Maloti-Drakensberg, asociaciones de pastores y equipos hídricos cuidan turberas hoy.",
+          "ar": "يعمل حماة مستجمعات مالوتي وجمعيات الرعي القروية وفرق المياه على صون المستنقعات اليوم."
+        },
+        "observedMetric": null,
+        "source": "UNESCO Lesotho Alpine Wetland Ecology",
+        "sourceUrl": "https://www.unesco.org/en/countries/ls",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "UNESCO Lesotho Alpine Wetland Ecology",
+          "url": "https://www.unesco.org/en/countries/ls",
+          "note": "Supporting Maloti mountain biodiversity and highland wetland restoration."
+        },
+        {
+          "title": "World Bank Lesotho Watershed & Climate",
+          "url": "https://www.worldbank.org/en/country/lesotho",
+          "note": "Backing donga erosion control and mountain water catchment protection."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Lesotho civic & scholarly review",
+        "es": "Abierto a revisión cívica en Lesotho",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Lesotho"
+      },
+      "status": "review_open"
+    }
+  }
+}
