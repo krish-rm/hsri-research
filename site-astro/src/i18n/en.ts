@@ -51,7 +51,7 @@ export const en = {
     title:
       'Humanity Readiness — Are Countries Ready for Advanced AI? (HSRI)',
     description:
-      'See how ready your country is for advanced AI. Compare 148 countries, explore real-world stories, and test what-if scenarios in 14 languages.'
+      'Open research pairing country scenarios with national readiness data to strengthen public safeguards and societal resilience for advanced AI.'
   },
 
   hero: {
