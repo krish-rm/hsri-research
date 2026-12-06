@@ -101,11 +101,23 @@ def _load_public_context(
 
 
 def _extract_hypothesis(proposal_text: str) -> str:
-    """Extract concise hypothesis line from proposal output."""
-    for line in proposal_text.splitlines():
-        if line.strip().upper().startswith("HYPOTHESIS:"):
-            return line.split(":", 1)[1].strip()
-    return proposal_text.strip().splitlines()[0][:240] if proposal_text.strip() else "Empty hypothesis"
+    """Extract concise hypothesis line from proposal output, handling markdown headings/bolding."""
+    lines = [ln.strip() for ln in proposal_text.splitlines()]
+    for idx, line in enumerate(lines):
+        cleaned = line.replace("*", "").replace("#", "").strip()
+        if cleaned.lower().startswith("hypothesis:"):
+            inline = cleaned.split(":", 1)[1].strip()
+            if inline:
+                return inline[:320]
+            for next_line in lines[idx + 1:]:
+                candidate = next_line.lstrip("-*• ").replace("**", "").strip()
+                if candidate:
+                    return candidate[:320]
+    for line in lines:
+        candidate = line.lstrip("-*•# ").replace("**", "").strip()
+        if candidate:
+            return candidate[:320]
+    return "Empty hypothesis"
 
 
 def run_daily(

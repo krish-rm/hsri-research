@@ -23,7 +23,7 @@ from autonomous.memory import (
     is_circuit_breaker_tripped,
     load_ledger,
 )
-from autonomous.orchestrator import get_autonomous_mode, run_daily
+from autonomous.orchestrator import _extract_hypothesis, get_autonomous_mode, run_daily
 from autonomous.quota import (
     GeminiQuotaClient,
     PromptPrivacyError,
@@ -325,3 +325,10 @@ def test_verifier_catches_constitution_and_passes_clean_frontier():
     )
     assert good.passed
     assert good.rejection_category == "none"
+
+
+def test_extract_hypothesis_handles_markdown_headings():
+    md_block = "**Hypothesis:**\nCoupled financial clearing shocks compress T_half below 10h.\n"
+    assert _extract_hypothesis(md_block) == "Coupled financial clearing shocks compress T_half below 10h."
+    inline_block = "### HYPOTHESIS: Grid failure dominates at hour 6."
+    assert _extract_hypothesis(inline_block) == "Grid failure dominates at hour 6."
