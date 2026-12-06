@@ -169,6 +169,12 @@ def test_quota_client_falls_back_on_503_to_secondary_model():
     assert client.usage.retries_503 == 1
     assert len(urls_called) == 2
 
+    # Subsequent calls stay sticky on fallback model instead of retrying broken primary
+    out2 = client.generate("critique", "Public system", "Public prompt")
+    assert "OK" in out2
+    assert "gemini-3.5-flash-lite" in urls_called[-1]
+    assert len(urls_called) == 3
+
 
 def test_quota_client_blocks_private_prompts_before_network():
     def fail_if_called(*args: Any, **kwargs: Any) -> _FakeResponse:

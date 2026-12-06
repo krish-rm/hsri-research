@@ -107,7 +107,8 @@ class GeminiQuotaClient:
         self.api_key = api_key if api_key is not None else _get_google_api_key()
         self.sleep_fn = sleep_fn
         self.post_fn = post_fn
-        self.usage = QuotaUsage(model=self.config.model if mode == "google" else "mock-frontier-engine")
+        self._active_model = self.config.model
+        self.usage = QuotaUsage(model=self._active_model if mode == "google" else "mock-frontier-engine")
 
         if self.provider_mode == "google" and not self.api_key:
             raise RuntimeError(
@@ -172,6 +173,18 @@ class GeminiQuotaClient:
         jitter = random.uniform(0.0, 0.5)
         return min(self.config.max_backoff_seconds, raw + jitter)
 
+    def _maybe_switch_to_fallback(self, reason: str) -> None:
+        """Persistently switch this client run to fallback_model if available."""
+        if self.config.fallback_model and self._active_model != self.config.fallback_model:
+            logger.warning(
+                "Gemini model '%s' failed (%s); switching sticky run model to fallback '%s'.",
+                self._active_model,
+                reason,
+                self.config.fallback_model,
+            )
+            self._active_model = self.config.fallback_model
+            self.usage.model = self._active_model
+
     def _call_google(
         self,
         system_prompt: str,
@@ -179,8 +192,7 @@ class GeminiQuotaClient:
         temperature: float,
         max_output_tokens: int,
     ) -> str:
-        """Call Google AI Studio generateContent API with 429/503 backoff and optional fallback model."""
-        active_model = self.config.model
+        """Call Google AI Studio generateContent API with 429/503 backoff and sticky fallback."""
         headers = {
             "Content-Type": "application/json",
             "x-goog-api-key": self.api_key or "",
@@ -200,7 +212,7 @@ class GeminiQuotaClient:
                 raise QuotaExhaustedError(
                     f"Per-run request cap reached ({self.usage.requests_used}/{self.config.max_requests_per_run})."
                 )
-            url = f"{GEMINI_API_BASE}/{active_model}:generateContent"
+            url = f"{GEMINI_API_BASE}/{self._active_model}:generateContent"
             self.usage.requests_used += 1
             try:
                 resp = self.post_fn(
@@ -212,6 +224,7 @@ class GeminiQuotaClient:
             except requests.RequestException as exc:
                 last_error = f"Network error calling Gemini API: {exc}"
                 if attempt < self.config.max_retries:
+                    self._maybe_switch_to_fallback("network_error")
                     self.sleep_fn(self._compute_backoff(attempt, None))
                     continue
                 raise RuntimeError(last_error) from exc
@@ -223,18 +236,7 @@ class GeminiQuotaClient:
                     self.usage.retries_503 += 1
                 last_error = f"HTTP {resp.status_code} from Gemini API ({resp.text[:200]})"
                 if attempt < self.config.max_retries:
-                    if (
-                        self.config.fallback_model
-                        and active_model != self.config.fallback_model
-                        and (resp.status_code == 404 or attempt >= 0)
-                    ):
-                        logger.warning(
-                            "Gemini model '%s' returned %s; switching to fallback '%s'.",
-                            active_model,
-                            resp.status_code,
-                            self.config.fallback_model,
-                        )
-                        active_model = self.config.fallback_model
+                    self._maybe_switch_to_fallback(f"HTTP {resp.status_code}")
                     delay = self._compute_backoff(attempt, resp.headers.get("Retry-After"))
                     logger.warning("Gemini transient status (%s). Backing off %.2fs.", resp.status_code, delay)
                     self.sleep_fn(delay)
@@ -263,7 +265,7 @@ class GeminiQuotaClient:
             if out_tok == 0:
                 out_tok = estimate_tokens(text)
 
-            self.usage.model = active_model
+            self.usage.model = self._active_model
             self.usage.input_tokens_used += in_tok
             self.usage.output_tokens_used += out_tok
             return text
