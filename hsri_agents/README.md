@@ -6,15 +6,15 @@ Unlike trading or game-playing agents, an evidence-review system has no daily ob
 
 ---
 
-## ⚠️ Operational Notice: Manual-First Rollout
+## ⚠️ Operational Notice: Empirical Core vs. Autonomous Horizon
 
 > [!IMPORTANT]
-> **Automation is intentionally deferred.**  
-> In accordance with project governance, **all scheduled workflows, cron jobs, and webhooks are disabled in this build**. Every component is operated strictly by hand, one step at a time, with human review required between steps:
+> **Empirical Evidence-Table Governance Remains Manual-First.**  
+> Every update to the core empirical evidence matrix (`research/evidence/master-evidence-table.csv`) and country scoring remains strictly human-reviewed step by step:
 > 
 > `Scanner` ➔ *(Human reviews hits)* ➔ `Analysts` ➔ *(Human reviews briefs)* ➔ `Debate Team` ➔ *(Human reads transcript)* ➔ `Synthesizer` ➔ *(Human reads diff)* ➔ `Review Board` ➔ *(Human inspects votes)* ➔ **Manual PR Creation**.
 > 
-> **Do not wire up automated triggers or schedulers** until the repository maintainer has validated the manual process and explicitly specified a review cadence and trigger threshold.
+> **Autonomous Horizon Frontier (`autonomous/`):** Bounded daily recursive research cycles are separately authorized ONLY inside `data/frontier/` and `research/frontier/` (Tier A) and verified Pull Requests (Tier B) under the immutable rules in `autonomous/CONSTITUTION.md`.
 
 ---
 

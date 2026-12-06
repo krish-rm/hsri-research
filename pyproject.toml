@@ -26,4 +26,4 @@ hsri-agents = "hsri_agents.cli:main"
 hsri-engine = "hsri_engine.cli:main"
 
 [tool.setuptools.packages.find]
-include = ["hsri_agents*", "hsri_engine*"]
+include = ["hsri_agents*", "hsri_engine*", "autonomous*"]
