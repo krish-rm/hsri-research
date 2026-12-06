@@ -117,7 +117,8 @@ def test_quota_request_cap_and_429_backoff_abort():
         provider_mode="google",
         api_key="dummy-test-key",
         config=QuotaConfig(
-            model="gemini-3.5-flash-lite",
+            model="gemini-3.8-flash",
+            fallback_model="gemini-3.5-flash-lite",
             max_requests_per_run=5,
             max_retries=2,
             base_backoff_seconds=0.5,
@@ -131,6 +132,42 @@ def test_quota_request_cap_and_429_backoff_abort():
     assert calls["n"] == 3
     assert len(sleeps) == 2
     assert live_client.usage.retries_429 == 3
+
+
+def test_quota_client_falls_back_on_503_to_secondary_model():
+    urls_called: list[str] = []
+
+    def fallback_on_503(url: str, **kwargs: Any) -> _FakeResponse:
+        urls_called.append(url)
+        if "gemini-3.8-flash" in url:
+            return _FakeResponse(503, {"error": {"code": 503, "status": "UNAVAILABLE"}})
+        return _FakeResponse(
+            200,
+            {
+                "candidates": [{"content": {"parts": [{"text": "CLASS: AUTONOMOUS_RECURSIVE_OUTPUT\nOK"}]}}],
+                "usageMetadata": {"promptTokenCount": 50, "candidatesTokenCount": 12},
+            },
+        )
+
+    client = GeminiQuotaClient(
+        provider_mode="google",
+        api_key="dummy-test-key",
+        config=QuotaConfig(
+            model="gemini-3.8-flash",
+            fallback_model="gemini-3.5-flash-lite",
+            max_requests_per_run=7,
+            max_retries=2,
+            base_backoff_seconds=0.1,
+            max_backoff_seconds=0.2,
+        ),
+        sleep_fn=lambda _: None,
+        post_fn=fallback_on_503,
+    )
+    out = client.generate("proposal", "Public system", "Public prompt")
+    assert "OK" in out
+    assert client.usage.model == "gemini-3.5-flash-lite"
+    assert client.usage.retries_503 == 1
+    assert len(urls_called) == 2
 
 
 def test_quota_client_blocks_private_prompts_before_network():

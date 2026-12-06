@@ -33,7 +33,8 @@ jobs:
     env:
       HSRI_AUTONOMOUS_MODE: ${{ github.event.inputs.mode || vars.HSRI_AUTONOMOUS_MODE || 'dry_run' }}
       HSRI_GEMINI_MODEL: ${{ vars.HSRI_GEMINI_MODEL || 'gemini-3.8-flash' }}
-      HSRI_MAX_REQUESTS_PER_RUN: ${{ vars.HSRI_MAX_REQUESTS_PER_RUN || '5' }}
+      HSRI_GEMINI_FALLBACK_MODEL: ${{ vars.HSRI_GEMINI_FALLBACK_MODEL || 'gemini-3.5-flash-lite' }}
+      HSRI_MAX_REQUESTS_PER_RUN: ${{ vars.HSRI_MAX_REQUESTS_PER_RUN || '7' }}
       HSRI_MAX_INPUT_TOKENS: ${{ vars.HSRI_MAX_INPUT_TOKENS || '25000' }}
       HSRI_MAX_OUTPUT_TOKENS: ${{ vars.HSRI_MAX_OUTPUT_TOKENS || '6000' }}
       GOOGLE_API_KEY: ${{ secrets.GOOGLE_API_KEY }}

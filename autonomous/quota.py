@@ -19,6 +19,7 @@ logger = logging.getLogger("autonomous.quota")
 
 GEMINI_API_BASE = "https://generativelanguage.googleapis.com/v1beta/models"
 DEFAULT_GEMINI_MODEL = os.getenv("HSRI_GEMINI_MODEL", DEFAULT_MODELS.get("google", "gemini-3.8-flash"))
+DEFAULT_FALLBACK_MODEL = os.getenv("HSRI_GEMINI_FALLBACK_MODEL", "gemini-3.5-flash-lite")
 
 
 class QuotaExhaustedError(RuntimeError):
@@ -34,7 +35,8 @@ class QuotaConfig:
     """Quota budget and backoff settings for free-tier Gemini execution."""
 
     model: str = DEFAULT_GEMINI_MODEL
-    max_requests_per_run: int = 5
+    fallback_model: str = DEFAULT_FALLBACK_MODEL
+    max_requests_per_run: int = 7
     max_input_tokens_per_run: int = 25000
     max_output_tokens_per_run: int = 6000
     max_retries: int = 3
@@ -47,7 +49,8 @@ class QuotaConfig:
         """Build QuotaConfig using environment variable overrides when present."""
         return cls(
             model=os.getenv("HSRI_GEMINI_MODEL", DEFAULT_GEMINI_MODEL).strip() or DEFAULT_GEMINI_MODEL,
-            max_requests_per_run=int(os.getenv("HSRI_MAX_REQUESTS_PER_RUN", "5")),
+            fallback_model=os.getenv("HSRI_GEMINI_FALLBACK_MODEL", DEFAULT_FALLBACK_MODEL).strip(),
+            max_requests_per_run=int(os.getenv("HSRI_MAX_REQUESTS_PER_RUN", "7")),
             max_input_tokens_per_run=int(os.getenv("HSRI_MAX_INPUT_TOKENS", "25000")),
             max_output_tokens_per_run=int(os.getenv("HSRI_MAX_OUTPUT_TOKENS", "6000")),
             max_retries=int(os.getenv("HSRI_GEMINI_MAX_RETRIES", "3")),
@@ -65,6 +68,7 @@ class QuotaUsage:
     input_tokens_used: int = 0
     output_tokens_used: int = 0
     retries_429: int = 0
+    retries_503: int = 0
 
     def to_dict(self) -> Dict[str, object]:
         """Serialize quota usage for ledger persistence."""
@@ -175,8 +179,8 @@ class GeminiQuotaClient:
         temperature: float,
         max_output_tokens: int,
     ) -> str:
-        """Call Google AI Studio generateContent API with 429/503 exponential backoff."""
-        url = f"{GEMINI_API_BASE}/{self.config.model}:generateContent"
+        """Call Google AI Studio generateContent API with 429/503 backoff and optional fallback model."""
+        active_model = self.config.model
         headers = {
             "Content-Type": "application/json",
             "x-goog-api-key": self.api_key or "",
@@ -192,6 +196,11 @@ class GeminiQuotaClient:
 
         last_error: Optional[str] = None
         for attempt in range(self.config.max_retries + 1):
+            if self.usage.requests_used >= self.config.max_requests_per_run:
+                raise QuotaExhaustedError(
+                    f"Per-run request cap reached ({self.usage.requests_used}/{self.config.max_requests_per_run})."
+                )
+            url = f"{GEMINI_API_BASE}/{active_model}:generateContent"
             self.usage.requests_used += 1
             try:
                 resp = self.post_fn(
@@ -207,12 +216,27 @@ class GeminiQuotaClient:
                     continue
                 raise RuntimeError(last_error) from exc
 
-            if resp.status_code in (429, 503):
-                self.usage.retries_429 += 1 if resp.status_code == 429 else 0
+            if resp.status_code in (429, 503, 404):
+                if resp.status_code == 429:
+                    self.usage.retries_429 += 1
+                elif resp.status_code == 503:
+                    self.usage.retries_503 += 1
                 last_error = f"HTTP {resp.status_code} from Gemini API ({resp.text[:200]})"
                 if attempt < self.config.max_retries:
+                    if (
+                        self.config.fallback_model
+                        and active_model != self.config.fallback_model
+                        and (resp.status_code == 404 or attempt >= 0)
+                    ):
+                        logger.warning(
+                            "Gemini model '%s' returned %s; switching to fallback '%s'.",
+                            active_model,
+                            resp.status_code,
+                            self.config.fallback_model,
+                        )
+                        active_model = self.config.fallback_model
                     delay = self._compute_backoff(attempt, resp.headers.get("Retry-After"))
-                    logger.warning("Gemini rate-limited (%s). Backing off %.2fs.", resp.status_code, delay)
+                    logger.warning("Gemini transient status (%s). Backing off %.2fs.", resp.status_code, delay)
                     self.sleep_fn(delay)
                     continue
                 raise QuotaExhaustedError(f"Gemini quota exhausted after {attempt + 1} attempts: {last_error}")
@@ -239,6 +263,7 @@ class GeminiQuotaClient:
             if out_tok == 0:
                 out_tok = estimate_tokens(text)
 
+            self.usage.model = active_model
             self.usage.input_tokens_used += in_tok
             self.usage.output_tokens_used += out_tok
             return text
