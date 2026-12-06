@@ -1,0 +1,18 @@
+# Protected empirical core, CI workflows, and verification suite.
+# Automated frontier workflows must never modify these paths directly.
+
+/.github/                                  @krish-rm
+/AUDIT.md                                  @krish-rm
+/DECISIONS.md                              @krish-rm
+/data/*.csv                                @krish-rm
+/data/*.json                               @krish-rm
+/data/raw/                                 @krish-rm
+/data/schemas/                             @krish-rm
+/hsri_engine/                              @krish-rm
+/research/country_profiles/                @krish-rm
+/research/evidence/master-evidence-table.csv @krish-rm
+/scripts/index_construction.py             @krish-rm
+/scripts/non_compensatory_engine.py        @krish-rm
+/scripts/reinsurance_actuarial_engine.py   @krish-rm
+/scripts/sovereignty_engine.py             @krish-rm
+/tests/                                    @krish-rm

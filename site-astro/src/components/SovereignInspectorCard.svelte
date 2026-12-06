@@ -1,4 +1,4 @@
-﻿<script lang="ts">
+<script lang="ts">
   import scoresData from '../data/country_scores.json';
 
   let {

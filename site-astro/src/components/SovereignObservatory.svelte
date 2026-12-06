@@ -1,4 +1,4 @@
-﻿<script lang="ts">
+<script lang="ts">
   import { onMount } from 'svelte';
   import SovereignGlobe from './SovereignGlobe.svelte';
   import SovereignInspectorCard from './SovereignInspectorCard.svelte';

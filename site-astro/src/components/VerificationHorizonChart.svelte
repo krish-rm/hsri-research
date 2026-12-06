@@ -1,4 +1,4 @@
-﻿<script lang="ts">
+<script lang="ts">
   import { onDestroy } from 'svelte';
   import wedgeHistoryData from '../data/wedge_history.json';
 

@@ -3,13 +3,24 @@ name: Deploy Web Portal and Documentation
 on:
   push:
     branches: [main]
+  workflow_run:
+    workflows:
+      - "HSRI ASI Precursor Sentinel"
+      - "HSRI Literature Sentinel"
+    types: [completed]
+    branches: [main]
   workflow_dispatch:
 
 permissions:
   contents: write
 
+concurrency:
+  group: deploy-pages
+  cancel-in-progress: false
+
 jobs:
   build-and-deploy:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
