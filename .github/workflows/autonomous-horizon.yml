@@ -1,0 +1,134 @@
+name: HSRI Autonomous Horizon
+
+on:
+  schedule:
+    - cron: '0 2 * * *' # Daily at 02:00 UTC
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'Override HSRI_AUTONOMOUS_MODE (dry_run | active | paused)'
+        required: false
+        default: ''
+        type: string
+      provider:
+        description: 'LLM provider (google | mock)'
+        required: false
+        default: 'google'
+        type: string
+      propose_tier_b:
+        description: 'Generate a Tier B PR proposal bundle (human review required)'
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: write
+  issues: write
+  pull-requests: write
+
+jobs:
+  autonomous-cycle:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      HSRI_AUTONOMOUS_MODE: ${{ github.event.inputs.mode || vars.HSRI_AUTONOMOUS_MODE || 'dry_run' }}
+      HSRI_GEMINI_MODEL: ${{ vars.HSRI_GEMINI_MODEL || 'gemini-3.8-flash' }}
+      HSRI_MAX_REQUESTS_PER_RUN: ${{ vars.HSRI_MAX_REQUESTS_PER_RUN || '5' }}
+      HSRI_MAX_INPUT_TOKENS: ${{ vars.HSRI_MAX_INPUT_TOKENS || '25000' }}
+      HSRI_MAX_OUTPUT_TOKENS: ${{ vars.HSRI_MAX_OUTPUT_TOKENS || '6000' }}
+      GOOGLE_API_KEY: ${{ secrets.GOOGLE_API_KEY }}
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Install Python dependencies
+        run: |
+          pip install -e . pytest httpx pyyaml
+
+      - name: Install Node dependencies
+        run: |
+          cd site-astro
+          npm install
+
+      - name: Execute bounded daily Autonomous Horizon cycle
+        id: run_cycle
+        run: |
+          PROVIDER="${{ github.event.inputs.provider || 'google' }}"
+          if [ "$PROVIDER" = "google" ] && [ -z "${GOOGLE_API_KEY}" ]; then
+            echo "GOOGLE_API_KEY not configured; falling back to mock for dry_run safety."
+            PROVIDER="mock"
+          fi
+          EXTRA_FLAGS=""
+          if [ "${{ github.event.inputs.propose_tier_b }}" = "true" ]; then
+            EXTRA_FLAGS="--propose-tier-b"
+          fi
+          python -m autonomous run-daily \
+            --mode "${HSRI_AUTONOMOUS_MODE}" \
+            --provider "${PROVIDER}" \
+            --verify-suite \
+            --verify-astro \
+            ${EXTRA_FLAGS}
+
+      - name: Commit Tier A frontier outputs when active
+        if: env.HSRI_AUTONOMOUS_MODE == 'active'
+        run: |
+          git config user.name "hsri-ops[bot]"
+          git config user.email "hsri-ops@users.noreply.github.com"
+          git add data/frontier/ research/frontier/
+          git diff --staged --quiet || git commit -m "frontier(autonomous): daily cycle $(date -u +%Y-%m-%d)"
+          git push
+
+      - name: Open Tier B PR when proposed (human review required)
+        if: env.HSRI_AUTONOMOUS_MODE == 'active' && github.event.inputs.propose_tier_b == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          if [ -n "$(git status --porcelain autonomous/experiments/ tests/test_autonomous_exp_* 2>/dev/null)" ]; then
+            BRANCH="autonomous/proposal-$(date -u +%Y-%m-%d)"
+            git checkout -b "$BRANCH"
+            git add autonomous/experiments/ tests/test_autonomous_exp_*
+            git commit -m "feat(frontier-pr): self-proposed Tier B experiment $(date -u +%Y-%m-%d)"
+            git push -u origin "$BRANCH"
+            gh pr create \
+              --title "[Autonomous Horizon Tier B] Proposed experiment $(date -u +%Y-%m-%d)" \
+              --body "CLASS: SYNTHETIC_EXPERIMENT_SIMULATION — Autonomously proposed and verified Tier B module awaiting human maintainer review." \
+              --base main \
+              --head "$BRANCH"
+          fi
+
+      - name: Open issue if circuit breaker tripped
+        if: env.HSRI_AUTONOMOUS_MODE == 'active'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python - <<'EOF'
+          import json, subprocess, sys
+          from pathlib import Path
+
+          status_path = Path("data/frontier/status.json")
+          if not status_path.exists():
+              sys.exit(0)
+          status = json.loads(status_path.read_text(encoding="utf-8"))
+          if not status.get("circuit_breaker_tripped"):
+              sys.exit(0)
+
+          subprocess.run([
+              "gh", "issue", "create",
+              "--title", "[Autonomous Horizon] Circuit breaker tripped after 3 verification failures",
+              "--body", (
+                  "Autonomous Horizon paused itself after 3 consecutive genuine verification/constitutional "
+                  "failures (quota aborts excluded). Inspect `data/frontier/ledger.jsonl` and `data/frontier/status.json`."
+              ),
+          ], check=False)
+          EOF

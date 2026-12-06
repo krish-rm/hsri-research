@@ -28,6 +28,7 @@
   $: utilityGroup = {
     name: d.headerUi.nav.scienceGroup,
     children: [
+      { name: 'Autonomous Horizon', href: '/frontier/', desc: 'Daily recursive simulation crucible & evolution ledger' },
       { name: d.headerUi.utility.methodology, href: '/methodology/', desc: d.headerUi.utility.methodologyDesc },
       { name: d.headerUi.utility.data, href: '/data/', desc: d.headerUi.utility.dataDesc },
       { name: d.headerUi.utility.researchLogs, href: '/research-updates/', desc: d.headerUi.utility.researchLogsDesc },

@@ -1,0 +1,117 @@
+---
+import fs from 'node:fs';
+import path from 'node:path';
+import HSRILayout from '../layouts/HSRILayout.astro';
+import HSRIHeader from '../components/HSRIHeader.svelte';
+import HSRIFooter from '../components/HSRIFooter.svelte';
+import AutonomousHorizon from '../components/frontier/AutonomousHorizon.svelte';
+
+function readJsonSafe(filePath: string, fallback: any = null) {
+  try {
+    if (fs.existsSync(filePath)) {
+      return JSON.parse(fs.readFileSync(filePath, 'utf-8'));
+    }
+  } catch {
+    return fallback;
+  }
+  return fallback;
+}
+
+const frontierDataDir = path.resolve(process.cwd(), '../data/frontier');
+const frontierResearchDir = path.resolve(process.cwd(), '../research/frontier');
+
+const status = readJsonSafe(path.join(frontierDataDir, 'status.json'), {
+  configured_mode: 'dry_run',
+  total_cycles: 0,
+  accepted_count: 0,
+  pr_opened_count: 0,
+  dry_run_count: 0,
+  rejected_verification_count: 0,
+  rejected_quota_count: 0,
+  consecutive_verification_failures: 0,
+  circuit_breaker_threshold: 3,
+  circuit_breaker_tripped: false,
+  latest_cycle: null,
+});
+
+const ledger: any[] = [];
+const ledgerPath = path.join(frontierDataDir, 'ledger.jsonl');
+if (fs.existsSync(ledgerPath)) {
+  const lines = fs.readFileSync(ledgerPath, 'utf-8').split('\n');
+  for (const line of lines) {
+    const trimmed = line.trim();
+    if (!trimmed) continue;
+    try {
+      ledger.push(JSON.parse(trimmed));
+    } catch {
+      // Skip malformed line gracefully
+    }
+  }
+}
+
+const crucible = readJsonSafe(path.join(frontierDataDir, 'crucible_latest.json'), null);
+const tipping = readJsonSafe(path.join(frontierDataDir, 'tipping_point_latest.json'), null);
+const audit = readJsonSafe(path.join(frontierDataDir, 'audit_latest.json'), null);
+const proposals = readJsonSafe(path.join(frontierDataDir, 'pr_proposals.json'), []);
+
+const dispatches: Array<{ fileName: string; date: string; excerpt: string }> = [];
+if (fs.existsSync(frontierResearchDir)) {
+  const files = fs
+    .readdirSync(frontierResearchDir)
+    .filter((f) => f.startsWith('dispatch_') && f.endsWith('.md'))
+    .sort()
+    .reverse();
+
+  for (const fileName of files.slice(0, 10)) {
+    const raw = fs.readFileSync(path.join(frontierResearchDir, fileName), 'utf-8');
+    const date = fileName.replace('dispatch_', '').replace('.md', '');
+    dispatches.push({
+      fileName,
+      date,
+      excerpt: raw.slice(0, 1600),
+    });
+  }
+}
+---
+
+<HSRILayout title="Autonomous Horizon — Recursive Frontier Observatory | HSRI">
+  <div class="frontier-page">
+    <HSRIHeader client:load currentPath={Astro.url.pathname} />
+
+    <main class="page-content container">
+      <AutonomousHorizon
+        client:load
+        status={status}
+        ledger={ledger}
+        crucible={crucible}
+        tipping={tipping}
+        audit={audit}
+        dispatches={dispatches}
+        proposals={proposals}
+      />
+    </main>
+
+    <HSRIFooter client:load />
+  </div>
+</HSRILayout>
+
+<style>
+  .frontier-page {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background: var(--bg-canvas);
+    color: var(--text-primary);
+  }
+
+  .container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 1.25rem;
+    width: 100%;
+  }
+
+  .page-content {
+    flex: 1;
+  }
+</style>

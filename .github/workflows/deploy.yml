@@ -7,6 +7,7 @@ on:
     workflows:
       - "HSRI ASI Precursor Sentinel"
       - "HSRI Literature Sentinel"
+      - "HSRI Autonomous Horizon"
     types: [completed]
     branches: [main]
   workflow_dispatch:

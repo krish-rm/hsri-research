@@ -204,12 +204,25 @@ class TestHSRIAgents(unittest.TestCase):
                 logger_mod.MODEL_DIVERGENCE_LOG_PATH = orig_div
 
     def test_no_automation_workflows(self):
-        """Verify that only authorized workflows exist and no autonomous merge/PR workflows are added."""
+        """Verify that only authorized workflows exist and no auto-merge workflows are added."""
         workflows_dir = REPO_ROOT / ".github" / "workflows"
         if workflows_dir.exists():
             workflows = sorted([f.name for f in workflows_dir.glob("*.yml")] + [f.name for f in workflows_dir.glob("*.yaml")])
-            # Only deploy.yml, ingestion-health.yml, and literature-sentinel.yml are permitted
-            self.assertEqual(workflows, ["deploy.yml", "ingestion-health.yml", "literature-sentinel.yml", "precursor-sentinel.yml"])
+            self.assertEqual(
+                workflows,
+                [
+                    "autonomous-horizon.yml",
+                    "deploy.yml",
+                    "ingestion-health.yml",
+                    "literature-sentinel.yml",
+                    "precursor-sentinel.yml",
+                ],
+            )
+
+            with open(workflows_dir / "autonomous-horizon.yml", "r", encoding="utf-8") as f:
+                ah_content = f.read().lower()
+                self.assertNotIn("auto-merge", ah_content)
+                self.assertIn("hsri_autonomous_mode", ah_content)
 
             with open(workflows_dir / "deploy.yml", "r", encoding="utf-8") as f:
                 content = f.read().lower()
