@@ -176,6 +176,41 @@ def test_quota_client_falls_back_on_503_to_secondary_model():
     assert len(urls_called) == 3
 
 
+def test_quota_client_uses_low_thinking_and_retries_max_tokens_empty():
+    payloads: list[dict[str, Any]] = []
+
+    def empty_then_ok(url: str, **kwargs: Any) -> _FakeResponse:
+        payloads.append(kwargs["json"])
+        if len(payloads) == 1:
+            return _FakeResponse(
+                200,
+                {
+                    "candidates": [{"content": {"parts": [{"text": ""}]}, "finishReason": "MAX_TOKENS"}],
+                    "usageMetadata": {"promptTokenCount": 50, "thoughtsTokenCount": 600},
+                },
+            )
+        return _FakeResponse(
+            200,
+            {
+                "candidates": [{"content": {"parts": [{"text": "HYPOTHESIS: Verified"}]}, "finishReason": "STOP"}],
+                "usageMetadata": {"promptTokenCount": 50, "candidatesTokenCount": 40, "thoughtsTokenCount": 120},
+            },
+        )
+
+    client = GeminiQuotaClient(
+        provider_mode="google",
+        api_key="dummy-test-key",
+        config=QuotaConfig(model="gemini-4-hydrogen", max_requests_per_run=8, max_output_tokens_per_run=12000),
+        sleep_fn=lambda _: None,
+        post_fn=empty_then_ok,
+    )
+    out = client.generate("proposal", "Public system", "Public prompt", max_output_tokens=600)
+    assert out == "HYPOTHESIS: Verified"
+    assert payloads[0]["generationConfig"]["thinkingConfig"] == {"thinkingLevel": "low"}
+    assert payloads[1]["generationConfig"]["maxOutputTokens"] >= 2048
+    assert client.usage.output_tokens_used == 160
+
+
 def test_quota_client_blocks_private_prompts_before_network():
     def fail_if_called(*args: Any, **kwargs: Any) -> _FakeResponse:
         raise AssertionError("Network should never be called for private prompts")

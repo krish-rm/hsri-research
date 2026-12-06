@@ -194,7 +194,7 @@ def run_daily(
             ),
             user_prompt=f"PUBLIC CONTEXT:\n{public_context}\n\nPropose today's hypothesis.",
             temperature=0.2,
-            max_output_tokens=600,
+            max_output_tokens=2048,
         )
         hypothesis = _extract_hypothesis(proposal_text)
 
@@ -210,7 +210,7 @@ def run_daily(
                 "Provide a concise critique."
             ),
             temperature=0.1,
-            max_output_tokens=600,
+            max_output_tokens=2048,
         )
 
         dispatch_body = active_client.generate(
@@ -227,7 +227,7 @@ def run_daily(
                 f"PROPOSAL:\n{proposal_text}\n\nCRITIQUE:\n{critique_text}"
             ),
             temperature=0.2,
-            max_output_tokens=1000,
+            max_output_tokens=2500,
         )
     except QuotaExhaustedError as exc:
         logger.warning("Quota exhausted during cycle %s: %s", cycle_id, exc)

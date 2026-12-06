@@ -7,7 +7,7 @@ import os
 import random
 import time
 from dataclasses import asdict, dataclass
-from typing import Callable, Dict, Optional
+from typing import Any, Callable, Dict, Optional
 
 import requests
 
@@ -36,9 +36,9 @@ class QuotaConfig:
 
     model: str = DEFAULT_GEMINI_MODEL
     fallback_model: str = DEFAULT_FALLBACK_MODEL
-    max_requests_per_run: int = 7
+    max_requests_per_run: int = 8
     max_input_tokens_per_run: int = 25000
-    max_output_tokens_per_run: int = 6000
+    max_output_tokens_per_run: int = 12000
     max_retries: int = 3
     base_backoff_seconds: float = 2.0
     max_backoff_seconds: float = 30.0
@@ -50,9 +50,9 @@ class QuotaConfig:
         return cls(
             model=os.getenv("HSRI_GEMINI_MODEL", DEFAULT_GEMINI_MODEL).strip() or DEFAULT_GEMINI_MODEL,
             fallback_model=os.getenv("HSRI_GEMINI_FALLBACK_MODEL", DEFAULT_FALLBACK_MODEL).strip(),
-            max_requests_per_run=int(os.getenv("HSRI_MAX_REQUESTS_PER_RUN", "7")),
+            max_requests_per_run=int(os.getenv("HSRI_MAX_REQUESTS_PER_RUN", "8")),
             max_input_tokens_per_run=int(os.getenv("HSRI_MAX_INPUT_TOKENS", "25000")),
-            max_output_tokens_per_run=int(os.getenv("HSRI_MAX_OUTPUT_TOKENS", "6000")),
+            max_output_tokens_per_run=int(os.getenv("HSRI_MAX_OUTPUT_TOKENS", "12000")),
             max_retries=int(os.getenv("HSRI_GEMINI_MAX_RETRIES", "3")),
             base_backoff_seconds=float(os.getenv("HSRI_GEMINI_BACKOFF_BASE", "2.0")),
             max_backoff_seconds=float(os.getenv("HSRI_GEMINI_BACKOFF_MAX", "30.0")),
@@ -185,6 +185,27 @@ class GeminiQuotaClient:
             self._active_model = self.config.fallback_model
             self.usage.model = self._active_model
 
+    def _build_payload(
+        self,
+        system_prompt: str,
+        user_prompt: str,
+        temperature: float,
+        max_output_tokens: int,
+        include_thinking_config: bool = True,
+    ) -> Dict[str, Any]:
+        """Build Gemini generateContent payload with low thinkingLevel for Gemini 4 models."""
+        gen_cfg: Dict[str, Any] = {
+            "temperature": temperature,
+            "maxOutputTokens": max_output_tokens,
+        }
+        if include_thinking_config and self._active_model.startswith("gemini-4"):
+            gen_cfg["thinkingConfig"] = {"thinkingLevel": "low"}
+        return {
+            "systemInstruction": {"parts": [{"text": system_prompt}]},
+            "contents": [{"role": "user", "parts": [{"text": user_prompt}]}],
+            "generationConfig": gen_cfg,
+        }
+
     def _call_google(
         self,
         system_prompt: str,
@@ -197,22 +218,22 @@ class GeminiQuotaClient:
             "Content-Type": "application/json",
             "x-goog-api-key": self.api_key or "",
         }
-        payload = {
-            "systemInstruction": {"parts": [{"text": system_prompt}]},
-            "contents": [{"role": "user", "parts": [{"text": user_prompt}]}],
-            "generationConfig": {
-                "temperature": temperature,
-                "maxOutputTokens": max_output_tokens,
-            },
-        }
 
         last_error: Optional[str] = None
+        use_thinking_cfg = True
         for attempt in range(self.config.max_retries + 1):
             if self.usage.requests_used >= self.config.max_requests_per_run:
                 raise QuotaExhaustedError(
                     f"Per-run request cap reached ({self.usage.requests_used}/{self.config.max_requests_per_run})."
                 )
             url = f"{GEMINI_API_BASE}/{self._active_model}:generateContent"
+            payload = self._build_payload(
+                system_prompt,
+                user_prompt,
+                temperature,
+                max_output_tokens,
+                include_thinking_config=use_thinking_cfg,
+            )
             self.usage.requests_used += 1
             try:
                 resp = self.post_fn(
@@ -228,6 +249,11 @@ class GeminiQuotaClient:
                     self.sleep_fn(self._compute_backoff(attempt, None))
                     continue
                 raise RuntimeError(last_error) from exc
+
+            if resp.status_code == 400 and use_thinking_cfg and "thinking" in resp.text.lower():
+                use_thinking_cfg = False
+                last_error = f"HTTP 400 thinkingConfig rejected ({resp.text[:150]})"
+                continue
 
             if resp.status_code in (429, 503, 404):
                 if resp.status_code == 429:
@@ -252,7 +278,9 @@ class GeminiQuotaClient:
             data = resp.json()
             usage_meta = data.get("usageMetadata", {})
             in_tok = int(usage_meta.get("promptTokenCount") or estimate_tokens(f"{system_prompt}\n\n{user_prompt}"))
-            out_tok = int(usage_meta.get("candidatesTokenCount") or 0)
+            cand_tok = int(usage_meta.get("candidatesTokenCount") or 0)
+            thought_tok = int(usage_meta.get("thoughtsTokenCount") or 0)
+            out_tok = cand_tok + thought_tok
 
             candidates = data.get("candidates", [])
             if not candidates:
@@ -260,6 +288,18 @@ class GeminiQuotaClient:
             parts = candidates[0].get("content", {}).get("parts", [])
             text = "".join(part.get("text", "") for part in parts).strip()
             if not text:
+                finish_reason = candidates[0].get("finishReason", "")
+                if finish_reason == "MAX_TOKENS" and attempt < self.config.max_retries:
+                    max_output_tokens = min(
+                        self.config.max_output_tokens_per_run - self.usage.output_tokens_used,
+                        max(max_output_tokens * 2, 2048),
+                    )
+                    logger.warning(
+                        "Gemini returned empty text at MAX_TOKENS on '%s'; retrying with maxOutputTokens=%s.",
+                        self._active_model,
+                        max_output_tokens,
+                    )
+                    continue
                 raise ValueError(f"Gemini API returned empty text payload: {data}")
 
             if out_tok == 0:
