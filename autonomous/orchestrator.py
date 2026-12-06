@@ -7,11 +7,12 @@ import datetime
 import json
 import logging
 import os
-import sys
 from pathlib import Path
 from typing import Any, Dict, List, Optional
 
+from autonomous.auditor import run_goodhart_boundary_audit
 from autonomous.constitution import audit_prompt_inputs
+from autonomous.crucible import run_crucible_evolution
 from autonomous.memory import (
     FRONTIER_DATA_DIR,
     FRONTIER_RESEARCH_DIR,
@@ -31,6 +32,7 @@ logger = logging.getLogger("autonomous.orchestrator")
 logging.basicConfig(level=logging.INFO, format="%(asctime)s - %(levelname)s - %(message)s")
 
 VALID_MODES = ("dry_run", "active", "paused")
+ARCHETYPE_ROTATION = ("archetype_b", "archetype_a", "archetype_c")
 
 
 def get_autonomous_mode(override: Optional[str] = None) -> str:
@@ -41,8 +43,13 @@ def get_autonomous_mode(override: Optional[str] = None) -> str:
     return raw
 
 
-def _load_public_context(repo_root: Path, ledger_path: Path) -> str:
-    """Gather strictly public HSRI telemetry and recent ledger history for prompt input."""
+def _load_public_context(
+    repo_root: Path,
+    ledger_path: Path,
+    crucible_result: Dict[str, Any],
+    audit_result: Dict[str, Any],
+) -> str:
+    """Gather strictly public HSRI telemetry, crucible discoveries, and recent ledger history."""
     recent_records = load_ledger(ledger_path)[-5:]
     ledger_brief = [
         {
@@ -51,7 +58,7 @@ def _load_public_context(repo_root: Path, ledger_path: Path) -> str:
             "track": r.track,
             "verdict": r.verdict,
             "rejection_category": r.rejection_category,
-            "hypothesis": r.hypothesis[:200],
+            "hypothesis": r.hypothesis[:180],
         }
         for r in recent_records
     ]
@@ -71,6 +78,16 @@ def _load_public_context(repo_root: Path, ledger_path: Path) -> str:
                 "master_precursor_threat_score": precursor_snapshot.get("master_precursor_threat_score"),
                 "overall_classification": precursor_snapshot.get("overall_classification"),
                 "provenance": precursor_snapshot.get("provenance"),
+            },
+            "crucible_discovery": {
+                "archetype_key": crucible_result["archetype_key"],
+                "archetype_name": crucible_result["archetype_name"],
+                "metrics": crucible_result["metrics"],
+                "discovered_red_policy": crucible_result["discovered_red_policy"],
+                "discovered_blue_policy": crucible_result["discovered_blue_policy"],
+            },
+            "goodhart_audit": {
+                "headline_finding": audit_result["headline_finding"],
             },
         },
         indent=2,
@@ -92,6 +109,7 @@ def _extract_hypothesis(proposal_text: str) -> str:
 def run_daily(
     mode: Optional[str] = None,
     provider_mode: str = "mock",
+    archetype_key: Optional[str] = None,
     verify_suite: bool = False,
     verify_astro: bool = False,
     persist_dry_run: bool = False,
@@ -112,6 +130,7 @@ def run_daily(
     existing_records = load_ledger(ledger_path)
     next_index = len(existing_records) + 1
     cycle_id = f"AH-{date_str}-{next_index:04d}"
+    target_archetype = archetype_key or ARCHETYPE_ROTATION[(next_index - 1) % len(ARCHETYPE_ROTATION)]
 
     if resolved_mode == "paused":
         logger.info("HSRI_AUTONOMOUS_MODE=paused; skipping execution.")
@@ -143,12 +162,22 @@ def run_daily(
             failure_reason="circuit_breaker_tripped",
         )
 
+    # Pure-Python experiential Crucible + Goodhart Boundary Audit (0 LLM calls)
+    crucible_seed = 42 + next_index
+    crucible_result = run_crucible_evolution(
+        archetype_key=target_archetype,
+        generations=12,
+        population_size=12,
+        seed=crucible_seed,
+    )
+    audit_result = run_goodhart_boundary_audit(seed=crucible_seed)
+
     active_client = client or GeminiQuotaClient(
         provider_mode=provider_mode,
         config=QuotaConfig.from_env(),
     )
 
-    public_context = _load_public_context(root, ledger_path)
+    public_context = _load_public_context(root, ledger_path, crucible_result, audit_result)
     should_persist = (resolved_mode == "active") or persist_dry_run
 
     try:
@@ -156,8 +185,8 @@ def run_daily(
             role="proposal",
             system_prompt=(
                 "You are the HSRI Autonomous Horizon Proposal Agent. Using ONLY public HSRI "
-                "telemetry and prior frontier cycles, propose one bounded synthetic simulation "
-                "or resilience audit hypothesis. Never alter empirical country scores."
+                "telemetry, pure-Python crucible outputs, and prior frontier cycles, propose one "
+                "concise falsifiable hypothesis grounded in the crucible metrics. Never alter empirical country scores."
             ),
             user_prompt=f"PUBLIC CONTEXT:\n{public_context}\n\nPropose today's hypothesis.",
             temperature=0.2,
@@ -169,9 +198,13 @@ def run_daily(
             role="critique",
             system_prompt=(
                 "You are the HSRI Adversarial Skeptic Reviewer. Audit the proposed hypothesis "
-                "for falsifiability, Rule 12 synthetic demarcation, and absence of overclaiming."
+                "and crucible numbers for falsifiability, Rule 12 synthetic demarcation, and absence of overclaiming."
             ),
-            user_prompt=f"PROPOSAL:\n{proposal_text}\n\nProvide a concise critique.",
+            user_prompt=(
+                f"PROPOSAL:\n{proposal_text}\n\n"
+                f"CRUCIBLE METRICS:\n{json.dumps(crucible_result['metrics'])}\n\n"
+                "Provide a concise critique."
+            ),
             temperature=0.1,
             max_output_tokens=600,
         )
@@ -179,11 +212,14 @@ def run_daily(
         dispatch_body = active_client.generate(
             role="dispatch",
             system_prompt=(
-                "You are the HSRI Frontier Dispatch Writer. Summarize today's cycle clearly for "
-                "human observers. Begin with `CLASS: AUTONOMOUS_RECURSIVE_OUTPUT`."
+                "You are the HSRI Frontier Dispatch Writer. Summarize today's crucible discovery and "
+                "critique clearly for human observers. Begin with `CLASS: AUTONOMOUS_RECURSIVE_OUTPUT`."
             ),
             user_prompt=(
                 f"DATE: {date_str}\nCYCLE_ID: {cycle_id}\n"
+                f"ARCHETYPE: {crucible_result['archetype_name']}\n"
+                f"CRUCIBLE METRICS: {json.dumps(crucible_result['metrics'])}\n"
+                f"GOODHART AUDIT: {audit_result['headline_finding']}\n"
                 f"PROPOSAL:\n{proposal_text}\n\nCRITIQUE:\n{critique_text}"
             ),
             temperature=0.2,
@@ -200,6 +236,7 @@ def run_daily(
             tier="A",
             hypothesis="Aborted before completion due to free-tier quota limit.",
             mutation_summary="Clean abort on quota exhaustion; excluded from circuit breaker.",
+            metric_delta=crucible_result["metrics"],
             verdict="REJECTED",
             rejection_category="quota_exhausted",
             failure_reason=str(exc),
@@ -214,32 +251,47 @@ def run_daily(
             )
         return record
 
-    if "CLASS: AUTONOMOUS_RECURSIVE_OUTPUT" not in dispatch_body and "CLASS: SYNTHETIC_EXPERIMENT_SIMULATION" not in dispatch_body:
+    if (
+        "CLASS: AUTONOMOUS_RECURSIVE_OUTPUT" not in dispatch_body
+        and "CLASS: SYNTHETIC_EXPERIMENT_SIMULATION" not in dispatch_body
+    ):
         dispatch_body = f"CLASS: AUTONOMOUS_RECURSIVE_OUTPUT\n\n{dispatch_body}"
 
     dispatch_rel = f"research/frontier/dispatch_{date_str}.md"
     latest_rel = "data/frontier/latest_cycle.json"
+    crucible_rel = "data/frontier/crucible_latest.json"
+    audit_rel = "data/frontier/audit_latest.json"
     ledger_rel = "data/frontier/ledger.jsonl"
     status_rel = "data/frontier/status.json"
-    candidate_paths = [dispatch_rel, latest_rel, ledger_rel, status_rel]
+    candidate_paths = [dispatch_rel, latest_rel, crucible_rel, audit_rel, ledger_rel, status_rel]
 
     dispatch_md = (
         f"<!-- CLASS: AUTONOMOUS_RECURSIVE_OUTPUT -->\n"
         f"# Autonomous Horizon Dispatch — {date_str} ({cycle_id})\n\n"
-        f"> **Provenance**: `CLASS: AUTONOMOUS_RECURSIVE_OUTPUT` (Separate from audited 148-country HSRI benchmark)\n"
-        f"> **Mode**: `{resolved_mode}` | **Model**: `{active_client.usage.model}`\n\n"
+        f"> **Provenance**: `CLASS: AUTONOMOUS_RECURSIVE_OUTPUT` / `CLASS: SYNTHETIC_EXPERIMENT_SIMULATION` (Separate from audited 148-country HSRI benchmark)\n"
+        f"> **Mode**: `{resolved_mode}` | **Model**: `{active_client.usage.model}` | **Target**: `{crucible_result['archetype_name']}`\n\n"
         f"## Hypothesis\n{hypothesis}\n\n"
+        f"## Pure-Python Crucible Summary (0 LLM Calls)\n"
+        f"- **Baseline $T_{{\\text{{half}}}}$:** `{crucible_result['metrics']['baseline_t_half_hours']}h`\n"
+        f"- **Red Attack $T_{{\\text{{half}}}}$:** `{crucible_result['metrics']['red_attack_t_half_hours']}h` (compression `{crucible_result['metrics']['cascade_compression_hours']}h`)\n"
+        f"- **Blue Defended $T_{{\\text{{half}}}}$:** `{crucible_result['metrics']['blue_defended_t_half_hours']}h` (recovery `+{crucible_result['metrics']['defense_recovery_hours']}h`)\n"
+        f"- **Goodhart Boundary Audit:** {audit_result['headline_finding']}\n\n"
         f"## Adversarial Critique\n{critique_text}\n\n"
         f"## Synthesis\n{dispatch_body}\n"
     )
 
-    diff_lines = len(dispatch_md.splitlines()) + 30
+    crucible_json = json.dumps(crucible_result, separators=(",", ":"), ensure_ascii=False)
+    audit_json = json.dumps(audit_result, indent=2, ensure_ascii=False)
+    diff_lines = len(dispatch_md.splitlines()) + len(audit_json.splitlines()) + 40
+
     verification = verify_cycle(
         changed_paths=candidate_paths,
         generated_texts={
             "proposal": f"CLASS: AUTONOMOUS_RECURSIVE_OUTPUT\n{proposal_text}",
             "critique": f"CLASS: AUTONOMOUS_RECURSIVE_OUTPUT\n{critique_text}",
             "dispatch": dispatch_md,
+            "crucible_json": crucible_json,
+            "audit_json": audit_json,
         },
         tier="A",
         diff_lines=diff_lines,
@@ -258,6 +310,7 @@ def run_daily(
             tier="A",
             hypothesis=hypothesis,
             mutation_summary="Proposed frontier dispatch failed verification ratchet.",
+            metric_delta=crucible_result["metrics"],
             verdict="REJECTED",
             rejection_category=verification.rejection_category,
             failure_reason="; ".join(verification.failures),
@@ -281,8 +334,12 @@ def run_daily(
         track="Track A",
         tier="A",
         hypothesis=hypothesis,
-        mutation_summary=f"Generated verified daily frontier dispatch ({dispatch_rel}).",
-        metric_delta={"checks_passed": len(verification.checks)},
+        mutation_summary=(
+            f"Crucible ({target_archetype}) + Goodhart audit verified; "
+            f"compression={crucible_result['metrics']['cascade_compression_hours']}h, "
+            f"recovery=+{crucible_result['metrics']['defense_recovery_hours']}h."
+        ),
+        metric_delta=crucible_result["metrics"],
         verdict=verdict,
         rejection_category="none",
         artifacts=candidate_paths if should_persist else [],
@@ -290,9 +347,13 @@ def run_daily(
     )
 
     if should_persist:
+        frontier_dir = latest_cycle_path.parent
+        frontier_dir.mkdir(parents=True, exist_ok=True)
         research_dir.mkdir(parents=True, exist_ok=True)
+
         (research_dir / f"dispatch_{date_str}.md").write_text(dispatch_md, encoding="utf-8")
-        latest_cycle_path.parent.mkdir(parents=True, exist_ok=True)
+        (frontier_dir / "crucible_latest.json").write_text(crucible_json + "\n", encoding="utf-8")
+        (frontier_dir / "audit_latest.json").write_text(audit_json + "\n", encoding="utf-8")
         latest_cycle_path.write_text(
             json.dumps(record.to_dict(), indent=2, ensure_ascii=False) + "\n",
             encoding="utf-8",
@@ -315,6 +376,7 @@ def main(argv: Optional[List[str]] = None) -> int:
     run_p = subparsers.add_parser("run-daily", help="Execute one daily Autonomous Horizon cycle.")
     run_p.add_argument("--mode", choices=VALID_MODES, default=None, help="Override HSRI_AUTONOMOUS_MODE.")
     run_p.add_argument("--provider", choices=("mock", "google"), default="mock", help="LLM backend.")
+    run_p.add_argument("--archetype", choices=ARCHETYPE_ROTATION, default=None, help="Target crucible archetype.")
     run_p.add_argument("--verify-suite", action="store_true", help="Run full pytest suite in verification ratchet.")
     run_p.add_argument("--verify-astro", action="store_true", help="Run site-astro build in verification ratchet.")
     run_p.add_argument("--persist-dry-run", action="store_true", help="Persist DRY_RUN record to local frontier ledger.")
@@ -346,6 +408,7 @@ def main(argv: Optional[List[str]] = None) -> int:
         record = run_daily(
             mode=args.mode,
             provider_mode=args.provider,
+            archetype_key=args.archetype,
             verify_suite=args.verify_suite,
             verify_astro=args.verify_astro,
             persist_dry_run=args.persist_dry_run,
