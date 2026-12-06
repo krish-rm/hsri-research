@@ -13,6 +13,7 @@ from typing import Any, Dict, List, Optional
 from autonomous.auditor import run_goodhart_boundary_audit
 from autonomous.constitution import audit_prompt_inputs
 from autonomous.crucible import run_crucible_evolution
+from autonomous.experiments_sweep import run_tipping_point_sweep
 from autonomous.memory import (
     FRONTIER_DATA_DIR,
     FRONTIER_RESEARCH_DIR,
@@ -25,6 +26,7 @@ from autonomous.memory import (
     is_circuit_breaker_tripped,
     load_ledger,
 )
+from autonomous.pr_builder import build_tier_b_experiment_proposal, record_tier_b_proposal
 from autonomous.quota import GeminiQuotaClient, PromptPrivacyError, QuotaConfig, QuotaExhaustedError
 from autonomous.verifier import verify_cycle
 
@@ -113,6 +115,7 @@ def run_daily(
     verify_suite: bool = False,
     verify_astro: bool = False,
     persist_dry_run: bool = False,
+    propose_tier_b: bool = False,
     client: Optional[GeminiQuotaClient] = None,
     ledger_path: Path = LEDGER_PATH,
     status_path: Path = STATUS_PATH,
@@ -162,7 +165,7 @@ def run_daily(
             failure_reason="circuit_breaker_tripped",
         )
 
-    # Pure-Python experiential Crucible + Goodhart Boundary Audit (0 LLM calls)
+    # Pure-Python experiential Crucible + Tipping-Point Sweep + Goodhart Audit (0 LLM calls)
     crucible_seed = 42 + next_index
     crucible_result = run_crucible_evolution(
         archetype_key=target_archetype,
@@ -170,6 +173,7 @@ def run_daily(
         population_size=12,
         seed=crucible_seed,
     )
+    tipping_result = run_tipping_point_sweep(archetype_key=target_archetype)
     audit_result = run_goodhart_boundary_audit(seed=crucible_seed)
 
     active_client = client or GeminiQuotaClient(
@@ -260,10 +264,11 @@ def run_daily(
     dispatch_rel = f"research/frontier/dispatch_{date_str}.md"
     latest_rel = "data/frontier/latest_cycle.json"
     crucible_rel = "data/frontier/crucible_latest.json"
+    tipping_rel = "data/frontier/tipping_point_latest.json"
     audit_rel = "data/frontier/audit_latest.json"
     ledger_rel = "data/frontier/ledger.jsonl"
     status_rel = "data/frontier/status.json"
-    candidate_paths = [dispatch_rel, latest_rel, crucible_rel, audit_rel, ledger_rel, status_rel]
+    candidate_paths = [dispatch_rel, latest_rel, crucible_rel, tipping_rel, audit_rel, ledger_rel, status_rel]
 
     dispatch_md = (
         f"<!-- CLASS: AUTONOMOUS_RECURSIVE_OUTPUT -->\n"
@@ -275,14 +280,16 @@ def run_daily(
         f"- **Baseline $T_{{\\text{{half}}}}$:** `{crucible_result['metrics']['baseline_t_half_hours']}h`\n"
         f"- **Red Attack $T_{{\\text{{half}}}}$:** `{crucible_result['metrics']['red_attack_t_half_hours']}h` (compression `{crucible_result['metrics']['cascade_compression_hours']}h`)\n"
         f"- **Blue Defended $T_{{\\text{{half}}}}$:** `{crucible_result['metrics']['blue_defended_t_half_hours']}h` (recovery `+{crucible_result['metrics']['defense_recovery_hours']}h`)\n"
+        f"- **Air-Gap Tipping Cliff:** `{tipping_result['cliff_airgap_hour']}h` (`best={tipping_result['best_t_half_hours']}h`, `worst={tipping_result['worst_t_half_hours']}h`)\n"
         f"- **Goodhart Boundary Audit:** {audit_result['headline_finding']}\n\n"
         f"## Adversarial Critique\n{critique_text}\n\n"
         f"## Synthesis\n{dispatch_body}\n"
     )
 
     crucible_json = json.dumps(crucible_result, separators=(",", ":"), ensure_ascii=False)
+    tipping_json = json.dumps(tipping_result, indent=2, ensure_ascii=False)
     audit_json = json.dumps(audit_result, indent=2, ensure_ascii=False)
-    diff_lines = len(dispatch_md.splitlines()) + len(audit_json.splitlines()) + 40
+    diff_lines = len(dispatch_md.splitlines()) + len(tipping_json.splitlines()) + len(audit_json.splitlines()) + 40
 
     verification = verify_cycle(
         changed_paths=candidate_paths,
@@ -291,6 +298,7 @@ def run_daily(
             "critique": f"CLASS: AUTONOMOUS_RECURSIVE_OUTPUT\n{critique_text}",
             "dispatch": dispatch_md,
             "crucible_json": crucible_json,
+            "tipping_json": tipping_json,
             "audit_json": audit_json,
         },
         tier="A",
@@ -353,11 +361,21 @@ def run_daily(
 
         (research_dir / f"dispatch_{date_str}.md").write_text(dispatch_md, encoding="utf-8")
         (frontier_dir / "crucible_latest.json").write_text(crucible_json + "\n", encoding="utf-8")
+        (frontier_dir / "tipping_point_latest.json").write_text(tipping_json + "\n", encoding="utf-8")
         (frontier_dir / "audit_latest.json").write_text(audit_json + "\n", encoding="utf-8")
         latest_cycle_path.write_text(
             json.dumps(record.to_dict(), indent=2, ensure_ascii=False) + "\n",
             encoding="utf-8",
         )
+        if propose_tier_b:
+            proposal = build_tier_b_experiment_proposal(
+                date_str=date_str,
+                archetype_key=target_archetype,
+                cliff_airgap_hour=tipping_result["cliff_airgap_hour"],
+                repo_root=root,
+                write_files=True,
+            )
+            record_tier_b_proposal(proposal, frontier_dir / "pr_proposals.json")
         append_cycle_record(
             record,
             ledger_path=ledger_path,
@@ -380,6 +398,7 @@ def main(argv: Optional[List[str]] = None) -> int:
     run_p.add_argument("--verify-suite", action="store_true", help="Run full pytest suite in verification ratchet.")
     run_p.add_argument("--verify-astro", action="store_true", help="Run site-astro build in verification ratchet.")
     run_p.add_argument("--persist-dry-run", action="store_true", help="Persist DRY_RUN record to local frontier ledger.")
+    run_p.add_argument("--propose-tier-b", action="store_true", help="Synthesize a verified Tier B PR module proposal.")
 
     subparsers.add_parser("status", help="Show Autonomous Horizon ledger and circuit-breaker status.")
 
@@ -412,6 +431,7 @@ def main(argv: Optional[List[str]] = None) -> int:
             verify_suite=args.verify_suite,
             verify_astro=args.verify_astro,
             persist_dry_run=args.persist_dry_run,
+            propose_tier_b=args.propose_tier_b,
         )
         print(json.dumps(record.to_dict(), indent=2))
         if record.verdict == "REJECTED" and record.rejection_category != "quota_exhausted":
