@@ -1,0 +1,102 @@
+{
+  "classification": "CLASS: SYNTHETIC_EXPERIMENT_SIMULATION",
+  "budget": 0.16,
+  "trials": 120,
+  "seed": 43,
+  "llm_calls_used": 0,
+  "countries": [
+    {
+      "iso": "USA",
+      "baseline_pillars": {
+        "P5": 0.3944,
+        "P6": 0.0909,
+        "P7": 0.3214,
+        "P8": 0.0965
+      },
+      "baseline_leontief": 0.1433,
+      "bottleneck_pillar": "P6",
+      "strongest_pillar": "P5",
+      "naive_gaming_leontief_gain": 0.01217,
+      "naive_gaming_linear_gain": 0.04,
+      "goodhart_divergence": 0.02783,
+      "optimal_leontief_gain": 0.06519,
+      "optimal_allocation": {
+        "P5": 0.0036,
+        "P6": 0.0789,
+        "P7": 0.0106,
+        "P8": 0.067
+      },
+      "bottleneck_leverage_ratio": 5.36
+    },
+    {
+      "iso": "SGP",
+      "baseline_pillars": {
+        "P5": 0.312,
+        "P6": 0.0323,
+        "P7": 0.2963,
+        "P8": 0.1389
+      },
+      "baseline_leontief": 0.0793,
+      "bottleneck_pillar": "P6",
+      "strongest_pillar": "P5",
+      "naive_gaming_leontief_gain": 0.00776,
+      "naive_gaming_linear_gain": 0.04,
+      "goodhart_divergence": 0.03224,
+      "optimal_leontief_gain": 0.10398,
+      "optimal_allocation": {
+        "P5": 0.0206,
+        "P6": 0.1259,
+        "P7": 0.0094,
+        "P8": 0.0041
+      },
+      "bottleneck_leverage_ratio": 13.4
+    },
+    {
+      "iso": "DEU",
+      "baseline_pillars": {
+        "P5": 0.663,
+        "P6": 0.4,
+        "P7": 0.6667,
+        "P8": 0.2323
+      },
+      "baseline_leontief": 0.3376,
+      "bottleneck_pillar": "P8",
+      "strongest_pillar": "P7",
+      "naive_gaming_leontief_gain": 0.01349,
+      "naive_gaming_linear_gain": 0.04,
+      "goodhart_divergence": 0.02651,
+      "optimal_leontief_gain": 0.07916,
+      "optimal_allocation": {
+        "P5": 0.0129,
+        "P6": 0.0308,
+        "P7": 0.0212,
+        "P8": 0.095
+      },
+      "bottleneck_leverage_ratio": 5.87
+    },
+    {
+      "iso": "NOR",
+      "baseline_pillars": {
+        "P5": 0.7917,
+        "P6": 0.6667,
+        "P7": 0.8,
+        "P8": 0.3917
+      },
+      "baseline_leontief": 0.5094,
+      "bottleneck_pillar": "P8",
+      "strongest_pillar": "P7",
+      "naive_gaming_leontief_gain": 0.01515,
+      "naive_gaming_linear_gain": 0.04,
+      "goodhart_divergence": 0.02485,
+      "optimal_leontief_gain": 0.07569,
+      "optimal_allocation": {
+        "P5": 0.031,
+        "P6": 0.0087,
+        "P7": 0.0247,
+        "P8": 0.0956
+      },
+      "bottleneck_leverage_ratio": 5.0
+    }
+  ],
+  "headline_finding": "Max Goodhart divergence in SGP (bottleneck=P6): naive gaming yields +0.0078 vs bottleneck-optimal +0.1040 (13.4x leverage)."
+}

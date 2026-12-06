@@ -1,0 +1,40 @@
+{
+  "cycle_id": "AH-2026-12-06-0001",
+  "timestamp_utc": "2026-12-06T17:18:49Z",
+  "date": "2026-12-06",
+  "mode": "active",
+  "track": "Track A",
+  "tier": "A",
+  "hypothesis": "**Hypothesis:**",
+  "mutation_summary": "Crucible (archetype_b) + Goodhart audit verified; compression=20h, recovery=+33h.",
+  "metric_delta": {
+    "baseline_t_half_hours": 27,
+    "red_attack_t_half_hours": 7,
+    "blue_defended_t_half_hours": 40,
+    "cascade_compression_hours": 20,
+    "defense_recovery_hours": 33,
+    "baseline_day14_residual": 0.0239,
+    "red_attack_day14_residual": 0.0239,
+    "blue_defended_day14_residual": 0.0272
+  },
+  "verdict": "ACCEPTED",
+  "rejection_category": "none",
+  "failure_reason": "",
+  "artifacts": [
+    "research/frontier/dispatch_2026-12-06.md",
+    "data/frontier/latest_cycle.json",
+    "data/frontier/crucible_latest.json",
+    "data/frontier/tipping_point_latest.json",
+    "data/frontier/audit_latest.json",
+    "data/frontier/ledger.jsonl",
+    "data/frontier/status.json"
+  ],
+  "quota_usage": {
+    "model": "gemini-4-hydrogen",
+    "requests_used": 3,
+    "input_tokens_used": 2001,
+    "output_tokens_used": 3620,
+    "retries_429": 0,
+    "retries_503": 0
+  }
+}
