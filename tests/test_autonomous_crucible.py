@@ -66,3 +66,32 @@ def test_orchestrator_runs_crucible_and_auditor_end_to_end(tmp_path: Path):
     assert "red_attack_t_half_hours" in rec.metric_delta
     assert (tmp_path / "data" / "frontier" / "crucible_latest.json").exists()
     assert (tmp_path / "data" / "frontier" / "audit_latest.json").exists()
+    assert (tmp_path / "data" / "frontier" / "crucible_hall_of_fame.json").exists()
+    assert (tmp_path / "data" / "frontier" / "calibration_latest.json").exists()
+    assert (tmp_path / "data" / "frontier" / "readiness_playbook.json").exists()
+
+
+def test_hall_of_fame_carries_over_generations_across_days(tmp_path: Path):
+    hof_path = tmp_path / "data" / "frontier" / "crucible_hall_of_fame.json"
+    day1 = run_crucible_evolution(
+        archetype_key="archetype_b",
+        generations=6,
+        population_size=8,
+        seed=43,
+        hall_of_fame_path=hof_path,
+        persist_hall_of_fame=True,
+    )
+    assert day1["cumulative_generations"] == 6
+    assert hof_path.exists()
+
+    day2 = run_crucible_evolution(
+        archetype_key="archetype_b",
+        generations=6,
+        population_size=8,
+        seed=44,
+        hall_of_fame_path=hof_path,
+        persist_hall_of_fame=True,
+    )
+    assert day2["cumulative_generations"] == 12
+    assert day2["league_size"] >= 1
+    assert "blue_worst_case_league_t_half_hours" in day2["metrics"]

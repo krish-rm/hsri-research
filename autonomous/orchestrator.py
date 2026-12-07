@@ -11,11 +11,11 @@ from pathlib import Path
 from typing import Any, Dict, List, Optional
 
 from autonomous.auditor import run_goodhart_boundary_audit
+from autonomous.calibrator import run_calibration_cycle
 from autonomous.constitution import audit_prompt_inputs
 from autonomous.crucible import run_crucible_evolution
 from autonomous.experiments_sweep import run_tipping_point_sweep
 from autonomous.memory import (
-    FRONTIER_DATA_DIR,
     FRONTIER_RESEARCH_DIR,
     LATEST_CYCLE_PATH,
     LEDGER_PATH,
@@ -26,6 +26,7 @@ from autonomous.memory import (
     is_circuit_breaker_tripped,
     load_ledger,
 )
+from autonomous.playbook import synthesize_readiness_playbook
 from autonomous.pr_builder import build_tier_b_experiment_proposal, record_tier_b_proposal
 from autonomous.quota import GeminiQuotaClient, PromptPrivacyError, QuotaConfig, QuotaExhaustedError
 from autonomous.verifier import verify_cycle
@@ -46,12 +47,13 @@ def get_autonomous_mode(override: Optional[str] = None) -> str:
 
 
 def _load_public_context(
-    repo_root: Path,
     ledger_path: Path,
     crucible_result: Dict[str, Any],
     audit_result: Dict[str, Any],
+    calibration_result: Dict[str, Any],
+    playbook_result: Dict[str, Any],
 ) -> str:
-    """Gather strictly public HSRI telemetry, crucible discoveries, and recent ledger history."""
+    """Gather strictly public telemetry, Hall-of-Fame discoveries, calibration, and readiness directives."""
     recent_records = load_ledger(ledger_path)[-5:]
     ledger_brief = [
         {
@@ -65,25 +67,21 @@ def _load_public_context(
         for r in recent_records
     ]
 
-    precursor_path = repo_root / "data" / "telemetry" / "precursor_summary.json"
-    precursor_snapshot: Dict[str, Any] = {}
-    if precursor_path.exists():
-        try:
-            precursor_snapshot = json.loads(precursor_path.read_text(encoding="utf-8"))
-        except json.JSONDecodeError:
-            precursor_snapshot = {"status": "unreadable"}
-
     context = json.dumps(
         {
             "recent_frontier_cycles": ledger_brief,
-            "precursor_telemetry": {
-                "master_precursor_threat_score": precursor_snapshot.get("master_precursor_threat_score"),
-                "overall_classification": precursor_snapshot.get("overall_classification"),
-                "provenance": precursor_snapshot.get("provenance"),
+            "observed_telemetry": calibration_result["observed_telemetry"],
+            "calibration": {
+                "scored_forecasts_count": calibration_result["scored_forecasts_count"],
+                "mean_brier_score": calibration_result["mean_brier_score"],
+                "mean_threat_mae": calibration_result["mean_threat_mae"],
             },
-            "crucible_discovery": {
+            "crucible_league_discovery": {
                 "archetype_key": crucible_result["archetype_key"],
                 "archetype_name": crucible_result["archetype_name"],
+                "cumulative_generations": crucible_result.get("cumulative_generations"),
+                "league_size": crucible_result.get("league_size"),
+                "novel_failure_discovered": crucible_result.get("novel_failure_discovered"),
                 "metrics": crucible_result["metrics"],
                 "discovered_red_policy": crucible_result["discovered_red_policy"],
                 "discovered_blue_policy": crucible_result["discovered_blue_policy"],
@@ -91,6 +89,7 @@ def _load_public_context(
             "goodhart_audit": {
                 "headline_finding": audit_result["headline_finding"],
             },
+            "readiness_directives_count": len(playbook_result.get("directives", [])),
         },
         indent=2,
     )
@@ -128,6 +127,7 @@ def run_daily(
     verify_astro: bool = False,
     persist_dry_run: bool = False,
     propose_tier_b: bool = False,
+    tier_b_cadence: int = 0,
     client: Optional[GeminiQuotaClient] = None,
     ledger_path: Path = LEDGER_PATH,
     status_path: Path = STATUS_PATH,
@@ -137,6 +137,7 @@ def run_daily(
 ) -> CycleRecord:
     """Execute one bounded daily Autonomous Horizon cycle."""
     resolved_mode = get_autonomous_mode(mode)
+    frontier_dir = latest_cycle_path.parent
     root = repo_root or ledger_path.resolve().parent.parent.parent
     now_utc = datetime.datetime.now(datetime.timezone.utc)
     date_str = now_utc.strftime("%Y-%m-%d")
@@ -177,32 +178,59 @@ def run_daily(
             failure_reason="circuit_breaker_tripped",
         )
 
-    # Pure-Python experiential Crucible + Tipping-Point Sweep + Goodhart Audit (0 LLM calls)
+    should_persist = (resolved_mode == "active") or persist_dry_run
+    hof_path = frontier_dir / "crucible_hall_of_fame.json"
+    forecasts_path = frontier_dir / "forecasts.jsonl"
+
+    # Pure-Python experiential league + phase sweep + Goodhart audit + calibration + playbook (0 LLM calls)
     crucible_seed = 42 + next_index
     crucible_result = run_crucible_evolution(
         archetype_key=target_archetype,
         generations=12,
         population_size=12,
         seed=crucible_seed,
+        hall_of_fame_path=hof_path,
+        persist_hall_of_fame=False,  # Persist only after verification ratchet passes
     )
     tipping_result = run_tipping_point_sweep(archetype_key=target_archetype)
     audit_result = run_goodhart_boundary_audit(seed=crucible_seed)
+    calibration_result = run_calibration_cycle(
+        cycle_id=cycle_id,
+        date_str=date_str,
+        repo_root=root,
+        forecasts_path=forecasts_path,
+        persist=False,  # Persist only after verification passes
+    )
+    playbook_result = synthesize_readiness_playbook(
+        cycle_id=cycle_id,
+        date_str=date_str,
+        crucible_result=crucible_result,
+        tipping_result=tipping_result,
+        audit_result=audit_result,
+        calibration_result=calibration_result,
+    )
 
     active_client = client or GeminiQuotaClient(
         provider_mode=provider_mode,
         config=QuotaConfig.from_env(),
     )
 
-    public_context = _load_public_context(root, ledger_path, crucible_result, audit_result)
-    should_persist = (resolved_mode == "active") or persist_dry_run
+    public_context = _load_public_context(
+        ledger_path,
+        crucible_result,
+        audit_result,
+        calibration_result,
+        playbook_result,
+    )
 
     try:
         proposal_text = active_client.generate(
             role="proposal",
             system_prompt=(
                 "You are the HSRI Autonomous Horizon Proposal Agent. Using ONLY public HSRI "
-                "telemetry, pure-Python crucible outputs, and prior frontier cycles, propose one "
-                "concise falsifiable hypothesis grounded in the crucible metrics. Never alter empirical country scores."
+                "telemetry, cumulative self-play league outputs, and prior frontier cycles, propose one "
+                "concise falsifiable hypothesis grounded in the crucible metrics and humanity readiness. "
+                "Begin with `HYPOTHESIS: <one sentence>` on the first line."
             ),
             user_prompt=f"PUBLIC CONTEXT:\n{public_context}\n\nPropose today's hypothesis.",
             temperature=0.2,
@@ -228,14 +256,17 @@ def run_daily(
         dispatch_body = active_client.generate(
             role="dispatch",
             system_prompt=(
-                "You are the HSRI Frontier Dispatch Writer. Summarize today's crucible discovery and "
-                "critique clearly for human observers. Begin with `CLASS: AUTONOMOUS_RECURSIVE_OUTPUT`."
+                "You are the HSRI Frontier Dispatch Writer guiding humanity on AI readiness. "
+                "Summarize today's self-play discovery, empirical calibration, and actionable readiness guidance "
+                "for institutions and citizens. Begin with `CLASS: AUTONOMOUS_RECURSIVE_OUTPUT`."
             ),
             user_prompt=(
                 f"DATE: {date_str}\nCYCLE_ID: {cycle_id}\n"
                 f"ARCHETYPE: {crucible_result['archetype_name']}\n"
+                f"CUMULATIVE_GENERATIONS: {crucible_result['cumulative_generations']}\n"
                 f"CRUCIBLE METRICS: {json.dumps(crucible_result['metrics'])}\n"
                 f"GOODHART AUDIT: {audit_result['headline_finding']}\n"
+                f"CALIBRATION BRIER: {calibration_result['mean_brier_score']}\n"
                 f"PROPOSAL:\n{proposal_text}\n\nCRITIQUE:\n{critique_text}"
             ),
             temperature=0.2,
@@ -276,24 +307,52 @@ def run_daily(
     dispatch_rel = f"research/frontier/dispatch_{date_str}.md"
     latest_rel = "data/frontier/latest_cycle.json"
     crucible_rel = "data/frontier/crucible_latest.json"
+    hof_rel = "data/frontier/crucible_hall_of_fame.json"
     tipping_rel = "data/frontier/tipping_point_latest.json"
     audit_rel = "data/frontier/audit_latest.json"
+    cal_rel = "data/frontier/calibration_latest.json"
+    forecasts_rel = "data/frontier/forecasts.jsonl"
+    playbook_rel = "data/frontier/readiness_playbook.json"
     ledger_rel = "data/frontier/ledger.jsonl"
     status_rel = "data/frontier/status.json"
-    candidate_paths = [dispatch_rel, latest_rel, crucible_rel, tipping_rel, audit_rel, ledger_rel, status_rel]
+    candidate_paths = [
+        dispatch_rel,
+        latest_rel,
+        crucible_rel,
+        hof_rel,
+        tipping_rel,
+        audit_rel,
+        cal_rel,
+        forecasts_rel,
+        playbook_rel,
+        ledger_rel,
+        status_rel,
+    ]
+
+    brier_label = (
+        f"{calibration_result['mean_brier_score']:.5f}"
+        if calibration_result["mean_brier_score"] is not None
+        else "Pending first 24h scoring cycle"
+    )
+    directives_md = "\n".join(
+        f"- **[{d['directive_id']} · {d['priority']}] {d['title']}:** {d['institutional_action']}"
+        for d in playbook_result["directives"]
+    )
 
     dispatch_md = (
         f"<!-- CLASS: AUTONOMOUS_RECURSIVE_OUTPUT -->\n"
         f"# Autonomous Horizon Dispatch — {date_str} ({cycle_id})\n\n"
         f"> **Provenance**: `CLASS: AUTONOMOUS_RECURSIVE_OUTPUT` / `CLASS: SYNTHETIC_EXPERIMENT_SIMULATION` (Separate from audited 148-country HSRI benchmark)\n"
-        f"> **Mode**: `{resolved_mode}` | **Model**: `{active_client.usage.model}` | **Target**: `{crucible_result['archetype_name']}`\n\n"
+        f"> **Mode**: `{resolved_mode}` | **Model**: `{active_client.usage.model}` | **Target**: `{crucible_result['archetype_name']}` | **Cumulative Gen**: `{crucible_result['cumulative_generations']}`\n\n"
         f"## Hypothesis\n{hypothesis}\n\n"
-        f"## Pure-Python Crucible Summary (0 LLM Calls)\n"
+        f"## Pure-Python Self-Play League & Empirical Calibration (0 LLM Calls)\n"
         f"- **Baseline $T_{{\\text{{half}}}}$:** `{crucible_result['metrics']['baseline_t_half_hours']}h`\n"
         f"- **Red Attack $T_{{\\text{{half}}}}$:** `{crucible_result['metrics']['red_attack_t_half_hours']}h` (compression `{crucible_result['metrics']['cascade_compression_hours']}h`)\n"
-        f"- **Blue Defended $T_{{\\text{{half}}}}$:** `{crucible_result['metrics']['blue_defended_t_half_hours']}h` (recovery `+{crucible_result['metrics']['defense_recovery_hours']}h`)\n"
+        f"- **Blue Defended $T_{{\\text{{half}}}}$:** `{crucible_result['metrics']['blue_defended_t_half_hours']}h` (league worst-case `{crucible_result['metrics']['blue_worst_case_league_t_half_hours']}h`, recovery `+{crucible_result['metrics']['defense_recovery_hours']}h`)\n"
         f"- **Air-Gap Tipping Cliff:** `{tipping_result['cliff_airgap_hour']}h` (`best={tipping_result['best_t_half_hours']}h`, `worst={tipping_result['worst_t_half_hours']}h`)\n"
-        f"- **Goodhart Boundary Audit:** {audit_result['headline_finding']}\n\n"
+        f"- **Goodhart Boundary Audit:** {audit_result['headline_finding']}\n"
+        f"- **Empirical Calibration (Brier):** `{brier_label}` (`scored={calibration_result['scored_forecasts_count']}`)\n\n"
+        f"## Humanity Readiness Directives\n{directives_md}\n\n"
         f"## Adversarial Critique\n{critique_text}\n\n"
         f"## Synthesis\n{dispatch_body}\n"
     )
@@ -301,7 +360,9 @@ def run_daily(
     crucible_json = json.dumps(crucible_result, separators=(",", ":"), ensure_ascii=False)
     tipping_json = json.dumps(tipping_result, indent=2, ensure_ascii=False)
     audit_json = json.dumps(audit_result, indent=2, ensure_ascii=False)
-    diff_lines = len(dispatch_md.splitlines()) + len(tipping_json.splitlines()) + len(audit_json.splitlines()) + 40
+    cal_json = json.dumps(calibration_result, indent=2, ensure_ascii=False)
+    playbook_json = json.dumps(playbook_result, indent=2, ensure_ascii=False)
+    diff_lines = len(dispatch_md.splitlines()) + len(tipping_json.splitlines()) + len(audit_json.splitlines()) + len(playbook_json.splitlines()) + 60
 
     verification = verify_cycle(
         changed_paths=candidate_paths,
@@ -312,6 +373,8 @@ def run_daily(
             "crucible_json": crucible_json,
             "tipping_json": tipping_json,
             "audit_json": audit_json,
+            "cal_json": cal_json,
+            "playbook_json": playbook_json,
         },
         tier="A",
         diff_lines=diff_lines,
@@ -355,7 +418,8 @@ def run_daily(
         tier="A",
         hypothesis=hypothesis,
         mutation_summary=(
-            f"Crucible ({target_archetype}) + Goodhart audit verified; "
+            f"Crucible ({target_archetype}, gen={crucible_result['cumulative_generations']}, "
+            f"league={crucible_result['league_size']}) + Goodhart + Playbook verified; "
             f"compression={crucible_result['metrics']['cascade_compression_hours']}h, "
             f"recovery=+{crucible_result['metrics']['defense_recovery_hours']}h."
         ),
@@ -366,24 +430,47 @@ def run_daily(
         quota_usage=active_client.usage.to_dict(),
     )
 
+    trigger_tier_b = propose_tier_b or (tier_b_cadence > 0 and (next_index % tier_b_cadence == 0))
+
     if should_persist:
-        frontier_dir = latest_cycle_path.parent
         frontier_dir.mkdir(parents=True, exist_ok=True)
         research_dir.mkdir(parents=True, exist_ok=True)
+
+        # Persist Hall-of-Fame league and empirical forecast calibration cleanly
+        run_crucible_evolution(
+            archetype_key=target_archetype,
+            generations=12,
+            population_size=12,
+            seed=crucible_seed,
+            hall_of_fame_path=hof_path,
+            persist_hall_of_fame=True,
+        )
+        run_calibration_cycle(
+            cycle_id=cycle_id,
+            date_str=date_str,
+            repo_root=root,
+            forecasts_path=forecasts_path,
+            persist=True,
+        )
 
         (research_dir / f"dispatch_{date_str}.md").write_text(dispatch_md, encoding="utf-8")
         (frontier_dir / "crucible_latest.json").write_text(crucible_json + "\n", encoding="utf-8")
         (frontier_dir / "tipping_point_latest.json").write_text(tipping_json + "\n", encoding="utf-8")
         (frontier_dir / "audit_latest.json").write_text(audit_json + "\n", encoding="utf-8")
+        (frontier_dir / "calibration_latest.json").write_text(cal_json + "\n", encoding="utf-8")
+        (frontier_dir / "readiness_playbook.json").write_text(playbook_json + "\n", encoding="utf-8")
         latest_cycle_path.write_text(
             json.dumps(record.to_dict(), indent=2, ensure_ascii=False) + "\n",
             encoding="utf-8",
         )
-        if propose_tier_b:
+        if trigger_tier_b:
             proposal = build_tier_b_experiment_proposal(
                 date_str=date_str,
                 archetype_key=target_archetype,
                 cliff_airgap_hour=tipping_result["cliff_airgap_hour"],
+                discovered_red_policy=crucible_result["discovered_red_policy"],
+                discovered_blue_policy=crucible_result["discovered_blue_policy"],
+                expected_defended_t_half=crucible_result["metrics"]["blue_defended_t_half_hours"],
                 repo_root=root,
                 write_files=True,
             )
@@ -411,6 +498,7 @@ def main(argv: Optional[List[str]] = None) -> int:
     run_p.add_argument("--verify-astro", action="store_true", help="Run site-astro build in verification ratchet.")
     run_p.add_argument("--persist-dry-run", action="store_true", help="Persist DRY_RUN record to local frontier ledger.")
     run_p.add_argument("--propose-tier-b", action="store_true", help="Synthesize a verified Tier B PR module proposal.")
+    run_p.add_argument("--tier-b-cadence", type=int, default=0, help="Auto-propose Tier B PR every N cycles (0=off).")
 
     subparsers.add_parser("status", help="Show Autonomous Horizon ledger and circuit-breaker status.")
 
@@ -444,6 +532,7 @@ def main(argv: Optional[List[str]] = None) -> int:
             verify_astro=args.verify_astro,
             persist_dry_run=args.persist_dry_run,
             propose_tier_b=args.propose_tier_b,
+            tier_b_cadence=args.tier_b_cadence,
         )
         print(json.dumps(record.to_dict(), indent=2))
         if record.verdict == "REJECTED" and record.rejection_category != "quota_exhausted":

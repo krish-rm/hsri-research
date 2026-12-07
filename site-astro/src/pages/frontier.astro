@@ -52,6 +52,8 @@ if (fs.existsSync(ledgerPath)) {
 const crucible = readJsonSafe(path.join(frontierDataDir, 'crucible_latest.json'), null);
 const tipping = readJsonSafe(path.join(frontierDataDir, 'tipping_point_latest.json'), null);
 const audit = readJsonSafe(path.join(frontierDataDir, 'audit_latest.json'), null);
+const calibration = readJsonSafe(path.join(frontierDataDir, 'calibration_latest.json'), null);
+const playbook = readJsonSafe(path.join(frontierDataDir, 'readiness_playbook.json'), null);
 const proposals = readJsonSafe(path.join(frontierDataDir, 'pr_proposals.json'), []);
 
 const dispatches: Array<{ fileName: string; date: string; excerpt: string }> = [];
@@ -86,6 +88,8 @@ if (fs.existsSync(frontierResearchDir)) {
         crucible={crucible}
         tipping={tipping}
         audit={audit}
+        calibration={calibration}
+        playbook={playbook}
         dispatches={dispatches}
         proposals={proposals}
       />

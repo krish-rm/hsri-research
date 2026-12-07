@@ -22,6 +22,8 @@ def test_frontier_page_and_component_exist_with_boundary_and_graveyard():
     assert "Epistemic Boundary" in comp_text
     assert "Mutation Graveyard" in comp_text
     assert "Pure-Python Crucible Trajectory" in comp_text
+    assert "Humanity Readiness Guide" in comp_text
+    assert "Self-Play League" in comp_text
 
 
 def test_autonomous_workflow_defaults_to_dry_run_and_excludes_auto_merge():

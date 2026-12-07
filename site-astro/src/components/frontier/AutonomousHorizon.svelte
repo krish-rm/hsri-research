@@ -46,10 +46,13 @@
   export interface CruciblePayload {
     archetype_key: string;
     archetype_name: string;
+    cumulative_generations?: number;
+    league_size?: number;
     metrics: {
       baseline_t_half_hours: number;
       red_attack_t_half_hours: number;
       blue_defended_t_half_hours: number;
+      blue_worst_case_league_t_half_hours?: number;
       cascade_compression_hours: number;
       defense_recovery_hours: number;
       baseline_day14_residual: number;
@@ -112,11 +115,44 @@
     verification_passed: boolean;
   }
 
+  export interface CalibrationPayload {
+    scored_forecasts_count: number;
+    mean_brier_score: number | null;
+    mean_threat_mae: number | null;
+    observed_telemetry: {
+      master_precursor_threat_score: number;
+      cors_rating: number;
+      wedge_ratio: number;
+      hptg: number;
+      human_parseability: number;
+    };
+  }
+
+  export interface PlaybookDirective {
+    directive_id: string;
+    domain: string;
+    priority: string;
+    title: string;
+    discovered_evidence: string;
+    institutional_action: string;
+    citizen_action: string;
+  }
+
+  export interface PlaybookPayload {
+    cycle_id: string;
+    date: string;
+    cumulative_self_play_generations: number;
+    league_size: number;
+    directives: PlaybookDirective[];
+  }
+
   export let status: StatusSummary;
   export let ledger: CycleRecord[] = [];
   export let crucible: CruciblePayload | null = null;
   export let tipping: TippingPointPayload | null = null;
   export let audit: AuditPayload | null = null;
+  export let calibration: CalibrationPayload | null = null;
+  export let playbook: PlaybookPayload | null = null;
   export let dispatches: DispatchSummary[] = [];
   export let proposals: TierBProposalItem[] = [];
 
@@ -204,6 +240,18 @@
       <span class="stat-sub">Excluded from circuit breaker</span>
     </div>
     <div class="stat-card">
+      <span class="stat-label">Self-Play League</span>
+      <strong class="stat-value accent">
+        {crucible?.cumulative_generations ?? 12} gen
+      </strong>
+      <span class="stat-sub">
+        Hall-of-Fame league: {crucible?.league_size ?? 1} · Brier:{' '}
+        {calibration?.mean_brier_score !== null && calibration?.mean_brier_score !== undefined
+          ? calibration.mean_brier_score
+          : 'calibrating'}
+      </span>
+    </div>
+    <div class="stat-card">
       <span class="stat-label">Circuit Breaker</span>
       <strong class="stat-value {status.circuit_breaker_tripped ? 'warn' : 'accent'}">
         {status.consecutive_verification_failures} / {status.circuit_breaker_threshold}
@@ -211,6 +259,36 @@
       <span class="stat-sub">{status.circuit_breaker_tripped ? 'PAUSED FOR REVIEW' : 'Healthy ratchet'}</span>
     </div>
   </section>
+
+  <!-- Humanity Readiness Guide (The World Guide) -->
+  {#if playbook && playbook.directives.length > 0}
+    <section class="panel" aria-label="Humanity Readiness Directives">
+      <div class="panel-head">
+        <h2>Humanity Readiness Guide (Live Self-Play Directives)</h2>
+        <span class="badge badge-accepted">WORLD READINESS PLAYBOOK</span>
+      </div>
+      <p class="summary-line">
+        Actionable resilience guidance distilled from cumulative Red/Blue self-play ({playbook.cumulative_self_play_generations} generations),
+        Goodhart bottleneck audits, and live empirical telemetry.
+      </p>
+      <div class="directives-grid">
+        {#each playbook.directives as dir}
+          <article class="directive-card">
+            <div class="directive-head">
+              <code>{dir.directive_id} · {dir.domain}</code>
+              <span class="badge {dir.priority === 'CRITICAL' ? 'badge-rejected' : 'badge-quota'}">{dir.priority}</span>
+            </div>
+            <h3>{dir.title}</h3>
+            <p class="dir-evidence">{dir.discovered_evidence}</p>
+            <div class="dir-actions">
+              <p><strong>For Institutions:</strong> {dir.institutional_action}</p>
+              <p><strong>For Citizens:</strong> {dir.citizen_action}</p>
+            </div>
+          </article>
+        {/each}
+      </div>
+    </section>
+  {/if}
 
   <!-- Latest Build Card -->
   <section class="panel" aria-label="Latest Autonomous Cycle">
@@ -794,5 +872,53 @@
     margin: 0.5rem 0 0;
     padding-left: 1.25rem;
     font-size: 0.88rem;
+  }
+
+  .directives-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+    gap: 1rem;
+  }
+
+  .directive-card {
+    background: var(--bg-canvas);
+    border: 1px solid var(--border-subtle);
+    border-radius: 10px;
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+
+  .directive-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 0.78rem;
+  }
+
+  .directive-card h3 {
+    margin: 0;
+    font-size: 1rem;
+    line-height: 1.35;
+  }
+
+  .dir-evidence {
+    margin: 0;
+    font-size: 0.84rem;
+    color: var(--text-secondary);
+    line-height: 1.5;
+  }
+
+  .dir-actions {
+    border-top: 1px solid var(--border-subtle);
+    padding-top: 0.5rem;
+    font-size: 0.84rem;
+    line-height: 1.45;
+  }
+
+  .dir-actions p {
+    margin: 0.25rem 0;
   }
 </style>

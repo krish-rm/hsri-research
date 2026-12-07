@@ -1,4 +1,4 @@
-"""Tier B Verified Pull-Request Proposal Generator (No Auto-Merge)."""
+"""Tier B Verified Pull-Request Proposal Generator (AST-Sandboxed, Human Review Required)."""
 
 from __future__ import annotations
 
@@ -6,10 +6,14 @@ import ast
 import json
 from dataclasses import asdict, dataclass
 from pathlib import Path
-from typing import Dict, List
+from typing import Any, Dict, List, Optional
 
 from autonomous.memory import REPO_ROOT
 from autonomous.verifier import VerificationResult, verify_cycle
+
+
+ALLOWED_IMPORT_PREFIXES = ("autonomous.", "autonomous", "math", "json")
+FORBIDDEN_CALLS = {"eval", "exec", "compile", "open", "__import__", "system", "popen"}
 
 
 @dataclass
@@ -29,33 +33,94 @@ class TierBProposal:
         return asdict(self)
 
 
+def validate_safe_python_ast(source: str, label: str = "module") -> List[str]:
+    """Enforce strict AST sandbox rules on autonomously synthesized Python code."""
+    errors: List[str] = []
+    try:
+        tree = ast.parse(source)
+    except SyntaxError as exc:
+        return [f"AST syntax error in {label}: {exc}"]
+
+    for node in ast.walk(tree):
+        if isinstance(node, ast.Import):
+            for alias in node.names:
+                if not alias.name.startswith(ALLOWED_IMPORT_PREFIXES):
+                    errors.append(f"Forbidden import '{alias.name}' in {label}")
+        elif isinstance(node, ast.ImportFrom):
+            mod = node.module or ""
+            if not mod.startswith(ALLOWED_IMPORT_PREFIXES):
+                errors.append(f"Forbidden import-from '{mod}' in {label}")
+        elif isinstance(node, ast.Call):
+            if isinstance(node.func, ast.Name) and node.func.id in FORBIDDEN_CALLS:
+                errors.append(f"Forbidden call '{node.func.id}()' in {label}")
+            elif isinstance(node.func, ast.Attribute) and node.func.attr in FORBIDDEN_CALLS:
+                errors.append(f"Forbidden attribute call '.{node.func.attr}()' in {label}")
+
+    return errors
+
+
 def build_tier_b_experiment_proposal(
     date_str: str,
     archetype_key: str,
     cliff_airgap_hour: int,
+    discovered_red_policy: Optional[Dict[str, Any]] = None,
+    discovered_blue_policy: Optional[Dict[str, Any]] = None,
+    expected_defended_t_half: Optional[int] = None,
     repo_root: Path = REPO_ROOT,
     write_files: bool = False,
 ) -> TierBProposal:
     """
     Synthesize and constitutionally verify a bounded Tier B Python stress-test module
-    and matching pytest file. Never auto-merges; intended strictly for PR review.
+    encoding today's discovered Red/Blue crucible policies + matching pytest regression test.
+    Never auto-merges; intended strictly for PR review.
     """
     slug = date_str.replace("-", "")
     module_rel = f"autonomous/experiments/exp_frontier_{slug}.py"
     test_rel = f"tests/test_autonomous_exp_{slug}.py"
     branch_name = f"autonomous/proposal-{date_str}"
 
+    red_shocks = (discovered_red_policy or {}).get("shocks") or [
+        {"hour": 4, "subsystem": "financial_clearing", "severity": 0.4},
+        {"hour": 8, "subsystem": "power_grid", "severity": 0.35},
+        {"hour": 14, "subsystem": "telecommunications", "severity": 0.25},
+    ]
+    blue_bonus = (discovered_blue_policy or {}).get("buffer_bonus_hours") or {
+        "power_grid": 6.0,
+        "financial_clearing": 12.0,
+        "food_logistics": 3.0,
+        "telecommunications": 3.0,
+    }
+    blue_airgap = int((discovered_blue_policy or {}).get("airgap_hour", cliff_airgap_hour))
+
+    shocks_repr = json.dumps(red_shocks)
+    bonus_repr = json.dumps(blue_bonus)
+    min_t_half = max(1, int(expected_defended_t_half or 1))
+
     module_code = (
         f'"""\n'
         f"CLASS: SYNTHETIC_EXPERIMENT_SIMULATION\n"
-        f"Autonomously proposed frontier stress-test for {archetype_key} ({date_str}).\n"
+        f"Autonomously synthesized crucible regression benchmark for {archetype_key} ({date_str}).\n"
         f'"""\n\n'
+        f"from autonomous.crucible import BluePolicy, RedPolicy, ShockEvent, simulate_coupled_crucible\n"
         f"from autonomous.experiments_sweep import run_tipping_point_sweep\n\n\n"
+        f"DISCOVERED_SHOCKS = {shocks_repr}\n"
+        f"DEFENSE_BONUS = {bonus_repr}\n"
+        f"DEFENSE_AIRGAP_HOUR = {blue_airgap}\n\n\n"
         f"def run_experiment() -> dict:\n"
-        f'    """Verify tipping-point cliff sensitivity for {archetype_key}."""\n'
-        f'    res = run_tipping_point_sweep(archetype_key="{archetype_key}")\n'
-        f"    res[\"expected_cliff_anchor_hour\"] = {int(cliff_airgap_hour)}\n"
-        f"    return res\n"
+        f'    """Replay discovered Hall-of-Fame Red/Blue policy pair and tipping cliff for {archetype_key}."""\n'
+        f"    red = RedPolicy(shocks=tuple(ShockEvent(**s) for s in DISCOVERED_SHOCKS))\n"
+        f"    blue = BluePolicy(buffer_bonus_hours=DEFENSE_BONUS, airgap_hour=DEFENSE_AIRGAP_HOUR)\n"
+        f'    defended = simulate_coupled_crucible("{archetype_key}", red, blue, sample_step_hours=24)\n'
+        f'    sweep = run_tipping_point_sweep(archetype_key="{archetype_key}")\n'
+        f"    return {{\n"
+        f'        "classification": "CLASS: SYNTHETIC_EXPERIMENT_SIMULATION",\n'
+        f'        "archetype_key": "{archetype_key}",\n'
+        f'        "defended_t_half_hours": defended.t_half_crossing_hours,\n'
+        f'        "day_14_residual": defended.day_14_residual,\n'
+        f'        "expected_cliff_anchor_hour": {int(cliff_airgap_hour)},\n'
+        f'        "best_t_half_hours": sweep["best_t_half_hours"],\n'
+        f'        "worst_t_half_hours": sweep["worst_t_half_hours"],\n'
+        f"    }}\n"
     )
 
     test_code = (
@@ -64,16 +129,11 @@ def build_tier_b_experiment_proposal(
         f"def test_frontier_experiment_{slug}():\n"
         f"    out = run_experiment()\n"
         f'    assert out["classification"] == "CLASS: SYNTHETIC_EXPERIMENT_SIMULATION"\n'
+        f'    assert out["defended_t_half_hours"] >= {min(min_t_half, 4)}\n'
         f'    assert out["best_t_half_hours"] >= out["worst_t_half_hours"]\n'
     )
 
-    # Syntax pre-check via AST
-    syntax_errors: List[str] = []
-    for label, src in (("module", module_code), ("test", test_code)):
-        try:
-            ast.parse(src)
-        except SyntaxError as exc:
-            syntax_errors.append(f"AST syntax error in {label}: {exc}")
+    ast_errors = validate_safe_python_ast(module_code, "module") + validate_safe_python_ast(test_code, "test")
 
     diff_lines = len(module_code.splitlines()) + len(test_code.splitlines())
     ver: VerificationResult = verify_cycle(
@@ -86,7 +146,7 @@ def build_tier_b_experiment_proposal(
         repo_root=repo_root,
     )
 
-    all_failures = syntax_errors + ver.failures
+    all_failures = ast_errors + ver.failures
     passed = len(all_failures) == 0
 
     if write_files and passed:
@@ -107,8 +167,8 @@ def build_tier_b_experiment_proposal(
         module_rel_path=module_rel,
         test_rel_path=test_rel,
         summary=(
-            f"Tier B synthetic tipping-point benchmark for {archetype_key} "
-            f"(cliff_airgap_hour={cliff_airgap_hour}h)."
+            f"Tier B self-play regression benchmark for {archetype_key} "
+            f"(airgap={blue_airgap}h, cliff={cliff_airgap_hour}h)."
         ),
         verification_passed=passed,
         failures=all_failures,
