@@ -16,6 +16,7 @@ from autonomous.baselines import run_baseline_benchmark
 from autonomous.calibrator import run_calibration_cycle
 from autonomous.crucible import run_crucible_evolution, run_crucible_v2
 from autonomous.experiments_sweep import run_tipping_point_sweep
+from autonomous.findings import build_finding_cards_and_drills
 from autonomous.forecast.online_calibrator import run_online_calibration
 from autonomous.kernel.constitution import audit_prompt_inputs
 from autonomous.kernel.memory import (
@@ -32,6 +33,7 @@ from autonomous.kernel.memory import (
 from autonomous.kernel.quota import GeminiQuotaClient, PromptPrivacyError, QuotaConfig, QuotaExhaustedError
 from autonomous.kernel.verifier import verify_cycle
 from autonomous.playbook import synthesize_readiness_playbook
+from autonomous.plugins import build_spec_from_cycle, compile_plugin_spec
 from autonomous.pr_builder import build_tier_b_experiment_proposal, record_tier_b_proposal
 
 logger = logging.getLogger("autonomous.orchestrator")
@@ -57,6 +59,7 @@ def _load_public_context(
     calibration_result: Dict[str, Any],
     online_cal_result: Dict[str, Any],
     playbook_result: Dict[str, Any],
+    findings_result: Optional[Dict[str, Any]] = None,
 ) -> str:
     """Gather strictly public telemetry, Hall-of-Fame discoveries, calibration, and readiness directives."""
     recent_records = load_ledger(ledger_path)[-5:]
@@ -108,6 +111,7 @@ def _load_public_context(
                 "headline_finding": audit_result["headline_finding"],
             },
             "readiness_directives_count": len(playbook_result.get("directives", [])),
+            "highest_verified_stage": (findings_result or {}).get("highest_verified_stage", "S0"),
         },
         indent=2,
     )
@@ -267,6 +271,17 @@ def run_daily(
         tipping_result=tipping_result,
         audit_result=audit_result,
         calibration_result=calibration_result,
+        crucible_v2_result=crucible_v2_result,
+        online_cal_result=online_cal_result,
+    )
+    findings_result = build_finding_cards_and_drills(
+        cycle_id=cycle_id,
+        date_str=date_str,
+        crucible_v2_result=crucible_v2_result,
+        tipping_result=tipping_result,
+        audit_result=audit_result,
+        online_cal_result=online_cal_result,
+        calibration_result=calibration_result,
     )
 
     active_client = client or GeminiQuotaClient(
@@ -282,6 +297,7 @@ def run_daily(
         calibration_result,
         online_cal_result,
         playbook_result,
+        findings_result=findings_result,
     )
 
     try:
@@ -386,6 +402,7 @@ def run_daily(
     forecasts_v2_rel = "data/frontier/forecasts_v2.jsonl"
     forecast_state_rel = "data/frontier/forecast_state.json"
     playbook_rel = "data/frontier/readiness_playbook.json"
+    findings_rel = "data/frontier/findings_latest.json"
     ledger_rel = "data/frontier/ledger.jsonl"
     status_rel = "data/frontier/status.json"
     candidate_paths = [
@@ -405,6 +422,7 @@ def run_daily(
         forecasts_v2_rel,
         forecast_state_rel,
         playbook_rel,
+        findings_rel,
         ledger_rel,
         status_rel,
     ]
@@ -446,6 +464,7 @@ def run_daily(
     cal_json = json.dumps(calibration_result, indent=2, ensure_ascii=False)
     online_cal_json = json.dumps(online_cal_result, separators=(",", ":"), ensure_ascii=False)
     playbook_json = json.dumps(playbook_result, indent=2, ensure_ascii=False)
+    findings_json = json.dumps(findings_result, separators=(",", ":"), ensure_ascii=False)
     diff_lines = len(dispatch_md.splitlines()) + len(tipping_json.splitlines()) + len(audit_json.splitlines()) + len(baseline_json.splitlines()) + len(playbook_json.splitlines()) + 65
 
     verification = verify_cycle(
@@ -462,6 +481,7 @@ def run_daily(
             "cal_json": cal_json,
             "online_cal_json": online_cal_json,
             "playbook_json": playbook_json,
+            "findings_json": findings_json,
         },
         tier="A",
         diff_lines=diff_lines,
@@ -515,6 +535,7 @@ def run_daily(
     combined_metrics["v2_common_cause_min"] = crucible_v2_result["common_cause_min_health"]
     combined_metrics["v2_qd_cells"] = crucible_v2_result["qd_archive_summary"]["archive_cells_filled"]
     combined_metrics["bss_vs_climatology"] = online_cal_result["bss_vs_climatology"]
+    combined_metrics["s0_s3_stage_num"] = int(findings_result["highest_verified_stage"][1:])
 
     record = CycleRecord(
         cycle_id=cycle_id,
@@ -526,8 +547,8 @@ def run_daily(
         hypothesis=hypothesis,
         mutation_summary=(
             f"Crucible ({target_archetype}, gen={crucible_result['cumulative_generations']}, "
-            f"v2_exp={crucible_v2_result['held_out_exploitability']}) + Goodhart + Hedge verified; "
-            f"compression={crucible_result['metrics']['cascade_compression_hours']}h, "
+            f"v2_exp={crucible_v2_result['held_out_exploitability']}, stage={findings_result['highest_verified_stage']}) "
+            f"+ Goodhart + Hedge verified; compression={crucible_result['metrics']['cascade_compression_hours']}h, "
             f"recovery=+{crucible_result['metrics']['defense_recovery_hours']}h."
         ),
         metric_delta=combined_metrics,
@@ -586,6 +607,7 @@ def run_daily(
         (frontier_dir / "calibration_latest.json").write_text(cal_json + "\n", encoding="utf-8")
         (frontier_dir / "online_calibration_latest.json").write_text(online_cal_json + "\n", encoding="utf-8")
         (frontier_dir / "readiness_playbook.json").write_text(playbook_json + "\n", encoding="utf-8")
+        (frontier_dir / "findings_latest.json").write_text(findings_json + "\n", encoding="utf-8")
         latest_cycle_path.write_text(
             json.dumps(record.to_dict(), indent=2, ensure_ascii=False) + "\n",
             encoding="utf-8",
@@ -602,6 +624,14 @@ def run_daily(
                 write_files=True,
             )
             record_tier_b_proposal(proposal, frontier_dir / "pr_proposals.json")
+            plugin_spec = build_spec_from_cycle(
+                date_str=date_str,
+                archetype_key=target_archetype,
+                crucible_v2_result=crucible_v2_result,
+                cycle_index=next_index,
+            )
+            plugin_bundle = compile_plugin_spec(plugin_spec, repo_root=root, write_files=True)
+            record_tier_b_proposal(plugin_bundle, frontier_dir / "pr_proposals.json")
         append_cycle_record(
             record,
             ledger_path=ledger_path,

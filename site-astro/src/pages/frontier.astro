@@ -57,6 +57,7 @@ const baselineBenchmark = readJsonSafe(path.join(frontierDataDir, 'baseline_benc
 const calibration = readJsonSafe(path.join(frontierDataDir, 'calibration_latest.json'), null);
 const onlineCalibration = readJsonSafe(path.join(frontierDataDir, 'online_calibration_latest.json'), null);
 const playbook = readJsonSafe(path.join(frontierDataDir, 'readiness_playbook.json'), null);
+const findings = readJsonSafe(path.join(frontierDataDir, 'findings_latest.json'), null);
 const proposals = readJsonSafe(path.join(frontierDataDir, 'pr_proposals.json'), []);
 
 const dispatches: Array<{ fileName: string; date: string; excerpt: string }> = [];
@@ -96,6 +97,7 @@ if (fs.existsSync(frontierResearchDir)) {
         calibration={calibration}
         onlineCalibration={onlineCalibration}
         playbook={playbook}
+        findings={findings}
         dispatches={dispatches}
         proposals={proposals}
       />

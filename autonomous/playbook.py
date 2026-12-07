@@ -12,6 +12,8 @@ def synthesize_readiness_playbook(
     tipping_result: Dict[str, Any],
     audit_result: Dict[str, Any],
     calibration_result: Dict[str, Any],
+    crucible_v2_result: Dict[str, Any] | None = None,
+    online_cal_result: Dict[str, Any] | None = None,
 ) -> Dict[str, Any]:
     """
     Distill pure-Python self-play champions, tipping cliffs, Goodhart audits, and live
@@ -98,6 +100,31 @@ def synthesize_readiness_playbook(
             ),
         },
     ]
+
+    if crucible_v2_result:
+        cc_min = float(crucible_v2_result.get("common_cause_min_health", 0.0))
+        v2_exp = float(crucible_v2_result.get("held_out_exploitability", 1.0))
+        resolved_win = int((online_cal_result or {}).get("resolved_windows", 0))
+        directives.append(
+            {
+                "directive_id": "HRD-04",
+                "domain": "Common-Cause Hub Decoupling",
+                "priority": "CRITICAL" if cc_min < 0.35 else "HIGH",
+                "title": "Eliminate Shared-Model Single Points of Failure Across Critical Infrastructure",
+                "discovered_evidence": (
+                    f"Crucible v2 typed-graph MCTS probes report held-out exploitability {v2_exp:.4f} and shared "
+                    f"`common_cause` hub min health {cc_min:.3f} across dual physics (`dyn_a`/`dyn_b`); "
+                    f"online forecaster currently holds {resolved_win} resolved windows."
+                ),
+                "institutional_action": (
+                    "Separate vendor stacks and enforce heterogeneous offline manual fallbacks across power, telecom, "
+                    "and interbank clearing so a single shared model outage cannot synchronize cross-sector collapse."
+                ),
+                "citizen_action": (
+                    "Avoid routing banking, telecom authentication, and household backups through a single cloud account or device ecosystem."
+                ),
+            }
+        )
 
     return {
         "classification": "CLASS: AUTONOMOUS_RECURSIVE_OUTPUT",

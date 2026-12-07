@@ -135,6 +135,38 @@
     test_rel_path: string;
     summary: string;
     verification_passed: boolean;
+    kind?: string;
+    spec_id?: string;
+  }
+
+  export interface FindingCardItem {
+    card_id: string;
+    stage: string;
+    stage_name: string;
+    provenance_class: string;
+    status: string;
+    title: string;
+    claim: string;
+    falsification_criteria: string;
+  }
+
+  export interface DecouplingDrillItem {
+    drill_id: string;
+    inject_ref: string;
+    target_subsystem: string;
+    trigger_window: string;
+    severity_signal: string;
+    operator_steps: string[];
+    verification_check: string;
+  }
+
+  export interface FindingsPayload {
+    cycle_id: string;
+    date: string;
+    highest_verified_stage: string;
+    s2_empirical_gate_open: boolean;
+    finding_cards: FindingCardItem[];
+    decoupling_drills: DecouplingDrillItem[];
   }
 
   export interface CalibrationPayload {
@@ -212,6 +244,7 @@
   export let calibration: CalibrationPayload | null = null;
   export let onlineCalibration: OnlineCalibrationPayload | null = null;
   export let playbook: PlaybookPayload | null = null;
+  export let findings: FindingsPayload | null = null;
   export let dispatches: DispatchSummary[] = [];
   export let proposals: TierBProposalItem[] = [];
 
@@ -663,14 +696,71 @@
     {/if}
   </section>
 
+  {#if findings && findings.finding_cards.length > 0}
+    <section class="panel" aria-label="S0 to S3 Epistemic Stage Gates and Decoupling Drills">
+      <div class="panel-head">
+        <h2>S0–S3 Finding Cards &amp; Common-Cause Decoupling Drills</h2>
+        <span class="badge {findings.s2_empirical_gate_open ? 'badge-accepted' : 'badge-quota'}">
+          GATE: {findings.highest_verified_stage} {findings.s2_empirical_gate_open ? '(EMPIRICAL S2 OPEN)' : '(S2 SAMPLE-GATED)'}
+        </span>
+      </div>
+      <p class="summary-line">
+        Epistemic ladder enforcing Rule 12 separation: synthetic simulation claims (<code>S0–S1</code>) cannot promote
+        into real-world guidance (<code>S2–S3</code>) until non-overlapping empirical windows clear Brier skill bounds and
+        human decoupling drills are executed.
+      </p>
+      <div class="directives-grid">
+        {#each findings.finding_cards as card}
+          <article class="directive-card">
+            <div class="directive-head">
+              <code>{card.stage} · {card.stage_name}</code>
+              <span class="badge {card.status === 'VERIFIED' ? 'badge-accepted' : card.status.includes('GATED') ? 'badge-quota' : 'badge-neutral'}">
+                {card.status}
+              </span>
+            </div>
+            <h3>{card.title}</h3>
+            <p class="dir-evidence">{card.claim}</p>
+            <div class="dir-actions">
+              <p><strong>Falsification:</strong> {card.falsification_criteria}</p>
+            </div>
+          </article>
+        {/each}
+      </div>
+
+      {#if findings.decoupling_drills.length > 0}
+        <h3 style="margin-top: 1.25rem;">Executable Decoupling Drills (Common-Cause Hub Quarantine)</h3>
+        <div class="directives-grid">
+          {#each findings.decoupling_drills as drill}
+            <article class="directive-card">
+              <div class="directive-head">
+                <code>{drill.drill_id} · {drill.inject_ref}</code>
+                <span class="badge badge-neutral">{drill.trigger_window}</span>
+              </div>
+              <h3>{drill.target_subsystem}</h3>
+              <p class="dir-evidence"><strong>Signal:</strong> <code>{drill.severity_signal}</code></p>
+              <ul class="proposal-list">
+                {#each drill.operator_steps as step}
+                  <li>{step}</li>
+                {/each}
+              </ul>
+              <div class="dir-actions">
+                <p><strong>Pass Check:</strong> {drill.verification_check}</p>
+              </div>
+            </article>
+          {/each}
+        </div>
+      {/if}
+    </section>
+  {/if}
+
   <!-- Tier B Pending Proposals -->
   {#if proposals.length > 0}
     <section class="panel" aria-label="Tier B Code Proposals">
-      <h2>Tier B Code Proposals (Maintainer Review Required)</h2>
+      <h2>Tier B Code &amp; Spec-then-Compile Plugin Proposals (Maintainer Review Required)</h2>
       <ul class="proposal-list">
         {#each proposals as p}
           <li>
-            <code>{p.proposal_id}</code> ({p.date}) · Branch <code>{p.branch_name}</code> —
+            <code>{p.proposal_id}</code> ({p.date}{#if p.kind} · <code>{p.kind}</code>{/if}) · Branch <code>{p.branch_name}</code> —
             {p.summary} [Verified: <strong>{p.verification_passed ? 'YES' : 'NO'}</strong>]
           </li>
         {/each}

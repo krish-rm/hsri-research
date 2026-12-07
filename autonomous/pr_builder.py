@@ -190,8 +190,8 @@ def build_tier_b_experiment_proposal(
     )
 
 
-def record_tier_b_proposal(proposal: TierBProposal, out_path: Path) -> None:
-    """Persist Tier B PR proposal manifest in `data/frontier/pr_proposals.json`."""
+def record_tier_b_proposal(proposal: Any, out_path: Path) -> None:
+    """Persist Tier B PR or Spec-then-Compile plugin manifest in `data/frontier/pr_proposals.json`."""
     out_path.parent.mkdir(parents=True, exist_ok=True)
     existing: List[Dict[str, object]] = []
     if out_path.exists():
@@ -199,5 +199,6 @@ def record_tier_b_proposal(proposal: TierBProposal, out_path: Path) -> None:
             existing = json.loads(out_path.read_text(encoding="utf-8"))
         except json.JSONDecodeError:
             existing = []
-    existing.append(proposal.to_dict())
+    payload = proposal.to_dict() if hasattr(proposal, "to_dict") else dict(proposal)
+    existing.append(payload)
     out_path.write_text(json.dumps(existing[-20:], indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
