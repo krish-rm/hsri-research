@@ -1,0 +1,21 @@
+{
+  "classification": "CLASS: AUTONOMOUS_RECURSIVE_OUTPUT",
+  "expert_weights": {
+    "climatology": 0.2,
+    "persistence": 0.2,
+    "ewma_trend": 0.2,
+    "online_logistic": 0.2,
+    "cross_stream_lag": 0.2
+  },
+  "logistic_weights": [
+    0.4,
+    0.6,
+    0.5,
+    0.3
+  ],
+  "logistic_bias": 0.2,
+  "ewma_outcome": 0.85,
+  "resolved_count": 0,
+  "positive_outcomes": 0,
+  "last_outcome": 1.0
+}

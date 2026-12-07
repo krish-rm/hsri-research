@@ -1,20 +1,20 @@
 {
   "classification": "CLASS: AUTONOMOUS_RECURSIVE_OUTPUT",
-  "cycle_id": "AH-2026-12-07-0002",
+  "cycle_id": "AH-2026-12-07-0003",
   "date": "2026-12-07",
   "llm_calls_used": 0,
-  "archetype_tested": "Archetype A: The Hyper-Automated Hostage",
+  "archetype_tested": "Archetype C: The Resilient Decentralizer",
   "cumulative_self_play_generations": 12,
   "league_size": 1,
-  "calibration_brier_score": null,
+  "calibration_brier_score": 0.00625,
   "directives": [
     {
       "directive_id": "HRD-01",
       "domain": "Infrastructure Air-Gapping",
       "priority": "CRITICAL",
-      "title": "Pre-authorize Manual Air-Gap Triggers Before Hour 51",
-      "discovered_evidence": "In Archetype A: The Hyper-Automated Hostage, co-evolved Red shocks targeting `financial_clearing` compressed T_half from 7h to 5h; triggering an air-gap at hour 51 and reinforcing `financial_clearing` (+17.04h) recovered survival to 19h (league worst-case 19h).",
-      "institutional_action": "Mandate offline manual-override drills and hard-wired decoupling switches on `financial_clearing` and grid/clearing dependencies inside 51 hours of cloud disruption.",
+      "title": "Pre-authorize Manual Air-Gap Triggers Before Hour 57",
+      "discovered_evidence": "In Archetype C: The Resilient Decentralizer, co-evolved Red shocks targeting `financial_clearing` compressed T_half from 336h to 336h; triggering an air-gap at hour 57 and reinforcing `financial_clearing` (+21.27h) recovered survival to 336h (league worst-case 336h).",
+      "institutional_action": "Mandate offline manual-override drills and hard-wired decoupling switches on `financial_clearing` and grid/clearing dependencies inside 57 hours of cloud disruption.",
       "citizen_action": "Maintain 72-hour offline continuity (physical cash reserve, local backup contacts, analog emergency radio) so municipal clearing/telecom freezes do not cascade into household access loss."
     },
     {
@@ -22,7 +22,7 @@
       "domain": "Bottleneck-First Governance (Anti-Goodhart)",
       "priority": "HIGH",
       "title": "Audit Weakest-Link Bottleneck (P6) Instead of Aggregate Tech Adoption",
-      "discovered_evidence": "Goodhart boundary audit shows SGP gains 13.11x more real sovereignty resilience by fixing bottleneck `P6` than inflating already-strong digital indicators.",
+      "discovered_evidence": "Goodhart boundary audit shows SGP gains 12.7x more real sovereignty resilience by fixing bottleneck `P6` than inflating already-strong digital indicators.",
       "institutional_action": "Replace linear AI-readiness scorecards with non-compensatory Leontief audits that penalize single-point infrastructure or verification fragility regardless of compute capacity.",
       "citizen_action": "Evaluate local institutions and tools by their failure fallback—ask what works offline when the API stops—not by headline AI speed."
     },
@@ -34,6 +34,15 @@
       "discovered_evidence": "Live precursor telemetry records a 3,200x verification wedge ratio, 75.6% Human Paper Trail Gap, and 30.6% multi-agent human parseability.",
       "institutional_action": "Prohibit real-time human rubber-stamping on sub-second autonomous pipelines; enforce cryptographic rate-limiters, mandatory human-legible execution ledgers, and pre-committed halt thresholds.",
       "citizen_action": "Apply deliberate verification friction before acting on synthetic media, financial prompts, or automated advice—require independent primary-source corroboration."
+    },
+    {
+      "directive_id": "HRD-04",
+      "domain": "Common-Cause Hub Decoupling",
+      "priority": "CRITICAL",
+      "title": "Eliminate Shared-Model Single Points of Failure Across Critical Infrastructure",
+      "discovered_evidence": "Crucible v2 typed-graph MCTS probes report held-out exploitability 0.4774 and shared `common_cause` hub min health 0.010 across dual physics (`dyn_a`/`dyn_b`); online forecaster currently holds 0 resolved windows.",
+      "institutional_action": "Separate vendor stacks and enforce heterogeneous offline manual fallbacks across power, telecom, and interbank clearing so a single shared model outage cannot synchronize cross-sector collapse.",
+      "citizen_action": "Avoid routing banking, telecom authentication, and household backups through a single cloud account or device ecosystem."
     }
   ]
 }
