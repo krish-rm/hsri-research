@@ -1,4 +1,4 @@
-"""Google Gemini Free-Tier Quota Guard, Token Accounting, and 429 Exponential Backoff."""
+"""Google Gemini Free-Tier Quota Guard, Token Accounting, and 429/503 Backoff (Frozen Kernel)."""
 
 from __future__ import annotations
 
@@ -11,11 +11,10 @@ from typing import Any, Callable, Dict, Optional
 
 import requests
 
-from autonomous.constitution import audit_prompt_inputs
-
+from autonomous.kernel.constitution import audit_prompt_inputs
 from hsri_agents.config import DEFAULT_MODELS
 
-logger = logging.getLogger("autonomous.quota")
+logger = logging.getLogger("autonomous.kernel.quota")
 
 GEMINI_API_BASE = "https://generativelanguage.googleapis.com/v1beta/models"
 DEFAULT_GEMINI_MODEL = os.getenv("HSRI_GEMINI_MODEL", DEFAULT_MODELS.get("google", "gemini-3.8-flash"))
@@ -88,7 +87,7 @@ def _get_google_api_key() -> Optional[str]:
 
 
 class GeminiQuotaClient:
-    """Single-provider Gemini client with strict per-run request/token caps and 429 backoff."""
+    """Single-provider Gemini client with strict per-run request/token caps and 429/503 backoff."""
 
     def __init__(
         self,
@@ -152,7 +151,7 @@ class GeminiQuotaClient:
         temperature: float = 0.2,
         max_output_tokens: int = 1200,
     ) -> str:
-        """Execute a bounded LLM call under request/token caps and 429 exponential backoff."""
+        """Execute a bounded LLM call under request/token caps and 429/503 exponential backoff."""
         capped_output_tokens = self._preflight_budget_check(system_prompt, user_prompt, max_output_tokens)
 
         if self.provider_mode == "mock":

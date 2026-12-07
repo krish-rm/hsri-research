@@ -6,8 +6,13 @@
   "pr_opened_count": 0,
   "dry_run_count": 0,
   "rejected_verification_count": 0,
+  "rejected_skeptic_count": 0,
   "rejected_quota_count": 0,
   "consecutive_verification_failures": 0,
+  "rejection_streak": 0,
+  "stagnation_warning": false,
+  "ledger_chain_valid": true,
+  "ledger_chain_errors": [],
   "circuit_breaker_threshold": 3,
   "circuit_breaker_tripped": false,
   "latest_cycle": {
@@ -53,6 +58,8 @@
       "output_tokens_used": 1938,
       "retries_429": 0,
       "retries_503": 1
-    }
+    },
+    "prev_hash": "20c084ec99e7056bb30a3cc920374fedbb7471e61373972915b5fee2ddbd2700",
+    "entry_hash": "20fbf615f4ffb66fa6972f28fee8f5f7cd2a94c105e118f673f10ae87e25c1e2"
   }
 }

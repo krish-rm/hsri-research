@@ -5,6 +5,7 @@ from __future__ import annotations
 from pathlib import Path
 
 from autonomous.auditor import run_goodhart_boundary_audit
+from autonomous.baselines import run_baseline_benchmark
 from autonomous.crucible import (
     MAX_BLUE_BUFFER_BONUS_HOURS,
     MAX_RED_SHOCK_BUDGET,
@@ -67,8 +68,23 @@ def test_orchestrator_runs_crucible_and_auditor_end_to_end(tmp_path: Path):
     assert (tmp_path / "data" / "frontier" / "crucible_latest.json").exists()
     assert (tmp_path / "data" / "frontier" / "audit_latest.json").exists()
     assert (tmp_path / "data" / "frontier" / "crucible_hall_of_fame.json").exists()
+    assert (tmp_path / "data" / "frontier" / "baseline_benchmark.json").exists()
     assert (tmp_path / "data" / "frontier" / "calibration_latest.json").exists()
     assert (tmp_path / "data" / "frontier" / "readiness_playbook.json").exists()
+
+
+def test_baseline_bank_scores_evolved_vs_heuristics():
+    res = run_crucible_evolution(archetype_key="archetype_b", generations=8, population_size=10, seed=42)
+    bench = run_baseline_benchmark("archetype_b", res["discovered_blue_policy"], seed=42)
+    assert bench["classification"] == "CLASS: SYNTHETIC_EXPERIMENT_SIMULATION"
+    assert bench["llm_calls_used"] == 0
+    assert set(bench["baselines"].keys()) == {
+        "equal_buffer",
+        "protect_weakest",
+        "protect_central",
+        "random_search_best",
+    }
+    assert isinstance(bench["margin_over_best_baseline_auc"], float)
 
 
 def test_hall_of_fame_carries_over_generations_across_days(tmp_path: Path):

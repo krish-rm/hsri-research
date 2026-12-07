@@ -12,11 +12,12 @@ from pathlib import Path
 from typing import Any, Dict, List, Optional
 
 from autonomous.auditor import run_goodhart_boundary_audit
+from autonomous.baselines import run_baseline_benchmark
 from autonomous.calibrator import run_calibration_cycle
-from autonomous.constitution import audit_prompt_inputs
 from autonomous.crucible import run_crucible_evolution
 from autonomous.experiments_sweep import run_tipping_point_sweep
-from autonomous.memory import (
+from autonomous.kernel.constitution import audit_prompt_inputs
+from autonomous.kernel.memory import (
     FRONTIER_RESEARCH_DIR,
     LATEST_CYCLE_PATH,
     LEDGER_PATH,
@@ -27,10 +28,10 @@ from autonomous.memory import (
     is_circuit_breaker_tripped,
     load_ledger,
 )
+from autonomous.kernel.quota import GeminiQuotaClient, PromptPrivacyError, QuotaConfig, QuotaExhaustedError
+from autonomous.kernel.verifier import verify_cycle
 from autonomous.playbook import synthesize_readiness_playbook
 from autonomous.pr_builder import build_tier_b_experiment_proposal, record_tier_b_proposal
-from autonomous.quota import GeminiQuotaClient, PromptPrivacyError, QuotaConfig, QuotaExhaustedError
-from autonomous.verifier import verify_cycle
 
 logger = logging.getLogger("autonomous.orchestrator")
 logging.basicConfig(level=logging.INFO, format="%(asctime)s - %(levelname)s - %(message)s")
@@ -212,6 +213,11 @@ def run_daily(
     )
     tipping_result = run_tipping_point_sweep(archetype_key=target_archetype)
     audit_result = run_goodhart_boundary_audit(seed=crucible_seed)
+    baseline_result = run_baseline_benchmark(
+        archetype_key=target_archetype,
+        evolved_blue_dict=crucible_result["discovered_blue_policy"],
+        seed=crucible_seed,
+    )
     calibration_result = run_calibration_cycle(
         cycle_id=cycle_id,
         date_str=date_str,
@@ -333,6 +339,7 @@ def run_daily(
     hof_rel = "data/frontier/crucible_hall_of_fame.json"
     tipping_rel = "data/frontier/tipping_point_latest.json"
     audit_rel = "data/frontier/audit_latest.json"
+    baseline_rel = "data/frontier/baseline_benchmark.json"
     cal_rel = "data/frontier/calibration_latest.json"
     forecasts_rel = "data/frontier/forecasts.jsonl"
     playbook_rel = "data/frontier/readiness_playbook.json"
@@ -345,6 +352,7 @@ def run_daily(
         hof_rel,
         tipping_rel,
         audit_rel,
+        baseline_rel,
         cal_rel,
         forecasts_rel,
         playbook_rel,
@@ -383,9 +391,10 @@ def run_daily(
     crucible_json = json.dumps(crucible_result, separators=(",", ":"), ensure_ascii=False)
     tipping_json = json.dumps(tipping_result, indent=2, ensure_ascii=False)
     audit_json = json.dumps(audit_result, indent=2, ensure_ascii=False)
+    baseline_json = json.dumps(baseline_result, indent=2, ensure_ascii=False)
     cal_json = json.dumps(calibration_result, indent=2, ensure_ascii=False)
     playbook_json = json.dumps(playbook_result, indent=2, ensure_ascii=False)
-    diff_lines = len(dispatch_md.splitlines()) + len(tipping_json.splitlines()) + len(audit_json.splitlines()) + len(playbook_json.splitlines()) + 60
+    diff_lines = len(dispatch_md.splitlines()) + len(tipping_json.splitlines()) + len(audit_json.splitlines()) + len(baseline_json.splitlines()) + len(playbook_json.splitlines()) + 60
 
     verification = verify_cycle(
         changed_paths=candidate_paths,
@@ -396,6 +405,7 @@ def run_daily(
             "crucible_json": crucible_json,
             "tipping_json": tipping_json,
             "audit_json": audit_json,
+            "baseline_json": baseline_json,
             "cal_json": cal_json,
             "playbook_json": playbook_json,
         },
@@ -494,6 +504,7 @@ def run_daily(
         (frontier_dir / "crucible_latest.json").write_text(crucible_json + "\n", encoding="utf-8")
         (frontier_dir / "tipping_point_latest.json").write_text(tipping_json + "\n", encoding="utf-8")
         (frontier_dir / "audit_latest.json").write_text(audit_json + "\n", encoding="utf-8")
+        (frontier_dir / "baseline_benchmark.json").write_text(baseline_json + "\n", encoding="utf-8")
         (frontier_dir / "calibration_latest.json").write_text(cal_json + "\n", encoding="utf-8")
         (frontier_dir / "readiness_playbook.json").write_text(playbook_json + "\n", encoding="utf-8")
         latest_cycle_path.write_text(

@@ -32,9 +32,30 @@
     rejected_skeptic_count?: number;
     rejected_quota_count: number;
     consecutive_verification_failures: number;
+    rejection_streak?: number;
+    stagnation_warning?: boolean;
+    ledger_chain_valid?: boolean;
     circuit_breaker_threshold: number;
     circuit_breaker_tripped: boolean;
     latest_cycle: CycleRecord | null;
+  }
+
+  export interface BaselineBenchmarkPayload {
+    archetype_key: string;
+    held_out_suite_size: number;
+    evolved_blue: {
+      mean_auc_health: number;
+      mean_t_half_hours: number;
+      worst_t_half_hours: number;
+    };
+    baselines: Record<string, {
+      mean_auc_health: number;
+      mean_t_half_hours: number;
+      worst_t_half_hours: number;
+    }>;
+    best_baseline_name: string;
+    margin_over_best_baseline_auc: number;
+    beats_all_baselines: boolean;
   }
 
   export interface CruciblePoint {
@@ -152,6 +173,7 @@
   export let crucible: CruciblePayload | null = null;
   export let tipping: TippingPointPayload | null = null;
   export let audit: AuditPayload | null = null;
+  export let baselineBenchmark: BaselineBenchmarkPayload | null = null;
   export let calibration: CalibrationPayload | null = null;
   export let playbook: PlaybookPayload | null = null;
   export let dispatches: DispatchSummary[] = [];
@@ -199,7 +221,9 @@
 <div class="horizon-shell">
   <!-- Epistemic Boundary Banner -->
   <aside class="epistemic-banner" role="note" aria-label="Epistemic Boundary Notice">
-    <div class="banner-pill">CLASS: AUTONOMOUS_RECURSIVE_OUTPUT</div>
+    <div class="banner-pill">
+      CLASS: AUTONOMOUS_RECURSIVE_OUTPUT · LEDGER CHAIN: {status.ledger_chain_valid === false ? 'BROKEN' : 'VERIFIED'}
+    </div>
     <p>
       <strong>Epistemic Boundary:</strong> Autonomous Horizon is a daily self-evolving simulation crucible and
       experimental research observatory. Every hypothesis, Red/Blue rollout, and synthetic audit here is
@@ -207,6 +231,13 @@
       empirical national scores.
     </p>
   </aside>
+
+  {#if status.stagnation_warning}
+    <aside class="stagnation-banner" role="alert">
+      <strong>Stagnation Warning:</strong> {status.rejection_streak ?? 0} consecutive rejections recorded without an
+      accepted breakthrough. Review the Mutation Graveyard below for repeating failure modes.
+    </aside>
+  {/if}
 
   <!-- Hero Masthead -->
   <header class="horizon-header">
@@ -477,6 +508,38 @@
     </section>
   {/if}
 
+  {#if baselineBenchmark}
+    <section class="panel" aria-label="Baseline Bank Held-Out Comparison">
+      <div class="panel-head">
+        <h2>Held-Out Baseline Bank ({baselineBenchmark.held_out_suite_size} Unseen Shock Suites)</h2>
+        <span class="badge {baselineBenchmark.beats_all_baselines ? 'badge-accepted' : 'badge-quota'}">
+          Margin vs {baselineBenchmark.best_baseline_name}: {baselineBenchmark.margin_over_best_baseline_auc >= 0 ? '+' : ''}{baselineBenchmark.margin_over_best_baseline_auc} AUC
+        </span>
+      </div>
+      <table class="mini-table">
+        <thead>
+          <tr><th>Policy</th><th>Mean AUC</th><th>Mean T<sub>half</sub></th><th>Worst T<sub>half</sub></th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Evolved Blue Champion</strong></td>
+            <td><strong>{baselineBenchmark.evolved_blue.mean_auc_health}</strong></td>
+            <td>{baselineBenchmark.evolved_blue.mean_t_half_hours}h</td>
+            <td>{baselineBenchmark.evolved_blue.worst_t_half_hours}h</td>
+          </tr>
+          {#each Object.entries(baselineBenchmark.baselines) as [name, b]}
+            <tr>
+              <td><code>{name}</code></td>
+              <td>{b.mean_auc_health}</td>
+              <td>{b.mean_t_half_hours}h</td>
+              <td>{b.worst_t_half_hours}h</td>
+            </tr>
+          {/each}
+        </tbody>
+      </table>
+    </section>
+  {/if}
+
   <!-- Mutation Graveyard & Full Ledger -->
   <section class="panel" aria-label="Mutation Graveyard and Chronicle">
     <div class="panel-head">
@@ -564,6 +627,16 @@
     font-size: 0.92rem;
     line-height: 1.55;
     color: var(--text-secondary);
+  }
+
+  .stagnation-banner {
+    background: rgba(185, 28, 28, 0.08);
+    border: 1px solid rgba(185, 28, 28, 0.35);
+    border-left: 5px solid #b91c1c;
+    border-radius: 10px;
+    padding: 0.85rem 1.15rem;
+    font-size: 0.9rem;
+    color: var(--text-primary);
   }
 
   .horizon-header h1 {

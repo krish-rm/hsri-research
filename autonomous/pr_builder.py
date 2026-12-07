@@ -8,8 +8,9 @@ from dataclasses import asdict, dataclass
 from pathlib import Path
 from typing import Any, Dict, List, Optional
 
-from autonomous.memory import REPO_ROOT
-from autonomous.verifier import VerificationResult, verify_cycle
+from autonomous.kernel.memory import REPO_ROOT
+from autonomous.kernel.sandbox import run_in_sandbox
+from autonomous.kernel.verifier import VerificationResult, verify_cycle
 
 
 ALLOWED_IMPORT_PREFIXES = ("autonomous.", "autonomous", "math", "json")
@@ -135,6 +136,20 @@ def build_tier_b_experiment_proposal(
 
     ast_errors = validate_safe_python_ast(module_code, "module") + validate_safe_python_ast(test_code, "test")
 
+    # Execute generated logic inside isolated resource-limited subprocess sandbox
+    sandbox_errors: List[str] = []
+    if not ast_errors:
+        probe_script = (
+            f"{module_code}\n"
+            f"res = run_experiment()\n"
+            f"assert res['classification'] == 'CLASS: SYNTHETIC_EXPERIMENT_SIMULATION'\n"
+            f"print(json.dumps(res))\n"
+        )
+        # Note: inject json import for stdout print inside wrapper; wrapper already imports json
+        sb = run_in_sandbox(probe_script, timeout_seconds=15, memory_mb=512, repo_root=repo_root)
+        if not sb.passed:
+            sandbox_errors.append(f"Sandbox execution failed ({sb.returncode}): {sb.stderr.strip()[:200]}")
+
     diff_lines = len(module_code.splitlines()) + len(test_code.splitlines())
     ver: VerificationResult = verify_cycle(
         changed_paths=[module_rel, test_rel],
@@ -146,7 +161,7 @@ def build_tier_b_experiment_proposal(
         repo_root=repo_root,
     )
 
-    all_failures = ast_errors + ver.failures
+    all_failures = ast_errors + sandbox_errors + ver.failures
     passed = len(all_failures) == 0
 
     if write_files and passed:

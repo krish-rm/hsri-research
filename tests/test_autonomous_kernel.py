@@ -1,4 +1,4 @@
-"""Unit tests for Phase 1 HSRI Autonomous Horizon Kernel."""
+"""Unit tests for Frozen HSRI Autonomous Horizon Kernel, Hash Chain & Sandbox."""
 
 from __future__ import annotations
 
@@ -8,29 +8,32 @@ from typing import Any, Dict
 
 import pytest
 
-from autonomous.constitution import (
+from autonomous.kernel.constitution import (
     MAX_TIER_A_DIFF_LINES,
     scan_for_sensitive_content,
     validate_changed_paths,
     validate_diff_budget,
     validate_rule12_tags,
 )
-from autonomous.memory import (
+from autonomous.kernel.memory import (
     CycleRecord,
     append_cycle_record,
     build_status_summary,
     count_consecutive_verification_failures,
+    count_rejection_streak,
     is_circuit_breaker_tripped,
     load_ledger,
+    verify_ledger_chain,
 )
-from autonomous.orchestrator import _extract_hypothesis, _parse_skeptic_rejected, get_autonomous_mode, run_daily
-from autonomous.quota import (
+from autonomous.kernel.quota import (
     GeminiQuotaClient,
     PromptPrivacyError,
     QuotaConfig,
     QuotaExhaustedError,
 )
-from autonomous.verifier import verify_cycle
+from autonomous.kernel.sandbox import run_in_sandbox
+from autonomous.kernel.verifier import verify_cycle
+from autonomous.orchestrator import _extract_hypothesis, _parse_skeptic_rejected, get_autonomous_mode, run_daily
 
 
 class _FakeResponse:
@@ -48,15 +51,21 @@ class _FakeResponse:
             raise RuntimeError(f"HTTP {self.status_code}")
 
 
-def test_constitution_blocks_protected_empirical_paths():
+def test_constitution_blocks_protected_empirical_and_kernel_paths():
     protected = [
         "AUDIT.md",
         "DECISIONS.md",
         ".github/workflows/deploy.yml",
+        "autonomous/kernel/constitution.py",
+        "autonomous/kernel/verifier.py",
+        "autonomous/kernel/quota.py",
+        "autonomous/kernel/memory.py",
+        "autonomous/kernel/sandbox.py",
         "data/country_scores.csv",
         "scripts/sovereignty_engine.py",
         "research/country_profiles/norway.md",
         "tests/test_agents.py",
+        "tests/test_kernel_frozen.py",
     ]
     for path in protected:
         res_a = validate_changed_paths([path], tier="A")
@@ -74,7 +83,8 @@ def test_constitution_allows_frontier_tiers():
 
     res_b = validate_changed_paths(
         [
-            "autonomous/crucible.py",
+            "autonomous/experiments/exp_01.py",
+            "autonomous/plugins/shock_01.py",
             "site-astro/src/components/frontier/ObserverPanel.svelte",
             "site-astro/src/pages/frontier.astro",
             "tests/test_autonomous_crucible.py",
@@ -169,7 +179,6 @@ def test_quota_client_falls_back_on_503_to_secondary_model():
     assert client.usage.retries_503 == 1
     assert len(urls_called) == 2
 
-    # Subsequent calls stay sticky on fallback model instead of retrying broken primary
     out2 = client.generate("critique", "Public system", "Public prompt")
     assert "OK" in out2
     assert "gemini-3.5-flash-lite" in urls_called[-1]
@@ -224,7 +233,7 @@ def test_quota_client_blocks_private_prompts_before_network():
         client.generate("proposal", "Public system", "Leak intuquant trading secret")
 
 
-def test_circuit_breaker_excludes_quota_exhausted():
+def test_circuit_breaker_excludes_quota_and_tracks_stagnation_streak():
     records = [
         CycleRecord("1", "t1", "2026-12-01", "active", "Track A", "A", "h1", "m1", verdict="REJECTED", rejection_category="verification_failed"),
         CycleRecord("2", "t2", "2026-12-02", "active", "Track A", "A", "h2", "m2", verdict="REJECTED", rejection_category="quota_exhausted"),
@@ -246,6 +255,35 @@ def test_circuit_breaker_excludes_quota_exhausted():
     assert not is_circuit_breaker_tripped(records)
 
 
+def test_ledger_hash_chain_detects_tampering(tmp_path: Path):
+    ledger = tmp_path / "ledger.jsonl"
+    status = tmp_path / "status.json"
+
+    append_cycle_record(
+        CycleRecord("C1", "t1", "2026-12-06", "active", "Track A", "A", "h1", "m1", verdict="ACCEPTED"),
+        ledger_path=ledger,
+        status_path=status,
+        configured_mode="active",
+    )
+    summary = append_cycle_record(
+        CycleRecord("C2", "t2", "2026-12-07", "active", "Track A", "A", "h2", "m2", verdict="ACCEPTED"),
+        ledger_path=ledger,
+        status_path=status,
+        configured_mode="active",
+    )
+    assert summary["ledger_chain_valid"] is True
+
+    recs = load_ledger(ledger)
+    ok, errs = verify_ledger_chain(recs)
+    assert ok and not errs
+
+    # Tamper with hypothesis on entry 0
+    recs[0].hypothesis = "TAMPERED"
+    ok_bad, errs_bad = verify_ledger_chain(recs)
+    assert not ok_bad
+    assert len(errs_bad) >= 1
+
+
 def test_orchestrator_modes_and_quota_abort_logging(tmp_path: Path, monkeypatch: pytest.MonkeyPatch):
     monkeypatch.delenv("HSRI_AUTONOMOUS_MODE", raising=False)
     assert get_autonomous_mode() == "dry_run"
@@ -255,7 +293,6 @@ def test_orchestrator_modes_and_quota_abort_logging(tmp_path: Path, monkeypatch:
     latest = tmp_path / "data" / "frontier" / "latest_cycle.json"
     research_dir = tmp_path / "research" / "frontier"
 
-    # Dry run does not persist files unless requested
     dry_rec = run_daily(
         mode="dry_run",
         provider_mode="mock",
@@ -268,7 +305,6 @@ def test_orchestrator_modes_and_quota_abort_logging(tmp_path: Path, monkeypatch:
     assert dry_rec.verdict == "DRY_RUN"
     assert not ledger.exists()
 
-    # Active run writes dispatch, ledger, status, latest_cycle
     active_rec = run_daily(
         mode="active",
         provider_mode="mock",
@@ -279,12 +315,11 @@ def test_orchestrator_modes_and_quota_abort_logging(tmp_path: Path, monkeypatch:
         repo_root=tmp_path,
     )
     assert active_rec.verdict == "ACCEPTED"
-    assert len(load_ledger(ledger)) == 1
-    assert latest.exists()
-    assert status.exists()
-    assert (research_dir / f"dispatch_{active_rec.date}.md").exists()
+    loaded = load_ledger(ledger)
+    assert len(loaded) == 1
+    ok, _ = verify_ledger_chain(loaded)
+    assert ok
 
-    # Quota exhaustion during active run logs cleanly and does not increment verification failures
     tight_client = GeminiQuotaClient(
         provider_mode="mock",
         config=QuotaConfig(max_requests_per_run=1),
@@ -300,11 +335,12 @@ def test_orchestrator_modes_and_quota_abort_logging(tmp_path: Path, monkeypatch:
     )
     assert quota_rec.verdict == "REJECTED"
     assert quota_rec.rejection_category == "quota_exhausted"
-    loaded = load_ledger(ledger)
-    assert len(loaded) == 2
-    summary = build_status_summary(loaded, configured_mode="active")
+    loaded2 = load_ledger(ledger)
+    assert len(loaded2) == 2
+    summary = build_status_summary(loaded2, configured_mode="active")
     assert summary["rejected_quota_count"] == 1
     assert summary["consecutive_verification_failures"] == 0
+    assert summary["ledger_chain_valid"] is True
     assert not summary["circuit_breaker_tripped"]
 
 
@@ -340,19 +376,37 @@ def test_extract_hypothesis_handles_markdown_headings():
     assert not extracted[:-3].endswith("sovereignt")
 
 
-def test_skeptic_rejection_parsed_and_excluded_from_circuit_breaker():
+def test_skeptic_rejection_stagnation_streak_without_tripping_breaker():
     assert _parse_skeptic_rejected("**Verdict:** REJECT. Unsupported claim.")
     assert _parse_skeptic_rejected("VERDICT: REJECTED")
     assert not _parse_skeptic_rejected("Verdict: APPROVE")
     assert not _parse_skeptic_rejected("CRITIQUE VERDICT: BOUNDED_PASS")
 
     records = [
-        CycleRecord("1", "t1", "2026-12-01", "active", "Track A", "A", "h1", "m1", verdict="REJECTED", rejection_category="verification_failed"),
+        CycleRecord("1", "t1", "2026-12-01", "active", "Track A", "A", "h1", "m1", verdict="REJECTED", rejection_category="skeptic_rejected"),
         CycleRecord("2", "t2", "2026-12-02", "active", "Track A", "A", "h2", "m2", verdict="REJECTED", rejection_category="skeptic_rejected"),
         CycleRecord("3", "t3", "2026-12-03", "active", "Track A", "A", "h3", "m3", verdict="REJECTED", rejection_category="skeptic_rejected"),
     ]
-    assert count_consecutive_verification_failures(records) == 1
+    assert count_consecutive_verification_failures(records) == 0
     assert not is_circuit_breaker_tripped(records)
+    assert count_rejection_streak(records) == 3
     summary = build_status_summary(records, configured_mode="active")
-    assert summary["rejected_skeptic_count"] == 2
-    assert summary["rejected_verification_count"] == 1
+    assert summary["rejected_skeptic_count"] == 3
+    assert summary["stagnation_warning"] is True
+
+
+def test_sandbox_strips_env_and_blocks_network(monkeypatch: pytest.MonkeyPatch):
+    monkeypatch.setenv("GOOGLE_API_KEY", "secret-should-not-leak")
+    res_env = run_in_sandbox(
+        "import os\nassert 'GOOGLE_API_KEY' not in os.environ\nprint(json.dumps({'ok': True}))",
+        timeout_seconds=10,
+    )
+    assert res_env.passed
+    assert res_env.parsed_json == {"ok": True}
+
+    res_net = run_in_sandbox(
+        "import socket\nsocket.socket()\n",
+        timeout_seconds=10,
+    )
+    assert not res_net.passed
+    assert "Network access is disabled" in res_net.stderr

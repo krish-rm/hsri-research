@@ -1,4 +1,4 @@
-"""Verification Ratchet Gate for HSRI Autonomous Horizon."""
+"""Verification Ratchet Gate for HSRI Autonomous Horizon (Frozen Kernel)."""
 
 from __future__ import annotations
 
@@ -9,13 +9,13 @@ from dataclasses import dataclass, field
 from pathlib import Path
 from typing import Dict, Iterable, List
 
-from autonomous.constitution import (
+from autonomous.kernel.constitution import (
     scan_for_sensitive_content,
     validate_changed_paths,
     validate_diff_budget,
     validate_rule12_tags,
 )
-from autonomous.memory import REPO_ROOT
+from autonomous.kernel.memory import REPO_ROOT
 
 
 @dataclass

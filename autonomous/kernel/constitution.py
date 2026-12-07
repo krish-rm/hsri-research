@@ -1,4 +1,4 @@
-"""Programmatic Constitutional Kernel for HSRI Autonomous Horizon."""
+"""Programmatic Constitutional Kernel for HSRI Autonomous Horizon (Frozen)."""
 
 from __future__ import annotations
 
@@ -28,18 +28,18 @@ PROTECTED_EXACT_PATHS: Tuple[str, ...] = (
     "scripts/non_compensatory_engine.py",
     "scripts/index_construction.py",
     "scripts/reinsurance_actuarial_engine.py",
+    "tests/test_kernel_frozen.py",
 )
 
 PROTECTED_PREFIXES: Tuple[str, ...] = (
     ".github/",
+    "autonomous/kernel/",
     "data/raw/",
     "data/schemas/",
     "hsri_engine/",
     "research/country_profiles/",
 )
 
-# Root-level empirical files in data/ (e.g., data/country_scores.csv) are protected,
-# while data/frontier/ is writable by Tier A.
 PROTECTED_DATA_ROOT_EXTENSIONS: Tuple[str, ...] = (".csv", ".json", ".md")
 
 TIER_A_ALLOWED_PREFIXES: Tuple[str, ...] = (
@@ -47,8 +47,10 @@ TIER_A_ALLOWED_PREFIXES: Tuple[str, ...] = (
     "research/frontier/",
 )
 
+# Narrowed Tier B surface: plugins, experiments, and frontier UI only (never autonomous/kernel/).
 TIER_B_ALLOWED_PREFIXES: Tuple[str, ...] = (
-    "autonomous/",
+    "autonomous/experiments/",
+    "autonomous/plugins/",
     "site-astro/src/components/frontier/",
     "site-astro/src/pages/frontier.astro",
     "tests/test_autonomous_",
@@ -69,7 +71,6 @@ _PRIVATE_TERMS: Tuple[str, ...] = (
     "fyers",
     "vara stone",
     "sternal pebble",
-    # Excluded external lab reference (encoded to keep repo source clean)
     bytes.fromhex("696e65666661626c65").decode("ascii"),
 )
 
@@ -101,7 +102,6 @@ def is_protected_path(path: str, tier: str = "A") -> bool:
         if norm.endswith(PROTECTED_DATA_ROOT_EXTENSIONS):
             return True
     if norm.startswith("tests/"):
-        # Tier A may never touch tests/; Tier B may only add new autonomous frontier tests.
         if tier.upper() == "A":
             return True
         if not norm.startswith("tests/test_autonomous_"):
@@ -115,7 +115,11 @@ def validate_changed_paths(paths: Iterable[str], tier: str = "A") -> Constitutio
     if tier_upper not in ("A", "B"):
         return ConstitutionalCheckResult(False, [f"Unsupported tier '{tier}'. Must be 'A' or 'B'."])
 
-    allowed_prefixes = TIER_A_ALLOWED_PREFIXES if tier_upper == "A" else (TIER_A_ALLOWED_PREFIXES + TIER_B_ALLOWED_PREFIXES)
+    allowed_prefixes = (
+        TIER_A_ALLOWED_PREFIXES
+        if tier_upper == "A"
+        else (TIER_A_ALLOWED_PREFIXES + TIER_B_ALLOWED_PREFIXES)
+    )
     violations: List[str] = []
 
     for raw_path in paths:
@@ -123,7 +127,7 @@ def validate_changed_paths(paths: Iterable[str], tier: str = "A") -> Constitutio
         if not norm:
             continue
         if is_protected_path(norm, tier=tier_upper):
-            violations.append(f"Protected empirical/CI path cannot be modified in Tier {tier_upper}: {norm}")
+            violations.append(f"Protected empirical/kernel/CI path cannot be modified in Tier {tier_upper}: {norm}")
             continue
         if not any(norm == prefix or norm.startswith(prefix) for prefix in allowed_prefixes):
             violations.append(f"Path outside Tier {tier_upper} allowlist: {norm}")
