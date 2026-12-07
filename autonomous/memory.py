@@ -80,9 +80,9 @@ def count_consecutive_verification_failures(records: List[CycleRecord]) -> int:
     """
     Count trailing consecutive genuine verification/constitution failures.
 
-    Quota and rate-limit aborts (`rejection_category == "quota_exhausted"`) and
-    `DRY_RUN` entries are excluded so transient API busyness never trips the
-    circuit breaker or masks earlier real failures.
+    Quota aborts (`quota_exhausted`), healthy scientific rejections by the
+    Adversarial Skeptic (`skeptic_rejected`), and `DRY_RUN` entries are excluded
+    so transient API busyness or normal falsification never trips the circuit breaker.
     """
     consecutive = 0
     for rec in reversed(records):
@@ -91,7 +91,7 @@ def count_consecutive_verification_failures(records: List[CycleRecord]) -> int:
         if rec.verdict == "DRY_RUN":
             continue
         if rec.verdict == "REJECTED":
-            if rec.rejection_category == "quota_exhausted":
+            if rec.rejection_category in ("quota_exhausted", "skeptic_rejected"):
                 continue
             consecutive += 1
     return consecutive
@@ -121,7 +121,13 @@ def build_status_summary(
         "rejected_verification_count": sum(
             1
             for r in records
-            if r.verdict == "REJECTED" and r.rejection_category != "quota_exhausted"
+            if r.verdict == "REJECTED"
+            and r.rejection_category not in ("quota_exhausted", "skeptic_rejected")
+        ),
+        "rejected_skeptic_count": sum(
+            1
+            for r in records
+            if r.verdict == "REJECTED" and r.rejection_category == "skeptic_rejected"
         ),
         "rejected_quota_count": sum(
             1

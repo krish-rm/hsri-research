@@ -29,6 +29,7 @@
     pr_opened_count: number;
     dry_run_count: number;
     rejected_verification_count: number;
+    rejected_skeptic_count?: number;
     rejected_quota_count: number;
     consecutive_verification_failures: number;
     circuit_breaker_threshold: number;
@@ -231,8 +232,8 @@
     </div>
     <div class="stat-card">
       <span class="stat-label">Mutation Graveyard</span>
-      <strong class="stat-value warn">{status.rejected_verification_count}</strong>
-      <span class="stat-sub">Verification / Constitution rejections</span>
+      <strong class="stat-value warn">{status.rejected_verification_count + (status.rejected_skeptic_count ?? 0)}</strong>
+      <span class="stat-sub">Verification &amp; Skeptic rejections</span>
     </div>
     <div class="stat-card">
       <span class="stat-label">Quota Aborts</span>

@@ -7,6 +7,7 @@ import datetime
 import json
 import logging
 import os
+import re
 from pathlib import Path
 from typing import Any, Dict, List, Optional
 
@@ -99,6 +100,14 @@ def _load_public_context(
     return context
 
 
+def _truncate_word_boundary(text: str, max_len: int = 600) -> str:
+    """Truncate text cleanly at a word boundary without splitting words."""
+    if len(text) <= max_len:
+        return text
+    cut = text[: max_len - 3].rsplit(" ", 1)[0].rstrip(" ,;:")
+    return (cut if cut else text[: max_len - 3]) + "..."
+
+
 def _extract_hypothesis(proposal_text: str) -> str:
     """Extract concise hypothesis line from proposal output, handling markdown headings/bolding."""
     lines = [ln.strip() for ln in proposal_text.splitlines()]
@@ -107,16 +116,25 @@ def _extract_hypothesis(proposal_text: str) -> str:
         if cleaned.lower().startswith("hypothesis:"):
             inline = cleaned.split(":", 1)[1].strip()
             if inline:
-                return inline[:320]
+                return _truncate_word_boundary(inline, 600)
             for next_line in lines[idx + 1:]:
                 candidate = next_line.lstrip("-*• ").replace("**", "").strip()
                 if candidate:
-                    return candidate[:320]
+                    return _truncate_word_boundary(candidate, 600)
     for line in lines:
         candidate = line.lstrip("-*•# ").replace("**", "").strip()
         if candidate:
-            return candidate[:320]
+            return _truncate_word_boundary(candidate, 600)
     return "Empty hypothesis"
+
+
+_SKEPTIC_REJECT_RE = re.compile(r"\bverdict\s*:\s*reject(?:ed)?\b", re.IGNORECASE)
+
+
+def _parse_skeptic_rejected(critique_text: str) -> bool:
+    """Detect explicit `Verdict: REJECT` rulings from the Adversarial Skeptic."""
+    normalized = critique_text.replace("*", "").replace("`", "")
+    return bool(_SKEPTIC_REJECT_RE.search(normalized))
 
 
 def run_daily(
@@ -242,12 +260,15 @@ def run_daily(
             role="critique",
             system_prompt=(
                 "You are the HSRI Adversarial Skeptic Reviewer. Audit the proposed hypothesis "
-                "and crucible numbers for falsifiability, Rule 12 synthetic demarcation, and absence of overclaiming."
+                "for falsifiability, Rule 12 synthetic demarcation, and absence of overclaiming. "
+                "Note: exact numbers reported directly from the pure-Python crucible or observed telemetry "
+                "are valid synthetic inputs, not pseudo-empirical fabrication; issue `Verdict: REJECT` only "
+                "for logical flaws, missing falsification criteria, or real-world overclaiming, otherwise `Verdict: APPROVE`."
             ),
             user_prompt=(
                 f"PROPOSAL:\n{proposal_text}\n\n"
                 f"CRUCIBLE METRICS:\n{json.dumps(crucible_result['metrics'])}\n\n"
-                "Provide a concise critique."
+                "Provide a concise critique ending with `Verdict: APPROVE` or `Verdict: REJECT`."
             ),
             temperature=0.1,
             max_output_tokens=2048,
@@ -256,9 +277,11 @@ def run_daily(
         dispatch_body = active_client.generate(
             role="dispatch",
             system_prompt=(
-                "You are the HSRI Frontier Dispatch Writer guiding humanity on AI readiness. "
+                "You are the Frontier Dispatch Writer for Humanity Superintelligence Readiness Index (HSRI). "
                 "Summarize today's self-play discovery, empirical calibration, and actionable readiness guidance "
-                "for institutions and citizens. Begin with `CLASS: AUTONOMOUS_RECURSIVE_OUTPUT`."
+                "for institutions and citizens. Always attribute the dispatch strictly to "
+                "`Humanity Superintelligence Readiness Index (HSRI)` (never invent other institute names). "
+                "Begin with `CLASS: AUTONOMOUS_RECURSIVE_OUTPUT`."
             ),
             user_prompt=(
                 f"DATE: {date_str}\nCYCLE_ID: {cycle_id}\n"
@@ -408,7 +431,20 @@ def run_daily(
             )
         return record
 
-    verdict = "ACCEPTED" if resolved_mode == "active" else "DRY_RUN"
+    skeptic_rejected = _parse_skeptic_rejected(critique_text)
+    if resolved_mode != "active":
+        verdict = "DRY_RUN"
+        rejection_cat = "skeptic_rejected" if skeptic_rejected else "none"
+        fail_reason = "Proposal rejected by Adversarial Skeptic critique." if skeptic_rejected else ""
+    elif skeptic_rejected:
+        verdict = "REJECTED"
+        rejection_cat = "skeptic_rejected"
+        fail_reason = "Proposal rejected by Adversarial Skeptic critique."
+    else:
+        verdict = "ACCEPTED"
+        rejection_cat = "none"
+        fail_reason = ""
+
     record = CycleRecord(
         cycle_id=cycle_id,
         timestamp_utc=timestamp_utc,
@@ -425,7 +461,8 @@ def run_daily(
         ),
         metric_delta=crucible_result["metrics"],
         verdict=verdict,
-        rejection_category="none",
+        rejection_category=rejection_cat,
+        failure_reason=fail_reason,
         artifacts=candidate_paths if should_persist else [],
         quota_usage=active_client.usage.to_dict(),
     )
@@ -535,7 +572,7 @@ def main(argv: Optional[List[str]] = None) -> int:
             tier_b_cadence=args.tier_b_cadence,
         )
         print(json.dumps(record.to_dict(), indent=2))
-        if record.verdict == "REJECTED" and record.rejection_category != "quota_exhausted":
+        if record.verdict == "REJECTED" and record.rejection_category not in ("quota_exhausted", "skeptic_rejected"):
             return 1
         return 0
 

@@ -23,7 +23,7 @@ from autonomous.memory import (
     is_circuit_breaker_tripped,
     load_ledger,
 )
-from autonomous.orchestrator import _extract_hypothesis, get_autonomous_mode, run_daily
+from autonomous.orchestrator import _extract_hypothesis, _parse_skeptic_rejected, get_autonomous_mode, run_daily
 from autonomous.quota import (
     GeminiQuotaClient,
     PromptPrivacyError,
@@ -332,3 +332,27 @@ def test_extract_hypothesis_handles_markdown_headings():
     assert _extract_hypothesis(md_block) == "Coupled financial clearing shocks compress T_half below 10h."
     inline_block = "### HYPOTHESIS: Grid failure dominates at hour 6."
     assert _extract_hypothesis(inline_block) == "Grid failure dominates at hour 6."
+
+    long_words = "HYPOTHESIS: " + (" ".join(["sovereignty"] * 70))
+    extracted = _extract_hypothesis(long_words)
+    assert len(extracted) <= 600
+    assert extracted.endswith("...")
+    assert not extracted[:-3].endswith("sovereignt")
+
+
+def test_skeptic_rejection_parsed_and_excluded_from_circuit_breaker():
+    assert _parse_skeptic_rejected("**Verdict:** REJECT. Unsupported claim.")
+    assert _parse_skeptic_rejected("VERDICT: REJECTED")
+    assert not _parse_skeptic_rejected("Verdict: APPROVE")
+    assert not _parse_skeptic_rejected("CRITIQUE VERDICT: BOUNDED_PASS")
+
+    records = [
+        CycleRecord("1", "t1", "2026-12-01", "active", "Track A", "A", "h1", "m1", verdict="REJECTED", rejection_category="verification_failed"),
+        CycleRecord("2", "t2", "2026-12-02", "active", "Track A", "A", "h2", "m2", verdict="REJECTED", rejection_category="skeptic_rejected"),
+        CycleRecord("3", "t3", "2026-12-03", "active", "Track A", "A", "h3", "m3", verdict="REJECTED", rejection_category="skeptic_rejected"),
+    ]
+    assert count_consecutive_verification_failures(records) == 1
+    assert not is_circuit_breaker_tripped(records)
+    summary = build_status_summary(records, configured_mode="active")
+    assert summary["rejected_skeptic_count"] == 2
+    assert summary["rejected_verification_count"] == 1
