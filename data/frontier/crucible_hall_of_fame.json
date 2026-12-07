@@ -1,0 +1,41 @@
+{
+  "classification": "CLASS: SYNTHETIC_EXPERIMENT_SIMULATION",
+  "archetypes": {
+    "archetype_a": {
+      "cumulative_generations": 12,
+      "red_elites": [
+        {
+          "shocks": [
+            {
+              "hour": 5,
+              "subsystem": "financial_clearing",
+              "severity": 0.729
+            },
+            {
+              "hour": 36,
+              "subsystem": "power_grid",
+              "severity": 0.177
+            },
+            {
+              "hour": 55,
+              "subsystem": "financial_clearing",
+              "severity": 0.094
+            }
+          ]
+        }
+      ],
+      "blue_elites": [
+        {
+          "buffer_bonus_hours": {
+            "power_grid": 6.05,
+            "financial_clearing": 17.04,
+            "food_logistics": 0.0,
+            "telecommunications": 0.91
+          },
+          "airgap_hour": 51
+        }
+      ],
+      "worst_case_blue_t_half_hours": 19
+    }
+  }
+}
