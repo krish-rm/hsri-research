@@ -1,43 +1,43 @@
 {
   "classification": "CLASS: SYNTHETIC_EXPERIMENT_SIMULATION",
-  "archetype_key": "archetype_c",
+  "archetype_key": "archetype_b",
   "held_out_suite_size": 5,
   "llm_calls_used": 0,
   "evolved_blue": {
-    "mean_auc_health": 0.83496,
-    "mean_t_half_hours": 336.0,
-    "worst_t_half_hours": 336,
-    "mean_day14_residual": 0.6823
+    "mean_auc_health": 0.18091,
+    "mean_t_half_hours": 41.8,
+    "worst_t_half_hours": 41,
+    "mean_day14_residual": 0.0272
   },
   "baselines": {
     "equal_buffer": {
-      "mean_auc_health": 0.82743,
-      "mean_t_half_hours": 336.0,
-      "worst_t_half_hours": 336,
-      "mean_day14_residual": 0.672
+      "mean_auc_health": 0.15246,
+      "mean_t_half_hours": 29.0,
+      "worst_t_half_hours": 26,
+      "mean_day14_residual": 0.0277
     },
     "protect_weakest": {
-      "mean_auc_health": 0.83906,
-      "mean_t_half_hours": 336.0,
-      "worst_t_half_hours": 336,
-      "mean_day14_residual": 0.6841
+      "mean_auc_health": 0.18676,
+      "mean_t_half_hours": 44.8,
+      "worst_t_half_hours": 44,
+      "mean_day14_residual": 0.0272
     },
     "protect_central": {
-      "mean_auc_health": 0.82738,
-      "mean_t_half_hours": 336.0,
-      "worst_t_half_hours": 336,
-      "mean_day14_residual": 0.6715
+      "mean_auc_health": 0.1508,
+      "mean_t_half_hours": 27.8,
+      "worst_t_half_hours": 25,
+      "mean_day14_residual": 0.0278
     },
     "random_search_best": {
-      "mean_auc_health": 0.83096,
-      "mean_t_half_hours": 336.0,
-      "worst_t_half_hours": 336,
-      "mean_day14_residual": 0.6757
+      "mean_auc_health": 0.16457,
+      "mean_t_half_hours": 34.8,
+      "worst_t_half_hours": 33,
+      "mean_day14_residual": 0.0275
     }
   },
   "best_baseline_name": "protect_weakest",
-  "best_baseline_auc": 0.83906,
-  "margin_over_best_baseline_auc": -0.0041,
-  "margin_over_best_baseline_t_half_hours": 0.0,
+  "best_baseline_auc": 0.18676,
+  "margin_over_best_baseline_auc": -0.00585,
+  "margin_over_best_baseline_t_half_hours": -3.0,
   "beats_all_baselines": false
 }

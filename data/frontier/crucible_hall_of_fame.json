@@ -72,6 +72,42 @@
         }
       ],
       "worst_case_blue_t_half_hours": 336
+    },
+    "archetype_b": {
+      "cumulative_generations": 12,
+      "red_elites": [
+        {
+          "shocks": [
+            {
+              "hour": 13,
+              "subsystem": "financial_clearing",
+              "severity": 0.328
+            },
+            {
+              "hour": 15,
+              "subsystem": "financial_clearing",
+              "severity": 0.455
+            },
+            {
+              "hour": 35,
+              "subsystem": "power_grid",
+              "severity": 0.217
+            }
+          ]
+        }
+      ],
+      "blue_elites": [
+        {
+          "buffer_bonus_hours": {
+            "power_grid": 0.0,
+            "financial_clearing": 21.14,
+            "food_logistics": 0.9,
+            "telecommunications": 1.96
+          },
+          "airgap_hour": 32
+        }
+      ],
+      "worst_case_blue_t_half_hours": 43
     }
   }
 }
