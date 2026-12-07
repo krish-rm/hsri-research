@@ -14,8 +14,9 @@ from typing import Any, Dict, List, Optional
 from autonomous.auditor import run_goodhart_boundary_audit
 from autonomous.baselines import run_baseline_benchmark
 from autonomous.calibrator import run_calibration_cycle
-from autonomous.crucible import run_crucible_evolution
+from autonomous.crucible import run_crucible_evolution, run_crucible_v2
 from autonomous.experiments_sweep import run_tipping_point_sweep
+from autonomous.forecast.online_calibrator import run_online_calibration
 from autonomous.kernel.constitution import audit_prompt_inputs
 from autonomous.kernel.memory import (
     FRONTIER_RESEARCH_DIR,
@@ -51,8 +52,10 @@ def get_autonomous_mode(override: Optional[str] = None) -> str:
 def _load_public_context(
     ledger_path: Path,
     crucible_result: Dict[str, Any],
+    crucible_v2_result: Dict[str, Any],
     audit_result: Dict[str, Any],
     calibration_result: Dict[str, Any],
+    online_cal_result: Dict[str, Any],
     playbook_result: Dict[str, Any],
 ) -> str:
     """Gather strictly public telemetry, Hall-of-Fame discoveries, calibration, and readiness directives."""
@@ -87,6 +90,19 @@ def _load_public_context(
                 "metrics": crucible_result["metrics"],
                 "discovered_red_policy": crucible_result["discovered_red_policy"],
                 "discovered_blue_policy": crucible_result["discovered_blue_policy"],
+            },
+            "crucible_v2_capability": {
+                "held_out_exploitability": crucible_v2_result["held_out_exploitability"],
+                "best_heuristic_name": crucible_v2_result["best_heuristic_name"],
+                "exploitability_reduction_vs_heuristic": crucible_v2_result["exploitability_reduction_vs_heuristic"],
+                "common_cause_min_health": crucible_v2_result["common_cause_min_health"],
+                "dyn_a_vs_dyn_b": crucible_v2_result["dyn_a_vs_dyn_b"],
+                "qd_archive_summary": crucible_v2_result["qd_archive_summary"],
+            },
+            "online_calibration": {
+                "resolved_windows": online_cal_result["resolved_windows"],
+                "bss_vs_climatology": online_cal_result["bss_vs_climatology"],
+                "skill_verdict": online_cal_result["skill_verdict"],
             },
             "goodhart_audit": {
                 "headline_finding": audit_result["headline_finding"],
@@ -199,9 +215,13 @@ def run_daily(
 
     should_persist = (resolved_mode == "active") or persist_dry_run
     hof_path = frontier_dir / "crucible_hall_of_fame.json"
+    v2_state_path = frontier_dir / "crucible_v2_state.json"
+    qd_archive_path = frontier_dir / "qd_archive.json"
     forecasts_path = frontier_dir / "forecasts.jsonl"
+    forecasts_v2_path = frontier_dir / "forecasts_v2.jsonl"
+    forecast_state_path = frontier_dir / "forecast_state.json"
 
-    # Pure-Python experiential league + phase sweep + Goodhart audit + calibration + playbook (0 LLM calls)
+    # Pure-Python experiential leagues + Crucible v2 + Goodhart + calibration + playbook (0 LLM calls)
     crucible_seed = 42 + next_index
     crucible_result = run_crucible_evolution(
         archetype_key=target_archetype,
@@ -210,6 +230,13 @@ def run_daily(
         seed=crucible_seed,
         hall_of_fame_path=hof_path,
         persist_hall_of_fame=False,  # Persist only after verification ratchet passes
+    )
+    crucible_v2_result = run_crucible_v2(
+        archetype_key=target_archetype,
+        seed=crucible_seed,
+        v2_state_path=v2_state_path,
+        qd_archive_path=qd_archive_path,
+        persist=False,
     )
     tipping_result = run_tipping_point_sweep(archetype_key=target_archetype)
     audit_result = run_goodhart_boundary_audit(seed=crucible_seed)
@@ -224,6 +251,14 @@ def run_daily(
         repo_root=root,
         forecasts_path=forecasts_path,
         persist=False,  # Persist only after verification passes
+    )
+    online_cal_result = run_online_calibration(
+        cycle_id=cycle_id,
+        date_str=date_str,
+        repo_root=root,
+        forecasts_v2_path=forecasts_v2_path,
+        state_path=forecast_state_path,
+        persist=False,
     )
     playbook_result = synthesize_readiness_playbook(
         cycle_id=cycle_id,
@@ -242,8 +277,10 @@ def run_daily(
     public_context = _load_public_context(
         ledger_path,
         crucible_result,
+        crucible_v2_result,
         audit_result,
         calibration_result,
+        online_cal_result,
         playbook_result,
     )
 
@@ -336,12 +373,18 @@ def run_daily(
     dispatch_rel = f"research/frontier/dispatch_{date_str}.md"
     latest_rel = "data/frontier/latest_cycle.json"
     crucible_rel = "data/frontier/crucible_latest.json"
+    crucible_v2_rel = "data/frontier/crucible_v2_latest.json"
+    v2_state_rel = "data/frontier/crucible_v2_state.json"
+    qd_rel = "data/frontier/qd_archive.json"
     hof_rel = "data/frontier/crucible_hall_of_fame.json"
     tipping_rel = "data/frontier/tipping_point_latest.json"
     audit_rel = "data/frontier/audit_latest.json"
     baseline_rel = "data/frontier/baseline_benchmark.json"
     cal_rel = "data/frontier/calibration_latest.json"
+    online_cal_rel = "data/frontier/online_calibration_latest.json"
     forecasts_rel = "data/frontier/forecasts.jsonl"
+    forecasts_v2_rel = "data/frontier/forecasts_v2.jsonl"
+    forecast_state_rel = "data/frontier/forecast_state.json"
     playbook_rel = "data/frontier/readiness_playbook.json"
     ledger_rel = "data/frontier/ledger.jsonl"
     status_rel = "data/frontier/status.json"
@@ -349,12 +392,18 @@ def run_daily(
         dispatch_rel,
         latest_rel,
         crucible_rel,
+        crucible_v2_rel,
+        v2_state_rel,
+        qd_rel,
         hof_rel,
         tipping_rel,
         audit_rel,
         baseline_rel,
         cal_rel,
+        online_cal_rel,
         forecasts_rel,
+        forecasts_v2_rel,
+        forecast_state_rel,
         playbook_rel,
         ledger_rel,
         status_rel,
@@ -388,13 +437,16 @@ def run_daily(
         f"## Synthesis\n{dispatch_body}\n"
     )
 
+    crucible_v2_public = {k: v for k, v in crucible_v2_result.items() if k != "_persist_payloads"}
     crucible_json = json.dumps(crucible_result, separators=(",", ":"), ensure_ascii=False)
+    crucible_v2_json = json.dumps(crucible_v2_public, separators=(",", ":"), ensure_ascii=False)
     tipping_json = json.dumps(tipping_result, indent=2, ensure_ascii=False)
     audit_json = json.dumps(audit_result, indent=2, ensure_ascii=False)
     baseline_json = json.dumps(baseline_result, indent=2, ensure_ascii=False)
     cal_json = json.dumps(calibration_result, indent=2, ensure_ascii=False)
+    online_cal_json = json.dumps(online_cal_result, separators=(",", ":"), ensure_ascii=False)
     playbook_json = json.dumps(playbook_result, indent=2, ensure_ascii=False)
-    diff_lines = len(dispatch_md.splitlines()) + len(tipping_json.splitlines()) + len(audit_json.splitlines()) + len(baseline_json.splitlines()) + len(playbook_json.splitlines()) + 60
+    diff_lines = len(dispatch_md.splitlines()) + len(tipping_json.splitlines()) + len(audit_json.splitlines()) + len(baseline_json.splitlines()) + len(playbook_json.splitlines()) + 65
 
     verification = verify_cycle(
         changed_paths=candidate_paths,
@@ -403,10 +455,12 @@ def run_daily(
             "critique": f"CLASS: AUTONOMOUS_RECURSIVE_OUTPUT\n{critique_text}",
             "dispatch": dispatch_md,
             "crucible_json": crucible_json,
+            "crucible_v2_json": crucible_v2_json,
             "tipping_json": tipping_json,
             "audit_json": audit_json,
             "baseline_json": baseline_json,
             "cal_json": cal_json,
+            "online_cal_json": online_cal_json,
             "playbook_json": playbook_json,
         },
         tier="A",
@@ -455,6 +509,13 @@ def run_daily(
         rejection_cat = "none"
         fail_reason = ""
 
+    combined_metrics = dict(crucible_result["metrics"])
+    combined_metrics["v2_held_out_exploitability"] = crucible_v2_result["held_out_exploitability"]
+    combined_metrics["v2_exploitability_reduction"] = crucible_v2_result["exploitability_reduction_vs_heuristic"]
+    combined_metrics["v2_common_cause_min"] = crucible_v2_result["common_cause_min_health"]
+    combined_metrics["v2_qd_cells"] = crucible_v2_result["qd_archive_summary"]["archive_cells_filled"]
+    combined_metrics["bss_vs_climatology"] = online_cal_result["bss_vs_climatology"]
+
     record = CycleRecord(
         cycle_id=cycle_id,
         timestamp_utc=timestamp_utc,
@@ -465,11 +526,11 @@ def run_daily(
         hypothesis=hypothesis,
         mutation_summary=(
             f"Crucible ({target_archetype}, gen={crucible_result['cumulative_generations']}, "
-            f"league={crucible_result['league_size']}) + Goodhart + Playbook verified; "
+            f"v2_exp={crucible_v2_result['held_out_exploitability']}) + Goodhart + Hedge verified; "
             f"compression={crucible_result['metrics']['cascade_compression_hours']}h, "
             f"recovery=+{crucible_result['metrics']['defense_recovery_hours']}h."
         ),
-        metric_delta=crucible_result["metrics"],
+        metric_delta=combined_metrics,
         verdict=verdict,
         rejection_category=rejection_cat,
         failure_reason=fail_reason,
@@ -483,7 +544,7 @@ def run_daily(
         frontier_dir.mkdir(parents=True, exist_ok=True)
         research_dir.mkdir(parents=True, exist_ok=True)
 
-        # Persist Hall-of-Fame league and empirical forecast calibration cleanly
+        # Persist Hall-of-Fame, Crucible v2 ES/QD state (already computed), and empirical calibration
         run_crucible_evolution(
             archetype_key=target_archetype,
             generations=12,
@@ -492,6 +553,14 @@ def run_daily(
             hall_of_fame_path=hof_path,
             persist_hall_of_fame=True,
         )
+        v2_persist = crucible_v2_result.get("_persist_payloads") or {}
+        if "v2_state" in v2_persist:
+            v2_state_path.write_text(json.dumps(v2_persist["v2_state"], indent=2) + "\n", encoding="utf-8")
+        if "qd_archive" in v2_persist:
+            qd_archive_path.write_text(
+                json.dumps(v2_persist["qd_archive"], indent=2, ensure_ascii=False) + "\n",
+                encoding="utf-8",
+            )
         run_calibration_cycle(
             cycle_id=cycle_id,
             date_str=date_str,
@@ -499,13 +568,23 @@ def run_daily(
             forecasts_path=forecasts_path,
             persist=True,
         )
+        run_online_calibration(
+            cycle_id=cycle_id,
+            date_str=date_str,
+            repo_root=root,
+            forecasts_v2_path=forecasts_v2_path,
+            state_path=forecast_state_path,
+            persist=True,
+        )
 
         (research_dir / f"dispatch_{date_str}.md").write_text(dispatch_md, encoding="utf-8")
         (frontier_dir / "crucible_latest.json").write_text(crucible_json + "\n", encoding="utf-8")
+        (frontier_dir / "crucible_v2_latest.json").write_text(crucible_v2_json + "\n", encoding="utf-8")
         (frontier_dir / "tipping_point_latest.json").write_text(tipping_json + "\n", encoding="utf-8")
         (frontier_dir / "audit_latest.json").write_text(audit_json + "\n", encoding="utf-8")
         (frontier_dir / "baseline_benchmark.json").write_text(baseline_json + "\n", encoding="utf-8")
         (frontier_dir / "calibration_latest.json").write_text(cal_json + "\n", encoding="utf-8")
+        (frontier_dir / "online_calibration_latest.json").write_text(online_cal_json + "\n", encoding="utf-8")
         (frontier_dir / "readiness_playbook.json").write_text(playbook_json + "\n", encoding="utf-8")
         latest_cycle_path.write_text(
             json.dumps(record.to_dict(), indent=2, ensure_ascii=False) + "\n",

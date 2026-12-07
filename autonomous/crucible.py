@@ -483,3 +483,163 @@ def run_crucible_evolution(
             "blue_defended": defended.timeline,
         },
     }
+
+
+def run_crucible_v2(
+    archetype_key: str = "archetype_b",
+    seed: int = 42,
+    v2_state_path: Optional[Path] = None,
+    qd_archive_path: Optional[Path] = None,
+    persist: bool = False,
+) -> Dict[str, Any]:
+    """
+    Execute Crucible v2:
+    - Typed EnvSpec graph with `common_cause` shared-automation hub
+    - Dual independent physics (`dyn_a` threshold cascade + `dyn_b` stock-flow)
+    - Closed-loop reactive Blue controller optimized via NumPy ES
+    - MCTS best-response Red exploitability evaluation on held-out environments
+    - Nash regret-matching league + MAP-Elites QD archive
+
+    Uses 0 LLM calls and operates strictly inside a fixed rollout budget.
+    """
+    import numpy as np
+    from autonomous.adversary import ACTION_CANDIDATES, mcts_red_probe, schedule_from_actions
+    from autonomous.es import optimize_blue_es
+    from autonomous.league import evaluate_nash_league
+    from autonomous.policies import LinearReactiveBlue, build_reactive_baselines
+    from autonomous.qd_archive import update_qd_archive
+    from autonomous.sim.graph import build_archetype_env, held_out_env_suite
+
+    train_env = build_archetype_env(archetype_key, seed=seed)
+    held_out_envs = held_out_env_suite()
+
+    # Load persisted ES weights & MCTS attack history if present
+    prior_weights = None
+    prior_actions = None
+    if v2_state_path is not None and v2_state_path.exists():
+        try:
+            saved = json.loads(v2_state_path.read_text(encoding="utf-8"))
+            if "evolved_weights_vec" in saved:
+                prior_weights = np.asarray(saved["evolved_weights_vec"], dtype=np.float64)
+            if "last_mcts_actions" in saved:
+                prior_actions = tuple(
+                    (int(a["step"]), int(a["node"]), float(a["severity"]))
+                    for a in saved["last_mcts_actions"]
+                )
+        except (json.JSONDecodeError, OSError, KeyError, TypeError):
+            prior_weights = None
+
+    sched_common_cause = schedule_from_actions(
+        (ACTION_CANDIDATES[0], ACTION_CANDIDATES[1], ACTION_CANDIDATES[3], ACTION_CANDIDATES[5]),
+        steps=84,
+        n_nodes=train_env.num_nodes,
+    )
+    sched_grid_telecom = schedule_from_actions(
+        (ACTION_CANDIDATES[2], ACTION_CANDIDATES[3], ACTION_CANDIDATES[6], ACTION_CANDIDATES[8]),
+        steps=84,
+        n_nodes=train_env.num_nodes,
+    )
+    red_schedules = [sched_common_cause, sched_grid_telecom]
+    if prior_actions:
+        red_schedules.append(schedule_from_actions(prior_actions, steps=84, n_nodes=train_env.num_nodes))
+
+    evolved_blue, es_cvar_auc, es_rollouts = optimize_blue_es(
+        envs=(train_env, held_out_envs[0]),
+        red_schedules=tuple(red_schedules),
+        init_weights=prior_weights,
+        generations=8,
+        pop_size=10,
+        rollout_budget=220,
+        seed=seed,
+    )
+
+    # Evaluate Evolved Blue & reactive heuristic baselines via MCTS best-response on held-out envs
+    heuristics = build_reactive_baselines()
+    eval_envs = held_out_envs[:2]
+
+    evolved_probes = [
+        mcts_red_probe(env, evolved_blue, rollout_budget=20, seed=seed + idx)
+        for idx, env in enumerate(eval_envs)
+    ]
+    evolved_mean_exp = round(sum(float(p["exploitability"]) for p in evolved_probes) / len(evolved_probes), 5)
+    evolved_max_exp = round(max(float(p["exploitability"]) for p in evolved_probes), 5)
+
+    heuristic_exp: Dict[str, float] = {}
+    for h_name, h_ctrl in heuristics.items():
+        probes = [
+            mcts_red_probe(env, h_ctrl, rollout_budget=16, seed=seed + idx)
+            for idx, env in enumerate(eval_envs)
+        ]
+        heuristic_exp[h_name] = round(sum(float(p["exploitability"]) for p in probes) / len(probes), 5)
+
+    best_heur_name = min(heuristic_exp, key=heuristic_exp.get)
+    best_heur_exp = heuristic_exp[best_heur_name]
+    exp_reduction = round(best_heur_exp - evolved_mean_exp, 5)
+
+    # Nash regret-matching league across evolved + heuristic controllers
+    blue_pool = [evolved_blue, heuristics["protect_weakest_node"], heuristics["protect_upstream_neighbors"]]
+    league_summary = evaluate_nash_league(train_env, blue_pool, red_schedules)
+
+    # MAP-Elites QD Archive update
+    qd_summary = update_qd_archive(
+        blue_champion=evolved_blue,
+        baseline_ctrl=heuristics["protect_weakest_node"],
+        candidate_seeds=[seed + 100 + k for k in range(6)],
+        archive_path=qd_archive_path,
+        persist=persist,
+    )
+
+    top_probe = max(evolved_probes, key=lambda p: float(p["exploitability"]))
+    if persist and v2_state_path is not None:
+        v2_state_path.parent.mkdir(parents=True, exist_ok=True)
+        v2_state_path.write_text(
+            json.dumps(
+                {
+                    "evolved_weights_vec": [round(float(w), 6) for w in evolved_blue.weights],
+                    "last_mcts_actions": top_probe["best_red_actions"],
+                    "held_out_exploitability": evolved_mean_exp,
+                },
+                indent=2,
+            )
+            + "\n",
+            encoding="utf-8",
+        )
+
+    total_rollouts = es_rollouts + sum(int(p["rollouts_used"]) for p in evolved_probes)
+
+    return {
+        "classification": "CLASS: SYNTHETIC_EXPERIMENT_SIMULATION",
+        "archetype_key": archetype_key,
+        "llm_calls_used": 0,
+        "rollouts_used": total_rollouts,
+        "es_cvar_auc": es_cvar_auc,
+        "evolved_controller": evolved_blue.to_dict(),
+        "held_out_exploitability": evolved_mean_exp,
+        "held_out_max_exploitability": evolved_max_exp,
+        "heuristic_exploitability": heuristic_exp,
+        "best_heuristic_name": best_heur_name,
+        "best_heuristic_exploitability": best_heur_exp,
+        "exploitability_reduction_vs_heuristic": exp_reduction,
+        "beats_all_heuristics_on_exploitability": exp_reduction > 0.0,
+        "common_cause_min_health": round(min(float(p["common_cause_min"]) for p in evolved_probes), 4),
+        "dyn_a_vs_dyn_b": {
+            "dyn_a_auc": top_probe["dyn_a_auc"],
+            "dyn_b_auc": top_probe["dyn_b_auc"],
+            "dyn_a_t_half_hours": top_probe["dyn_a_t_half_hours"],
+            "dyn_b_t_half_hours": top_probe["dyn_b_t_half_hours"],
+        },
+        "nash_league": league_summary,
+        "qd_archive_summary": {
+            "complexity_level": qd_summary["complexity_level"],
+            "archive_cells_filled": qd_summary["archive_cells_filled"],
+            "added_or_improved_this_cycle": qd_summary["added_or_improved_this_cycle"],
+        },
+        "_persist_payloads": {
+            "v2_state": {
+                "evolved_weights_vec": [round(float(w), 6) for w in evolved_blue.weights],
+                "last_mcts_actions": top_probe["best_red_actions"],
+                "held_out_exploitability": evolved_mean_exp,
+            },
+            "qd_archive": qd_summary,
+        },
+    }

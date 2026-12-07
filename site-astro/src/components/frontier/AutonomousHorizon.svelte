@@ -168,13 +168,49 @@
     directives: PlaybookDirective[];
   }
 
+  export interface CrucibleV2Payload {
+    archetype_key: string;
+    rollouts_used: number;
+    es_cvar_auc: number;
+    held_out_exploitability: number;
+    best_heuristic_name: string;
+    best_heuristic_exploitability: number;
+    exploitability_reduction_vs_heuristic: number;
+    beats_all_heuristics_on_exploitability: boolean;
+    common_cause_min_health: number;
+    dyn_a_vs_dyn_b: {
+      dyn_a_auc: number;
+      dyn_b_auc: number;
+      dyn_a_t_half_hours: number;
+      dyn_b_t_half_hours: number;
+    };
+    nash_league: {
+      nash_game_value_auc: number;
+    };
+    qd_archive_summary: {
+      complexity_level: number;
+      archive_cells_filled: number;
+    };
+  }
+
+  export interface OnlineCalibrationPayload {
+    resolved_windows: number;
+    mean_brier_ensemble: number | null;
+    bss_vs_climatology: number | null;
+    bss_vs_persistence: number | null;
+    skill_verdict: string;
+    expert_weights: Record<string, number>;
+  }
+
   export let status: StatusSummary;
   export let ledger: CycleRecord[] = [];
   export let crucible: CruciblePayload | null = null;
+  export let crucibleV2: CrucibleV2Payload | null = null;
   export let tipping: TippingPointPayload | null = null;
   export let audit: AuditPayload | null = null;
   export let baselineBenchmark: BaselineBenchmarkPayload | null = null;
   export let calibration: CalibrationPayload | null = null;
+  export let onlineCalibration: OnlineCalibrationPayload | null = null;
   export let playbook: PlaybookPayload | null = null;
   export let dispatches: DispatchSummary[] = [];
   export let proposals: TierBProposalItem[] = [];
@@ -500,6 +536,54 @@
                   <td>{row.goodhart_divergence}</td>
                   <td>{row.bottleneck_leverage_ratio}×</td>
                 </tr>
+              {/each}
+            </tbody>
+          </table>
+        </div>
+      {/if}
+    </section>
+  {/if}
+
+  {#if crucibleV2 || onlineCalibration}
+    <section class="two-col" aria-label="Crucible v2 Capability and Online Hedge Calibration">
+      {#if crucibleV2}
+        <div class="panel">
+          <div class="panel-head">
+            <h2>Crucible v2: Held-Out Exploitability</h2>
+            <span class="badge {crucibleV2.beats_all_heuristics_on_exploitability ? 'badge-accepted' : 'badge-quota'}">
+              {crucibleV2.beats_all_heuristics_on_exploitability ? 'BEATS HEURISTICS' : 'TRAINING'}
+            </span>
+          </div>
+          <p class="summary-line">
+            Closed-loop reactive Blue ES vs MCTS best-response Red across dual physics (<code>dyn_a</code> threshold vs
+            <code>dyn_b</code> stock-flow) with shared <code>common_cause</code> automation hub.
+          </p>
+          <table class="mini-table">
+            <tbody>
+              <tr><td>Held-Out Exploitability (Lower = Safer)</td><td><strong>{crucibleV2.held_out_exploitability}</strong></td></tr>
+              <tr><td>Best Heuristic (<code>{crucibleV2.best_heuristic_name}</code>)</td><td>{crucibleV2.best_heuristic_exploitability}</td></tr>
+              <tr><td>Exploitability Reduction</td><td><strong>{crucibleV2.exploitability_reduction_vs_heuristic >= 0 ? '+' : ''}{crucibleV2.exploitability_reduction_vs_heuristic}</strong></td></tr>
+              <tr><td>Dual Physics AUC (<code>dyn_a</code> / <code>dyn_b</code>)</td><td>{crucibleV2.dyn_a_vs_dyn_b.dyn_a_auc} / {crucibleV2.dyn_a_vs_dyn_b.dyn_b_auc}</td></tr>
+              <tr><td>Common-Cause Hub Min Health</td><td>{crucibleV2.common_cause_min_health}</td></tr>
+              <tr><td>Nash Value / MAP-Elites QD Cells</td><td>{crucibleV2.nash_league.nash_game_value_auc} / {crucibleV2.qd_archive_summary.archive_cells_filled} cells (L{crucibleV2.qd_archive_summary.complexity_level})</td></tr>
+            </tbody>
+          </table>
+        </div>
+      {/if}
+
+      {#if onlineCalibration}
+        <div class="panel">
+          <div class="panel-head">
+            <h2>Online Hedge Forecaster (Brier Skill)</h2>
+            <span class="badge badge-neutral">0 LLM CALLS</span>
+          </div>
+          <p class="summary-line"><strong>Skill Verdict:</strong> <code>{onlineCalibration.skill_verdict}</code></p>
+          <table class="mini-table">
+            <tbody>
+              <tr><td>Resolved Forecast Windows</td><td>{onlineCalibration.resolved_windows}</td></tr>
+              <tr><td>BSS vs Climatology / Persistence</td><td>{onlineCalibration.bss_vs_climatology ?? 'N/A'} / {onlineCalibration.bss_vs_persistence ?? 'N/A'}</td></tr>
+              {#each Object.entries(onlineCalibration.expert_weights) as [expName, w]}
+                <tr><td>Expert Weight: <code>{expName}</code></td><td>{(w * 100).toFixed(1)}%</td></tr>
               {/each}
             </tbody>
           </table>
