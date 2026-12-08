@@ -1,20 +1,20 @@
 {
   "classification": "CLASS: AUTONOMOUS_RECURSIVE_OUTPUT",
-  "cycle_id": "AH-2026-12-07-0004",
-  "date": "2026-12-07",
+  "cycle_id": "AH-2026-12-08-0005",
+  "date": "2026-12-08",
   "llm_calls_used": 0,
-  "archetype_tested": "Archetype B: The Fragmented Superpower",
-  "cumulative_self_play_generations": 12,
-  "league_size": 1,
+  "archetype_tested": "Archetype A: The Hyper-Automated Hostage",
+  "cumulative_self_play_generations": 24,
+  "league_size": 2,
   "calibration_brier_score": 0.00625,
   "directives": [
     {
       "directive_id": "HRD-01",
       "domain": "Infrastructure Air-Gapping",
       "priority": "CRITICAL",
-      "title": "Pre-authorize Manual Air-Gap Triggers Before Hour 32",
-      "discovered_evidence": "In Archetype B: The Fragmented Superpower, co-evolved Red shocks targeting `financial_clearing` compressed T_half from 27h to 15h; triggering an air-gap at hour 32 and reinforcing `financial_clearing` (+21.14h) recovered survival to 38h (league worst-case 43h).",
-      "institutional_action": "Mandate offline manual-override drills and hard-wired decoupling switches on `financial_clearing` and grid/clearing dependencies inside 32 hours of cloud disruption.",
+      "title": "Pre-authorize Manual Air-Gap Triggers Before Hour 51",
+      "discovered_evidence": "In Archetype A: The Hyper-Automated Hostage, co-evolved Red shocks targeting `financial_clearing` compressed T_half from 7h to 4h; triggering an air-gap at hour 51 and reinforcing `financial_clearing` (+17.04h) recovered survival to 19h (league worst-case 19h).",
+      "institutional_action": "Mandate offline manual-override drills and hard-wired decoupling switches on `financial_clearing` and grid/clearing dependencies inside 51 hours of cloud disruption.",
       "citizen_action": "Maintain 72-hour offline continuity (physical cash reserve, local backup contacts, analog emergency radio) so municipal clearing/telecom freezes do not cascade into household access loss."
     },
     {
@@ -22,7 +22,7 @@
       "domain": "Bottleneck-First Governance (Anti-Goodhart)",
       "priority": "HIGH",
       "title": "Audit Weakest-Link Bottleneck (P6) Instead of Aggregate Tech Adoption",
-      "discovered_evidence": "Goodhart boundary audit shows SGP gains 12.38x more real sovereignty resilience by fixing bottleneck `P6` than inflating already-strong digital indicators.",
+      "discovered_evidence": "Goodhart boundary audit shows SGP gains 13.22x more real sovereignty resilience by fixing bottleneck `P6` than inflating already-strong digital indicators.",
       "institutional_action": "Replace linear AI-readiness scorecards with non-compensatory Leontief audits that penalize single-point infrastructure or verification fragility regardless of compute capacity.",
       "citizen_action": "Evaluate local institutions and tools by their failure fallback—ask what works offline when the API stops—not by headline AI speed."
     },
@@ -40,7 +40,7 @@
       "domain": "Common-Cause Hub Decoupling",
       "priority": "CRITICAL",
       "title": "Eliminate Shared-Model Single Points of Failure Across Critical Infrastructure",
-      "discovered_evidence": "Crucible v2 typed-graph MCTS probes report held-out exploitability 0.4570 and shared `common_cause` hub min health 0.010 across dual physics (`dyn_a`/`dyn_b`); online forecaster currently holds 1 resolved windows.",
+      "discovered_evidence": "Crucible v2 typed-graph MCTS probes report held-out exploitability 0.4687 and shared `common_cause` hub min health 0.010 across dual physics (`dyn_a`/`dyn_b`); online forecaster currently holds 2 resolved windows.",
       "institutional_action": "Separate vendor stacks and enforce heterogeneous offline manual fallbacks across power, telecom, and interbank clearing so a single shared model outage cannot synchronize cross-sector collapse.",
       "citizen_action": "Avoid routing banking, telecom authentication, and household backups through a single cloud account or device ecosystem."
     }

@@ -2,8 +2,27 @@
   "classification": "CLASS: SYNTHETIC_EXPERIMENT_SIMULATION",
   "archetypes": {
     "archetype_a": {
-      "cumulative_generations": 12,
+      "cumulative_generations": 24,
       "red_elites": [
+        {
+          "shocks": [
+            {
+              "hour": 2,
+              "subsystem": "financial_clearing",
+              "severity": 0.729
+            },
+            {
+              "hour": 39,
+              "subsystem": "power_grid",
+              "severity": 0.177
+            },
+            {
+              "hour": 55,
+              "subsystem": "financial_clearing",
+              "severity": 0.094
+            }
+          ]
+        },
         {
           "shocks": [
             {
@@ -25,6 +44,15 @@
         }
       ],
       "blue_elites": [
+        {
+          "buffer_bonus_hours": {
+            "power_grid": 6.05,
+            "financial_clearing": 17.04,
+            "food_logistics": 0.0,
+            "telecommunications": 0.91
+          },
+          "airgap_hour": 51
+        },
         {
           "buffer_bonus_hours": {
             "power_grid": 6.05,
