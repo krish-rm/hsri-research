@@ -1,43 +1,43 @@
 {
   "classification": "CLASS: SYNTHETIC_EXPERIMENT_SIMULATION",
-  "archetype_key": "archetype_a",
+  "archetype_key": "archetype_c",
   "held_out_suite_size": 5,
   "llm_calls_used": 0,
   "evolved_blue": {
-    "mean_auc_health": 0.08274,
-    "mean_t_half_hours": 17.4,
-    "worst_t_half_hours": 16,
-    "mean_day14_residual": 0.01
+    "mean_auc_health": 0.83598,
+    "mean_t_half_hours": 336.0,
+    "worst_t_half_hours": 336,
+    "mean_day14_residual": 0.6841
   },
   "baselines": {
     "equal_buffer": {
-      "mean_auc_health": 0.07203,
-      "mean_t_half_hours": 12.4,
-      "worst_t_half_hours": 11,
-      "mean_day14_residual": 0.01
+      "mean_auc_health": 0.82743,
+      "mean_t_half_hours": 336.0,
+      "worst_t_half_hours": 336,
+      "mean_day14_residual": 0.672
     },
     "protect_weakest": {
-      "mean_auc_health": 0.08802,
-      "mean_t_half_hours": 17.0,
-      "worst_t_half_hours": 15,
-      "mean_day14_residual": 0.01
+      "mean_auc_health": 0.83906,
+      "mean_t_half_hours": 336.0,
+      "worst_t_half_hours": 336,
+      "mean_day14_residual": 0.6841
     },
     "protect_central": {
-      "mean_auc_health": 0.07083,
-      "mean_t_half_hours": 11.8,
-      "worst_t_half_hours": 10,
-      "mean_day14_residual": 0.01
+      "mean_auc_health": 0.82738,
+      "mean_t_half_hours": 336.0,
+      "worst_t_half_hours": 336,
+      "mean_day14_residual": 0.6715
     },
     "random_search_best": {
-      "mean_auc_health": 0.0811,
-      "mean_t_half_hours": 16.6,
-      "worst_t_half_hours": 16,
-      "mean_day14_residual": 0.01
+      "mean_auc_health": 0.83248,
+      "mean_t_half_hours": 336.0,
+      "worst_t_half_hours": 336,
+      "mean_day14_residual": 0.6768
     }
   },
   "best_baseline_name": "protect_weakest",
-  "best_baseline_auc": 0.08802,
-  "margin_over_best_baseline_auc": -0.00528,
-  "margin_over_best_baseline_t_half_hours": 0.4,
+  "best_baseline_auc": 0.83906,
+  "margin_over_best_baseline_auc": -0.00308,
+  "margin_over_best_baseline_t_half_hours": 0.0,
   "beats_all_baselines": false
 }

@@ -2,7 +2,7 @@
   "classification": "CLASS: SYNTHETIC_EXPERIMENT_SIMULATION",
   "complexity_level": 0,
   "archive_cells_filled": 2,
-  "added_or_improved_this_cycle": 0,
+  "added_or_improved_this_cycle": 1,
   "cells": {
     "low|none|intact|resilient": {
       "cell_key": "low|none|intact|resilient",
@@ -12,12 +12,12 @@
         "intact",
         "resilient"
       ],
-      "env_id": "gen_archetype_c_c0_s147",
-      "seed": 147,
+      "env_id": "gen_archetype_b_c0_s150",
+      "seed": 150,
       "complexity_level": 0,
-      "champion_auc": 0.86282,
-      "baseline_auc": 0.80772,
-      "regret": 0.0551
+      "champion_auc": 0.31201,
+      "baseline_auc": 0.24932,
+      "regret": 0.06269
     },
     "low|none|strained|resilient": {
       "cell_key": "low|none|strained|resilient",

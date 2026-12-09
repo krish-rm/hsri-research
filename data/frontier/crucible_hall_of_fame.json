@@ -66,8 +66,27 @@
       "worst_case_blue_t_half_hours": 19
     },
     "archetype_c": {
-      "cumulative_generations": 12,
+      "cumulative_generations": 24,
       "red_elites": [
+        {
+          "shocks": [
+            {
+              "hour": 40,
+              "subsystem": "financial_clearing",
+              "severity": 0.339
+            },
+            {
+              "hour": 46,
+              "subsystem": "financial_clearing",
+              "severity": 0.145
+            },
+            {
+              "hour": 65,
+              "subsystem": "financial_clearing",
+              "severity": 0.516
+            }
+          ]
+        },
         {
           "shocks": [
             {
@@ -89,6 +108,15 @@
         }
       ],
       "blue_elites": [
+        {
+          "buffer_bonus_hours": {
+            "power_grid": 0.0,
+            "financial_clearing": 24.0,
+            "food_logistics": 0.0,
+            "telecommunications": 0.0
+          },
+          "airgap_hour": 66
+        },
         {
           "buffer_bonus_hours": {
             "power_grid": 2.73,
