@@ -1,7 +1,7 @@
 # Humanity Superintelligence Readiness Index (HSRI) 2.0
 ### Measuring Whether Societies Can Verify Facts, Govern Fast AI, and Run Essential Systems Offline
 
-A public, open-science benchmark, multi-language interactive web platform, and reproducible modeling codebase hosted at **[humanityreadiness.org](https://humanityreadiness.org/)**. HSRI investigates whether individuals, public institutions, and nations can keep critical services running, spot machine errors or synthetic deception, and maintain accountable human oversight as autonomous AI systems scale.
+A public, open-science benchmark, multi-language interactive web platform, and reproducible modeling codebase hosted at **[Humanity Readiness](https://humanityreadiness.org/)** (`humanityreadiness.org`). HSRI investigates whether individuals, public institutions, and nations can keep critical services running, spot machine errors or synthetic deception, and maintain accountable human oversight as autonomous AI systems scale.
 
 [![Status: v2.0.0 Sovereign Sentinel](https://img.shields.io/badge/Status-v2.0.0%20Release-blue.svg)](https://github.com/krish-rm/hsri-research)
 [![Coverage: 148 Countries](https://img.shields.io/badge/Countries-148%20Studied%20(39%20Scored)-teal.svg)](https://humanityreadiness.org/countries/)
@@ -29,7 +29,7 @@ Most AI rankings only measure how fast a country buys chips or deploys software 
 
 ## Live Web Portal Directory (`191` Static Pages · `14` Languages)
 
-Live site: **[https://humanityreadiness.org/](https://humanityreadiness.org/)** (available in `EN, ES, AR [RTL], ZH, HI, FR, PT, BN, RU, ID, JA, DE, KO, SW`; machine-readable guide at [`llms.txt`](https://humanityreadiness.org/llms.txt))
+Live site: **[Humanity Readiness](https://humanityreadiness.org/)** (`https://humanityreadiness.org/`, available in `EN, ES, AR [RTL], ZH, HI, FR, PT, BN, RU, ID, JA, DE, KO, SW`; machine-readable guide at [`llms.txt`](https://humanityreadiness.org/llms.txt))
 
 | Surface | URL | What Visitors Do There |
 |---|---|---|
