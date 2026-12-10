@@ -1,0 +1,59 @@
+[
+  {
+    "proposal_id": "PR-20261210",
+    "date": "2026-12-10",
+    "branch_name": "autonomous/proposal-2026-12-10",
+    "module_rel_path": "autonomous/experiments/exp_frontier_20261210.py",
+    "test_rel_path": "tests/test_autonomous_exp_20261210.py",
+    "summary": "Tier B self-play regression benchmark for archetype_b (airgap=30h, cliff=120h).",
+    "verification_passed": true,
+    "failures": []
+  },
+  {
+    "proposal_id": "PLG-20261210_SHOCK_SCENARIO",
+    "spec_id": "SPEC-20261210-shock_scenario",
+    "kind": "shock_scenario",
+    "date": "2026-12-10",
+    "branch_name": "autonomous/plugin-2026-12-10",
+    "module_rel_path": "autonomous/plugins/plugin_20261210_shock_scenario.py",
+    "test_rel_path": "tests/test_autonomous_plugin_20261210_shock_scenario.py",
+    "summary": "Compiled shock_scenario plugin stress-testing shared automation hub isolation on archetype_b (airgap_step=4, common_cause_min=0.010).",
+    "verification_passed": true,
+    "failures": [],
+    "spec": {
+      "spec_id": "SPEC-20261210-shock_scenario",
+      "kind": "shock_scenario",
+      "date": "2026-12-10",
+      "archetype_key": "archetype_b",
+      "shock_actions": [
+        {
+          "step": 1,
+          "node_idx": 8,
+          "severity": 0.45
+        },
+        {
+          "step": 2,
+          "node_idx": 1,
+          "severity": 0.4
+        },
+        {
+          "step": 4,
+          "node_idx": 0,
+          "severity": 0.35
+        }
+      ],
+      "blue_weights": [
+        -3.0,
+        -1.0,
+        -2.0,
+        -1.5,
+        -2.5,
+        2.0
+      ],
+      "temperature": 1.0,
+      "airgap_step": 4,
+      "expected_min_auc": 0.05,
+      "rationale": "Compiled shock_scenario plugin stress-testing shared automation hub isolation on archetype_b (airgap_step=4, common_cause_min=0.010)."
+    }
+  }
+]
