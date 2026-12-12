@@ -1,0 +1,971 @@
+{
+  "iso": "CRI",
+  "countryName": "Costa Rica",
+  "countryTradition": {
+    "traditionLabel": {
+      "en": "Green Hydro Commons & SINABI Archives",
+      "es": "Red hidroeléctrica verde y red SINABI",
+      "ar": "الشبكة الخضراء ومشاع المكتبات بكوستاريكا"
+    },
+    "era": "living",
+    "originRegion": {
+      "en": "Costa Rica",
+      "es": "Costa Rica",
+      "ar": "كوستاريكا"
+    },
+    "originNote": {
+      "en": "Costa Rica blends watershed conservation, nearly 100% renewable hydro-geothermal grids, and democratic education with MINAE stewardship and SINABI libraries.",
+      "es": "Costa Rica une protección de cuencas, red renovable hidro-geotérmica y educación cívica con MINAE y bibliotecas SINABI.",
+      "ar": "تجمع كوستاريكا بين حماية مستجمعات المياه وشبكات الطاقة المتجددة والتعليم المدني مع وزارة البيئة وشبكة المكتبات."
+    },
+    "sources": [
+      {
+        "title": "MINAE Ministry of Environment and Energy Costa Rica",
+        "url": "https://www.minae.go.cr/",
+        "note": "Stewarding cloud-forest watersheds, geothermal power, and biodiversity corridors."
+      },
+      {
+        "title": "SINABI National Library System Costa Rica",
+        "url": "https://www.sinabi.go.cr/",
+        "note": "Providing free nationwide access to digitized Costa Rican archives, literature, and rural libraries."
+      }
+    ]
+  },
+  "domains": {
+    "mysteries": {
+      "id": "cri-mysteries",
+      "door": "mysteries",
+      "icon": "chalkboard",
+      "doorTitle": {
+        "en": "Open Problems",
+        "es": "Problemas Abiertos",
+        "ar": "مشكلات مفتوحة"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Green Hydro Commons & SINABI Archives",
+        "es": "Red hidroeléctrica verde y red SINABI",
+        "ar": "الشبكة الخضراء ومشاع المكتبات بكوستاريكا"
+      },
+      "chipTitle": {
+        "en": "Verify cloud-forest climate, biodiversity, and clean-grid baselines",
+        "es": "Validar bosques nubosos, clima y red limpia en MINAE",
+        "ar": "التحقق المفتوح من مناخ الغابات السحابية والطاقة النظيفة"
+      },
+      "title": {
+        "en": "Cloud Forest & Clean Grid Science: biodiversity verified",
+        "es": "Bosque nuboso y red limpia: ecología verificada",
+        "ar": "علوم الغابة السحابية والشبكة النظيفة: تحقق بيئي شفاف"
+      },
+      "summary": {
+        "en": "Montane cloud forests, volcanic geothermal fields, and El Niño drought swings alter hydroelectric river reserves rapidly — rough global apps overlook micro-basins.",
+        "es": "Bosques nubosos, campos geotérmicos y sequías de El Niño alteran caudales rápido — modelos globales omiten microcuencas.",
+        "ar": "تتأثر غابات الضباب والحقول الحرارية وجفاف النينو بسرعة — وتُغفل النماذج العامة الأحواض الدقيقة."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Context-Only Coverage: 4 of 9 readiness flags are tracked across Costa Rica; empirical cross-cohort rating remains open.",
+        "es": "Cobertura contextual: 4 de 9 señales observadas en Costa Rica; la nota comparativa completa sigue sin asignarse.",
+        "ar": "تغطية سياقية: رُصدت 4 من 9 إشارات جاهزية في كوستاريكا، ويبقى التصنيف الرقمي المقارن مفتوحاً."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "discernment",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "Open MINAE watershed indicators paired with SINABI historical climate series",
+          "es": "Indicadores abiertos de cuencas MINAE junto a series históricas en SINABI",
+          "ar": "مؤشرات الأحواض المفتوحة مقترنة بالسلاسل التاريخية في المكتبة الوطنية"
+        },
+        "safeguardChecklistIdx": 2
+      },
+      "atlasRefs": [
+        "SC-06",
+        "SC-14"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto matches a Guanacaste dry-forest hydro reservoir chart beside physical park ranger rain gauges and SINABI weather logs.",
+          "es": "Toto coteja un gráfico hídrico en Guanacaste con pluviómetros físicos de guardaparques y registros históricos SINABI.",
+          "ar": "يقارن توتو رسوم خزان مائي في غواناكاستي بمقاييس المطر الميدانية لحراس الغابات وسجلات المكتبة."
+        },
+        "totoLine": {
+          "en": "Toto: Park rain logs verified dry-season curves.",
+          "es": "Toto: Pluviómetros de parque validaron sequía.",
+          "ar": "توتو: سجلات المتنزه تحققت من منحنيات الجفاف."
+        },
+        "transcript": {
+          "en": "Toto matches a Guanacaste dry-forest hydro reservoir chart beside physical park ranger rain gauges and SINABI weather logs.",
+          "es": "Toto coteja un gráfico hídrico en Guanacaste con pluviómetros físicos de guardaparques y registros históricos SINABI.",
+          "ar": "يقارن توتو رسوم خزان مائي في غواناكاستي بمقاييس المطر الميدانية لحراس الغابات وسجلات المكتبة."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Generic travel and energy calculators advertise instant carbon offsets cleanly without testing real local biodiversity and creek replenishment.",
+          "es": "Calculadoras comerciales prometen compensaciones instantáneas sin comprobar reposición real de cuencas y bosque.",
+          "ar": "تَعِد حاسبات تجارية بتعويض فوري للكربون دون اختبار التجدد الفعلي للأحواض والتنوع الحيوي."
+        },
+        "transcript": {
+          "en": "Generic travel and energy calculators advertise instant carbon offsets cleanly without testing real local biodiversity and creek replenishment.",
+          "es": "Calculadoras comerciales prometen compensaciones instantáneas sin comprobar reposición real de cuencas y bosque.",
+          "ar": "تَعِد حاسبات تجارية بتعويض فوري للكربون دون اختبار التجدد الفعلي للأحواض والتنوع الحيوي."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do Costa Rican rangers, hydro engineers, and librarians keep conservation claims rooted in verifiable evidence?",
+          "es": "¿Cómo mantienen guardaparques, ingenieros y bibliotecarios costarricenses sus datos ecológicos verificables?",
+          "ar": "كيف يحافظ حراس الغابات ومهندسو المياه وأمناء المكتبات على موثوقية البيانات البيئية؟"
+        },
+        "transcript": {
+          "en": "How do Costa Rican rangers, hydro engineers, and librarians keep conservation claims rooted in verifiable evidence?",
+          "es": "¿Cómo mantienen guardaparques, ingenieros y bibliotecarios costarricenses sus datos ecológicos verificables?",
+          "ar": "كيف يحافظ حراس الغابات ومهندسو المياه وأمناء المكتبات على موثوقية البيانات البيئية؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Cross-verify forest cover, watershed, and clean-energy baselines at minae.go.cr.",
+              "es": "Contrastar bosques, cuencas y datos limpios directamente en minae.go.cr.",
+              "ar": "مطابقة بيانات الغابات والأحواض والطاقة النظيفة مباشرة في minae.go.cr."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Anchor regional ecological histories inside open archives at sinabi.go.cr.",
+              "es": "Anclar historias ecológicas regionales dentro de archivos abiertos en sinabi.go.cr.",
+              "ar": "ربط التاريخ البيئي الإقليمي بالأرشيفات المفتوحة في sinabi.go.cr."
+            },
+            "light": "Wisdom",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Include community ASADA rural water boards in reviewing basin drought updates.",
+              "es": "Incluir acueductos comunales ASADAS al validar planes de sequía por cuenca.",
+              "ar": "إشراك هيئات المياه القروية المجتمعية في مراجعة خطط الجفاف."
+            },
+            "light": "Fairness",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Pairing Costa Rica's grassroots ASADA water boards with MINAE science and SINABI records anchors conservation in daily proof.",
+          "es": "Unir acueductos comunales ASADAS con ciencia MINAE y archivos SINABI ancla la conservación en pruebas reales.",
+          "ar": "يُرسخ اقتران مجالس المياه المحلية بالعلوم والوثائق الحفاظَ البيئي في أدلة ملموسة."
+        },
+        "actionCardTitle": {
+          "en": "Verify environmental & heritage records via MINAE & SINABI",
+          "es": "Consulta ambiente abierto en minae.go.cr y archivos SINABI",
+          "ar": "تحقق من البيئة والتراث المفتوح عبر MINAE وSINABI"
+        },
+        "actionCardStep": {
+          "en": "Inspect official environmental policies at minae.go.cr and historical Costa Rican journals & books at sinabi.go.cr.",
+          "es": "Revisa políticas ambientales oficiales en minae.go.cr y prensa e historia costarricense abierta en sinabi.go.cr.",
+          "ar": "تفحص السياسات البيئية الرسمية في minae.go.cr والصحافة والكتب التاريخية في sinabi.go.cr."
+        },
+        "pledgeLabel": {
+          "en": "I'll verify ecological claims on MINAE & SINABI",
+          "es": "Contrastaré cifras ecológicas directo en MINAE y SINABI",
+          "ar": "سأتحقق من المؤشرات البيئية عبر MINAE وSINABI"
+        },
+        "transcript": {
+          "en": "Pairing Costa Rica's grassroots ASADA water boards with MINAE science and SINABI records anchors conservation in daily proof.",
+          "es": "Unir acueductos comunales ASADAS con ciencia MINAE y archivos SINABI ancla la conservación en pruebas reales.",
+          "ar": "يُرسخ اقتران مجالس المياه المحلية بالعلوم والوثائق الحفاظَ البيئي في أدلة ملموسة."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "MINAE environmental stewardship portals and SINABI nationwide libraries maintain open civic transparency today.",
+          "es": "Portales MINAE y red nacional de bibliotecas SINABI mantienen hoy transparencia cívica abierta en todo el país.",
+          "ar": "تواصل بوابات البيئة وشبكة المكتبات الوطنية اليوم الشفافية المدنية المفتوحة."
+        },
+        "observedMetric": null,
+        "source": "MINAE Environmental & Clean Grid Portal",
+        "sourceUrl": "https://www.minae.go.cr/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "MINAE Environmental & Clean Grid Portal",
+          "url": "https://www.minae.go.cr/",
+          "note": "Coordinating watershed payment stewardship, parks, and clean electricity."
+        },
+        {
+          "title": "SINABI Historical & Press Repository",
+          "url": "https://www.sinabi.go.cr/",
+          "note": "Delivering free digitized municipal and natural history archives."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Costa Rica civic & scholarly review",
+        "es": "Abierto a revisión cívica en Costa Rica",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Costa Rica"
+      },
+      "status": "review_open"
+    },
+    "gadgets": {
+      "id": "cri-gadgets",
+      "door": "gadgets",
+      "icon": "pocket",
+      "doorTitle": {
+        "en": "Everyday Technologies",
+        "es": "Tecnologías Cotidianas",
+        "ar": "تقنيات يومية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Green Hydro Commons & SINABI Archives",
+        "es": "Red hidroeléctrica verde y red SINABI",
+        "ar": "الشبكة الخضراء ومشاع المكتبات بكوستاريكا"
+      },
+      "chipTitle": {
+        "en": "Keep ASADA rural water systems, clinics, and transit steady in storms",
+        "es": "Acueductos ASADAS, clínicas y transporte firmes offline",
+        "ar": "استمرار شبكات المياه المجتمعية والعيادات والنقل في العواصف"
+      },
+      "title": {
+        "en": "ASADA Water Boards & EBAIS Clinics: rural off-grid poise",
+        "es": "Acueductos ASADAS y EBAIS: firmeza comunal",
+        "ar": "مجالس المياه والعيادات الأولية: متانة قروية موثوقة"
+      },
+      "summary": {
+        "en": "EBAIS primary clinics and contactless buses glide smoothly around San José — while heavy Caribbean/Pacific rains cut mountain roads and cloud telecom links.",
+        "es": "Clínicas EBAIS y buses operan ágil en el valle — mientras lluvias del Caribe y Pacífico cortan rutas y enlaces de nube.",
+        "ar": "تعمل العيادات الأولية والحافلات بسلاسة في العاصمة — بينما تقطع أمطار الكاريبي والهادئ الطرق الجبلية والاتصالات."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Enabling Infrastructure is tracked among Costa Rica's 4/9 context flags; community ASADA water gravity pipes hold strong without cloud power.",
+        "es": "Infraestructura integra 4/9 señales en Costa Rica; tuberías por gravedad ASADAS sostienen agua comunal aun sin red eléctrica.",
+        "ar": "تندرج البنية التحتية ضمن الإشارات الأربع؛ وتعمل شبكات المياه الجاذبية المجتمعية بكفاءة دون اعتماد على السحابة."
+      },
+      "shadowTag": "Dependence",
+      "binding": {
+        "primary": "t_half",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "Gravity-fed ASADA water intakes, EBAIS clinic solar batteries, and colón cash",
+          "es": "Tomas hídricas por gravedad ASADAS, baterías EBAIS y efectivo en colones",
+          "ar": "مآخذ مياه تعمل بالجاذبية وبطاريات شمسية للعيادات ونقد بالكولون"
+        },
+        "safeguardChecklistIdx": 0
+      },
+      "atlasRefs": [
+        "SC-19",
+        "SC-20"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto tests a Talamanca rural EBAIS clinic switching cleanly to rooftop solar power and paper patient charts during a mountain storm outage.",
+          "es": "Toto prueba una clínica EBAIS en Talamanca operando con energía solar y fichas físicas tras cortes por lluvia.",
+          "ar": "يتفحص توتو عيادةً في تالامانكا تتحول بسلاسة للطاقة الشمسية والسجلات الورقية أثناء انقطاع الكهرباء بالعاصفة."
+        },
+        "totoLine": {
+          "en": "Toto: Solar EBAIS clinic & gravity water held calm.",
+          "es": "Toto: EBAIS solar y agua por gravedad sostuvieron calma.",
+          "ar": "توتو: العيادة الشمسية ومياه الجاذبية حفظتا الهدوء."
+        },
+        "transcript": {
+          "en": "Toto tests a Talamanca rural EBAIS clinic switching cleanly to rooftop solar power and paper patient charts during a mountain storm outage.",
+          "es": "Toto prueba una clínica EBAIS en Talamanca operando con energía solar y fichas físicas tras cortes por lluvia.",
+          "ar": "يتفحص توتو عيادةً في تالامانكا تتحول بسلاسة للطاقة الشمسية والسجلات الورقية أثناء انقطاع الكهرباء بالعاصفة."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "App-only transit ticketing or remote water-meter shutoffs confuse elder bus riders and mountain towns when rainstorms rattle cell masts.",
+          "es": "Cobros únicamente por app o válvulas remotas complican a mayores en bus y pueblos serranos al caer antenas.",
+          "ar": "تُربك تذاكر التطبيقات وحدها والصمامات البعيدة كبارَ السن وبلدات الجبال عند تعطل الأبراج."
+        },
+        "transcript": {
+          "en": "App-only transit ticketing or remote water-meter shutoffs confuse elder bus riders and mountain towns when rainstorms rattle cell masts.",
+          "es": "Cobros únicamente por app o válvulas remotas complican a mayores en bus y pueblos serranos al caer antenas.",
+          "ar": "تُربك تذاكر التطبيقات وحدها والصمامات البعيدة كبارَ السن وبلدات الجبال عند تعطل الأبراج."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do Costa Rican EBAIS clinics and community ASADA water stewards guarantee smooth care off-grid?",
+          "es": "¿Cómo aseguran clínicas EBAIS y acueductos comunales ASADAS servicio continuo sin enlace de red?",
+          "ar": "كيف تضمن العيادات الأولية ومجالس المياه المجتمعية استمرار الخدمة دون شبكة؟"
+        },
+        "transcript": {
+          "en": "How do Costa Rican EBAIS clinics and community ASADA water stewards guarantee smooth care off-grid?",
+          "es": "¿Cómo aseguran clínicas EBAIS y acueductos comunales ASADAS servicio continuo sin enlace de red?",
+          "ar": "كيف تضمن العيادات الأولية ومجالس المياه المجتمعية استمرار الخدمة دون شبكة؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Equip mountain EBAIS clinics and ASADA tanks with solar batteries and paper charts.",
+              "es": "Dotar EBAIS rurales y tanques ASADAS con baterías solares y registros impresos.",
+              "ar": "تجهيز العيادات الريفية وخزانات المياه ببطاريات شمسية وسجلات مطبوعة."
+            },
+            "light": "Fairness",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Preserve Costa Rican colón banknote and coin acceptance alongside bus cards.",
+              "es": "Conservar billetes y monedas en colones en todo autobús y comercio junto a tarjetas.",
+              "ar": "الإبقاء على قبول الأوراق والعملات النقدية في الحافلات والمتاجر بجانب البطاقات."
+            },
+            "light": "Capability",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Sustain free public library community terminals across sixty SINABI branches.",
+              "es": "Mantener terminales gratuitas y salas abiertas en la red de sesenta bibliotecas SINABI.",
+              "ar": "صيانة نقاط الوصول المجانية والقاعات المفتوحة عبر شبكة المكتبات."
+            },
+            "light": "Clarity",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Gravity water intakes managed by elected village ASADA neighbors plus solar EBAIS clinics make resilience neighborly.",
+          "es": "Acueductos comunales por gravedad ASADAS junto a clínicas EBAIS solares vuelven vecinal la resiliencia.",
+          "ar": "تجعل شبكات المياه بالجاذبية المدارة مجتمعياً مع العيادات الشمسية الصمودَ عملاً أهلياً متيناً."
+        },
+        "actionCardTitle": {
+          "en": "Keep family health book, colones & battery radio dry",
+          "es": "Guarda libreta médica, colones pequeños y radio a pilas",
+          "ar": "احتفظ بالدفتر الصحي والكولونات الصغيرة وراديو البطاريات"
+        },
+        "actionCardStep": {
+          "en": "Keep printed EBAIS medical notes, small Costa Rican colón bills, emergency drinking water, and a flashlight radio handy.",
+          "es": "Guarda notas médicas EBAIS impresas, billetes menores en colones, agua y radio-linterna en casa.",
+          "ar": "احتفظ بملاحظاتك الطبية المطبوعة ونقود صغيرة ومياه وراديو بمصباح بالمنزل."
+        },
+        "pledgeLabel": {
+          "en": "I'll support ASADA gravity water & EBAIS solar care",
+          "es": "Apoyaré agua comunal ASADAS y clínicas EBAIS solares",
+          "ar": "سأدعم مياه الجاذبية المجتمعية وعيادات الطاقة الشمسية"
+        },
+        "transcript": {
+          "en": "Gravity water intakes managed by elected village ASADA neighbors plus solar EBAIS clinics make resilience neighborly.",
+          "es": "Acueductos comunales por gravedad ASADAS junto a clínicas EBAIS solares vuelven vecinal la resiliencia.",
+          "ar": "تجعل شبكات المياه بالجاذبية المدارة مجتمعياً مع العيادات الشمسية الصمودَ عملاً أهلياً متيناً."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "MINAE watershed guidelines and SINABI local libraries foster neighborhood self-reliance across all seven provinces today.",
+          "es": "Guías MINAE y bibliotecas locales SINABI fomentan hoy autosuficiencia vecinal en las siete provincias.",
+          "ar": "تُعزز إرشادات البيئة والمكتبات المحلية اليوم الاعتمادَ المجتمعي في المحافظات السبع."
+        },
+        "observedMetric": null,
+        "source": "MINAE Community Water & ASADA Craft",
+        "sourceUrl": "https://www.minae.go.cr/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "MINAE Community Water & ASADA Craft",
+          "url": "https://www.minae.go.cr/",
+          "note": "Empowering elected local water associations across rural villages."
+        },
+        {
+          "title": "SINABI Rural Library Network",
+          "url": "https://www.sinabi.go.cr/",
+          "note": "Providing accessible neighborhood hubs free of commercial app barriers."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Costa Rica civic & scholarly review",
+        "es": "Abierto a revisión cívica en Costa Rica",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Costa Rica"
+      },
+      "status": "review_open"
+    },
+    "epic": {
+      "id": "cri-epic",
+      "door": "epic",
+      "icon": "eye",
+      "doorTitle": {
+        "en": "Transformative Powers",
+        "es": "Poderes Transformadores",
+        "ar": "قدرات تحولية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Green Hydro Commons & SINABI Archives",
+        "es": "Red hidroeléctrica verde y red SINABI",
+        "ar": "الشبكة الخضراء ومشاع المكتبات بكوستاريكا"
+      },
+      "chipTitle": {
+        "en": "Guide eco-tourism, biotech, farmers, and office workers fairly",
+        "es": "Guiar ecoturismo, biotecnología, campo y oficinas con equidad",
+        "ar": "تمكين السياحة البيئية والتقنية الحيوية والمزارعين والموظفين بإنصاف"
+      },
+      "title": {
+        "en": "Pura Vida Green Skills: bridging farms & high-tech cleanly",
+        "es": "Oficios Verdes Pura Vida: campo y alta tecnología",
+        "ar": "مهارات التوازن الأخضر: جسر بين الزراعة والتقنية المتقدمة"
+      },
+      "summary": {
+        "en": "Medical-device assembly, bilingual service hubs, and automated eco-tourism platforms evolve quickly across the Central Valley and coasts.",
+        "es": "Dispositivos médicos, servicios bilingües y plataformas turísticas cambian rápido del Valle Central a las costas.",
+        "ar": "تتطور صناعة الأجهزة الطبية والخدمات ثنائية اللغة ومنصات السياحة بسرعة بين الوادي الأوسط والسواحل."
+      },
+      "honestyLabel": "Possible soon",
+      "honestyNote": {
+        "en": "Costa Rica holds 4/9 flags including Decision Agency; connecting democratic environmental education with clean-tech skills spreads opportunity broadly.",
+        "es": "Costa Rica suma 4/9 señales incluida Agencia; unir educación ambiental democrática con oficios limpios reparte frutos.",
+        "ar": "تحمل كوستاريكا 4 من 9 إشارات تشمل وكالة القرار؛ ويُوسّع ربط التعليم البيئي بالتأهيل النظيف الفرصَ للجميع."
+      },
+      "shadowTag": "Control",
+      "binding": {
+        "primary": "p8_post_labor",
+        "secondary": "governance",
+        "dependencyLabel": {
+          "en": "Transparent bilingual work appeals plus rural clean-grid & agro-ecology training",
+          "es": "Apelación laboral clara más formación rural en agroecología y redes limpias",
+          "ar": "حق مراجعة مهني واضح مع تدريب ريفي في الزراعة البيئية والشبكات النظيفة"
+        },
+        "safeguardChecklistIdx": 4
+      },
+      "atlasRefs": [
+        "SC-09",
+        "SC-12"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto watches a Cartago potato grower and a Liberia solar technician join community workshops comparing seasonal yields openly.",
+          "es": "Toto ve a un agricultor de Cartago y una técnica solar en Liberia compartir talleres con registros estacionales claros.",
+          "ar": "يشاهد توتو مزارعاً في كارتاغو وفنية طاقة في ليبيريا يتشاركان ورشة ببيانات موسمية واضحة."
+        },
+        "totoLine": {
+          "en": "Toto: Green workshops linked hills & plains smoothly.",
+          "es": "Toto: Talleres verdes unieron valles y costas.",
+          "ar": "توتو: الورش الخضراء وصلت الوديان بالسواحل."
+        },
+        "transcript": {
+          "en": "Toto watches a Cartago potato grower and a Liberia solar technician join community workshops comparing seasonal yields openly.",
+          "es": "Toto ve a un agricultor de Cartago y una técnica solar en Liberia compartir talleres con registros estacionales claros.",
+          "ar": "يشاهد توتو مزارعاً في كارتاغو وفنية طاقة في ليبيريا يتشاركان ورشة ببيانات موسمية واضحة."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Global hotel booking algorithms extract heavy commissions from family cabanas while opaque productivity trackers stress service staff.",
+          "es": "Algoritmos turísticos globales absorben comisiones de cabinas familiares mientras métricas opacas presionan oficinas.",
+          "ar": "تقتطع خوارزميات الحجز العالمية عمولات ثقيلة من النُزُل العائلية وتضغط مقاييس مغلقة على الموظفين."
+        },
+        "transcript": {
+          "en": "Global hotel booking algorithms extract heavy commissions from family cabanas while opaque productivity trackers stress service staff.",
+          "es": "Algoritmos turísticos globales absorben comisiones de cabinas familiares mientras métricas opacas presionan oficinas.",
+          "ar": "تقتطع خوارزميات الحجز العالمية عمولات ثقيلة من النُزُل العائلية وتضغط مقاييس مغلقة على الموظفين."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How can Costa Rica's green reputation protect family eco-lodges, farmers, and bilingual youth together?",
+          "es": "¿Cómo protege el sello verde costarricense a cabinas familiares, campesinos y jóvenes bilingües?",
+          "ar": "كيف تحمي السمعة الخضراء لكوستاريكا النُزُل العائلية والمزارعين والشباب ثنائي اللغة معاً؟"
+        },
+        "transcript": {
+          "en": "How can Costa Rica's green reputation protect family eco-lodges, farmers, and bilingual youth together?",
+          "es": "¿Cómo protege el sello verde costarricense a cabinas familiares, campesinos y jóvenes bilingües?",
+          "ar": "كيف تحمي السمعة الخضراء لكوستاريكا النُزُل العائلية والمزارعين والشباب ثنائي اللغة معاً؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Foster regional co-op eco-tourism portals keeping earnings inside coastal towns.",
+              "es": "Impulsar portales cooperativos locales de ecoturismo dejando ingresos en pueblos.",
+              "ar": "تعزيز منصات سياحة بيئية تعاونية تُبقي العوائد داخل البلدات الساحلية."
+            },
+            "light": "Fairness",
+            "shadow": "Power"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Require plain Spanish appeal rights inside automated hiring, shift, and credit scores.",
+              "es": "Exigir derecho de revisión claro en español en empleo, turnos y crédito.",
+              "ar": "إلزام حق التفسير والمراجعة بالإسبانية الواضحة في العمل والائتمان."
+            },
+            "light": "Clarity",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Expand vocational bridges into solar microgrids, biotech QA, and park restoration.",
+              "es": "Ampliar puentes técnicos en microrredes solares, calidad biomédica y conservación.",
+              "ar": "توسيع مسارات التأهيل في الشبكات الشمسية وضبط الجودة الحيوية وحفظ المتنزهات."
+            },
+            "light": "Capability",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Channeling peace dividends cleanly into rural co-op skills ensures high-tech zones never drift away from country towns.",
+          "es": "Invertir dividendos de paz en oficios cooperativos rurales evita que zonas francas se alejen de los pueblos.",
+          "ar": "يمنع توجيه العوائد إلى مهارات التعاونيات الريفية انفصالَ المناطق التقنية عن البلدات."
+        },
+        "actionCardTitle": {
+          "en": "Explore free environmental & civic study resources",
+          "es": "Explora formación ambiental y cívica abierta en SINABI y MINAE",
+          "ar": "استكشف الموارد المعرفية والبيئية المفتوحة في SINABI وMINAE"
+        },
+        "actionCardStep": {
+          "en": "Browse free books and civic history at sinabi.go.cr alongside sustainability guides published by MINAE at minae.go.cr.",
+          "es": "Consulta libros gratuitos e historia cívica en sinabi.go.cr junto a guías de sostenibilidad en minae.go.cr.",
+          "ar": "تصفح الكتب المجانية والتاريخ المدني في sinabi.go.cr وأدلة الاستدامة في minae.go.cr."
+        },
+        "pledgeLabel": {
+          "en": "I'll back co-op eco-tourism & rural green training",
+          "es": "Apoyaré ecoturismo cooperativo y capacitación verde rural",
+          "ar": "سأدعم السياحة التعاونية والتدريب الأخضر الريفي"
+        },
+        "transcript": {
+          "en": "Channeling peace dividends cleanly into rural co-op skills ensures high-tech zones never drift away from country towns.",
+          "es": "Invertir dividendos de paz en oficios cooperativos rurales evita que zonas francas se alejen de los pueblos.",
+          "ar": "يمنع توجيه العوائد إلى مهارات التعاونيات الريفية انفصالَ المناطق التقنية عن البلدات."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Possible soon",
+        "reason": {
+          "en": "SINABI digital libraries and MINAE sustainability campaigns anchor lifelong ecological citizenship nationwide today.",
+          "es": "Bibliotecas digitales SINABI y campañas MINAE sostienen hoy ciudadanía ecológica continua en toda la nación.",
+          "ar": "تُرسخ مكتبات SINABI وحملات الوزارة اليوم المواطنة البيئية المستدامة."
+        },
+        "observedMetric": null,
+        "source": "SINABI Digital Civic Learning",
+        "sourceUrl": "https://www.sinabi.go.cr/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "SINABI Digital Civic Learning",
+          "url": "https://www.sinabi.go.cr/",
+          "note": "Providing open literacy resources connecting rural farmers, youth, and educators."
+        },
+        {
+          "title": "MINAE Sustainable Development Outreach",
+          "url": "https://www.minae.go.cr/",
+          "note": "Supporting green enterprise and biodiversity stewardship training locally."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Costa Rica civic & scholarly review",
+        "es": "Abierto a revisión cívica en Costa Rica",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Costa Rica"
+      },
+      "status": "review_open"
+    },
+    "movie": {
+      "id": "cri-movie",
+      "door": "movie",
+      "icon": "frame",
+      "doorTitle": {
+        "en": "Culture & Creativity",
+        "es": "Cultura y Creatividad",
+        "ar": "الثقافة والإبداع"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Green Hydro Commons & SINABI Archives",
+        "es": "Red hidroeléctrica verde y red SINABI",
+        "ar": "الشبكة الخضراء ومشاع المكتبات بكوستاريكا"
+      },
+      "chipTitle": {
+        "en": "Preserve Bribri, Cabécar, Limonense Creole & SINABI literary memory",
+        "es": "Cuidar lenguas bribri, cabécar, criollo y archivos SINABI",
+        "ar": "حفظ لغات البريبري والكابيكار والكريول وأرشيف المكتبة الوطنية"
+      },
+      "title": {
+        "en": "SINABI & Indigenous Chorus: living Tico voices intact",
+        "es": "SINABI y voces nativas: memoria tica fiel",
+        "ar": "شبكة المكتبات والأصوات الأصلية: ذاكرة كوستاريكية حية"
+      },
+      "summary": {
+        "en": "Generic models ignore Bribri, Cabécar, Maleku, and Limón Mekatelyu English Creole while flattening distinctive Tico literary idioms.",
+        "es": "Motores genéricos ignoran lenguas bribri, cabécar, maleku y criollo limonense mientras borran modismos ticos literarios.",
+        "ar": "تُهمل الأدوات العامة لغات البريبري والكابيكار وكريول ليمون وتطمس التعابير الأدبية المحلية."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "SINABI (sinabi.go.cr) operates Costa Rica's open Hemeroteca, digitized classics, and provincial reading heritage free to every resident.",
+        "es": "SINABI (sinabi.go.cr) ofrece hemeroteca abierta, clásicos digitalizados y fondos provinciales libres a todo residente.",
+        "ar": "تُشغّل شبكة سينابي (sinabi.go.cr) الأرشيف الصحفي المفتوح والكلاسيكيات والتراث الإقليمي مجاناً للجميع."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "discernment",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "SINABI primary digitized press alongside Talamanca & Caribbean elder consent",
+          "es": "Prensa digitalizada primaria SINABI junto al permiso de mayores de Talamanca y Limón",
+          "ar": "أرشيف الصحافة الرقمية الأولي مقترناً بموافقة كبار السن في تالامانكا وليمون"
+        },
+        "safeguardChecklistIdx": 2
+      },
+      "atlasRefs": [
+        "SC-17",
+        "SC-18"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto verifies an old Limón Caribbean calypso history and Joaquín García Monge essay directly inside SINABI open digital archives.",
+          "es": "Toto verifica historia del calipso limonense y un ensayo de Joaquín García Monge directo en archivos abiertos SINABI.",
+          "ar": "يتحقق توتو من تاريخ الكاليبسو الكاريبي في ليمون ومقال أدبي أصيل مباشرة داخل أرشيف سينابي المفتوح."
+        },
+        "totoLine": {
+          "en": "Toto: Limón calypso & literary essays matched SINABI.",
+          "es": "Toto: Calipso limonense y ensayos validados en SINABI.",
+          "ar": "توتو: تراث ليمون والمقالات موثقة في سينابي."
+        },
+        "transcript": {
+          "en": "Toto verifies an old Limón Caribbean calypso history and Joaquín García Monge essay directly inside SINABI open digital archives.",
+          "es": "Toto verifica historia del calipso limonense y un ensayo de Joaquín García Monge directo en archivos abiertos SINABI.",
+          "ar": "يتحقق توتو من تاريخ الكاليبسو الكاريبي في ليمون ومقال أدبي أصيل مباشرة داخل أرشيف سينابي المفتوح."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Foreign tourism media spins generic tropical folklore without citing Guanacaste sabanero ballads, Limón calypso, or indigenous stories.",
+          "es": "Medios externos inventan folclor tropical genérico sin citar bombas guanacastecas, calipso ni relatos indígenas.",
+          "ar": "تختلق وسائط سياحية فلكلوراً نمطياً متجاهلةً موسيقى غواناكاستي وكاليبسو ليمون والروايات الأصلية."
+        },
+        "transcript": {
+          "en": "Foreign tourism media spins generic tropical folklore without citing Guanacaste sabanero ballads, Limón calypso, or indigenous stories.",
+          "es": "Medios externos inventan folclor tropical genérico sin citar bombas guanacastecas, calipso ni relatos indígenas.",
+          "ar": "تختلق وسائط سياحية فلكلوراً نمطياً متجاهلةً موسيقى غواناكاستي وكاليبسو ليمون والروايات الأصلية."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How can Costa Rica ensure every mountain, savanna, and Caribbean voice lives accurately inside shared memory?",
+          "es": "¿Cómo garantiza Costa Rica que voces de montaña, pampa y Caribe vivan con fidelidad en su memoria?",
+          "ar": "كيف تضمن كوستاريكا بقاء أصوات الجبال والسهول والكاريبي حيةً بأمانة في الذاكرة المشتركة؟"
+        },
+        "transcript": {
+          "en": "How can Costa Rica ensure every mountain, savanna, and Caribbean voice lives accurately inside shared memory?",
+          "es": "¿Cómo garantiza Costa Rica que voces de montaña, pampa y Caribe vivan con fidelidad en su memoria?",
+          "ar": "كيف تضمن كوستاريكا بقاء أصوات الجبال والسهول والكاريبي حيةً بأمانة في الذاكرة المشتركة؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Anchor historical quotes and Tico literature directly inside sinabi.go.cr.",
+              "es": "Anclar citas históricas y literatura tica directamente dentro de archivos en sinabi.go.cr.",
+              "ar": "ربط الاقتباسات التاريخية والأدب الكوستاريكي مباشرة بأرشيفات sinabi.go.cr."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Honor community consent across Bribri, Cabécar, Ngäbe, and Afro-Limonense tales.",
+              "es": "Respetar consentimiento comunitario en relatos bribri, cabécar, ngäbe y afrolimonenses.",
+              "ar": "احترام الموافقة المجتمعية في حكايات البريبري والكابيكار والأفرو-ليمونية."
+            },
+            "light": "Fairness",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Keep rural community library clubs, printed marimba lyrics, and cassettes alive.",
+              "es": "Mantener clubes rurales de lectura, letras de marimba impresas y cintas fuera de nube.",
+              "ar": "دعم أندية القراءة الريفية وكلمات الماريمبا المطبوعة والتسجيلات محلياً."
+            },
+            "light": "Wisdom",
+            "shadow": "Dependence"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Costa Rica's sixty-plus public libraries turn everyday memory into a living bridge linking Limón, Guanacaste, and San José.",
+          "es": "Más de sesenta bibliotecas públicas convierten la memoria cotidiana en puente vivo de Limón a Guanacaste.",
+          "ar": "تُحوّل عشرات المكتبات العامة الذاكرةَ اليومية إلى جسر حي يربط الكاريبي والداخل والعاصمة."
+        },
+        "actionCardTitle": {
+          "en": "Explore Costa Rica's open digital library at SINABI",
+          "es": "Explora prensa antigua y libros gratis en sinabi.go.cr",
+          "ar": "استكشف المكتبة الرقمية والصحف القديمة في SINABI"
+        },
+        "actionCardStep": {
+          "en": "Browse historic newspapers, regional authors, and digitized manuscripts free of charge at sinabi.go.cr.",
+          "es": "Consulta diarios históricos, autores regionales y colecciones digitalizadas gratis en sinabi.go.cr.",
+          "ar": "تصفح الصحف التاريخية والكتاب الإقليميين والمخطوطات المرقمَنة مجاناً عبر sinabi.go.cr."
+        },
+        "pledgeLabel": {
+          "en": "I'll verify heritage at SINABI & credit regional voices",
+          "es": "Verificaré memoria en SINABI respetando voces locales",
+          "ar": "سأتحقق من التراث في SINABI وأوثق الأصوات الإقليمية"
+        },
+        "transcript": {
+          "en": "Costa Rica's sixty-plus public libraries turn everyday memory into a living bridge linking Limón, Guanacaste, and San José.",
+          "es": "Más de sesenta bibliotecas públicas convierten la memoria cotidiana en puente vivo de Limón a Guanacaste.",
+          "ar": "تُحوّل عشرات المكتبات العامة الذاكرةَ اليومية إلى جسر حي يربط الكاريبي والداخل والعاصمة."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "SINABI operates Costa Rica's unified national and municipal public library digital archive openly across regions today.",
+          "es": "SINABI opera hoy el catálogo abierto unificado de bibliotecas nacionales y municipales en todo el país.",
+          "ar": "تُدير شبكة SINABI اليوم الأرشيف الرقمي الموحد للمكتبات الوطنية والبلدية مجاناً."
+        },
+        "observedMetric": null,
+        "source": "SINABI Digital Biblioteca Nacional Portal",
+        "sourceUrl": "https://www.sinabi.go.cr/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "SINABI Digital Biblioteca Nacional Portal",
+          "url": "https://www.sinabi.go.cr/",
+          "note": "Sharing free historical press, indigenous studies, and literary works publicly."
+        },
+        {
+          "title": "MINAE Natural & Cultural Conservation",
+          "url": "https://www.minae.go.cr/",
+          "note": "Protecting indigenous Bribri and Cabécar forest territories respectfully."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Costa Rica civic & scholarly review",
+        "es": "Abierto a revisión cívica en Costa Rica",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Costa Rica"
+      },
+      "status": "review_open"
+    },
+    "world": {
+      "id": "cri-world",
+      "door": "world",
+      "icon": "lamp",
+      "doorTitle": {
+        "en": "Public Good",
+        "es": "Bien Público",
+        "ar": "الصالح العام"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Green Hydro Commons & SINABI Archives",
+        "es": "Red hidroeléctrica verde y red SINABI",
+        "ar": "الشبكة الخضراء ومشاع المكتبات بكوستاريكا"
+      },
+      "chipTitle": {
+        "en": "Safeguard volcanic slopes, hydro watersheds, and twin coasts calmly",
+        "es": "Volcanes, cuencas hidroeléctricas y dos costas en calma",
+        "ar": "حماية السفوح البركانية والأحواض الكهرومائية والساحلين باستعداد"
+      },
+      "title": {
+        "en": "Cordillera Volcánica & Hydro Shield: clean water poise",
+        "es": "Cordillera Volcánica e hidroenergía: calma climática",
+        "ar": "درع السلسلة البركانية والمياه: توازن مناخي مستدام"
+      },
+      "summary": {
+        "en": "Tropical cyclones stalling near Nicaragua and El Niño droughts testing Arenal hydropower strain mountain mudslide bridges and farms together.",
+        "es": "Ciclones estacionarios y sequías de El Niño en Arenal prueban puentes en laderas y embalses limpios a la vez.",
+        "ar": "تختبر الأعاصير والجفاف في أرينال الجسور الجبلية والخزانات النظيفة معاً في آن واحد."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Costa Rica protects a quarter of its territory in conserved parks that stabilize rivers, hydro power, and coastal coral buffers naturally.",
+        "es": "Costa Rica protege una cuarta parte de su territorio en parques que estabilizan ríos, represas limpias y costas.",
+        "ar": "تحمي كوستاريكا ربع مساحتها كمحميات طبيعية تُثبت الأنهار والسدود النظيفة والشعاب الساحلية تلقائياً."
+      },
+      "shadowTag": "Power",
+      "binding": {
+        "primary": "governance",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "Protected watershed parks paired with geothermal flexibility and ASADA valves",
+          "es": "Parques protectores de cuencas junto a flexibilidad geotérmica y válvulas ASADAS",
+          "ar": "متنزهات حماية المستجمعات مقترنة بمرونة الطاقة الحرارية وصمامات المياه المحلية"
+        },
+        "safeguardChecklistIdx": 3
+      },
+      "atlasRefs": [
+        "SC-19",
+        "SC-21"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto watches Guanacaste geothermal engineers balance clean steam output cleanly during dry months while park rangers check creek trails.",
+          "es": "Toto ve a ingenieros en Guanacaste equilibrar vapor geotérmico limpio en sequía mientras guardas revisan quebradas.",
+          "ar": "يشاهد توتو مهندسي الطاقة الحرارية الأرضية في غواناكاستي يوازنون الإنتاج النظيف أثناء الجفاف بينما يتفقد الحراس الجداول."
+        },
+        "totoLine": {
+          "en": "Toto: Geothermal balance & park watersheds held steady.",
+          "es": "Toto: Geotermia y parques cuidaron el agua limpia.",
+          "ar": "توتو: الطاقة الحرارية والمتنزهات حافظت على المياه."
+        },
+        "transcript": {
+          "en": "Toto watches Guanacaste geothermal engineers balance clean steam output cleanly during dry months while park rangers check creek trails.",
+          "es": "Toto ve a ingenieros en Guanacaste equilibrar vapor geotérmico limpio en sequía mientras guardas revisan quebradas.",
+          "ar": "يشاهد توتو مهندسي الطاقة الحرارية الأرضية في غواناكاستي يوازنون الإنتاج النظيف أثناء الجفاف بينما يتفقد الحراس الجداول."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Single-dam dependency during severe dry-season El Niño spikes leaves power reserves vulnerable without diversified geothermal and solar storage.",
+          "es": "Depender de una sola cuenca en sequías severas de El Niño presiona reservas si falta geotermia y respaldo solar.",
+          "ar": "يُعرض الاعتماد على سد واحد في مواسم جفاف النينو الشديدة الاحتياطيَ الكهربائي للضغط دون تنويع حراري وشمسي."
+        },
+        "transcript": {
+          "en": "Single-dam dependency during severe dry-season El Niño spikes leaves power reserves vulnerable without diversified geothermal and solar storage.",
+          "es": "Depender de una sola cuenca en sequías severas de El Niño presiona reservas si falta geotermia y respaldo solar.",
+          "ar": "يُعرض الاعتماد على سد واحد في مواسم جفاف النينو الشديدة الاحتياطيَ الكهربائي للضغط دون تنويع حراري وشمسي."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do Costa Rican watershed parks, geothermal plants, and ASADA water boards complement one another in droughts?",
+          "es": "¿Cómo se complementan parques de cuenca, geotermia y acueductos ASADAS frente a sequías y lluvias?",
+          "ar": "كيف تتكامل محميات الأحواض والطاقة الحرارية ومجالس المياه المحلية في مواجهة الجفاف والأمطار؟"
+        },
+        "transcript": {
+          "en": "How do Costa Rican watershed parks, geothermal plants, and ASADA water boards complement one another in droughts?",
+          "es": "¿Cómo se complementan parques de cuenca, geotermia y acueductos ASADAS frente a sequías y lluvias?",
+          "ar": "كيف تتكامل محميات الأحواض والطاقة الحرارية ومجالس المياه المحلية في مواجهة الجفاف والأمطار؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Maintain forest watershed corridors preventing landslides and slowing flood runoff.",
+              "es": "Proteger corredores boscosos en cuencas que frenan deslaves y lluvias torrenciales.",
+              "ar": "صون الممرات الغابية في الأحواض لتبطئة السيول والحد من الانهيارات الأرضية."
+            },
+            "light": "Foresight",
+            "shadow": "Power"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Keep geothermal, wind, and distributed solar storage balanced alongside hydro dams.",
+              "es": "Equilibrar geotermia, viento y baterías solares distribuidas junto a hidroeléctricas.",
+              "ar": "موازنة الطاقة الحرارية الأرضية والرياح والتخزين الشمسي مع السدود المائية."
+            },
+            "light": "Capability",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Equip mountain cantons with manual bridge spotters and solar radio beacons.",
+              "es": "Dotar cantones montañosos con vigías físicos en puentes y balizas de radio solar.",
+              "ar": "تجهيز المقاطعات الجبلية بمراقبين ميدانيين للجسور ومنارات لاسلكية شمسية."
+            },
+            "light": "Clarity",
+            "shadow": "Control"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Letting intact forests act as flood buffers while volcanic geothermal backs up rainy dams keeps Pura Vida grids green year-round.",
+          "es": "Dejar que el bosque amortigüe lluvias mientras la geotermia respalda represas secas mantiene limpia toda la red.",
+          "ar": "يُبقي ترك الغابات ممتصاً للسيول مع دعم الطاقة الحرارية للسدود الشبكةَ نظيفةً طوال العام."
+        },
+        "actionCardTitle": {
+          "en": "Follow watershed & conservation work at MINAE",
+          "es": "Consulta conservación y energía limpia en minae.go.cr",
+          "ar": "تابع جهود صون الأحواض والطاقة النظيفة في MINAE"
+        },
+        "actionCardStep": {
+          "en": "Review Costa Rica's biodiversity corridors, renewable energy dashboards, and watershed guides directly at minae.go.cr.",
+          "es": "Revisa corredores biológicos, reportes de energía limpia y guías de cuencas directamente en minae.go.cr.",
+          "ar": "تصفح الممرات الحيوية وتقارير الطاقة المتجددة وأدلة الأحواض في minae.go.cr."
+        },
+        "pledgeLabel": {
+          "en": "I'll support forest watersheds & geothermal balance",
+          "es": "Apoyaré bosques de cuenca y energía geotérmica limpia",
+          "ar": "سأدعم غابات الأحواض والتوازن الحراري النظيف"
+        },
+        "transcript": {
+          "en": "Letting intact forests act as flood buffers while volcanic geothermal backs up rainy dams keeps Pura Vida grids green year-round.",
+          "es": "Dejar que el bosque amortigüe lluvias mientras la geotermia respalda represas secas mantiene limpia toda la red.",
+          "ar": "يُبقي ترك الغابات ممتصاً للسيول مع دعم الطاقة الحرارية للسدود الشبكةَ نظيفةً طوال العام."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "MINAE coordinates protected watersheds and geothermal-hydro balance sustaining Costa Rica's renewable leadership today.",
+          "es": "El MINAE coordina hoy cuencas protegidas y equilibrio geotérmico-hídrico que sostienen la red limpia nacional.",
+          "ar": "تُنسق وزارة البيئة اليوم الأحواض المحمية والتوازن الحراري المائي الذي يُبقي الشبكة نظيفة."
+        },
+        "observedMetric": null,
+        "source": "MINAE Renewable Energy & Watershed Programs",
+        "sourceUrl": "https://www.minae.go.cr/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "MINAE Renewable Energy & Watershed Programs",
+          "url": "https://www.minae.go.cr/",
+          "note": "Sustaining 98%+ clean electricity resilience buffered by volcanic geothermal."
+        },
+        {
+          "title": "SINABI Climate & Earthquake Archives",
+          "url": "https://www.sinabi.go.cr/",
+          "note": "Preserving historical volcanic and hydrological logs aiding resilient town siting."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Costa Rica civic & scholarly review",
+        "es": "Abierto a revisión cívica en Costa Rica",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Costa Rica"
+      },
+      "status": "review_open"
+    }
+  }
+}

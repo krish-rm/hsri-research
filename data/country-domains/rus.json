@@ -1,0 +1,971 @@
+{
+  "iso": "RUS",
+  "countryName": "Russian Federation",
+  "countryTradition": {
+    "traditionLabel": {
+      "en": "Obschina Civic Help & Academy Metrology",
+      "es": "Solidaridad obshchina y metrología científica",
+      "ar": "التضامن الشعبي والمترولوجيا العلمية"
+    },
+    "era": "living",
+    "originRegion": {
+      "en": "Russian Federation",
+      "es": "Federación de Rusia",
+      "ar": "روسيا الاتحادية"
+    },
+    "originNote": {
+      "en": "Russian science and regional communities pair Siberian permafrost and steppe winter readiness with Academy of Sciences metrology and university archives.",
+      "es": "La ciencia rusa y comunidades regionales unen resistencia invernal de taiga y estepa con metrología de la Academia y archivos abiertos.",
+      "ar": "تجمع العلوم الروسية والمجتمعات الإقليمية بين التأقلم الشتوي الصارم ودقة قياسات الأكاديمية وأرشيفات الجامعات."
+    },
+    "sources": [
+      {
+        "title": "Russian Academy of Sciences (RAS)",
+        "url": "https://www.ras.ru/",
+        "note": "Stewarding fundamental physics, earth cryosphere research, and regional weather science."
+      },
+      {
+        "title": "Ministry of Science & Higher Education",
+        "url": "https://minobrnauki.gov.ru/",
+        "note": "Coordinating public university laboratories, regional libraries, and technical training."
+      }
+    ]
+  },
+  "domains": {
+    "mysteries": {
+      "id": "rus-mysteries",
+      "door": "mysteries",
+      "icon": "chalkboard",
+      "doorTitle": {
+        "en": "Open Problems",
+        "es": "Problemas Abiertos",
+        "ar": "مشكلات مفتوحة"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Obschina Civic Help & Academy Metrology",
+        "es": "Solidaridad obshchina y metrología científica",
+        "ar": "التضامن الشعبي والمترولوجيا العلمية"
+      },
+      "chipTitle": {
+        "en": "Verify permafrost, spring floods, and climate via RAS & Science",
+        "es": "Validar permafrost, crecidas y ciencia en la Academia RAS",
+        "ar": "التحقق من الجليد الدائم والفيضانات عبر الأكاديمية الروسية"
+      },
+      "title": {
+        "en": "Taiga & River Physics: cold data on iron",
+        "es": "Física de taiga y ríos: dato real en campo",
+        "ar": "فيزياء التايغا والأنهار: البرهان الميداني الصارم"
+      },
+      "summary": {
+        "en": "Melting Arctic permafrost, Volga and Ob spring snowmelt peaks, and steppe summer wildfires shift rapidly — rough generic maps blur vast microclimates.",
+        "es": "Deshielo del permafrost ártico, crecidas del Volga y el Obi e incendios de taiga cambian rápido entre regiones.",
+        "ar": "يتحول ذوبان التربة المتجمدة وفيضانات الفولغا وأوب وحرائق الصيف بسرعة عبر أقاليم شاسعة تغفلها الخرائط العامة."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Context-Only Coverage: 6 of 9 flags (including AI Literacy, Critical Discernment, Decision Agency, and Enabling Infrastructure) are tracked here.",
+        "es": "Cobertura contextual: 6 de 9 señales observadas (alfabetización, discernimiento, agencia e infraestructura); sin nota global.",
+        "ar": "تغطية سياقية: رُصدت 6 من 9 إشارات (تشمل الوعي التقني والتمييز والوكالة والبنية التحتية) دون درجة إجمالية."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "discernment",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "Permafrost boreholes & river gauges matched with RAS studies",
+          "es": "Sondeos de permafrost y regletas fluviales junto a estudios RAS",
+          "ar": "آبار قياس الجليد ومقاييس الأنهار مقترنة بأبحاث الأكاديمية العلمية"
+        },
+        "safeguardChecklistIdx": 2
+      },
+      "atlasRefs": [
+        "SC-06",
+        "SC-14"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto reads a Siberian Yakutsk permafrost borehole log beside peer-reviewed Academy of Sciences cryosphere bulletins.",
+          "es": "Toto coteja un sondeo térmico de permafrost en Yakutsk junto a boletines revisados de la Academia de Ciencias.",
+          "ar": "يطابق توتو سجل بئر رصد الجليد في سيبيريا مع النشرات المحكمة لأكاديمية العلوم."
+        },
+        "totoLine": {
+          "en": "Toto: Boreholes & river needles agreed cleanly.",
+          "es": "Toto: Sondeos y regletas fluviales coincidieron.",
+          "ar": "توتو: تطابقت سجلات الآبار ومقاييس الأنهار بدقة."
+        },
+        "transcript": {
+          "en": "Toto reads a Siberian Yakutsk permafrost borehole log beside peer-reviewed Academy of Sciences cryosphere bulletins.",
+          "es": "Toto coteja un sondeo térmico de permafrost en Yakutsk junto a boletines revisados de la Academia de Ciencias.",
+          "ar": "يطابق توتو سجل بئر رصد الجليد في سيبيريا مع النشرات المحكمة لأكاديمية العلوم."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Alarmist synthetic weather maps circulate across messaging apps before spring ice jams or heatwaves are checked against real hydro logs.",
+          "es": "Mapas sintéticos alarmistas circulan en chats antes de comprobar atascos de hielo primaveral y registros reales.",
+          "ar": "تنتشر خرائط طقس مصطنعة ومفزعة عبر الدردشات قبل مراجعة سجلات الأرصاد والأنهار الحقيقية."
+        },
+        "transcript": {
+          "en": "Alarmist synthetic weather maps circulate across messaging apps before spring ice jams or heatwaves are checked against real hydro logs.",
+          "es": "Mapas sintéticos alarmistas circulan en chats antes de comprobar atascos de hielo primaveral y registros reales.",
+          "ar": "تنتشر خرائط طقس مصطنعة ومفزعة عبر الدردشات قبل مراجعة سجلات الأرصاد والأنهار الحقيقية."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do regional hydrologists across eleven time zones verify snowmelt crests and wildfire smoke against physical instruments?",
+          "es": "¿Cómo verifican hidrólogos entre once husos horarios deshielos e incendios frente a instrumentos reales?",
+          "ar": "كيف يتحقق علماء المياه عبر إحدى عشرة منطقة زمنية من ذروة الذوبان ودخان الحرائق بالقياس المباشر؟"
+        },
+        "transcript": {
+          "en": "How do regional hydrologists across eleven time zones verify snowmelt crests and wildfire smoke against physical instruments?",
+          "es": "¿Cómo verifican hidrólogos entre once husos horarios deshielos e incendios frente a instrumentos reales?",
+          "ar": "كيف يتحقق علماء المياه عبر إحدى عشرة منطقة زمنية من ذروة الذوبان ودخان الحرائق بالقياس المباشر؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Cross-verify cryosphere, seismic, and ecological research openly via ras.ru.",
+              "es": "Contrastar investigación criosférica, sísmica y ecológica directamente en ras.ru.",
+              "ar": "مطابقة أبحاث الغلاف الجليدي والزلازل والبيئة مباشرة عبر ras.ru."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Anchor university meteorological and forestry findings via minobrnauki.gov.ru.",
+              "es": "Respaldar hallazgos universitarios de clima y bosques en portales de minobrnauki.gov.ru.",
+              "ar": "الاستناد في الأبحاث المناخية والحرجية للجامعات إلى minobrnauki.gov.ru."
+            },
+            "light": "Wisdom",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Preserve river-post observers reading physical bridge gauges across Siberian tributaries.",
+              "es": "Conservar observadores fluviales midiendo regletas físicas en afluentes siberianos.",
+              "ar": "الحفاظ على مراقبي الأنهار القارئين للمقاييس الفعلية على روافد سيبيريا."
+            },
+            "light": "Foresight",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "When Academy metrology pairs directly with local Siberian river-post notebooks, synthetic weather rumors fall flat.",
+          "es": "Cuando la metrología de la Academia dialoga con cuadernos fluviales locales, los rumores falsos pierden peso.",
+          "ar": "حين تقترن قياسات الأكاديمية العلمية بسجلات محطات الأنهار المحلية تتبدد شائعات الطقس الزائفة."
+        },
+        "actionCardTitle": {
+          "en": "Check Academy & university primary science",
+          "es": "Consulta investigación primaria en RAS y universidades",
+          "ar": "راجع الأبحاث العلمية الأولية في الأكاديمية والجامعات"
+        },
+        "actionCardStep": {
+          "en": "Explore peer-reviewed Earth, cryosphere, and watershed publications directly at ras.ru and minobrnauki.gov.ru.",
+          "es": "Consulta publicaciones revisadas de Tierra, criosfera y cuencas directamente en ras.ru y minobrnauki.gov.ru.",
+          "ar": "تصفح منشورات الأرض والجليد والأحواض المحكمة مباشرة عبر ras.ru وminobrnauki.gov.ru."
+        },
+        "pledgeLabel": {
+          "en": "I'll verify hydro & climate data at primary institutes",
+          "es": "Verificaré datos hídricos y climáticos en institutos reales",
+          "ar": "سأتحقق من بيانات المياه والمناخ من المعاهد الموثوقة"
+        },
+        "transcript": {
+          "en": "When Academy metrology pairs directly with local Siberian river-post notebooks, synthetic weather rumors fall flat.",
+          "es": "Cuando la metrología de la Academia dialoga con cuadernos fluviales locales, los rumores falsos pierden peso.",
+          "ar": "حين تقترن قياسات الأكاديمية العلمية بسجلات محطات الأنهار المحلية تتبدد شائعات الطقس الزائفة."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Russian Academy of Sciences institutes and federal universities maintain century-long river, frost, and boreal forest logs today.",
+          "es": "Institutos de la Academia de Ciencias y universidades mantienen hoy registros centenarios de ríos, heladas y bosques.",
+          "ar": "تحتفظ معاهد الأكاديمية والجامعات بسجلات تمتد لقرن كامل حول الأنهار والصقيع والغابات اليوم."
+        },
+        "observedMetric": null,
+        "source": "RAS Cryosphere & Earth Research",
+        "sourceUrl": "https://www.ras.ru/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "RAS Cryosphere & Earth Research",
+          "url": "https://www.ras.ru/",
+          "note": "Publishing fundamental permafrost, river-ice, and regional hydrology benchmarks."
+        },
+        {
+          "title": "Minobrnauki University Science Portal",
+          "url": "https://minobrnauki.gov.ru/",
+          "note": "Supporting regional academic climate and environmental engineering centers."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Russian Federation civic & scholarly review",
+        "es": "Abierto a revisión cívica en Russian Federation",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Russian Federation"
+      },
+      "status": "review_open"
+    },
+    "gadgets": {
+      "id": "rus-gadgets",
+      "door": "gadgets",
+      "icon": "pocket",
+      "doorTitle": {
+        "en": "Everyday Technologies",
+        "es": "Tecnologías Cotidianas",
+        "ar": "تقنيات يومية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Obschina Civic Help & Academy Metrology",
+        "es": "Solidaridad obshchina y metrología científica",
+        "ar": "التضامن الشعبي والمترولوجيا العلمية"
+      },
+      "chipTitle": {
+        "en": "Keep Troika transit cards, district heat, and clinics working off-grid",
+        "es": "Tarjetas Troika, calefacción barrial y clínicas firmes en heladas",
+        "ar": "استمرار بطاقة ترويكا والتدفئة المركزية والعيادات وقت الصقيع"
+      },
+      "title": {
+        "en": "Troika Cards & Central Heat: winter offline resilience",
+        "es": "Tarjetas Troika y calor barrial: respaldo invernal",
+        "ar": "بطاقات ترويكا والتدفئة المحلية: صمود شتوي بلا شبكة"
+      },
+      "summary": {
+        "en": "Stored-value Troika and Podorozhnik cards speed metro rides daily, while deep -40C frosts test grid transformers across far Siberian towns.",
+        "es": "Tarjetas Troika y Podorozhnik agilizan el metro — mientras fríos de cuarenta bajo cero prueban redes en Siberia.",
+        "ar": "تُسرّع بطاقات ترويكا وبودوروجنيك التنقل يومياً — بينما تختبر موجات الصقيع القارس شبكات سيبيريا البعيدة."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Enabling Infrastructure sits among 6/9 context flags here; offline transport chips, cash rubles, and heat-boiler backups keep towns warm.",
+        "es": "Infraestructura integra las 6/9 señales aquí; tarjetas offline, efectivo en rublos y calderas de respaldo sostienen barrios.",
+        "ar": "تندرج البنية التحتية ضمن الإشارات الست؛ وتحمي بطاقات النقل غير المتصلة والروبل النقدي ومراجل التدفئة الأحياء."
+      },
+      "shadowTag": "Dependence",
+      "binding": {
+        "primary": "t_half",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "Stored-value Troika cards, cash rubles, and district boiler backups",
+          "es": "Tarjetas físicas Troika offline, billetes en rublos y respaldo de calderas",
+          "ar": "بطاقات ترويكا المخزنة والروبل النقدي واحتياطي غلايات التدفئة البلدية"
+        },
+        "safeguardChecklistIdx": 0
+      },
+      "atlasRefs": [
+        "SC-19",
+        "SC-20"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto taps an offline Troika card on a snowy Moscow metro gate while a Yakutian clinic checks diesel-solar generator fuel calmly.",
+          "es": "Toto pasa una tarjeta física Troika en metro nevado mientras una clínica rural verifica generador y batería solar.",
+          "ar": "يمرّر توتو بطاقة ترويكا مادية في مترو ثلجي فيما تفحص عيادة سيبيرية مولدها وبطارياتها الشمسية بهدوء."
+        },
+        "totoLine": {
+          "en": "Toto: Troika chips & clinic heat held steady.",
+          "es": "Toto: Tarjetas físicas y calor clínico resistieron.",
+          "ar": "توتو: بطاقات ترويكا والتدفئة الطبية استمرت بثبات."
+        },
+        "transcript": {
+          "en": "Toto taps an offline Troika card on a snowy Moscow metro gate while a Yakutian clinic checks diesel-solar generator fuel calmly.",
+          "es": "Toto pasa una tarjeta física Troika en metro nevado mientras una clínica rural verifica generador y batería solar.",
+          "ar": "يمرّر توتو بطاقة ترويكا مادية في مترو ثلجي فيما تفحص عيادة سيبيرية مولدها وبطارياتها الشمسية بهدوء."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Phone-only QR turnstiles and cloud-locked pharmacy portals stall commuters and elders whenever freezing storms disrupt mobile towers.",
+          "es": "Tornos solo con QR y farmacias dependientes de nube detienen usuarios cuando ventiscas congelan antenas celulares.",
+          "ar": "تعطل بوابات المسح الرقمي وحدها والصيدليات السحابية السكانَ متى أوقفت العواصف الثلجية أبراج الاتصالات."
+        },
+        "transcript": {
+          "en": "Phone-only QR turnstiles and cloud-locked pharmacy portals stall commuters and elders whenever freezing storms disrupt mobile towers.",
+          "es": "Tornos solo con QR y farmacias dependientes de nube detienen usuarios cuando ventiscas congelan antenas celulares.",
+          "ar": "تعطل بوابات المسح الرقمي وحدها والصيدليات السحابية السكانَ متى أوقفت العواصف الثلجية أبراج الاتصالات."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do icy megacities and northern Arctic villages keep transit, heating pipes, and pharmacies calm during frost surges?",
+          "es": "¿Cómo mantienen urbes heladas y aldeas árticas transporte, calefacción y farmacias activas durante olas gélidas?",
+          "ar": "كيف تحافظ المدن المتجمدة والقرى القطبية على النقل وأنابيب التدفئة والصيدليات عاملة وقت الصقيع الشديد؟"
+        },
+        "transcript": {
+          "en": "How do icy megacities and northern Arctic villages keep transit, heating pipes, and pharmacies calm during frost surges?",
+          "es": "¿Cómo mantienen urbes heladas y aldeas árticas transporte, calefacción y farmacias activas durante olas gélidas?",
+          "ar": "كيف تحافظ المدن المتجمدة والقرى القطبية على النقل وأنابيب التدفئة والصيدليات عاملة وقت الصقيع الشديد؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Preserve offline stored-value Troika/Podorozhnik transit cards and cash ruble acceptance.",
+              "es": "Mantener tarjetas físicas offline Troika/Podorozhnik junto a amplia aceptación de efectivo.",
+              "ar": "الإبقاء على بطاقات ترويكا وبودوروجنيك غير المتصلة وقبول الروبل النقدي."
+            },
+            "light": "Fairness",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Maintain dual-fuel district heating boilers and village clinic batteries for Arctic cold.",
+              "es": "Conservar calderas barriales duales y baterías en clínicas rurales para heladas extremas.",
+              "ar": "صيانة مراجل التدفئة المزدوجة وبطاريات العيادات القروية للصقيع القارس."
+            },
+            "light": "Capability",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Promote offline pharmacy checklists, printed transit maps, and cold-weather neighborhood calls.",
+              "es": "Promover listas médicas en papel, mapas impresos y visita vecinal a mayores en invierno.",
+              "ar": "تعزيز قوائم الدواء الورقية والخرائط المطبوعة وتفقد الجيران شتاءً."
+            },
+            "light": "Foresight",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Pairing plastic offline transit cards and ruble notes with redundant district heat boilers lets sub-zero cities endure winter safely.",
+          "es": "Unir tarjetas plásticas offline y efectivo con calderas vecinales redundantes sostiene ciudades bajo cero con seguridad.",
+          "ar": "يُبقي اقتران البطاقات المادية والنقد ومراجل الأحياء الاحتياطية المدنَ المتجمدة آمنة في الشتاء."
+        },
+        "actionCardTitle": {
+          "en": "Keep physical card balance & cold-wave checklist",
+          "es": "Lleva tarjeta física cargada y lista médica invernal",
+          "ar": "احتفظ برصيد البطاقة المادية وقائمة طوارئ الصقيع"
+        },
+        "actionCardStep": {
+          "en": "Keep paper medical summaries, charged plastic transit balance, and small rubles ready ahead of Arctic cold waves.",
+          "es": "Conserva resumen médico en papel, saldo en tarjeta física de transporte y efectivo menor ante frentes fríos.",
+          "ar": "احتفظ بالملخص الطبي الورقي ورصيد بطاقة النقل البلاستيكية والنقد الصغير قبل موجات البرد القارس."
+        },
+        "pledgeLabel": {
+          "en": "I'll keep physical transit cards & winter paper backups",
+          "es": "Mantendré tarjeta física cargada y respaldos invernales",
+          "ar": "سأحافظ على بطاقة النقل المادية والبدائل الورقية الشتوية"
+        },
+        "transcript": {
+          "en": "Pairing plastic offline transit cards and ruble notes with redundant district heat boilers lets sub-zero cities endure winter safely.",
+          "es": "Unir tarjetas plásticas offline y efectivo con calderas vecinales redundantes sostiene ciudades bajo cero con seguridad.",
+          "ar": "يُبقي اقتران البطاقات المادية والنقد ومراجل الأحياء الاحتياطية المدنَ المتجمدة آمنة في الشتاء."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Offline smart-card city gates and municipal district heating redundancy serve tens of millions across Eurasia today.",
+          "es": "Tornos municipales con tarjeta offline y calefacción distrital redundante asisten hoy a millones de hogares.",
+          "ar": "تعمل بوابات البطاقات غير المتصلة وشبكات التدفئة البلدية الاحتياطية لخدمة عشرات الملايين اليوم."
+        },
+        "observedMetric": null,
+        "source": "RAS Arctic & Cold Engineering",
+        "sourceUrl": "https://www.ras.ru/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "RAS Arctic & Cold Engineering",
+          "url": "https://www.ras.ru/",
+          "note": "Researching thermal insulation, permafrost foundation safety, and cold-grid batteries."
+        },
+        {
+          "title": "Minobrnauki Engineering Centers",
+          "url": "https://minobrnauki.gov.ru/",
+          "note": "Supporting Siberian and northern technical preparedness labs."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Russian Federation civic & scholarly review",
+        "es": "Abierto a revisión cívica en Russian Federation",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Russian Federation"
+      },
+      "status": "review_open"
+    },
+    "epic": {
+      "id": "rus-epic",
+      "door": "epic",
+      "icon": "eye",
+      "doorTitle": {
+        "en": "Transformative Powers",
+        "es": "Poderes Transformadores",
+        "ar": "قدرات تحولية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Obschina Civic Help & Academy Metrology",
+        "es": "Solidaridad obshchina y metrología científica",
+        "ar": "التضامن الشعبي والمترولوجيا العلمية"
+      },
+      "chipTitle": {
+        "en": "Connect polytechnic guilds, couriers, and farm mechanics fairly",
+        "es": "Conectar escuelas politécnicas, mensajeros y talleres agrarios",
+        "ar": "ربط المعاهد التقنية والموصلين وفنيي الزراعة بإنصاف"
+      },
+      "title": {
+        "en": "Polytechnic & Artel Guilds: transparent technical work",
+        "es": "Politécnicos y talleres artel: oficio transparente",
+        "ar": "المعاهد التقنية والنقابات: عمل تقني شفاف"
+      },
+      "summary": {
+        "en": "Courier apps across large cities sit beside Ural metal workshops and Black Earth agricultural engineers updating aging machinery.",
+        "es": "Mensajeros urbanos conviven con talleres de los Urales e ingenieros agrarios que modernizan maquinaria pesada.",
+        "ar": "يعمل موصلو المدن الكبرى إلى جانب ورش الأورال ومهندسي السهول الزراعية الذين يطوّرون المعدات."
+      },
+      "honestyLabel": "Possible soon",
+      "honestyNote": {
+        "en": "6 of 9 context flags are tracked including Decision Agency and AI Literacy; vocational math strength pairs well with clear appeal rules.",
+        "es": "6 de 9 señales incluida Agencia y Alfabetización; sólida base matemática combina con apelaciones laborales transparentes.",
+        "ar": "رُصدت 6 من 9 إشارات بينها وكالة القرار والمعرفة التقنية؛ وتتكامل المهارة الرياضية مع قواعد الطعن الشفافة."
+      },
+      "shadowTag": "Control",
+      "binding": {
+        "primary": "p8_post_labor",
+        "secondary": "governance",
+        "dependencyLabel": {
+          "en": "Plain Russian human appeal procedures plus public polytechnic schools",
+          "es": "Apelación humana escrita clara más formación politécnica pública abierta",
+          "ar": "إجراءات طعن بشرية واضحة بالروسية مقترنة بالتعليم التقني العام المفتوح"
+        },
+        "safeguardChecklistIdx": 4
+      },
+      "atlasRefs": [
+        "SC-09",
+        "SC-12"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto watches a Tomsk electrical apprentice and a Stavropol agronomist debug clean-pump controllers from open textbooks.",
+          "es": "Toto ve a un aprendiz eléctrico en Tomsk y una agrónoma en Stávropol calibrar bombas eficientes con manuales abiertos.",
+          "ar": "يشاهد توتو متدرباً كهربائياً في تومسك ومهندسة زراعية يضبطان مضخات موفرة للطاقة عبر أدلة مفتوحة."
+        },
+        "totoLine": {
+          "en": "Toto: Open manuals skilled regional guilds.",
+          "es": "Toto: Manuales abiertos formaron talleres locales.",
+          "ar": "توتو: الأدلة المفتوحة أهّلت الورش الإقليمية."
+        },
+        "transcript": {
+          "en": "Toto watches a Tomsk electrical apprentice and a Stavropol agronomist debug clean-pump controllers from open textbooks.",
+          "es": "Toto ve a un aprendiz eléctrico en Tomsk y una agrónoma en Stávropol calibrar bombas eficientes con manuales abiertos.",
+          "ar": "يشاهد توتو متدرباً كهربائياً في تومسك ومهندسة زراعية يضبطان مضخات موفرة للطاقة عبر أدلة مفتوحة."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Silent courier penalty ratings and black-box factory quota bots punish workers without readable explanation or local appeal.",
+          "es": "Sanciones automáticas a mensajeros y cuotas fabriles opacas penalizan sin explicación legible ni apelación cercana.",
+          "ar": "تُعاقب تقييمات الحظر الآلية وأنظمة الحصص المغلقة العمال دون تفسير مقروء أو مراجعة محلية."
+        },
+        "transcript": {
+          "en": "Silent courier penalty ratings and black-box factory quota bots punish workers without readable explanation or local appeal.",
+          "es": "Sanciones automáticas a mensajeros y cuotas fabriles opacas penalizan sin explicación legible ni apelación cercana.",
+          "ar": "تُعاقب تقييمات الحظر الآلية وأنظمة الحصص المغلقة العمال دون تفسير مقروء أو مراجعة محلية."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How can regional engineering schools and traditional Artel team spirit keep innovation fair for both riders and machinists?",
+          "es": "¿Cómo unen escuelas politécnicas y espíritu cooperativo artel la innovación justa para repartidores y torneros?",
+          "ar": "كيف تجمع المدارس الهندسية وروح التعاونيات الحرفية الابتكارَ العادل للموصلين والفنيين؟"
+        },
+        "transcript": {
+          "en": "How can regional engineering schools and traditional Artel team spirit keep innovation fair for both riders and machinists?",
+          "es": "¿Cómo unen escuelas politécnicas y espíritu cooperativo artel la innovación justa para repartidores y torneros?",
+          "ar": "كيف تجمع المدارس الهندسية وروح التعاونيات الحرفية الابتكارَ العادل للموصلين والفنيين؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Enforce readable Russian written human review inside work platforms and hiring tools.",
+              "es": "Exigir revisión humana escrita clara en plataformas laborales, entregas y selección.",
+              "ar": "إلزام المراجعة البشرية المكتوبة بوضوح في منصات العمل والتوظيف."
+            },
+            "light": "Clarity",
+            "shadow": "Control"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Expand public university engineering tracks in grid storage, water pumps, and soil health.",
+              "es": "Ampliar ingeniería pública en almacenamiento eléctrico, bombas hídricas y suelos.",
+              "ar": "توسيع التعليم الهندسي العام في تخزين الكهرباء ومضخات المياه وصحة التربة."
+            },
+            "light": "Capability",
+            "shadow": "Power"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Preserve neighborhood Artel repair workshops sharing tools and modular spare blueprints.",
+              "es": "Conservar talleres cooperativos artel que comparten herramientas y planos de repuestos.",
+              "ar": "صون ورش الصيانة التعاونية لمشاركة الأدوات ومخططات قطع الغيار."
+            },
+            "light": "Fairness",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Combining deep polytechnic mathematics with readable worker appeal laws protects mechanics, riders, and rural engineers alike.",
+          "es": "Unir formación matemática politécnica con apelación laboral clara ampara a mecánicos, mensajeros y agrónomos.",
+          "ar": "يحمي الجمع بين التعليم الهندسي العميق وقوانين الطعن الواضحة الميكانيكيين والموصلين والمهندسين معاً."
+        },
+        "actionCardTitle": {
+          "en": "Explore open university & Academy engineering",
+          "es": "Explora formación técnica pública en universidades y RAS",
+          "ar": "استكشف المسارات الهندسية في الجامعات والأكاديمية"
+        },
+        "actionCardStep": {
+          "en": "Review regional technical university resources at minobrnauki.gov.ru and basic engineering science via ras.ru.",
+          "es": "Consulta programas de universidades técnicas en minobrnauki.gov.ru y ciencia básica en ras.ru.",
+          "ar": "راجع موارد الجامعات التقنية في minobrnauki.gov.ru والعلوم الهندسية في ras.ru."
+        },
+        "pledgeLabel": {
+          "en": "I'll back open technical blueprints & worker review",
+          "es": "Apoyaré planos abiertos y apelación laboral transparente",
+          "ar": "سأدعم المخططات المفتوحة ومراجعة العمال الشفافة"
+        },
+        "transcript": {
+          "en": "Combining deep polytechnic mathematics with readable worker appeal laws protects mechanics, riders, and rural engineers alike.",
+          "es": "Unir formación matemática politécnica con apelación laboral clara ampara a mecánicos, mensajeros y agrónomos.",
+          "ar": "يحمي الجمع بين التعليم الهندسي العميق وقوانين الطعن الواضحة الميكانيكيين والموصلين والمهندسين معاً."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Possible soon",
+        "reason": {
+          "en": "Public engineering universities and fundamental research networks train generations of scientists and field technicians today.",
+          "es": "Universidades técnicas públicas y redes académicas forman hoy a generaciones de científicos y técnicos regionales.",
+          "ar": "تُدرّب الجامعات التقنية العامة والشبكات البحثية أجيالاً من العلماء والفنيين الإقليميين اليوم."
+        },
+        "observedMetric": null,
+        "source": "Minobrnauki Technical Universities",
+        "sourceUrl": "https://minobrnauki.gov.ru/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "Minobrnauki Technical Universities",
+          "url": "https://minobrnauki.gov.ru/",
+          "note": "Coordinating engineering curricula, regional labs, and applied apprenticeships."
+        },
+        {
+          "title": "RAS Applied Engineering",
+          "url": "https://www.ras.ru/",
+          "note": "Publishing open physics, energy grid, and material science research."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Russian Federation civic & scholarly review",
+        "es": "Abierto a revisión cívica en Russian Federation",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Russian Federation"
+      },
+      "status": "review_open"
+    },
+    "movie": {
+      "id": "rus-movie",
+      "door": "movie",
+      "icon": "frame",
+      "doorTitle": {
+        "en": "Culture & Creativity",
+        "es": "Cultura y Creatividad",
+        "ar": "الثقافة والإبداع"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Obschina Civic Help & Academy Metrology",
+        "es": "Solidaridad obshchina y metrología científica",
+        "ar": "التضامن الشعبي والمترولوجيا العلمية"
+      },
+      "chipTitle": {
+        "en": "Guard 100+ regional tongues, wooden craft guilds, and library vaults",
+        "es": "Proteger más de 100 lenguas, oficios en madera y bibliotecas",
+        "ar": "حماية أكثر من 100 لغة محلية وحرف الخشب وأرشيفات المكتبات"
+      },
+      "title": {
+        "en": "Vologda Lace & Tongues: regional craft credit",
+        "es": "Encajes de Vólogda y lenguas: autoría regional",
+        "ar": "دانتيل فولوغدا واللغات الإقليمية: صون الهوية"
+      },
+      "summary": {
+        "en": "Tatar, Yakut, Buryat, Bashkir, Nenets, Vologda lace, Gzel ceramic, and Khokhloma workshops keep hundreds of living dialects and crafts.",
+        "es": "Lenguas tártara, yakuta, buriata y baskir junto a encajes de Vólogda y cerámica Gzhel guardan diversidad regional.",
+        "ar": "تحفظ اللغات التتارية والياقوتية والبورياتية مع دانتيل فولوغدا وخزف غزيل مئات اللهجات والحرف الحيّة."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "6 of 9 context flags are tracked here; naming regional master cooperatives and offline dialect libraries preserves distinct communities.",
+        "es": "6 de 9 señales aquí; acreditar cooperativas regionales y bibliotecas locales protege comunidades diversas.",
+        "ar": "رُصدت 6 من 9 إشارات هنا؛ ويحفظ إسناد التعاونيات الإقليمية والمكتبات المحلية تنوع المجتمعات."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "discernment",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "Named regional craft settlements plus offline university folk archives",
+          "es": "Autoría de pueblos artesanos más archivos folclóricos universitarios offline",
+          "ar": "إثبات أسماء قرى الحرفيين مقترن بأرشيفات التراث الشعبية غير المتصلة"
+        },
+        "safeguardChecklistIdx": 2
+      },
+      "atlasRefs": [
+        "SC-04",
+        "SC-16"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto watches a Kazan linguist and a Vologda lace maker document spoken tales beside physical regional library editions.",
+          "es": "Toto ve a una lingüista de Kazán y una encajera de Vólogda registrar cuentos locales junto a ediciones impresas.",
+          "ar": "يشاهد توتو باحثة لغوية في قازان وحائكة دانتيل في فولوغدا توثقان الحكايات الشعبية إلى جانب الطبعات المحلية."
+        },
+        "totoLine": {
+          "en": "Toto: Dialect tales & guilds named their regions.",
+          "es": "Toto: Cuentos y encajes conservaron su región.",
+          "ar": "توتو: الحكايات والحرف حفظت أسماء أقاليمها."
+        },
+        "transcript": {
+          "en": "Toto watches a Kazan linguist and a Vologda lace maker document spoken tales beside physical regional library editions.",
+          "es": "Toto ve a una lingüista de Kazán y una encajera de Vólogda registrar cuentos locales junto a ediciones impresas.",
+          "ar": "يشاهد توتو باحثة لغوية في قازان وحائكة دانتيل في فولوغدا توثقان الحكايات الشعبية إلى جانب الطبعات المحلية."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Generic stock models flatten Khokhloma wood-painting and indigenous Nenets carvings into nameless templates without community pay.",
+          "es": "Motores genéricos mezclan pintura Khokhloma y tallas nénets en plantillas anónimas sin retribuir a los talleres.",
+          "ar": "تمزج النماذج العامة زخارف الخشب ومنحوتات الشمال في قوالب مجهولة المصدر دون مكافأة ورشها."
+        },
+        "transcript": {
+          "en": "Generic stock models flatten Khokhloma wood-painting and indigenous Nenets carvings into nameless templates without community pay.",
+          "es": "Motores genéricos mezclan pintura Khokhloma y tallas nénets en plantillas anónimas sin retribuir a los talleres.",
+          "ar": "تمزج النماذج العامة زخارف الخشب ومنحوتات الشمال في قوالب مجهولة المصدر دون مكافأة ورشها."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do regional libraries and folk craft settlements protect minority tongues and traditional motifs from flattening?",
+          "es": "¿Cómo protegen bibliotecas regionales y pueblos artesanos lenguas minoritarias y motivos locales del borrado?",
+          "ar": "كيف تحمي المكتبات الإقليمية وبلدات الحرف اللغات المحلية والنقوش التقليدية من الطمس؟"
+        },
+        "transcript": {
+          "en": "How do regional libraries and folk craft settlements protect minority tongues and traditional motifs from flattening?",
+          "es": "¿Cómo protegen bibliotecas regionales y pueblos artesanos lenguas minoritarias y motivos locales del borrado?",
+          "ar": "كيف تحمي المكتبات الإقليمية وبلدات الحرف اللغات المحلية والنقوش التقليدية من الطمس؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Archive bilingual books, folk melodies, and village craft histories offline in regional libraries.",
+              "es": "Conservar libros bilingües, cantos y crónicas artesanas offline en bibliotecas regionales.",
+              "ar": "حفظ الكتب ثنائية اللغة والألحان الشعبية وتاريخ الحرف محلياً في المكتبات الإقليمية."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Require regional settlement naming and fair cooperative royalties on traditional motifs.",
+              "es": "Exigir crédito geográfico real y regalías cooperativas al reproducir motivos locales.",
+              "ar": "اشتراط التسمية الإقليمية الدقيقة والعوائد التعاونية عند إعادة إنتاج النقوش التقليدية."
+            },
+            "light": "Fairness",
+            "shadow": "Power"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Connect school classes with elder woodcarvers, lacemakers, and indigenous storytellers.",
+              "es": "Vincular escuelas con maestros talladores, encajeras y narradores indígenas.",
+              "ar": "ربط طلاب المدارس بشيوخ النحاتين وحائكات الدانتيل ورواة التراث المحلي."
+            },
+            "light": "Wisdom",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Regional library shelves in Kazan, Ulan-Ude, and Vologda plus cooperative royalties keep distinct voices intact.",
+          "es": "Bibliotecas en Kazán, Ulán-Udé y Vólogda junto a regalías cooperativas preservan intactas las voces locales.",
+          "ar": "تحفظ رفوف المكتبات في قازان وأولان أودي وفولوغدا والحقوق التعاونية تميز الأصوات الإقليمية."
+        },
+        "actionCardTitle": {
+          "en": "Explore regional university & cultural archives",
+          "es": "Explora archivos lingüísticos universitarios y científicos",
+          "ar": "استكشف الأرشيفات اللغوية والثقافية بالجامعات"
+        },
+        "actionCardStep": {
+          "en": "Discover linguistic and ethnographic academic collections via minobrnauki.gov.ru and ras.ru.",
+          "es": "Consulta colecciones académicas lingüísticas y etnográficas a través de minobrnauki.gov.ru y ras.ru.",
+          "ar": "تعرف على المجموعات الأكاديمية اللغوية والإثنوغرافية عبر minobrnauki.gov.ru وras.ru."
+        },
+        "pledgeLabel": {
+          "en": "I'll credit regional craft towns & minority tongues",
+          "es": "Citaré siempre pueblos artesanos y lenguas regionales",
+          "ar": "سأوثّق أسماء بلدات الحرف واللغات الإقليمية دوماً"
+        },
+        "transcript": {
+          "en": "Regional library shelves in Kazan, Ulan-Ude, and Vologda plus cooperative royalties keep distinct voices intact.",
+          "es": "Bibliotecas en Kazán, Ulán-Udé y Vólogda junto a regalías cooperativas preservan intactas las voces locales.",
+          "ar": "تحفظ رفوف المكتبات في قازان وأولان أودي وفولوغدا والحقوق التعاونية تميز الأصوات الإقليمية."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Regional libraries, folk craft centers, and Academy ethnography institutes steward diverse heritage collections today.",
+          "es": "Bibliotecas regionales, centros de artesanía e institutos etnográficos custodian hoy colecciones diversas.",
+          "ar": "ترعى المكتبات الإقليمية ومراكز الحرف الشعبية ومعاهد الإثنوغرافيا التراث المتنوع اليوم."
+        },
+        "observedMetric": null,
+        "source": "RAS Ethnography & Linguistics",
+        "sourceUrl": "https://www.ras.ru/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "RAS Ethnography & Linguistics",
+          "url": "https://www.ras.ru/",
+          "note": "Archiving more than one hundred living languages across regions."
+        },
+        {
+          "title": "Minobrnauki Regional Libraries",
+          "url": "https://minobrnauki.gov.ru/",
+          "note": "Supporting university preservation of folk arts and regional literature."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Russian Federation civic & scholarly review",
+        "es": "Abierto a revisión cívica en Russian Federation",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Russian Federation"
+      },
+      "status": "review_open"
+    },
+    "world": {
+      "id": "rus-world",
+      "door": "world",
+      "icon": "lamp",
+      "doorTitle": {
+        "en": "Public Good",
+        "es": "Bien Público",
+        "ar": "الصالح العام"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Obschina Civic Help & Academy Metrology",
+        "es": "Solidaridad obshchina y metrología científica",
+        "ar": "التضامن الشعبي والمترولوجيا العلمية"
+      },
+      "chipTitle": {
+        "en": "Buffer permafrost thaw, Volga spring crests, and taiga firebreaks",
+        "es": "Contener deshielo ártico, crecidas del Volga y fuegos de taiga",
+        "ar": "الحد من ذوبان الجليد وفيضانات الفولغا وحرائق التايغا"
+      },
+      "title": {
+        "en": "Taiga & Permafrost Shield: river to Arctic coast",
+        "es": "Escudo taiga y permafrost: río a costa ártica",
+        "ar": "درع التايغا والجليد الدائم: من الأنهار للساحل القطبي"
+      },
+      "summary": {
+        "en": "Sudden Arctic thaw shifting building pilings, Siberian wildfire corridors, and spring river-ice jams test distant towns together.",
+        "es": "Deshielo ártico en pilotes, incendios en taiga siberiana y atascos fluviales de hielo ponen a prueba ciudades lejanas.",
+        "ar": "يختبر ذوبان التربة تحت الركائز وحرائق التايغا وانسدادات جليد الأنهار ربيعاً المدنَ المتباعدة."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "6 of 9 context flags are tracked here; ventilated cold pilings, taiga forestry belts, and municipal flood drills hold terrain steadily.",
+        "es": "6 de 9 señales aquí; pilotes ventilados en hielo, cortafuegos forestales y brigadas fluviales estabilizan el terreno.",
+        "ar": "رُصدت 6 من 9 إشارات هنا؛ وتُثبّت الركائز المهواة وأحزمة الغابات وتدريبات الفيضانات البنية التحتية."
+      },
+      "shadowTag": "Speed",
+      "binding": {
+        "primary": "infrastructure",
+        "secondary": "t_half",
+        "dependencyLabel": {
+          "en": "Ventilated Arctic building pilings plus taiga firebreak forestry",
+          "es": "Pilotes árticos ventilados más cortafuegos en taiga y brigadas fluviales",
+          "ar": "ركائز مبانٍ قطبية مهواة مقترنة بفواصل حرائق التايغا وفرق الأنهار"
+        },
+        "safeguardChecklistIdx": 1
+      },
+      "atlasRefs": [
+        "SC-14",
+        "SC-25"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto inspects a raised northern apartment piling designed to stay frozen alongside a cleared village taiga firebreak belt.",
+          "es": "Toto revisa pilotes ventilados en el norte junto a un cortafuegos forestal limpio protegiendo una aldea de taiga.",
+          "ar": "يفحص توتو ركائز سكنية شمالية مهواة تحفظ تجمد التربة بجانب حزام عازل للحرائق يحمي قرية في التايغا."
+        },
+        "totoLine": {
+          "en": "Toto: Cold pilings & firebreaks kept towns safe.",
+          "es": "Toto: Pilotes fríos y cortafuegos cuidaron aldeas.",
+          "ar": "توتو: الركائز المبردة وفواصل الحرائق حمت البلدات."
+        },
+        "transcript": {
+          "en": "Toto inspects a raised northern apartment piling designed to stay frozen alongside a cleared village taiga firebreak belt.",
+          "es": "Toto revisa pilotes ventilados en el norte junto a un cortafuegos forestal limpio protegiendo una aldea de taiga.",
+          "ar": "يفحص توتو ركائز سكنية شمالية مهواة تحفظ تجمد التربة بجانب حزام عازل للحرائق يحمي قرية في التايغا."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Dropping local forestry wardens or piping warm water straight onto shallow permafrost weakens northern foundations and summer smoke containment.",
+          "es": "Reducir guardabosques o verter calor sobre permafrost superficial debilita cimientos norteños y aviva incendios.",
+          "ar": "يُضعف تقليص حراس الغابات أو تسرب الحرارة فوق التربة المتجمدة الأساساتِ ويزيد أخطار الحرائق."
+        },
+        "transcript": {
+          "en": "Dropping local forestry wardens or piping warm water straight onto shallow permafrost weakens northern foundations and summer smoke containment.",
+          "es": "Reducir guardabosques o verter calor sobre permafrost superficial debilita cimientos norteños y aviva incendios.",
+          "ar": "يُضعف تقليص حراس الغابات أو تسرب الحرارة فوق التربة المتجمدة الأساساتِ ويزيد أخطار الحرائق."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do northern and Siberian communities protect permafrost foundations, boreal forests, and spring-thawed rivers proactively?",
+          "es": "¿Cómo protegen comunidades norteñas y siberianas cimientos en permafrost, bosques boreales y ríos en deshielo?",
+          "ar": "كيف تحمي المجتمعات الشمالية والسيبيرية أساسات الجليد الدائم والغابات الشمالية والأنهار عند الذوبان؟"
+        },
+        "transcript": {
+          "en": "How do northern and Siberian communities protect permafrost foundations, boreal forests, and spring-thawed rivers proactively?",
+          "es": "¿Cómo protegen comunidades norteñas y siberianas cimientos en permafrost, bosques boreales y ríos en deshielo?",
+          "ar": "كيف تحمي المجتمعات الشمالية والسيبيرية أساسات الجليد الدائم والغابات الشمالية والأنهار عند الذوبان؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Inspect ventilated Arctic building pilings and thermal thermosyphons systematically.",
+              "es": "Inspeccionar regularmente pilotes árticos ventilados y termosifones de enfriamiento.",
+              "ar": "فحص ركائز المباني القطبية المهواة والمبردات الحرارية بانتظام."
+            },
+            "light": "Capability",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Maintain cleared mineral-soil village firebreaks and volunteer taiga fire watches.",
+              "es": "Mantener cortafuegos de suelo limpio y brigadas vecinales de vigilancia en taiga.",
+              "ar": "صيانة أحزمة الوقاية العازلة وفرق المراقبة التطوعية لحرائق الغابات."
+            },
+            "light": "Foresight",
+            "shadow": "Speed"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Coordinate spring river-ice flood readiness alongside RAS cryosphere measurements.",
+              "es": "Coordinar prevención de crecidas primaverales junto a mediciones criosféricas de la RAS.",
+              "ar": "تنسيق الاستعداد لفيضانات الجليد الربيعية مع قياسات الأكاديمية العلمية."
+            },
+            "light": "Fairness",
+            "shadow": "Control"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Thermosyphon building inspections paired with living taiga firebreaks and spring river watches anchor massive distances calmly.",
+          "es": "Revisar termosifones en edificios junto a cortafuegos en taiga y vigilancia fluvial serena vastas distancias.",
+          "ar": "تُثبّت فحوصات المبردات الحرارية وأحزمة الحرائق ومراقبة الأنهار المناطقَ الشاسعة بأمان."
+        },
+        "actionCardTitle": {
+          "en": "Study cryosphere & forestry resilience",
+          "es": "Consulta investigación en criosfera y bosques de la RAS",
+          "ar": "اطلع على أبحاث الغلاف الجليدي والغابات في RAS"
+        },
+        "actionCardStep": {
+          "en": "Explore peer-reviewed cryosphere, fire ecology, and river hydrology studies at ras.ru and minobrnauki.gov.ru.",
+          "es": "Explora estudios revisados de criosfera, ecología de bosques e hidrología en ras.ru y minobrnauki.gov.ru.",
+          "ar": "تصفح دراسات الجليد الدائم وإيكولوجيا الحرائق وهيدرولوجيا الأنهار عبر ras.ru وminobrnauki.gov.ru."
+        },
+        "pledgeLabel": {
+          "en": "I'll back local forestry watches & cold engineering",
+          "es": "Apoyaré brigadas forestales locales e ingeniería ártica",
+          "ar": "سأدعم فرق حراسة الغابات المحلية والهندسة القطبية"
+        },
+        "transcript": {
+          "en": "Thermosyphon building inspections paired with living taiga firebreaks and spring river watches anchor massive distances calmly.",
+          "es": "Revisar termosifones en edificios junto a cortafuegos en taiga y vigilancia fluvial serena vastas distancias.",
+          "ar": "تُثبّت فحوصات المبردات الحرارية وأحزمة الحرائق ومراقبة الأنهار المناطقَ الشاسعة بأمان."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "RAS permafrost engineering labs, taiga fire-ecology units, and university monitoring networks support continental adaptation today.",
+          "es": "Laboratorios de permafrost de la RAS, unidades forestales y redes universitarias apoyan hoy la adaptación territorial.",
+          "ar": "تدعم مختبرات الجليد الدائم ووحدات الغابات والشبكات الجامعية التكيّف البيئي اليوم."
+        },
+        "observedMetric": null,
+        "source": "RAS Permafrost & Forestry Institutes",
+        "sourceUrl": "https://www.ras.ru/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "RAS Permafrost & Forestry Institutes",
+          "url": "https://www.ras.ru/",
+          "note": "Guiding ventilated cold foundations, wildfire prevention, and ice-jam safety."
+        },
+        {
+          "title": "Minobrnauki Boreal Field Stations",
+          "url": "https://minobrnauki.gov.ru/",
+          "note": "Backing regional ecological engineering education."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Russian Federation civic & scholarly review",
+        "es": "Abierto a revisión cívica en Russian Federation",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Russian Federation"
+      },
+      "status": "review_open"
+    }
+  }
+}

@@ -1,0 +1,971 @@
+{
+  "iso": "BEL",
+  "countryName": "Belgium",
+  "countryTradition": {
+    "traditionLabel": {
+      "en": "Antwerp Port & imec Open Labs",
+      "es": "Puerto de Amberes e imec",
+      "ar": "ميناء أنتويرب ومختبرات آيمك"
+    },
+    "era": "living",
+    "originRegion": {
+      "en": "Belgium",
+      "es": "Bélgica",
+      "ar": "بلجيكا"
+    },
+    "originNote": {
+      "en": "Belgium bridges multilingual communities through imec deep-tech cleanrooms, Antwerp-Bruges port logistics, KBR, and Ghent scholarship.",
+      "es": "Bélgica enlaza comunidades multilingües con las salas limpias imec, el puerto Amberes-Brujas, KBR y Gante.",
+      "ar": "تربط بلجيكا بين مكوناتها اللغوية عبر غرف آيمك البحثية وميناء أنتويرب والمكتبة الملكية وجامعة غنت."
+    },
+    "sources": [
+      {
+        "title": "imec Deep-Tech Research Commons",
+        "url": "https://www.imec-int.com/",
+        "note": "Inter-university nanoelectronics hub linking hardware reliability with public European science."
+      },
+      {
+        "title": "Port of Antwerp-Bruges",
+        "url": "https://www.portofantwerpbruges.com/",
+        "note": "European multimodal trade and energy gateway coordinating regional inland logistics."
+      }
+    ]
+  },
+  "domains": {
+    "mysteries": {
+      "id": "bel-mysteries",
+      "door": "mysteries",
+      "icon": "chalkboard",
+      "doorTitle": {
+        "en": "Open Problems",
+        "es": "Problemas Abiertos",
+        "ar": "مشكلات مفتوحة"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Antwerp Port & imec Open Labs",
+        "es": "Puerto de Amberes e imec",
+        "ar": "ميناء أنتويرب ومختبرات آيمك"
+      },
+      "chipTitle": {
+        "en": "Validate chip physics and medical imaging openly at imec and…",
+        "es": "Validar física de chips e imagen en imec",
+        "ar": "التحقق المفتوح من فيزياء الرقائق في آيمك"
+      },
+      "title": {
+        "en": "imec & Ghent precision: verify sub-nanometer breakthroughs",
+        "es": "Precisión imec y Gante: validar la escala atómica",
+        "ar": "دقة آيمك وغنت: التحقق في مقياس النانومتر"
+      },
+      "summary": {
+        "en": "Automated simulation models test sub-nanometer transistors overnight — until fabrication noise exposes hidden model drift.",
+        "es": "Simulaciones prueban transistores subnanométricos en horas — hasta que ruido real en oblea expone desvíos ocultos.",
+        "ar": "تختبر المحاكاة ترانزستورات فائقة الدقة ليلاً — حتى يكشف التصنيع الفعلي انحرافات النموذج الخفية."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Belgium holds 300h offline continuity yet public discernment scores 47.4/100; shared academic validation protects scientific truth.",
+        "es": "Bélgica sostiene 300h autónomas y marca 47.4/100 en discernimiento; la validación universitaria protege el rigor.",
+        "ar": "تمتلك بلجيكا 300 ساعة صمود، لكن التمحيص العام يسجل 47.4/100، فتساندها المراجعة الأكاديمية."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "discernment",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "Wet-wafer metrological checks and open inter-university peer audit",
+          "es": "Metrología física sobre oblea y auditoría interuniversitaria",
+          "ar": "قياس فيزيائي فعلي للرقائق ومراجعة جامعية مشتركة"
+        },
+        "safeguardChecklistIdx": 2
+      },
+      "atlasRefs": [
+        "SC-06",
+        "SC-14"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto carries predicted chip curves straight to an imec cleanroom metrology microscope to see how silicon actually behaves.",
+          "es": "Toto lleva curvas simuladas al microscopio físico de sala limpia en imec para ver cómo responde el silicio.",
+          "ar": "ينقل توتو منحنيات المحاكاة إلى مجهر القياس الفعلي في غرفة آيمك ليرى استجابة السيليكون الحقيقية."
+        },
+        "totoLine": {
+          "en": "Toto: Physical wafer matches model.",
+          "es": "Toto: Oblea física coincide con modelo.",
+          "ar": "توتو: الرقاقة المادية تطابق النموذج."
+        },
+        "transcript": {
+          "en": "Toto carries predicted chip curves straight to an imec cleanroom metrology microscope to see how silicon actually behaves.",
+          "es": "Toto lleva curvas simuladas al microscopio físico de sala limpia en imec para ver cómo responde el silicio.",
+          "ar": "ينقل توتو منحنيات المحاكاة إلى مجهر القياس الفعلي في غرفة آيمك ليرى استجابة السيليكون الحقيقية."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Overfitted simulation tools declare clean yields before test wafers leave the cleanroom, wasting public R&D funds.",
+          "es": "Simuladores sobreajustados prometen altos rendimientos antes de medir obleas reales y malgastan fondos públicos.",
+          "ar": "تعلن برمجيات متفائلة كفاءة مثالية قبل قياس الرقائق الفعلية فتستنزف أموال البحث العام."
+        },
+        "transcript": {
+          "en": "Overfitted simulation tools declare clean yields before test wafers leave the cleanroom, wasting public R&D funds.",
+          "es": "Simuladores sobreajustados prometen altos rendimientos antes de medir obleas reales y malgastan fondos públicos.",
+          "ar": "تعلن برمجيات متفائلة كفاءة مثالية قبل قياس الرقائق الفعلية فتستنزف أموال البحث العام."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How should Belgian laboratories pair frontier computing with cleanroom evidence?",
+          "es": "¿Cómo deben unir los laboratorios belgas cálculo y prueba física en sala limpia?",
+          "ar": "كيف تقرن المختبرات البلجيكية الحوسبة الفائقة بالأدلة المادية؟"
+        },
+        "transcript": {
+          "en": "How should Belgian laboratories pair frontier computing with cleanroom evidence?",
+          "es": "¿Cómo deben unir los laboratorios belgas cálculo y prueba física en sala limpia?",
+          "ar": "كيف تقرن المختبرات البلجيكية الحوسبة الفائقة بالأدلة المادية؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Anchor every simulation milestone to open physical wafer measurements.",
+              "es": "Anclar cada hito simulado a mediciones físicas abiertas en oblea.",
+              "ar": "ربط كل مرحلة محاكاة بقياسات فيزيائية مفتوحة على الرقائق."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Build shared multilingual science explainers across Flemish and Walloon universities.",
+              "es": "Crear divulgación científica clara en universidades flamencas y valonas.",
+              "ar": "نشر شروح علمية واضحة عبر الجامعات الفلمنكية والوالونية."
+            },
+            "light": "Fairness",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Preserve negative experimental logs so peers see where hypotheses failed.",
+              "es": "Publicar experimentos fallidos para evitar repetir errores.",
+              "ar": "نشر سجلات التجارب الفاشلة ليستفيد الأقران من حدود الفرضية."
+            },
+            "light": "Wisdom",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Connecting synthetic simulation back to physical silicon inside imec keeps frontier engineering grounded in reality.",
+          "es": "Atar cada simulación al silicio real en imec mantiene la ingeniería avanzada anclada a la realidad.",
+          "ar": "يربط الرجوع إلى السيليكون الحقيقي الهندسة المتقدمة بالواقع الفيزيائي الصلب."
+        },
+        "actionCardTitle": {
+          "en": "Check whether claims underwent physical lab testing",
+          "es": "Comprueba si un hallazgo tuvo prueba de laboratorio",
+          "ar": "تحقق هل خضع الإعلان لتجربة مخبرية فعلية"
+        },
+        "actionCardStep": {
+          "en": "Distinguish purely simulated announcements from peer-verified engineering results backed by lab measurements.",
+          "es": "Distingue anuncios basados solo en simulación de resultados medidos físicamente en laboratorio.",
+          "ar": "ميّز بين التوقعات الحاسوبية فقط والنتائج المقاسة فعلياً في المختبر."
+        },
+        "pledgeLabel": {
+          "en": "I'll weigh physical verification above sleek sims",
+          "es": "Valoraré la prueba física más que la simulación",
+          "ar": "سأقدّم التحقق المادي على المحاكاة النظرية"
+        },
+        "transcript": {
+          "en": "Connecting synthetic simulation back to physical silicon inside imec keeps frontier engineering grounded in reality.",
+          "es": "Atar cada simulación al silicio real en imec mantiene la ingeniería avanzada anclada a la realidad.",
+          "ar": "يربط الرجوع إلى السيليكون الحقيقي الهندسة المتقدمة بالواقع الفيزيائي الصلب."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "imec and Ghent University operate public hardware-verification testbeds across Belgium today.",
+          "es": "imec y la Universidad de Gante operan plataformas públicas de verificación física en Bélgica hoy.",
+          "ar": "تشغّل آيمك وجامعة غنت منصات تحقق مادية عامة في بلجيكا اليوم."
+        },
+        "observedMetric": null,
+        "source": "imec Nanoelectronics & Cleanroom",
+        "sourceUrl": "https://www.imec-int.com/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "imec Nanoelectronics & Cleanroom",
+          "url": "https://www.imec-int.com/",
+          "note": "Independent semiconductor and biomedical hardware verification laboratory."
+        },
+        {
+          "title": "Ghent University Open Research",
+          "url": "https://www.ugent.be/en",
+          "note": "Belgian research institution supporting multilingual scientific replication."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Belgium civic & scholarly review",
+        "es": "Abierto a revisión cívica en Belgium",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Belgium"
+      },
+      "status": "review_open"
+    },
+    "gadgets": {
+      "id": "bel-gadgets",
+      "door": "gadgets",
+      "icon": "pocket",
+      "doorTitle": {
+        "en": "Everyday Technologies",
+        "es": "Tecnologías Cotidianas",
+        "ar": "تقنيات يومية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Antwerp Port & imec Open Labs",
+        "es": "Puerto de Amberes e imec",
+        "ar": "ميناء أنتويرب ومختبرات آيمك"
+      },
+      "chipTitle": {
+        "en": "Keep port cranes, customs counters, and rural clinics moving offline",
+        "es": "Mantener grúas portuarias y clínicas activas sin red",
+        "ar": "تشغيل رافعات الميناء والعيادات الريفية دون اتصال"
+      },
+      "title": {
+        "en": "Antwerp-Bruges local mode: 300h port & rail continuity",
+        "es": "Modo local Amberes-Brujas: 300h portuarias",
+        "ar": "وضع أنتويرب المحلي: 300 ساعة عمل للموانئ والنقل"
+      },
+      "summary": {
+        "en": "Automated quay cranes and customs scanners keep Europe supplied — until cloud outages force manual dock clearances.",
+        "es": "Grúas y escáneres mueven mercancía europea — hasta que caídas de red obligan a despachos manuales en muelle.",
+        "ar": "تحرك الرافعات الآلية وماسحات الجمارك سلاسل الإمداد — حتى يجبر انقطاع السحابة الأرصفة على الفرز اليدوي."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Belgium holds 300h (13-day) offline durability while baseline digital infrastructure (62.2/100) still shows local fragility.",
+        "es": "Bélgica sostiene 300h (13 días) autónomas, pero su base técnica (62.2/100) aún muestra puntos frágiles.",
+        "ar": "تحافظ بلجيكا على 300 ساعة صمود، لكن بنيتها التحتية (62.2/100) لا تزال تكشف نقاط هشاشة محلية."
+      },
+      "shadowTag": "Dependence",
+      "binding": {
+        "primary": "infrastructure",
+        "secondary": "t_half",
+        "dependencyLabel": {
+          "en": "Local terminal paper manifests and radio crane dispatch across Belgian ports",
+          "es": "Manifiestos impresos locales y radio portuaria en muelles belgas",
+          "ar": "قوائم شحن ورقية محلية واتصال راديوي في الموانئ"
+        },
+        "safeguardChecklistIdx": 1
+      },
+      "atlasRefs": [
+        "SC-19",
+        "SC-20"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto checks dock stewards clearing refrigerated medicines in Antwerp using local port servers when international routing pauses.",
+          "es": "Toto sigue a estibadores en Amberes liberando medicinas refrigeradas con servidores locales ante cortes externos.",
+          "ar": "يتابع توتو عمال رصيف أنتويرب يفرجون عن أدوية مبردة عبر خوادم الميناء المحلية عند تعطل الشبكة الخارجية."
+        },
+        "totoLine": {
+          "en": "Toto: Medicines clear locally offline.",
+          "es": "Toto: Medicinas despachadas en local.",
+          "ar": "توتو: الأدوية تعبر محلياً دون انقطاع."
+        },
+        "transcript": {
+          "en": "Toto checks dock stewards clearing refrigerated medicines in Antwerp using local port servers when international routing pauses.",
+          "es": "Toto sigue a estibadores en Amberes liberando medicinas refrigeradas con servidores locales ante cortes externos.",
+          "ar": "يتابع توتو عمال رصيف أنتويرب يفرجون عن أدوية مبردة عبر خوادم الميناء المحلية عند تعطل الشبكة الخارجية."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Smart customs locks depend on remote authentication servers outside the port fence, leaving perishable food stranded.",
+          "es": "Aduanas dependen de servidores externos al puerto y retienen alimentos frescos durante fallos de enlace.",
+          "ar": "تعتمد أقفال الجمارك الذكية على خوادم خارج الميناء فتتوقف الشحنات الغذائية السريعة عند العطل."
+        },
+        "transcript": {
+          "en": "Smart customs locks depend on remote authentication servers outside the port fence, leaving perishable food stranded.",
+          "es": "Aduanas dependen de servidores externos al puerto y retienen alimentos frescos durante fallos de enlace.",
+          "ar": "تعتمد أقفال الجمارك الذكية على خوادم خارج الميناء فتتوقف الشحنات الغذائية السريعة عند العطل."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How can ports, clinics, and railways stay fluent if distant clouds blink?",
+          "es": "¿Cómo siguen fluidos puertos, clínicas y trenes si falla la nube externa?",
+          "ar": "كيف تحافظ الموانئ والعيادات والسكك على انسيابها عند توقف السحابة البعيدة؟"
+        },
+        "transcript": {
+          "en": "How can ports, clinics, and railways stay fluent if distant clouds blink?",
+          "es": "¿Cómo siguen fluidos puertos, clínicas y trenes si falla la nube externa?",
+          "ar": "كيف تحافظ الموانئ والعيادات والسكك على انسيابها عند توقف السحابة البعيدة؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Run critical Antwerp dock customs on local sovereign port servers.",
+              "es": "Ejecutar aduana portuaria clave en servidores locales propios.",
+              "ar": "تشغيل تخليص الموانئ الحساس على خوادم محلية مستقلة داخل الميناء."
+            },
+            "light": "Capability",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Issue every community clinic printed emergency prescription books.",
+              "es": "Mantener talonarios médicos de emergencia en cada clínica.",
+              "ar": "تزويد كل عيادة بدفاتر وصفات طوارئ ورقية جاهزة."
+            },
+            "light": "Fairness",
+            "shadow": "Speed"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Drill multilingual port and railway fallback crews together twice a year.",
+              "es": "Realizar simulacros semestrales con equipos portuarios y ferroviarios.",
+              "ar": "تنفيذ تدريبات طوارئ نصف سنوية لفرق الموانئ والسكك متعددة اللغات."
+            },
+            "light": "Foresight",
+            "shadow": "Control"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Ports that store cold-chain clearance lists inside their own gates keep 13-day buffer supplies reaching families smoothly.",
+          "es": "Puertos que custodian listas frigoríficas dentro del propio recinto aseguran suministros durante días.",
+          "ar": "تحافظ الموانئ التي تخزن قوائم السلسلة الباردة داخل أسوارها على وصول الإمداد طوال فترة الانقطاع."
+        },
+        "actionCardTitle": {
+          "en": "Prepare local printed health & pharmacy records",
+          "es": "Guarda tus fichas médicas esenciales en papel",
+          "ar": "احتفظ بسجلاتك الطبية الضرورية ورقياً"
+        },
+        "actionCardStep": {
+          "en": "Keep paper copies of key prescriptions, Belgian eID contacts, and pharmacy numbers accessible without mobile data.",
+          "es": "Conserva en papel medicación frecuente y teléfonos sanitarios accesibles sin conexión móvil.",
+          "ar": "احتفظ بنسخة ورقية للأدوية الأساسية وأرقام الطوارئ بعيداً عن شبكة الهاتف."
+        },
+        "pledgeLabel": {
+          "en": "I'll back local offline resilience at vital hubs",
+          "es": "Respaldaré operación offline en nodos vitales",
+          "ar": "سأدعم الجاهزية المحلية دون اتصال في المرافق الحيوية"
+        },
+        "transcript": {
+          "en": "Ports that store cold-chain clearance lists inside their own gates keep 13-day buffer supplies reaching families smoothly.",
+          "es": "Puertos que custodian listas frigoríficas dentro del propio recinto aseguran suministros durante días.",
+          "ar": "تحافظ الموانئ التي تخزن قوائم السلسلة الباردة داخل أسوارها على وصول الإمداد طوال فترة الانقطاع."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Port of Antwerp-Bruges manages multimodal contingency operations linking sea docks, barges, and rail today.",
+          "es": "El puerto Amberes-Brujas opera protocolos multimodales de contingencia entre muelles, barcazas y tren hoy.",
+          "ar": "يدير ميناء أنتويرب خطط طوارئ متعددة الوسائط تربط الأرصفة والصنادل والسكك اليوم."
+        },
+        "observedMetric": null,
+        "source": "Port of Antwerp-Bruges Operations",
+        "sourceUrl": "https://www.portofantwerpbruges.com/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "Port of Antwerp-Bruges Operations",
+          "url": "https://www.portofantwerpbruges.com/",
+          "note": "Critical Belgian logistics gateway coordinating automated and manual contingency flows."
+        },
+        {
+          "title": "imec Resilient Edge Hardware",
+          "url": "https://www.imec-int.com/",
+          "note": "Research advancing energy-efficient local edge electronics less reliant on distant servers."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Belgium civic & scholarly review",
+        "es": "Abierto a revisión cívica en Belgium",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Belgium"
+      },
+      "status": "review_open"
+    },
+    "epic": {
+      "id": "bel-epic",
+      "door": "epic",
+      "icon": "eye",
+      "doorTitle": {
+        "en": "Transformative Powers",
+        "es": "Poderes Transformadores",
+        "ar": "قدرات تحولية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Antwerp Port & imec Open Labs",
+        "es": "Puerto de Amberes e imec",
+        "ar": "ميناء أنتويرب ومختبرات آيمك"
+      },
+      "chipTitle": {
+        "en": "Bridge regional governance and worker cushions across Belgium",
+        "es": "Unir gobernanza regional y protección laboral en Bélgica",
+        "ar": "تجسير الحوكمة الإقليمية وحماية العمال في بلجيكا"
+      },
+      "title": {
+        "en": "Multilingual concertation: upgrading office & port skills",
+        "es": "Concertación social: renovar oficios en Bélgica",
+        "ar": "تشاور اجتماعي: تحديث المهارات المكتبية والمينائية"
+      },
+      "summary": {
+        "en": "Logistics, EU translation, and financial back offices automate rapidly across regions faster than joint retraining funds coordinate.",
+        "es": "Logística, traducción y finanzas automatizan tareas en todas las regiones más rápido de lo que coordinan fondos conjuntos.",
+        "ar": "تتسارع أتمتة اللوجستيات والترجمة والمال عبر المناطق أسرع من تنسيق صناديق إعادة التأهيل المشتركة."
+      },
+      "honestyLabel": "Possible soon",
+      "honestyNote": {
+        "en": "Belgium's scores in governance (54.8), infrastructure (62.2), and economic cushion (21/100) underline fragmentation risk.",
+        "es": "Gobernanza (54.8), base (62.2) y colchón laboral (21/100) reflejan riesgo de fragmentación entre regiones.",
+        "ar": "تكشف مؤشرات الحوكمة (54.8) والبنية (62.2) والوسادة الاقتصادية (21/100) تحدي التشتت الإقليمي."
+      },
+      "shadowTag": "Control",
+      "binding": {
+        "primary": "governance",
+        "secondary": "p8_post_labor",
+        "dependencyLabel": {
+          "en": "Cross-region Dutch-French-German training portability and labor oversight",
+          "es": "Formación portable entre regiones y supervisión laboral clara",
+          "ar": "شهادات تدريب معترف بها بين الأقاليم وإشراف عمالي واضح"
+        },
+        "safeguardChecklistIdx": 3
+      },
+      "atlasRefs": [
+        "SC-09",
+        "SC-12"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto links Flanders, Wallonia, and Brussels apprenticeship hubs so logistics clerks move effortlessly into clean grid auditing.",
+          "es": "Toto enlaza centros formativos de Flandes, Valonia y Bruselas para abrir salidas hacia auditoría energética.",
+          "ar": "يربط توتو مراكز التدريب بين فلاندرز ووالونيا وبروكسل لينتقل الموظفون بسهولة إلى تدقيق الشبكات النظيفة."
+        },
+        "totoLine": {
+          "en": "Toto: Skills portable across regions.",
+          "es": "Toto: Habilidades portables entre regiones.",
+          "ar": "توتو: المهارات متنقلة عبر الأقاليم."
+        },
+        "transcript": {
+          "en": "Toto links Flanders, Wallonia, and Brussels apprenticeship hubs so logistics clerks move effortlessly into clean grid auditing.",
+          "es": "Toto enlaza centros formativos de Flandes, Valonia y Bruselas para abrir salidas hacia auditoría energética.",
+          "ar": "يربط توتو مراكز التدريب بين فلاندرز ووالونيا وبروكسل لينتقل الموظفون بسهولة إلى تدقيق الشبكات النظيفة."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Siloed regional databases leave workers unable to claim training credits just across a language boundary.",
+          "es": "Bases regionales aisladas impiden aprovechar créditos formativos al cruzar un límite lingüístico.",
+          "ar": "تمنع القواعد المنعزلة العمال من استخدام أرصدة التدريب بمجرد عبور الحدود اللغوية."
+        },
+        "transcript": {
+          "en": "Siloed regional databases leave workers unable to claim training credits just across a language boundary.",
+          "es": "Bases regionales aisladas impiden aprovechar créditos formativos al cruzar un límite lingüístico.",
+          "ar": "تمنع القواعد المنعزلة العمال من استخدام أرصدة التدريب بمجرد عبور الحدود اللغوية."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How can federated Belgium ensure rapid digital productivity lifts every region?",
+          "es": "¿Cómo garantiza la Bélgica federal que el salto técnico beneficie a cada región?",
+          "ar": "كيف تضمن بلجيكا الاتحادية أن تنهض الإنتاجية التقنية بكل إقليم على قدم المساواة؟"
+        },
+        "transcript": {
+          "en": "How can federated Belgium ensure rapid digital productivity lifts every region?",
+          "es": "¿Cómo garantiza la Bélgica federal que el salto técnico beneficie a cada región?",
+          "ar": "كيف تضمن بلجيكا الاتحادية أن تنهض الإنتاجية التقنية بكل إقليم على قدم المساواة؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Make retraining credits seamless across Flemish, French, and German communities.",
+              "es": "Unificar créditos de formación entre las tres comunidades.",
+              "ar": "جعل أرصدة التدريب سارية بسلاسة بين المجموعات اللغوية الثلاث."
+            },
+            "light": "Fairness",
+            "shadow": "Control"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Require joint social partner impact reviews before public-sector automation.",
+              "es": "Exigir evaluación con interlocutores sociales antes de automatizar servicios.",
+              "ar": "اشتراط مراجعة مشتركة مع الشركاء الاجتماعيين قبل أتمتة أي خدمة عامة."
+            },
+            "light": "Wisdom",
+            "shadow": "Power"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Fund university-vocational dual fellowships through Ghent, UCLouvain, and partners.",
+              "es": "Financiar becas universidad-taller entre centros belgas.",
+              "ar": "تمويل منح مشتركة بين الجامعات ومعاهد التأهيل المهني."
+            },
+            "light": "Capability",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Inter-community skills recognition turns Belgium's federal diversity into shared adaptability rather than administrative friction.",
+          "es": "El reconocimiento común de oficios convierte la diversidad federal en agilidad compartida y no en fricción.",
+          "ar": "يحوّل الاعتراف المشترك بالمهارات التنوع الاتحادي إلى مرونة جماعية بدل العوائق الإدارية."
+        },
+        "actionCardTitle": {
+          "en": "Check cross-regional adult learning pathways nearby",
+          "es": "Consulta rutas locales de formación continua",
+          "ar": "تحقق من مسارات التعلم المستمر المعترف بها إقليمياً"
+        },
+        "actionCardStep": {
+          "en": "Look up municipal or regional upskilling grants bridging administrative work with clean logistics or technical auditing.",
+          "es": "Infórmate sobre becas municipales o regionales para cruzar habilidades administrativas y técnicas.",
+          "ar": "اطلع على منح التأهيل البلدية أو الإقليمية التي تدمج المهارة الإدارية بالتقنية."
+        },
+        "pledgeLabel": {
+          "en": "I'll support portable cross-region job safeguards",
+          "es": "Apoyaré protecciones laborales portables entre regiones",
+          "ar": "سأدعم حماية مهنية متنقلة بين جميع المناطق"
+        },
+        "transcript": {
+          "en": "Inter-community skills recognition turns Belgium's federal diversity into shared adaptability rather than administrative friction.",
+          "es": "El reconocimiento común de oficios convierte la diversidad federal en agilidad compartida y no en fricción.",
+          "ar": "يحوّل الاعتراف المشترك بالمهارات التنوع الاتحادي إلى مرونة جماعية بدل العوائق الإدارية."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Possible soon",
+        "reason": {
+          "en": "Belgian universities and port authorities co-develop shared transition research across language regions today.",
+          "es": "Universidades belgas y puertos desarrollan investigación conjunta de transición laboral entre regiones.",
+          "ar": "تطور الجامعات البلجيكية والموانئ أبحاثاً مشتركة للتحول المهني بين الأقاليم اليوم."
+        },
+        "observedMetric": null,
+        "source": "Ghent University Societal Impact",
+        "sourceUrl": "https://www.ugent.be/en",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "Ghent University Societal Impact",
+          "url": "https://www.ugent.be/en",
+          "note": "Research uniting labor economics, governance, and technological adaptation."
+        },
+        {
+          "title": "Port of Antwerp-Bruges Workforce & Skills",
+          "url": "https://www.portofantwerpbruges.com/",
+          "note": "Industry-public skilling partnerships inside Europe's second-largest port."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Belgium civic & scholarly review",
+        "es": "Abierto a revisión cívica en Belgium",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Belgium"
+      },
+      "status": "review_open"
+    },
+    "movie": {
+      "id": "bel-movie",
+      "door": "movie",
+      "icon": "frame",
+      "doorTitle": {
+        "en": "Culture & Creativity",
+        "es": "Cultura y Creatividad",
+        "ar": "الثقافة والإبداع"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Antwerp Port & imec Open Labs",
+        "es": "Puerto de Amberes e imec",
+        "ar": "ميناء أنتويرب ومختبرات آيمك"
+      },
+      "chipTitle": {
+        "en": "Preserve trilingual KBR archives alongside vibrant comics and cinema",
+        "es": "Proteger acervos KBR y patrimonio del cómic",
+        "ar": "حفظ أرشيف المكتبة الملكية وفنون القصص والسينما"
+      },
+      "title": {
+        "en": "KBR Royal Library: safeguarding multilingual story heritage",
+        "es": "Biblioteca KBR: preservar memoria multilingüe",
+        "ar": "المكتبة الملكية: صون الذاكرة متعددة اللغات"
+      },
+      "summary": {
+        "en": "Generative style filters mimic Franco-Belgian Bande Dessinée and Flemish masters in seconds — erasing author credit and archival context.",
+        "es": "Filtros imitan en segundos cómic franco-belga y maestros flamencos — borrando autoría y contexto archivístico.",
+        "ar": "تقلد المرشحات الآلية فن القصة المصورة الفرانكو-بلجيكية والأساتذة الفلمنكيين في ثوانٍ — فتطمس حقوق المبدعين."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "With discernment at 47.4/100 nationwide, clear KBR archival provenance protects creative attribution for young readers.",
+        "es": "Con discernimiento en 47.4/100, la procedencia abierta en la KBR protege la autoría para lectores jóvenes.",
+        "ar": "مع بلوغ التمحيص العام 47.4/100، يصون التوثيق المفتوح في المكتبة الملكية حقوق المبدعين."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "discernment",
+        "secondary": "governance",
+        "dependencyLabel": {
+          "en": "Verified KBR artist attribution and open library rights literacy",
+          "es": "Atribución artística KBR verificada y alfabetización de derechos",
+          "ar": "توثيق حقوق المبدعين عبر المكتبة الملكية ومحو الأمية الحقوقية"
+        },
+        "safeguardChecklistIdx": 2
+      },
+      "atlasRefs": [
+        "SC-17",
+        "SC-18"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto matches a classroom Bande Dessinée strip directly to KBR Brussels catalog scans showing its inked creator's name.",
+          "es": "Toto enlaza una viñeta escolar con su escaneo en KBR Bruselas mostrando al autor y fecha originales.",
+          "ar": "يربط توتو شريط قصص مصورة مدرسياً بنسخة المكتبة الملكية في بروكسل مبيناً اسم الرسام الأصلي."
+        },
+        "totoLine": {
+          "en": "Toto: Creator ink and credit intact.",
+          "es": "Toto: Autoría y tinta originales intactas.",
+          "ar": "توتو: حقوق المبدع وأصله محفوظان."
+        },
+        "transcript": {
+          "en": "Toto matches a classroom Bande Dessinée strip directly to KBR Brussels catalog scans showing its inked creator's name.",
+          "es": "Toto enlaza una viñeta escolar con su escaneo en KBR Bruselas mostrando al autor y fecha originales.",
+          "ar": "يربط توتو شريط قصص مصورة مدرسياً بنسخة المكتبة الملكية في بروكسل مبيناً اسم الرسام الأصلي."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Uncredited style models flood book apps with derivative strips mimicking living Brussels illustrators without consent.",
+          "es": "Modelos sin crédito inundan apps con historietas derivadas que imitan dibujantes vivos de Bruselas sin permiso.",
+          "ar": "تغرق النماذج بلا إسناد التطبيقات بقصص مقلدة تحاكي رسامين معاصرين دون إذن أو أجر."
+        },
+        "transcript": {
+          "en": "Uncredited style models flood book apps with derivative strips mimicking living Brussels illustrators without consent.",
+          "es": "Modelos sin crédito inundan apps con historietas derivadas que imitan dibujantes vivos de Bruselas sin permiso.",
+          "ar": "تغرق النماذج بلا إسناد التطبيقات بقصص مقلدة تحاكي رسامين معاصرين دون إذن أو أجر."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do Belgian cultural commons protect living artists and historic press across three tongues?",
+          "es": "¿Cómo protegen los comunes belgas a artistas vivos y prensa en tres lenguas?",
+          "ar": "كيف تحمي المؤسسات الثقافية الفنانين المعاصرين والصحافة التاريخية بثلاث لغات؟"
+        },
+        "transcript": {
+          "en": "How do Belgian cultural commons protect living artists and historic press across three tongues?",
+          "es": "¿Cómo protegen los comunes belgas a artistas vivos y prensa en tres lenguas?",
+          "ar": "كيف تحمي المؤسسات الثقافية الفنانين المعاصرين والصحافة التاريخية بثلاث لغات؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Bind public media datasets to KBR verified provenance and artist consent.",
+              "es": "Vincular colecciones públicas a procedencia KBR y permiso autoral.",
+              "ar": "ربط قواعد الوسائط العامة بتوثيق المكتبة الملكية وموافقة المبدعين."
+            },
+            "light": "Fairness",
+            "shadow": "Truth"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Teach archival media literacy from primary school libraries onward.",
+              "es": "Enseñar lectura crítica de fuentes desde bibliotecas escolares.",
+              "ar": "تدريس قراءة المصادر والتمحيص البصري منذ مكتبات المدارس."
+            },
+            "light": "Clarity",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Keep regional radio, folk song, and Walloon print vaults offline-backed.",
+              "es": "Respaldar fuera de red radio regional, folclore e impresos valones.",
+              "ar": "حفظ التسجيلات الإذاعية والمطبوعات المحلية في مستودعات غير متصلة."
+            },
+            "light": "Wisdom",
+            "shadow": "Dependence"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Honoring original illustrators inside KBR catalogs lets automated discovery point fans straight back to living creators.",
+          "es": "Respetar a los autores originales en KBR hace que los buscadores remitan hacia los creadores reales.",
+          "ar": "يحوّل احترام المبدعين في فهارس المكتبة الاكتشاف الرقمي إلى داعم للفنانين الأحياء."
+        },
+        "actionCardTitle": {
+          "en": "Look up the original creator of one cultural icon",
+          "es": "Busca al autor original de un clásico gráfico o filme",
+          "ar": "تعرّف على المؤلف الأصلي لعمل بصري أو سينمائي"
+        },
+        "actionCardStep": {
+          "en": "Before sharing stylized digital art or quotes, trace the creator in KBR Brussels (kbr.be) or a local library catalog.",
+          "es": "Antes de compartir arte estilizado, busca su autor real en kbr.be o en tu biblioteca pública.",
+          "ar": "قبل مشاركة عمل مصور أو اقتباس، تحقق من مبدعه الحقيقي عبر kbr.be أو فهرس المكتبة."
+        },
+        "pledgeLabel": {
+          "en": "I'll credit creators and verified KBR collections",
+          "es": "Citaré creadores reales y colecciones KBR",
+          "ar": "سأوثّق المبدعين والمجموعات الموثوقة"
+        },
+        "transcript": {
+          "en": "Honoring original illustrators inside KBR catalogs lets automated discovery point fans straight back to living creators.",
+          "es": "Respetar a los autores originales en KBR hace que los buscadores remitan hacia los creadores reales.",
+          "ar": "يحوّل احترام المبدعين في فهارس المكتبة الاكتشاف الرقمي إلى داعم للفنانين الأحياء."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "KBR (Royal Library of Belgium) preserves multilingual press, manuscripts, and print heritage publicly in Brussels today.",
+          "es": "La Biblioteca Real KBR custodia prensa multilingüe, manuscritos e historietas en Bruselas hoy.",
+          "ar": "تصون المكتبة الملكية البلجيكية الصحافة متعددة اللغات والمخطوطات والقصص المصورة علناً اليوم."
+        },
+        "observedMetric": null,
+        "source": "KBR Royal Library of Belgium",
+        "sourceUrl": "https://www.kbr.be/en",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "KBR Royal Library of Belgium",
+          "url": "https://www.kbr.be/en",
+          "note": "National repository protecting Belgian multilingual publications and artistic heritage."
+        },
+        {
+          "title": "Ghent University Humanities Archives",
+          "url": "https://www.ugent.be/en",
+          "note": "Academic digitization and open scholarly provenance standards."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Belgium civic & scholarly review",
+        "es": "Abierto a revisión cívica en Belgium",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Belgium"
+      },
+      "status": "review_open"
+    },
+    "world": {
+      "id": "bel-world",
+      "door": "world",
+      "icon": "lamp",
+      "doorTitle": {
+        "en": "Public Good",
+        "es": "Bien Público",
+        "ar": "الصالح العام"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Antwerp Port & imec Open Labs",
+        "es": "Puerto de Amberes e imec",
+        "ar": "ميناء أنتويرب ومختبرات آيمك"
+      },
+      "chipTitle": {
+        "en": "Coordinate North Sea wind, Scheldt ports, and cross-border rails fairly",
+        "es": "Coordinar viento marino, Escalda y trenes con equidad",
+        "ar": "تنسيق طاقة بحر الشمال ومصب الإسكيلدت والسكك بعدالة"
+      },
+      "title": {
+        "en": "Scheldt & grid commons: cross-border port accountability",
+        "es": "Común del Escalda y red: coordinación pública",
+        "ar": "مشاع الإسكيلدت والشبكة: تنسيق عابر للحدود بمساءلة"
+      },
+      "summary": {
+        "en": "Smart energy dispatch ties offshore wind farms to European rail corridors — until fragmented rules obscure joint failure accountability.",
+        "es": "El despacho eléctrico une viento marino y trenes europeos — hasta que reglas divididas diluyen quién responde.",
+        "ar": "تربط الشبكات طاقة الرياح البحرية بممرات السكك الأوروبية — حتى تشتت القواعد المنفصلة مسؤولية الأعطال."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "With 300h offline endurance yet governance at 54.8/100, synchronized multi-region oversight stops finger-pointing.",
+        "es": "Con 300h autónomas y gobernanza en 54.8/100, la supervisión coordinada entre regiones evita bloqueos.",
+        "ar": "مع صمود 300 ساعة وحوكمة عند 54.8/100، يمنع الإشراف المنسق بين الأقاليم تضارب الصلاحيات."
+      },
+      "shadowTag": "Power",
+      "binding": {
+        "primary": "governance",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "Binding federal-regional emergency protocols across energy, rail, and port waters",
+          "es": "Protocolos vinculantes entre regiones para energía, tren y puertos",
+          "ar": "بروتوكولات طوارئ ملزمة بين الأقاليم للطاقة والسكك والموانئ"
+        },
+        "safeguardChecklistIdx": 3
+      },
+      "atlasRefs": [
+        "SC-19",
+        "SC-21"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto maps offshore wind transparent grid status panels connecting Brussels, Antwerp, and Liège dispatchers cleanly.",
+          "es": "Toto muestra paneles claros sin opacidad enlazando centros eléctricos de Bruselas, Amberes y Lieja.",
+          "ar": "يرسم توتو لوحات تشغيل واضحة تربط مراكز توزيع الكهرباء في بروكسل وأنتويرب ولييج."
+        },
+        "totoLine": {
+          "en": "Toto: Regional dispatch protocols aligned.",
+          "es": "Toto: Reglas regionales alineadas.",
+          "ar": "توتو: قواعد التشغيل الإقليمية متوافقة."
+        },
+        "transcript": {
+          "en": "Toto maps offshore wind transparent grid status panels connecting Brussels, Antwerp, and Liège dispatchers cleanly.",
+          "es": "Toto muestra paneles claros sin opacidad enlazando centros eléctricos de Bruselas, Amberes y Lieja.",
+          "ar": "يرسم توتو لوحات تشغيل واضحة تربط مراكز توزيع الكهرباء في بروكسل وأنتويرب ولييج."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Contradictory municipal load-shedding rules collide across Belgium's borders with France and the Netherlands during peaks.",
+          "es": "Reglas locales dispares de corte eléctrico chocan en fronteras con Francia y Países Bajos en picos de demanda.",
+          "ar": "تتضارب قواعد تخفيف الأحمال المحلية عند الحدود مع فرنسا وهولندا وقت الذروة."
+        },
+        "transcript": {
+          "en": "Contradictory municipal load-shedding rules collide across Belgium's borders with France and the Netherlands during peaks.",
+          "es": "Reglas locales dispares de corte eléctrico chocan en fronteras con Francia y Países Bajos en picos de demanda.",
+          "ar": "تتضارب قواعد تخفيف الأحمال المحلية عند الحدود مع فرنسا وهولندا وقت الذروة."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "What unites Belgium's federated regions behind reliable energy and port protection?",
+          "es": "¿Qué une a las regiones belgas para blindar puertos y red eléctrica?",
+          "ar": "ما الذي يوحّد الأقاليم البلجيكية لحماية الموانئ واستقرار الشبكة؟"
+        },
+        "transcript": {
+          "en": "What unites Belgium's federated regions behind reliable energy and port protection?",
+          "es": "¿Qué une a las regiones belgas para blindar puertos y red eléctrica?",
+          "ar": "ما الذي يوحّد الأقاليم البلجيكية لحماية الموانئ واستقرار الشبكة؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Adopt clear single cross-community grid & flood emergency command rules.",
+              "es": "Adoptar mando único claro entre comunidades ante crisis eléctricas.",
+              "ar": "اعتماد قيادة طوارئ موحدة وواضحة بين المكونات عند الأزمات."
+            },
+            "light": "Fairness",
+            "shadow": "Power"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Keep 13-day cold-chain port backup contracts publicly audited.",
+              "es": "Auditar en abierto contratos de respaldo frigorífico de 13 días.",
+              "ar": "تدقيق عقود الاحتياطي المبرد لـ 13 يوماً علناً في الموانئ."
+            },
+            "light": "Clarity",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Require plain offline municipal warning sirens and SMS plans everywhere.",
+              "es": "Garantizar sirenas municipales y SMS offline en todo el país.",
+              "ar": "توفير خطط إنذار بلدية دون إنترنت عبر صفارات ورسائل قصيرة."
+            },
+            "light": "Capability",
+            "shadow": "Dependence"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Agreed emergency rules across Antwerp-Bruges, Brussels, and Wallonia turn linguistic federalism into resilient mutual aid.",
+          "es": "Protocolos acordados entre Amberes, Bruselas y Valonia vuelven el federalismo ayuda mutua ágil.",
+          "ar": "تحوّل بروتوكولات الطوارئ المتفق عليها التعددية الاتحادية إلى تكافل ميداني سريع."
+        },
+        "actionCardTitle": {
+          "en": "Learn Belgium's official BE-Alert & municipal plan",
+          "es": "Consulta alertas locales BE-Alert de tu municipio",
+          "ar": "تعرّف على خطة الإنذار المحلية في بلديتك"
+        },
+        "actionCardStep": {
+          "en": "Verify your municipality's offline emergency shelter and clean-water guidance alongside port/rail contingency notices.",
+          "es": "Revisa puntos de abrigo sin red y avisos de agua segura publicados por tu ayuntamiento belga.",
+          "ar": "تفقد مراكز الإيواء وإرشادات المياه النظيفة المنشورة في بلديتك."
+        },
+        "pledgeLabel": {
+          "en": "I'll back unified public-safety oversight",
+          "es": "Apoyaré supervisión pública unificada en crisis",
+          "ar": "سأدعم إشرافاً عاماً موحداً لسلامة الطوارئ"
+        },
+        "transcript": {
+          "en": "Agreed emergency rules across Antwerp-Bruges, Brussels, and Wallonia turn linguistic federalism into resilient mutual aid.",
+          "es": "Protocolos acordados entre Amberes, Bruselas y Valonia vuelven el federalismo ayuda mutua ágil.",
+          "ar": "تحوّل بروتوكولات الطوارئ المتفق عليها التعددية الاتحادية إلى تكافل ميداني سريع."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Antwerp-Bruges and Belgian engineering institutions coordinate cross-border energy and flood transitions actively today.",
+          "es": "Amberes-Bruges e instituciones belgas coordinan hoy transiciones energéticas y portuarias compartidas.",
+          "ar": "ينسق ميناء أنتويرب والمؤسسات الهندسية التحولات الطاقية واللوجستية العابرة للأقاليم اليوم."
+        },
+        "observedMetric": null,
+        "source": "Port of Antwerp-Bruges Grid & Energy",
+        "sourceUrl": "https://www.portofantwerpbruges.com/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "Port of Antwerp-Bruges Grid & Energy",
+          "url": "https://www.portofantwerpbruges.com/",
+          "note": "Multiregional industrial energy hub balancing resilience and clean supply."
+        },
+        {
+          "title": "imec Smart Energy & Grid Research",
+          "url": "https://www.imec-int.com/",
+          "note": "Applied grid intelligence research strengthening Belgian infrastructure reliability."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Belgium civic & scholarly review",
+        "es": "Abierto a revisión cívica en Belgium",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Belgium"
+      },
+      "status": "review_open"
+    }
+  }
+}

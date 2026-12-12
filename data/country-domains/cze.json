@@ -1,0 +1,971 @@
+{
+  "iso": "CZE",
+  "countryName": "Czech Republic",
+  "countryTradition": {
+    "traditionLabel": {
+      "en": "Clementinum & ČEPS Open Grid",
+      "es": "Clementinum y red abierta ČEPS",
+      "ar": "أرصاد كليمنتينوم وشبكة تشيبس"
+    },
+    "era": "living",
+    "originRegion": {
+      "en": "Czech Republic",
+      "es": "República Checa",
+      "ar": "التشيك"
+    },
+    "originNote": {
+      "en": "Czechia joins unbroken 250-year Clementinum weather science and Charles University rigor with ČEPS grid engineering and NKP archives.",
+      "es": "Chequia une 250 años de registros en el Clementinum y Universidad Carolina con la red eléctrica ČEPS y la Biblioteca NKP.",
+      "ar": "تجمع التشيك بين 250 عاماً من أرصاد كليمنتينوم ورصانة جامعة تشارلز وهندسة شبكة تشيبس وأرشيف المكتبة الوطنية."
+    },
+    "sources": [
+      {
+        "title": "Charles University Open Scholarship",
+        "url": "https://www.cuni.cz/UKEN-1.html",
+        "note": "Founded in 1348, anchoring empirical research and critical academic literacy across Czechia."
+      },
+      {
+        "title": "ČEPS National Transmission Operator",
+        "url": "https://www.ceps.cz/en/",
+        "note": "Operates Czechia's high-voltage backbone safeguarding industrial and municipal grid balance."
+      }
+    ]
+  },
+  "domains": {
+    "mysteries": {
+      "id": "cze-mysteries",
+      "door": "mysteries",
+      "icon": "chalkboard",
+      "doorTitle": {
+        "en": "Open Problems",
+        "es": "Problemas Abiertos",
+        "ar": "مشكلات مفتوحة"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Clementinum & ČEPS Open Grid",
+        "es": "Clementinum y red abierta ČEPS",
+        "ar": "أرصاد كليمنتينوم وشبكة تشيبس"
+      },
+      "chipTitle": {
+        "en": "Anchor Central European climate AI in unbroken 250-year Clementinum…",
+        "es": "Anclar clima en registros de 250 años del Clementinum",
+        "ar": "تأصيل نماذج المناخ بسجل كليمنتينوم الممتد 250 عاماً"
+      },
+      "title": {
+        "en": "Clementinum 1775 & Charles Univ: testing models against centuries",
+        "es": "Clementinum y Carolina: modelos ante siglos reales",
+        "ar": "كليمنتينوم 1775 وجامعة تشارلز: اختبار النماذج عبر القرون"
+      },
+      "summary": {
+        "en": "Machine weather models interpolate Bohemian valleys smoothly — until unbroken Prague observations since 1775 catch calibration drift.",
+        "es": "Modelos interpolan valles bohemios con suavidad — hasta que mediciones ininterrumpidas desde 1775 revelan desajustes.",
+        "ar": "ترسم النماذج مناخ بوهيميا بسلاسة — حتى تكشف قراءات براغ المتصلة منذ 1775 انحراف المعايرة."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Czechia sustains 260h (11-day) offline endurance and 56.1/100 discernment; multi-century empiricism grounds automated forecasts.",
+        "es": "Chequia sostiene 260h autónomas y marca 56.1/100 en discernimiento; siglos de medición anclan pronósticos reales.",
+        "ar": "تمتلك التشيك 260 ساعة صمود، ويسجل التمحيص العام 56.1/100، وتُثبّت السجلات التاريخية التوقعات الآلية."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "discernment",
+        "secondary": "governance",
+        "dependencyLabel": {
+          "en": "Centuries-long instrumental baselines validating modern ML weather models",
+          "es": "Series instrumentales centenarias validando modelos modernos",
+          "ar": "سلاسل قياس تاريخية ممتدة لقرون تتحقق من النماذج الحديثة"
+        },
+        "safeguardChecklistIdx": 2
+      },
+      "atlasRefs": [
+        "SC-06",
+        "SC-14"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto matches a Moravian frost forecast against Prague Clementinum's continuous mercury logbooks since 1775.",
+          "es": "Toto contrasta un pronóstico de heladas moravas con los registros continuos de Praga desde 1775.",
+          "ar": "يقارن توتو توقع صقيع مورافيا بسجلات مرصد كليمنتينوم المتواصلة في براغ منذ عام 1775."
+        },
+        "totoLine": {
+          "en": "Toto: 250-year baseline keeps models honest.",
+          "es": "Toto: Serie de 250 años vigila modelos.",
+          "ar": "توتو: خط أساس 250 عاماً يحفظ أمانة النماذج."
+        },
+        "transcript": {
+          "en": "Toto matches a Moravian frost forecast against Prague Clementinum's continuous mercury logbooks since 1775.",
+          "es": "Toto contrasta un pronóstico de heladas moravas con los registros continuos de Praga desde 1775.",
+          "ar": "يقارن توتو توقع صقيع مورافيا بسجلات مرصد كليمنتينوم المتواصلة في براغ منذ عام 1775."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Black-box seasonal models discard long historical anomalies, overstating confidence around Central European drought tails.",
+          "es": "Modelos opacos descartan anomalías históricas largas y exageran certezas sobre sequías centroeuropeas.",
+          "ar": "تهمل النماذج المغلقة الشذوذات التاريخية الطويلة فتبالغ في الثقة حول موجات الجفاف الشديدة."
+        },
+        "transcript": {
+          "en": "Black-box seasonal models discard long historical anomalies, overstating confidence around Central European drought tails.",
+          "es": "Modelos opacos descartan anomalías históricas largas y exageran certezas sobre sequías centroeuropeas.",
+          "ar": "تهمل النماذج المغلقة الشذوذات التاريخية الطويلة فتبالغ في الثقة حول موجات الجفاف الشديدة."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How does a 250-year instrumental record safeguard automated climate and agricultural science?",
+          "es": "¿Cómo resguardan 250 años de registros instrumentales la ciencia climática y agraria actual?",
+          "ar": "كيف تحمي سجلات القياس الممتدة لقرون علوم المناخ والزراعة الآلية اليوم؟"
+        },
+        "transcript": {
+          "en": "How does a 250-year instrumental record safeguard automated climate and agricultural science?",
+          "es": "¿Cómo resguardan 250 años de registros instrumentales la ciencia climática y agraria actual?",
+          "ar": "كيف تحمي سجلات القياس الممتدة لقرون علوم المناخ والزراعة الآلية اليوم؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Validate ML forecasting models publicly against Prague 1775 instrumental series.",
+              "es": "Validar modelos de predicción frente a la serie histórica de 1775.",
+              "ar": "التحقق من نماذج التنبؤ علناً أمام سلسلة براغ التاريخية منذ 1775."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Keep CESNET open academic compute backing reproducible Charles University trials.",
+              "es": "Sostener cómputo abierto CESNET para réplicas académicas.",
+              "ar": "إبقاء شبكة CESNET الأكاديمية لدعم تكرار الأبحاث الجامعية."
+            },
+            "light": "Wisdom",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Include South Moravian vineyard and forest stewards in evaluating seasonal maps.",
+              "es": "Sumar viticultores y forestales moravos al validar mapas.",
+              "ar": "إشراك مزارعي مورافيا وحراس الغابات في تقييم الخرائط."
+            },
+            "light": "Foresight",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Comparing today's software against 250 unbroken years of thermometers gives Czechia rare immunity to model amnesia.",
+          "es": "Comparar software actual con 250 años continuos de termómetros da a Chequia defensa contra la amnesia de modelos.",
+          "ar": "تمنح مقارنة البرمجيات بمئتين وخمسين عاماً من القياسات التشيك مناعة نادرة ضد نسيان النماذج."
+        },
+        "actionCardTitle": {
+          "en": "Verify climate claims against long instrumental records",
+          "es": "Contrasta datos climáticos con series largas reales",
+          "ar": "تحقق من المزاعم المناخية بالسجلات الآلية الطويلة"
+        },
+        "actionCardStep": {
+          "en": "Look for multi-decade baselines via Charles University or NKP archives before trusting short-window trend headlines.",
+          "es": "Busca bases de varias décadas en fuentes universitarias o archivos antes de aceptar tendencias cortas.",
+          "ar": "ابحث عن خطوط أساس لعقود طويلة في المصادر الأكاديمية والأرشيفية قبل تصديق اتجاهات عابرة."
+        },
+        "pledgeLabel": {
+          "en": "I'll compare short AI trends to long records",
+          "es": "Contrastaré tendencias cortas con series históricas",
+          "ar": "سأقارن المؤشرات القصيرة بالسجلات التاريخية الطويلة"
+        },
+        "transcript": {
+          "en": "Comparing today's software against 250 unbroken years of thermometers gives Czechia rare immunity to model amnesia.",
+          "es": "Comparar software actual con 250 años continuos de termómetros da a Chequia defensa contra la amnesia de modelos.",
+          "ar": "تمنح مقارنة البرمجيات بمئتين وخمسين عاماً من القياسات التشيك مناعة نادرة ضد نسيان النماذج."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Charles University and CESNET anchor Czechia's unbroken scientific continuity and research networking today.",
+          "es": "Universidad Carolina y CESNET sostienen hoy la continuidad científica y redes de investigación checas.",
+          "ar": "ترسّخ جامعة تشارلز وشبكة CESNET استمرارية العلم والتواصل البحثي في التشيك اليوم."
+        },
+        "observedMetric": null,
+        "source": "Charles University Prague Scientific Heritage",
+        "sourceUrl": "https://www.cuni.cz/UKEN-1.html",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "Charles University Prague Scientific Heritage",
+          "url": "https://www.cuni.cz/UKEN-1.html",
+          "note": "Six centuries of rigorous Central European observation and verification."
+        },
+        {
+          "title": "CESNET Czech National Research Network",
+          "url": "https://www.cesnet.cz/en/",
+          "note": "Dedicated academic network supporting open, reproducible data science."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Czech Republic civic & scholarly review",
+        "es": "Abierto a revisión cívica en Czech Republic",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Czech Republic"
+      },
+      "status": "review_open"
+    },
+    "gadgets": {
+      "id": "cze-gadgets",
+      "door": "gadgets",
+      "icon": "pocket",
+      "doorTitle": {
+        "en": "Everyday Technologies",
+        "es": "Tecnologías Cotidianas",
+        "ar": "تقنيات يومية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Clementinum & ČEPS Open Grid",
+        "es": "Clementinum y red abierta ČEPS",
+        "ar": "أرصاد كليمنتينوم وشبكة تشيبس"
+      },
+      "chipTitle": {
+        "en": "Keep Czech precision workshops, tramways, and ČEPS switches fluent…",
+        "es": "Talleres, tranvías y red ČEPS activos sin red",
+        "ar": "إبقاء الورش والترام ومحولات تشيبس فاعلة دون شبكة"
+      },
+      "title": {
+        "en": "Skoda craft & ČEPS relays: 260h local mechanical readiness",
+        "es": "Oficio checo y relés ČEPS: 260h locales listas",
+        "ar": "الحرفة التشيكية ومرحلات تشيبس: 260 ساعة جاهزية محلية"
+      },
+      "summary": {
+        "en": "Precision factories across Brno, Ostrava, and Pilsen coordinate on real-time lines — until distant clouds pause shop tools.",
+        "es": "Fábricas de precisión en Brno, Ostrava y Pilsen dependen de enlaces — hasta que nubes lejanas detienen herramientas.",
+        "ar": "تعتمد مصانع الدقة في برنو وأوسترافا وبيلسن على الربط الآني — حتى توقف السحابة البعيدة أدوات الورشة."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Czechia maintains a strong 260h (11-day) reserve buffer while baseline infrastructure (38.6/100) highlights factory & rural modernization needs.",
+        "es": "Chequia conserva 260h (11 días) autónomas, aunque su base (38.6/100) exige fortalecer redes rurales e industriales.",
+        "ar": "تمتلك التشيك 260 ساعة صمود، لكن البنية الأساسية (38.6/100) تتطلب تقوية في المصانع والأرياف."
+      },
+      "shadowTag": "Dependence",
+      "binding": {
+        "primary": "infrastructure",
+        "secondary": "t_half",
+        "dependencyLabel": {
+          "en": "Local CNC machine backups, city tram analog controls, and ČEPS islanding",
+          "es": "Copias locales en CNC, mando manual en tranvías y modo isla ČEPS",
+          "ar": "نسخ تشغيل محلية للمخارط وتحكم يدوي للترام وعزل للشبكة"
+        },
+        "safeguardChecklistIdx": 1
+      },
+      "atlasRefs": [
+        "SC-19",
+        "SC-20"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto checks a Pilsen tool shop switching smoothly onto local diagnostic drives while municipal streetcars roll calmly without Wi-Fi.",
+          "es": "Toto prueba un taller en Pilsen pasando a diagnósticos locales mientras los tranvías siguen circulando sin Wi-Fi.",
+          "ar": "يفحص توتو ورشة في بيلسن تنتقل بسلاسة إلى أقراص فحص محلية بينما تواصل الترام سيرها دون إنترنت."
+        },
+        "totoLine": {
+          "en": "Toto: Workshop and trams roll locally.",
+          "es": "Toto: Taller y tranvías ruedan sin red.",
+          "ar": "توتو: الورشة والترام يعملان محلياً."
+        },
+        "transcript": {
+          "en": "Toto checks a Pilsen tool shop switching smoothly onto local diagnostic drives while municipal streetcars roll calmly without Wi-Fi.",
+          "es": "Toto prueba un taller en Pilsen pasando a diagnósticos locales mientras los tranvías siguen circulando sin Wi-Fi.",
+          "ar": "يفحص توتو ورشة في بيلسن تنتقل بسلاسة إلى أقراص فحص محلية بينما تواصل الترام سيرها دون إنترنت."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Vendor-locked smart machines turn off entire Brno production bays whenever external license verification fails.",
+          "es": "Máquinas bloqueadas por nube detienen naves enteras en Brno cuando falla la licencia exterior.",
+          "ar": "توقف الآلات المقفلة سحابياً عنابر إنتاج كاملة في برنو عند فشل التحقق من الترخيص الخارجي."
+        },
+        "transcript": {
+          "en": "Vendor-locked smart machines turn off entire Brno production bays whenever external license verification fails.",
+          "es": "Máquinas bloqueadas por nube detienen naves enteras en Brno cuando falla la licencia exterior.",
+          "ar": "توقف الآلات المقفلة سحابياً عنابر إنتاج كاملة في برنو عند فشل التحقق من الترخيص الخارجي."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do Czech industrial towns keep 11 days of craftsmanship and transit free from external locks?",
+          "es": "¿Cómo mantienen las ciudades checas 11 días de oficio y transporte sin bloqueos externos?",
+          "ar": "كيف تحفظ المدن الصناعية التشيكية 11 يوماً من الإنتاج والنقل بعيداً عن الأقفال الخارجية؟"
+        },
+        "transcript": {
+          "en": "How do Czech industrial towns keep 11 days of craftsmanship and transit free from external locks?",
+          "es": "¿Cómo mantienen las ciudades checas 11 días de oficio y transporte sin bloqueos externos?",
+          "ar": "كيف تحفظ المدن الصناعية التشيكية 11 يوماً من الإنتاج والنقل بعيداً عن الأقفال الخارجية؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Keep diagnostic firmware and emergency operation local inside machine tools.",
+              "es": "Exigir diagnóstico y operación de emergencia locales en máquinas.",
+              "ar": "إبقاء برمجيات الفحص والتشغيل الطارئ محلية داخل الآلات."
+            },
+            "light": "Capability",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Maintain CESNET and ČEPS local island-switching capabilities offline.",
+              "es": "Conservar capacidades de conmutación en isla sin internet en ČEPS.",
+              "ar": "الحفاظ على قدرات العزل الكهربائي المحلية دون إنترنت في تشيبس."
+            },
+            "light": "Foresight",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Preserve local cash payments and paper pharmacy vouchers across regions.",
+              "es": "Conservar pagos en efectivo y recetas en papel en regiones.",
+              "ar": "الإبقاء على الدفع النقدي والوصفات الورقية في الأقاليم."
+            },
+            "light": "Fairness",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Combining ČEPS grid robustness with local machine-tool autonomy locks all 260 hours of Czech readiness securely.",
+          "es": "Unir robustez eléctrica ČEPS con autonomía local de máquinas sella con firmeza las 260 horas checas.",
+          "ar": "يؤمّن دمج صلابة شبكة تشيبس باستقلالية آلات الورش رصيد الـ 260 ساعة التشيكية بالكامل."
+        },
+        "actionCardTitle": {
+          "en": "Check paper health & utility backups in your town",
+          "es": "Guarda copias médicas y contactos locales sin red",
+          "ar": "احتفظ بنسخك الصحية وأرقام الطوارئ البلدية ورقياً"
+        },
+        "actionCardStep": {
+          "en": "Keep household chronic prescriptions, emergency tram/rail schedules, and utility contacts stored physically offline.",
+          "es": "Conserva recetas esenciales, horarios básicos y teléfonos locales en papel fuera del móvil.",
+          "ar": "احتفظ بالوصفات المزمنة وجداول النقل الأساسية وأرقام المرافق ورقياً في المنزل."
+        },
+        "pledgeLabel": {
+          "en": "I'll choose open, offline-ready workshop & city tools",
+          "es": "Apoyaré herramientas urbanas y fabriles sin bloqueos",
+          "ar": "سأدعم أدوات ورش ومدن خالية من الأقفال السحابية"
+        },
+        "transcript": {
+          "en": "Combining ČEPS grid robustness with local machine-tool autonomy locks all 260 hours of Czech readiness securely.",
+          "es": "Unir robustez eléctrica ČEPS con autonomía local de máquinas sella con firmeza las 260 horas checas.",
+          "ar": "يؤمّن دمج صلابة شبكة تشيبس باستقلالية آلات الورش رصيد الـ 260 ساعة التشيكية بالكامل."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "ČEPS and CESNET invest actively in physical grid stabilization and reliable regional academic communications today.",
+          "es": "ČEPS y CESNET invierten hoy en estabilización física de red y enlaces regionales resistentes.",
+          "ar": "تستثمر مؤسستا ČEPS وCESNET اليوم في استقرار الشبكة المادية وروابط البحث الإقليمية."
+        },
+        "observedMetric": null,
+        "source": "ČEPS Grid Security & Island Mode",
+        "sourceUrl": "https://www.ceps.cz/en/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "ČEPS Grid Security & Island Mode",
+          "url": "https://www.ceps.cz/en/",
+          "note": "Safeguarding Czech transmission corridors against cascade failures."
+        },
+        {
+          "title": "CESNET Optical Research Network",
+          "url": "https://www.cesnet.cz/en/",
+          "note": "Resilient academic networking operating across all Bohemian and Moravian hubs."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Czech Republic civic & scholarly review",
+        "es": "Abierto a revisión cívica en Czech Republic",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Czech Republic"
+      },
+      "status": "review_open"
+    },
+    "epic": {
+      "id": "cze-epic",
+      "door": "epic",
+      "icon": "eye",
+      "doorTitle": {
+        "en": "Transformative Powers",
+        "es": "Poderes Transformadores",
+        "ar": "قدرات تحولية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Clementinum & ČEPS Open Grid",
+        "es": "Clementinum y red abierta ČEPS",
+        "ar": "أرصاد كليمنتينوم وشبكة تشيبس"
+      },
+      "chipTitle": {
+        "en": "Guide automotive and clerical automation toward high-skill engineering",
+        "es": "Guiar automatización fabril y clerical hacia alto valor",
+        "ar": "توجيه أتمتة السيارات والمكاتب نحو هندسة عالية المهارة"
+      },
+      "title": {
+        "en": "Central European craft upgrade: bridging auto & admin roles",
+        "es": "Salto técnico checo: puente en industria y oficina",
+        "ar": "ترقية الحرفة التشيكية: جسر للسيارات والمكاتب"
+      },
+      "summary": {
+        "en": "Czechia's strong auto and shared-service hubs face swift software automation faster than national shock cushions (22/100) adapt.",
+        "es": "Polos automotrices y servicios compartidos enfrentan automatización ágil más rápido que el colchón económico (22/100).",
+        "ar": "تواجه مراكز السيارات والخدمات المشتركة أتمتة متسارعة تفوق سرعة تكيف الوسادة الاقتصادية (22/100)."
+      },
+      "honestyLabel": "Possible soon",
+      "honestyNote": {
+        "en": "Czechia sits comfortably past the 72h offline cutoff (260h), yet infrastructure (38.6), governance (55.5), and P8 (22) need reinforcement.",
+        "es": "Chequia supera ampliamente las 72h (260h), pero base (38.6), gobernanza (55.5) y P8 (22) piden refuerzo.",
+        "ar": "تتجاوز التشيك عتبة الصمود (260 ساعة)، بينما تحتاج البنية (38.6) والحوكمة (55.5) ووسادة الأمان (22) لتقوية."
+      },
+      "shadowTag": "Control",
+      "binding": {
+        "primary": "p8_post_labor",
+        "secondary": "governance",
+        "dependencyLabel": {
+          "en": "Accessible vocational-to-university reskilling bridging Škoda belts and offices",
+          "es": "Recualificación accesible entre plantas fabriles, oficinas y universidades",
+          "ar": "تأهيل ميسور يربط خطوط الإنتاج والمكاتب بالجامعات التقنية"
+        },
+        "safeguardChecklistIdx": 4
+      },
+      "atlasRefs": [
+        "SC-09",
+        "SC-12"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto follows a Brno assembly scheduler upgrading into ČEPS clean-grid fault verification through open CESNET workshops.",
+          "es": "Toto sigue a un planificador en Brno que se forma mediante talleres abiertos para verificar fallas eléctricas ČEPS.",
+          "ar": "يتابع توتو منسق إنتاج في برنو يتأهل عبر ورش مفتوحة لينتقل إلى تدقيق أعطال الشبكات النظيفة."
+        },
+        "totoLine": {
+          "en": "Toto: Factory scheduler stepped into grid care.",
+          "es": "Toto: Planificador pasó a cuidar la red.",
+          "ar": "توتو: منسق المصنع انتقل لرعاية الشبكة."
+        },
+        "transcript": {
+          "en": "Toto follows a Brno assembly scheduler upgrading into ČEPS clean-grid fault verification through open CESNET workshops.",
+          "es": "Toto sigue a un planificador en Brno que se forma mediante talleres abiertos para verificar fallas eléctricas ČEPS.",
+          "ar": "يتابع توتو منسق إنتاج في برنو يتأهل عبر ورش مفتوحة لينتقل إلى تدقيق أعطال الشبكات النظيفة."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Shared-service office towers cut entry-level administration jobs overnight without transparent transition credits for smaller towns.",
+          "es": "Centros de servicios recortan puestos administrativos sin avisos claros ni créditos para ciudades pequeñas.",
+          "ar": "تقلص مراكز الخدمات الإدارية الوظائف المبتدئة فجأة دون أرصدة انتقال واضحة للمدن الأصغر."
+        },
+        "transcript": {
+          "en": "Shared-service office towers cut entry-level administration jobs overnight without transparent transition credits for smaller towns.",
+          "es": "Centros de servicios recortan puestos administrativos sin avisos claros ni créditos para ciudades pequeñas.",
+          "ar": "تقلص مراكز الخدمات الإدارية الوظائف المبتدئة فجأة دون أرصدة انتقال واضحة للمدن الأصغر."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How does Czechia move its proud mechanical heritage cleanly into resilient high-trust roles?",
+          "es": "¿Cómo traslada Chequia su herencia mecánica hacia roles resilientes de alta confianza?",
+          "ar": "كيف تنقل التشيك إرثها الميكانيكي العريق بسلاسة نحو أدوار عالية الثقة والمرونة؟"
+        },
+        "transcript": {
+          "en": "How does Czechia move its proud mechanical heritage cleanly into resilient high-trust roles?",
+          "es": "¿Cómo traslada Chequia su herencia mecánica hacia roles resilientes de alta confianza?",
+          "ar": "كيف تنقل التشيك إرثها الميكانيكي العريق بسلاسة نحو أدوار عالية الثقة والمرونة؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Pair factory and clerical staff with paid Charles Univ & CESNET upskilling.",
+              "es": "Unir operarios y oficina a formación paga con universidades.",
+              "ar": "ربط عمال المصانع والمكاتب ببرامج تأهيل مدفوعة مع الجامعات."
+            },
+            "light": "Fairness",
+            "shadow": "Control"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Keep clear Czech plain-language human support at municipal labor offices.",
+              "es": "Mantener atención humana clara en oficinas municipales de empleo.",
+              "ar": "الحفاظ على مستشارين بشريين في مكاتب التوظيف البلدية."
+            },
+            "light": "Clarity",
+            "shadow": "Power"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Reward manufacturers keeping skilled Czech tooling hubs open during upgrades.",
+              "es": "Incentivar plantas que conserven talleres cualificados locales.",
+              "ar": "تحفيز المصانع التي تبقي ورش التصميم الماهرة محلية أثناء التحديث."
+            },
+            "light": "Wisdom",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Using open university technical training to lift mechanical and administrative workers prevents sudden hollowing of industrial towns.",
+          "es": "Abrir la formación técnica universitaria a fábricas y oficinas evita vaciar localidades industriales.",
+          "ar": "يمنع فتح التدريب التقني الجامعي لعمال المصانع والمكاتب تفريغ المدن الصناعية من حيويتها."
+        },
+        "actionCardTitle": {
+          "en": "Explore public technical & adult courses in Czechia",
+          "es": "Consulta cursos públicos técnicos y universitarios abiertos",
+          "ar": "تعرّف على الدورات التقنية والجامعية المفتوحة في التشيك"
+        },
+        "actionCardStep": {
+          "en": "Check open educational resources via cuni.cz or regional lifelong learning offices linking craft and computing.",
+          "es": "Visita recursos abiertos en cuni.cz o centros locales de formación continua que unan oficio y cálculo.",
+          "ar": "تصفح الموارد التعليمية المفتوحة في cuni.cz ومراكز التعلم المستمر الإقليمية."
+        },
+        "pledgeLabel": {
+          "en": "I'll back industrial-to-clean-tech job bridges",
+          "es": "Apoyaré puentes laborales de industria hacia tecnología limpia",
+          "ar": "سأدعم جسور العمل من الصناعة نحو التقنية النظيفة"
+        },
+        "transcript": {
+          "en": "Using open university technical training to lift mechanical and administrative workers prevents sudden hollowing of industrial towns.",
+          "es": "Abrir la formación técnica universitaria a fábricas y oficinas evita vaciar localidades industriales.",
+          "ar": "يمنع فتح التدريب التقني الجامعي لعمال المصانع والمكاتب تفريغ المدن الصناعية من حيويتها."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Possible soon",
+        "reason": {
+          "en": "Charles University and CESNET expand lifelong digital-engineering literacy across Czechia today.",
+          "es": "Universidad Carolina y CESNET amplían hoy la alfabetización técnica continua en toda Chequia.",
+          "ar": "توسع جامعة تشارلز وشبكة CESNET محو الأمية الهندسية المستمرة في التشيك اليوم."
+        },
+        "observedMetric": null,
+        "source": "Charles University Lifelong Learning",
+        "sourceUrl": "https://www.cuni.cz/UKEN-1.html",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "Charles University Lifelong Learning",
+          "url": "https://www.cuni.cz/UKEN-1.html",
+          "note": "Public higher education opening lifelong analytical pathways for adults."
+        },
+        {
+          "title": "CESNET Skills & Open Labs",
+          "url": "https://www.cesnet.cz/en/",
+          "note": "Supporting decentralized research computing across Bohemian and Moravian cities."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Czech Republic civic & scholarly review",
+        "es": "Abierto a revisión cívica en Czech Republic",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Czech Republic"
+      },
+      "status": "review_open"
+    },
+    "movie": {
+      "id": "cze-movie",
+      "door": "movie",
+      "icon": "frame",
+      "doorTitle": {
+        "en": "Culture & Creativity",
+        "es": "Cultura y Creatividad",
+        "ar": "الثقافة والإبداع"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Clementinum & ČEPS Open Grid",
+        "es": "Clementinum y red abierta ČEPS",
+        "ar": "أرصاد كليمنتينوم وشبكة تشيبس"
+      },
+      "chipTitle": {
+        "en": "Keep Czech National Library NKP and Czech Digital Library books…",
+        "es": "Proteger Biblioteca NKP y libros checos de alteraciones",
+        "ar": "صون المكتبة الوطنية التشيكية والمكتبة الرقمية من العبث"
+      },
+      "title": {
+        "en": "Klementinum & NKP commons: authentic Czech & Moravian texts",
+        "es": "Klementinum y NKP: textos checos sin retoques",
+        "ar": "كليمنتينوم والمكتبة الوطنية: نصوص تشيكية أصيلة"
+      },
+      "summary": {
+        "en": "Synthetic writing tools paraphrase Karel Čapek's classic prose poorly while generating fake citations outside the Czech Digital Library.",
+        "es": "Herramientas parafrasean mal a Karel Čapek e inventan citas fuera de la Biblioteca Digital Checa.",
+        "ar": "تشوّه الأدوات الآلية أسلوب كاريل تشابيك الكلاسيكي وتختلق اقتباسات غير موجودة في المكتبة الرقمية."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Czechia's National Library (NKP) and Česká digitální knihovna (ceskadigitalniknihovna.cz) unite open scans from across regions today.",
+        "es": "La NKP y ceskadigitalniknihovna.cz reúnen hoy escaneos abiertos verificados de todas las regiones checas.",
+        "ar": "توحّد المكتبة الوطنية والمكتبة الرقمية التشيكية المسوحات الموثقة المفتوحة من جميع الأقاليم اليوم."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "discernment",
+        "secondary": "governance",
+        "dependencyLabel": {
+          "en": "Verified NKP & Czech Digital Library scans anchoring public reading tools",
+          "es": "Escaneos NKP y Biblioteca Digital Checa anclando asistentes",
+          "ar": "مسوحات المكتبة الوطنية والمكتبة الرقمية كمرجع للأدوات"
+        },
+        "safeguardChecklistIdx": 2
+      },
+      "atlasRefs": [
+        "SC-17",
+        "SC-18"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto checks an essay on Čapek's R.U.R. straight against an original 1920 Prague edition inside Česká digitální knihovna.",
+          "es": "Toto verifica un ensayo sobre R.U.R. frente a la edición original de Praga de 1920 en Česká digitální knihovna.",
+          "ar": "يتحقق توتو من مقال حول مسرحية R.U.R. بمطابقته مع طبعة براغ الأصلية لعام 1920 في المكتبة الرقمية."
+        },
+        "totoLine": {
+          "en": "Toto: Original 1920 Prague edition linked.",
+          "es": "Toto: Edición original de Praga 1920 enlazada.",
+          "ar": "توتو: طبعة براغ الأصلية لعام 1920 موثقة."
+        },
+        "transcript": {
+          "en": "Toto checks an essay on Čapek's R.U.R. straight against an original 1920 Prague edition inside Česká digitální knihovna.",
+          "es": "Toto verifica un ensayo sobre R.U.R. frente a la edición original de Praga de 1920 en Česká digitální knihovna.",
+          "ar": "يتحقق توتو من مقال حول مسرحية R.U.R. بمطابقته مع طبعة براغ الأصلية لعام 1920 في المكتبة الرقمية."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Generic chatbots invent bogus Masaryk or Čapek quotes for social debates while obscuring verifiable library sources.",
+          "es": "Chatbots inventan citas falsas de Masaryk o Čapek para debates mientras ocultan catálogos reales.",
+          "ar": "تختلق الدردشات اقتباسات وهمية من ماساريك وتشابيك في النقاشات وتطمس مصادر المكتبة."
+        },
+        "transcript": {
+          "en": "Generic chatbots invent bogus Masaryk or Čapek quotes for social debates while obscuring verifiable library sources.",
+          "es": "Chatbots inventan citas falsas de Masaryk o Čapek para debates mientras ocultan catálogos reales.",
+          "ar": "تختلق الدردشات اقتباسات وهمية من ماساريك وتشابيك في النقاشات وتطمس مصادر المكتبة."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How can Czechia honor Karel Čapek's questioning heritage when automated text runs everywhere?",
+          "es": "¿Cómo honra Chequia el legado crítico de Karel Čapek ante textos automatizados?",
+          "ar": "كيف تصون التشيك إرث كاريل تشابيك التساؤلي مع انتشار النصوص الآلية؟"
+        },
+        "transcript": {
+          "en": "How can Czechia honor Karel Čapek's questioning heritage when automated text runs everywhere?",
+          "es": "¿Cómo honra Chequia el legado crítico de Karel Čapek ante textos automatizados?",
+          "ar": "كيف تصون التشيك إرث كاريل تشابيك التساؤلي مع انتشار النصوص الآلية؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Bind Czech cultural search directly to ceskadigitalniknihovna.cz verified scans.",
+              "es": "Anclar búsquedas culturales a escaneos en ceskadigitalniknihovna.cz.",
+              "ar": "ربط البحث الثقافي التشيكي مباشرة بمسوحات المكتبة الرقمية الموثقة."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Ensure Czech and Slovak historical editions keep distinct original spelling.",
+              "es": "Conservar ortografía original distinta en ediciones checas y eslovacas.",
+              "ar": "الحفاظ على الهجاء الأصلي الدقيق للطبعات التشيكية والسلوفاكية."
+            },
+            "light": "Wisdom",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Preserve local Silesian, Moravian, and Romani storytelling collections offline.",
+              "es": "Guardar relatos orales silesios, moravos y romaníes sin conexión.",
+              "ar": "حفظ القصص الشفهية السيليزية والمورافية والغجرية دون اتصال."
+            },
+            "light": "Fairness",
+            "shadow": "Dependence"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Remembering Karel Čapek — who gave the world the word 'robot' in 1920 — starts by reading the real printed page on ceskadigitalniknihovna.cz.",
+          "es": "Recordar a Čapek — creador del término «robot» en 1920 — empieza por leer la página real en la biblioteca digital.",
+          "ar": "يبدأ استحضار كاريل تشابيك — واضع كلمة «روبوت» — بقراءة الصفحة المطبوعة الحقيقية في المكتبة الرقمية."
+        },
+        "actionCardTitle": {
+          "en": "Inspect an original Czech edition in ceskadigitalniknihovna.cz",
+          "es": "Consulta una edición original en ceskadigitalniknihovna.cz",
+          "ar": "تصفح طبعة تشيكية أصلية في المكتبة الرقمية"
+        },
+        "actionCardStep": {
+          "en": "Search any classic historical Czech book or newspaper on nkp.cz or ceskadigitalniknihovna.cz before sharing quotes.",
+          "es": "Busca libros o periódicos históricos en nkp.cz o ceskadigitalniknihovna.cz antes de reenviar citas.",
+          "ar": "ابحث عن أي كتاب أو صحيفة تاريخية في nkp.cz قبل تداول الاقتباسات."
+        },
+        "pledgeLabel": {
+          "en": "I'll trace literary quotes back to Czech Digital Library scans",
+          "es": "Contrastaré citas literarias con la Biblioteca Digital Checa",
+          "ar": "سأطابق الاقتباسات الأدبية بمسوحات المكتبة الرقمية التشيكية"
+        },
+        "transcript": {
+          "en": "Remembering Karel Čapek — who gave the world the word 'robot' in 1920 — starts by reading the real printed page on ceskadigitalniknihovna.cz.",
+          "es": "Recordar a Čapek — creador del término «robot» en 1920 — empieza por leer la página real en la biblioteca digital.",
+          "ar": "يبدأ استحضار كاريل تشابيك — واضع كلمة «روبوت» — بقراءة الصفحة المطبوعة الحقيقية في المكتبة الرقمية."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "National Library of the Czech Republic (NKP) runs Česká digitální knihovna uniting public preservation statewide today.",
+          "es": "La NKP dirige hoy Česká digitální knihovna uniendo preservación digital en toda Chequia.",
+          "ar": "تدير المكتبة الوطنية التشيكية اليوم مشروع المكتبة الرقمية الشاملة في عموم البلاد."
+        },
+        "observedMetric": null,
+        "source": "National Library of the Czech Republic (NKP)",
+        "sourceUrl": "https://www.nkp.cz/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "National Library of the Czech Republic (NKP)",
+          "url": "https://www.nkp.cz/",
+          "note": "Central archival library guarding Czech historical manuscripts and digital deposits."
+        },
+        {
+          "title": "Česká digitální knihovna",
+          "url": "https://www.ceskadigitalniknihovna.cz/",
+          "note": "National digital aggregator connecting regional Czech library scans openly."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Czech Republic civic & scholarly review",
+        "es": "Abierto a revisión cívica en Czech Republic",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Czech Republic"
+      },
+      "status": "review_open"
+    },
+    "world": {
+      "id": "cze-world",
+      "door": "world",
+      "icon": "lamp",
+      "doorTitle": {
+        "en": "Public Good",
+        "es": "Bien Público",
+        "ar": "الصالح العام"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Clementinum & ČEPS Open Grid",
+        "es": "Clementinum y red abierta ČEPS",
+        "ar": "أرصاد كليمنتينوم وشبكة تشيبس"
+      },
+      "chipTitle": {
+        "en": "Safeguard Vltava/Elbe flood readiness and ČEPS power transmission openly",
+        "es": "Cuidar crecidas del Moldava-Elba y red ČEPS con control",
+        "ar": "حماية جاهزية فيضانات فلتافا وإلبه وشبكة تشيبس بشفافية"
+      },
+      "title": {
+        "en": "Elbe-Vltava & ČEPS commons: resilient central grid & floods",
+        "es": "Elba-Moldava y ČEPS: red firme y alerta de crecidas",
+        "ar": "مشاع إلبه وفلتافا وتشيبس: شبكة صلبة ومجابهة الفيضان"
+      },
+      "summary": {
+        "en": "Extreme autumn floods along the Morava, Vltava, and Elbe test municipal barriers alongside Central European high-voltage transit grids.",
+        "es": "Crecidas extremas del Morava, Moldava y Elba prueban diques municipales junto a líneas eléctricas centroeuropeas.",
+        "ar": "تختبر فيضانات الخريف الحادة على أنهار مورافا وفلتافا وإلبه سدود البلديات بالتزامن مع خطوط الضغط العالي."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Czechia pairs 260h offline physical buffering and strong ČEPS transmission governance with rising modernization needs.",
+        "es": "Chequia une 260h autónomas y control ČEPS con necesidades continuas de modernización en red y gobernanza.",
+        "ar": "تقرن التشيك 260 ساعة صمود وقوة شبكة تشيبس مع حاجة مستمرة لتحديث البنية والحوكمة المحلية."
+      },
+      "shadowTag": "Power",
+      "binding": {
+        "primary": "governance",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "Open municipal flood-barrier command coupled with ČEPS balancing transparency",
+          "es": "Mando local abierto en barreras fluviales junto a transparencia ČEPS",
+          "ar": "قيادة محلية مفتوحة لحواجز الفيضان مع شفافية توازن الشبكة"
+        },
+        "safeguardChecklistIdx": 3
+      },
+      "atlasRefs": [
+        "SC-19",
+        "SC-21"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto checks Prague anti-flood mobile barriers and ČEPS cross-border substation balances running on shared municipal drills.",
+          "es": "Toto revisa barreras móviles de Praga y subestaciones ČEPS coordinadas mediante simulacros municipales compartidos.",
+          "ar": "يتفقد توتو الحواجز المتنقلة في براغ ومحطات تشيبس العابرة للحدود تعمل بتدريبات بلدية مشتركة."
+        },
+        "totoLine": {
+          "en": "Toto: Flood walls and power routes aligned.",
+          "es": "Toto: Diques y rutas eléctricas coordinados.",
+          "ar": "توتو: حواجز الفيضان ومسارات الكهرباء منسجمة."
+        },
+        "transcript": {
+          "en": "Toto checks Prague anti-flood mobile barriers and ČEPS cross-border substation balances running on shared municipal drills.",
+          "es": "Toto revisa barreras móviles de Praga y subestaciones ČEPS coordinadas mediante simulacros municipales compartidos.",
+          "ar": "يتفقد توتو الحواجز المتنقلة في براغ ومحطات تشيبس العابرة للحدود تعمل بتدريبات بلدية مشتركة."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Automated transit and dam software issues contradictory basin releases without letting downstream mayors inspect thresholds.",
+          "es": "Software cerrado libera caudales contradictorios sin dejar a alcaldías río abajo revisar los criterios.",
+          "ar": "تصدر برمجيات مغلقة تصريفات سدود متضاربة دون تمكين رؤساء بلديات المصب من مراجعة الحدود المعتمدة."
+        },
+        "transcript": {
+          "en": "Automated transit and dam software issues contradictory basin releases without letting downstream mayors inspect thresholds.",
+          "es": "Software cerrado libera caudales contradictorios sin dejar a alcaldías río abajo revisar los criterios.",
+          "ar": "تصدر برمجيات مغلقة تصريفات سدود متضاربة دون تمكين رؤساء بلديات المصب من مراجعة الحدود المعتمدة."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How should Czechia synchronize ČEPS power corridors and multi-river flood protection?",
+          "es": "¿Cómo sincroniza Chequia líneas ČEPS y defensas en sus cuencas fluviales?",
+          "ar": "كيف توفق التشيك بين ممرات كهرباء تشيبس وحماية الأحواض النهرية المتعددة؟"
+        },
+        "transcript": {
+          "en": "How should Czechia synchronize ČEPS power corridors and multi-river flood protection?",
+          "es": "¿Cómo sincroniza Chequia líneas ČEPS y defensas en sus cuencas fluviales?",
+          "ar": "كيف توفق التشيك بين ممرات كهرباء تشيبس وحماية الأحواض النهرية المتعددة؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Keep live ČEPS load balance and river basin flood alerts openly visible.",
+              "es": "Mantener visibles cargas ČEPS y alertas fluviales en tiempo real.",
+              "ar": "إبقاء توازن أحمال الشبكة وتنبيهات الفيضان مرئية علناً."
+            },
+            "light": "Clarity",
+            "shadow": "Power"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Fund local volunteer fire and municipal steel flood-barrier drills.",
+              "es": "Financiar simulacros locales de bomberos y barreras móviles.",
+              "ar": "تمويل تدريبات الإطفاء التطوعي وتركيب حواجز الفيضان الفولاذية."
+            },
+            "light": "Capability",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Ensure manual cross-border emergency commands over automated shutdowns.",
+              "es": "Priorizar mando humano transfronterizo sobre cortes automáticos.",
+              "ar": "تقديم القيادة البشرية العابرة للحدود على الإغلاق الآلي."
+            },
+            "light": "Fairness",
+            "shadow": "Control"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Prague's deployable flood walls and volunteer firefighters prove human coordination anchors ČEPS grid strength cleanly.",
+          "es": "Diques desplegables y bomberos voluntarios demuestran que la coordinación humana ancla la fuerza eléctrica ČEPS.",
+          "ar": "تثبت حواجز براغ القابلة للتركيب وفرق الإطفاء أن التنسيق البشري هو أساس قوة الشبكة."
+        },
+        "actionCardTitle": {
+          "en": "Check ČEPS grid status and municipal flood readiness",
+          "es": "Consulta estado eléctrico ČEPS y planes de crecida",
+          "ar": "تابع وضع شبكة تشيبس وخطط الفيضان البلدية"
+        },
+        "actionCardStep": {
+          "en": "View ceps.cz live grid transmission transparency and check your municipality's local flood alert assembly notice.",
+          "es": "Mira datos abiertos de red en ceps.cz y confirma los puntos locales de aviso ante crecidas de tu municipio.",
+          "ar": "استعرض شفافية الشبكة في ceps.cz وتأكد من نقاط الإنذار من الفيضانات في بلديتك."
+        },
+        "pledgeLabel": {
+          "en": "I'll back transparent grid & flood governance",
+          "es": "Apoyaré gobernanza transparente de red y crecidas",
+          "ar": "سأدعم حوكمة شفافة للشبكة ومجابهة الفيضانات"
+        },
+        "transcript": {
+          "en": "Prague's deployable flood walls and volunteer firefighters prove human coordination anchors ČEPS grid strength cleanly.",
+          "es": "Diques desplegables y bomberos voluntarios demuestran que la coordinación humana ancla la fuerza eléctrica ČEPS.",
+          "ar": "تثبت حواجز براغ القابلة للتركيب وفرق الإطفاء أن التنسيق البشري هو أساس قوة الشبكة."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "ČEPS maintains live open high-voltage balance indicators and grid resilience planning nationwide today.",
+          "es": "ČEPS publica hoy indicadores abiertos en vivo de equilibrio y resiliencia de alta tensión en toda Chequia.",
+          "ar": "تنشر تشيبس اليوم مؤشرات توازن الجهد العالي وخطط مرونة الشبكة علناً في عموم التشيك."
+        },
+        "observedMetric": null,
+        "source": "ČEPS National Grid Operations",
+        "sourceUrl": "https://www.ceps.cz/en/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "ČEPS National Grid Operations",
+          "url": "https://www.ceps.cz/en/",
+          "note": "Public high-voltage transmission data and cross-border emergency security."
+        },
+        {
+          "title": "CESNET Critical Research Links",
+          "url": "https://www.cesnet.cz/en/",
+          "note": "Independent resilient optical backbone aiding academic & crisis coordination."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Czech Republic civic & scholarly review",
+        "es": "Abierto a revisión cívica en Czech Republic",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Czech Republic"
+      },
+      "status": "review_open"
+    }
+  }
+}

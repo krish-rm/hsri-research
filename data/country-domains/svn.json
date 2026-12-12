@@ -1,0 +1,971 @@
+{
+  "iso": "SVN",
+  "countryName": "Slovenia",
+  "countryTradition": {
+    "traditionLabel": {
+      "en": "SAZU Science & ELES Smart Grid",
+      "es": "Ciencia SAZU y red ELES",
+      "ar": "أكاديمية سازو وشبكة إيليس الذكية"
+    },
+    "era": "living",
+    "originRegion": {
+      "en": "Slovenia",
+      "es": "Eslovenia",
+      "ar": "سلوفينيا"
+    },
+    "originNote": {
+      "en": "Slovenia joins Slovenian Academy (SAZU) and Ljubljana research with ELES grid flexibility and open podatki.gov.si civic catalogs.",
+      "es": "Eslovenia une la Academia SAZU y la Universidad de Liubliana con la red flexible ELES y el portal abierto podatki.gov.si.",
+      "ar": "تجمع سلوفينيا بين الأكاديمية السلوفينية وجامعة ليوبليانا ومرونة شبكة الكهرباء والبيانات المفتوحة."
+    },
+    "sources": [
+      {
+        "title": "Slovenian Academy of Sciences and Arts (SAZU)",
+        "url": "https://www.sazu.si/en",
+        "note": "Highest national academy cultivating scientific verification and Slovenian cultural stewardship."
+      },
+      {
+        "title": "Podatki.gov.si Open Data Portal",
+        "url": "https://podatki.gov.si/",
+        "note": "National civic data platform sharing transparent hydrological, transport, and public statistics."
+      }
+    ]
+  },
+  "domains": {
+    "mysteries": {
+      "id": "svn-mysteries",
+      "door": "mysteries",
+      "icon": "chalkboard",
+      "doorTitle": {
+        "en": "Open Problems",
+        "es": "Problemas Abiertos",
+        "ar": "مشكلات مفتوحة"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "SAZU Science & ELES Smart Grid",
+        "es": "Ciencia SAZU y red ELES",
+        "ar": "أكاديمية سازو وشبكة إيليس الذكية"
+      },
+      "chipTitle": {
+        "en": "Verify karst hydrology and alpine ecology openly at SAZU and Ljubljana",
+        "es": "Validar hidrología kárstica y ecología alpina en abierto",
+        "ar": "التحقق المفتوح من هيدرولوجيا الكارست وبيئة الألب"
+      },
+      "title": {
+        "en": "Karst & University of Ljubljana: modeling hidden rivers clearly",
+        "es": "Karst y Liubliana: modelar ríos ocultos en claro",
+        "ar": "كارست وجامعة ليوبليانا: نمذجة الأنهار الجوفية بشفافية"
+      },
+      "summary": {
+        "en": "Slovenia's underground karst limestone rivers vanish and resurface unexpectedly — testing machine flood models beyond smooth surfaces.",
+        "es": "Los ríos kársticos subterráneos aparecen de improviso — poniendo a prueba modelos acostumbrados a superficies simples.",
+        "ar": "تختفي أنهار الكارست الجوفية في سلوفينيا وتظهر فجأة — ما يختبر قدرة النماذج المألوفة على التنبؤ."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Slovenia sustains 300h (13-day) offline durability while discernment and public metrics call for clear karst-science verification.",
+        "es": "Eslovenia sostiene 300h (13 días) autónomas, mientras el discernimiento pide verificación clara de ciencias del karst.",
+        "ar": "تحافظ سلوفينيا على 300 ساعة صمود، بينما يدعو التمحيص العام لتحقق علمي أوضح في علوم الكارست."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "discernment",
+        "secondary": "governance",
+        "dependencyLabel": {
+          "en": "Field cave-tracer experiments validating automated karst flood models",
+          "es": "Ensayos físicos con trazadores que validan modelos kársticos",
+          "ar": "تجارب تتبع جوفية ميدانية تتحقق من نماذج فيضان الكارست"
+        },
+        "safeguardChecklistIdx": 2
+      },
+      "atlasRefs": [
+        "SC-06",
+        "SC-14"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto joins Ljubljana hydrologists pouring harmless dye into Postojna sinkholes to prove where machine flood predictions go wrong.",
+          "es": "Toto acompaña a hidrólogos de Liubliana probando flujos en cuevas para comprobar dónde fallan predicciones automáticas.",
+          "ar": "يرافق توتو علماء المياه في ليوبليانا باختبار مسارات الكهوف للتحقق من مواضع خطأ التوقعات الآلية."
+        },
+        "totoLine": {
+          "en": "Toto: Cave dye traces corrected the model.",
+          "es": "Toto: Trazador en cueva corrigió modelo.",
+          "ar": "توتو: تتبع الكهوف صحح النموذج."
+        },
+        "transcript": {
+          "en": "Toto joins Ljubljana hydrologists pouring harmless dye into Postojna sinkholes to prove where machine flood predictions go wrong.",
+          "es": "Toto acompaña a hidrólogos de Liubliana probando flujos en cuevas para comprobar dónde fallan predicciones automáticas.",
+          "ar": "يرافق توتو علماء المياه في ليوبليانا باختبار مسارات الكهوف للتحقق من مواضع خطأ التوقعات الآلية."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Off-the-shelf surface runoff models ignore limestone sinkholes, giving valley towns false confidence before autumn cloudbursts.",
+          "es": "Modelos estándar de escorrentía ignoran sumideros calizos y dan falsa calma antes de lluvias otoñales.",
+          "ar": "تتجاهل النماذج السطحية الجاهزة بالوعات الحجر الجيري فتمنح البلدات طمأنينة زائفة قبل أمطار الخريف."
+        },
+        "transcript": {
+          "en": "Off-the-shelf surface runoff models ignore limestone sinkholes, giving valley towns false confidence before autumn cloudbursts.",
+          "es": "Modelos estándar de escorrentía ignoran sumideros calizos y dan falsa calma antes de lluvias otoñales.",
+          "ar": "تتجاهل النماذج السطحية الجاهزة بالوعات الحجر الجيري فتمنح البلدات طمأنينة زائفة قبل أمطار الخريف."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do Slovenian cave hydrologists keep automated river software honest underground?",
+          "es": "¿Cómo mantienen honestos bajo tierra sus modelos hídricos los hidrólogos eslovenos?",
+          "ar": "كيف يُبقي علماء الكهوف والمياه السلوفينيون برمجيات الأنهار صادقة تحت الأرض؟"
+        },
+        "transcript": {
+          "en": "How do Slovenian cave hydrologists keep automated river software honest underground?",
+          "es": "¿Cómo mantienen honestos bajo tierra sus modelos hídricos los hidrólogos eslovenos?",
+          "ar": "كيف يُبقي علماء الكهوف والمياه السلوفينيون برمجيات الأنهار صادقة تحت الأرض؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Publish cave-tracer measurements openly on podatki.gov.si beside forecasts.",
+              "es": "Publicar mediciones subterráneas en podatki.gov.si junto al pronóstico.",
+              "ar": "نشر قياسات الأنهار الجوفية علناً على بوابة البيانات بجانب التوقعات."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Fund open karst science fellowships at SAZU and University of Ljubljana.",
+              "es": "Financiar investigación kárstica abierta en SAZU y Liubliana.",
+              "ar": "تمويل زمالات علوم الكارست المفتوحة في الأكاديمية والجامعة."
+            },
+            "light": "Wisdom",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Include municipal civil rescue caves clubs in verifying flood-surge alerts.",
+              "es": "Sumar clubes espeleológicos locales a verificar alertas hídricas.",
+              "ar": "إشراك أندية الكهوف والإنقاذ البلدية في مراجعة تنبيهات الفيضان."
+            },
+            "light": "Foresight",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Putting real cave probes under computer forecasts embodies SAZU science — respecting nature's hidden pathways.",
+          "es": "Llevar sondas reales bajo modelos de cálculo encarna la ciencia SAZU: respetar los cauces ocultos del terreno.",
+          "ar": "يجسد وضع أجهزة الرصد داخل الكهوف تحت النماذج الحسابية روح الأكاديمية في احترام مسالك الطبيعة الخفية."
+        },
+        "actionCardTitle": {
+          "en": "Explore public environmental & water datasets on podatki.gov.si",
+          "es": "Explora datos abiertos de agua y ambiente en podatki.gov.si",
+          "ar": "استعرض بيانات المياه والبيئة المفتوحة على podatki.gov.si"
+        },
+        "actionCardStep": {
+          "en": "Browse podatki.gov.si to trace real local hydro-meteorological releases from across Slovenia.",
+          "es": "Visita podatki.gov.si para seguir series hídricas y meteorológicas reales de Eslovenia.",
+          "ar": "تصفح podatki.gov.si لتتبع البيانات المائية والأرصادية الحقيقية عبر سلوفينيا."
+        },
+        "pledgeLabel": {
+          "en": "I'll verify ecological claims against local ground science",
+          "es": "Contrastaré mapas ambientales con ciencia de terreno",
+          "ar": "سأطابق الخرائط البيئية مع علوم الميدان المحلية"
+        },
+        "transcript": {
+          "en": "Putting real cave probes under computer forecasts embodies SAZU science — respecting nature's hidden pathways.",
+          "es": "Llevar sondas reales bajo modelos de cálculo encarna la ciencia SAZU: respetar los cauces ocultos del terreno.",
+          "ar": "يجسد وضع أجهزة الرصد داخل الكهوف تحت النماذج الحسابية روح الأكاديمية في احترام مسالك الطبيعة الخفية."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "SAZU and University of Ljubljana anchor active international karstology and open data initiatives across Slovenia today.",
+          "es": "SAZU y Universidad de Liubliana sostienen hoy investigación kárstica abierta y datos públicos en Eslovenia.",
+          "ar": "ترسخ الأكاديمية السلوفينية وجامعة ليوبليانا اليوم أبحاث الكارست والبيانات المفتوحة."
+        },
+        "observedMetric": null,
+        "source": "University of Ljubljana Scientific Commons",
+        "sourceUrl": "https://www.uni-lj.si/en",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "University of Ljubljana Scientific Commons",
+          "url": "https://www.uni-lj.si/en",
+          "note": "Leading Slovenian public university advancing karst hydrology and computing."
+        },
+        {
+          "title": "Podatki.gov.si Public Datasets",
+          "url": "https://podatki.gov.si/",
+          "note": "National open registry for municipal and environmental evidence."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Slovenia civic & scholarly review",
+        "es": "Abierto a revisión cívica en Slovenia",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Slovenia"
+      },
+      "status": "review_open"
+    },
+    "gadgets": {
+      "id": "svn-gadgets",
+      "door": "gadgets",
+      "icon": "pocket",
+      "doorTitle": {
+        "en": "Everyday Technologies",
+        "es": "Tecnologías Cotidianas",
+        "ar": "تقنيات يومية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "SAZU Science & ELES Smart Grid",
+        "es": "Ciencia SAZU y red ELES",
+        "ar": "أكاديمية سازو وشبكة إيليس الذكية"
+      },
+      "chipTitle": {
+        "en": "Guard Alpine grids, Port of Koper cranes, and village clinics over 300h",
+        "es": "Proteger red alpina, puerto de Koper y clínicas 300h",
+        "ar": "حماية شبكة الألب وميناء كوبر والعيادات 300 ساعة"
+      },
+      "title": {
+        "en": "ELES smart grid & Koper mode: 300h local resilience",
+        "es": "Red ELES y Koper: 300h de operación local",
+        "ar": "شبكة إيليس وميناء كوبر: 300 ساعة صمود محلي"
+      },
+      "summary": {
+        "en": "Cross-border ELES power balancers and Koper freight cranes run cleanly — until freezing sleet tests regional isolation.",
+        "es": "Redes ELES y grúas en Koper funcionan con fluidez — hasta que heladas como 2014 prueban aislamiento regional.",
+        "ar": "تعمل موازنات شبكة إيليس ورافعات ميناء كوبر بسلاسة — حتى يختبر الجليد الشديد العزل الإقليمي."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Slovenia remembers the 2014 sleet blackout well and now sustains a strong 300h (13-day) offline buffer.",
+        "es": "Eslovenia recuerda el gran apagón por hielo de 2014 y hoy sostiene un sólido margen de 300h (13 días).",
+        "ar": "تتذكر سلوفينيا انقطاع الجليد عام 2014 وتمتلك اليوم رصيد صمود قوياً يبلغ 300 ساعة (13 يوماً)."
+      },
+      "shadowTag": "Dependence",
+      "binding": {
+        "primary": "infrastructure",
+        "secondary": "t_half",
+        "dependencyLabel": {
+          "en": "Microgrid islanding relays developed by ELES and portable village generators",
+          "es": "Relés de isla ELES y generadores móviles en municipios",
+          "ar": "مرحلات عزل شبكي من تطوير إيليس ومولدات قروية متنقلة"
+        },
+        "safeguardChecklistIdx": 1
+      },
+      "atlasRefs": [
+        "SC-19",
+        "SC-20"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto tests a Postojna valley feeder switching effortlessly into ELES island mode backed by clean battery trailers.",
+          "es": "Toto prueba un tramo en Postojna pasando a modo isla ELES respaldado por remolques de baterías limpias.",
+          "ar": "يختبر توتو قسماً في وادي بوستوينا يتحول بسلاسة إلى وضع التشغيل المعزول مدعوماً بمقطورات البطاريات."
+        },
+        "totoLine": {
+          "en": "Toto: Island microgrid switch succeeded.",
+          "es": "Toto: Paso a microrred en isla logrado.",
+          "ar": "توتو: التحول إلى الشبكة المعزولة نجح."
+        },
+        "transcript": {
+          "en": "Toto tests a Postojna valley feeder switching effortlessly into ELES island mode backed by clean battery trailers.",
+          "es": "Toto prueba un tramo en Postojna pasando a modo isla ELES respaldado por remolques de baterías limpias.",
+          "ar": "يختبر توتو قسماً في وادي بوستوينا يتحول بسلاسة إلى وضع التشغيل المعزول مدعوماً بمقطورات البطاريات."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Proprietary telecom and pharmacy tools stall during mountain ice storms when cloud verification servers cannot be reached.",
+          "es": "Equipos de farmacia y telecomunicaciones fallan en temporales si requieren servidores externos.",
+          "ar": "تتوقف أجهزة الصيدليات والاتصالات خلال العواصف الجليدية عندما يتعذر بلوغ الخوادم الخارجية."
+        },
+        "transcript": {
+          "en": "Proprietary telecom and pharmacy tools stall during mountain ice storms when cloud verification servers cannot be reached.",
+          "es": "Equipos de farmacia y telecomunicaciones fallan en temporales si requieren servidores externos.",
+          "ar": "تتوقف أجهزة الصيدليات والاتصالات خلال العواصف الجليدية عندما يتعذر بلوغ الخوادم الخارجية."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How has Slovenia turned past ice-storm lessons into 13 days of practical local resilience?",
+          "es": "¿Cómo ha convertido Eslovenia las lecciones del hielo en 13 días de resiliencia local?",
+          "ar": "كيف حوّلت سلوفينيا دروس العواصف الجليدية الماضية إلى 13 يوماً من الصمود المحلي؟"
+        },
+        "transcript": {
+          "en": "How has Slovenia turned past ice-storm lessons into 13 days of practical local resilience?",
+          "es": "¿Cómo ha convertido Eslovenia las lecciones del hielo en 13 días de resiliencia local?",
+          "ar": "كيف حوّلت سلوفينيا دروس العواصف الجليدية الماضية إلى 13 يوماً من الصمود المحلي؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Embed ELES-grade automated islanding inside rural substations and health hubs.",
+              "es": "Integrar modo isla automático tipo ELES en subestaciones y clínicas.",
+              "ar": "تضمين وضع العزل التلقائي في المحطات الفرعية والمراكز الصحية الريفية."
+            },
+            "light": "Capability",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Keep volunteer PGD fire station backup power and local medicine caches ready.",
+              "es": "Conservar grupos y reservas clínicas en parques locales PGD.",
+              "ar": "تجهيز محطات الإطفاء التطوعية بمولدات طوارئ ومخزون دواء محلي."
+            },
+            "light": "Foresight",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Preserve offline payment cash and paper passes at regional transport.",
+              "es": "Conservar efectivo y billetes físicos en trenes y autobuses.",
+              "ar": "الإبقاء على الدفع النقدي والتذاكر الورقية في النقل الإقليمي."
+            },
+            "light": "Fairness",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Turning Slovenia's hard 2014 sleet memory into ELES microgrid engineering creates genuine 300-hour community safety.",
+          "es": "Transformar la lección de 2014 en microrredes ELES aporta seguridad comunal real de 300 horas.",
+          "ar": "يحوّل ترجمة تجربة 2014 الصعبة إلى هندسة شبكات صغرى أماناً مجتمعياً حقيقياً لـ 300 ساعة."
+        },
+        "actionCardTitle": {
+          "en": "Check local PGD fire-hall emergency info & paper records",
+          "es": "Guarda el contacto del parque local PGD y fichas médicas",
+          "ar": "احتفظ برقم محطة الإطفاء التطوعية المحلية وسجلاتك ورقياً"
+        },
+        "actionCardStep": {
+          "en": "Ensure key family prescriptions, flashlights, and municipal PGD station alerts stay accessible offline.",
+          "es": "Mantén recetas esenciales, linterna y contactos municipales PGD accesibles sin conexión.",
+          "ar": "احفظ الوصفات الضرورية والمصابيح وقنوات تنبيه محطة الإطفاء متاحة دون اتصال."
+        },
+        "pledgeLabel": {
+          "en": "I'll back grid-islanding and local hardware readiness",
+          "es": "Apoyaré microrredes en isla y equipos preparados",
+          "ar": "سأدعم الشبكات المعزولة والجاهزية المحلية للأجهزة"
+        },
+        "transcript": {
+          "en": "Turning Slovenia's hard 2014 sleet memory into ELES microgrid engineering creates genuine 300-hour community safety.",
+          "es": "Transformar la lección de 2014 en microrredes ELES aporta seguridad comunal real de 300 horas.",
+          "ar": "يحوّل ترجمة تجربة 2014 الصعبة إلى هندسة شبكات صغرى أماناً مجتمعياً حقيقياً لـ 300 ساعة."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "ELES leads European smart-grid islanding and cross-border transmission resilience initiatives across Slovenia today.",
+          "es": "ELES lidera hoy iniciativas europeas de microrredes en isla y resiliencia de transmisión eléctrica.",
+          "ar": "تقود شبكة إيليس اليوم مبادرات أوروبية في عزل الشبكات الذكية ومرونة نقل الكهرباء."
+        },
+        "observedMetric": null,
+        "source": "ELES Smart Grids & Resilience",
+        "sourceUrl": "https://www.eles.si/en/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "ELES Smart Grids & Resilience",
+          "url": "https://www.eles.si/en/",
+          "note": "Deploying micro-storage, dynamic line ratings, and blackout islanding."
+        },
+        {
+          "title": "University of Ljubljana Power Engineering",
+          "url": "https://www.uni-lj.si/en",
+          "note": "Research validating mountain grid immunity against freezing storms."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Slovenia civic & scholarly review",
+        "es": "Abierto a revisión cívica en Slovenia",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Slovenia"
+      },
+      "status": "review_open"
+    },
+    "epic": {
+      "id": "svn-epic",
+      "door": "epic",
+      "icon": "eye",
+      "doorTitle": {
+        "en": "Transformative Powers",
+        "es": "Poderes Transformadores",
+        "ar": "قدرات تحولية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "SAZU Science & ELES Smart Grid",
+        "es": "Ciencia SAZU y red ELES",
+        "ar": "أكاديمية سازو وشبكة إيليس الذكية"
+      },
+      "chipTitle": {
+        "en": "Lift manufacturing, logistics, and admin workers across Slovenia's…",
+        "es": "Elevar oficios de industria y gestión en regiones eslovenas",
+        "ar": "الارتقاء بعمال الصناعة واللوجستيات والإدارة في الأقاليم"
+      },
+      "title": {
+        "en": "Ljubljana-Maribor bridges: cooperative skills for AI shifts",
+        "es": "Puente Liubliana-Máribor: cooperación ante el cambio",
+        "ar": "جسور ليوبليانا-ماريبور: مهارات تعاونية للتحول الرقمي"
+      },
+      "summary": {
+        "en": "Slovenia's export manufacturing and office districts automate quickly — while infrastructure, governance, and P8 cushions lag behind.",
+        "es": "Fábricas exportadoras y oficinas automatizan rápido — mientras red base, gobernanza y colchón laboral van atrás.",
+        "ar": "تؤتمت المصانع التصديرية والمكاتب سريعاً — بينما تتأخر البنية التحتية والحوكمة ووسادة الأمان."
+      },
+      "honestyLabel": "Possible soon",
+      "honestyNote": {
+        "en": "Slovenia clears the 72h offline threshold easily (300h) yet misses cutoffs in infrastructure, discernment, governance, and shock cushion.",
+        "es": "Eslovenia supera ampliamente 72h (300h), pero requiere reforzar base técnica, criterio, gobernanza y P8.",
+        "ar": "تتخطى سلوفينيا حاجز 72 ساعة بأمان (300 ساعة)، لكنها تحتاج تقوية البنية والتمحيص والحوكمة ووسادة العمل."
+      },
+      "shadowTag": "Control",
+      "binding": {
+        "primary": "p8_post_labor",
+        "secondary": "governance",
+        "dependencyLabel": {
+          "en": "Public engineering fellowships linking Maribor, Celje, Koper, and Nova Gorica",
+          "es": "Becas técnicas públicas enlazando Máribor, Celje, Koper y Gorica",
+          "ar": "منح هندسية عامة تربط ماريبور وتسيليه وكوبر ونوفا غوريتسا"
+        },
+        "safeguardChecklistIdx": 4
+      },
+      "atlasRefs": [
+        "SC-09",
+        "SC-12"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto watches a Maribor toolmaker complete University-linked grid-electronics training while keeping family income steady.",
+          "es": "Toto ve a un matricero de Máribor formarse en electrónica de red eléctrica conservando estable su ingreso.",
+          "ar": "يشاهد توتو فنياً في ماريبور يكمل تدريباً في إلكترونيات الشبكة مع بقاء دخل أسرته مستقراً."
+        },
+        "totoLine": {
+          "en": "Toto: Cooperative learning kept craft steady.",
+          "es": "Toto: Formación compartida sostuvo el oficio.",
+          "ar": "توتو: التعلم التعاوني حافظ على استقرار الحرفة."
+        },
+        "transcript": {
+          "en": "Toto watches a Maribor toolmaker complete University-linked grid-electronics training while keeping family income steady.",
+          "es": "Toto ve a un matricero de Máribor formarse en electrónica de red eléctrica conservando estable su ingreso.",
+          "ar": "يشاهد توتو فنياً في ماريبور يكمل تدريباً في إلكترونيات الشبكة مع بقاء دخل أسرته مستقراً."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Automated supply-chain scheduling sidelines smaller regional subcontractors unable to afford costly proprietary software.",
+          "es": "Software logístico cerrado margina subcontratistas regionales que no pueden pagar licencias costosas.",
+          "ar": "تهمّش برمجيات سلاسل الإمداد المغلقة المقاولين الصغار في الأقاليم العاجزين عن دفع الاشتراكات الباهظة."
+        },
+        "transcript": {
+          "en": "Automated supply-chain scheduling sidelines smaller regional subcontractors unable to afford costly proprietary software.",
+          "es": "Software logístico cerrado margina subcontratistas regionales que no pueden pagar licencias costosas.",
+          "ar": "تهمّش برمجيات سلاسل الإمداد المغلقة المقاولين الصغار في الأقاليم العاجزين عن دفع الاشتراكات الباهظة."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How can open civic infrastructure uplift small workshops across Maribor, Kranj, and Primorska?",
+          "es": "¿Cómo impulsa la infraestructura pública abierta a pequeños talleres en toda Eslovenia?",
+          "ar": "كيف تنهض البنية المدنية المفتوحة بالورش الصغيرة في كل أقاليم سلوفينيا؟"
+        },
+        "transcript": {
+          "en": "How can open civic infrastructure uplift small workshops across Maribor, Kranj, and Primorska?",
+          "es": "¿Cómo impulsa la infraestructura pública abierta a pequeños talleres en toda Eslovenia?",
+          "ar": "كيف تنهض البنية المدنية المفتوحة بالورش الصغيرة في كل أقاليم سلوفينيا؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Expand open digital tooling and adult courses via University of Ljubljana & Maribor hubs.",
+              "es": "Ampliar herramientas abiertas y formación adulta con universidades.",
+              "ar": "توسيع الأدوات المفتوحة وتدريب الكبار عبر شراكات الجامعات."
+            },
+            "light": "Fairness",
+            "shadow": "Control"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Require plain Slovenian human support inside administrative and welfare portals.",
+              "es": "Garantizar soporte humano en esloveno claro en portales públicos.",
+              "ar": "توفير دعم بشري بلغة سلوفينية واضحة في البوابات العامة."
+            },
+            "light": "Clarity",
+            "shadow": "Power"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Promote cooperative supplier standards avoiding proprietary vendor lock-in.",
+              "es": "Impulsar estándares abiertos para pymes evitando ataduras privadas.",
+              "ar": "دعم معايير تعاونية للموردين تمنع الاحتكار البرمجي الخاص."
+            },
+            "light": "Capability",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Keeping university engineering open to Maribor and Alpine SMEs turns industrial transition into shared craftsmanship.",
+          "es": "Abrir la ingeniería universitaria a pymes de todo el país vuelve el cambio técnico oficio compartido.",
+          "ar": "يحوّل فتح الهندسة الجامعية للمنشآت الصغيرة في الأقاليم التحولَ الصناعي إلى حرفة مشتركة."
+        },
+        "actionCardTitle": {
+          "en": "Inspect open public opportunities on podatki.gov.si",
+          "es": "Explora oportunidades y formación abierta en podatki.gov.si",
+          "ar": "تصفح الموارد والفرص المفتوحة في podatki.gov.si"
+        },
+        "actionCardStep": {
+          "en": "Support local cooperative suppliers, repair clubs, and public university adult programs across Slovenia.",
+          "es": "Apoya proveedores locales, clubes de reparación y cursos universitarios abiertos para adultos.",
+          "ar": "ادعم الموردين المحليين وأندية الإصلاح وبرامج الجامعات المفتوحة للكبار."
+        },
+        "pledgeLabel": {
+          "en": "I'll support open, inclusive regional skill bridges",
+          "es": "Apoyaré puentes abiertos e inclusivos de habilidades",
+          "ar": "سأدعم جسور مهارات إقليمية مفتوحة وشاملة"
+        },
+        "transcript": {
+          "en": "Keeping university engineering open to Maribor and Alpine SMEs turns industrial transition into shared craftsmanship.",
+          "es": "Abrir la ingeniería universitaria a pymes de todo el país vuelve el cambio técnico oficio compartido.",
+          "ar": "يحوّل فتح الهندسة الجامعية للمنشآت الصغيرة في الأقاليم التحولَ الصناعي إلى حرفة مشتركة."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Possible soon",
+        "reason": {
+          "en": "University of Ljubljana and podatki.gov.si champion open engineering access across Slovenian regions today.",
+          "es": "La Universidad de Liubliana y podatki.gov.si impulsan hoy acceso abierto técnico en las regiones eslovenas.",
+          "ar": "تدفع جامعة ليوبليانا وبوابة podatki.gov.si اليوم بالوصول الهندسي المفتوح في سلوفينيا."
+        },
+        "observedMetric": null,
+        "source": "University of Ljubljana Regional Outreach",
+        "sourceUrl": "https://www.uni-lj.si/en",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "University of Ljubljana Regional Outreach",
+          "url": "https://www.uni-lj.si/en",
+          "note": "Academic partnerships translating research into accessible industrial skills."
+        },
+        {
+          "title": "Podatki.gov.si Open Labor & Economic Data",
+          "url": "https://podatki.gov.si/",
+          "note": "Public statistical portals guiding fair regional policymaking."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Slovenia civic & scholarly review",
+        "es": "Abierto a revisión cívica en Slovenia",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Slovenia"
+      },
+      "status": "review_open"
+    },
+    "movie": {
+      "id": "svn-movie",
+      "door": "movie",
+      "icon": "frame",
+      "doorTitle": {
+        "en": "Culture & Creativity",
+        "es": "Cultura y Creatividad",
+        "ar": "الثقافة والإبداع"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "SAZU Science & ELES Smart Grid",
+        "es": "Ciencia SAZU y red ELES",
+        "ar": "أكاديمية سازو وشبكة إيليس الذكية"
+      },
+      "chipTitle": {
+        "en": "Protect Slovenian dual-number grammar, folk memory, and SAZU editions",
+        "es": "Cuidar el dual esloveno, folclore y ediciones SAZU",
+        "ar": "صون قواعد المثنى السلوفينية والتراث الشعبي ومنشورات الأكاديمية"
+      },
+      "title": {
+        "en": "Slovenian dual & SAZU archives: language precision intact",
+        "es": "Dual esloveno y SAZU: precisión lingüística intacta",
+        "ar": "صيغة المثنى وأرشيف سازو: دقة لغوية مصونة"
+      },
+      "summary": {
+        "en": "Commercial translators routinely break Slovenia's rare grammatical dual ('midva') and scramble Prešeren poetry or bee-house art stories.",
+        "es": "Traductores rompen el singular dual esloveno («midva») y alteran versos de Prešeren o relatos de colmenares.",
+        "ar": "تكسر المترجمات التجارية صيغة المثنى الفريدة في السلوفينية وتشوّه شعر بريشيرن وفنون خلايا النحل التراثية."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "SAZU Institutes safeguard authentic Slovenian lexicography, grammatical dual forms, and Alpine cultural archives today.",
+        "es": "Institutos SAZU custodian lexicografía eslovena auténtica, formas duales y archivos alpinos hoy.",
+        "ar": "تصون معاهد الأكاديمية السلوفينية اليوم المعاجم الأصيلة وصيغ المثنى والأرشيف الثقافي."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "discernment",
+        "secondary": "governance",
+        "dependencyLabel": {
+          "en": "SAZU linguistic verification guarding grammatical dual ('dvojina') and texts",
+          "es": "Verificación lingüística SAZU que protege la forma dual («dvojina»)",
+          "ar": "تدقيق لغوي من الأكاديمية يحفظ صيغة المثنى الفريدة والنصوص"
+        },
+        "safeguardChecklistIdx": 2
+      },
+      "atlasRefs": [
+        "SC-17",
+        "SC-18"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto checks a France Prešeren poem translation keeping 'dvojina' (two together) accurate rather than flat generic plurals.",
+          "es": "Toto revisa una traducción de Prešeren respetando el dual («dos juntos») en lugar de plurales planos.",
+          "ar": "يتحقق توتو من ترجمة قصيدة لفرانتس بريشيرن تحفظ دقة «المثنى» (اثنان معاً) بدل الجمع المبسط."
+        },
+        "totoLine": {
+          "en": "Toto: Dual grammar and verse preserved.",
+          "es": "Toto: Gramática dual y verso intactos.",
+          "ar": "توتو: قواعد المثنى والشعر محفوظة."
+        },
+        "transcript": {
+          "en": "Toto checks a France Prešeren poem translation keeping 'dvojina' (two together) accurate rather than flat generic plurals.",
+          "es": "Toto revisa una traducción de Prešeren respetando el dual («dos juntos») en lugar de plurales planos.",
+          "ar": "يتحقق توتو من ترجمة قصيدة لفرانتس بريشيرن تحفظ دقة «المثنى» (اثنان معاً) بدل الجمع المبسط."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Unsupervised chatbots delete subtle dvojina dual nuances when summarizing Carniolan folk tales for young readers.",
+          "es": "Chatbots eliminan el matiz dual «dvojina» al resumir cuentos populares de Carniola para escolares.",
+          "ar": "تحذف الدردشات غير المراقبة دقة صيغة المثنى عند تلخيص الحكايات الشعبية للناشئة."
+        },
+        "transcript": {
+          "en": "Unsupervised chatbots delete subtle dvojina dual nuances when summarizing Carniolan folk tales for young readers.",
+          "es": "Chatbots eliminan el matiz dual «dvojina» al resumir cuentos populares de Carniola para escolares.",
+          "ar": "تحذف الدردشات غير المراقبة دقة صيغة المثنى عند تلخيص الحكايات الشعبية للناشئة."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do Slovenian scholars preserve a small nation's grammatical dual ('dvojina') inside AI tools?",
+          "es": "¿Cómo preservan los filólogos eslovenos el dual gramatical («dvojina») en la era digital?",
+          "ar": "كيف يحفظ العلماء السلوفينيون صيغة المثنى اللغوية النادرة داخل الأدوات الرقمية؟"
+        },
+        "transcript": {
+          "en": "How do Slovenian scholars preserve a small nation's grammatical dual ('dvojina') inside AI tools?",
+          "es": "¿Cómo preservan los filólogos eslovenos el dual gramatical («dvojina») en la era digital?",
+          "ar": "كيف يحفظ العلماء السلوفينيون صيغة المثنى اللغوية النادرة داخل الأدوات الرقمية؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Build open Slovenian NLP benchmarks overseen by SAZU & Ljubljana linguists.",
+              "es": "Evaluar modelos en esloveno con lingüistas de SAZU y Liubliana.",
+              "ar": "بناء اختبارات للغة السلوفينية بإشراف لغويي الأكاديمية والجامعة."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Anchor heritage explanations to verified SAZU and national editions.",
+              "es": "Anclar notas culturales en ediciones verificadas SAZU.",
+              "ar": "ربط الشروح التراثية بطبعات الأكاديمية الوطنية الموثقة."
+            },
+            "light": "Wisdom",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Preserve Carniolan beekeeping (panjske končnice) folk records offline.",
+              "es": "Conservar registros de colmenares pintados sin conexión.",
+              "ar": "حفظ سجلات خلايا النحل التراثية والفلكلور دون اتصال بالإنترنت."
+            },
+            "light": "Fairness",
+            "shadow": "Dependence"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Defending Slovenia's intimate grammatical dual ('midva' — just the two of us) inside digital tools protects poetic truth.",
+          "es": "Defender el dual esloveno («midva», nosotros dos) en herramientas digitales protege la verdad poética.",
+          "ar": "يحفظ الدفاع عن صيغة المثنى الحميمة داخل الأدوات الرقمية الصدقَ الشعري واللغوي."
+        },
+        "actionCardTitle": {
+          "en": "Compare machine translations of Slovenian idioms carefully",
+          "es": "Revisa traducciones automáticas de modismos eslovenos",
+          "ar": "دقّق في الترجمة الآلية للتعابير السلوفينية الفريدة"
+        },
+        "actionCardStep": {
+          "en": "When reading Slovenian cultural notes, verify key phrases against SAZU dictionaries or University literary catalogs.",
+          "es": "Al leer textos culturales eslovenos, comprueba frases clave en diccionarios SAZU o catálogos universitarios.",
+          "ar": "عند قراءة نصوص ثقافية سلوفينية، قارن العبارات بمعاجم الأكاديمية أو فهارس الجامعة."
+        },
+        "pledgeLabel": {
+          "en": "I'll guard linguistic nuance against machine flattening",
+          "es": "Protegeré los matices lingüísticos frente al aplanado",
+          "ar": "سأصون الدقائق اللغوية من التسطيح الآلي"
+        },
+        "transcript": {
+          "en": "Defending Slovenia's intimate grammatical dual ('midva' — just the two of us) inside digital tools protects poetic truth.",
+          "es": "Defender el dual esloveno («midva», nosotros dos) en herramientas digitales protege la verdad poética.",
+          "ar": "يحفظ الدفاع عن صيغة المثنى الحميمة داخل الأدوات الرقمية الصدقَ الشعري واللغوي."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Slovenian Academy of Sciences and Arts (SAZU) leads preservation of Slovenian linguistics, dual grammar, and heritage today.",
+          "es": "La Academia SAZU lidera hoy el cuidado lingüístico, el dual y el patrimonio cultural esloveno.",
+          "ar": "تقود الأكاديمية السلوفينية للعلوم والفنون اليوم صون اللغة السلوفينية وتراثها."
+        },
+        "observedMetric": null,
+        "source": "SAZU Humanities & Linguistics",
+        "sourceUrl": "https://www.sazu.si/en",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "SAZU Humanities & Linguistics",
+          "url": "https://www.sazu.si/en",
+          "note": "Stewarding Slovenian dictionaries, literary editions, and cultural heritage."
+        },
+        {
+          "title": "University of Ljubljana Language Tech",
+          "url": "https://www.uni-lj.si/en",
+          "note": "Developing open Slovenian speech and dual-preserving NLP resources."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Slovenia civic & scholarly review",
+        "es": "Abierto a revisión cívica en Slovenia",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Slovenia"
+      },
+      "status": "review_open"
+    },
+    "world": {
+      "id": "svn-world",
+      "door": "world",
+      "icon": "lamp",
+      "doorTitle": {
+        "en": "Public Good",
+        "es": "Bien Público",
+        "ar": "الصالح العام"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "SAZU Science & ELES Smart Grid",
+        "es": "Ciencia SAZU y red ELES",
+        "ar": "أكاديمية سازو وشبكة إيليس الذكية"
+      },
+      "chipTitle": {
+        "en": "Synchronize Sava-Soča flash floods, karst water, and ELES power grids",
+        "es": "Sincronizar crecidas Sava-Soča y red ELES",
+        "ar": "تنسيق سيول سافا وسوتشا ومياه الكارست وشبكة إيليس"
+      },
+      "title": {
+        "en": "Sava-Soča & ELES commons: united disaster & energy shield",
+        "es": "Sava-Soča y ELES: escudo unido ante riadas",
+        "ar": "مشاع سافا وسوتشا وإيليس: درع موحد للسيول والطاقة"
+      },
+      "summary": {
+        "en": "Mountain flash floods in the Julian Alps and Sava basin can surge within hours — demanding tightly linked municipal warning systems.",
+        "es": "Riadas en los Alpes Julianos y cuenca del Sava crecen en horas — exigiendo avisos municipales bien enlazados.",
+        "ar": "تندفع السيول الجبلية في جبال الألب الجوليانية وحوض سافا خلال ساعات — ما يتطلب منظومة إنذار بلدية مترابطة."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Slovenia blends 300h offline buffers and ELES grid engineering with volunteer firefighting solidarity visible during severe 2023 floods.",
+        "es": "Eslovenia une 300h autónomas, ingeniería ELES y solidaridad vecinal como en las crecidas de 2023.",
+        "ar": "تجمع سلوفينيا 300 ساعة صمود وهندسة إيليس مع تضامن فرق الإطفاء كما تجلى في فيضانات 2023."
+      },
+      "shadowTag": "Power",
+      "binding": {
+        "primary": "governance",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "Open municipal river monitoring linked with ELES and volunteer PGD brigades",
+          "es": "Vigilancia fluvial abierta unida a ELES y bomberos PGD",
+          "ar": "رصد نهري بلدي مفتوح مرتبط بشبكة إيليس وفرق الإطفاء التطوعية"
+        },
+        "safeguardChecklistIdx": 3
+      },
+      "atlasRefs": [
+        "SC-19",
+        "SC-21"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto watches Kamnik and Celje neighborhood firefighters read live podatki.gov.si gauges alongside ELES substation teams.",
+          "es": "Toto ve a bomberos locales en Kamnik y Celje consultar datos en podatki.gov.si junto a técnicos de ELES.",
+          "ar": "يشاهد توتو إطفائيي الأحياء في كامنيك وتسيليه يقرأون مؤشرات podatki.gov.si مباشرة مع مهندسي شبكة إيليس."
+        },
+        "totoLine": {
+          "en": "Toto: Towns, rivers, and grid aligned.",
+          "es": "Toto: Pueblos, ríos y red coordinados.",
+          "ar": "توتو: البلدات والأنهار والشبكة متناغمة."
+        },
+        "transcript": {
+          "en": "Toto watches Kamnik and Celje neighborhood firefighters read live podatki.gov.si gauges alongside ELES substation teams.",
+          "es": "Toto ve a bomberos locales en Kamnik y Celje consultar datos en podatki.gov.si junto a técnicos de ELES.",
+          "ar": "يشاهد توتو إطفائيي الأحياء في كامنيك وتسيليه يقرأون مؤشرات podatki.gov.si مباشرة مع مهندسي شبكة إيليس."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Disconnected sensor feeds across tiny alpine valleys delay bridge closures when external phone networks clog.",
+          "es": "Sensores desconectados en valles alpinos retrasan cierres de puentes cuando se saturan redes móviles.",
+          "ar": "تؤخر الحساسات المعزولة في الوديان الضيقة إغلاق الجسور عند ازدحام شبكات المحمول."
+        },
+        "transcript": {
+          "en": "Disconnected sensor feeds across tiny alpine valleys delay bridge closures when external phone networks clog.",
+          "es": "Sensores desconectados en valles alpinos retrasan cierres de puentes cuando se saturan redes móviles.",
+          "ar": "تؤخر الحساسات المعزولة في الوديان الضيقة إغلاق الجسور عند ازدحام شبكات المحمول."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How does Slovenia's neighbor-to-neighbor solidarity strengthen high-tech water and energy resilience?",
+          "es": "¿Cómo fortalece la solidaridad vecinal eslovena la resiliencia hídrica y energética?",
+          "ar": "كيف يعزز تضامن الجيران السلوفيني مناعة شبكات المياه والطاقة المتطورة؟"
+        },
+        "transcript": {
+          "en": "How does Slovenia's neighbor-to-neighbor solidarity strengthen high-tech water and energy resilience?",
+          "es": "¿Cómo fortalece la solidaridad vecinal eslovena la resiliencia hídrica y energética?",
+          "ar": "كيف يعزز تضامن الجيران السلوفيني مناعة شبكات المياه والطاقة المتطورة؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Keep live basin water levels open on podatki.gov.si with zero restrictions.",
+              "es": "Mantener abiertas alturas de ríos en podatki.gov.si sin trabas.",
+              "ar": "إبقاء مناسيب الأنهار مفتوحة علناً على podatki.gov.si دون قيود."
+            },
+            "light": "Clarity",
+            "shadow": "Power"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Equip PGD volunteer brigades across every valley with shared offline radio.",
+              "es": "Dotar parques locales PGD en cada valle de radio compartida sin red.",
+              "ar": "تزويد فرق الإطفاء التطوعية في كل وادٍ براديو مشترك دون شبكة."
+            },
+            "light": "Capability",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Ensure transparent cross-municipality flood reconstruction budgets.",
+              "es": "Garantizar presupuestos transparentes de reconstrucción entre municipios.",
+              "ar": "ضمان شفافية ميزانيات إعادة الإعمار بين البلديات كافة."
+            },
+            "light": "Fairness",
+            "shadow": "Control"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Pairing volunteer PGD solidarity across every village with open river feeds and ELES power turns hard lessons into strength.",
+          "es": "Unir solidaridad PGD de cada aldea con aforos abiertos y red ELES convierte crisis pasadas en fuerza.",
+          "ar": "يحوّل قرن تضامن فرق القرى ببيانات الأنهار المفتوحة وقوة الشبكة الدروسَ الماضية إلى مناعة."
+        },
+        "actionCardTitle": {
+          "en": "Explore live open infrastructure & alert data in Slovenia",
+          "es": "Consulta datos abiertos de infraestructuras y alertas en Eslovenia",
+          "ar": "اطلع على بيانات البنية والإنذار المفتوحة في سلوفينيا"
+        },
+        "actionCardStep": {
+          "en": "Browse podatki.gov.si environmental releases and eles.si grid safety pages for your municipality.",
+          "es": "Consulta datos ambientales en podatki.gov.si y seguridad eléctrica en eles.si para tu municipio.",
+          "ar": "تصفح البيانات البيئية على podatki.gov.si وصفحات أمان الشبكة في eles.si لبلديتك."
+        },
+        "pledgeLabel": {
+          "en": "I'll back open valley alerts & PGD community care",
+          "es": "Apoyaré alertas abiertas en valles y redes vecinales",
+          "ar": "سأدعم تنبيهات الوديان المفتوحة والتضامن المحلي"
+        },
+        "transcript": {
+          "en": "Pairing volunteer PGD solidarity across every village with open river feeds and ELES power turns hard lessons into strength.",
+          "es": "Unir solidaridad PGD de cada aldea con aforos abiertos y red ELES convierte crisis pasadas en fuerza.",
+          "ar": "يحوّل قرن تضامن فرق القرى ببيانات الأنهار المفتوحة وقوة الشبكة الدروسَ الماضية إلى مناعة."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Podatki.gov.si open data and ELES resilience engineering support coordinated alpine community safety across Slovenia today.",
+          "es": "Podatki.gov.si y la ingeniería ELES respaldan hoy la seguridad alpina coordinada en toda Eslovenia.",
+          "ar": "تدعم بيانات podatki.gov.si وهندسة إيليس سلامة المجتمعات الألبية المنسقة اليوم."
+        },
+        "observedMetric": null,
+        "source": "Podatki.gov.si Environmental Portal",
+        "sourceUrl": "https://podatki.gov.si/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "Podatki.gov.si Environmental Portal",
+          "url": "https://podatki.gov.si/",
+          "note": "Open public portal publishing Slovenian hydro-climate and civic records."
+        },
+        {
+          "title": "ELES Cross-Border Grid Resilience",
+          "url": "https://www.eles.si/en/",
+          "note": "Engineering blackout defense and clean valley interconnectors."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Slovenia civic & scholarly review",
+        "es": "Abierto a revisión cívica en Slovenia",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Slovenia"
+      },
+      "status": "review_open"
+    }
+  }
+}
