@@ -1,11 +1,11 @@
 {
   "evolved_weights_vec": [
+    -5.961609,
+    -1.266464,
+    -4.981244,
     -6.0,
-    -1.932996,
-    -6.0,
-    -6.0,
-    -1.826309,
-    2.919028
+    -1.583312,
+    2.785232
   ],
   "last_mcts_actions": [
     {
@@ -14,14 +14,14 @@
       "severity": 0.35
     },
     {
-      "step": 2,
-      "node": 1,
-      "severity": 0.45
-    },
-    {
       "step": 1,
       "node": 8,
       "severity": 0.45
+    },
+    {
+      "step": 18,
+      "node": 0,
+      "severity": 0.25
     },
     {
       "step": 10,
@@ -29,5 +29,5 @@
       "severity": 0.35
     }
   ],
-  "held_out_exploitability": 0.44967
+  "held_out_exploitability": 0.45724
 }
