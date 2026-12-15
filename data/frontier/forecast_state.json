@@ -1,21 +1,21 @@
 {
   "classification": "CLASS: AUTONOMOUS_RECURSIVE_OUTPUT",
   "expert_weights": {
-    "climatology": 0.194751,
-    "persistence": 0.205168,
-    "ewma_trend": 0.212113,
-    "online_logistic": 0.206028,
-    "cross_stream_lag": 0.181941
+    "climatology": 0.1961,
+    "persistence": 0.204913,
+    "ewma_trend": 0.213151,
+    "online_logistic": 0.206455,
+    "cross_stream_lag": 0.179381
   },
   "logistic_weights": [
-    0.54603,
-    0.73076,
-    0.62007,
-    0.41
+    0.56012,
+    0.74338,
+    0.63166,
+    0.42061
   ],
-  "logistic_bias": 0.37302,
-  "ewma_outcome": 0.95913,
-  "resolved_count": 8,
-  "positive_outcomes": 8,
+  "logistic_bias": 0.38972,
+  "ewma_outcome": 0.96526,
+  "resolved_count": 9,
+  "positive_outcomes": 9,
   "last_outcome": 1.0
 }
