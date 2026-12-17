@@ -55,5 +55,62 @@
       "expected_min_auc": 0.05,
       "rationale": "Compiled shock_scenario plugin stress-testing shared automation hub isolation on archetype_b (airgap_step=4, common_cause_min=0.010)."
     }
+  },
+  {
+    "proposal_id": "PR-20261217",
+    "date": "2026-12-17",
+    "branch_name": "autonomous/proposal-2026-12-17",
+    "module_rel_path": "autonomous/experiments/exp_frontier_20261217.py",
+    "test_rel_path": "tests/test_autonomous_exp_20261217.py",
+    "summary": "Tier B self-play regression benchmark for archetype_a (airgap=51h, cliff=120h).",
+    "verification_passed": true,
+    "failures": []
+  },
+  {
+    "proposal_id": "PLG-20261217_MITIGATION_RULE",
+    "spec_id": "SPEC-20261217-mitigation_rule",
+    "kind": "mitigation_rule",
+    "date": "2026-12-17",
+    "branch_name": "autonomous/plugin-2026-12-17",
+    "module_rel_path": "autonomous/plugins/plugin_20261217_mitigation_rule.py",
+    "test_rel_path": "tests/test_autonomous_plugin_20261217_mitigation_rule.py",
+    "summary": "Compiled mitigation_rule plugin stress-testing shared automation hub isolation on archetype_a (airgap_step=4, common_cause_min=0.010).",
+    "verification_passed": true,
+    "failures": [],
+    "spec": {
+      "spec_id": "SPEC-20261217-mitigation_rule",
+      "kind": "mitigation_rule",
+      "date": "2026-12-17",
+      "archetype_key": "archetype_a",
+      "shock_actions": [
+        {
+          "step": 1,
+          "node_idx": 8,
+          "severity": 0.45
+        },
+        {
+          "step": 2,
+          "node_idx": 1,
+          "severity": 0.4
+        },
+        {
+          "step": 4,
+          "node_idx": 0,
+          "severity": 0.35
+        }
+      ],
+      "blue_weights": [
+        -3.0,
+        -1.0,
+        -2.0,
+        -1.5,
+        -2.5,
+        2.0
+      ],
+      "temperature": 1.0,
+      "airgap_step": 4,
+      "expected_min_auc": 0.05,
+      "rationale": "Compiled mitigation_rule plugin stress-testing shared automation hub isolation on archetype_a (airgap_step=4, common_cause_min=0.010)."
+    }
   }
 ]
