@@ -1,0 +1,971 @@
+{
+  "iso": "NZL",
+  "countryName": "New Zealand",
+  "countryTradition": {
+    "traditionLabel": {
+      "en": "Kaitiakitanga & Te Papa Commons",
+      "es": "Kaitiakitanga y comunes Te Papa",
+      "ar": "رعاية كايتياكيتانغا وتي بابا الوطنية"
+    },
+    "era": "living",
+    "originRegion": {
+      "en": "New Zealand",
+      "es": "Nueva Zelanda",
+      "ar": "نيوزيلندا"
+    },
+    "originNote": {
+      "en": "Aotearoa New Zealand pairs Māori Kaitiakitanga intergenerational stewardship with GeoNet seismic transparency, NIWA science, and Te Papa archives.",
+      "es": "Aotearoa Nueva Zelanda une la custodia maorí Kaitiakitanga con transparencia sísmica GeoNet, ciencia NIWA y archivos Te Papa.",
+      "ar": "تجمع نيوزيلندا بين مبدأ كايتياكيتانغا للرعاية عبر الأجيال وشفافية رصد الزلازل الجيولوجي وعلوم نيو وأرشيف متحف تي بابا."
+    },
+    "sources": [
+      {
+        "title": "GeoNet Aotearoa Hazard Commons",
+        "url": "https://www.geonet.org.nz/",
+        "note": "Open geological hazard monitoring giving real-time earthquake, volcano, and tsunami truth."
+      },
+      {
+        "title": "Te Papa National Museum Commons",
+        "url": "https://www.tepapa.govt.nz/",
+        "note": "Bicultural public custodian sharing taonga, science specimens, and open community provenance."
+      }
+    ]
+  },
+  "domains": {
+    "mysteries": {
+      "id": "nzl-mysteries",
+      "door": "mysteries",
+      "icon": "chalkboard",
+      "doorTitle": {
+        "en": "Open Problems",
+        "es": "Problemas Abiertos",
+        "ar": "مشكلات مفتوحة"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Kaitiakitanga & Te Papa Commons",
+        "es": "Kaitiakitanga y comunes Te Papa",
+        "ar": "رعاية كايتياكيتانغا وتي بابا الوطنية"
+      },
+      "chipTitle": {
+        "en": "Ground climate, quake, and biodiversity AI in GeoNet and NIWA science",
+        "es": "Ciencia de clima y sismos anclada en GeoNet y NIWA",
+        "ar": "تأصيل نماذج المناخ والزلازل في بيانات جيونيت ونيوا المفتوحة"
+      },
+      "title": {
+        "en": "NIWA & GeoNet truth: open seismic & ocean monitoring",
+        "es": "NIWA y GeoNet: vigilancia abierta sísmica y marina",
+        "ar": "نيوا وجيونيت: رصد زلزالي وبحري مفتوح بصدق علمي"
+      },
+      "summary": {
+        "en": "Fast automated hazard models track Hikurangi subduction faults and Pacific storms — until black-box confidence hides coastal timing.",
+        "es": "Modelos rápidos vigilan la falla Hikurangi y tormentas — hasta que certezas opacas confunden tiempos costeros.",
+        "ar": "ترصد النماذج صدع هيكورانغي وعواصف الهادئ بسرعة — حتى تشوّه الثقة المفرطة توقيتات الخطر الساحلي."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "New Zealand holds 300h (13-day) standalone readiness and high governance (70+/100), while discernment needs stronger critical habits.",
+        "es": "Nueva Zelanda logra 300h autónomas y gobernanza sólida, mientras el discernimiento pide hábitos críticos más firmes.",
+        "ar": "تمتلك نيوزيلندا 300 ساعة صمود وحوكمة قوية، بينما يحتاج التمحيص العام لتعزيز مستمر."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "discernment",
+        "secondary": "governance",
+        "dependencyLabel": {
+          "en": "Unfiltered GeoNet raw seismic waveforms alongside NIWA peer ocean logs",
+          "es": "Ondas sísmicas crudas de GeoNet junto a registros marinos NIWA",
+          "ar": "موجات الزلازل الخام من جيونيت مع سجلات المحيط المفتوحة"
+        },
+        "safeguardChecklistIdx": 2
+      },
+      "atlasRefs": [
+        "SC-06",
+        "SC-14"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto listens to GeoNet Wellington seismologists explain honestly why individual quakes cannot be timed to the day.",
+          "es": "Toto escucha a sismólogos en Wellington explicar con honestidad por qué ningún sistema predice el día exacto de un sismo.",
+          "ar": "يستمع توتو إلى علماء الزلازل في ويلينغتون يشرحون بصدق لماذا لا يمكن توقيت وقوع الزلزال باليوم الدقيق."
+        },
+        "totoLine": {
+          "en": "Toto: Honest limits beat quake predictions.",
+          "es": "Toto: Honestidad vence falsa predicción.",
+          "ar": "توتو: الأمانة العلمية تفوق التنجيم الزائف."
+        },
+        "transcript": {
+          "en": "Toto listens to GeoNet Wellington seismologists explain honestly why individual quakes cannot be timed to the day.",
+          "es": "Toto escucha a sismólogos en Wellington explicar con honestidad por qué ningún sistema predice el día exacto de un sismo.",
+          "ar": "يستمع توتو إلى علماء الزلازل في ويلينغتون يشرحون بصدق لماذا لا يمكن توقيت وقوع الزلزال باليوم الدقيق."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Viral earthquake-forecast social accounts misuse messy statistical plots to terrify Christchurch and Wellington communities.",
+          "es": "Cuentas virales usan gráficos estadísticos confusos para anunciar terremotos falsos y asustar barrios.",
+          "ar": "تستغل حسابات شائعة رسوماً إحصائية مشوشة لتخويف سكان كرايستشيرش وويلينغتون بمواعيد زلازل وهمية."
+        },
+        "transcript": {
+          "en": "Viral earthquake-forecast social accounts misuse messy statistical plots to terrify Christchurch and Wellington communities.",
+          "es": "Cuentas virales usan gráficos estadísticos confusos para anunciar terremotos falsos y asustar barrios.",
+          "ar": "تستغل حسابات شائعة رسوماً إحصائية مشوشة لتخويف سكان كرايستشيرش وويلينغتون بمواعيد زلازل وهمية."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do Aotearoa's earth scientists communicate probabilistic natural hazards honestly?",
+          "es": "¿Cómo comunican honestamente los científicos de Aotearoa peligros naturales probabilísticos?",
+          "ar": "كيف يبلغ علماء الأرض النيوزيلنديون الجمهور باحتمالات المخاطر الطبيعية بصدق ووضوح؟"
+        },
+        "transcript": {
+          "en": "How do Aotearoa's earth scientists communicate probabilistic natural hazards honestly?",
+          "es": "¿Cómo comunican honestamente los científicos de Aotearoa peligros naturales probabilísticos?",
+          "ar": "كيف يبلغ علماء الأرض النيوزيلنديون الجمهور باحتمالات المخاطر الطبيعية بصدق ووضوح؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Keep geonet.org.nz raw seismic & volcanic bulletins transparent and plain.",
+              "es": "Mantener claros y crudos los boletines en geonet.org.nz.",
+              "ar": "إبقاء نشرات الزلازل والبراكين في جيونيت واضحة وخاماً ومبسطة."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Combine NIWA climate models with Māori iwi environmental maramataka observations.",
+              "es": "Unir modelos NIWA con calendarios ecológicos maoríes maramataka.",
+              "ar": "دمج نماذج المناخ بتقويمات المراقبة البيئية الماورية التقليدية."
+            },
+            "light": "Wisdom",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Teach probability discernment and rumor checking across intermediate schools.",
+              "es": "Enseñar en escuelas probabilidad práctica y detección de rumores.",
+              "ar": "تدريس تمحيص الاحتمالات وكشف الشائعات في المدارس المتوسطة."
+            },
+            "light": "Foresight",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "GeoNet's famously calm, plain-spoken scientists after every tremor prove honest uncertainty builds lasting public nerve.",
+          "es": "La calma clara de los científicos en GeoNet tras cada sismo prueba que la honestidad fortalece al público.",
+          "ar": "يثبت هدوء علماء جيونيت الصادق بعد كل هزة أن الإقرار بحدود اليقين يبني رباطة جأش مجتمعية."
+        },
+        "actionCardTitle": {
+          "en": "Verify tremor & ocean claims directly at geonet.org.nz",
+          "es": "Verifica avisos sísmicos y marinos en geonet.org.nz",
+          "ar": "تحقق من أخبار الهزات والمحيط مباشرة في geonet.org.nz"
+        },
+        "actionCardStep": {
+          "en": "Open geonet.org.nz or niwa.co.nz whenever viral earthquake rumors spread online before forwarding anything.",
+          "es": "Abre geonet.org.nz o niwa.co.nz antes de reenviar cualquier rumor viral sísmico o climático.",
+          "ar": "زر geonet.org.nz أو niwa.co.nz عند انتشار أي شائعة زلزالية قبل إعادة نشرها."
+        },
+        "pledgeLabel": {
+          "en": "I'll verify natural hazard claims with GeoNet",
+          "es": "Contrastaré alertas naturales con fuentes GeoNet",
+          "ar": "سأتحقق من أخبار المخاطر الطبيعية عبر جيونيت"
+        },
+        "transcript": {
+          "en": "GeoNet's famously calm, plain-spoken scientists after every tremor prove honest uncertainty builds lasting public nerve.",
+          "es": "La calma clara de los científicos en GeoNet tras cada sismo prueba que la honestidad fortalece al público.",
+          "ar": "يثبت هدوء علماء جيونيت الصادق بعد كل هزة أن الإقرار بحدود اليقين يبني رباطة جأش مجتمعية."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "GeoNet and NIWA operate universally accessible real-time hazard observation portals across Aotearoa today.",
+          "es": "GeoNet y NIWA operan hoy portales universales de observación sísmica y climática en todo el país.",
+          "ar": "تُدير جيونيت ونيوا اليوم بوابات رصد فورية متاحة للجميع في عموم نيوزيلندا."
+        },
+        "observedMetric": null,
+        "source": "GeoNet Real-Time Hazard Truth",
+        "sourceUrl": "https://www.geonet.org.nz/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "GeoNet Real-Time Hazard Truth",
+          "url": "https://www.geonet.org.nz/",
+          "note": "Transparent community seismic, landslide, volcanic, and tsunami science."
+        },
+        {
+          "title": "NIWA Atmospheric & Marine Science",
+          "url": "https://niwa.co.nz/",
+          "note": "Public climate, river, and ocean research grounded in peer verification."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for New Zealand civic & scholarly review",
+        "es": "Abierto a revisión cívica en New Zealand",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول New Zealand"
+      },
+      "status": "review_open"
+    },
+    "gadgets": {
+      "id": "nzl-gadgets",
+      "door": "gadgets",
+      "icon": "pocket",
+      "doorTitle": {
+        "en": "Everyday Technologies",
+        "es": "Tecnologías Cotidianas",
+        "ar": "تقنيات يومية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Kaitiakitanga & Te Papa Commons",
+        "es": "Kaitiakitanga y comunes Te Papa",
+        "ar": "رعاية كايتياكيتانغا وتي بابا الوطنية"
+      },
+      "chipTitle": {
+        "en": "Keep Cook Strait ferries, rural marae shelters, and clinics steady 300h",
+        "es": "Ferris del Estrecho de Cook, marae y clínicas listos 300h",
+        "ar": "إبقاء عبارات كوك والملاجئ المجتمعية والعيادات جاهزة 300 ساعة"
+      },
+      "title": {
+        "en": "300h Alpine & island endurance: GeoNet & marae readiness",
+        "es": "Resistencia de 300h: GeoNet y preparación marae",
+        "ar": "صمود 300 ساعة: جاهزية الزلازل ومراكز الماراي"
+      },
+      "summary": {
+        "en": "Hydro dams across Waitaki and digital health cards work smoothly — until alpine fault quakes or cyclones isolate coastal highways.",
+        "es": "Presas hidro y tarjetas de salud operan fluidas — hasta que sismos o ciclones aíslan carreteras costeras.",
+        "ar": "تعمل السدود المائية والبطاقات الصحية بسلاسة — حتى تعزل الزلازل أو الأعاصير الطرق الساحلية."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "New Zealand holds a sturdy 300h (13-day) standalone margin while baseline physical infrastructure needs rural redundancy.",
+        "es": "Nueva Zelanda suma 300h (13 días) autónomas, mientras la infraestructura rural requiere mayor redundancia.",
+        "ar": "تتمتع نيوزيلندا برصيد 300 ساعة صمود، بينما تحتاج البنية التحتية الريفية لتعزيز المسارات البديلة."
+      },
+      "shadowTag": "Dependence",
+      "binding": {
+        "primary": "infrastructure",
+        "secondary": "t_half",
+        "dependencyLabel": {
+          "en": "Marae community solar hubs, offline pharmacy cards, and VHF radio corridors",
+          "es": "Centros solares en marae, fichas médicas offline y radio VHF",
+          "ar": "مراكز شمسية في الماراي وسجلات صيدليات غير متصلة وراديو الطوارئ"
+        },
+        "safeguardChecklistIdx": 1
+      },
+      "atlasRefs": [
+        "SC-19",
+        "SC-20"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto checks an East Cape community marae running solar backup fridges, water purifiers, and VHF radio after cyclone slides cut roads.",
+          "es": "Toto prueba un marae comunitario en Cabo Este con neveras solares, purificadores y radio VHF tras deslizamientos.",
+          "ar": "يفحص توتو مركز ماراي مجتمعي في الساحل الشرقي يشغّل برادات شمسية ومنقيات مياه وراديو VHF بعد انقطاع الطرق بالإعصار."
+        },
+        "totoLine": {
+          "en": "Toto: Community marae shelters self-sufficient.",
+          "es": "Toto: Centro marae comunitario autosuficiente.",
+          "ar": "توتو: مركز الماراي المجتمعي مكتفٍ ذاتياً."
+        },
+        "transcript": {
+          "en": "Toto checks an East Cape community marae running solar backup fridges, water purifiers, and VHF radio after cyclone slides cut roads.",
+          "es": "Toto prueba un marae comunitario en Cabo Este con neveras solares, purificadores y radio VHF tras deslizamientos.",
+          "ar": "يفحص توتو مركز ماراي مجتمعي في الساحل الشرقي يشغّل برادات شمسية ومنقيات مياه وراديو VHF بعد انقطاع الطرق بالإعصار."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Central cloud POS terminals halt supermarket food and prescription access in isolated towns whenever fiber bridges wash out.",
+          "es": "Terminales de pago centrales bloquean víveres y farmacias locales cuando riadas rompen puentes de fibra.",
+          "ar": "تتوقف أجهزة الدفع السحابية عن توفير الغذاء والدواء في البلدات المعزولة بمجرد جرف الجسور."
+        },
+        "transcript": {
+          "en": "Central cloud POS terminals halt supermarket food and prescription access in isolated towns whenever fiber bridges wash out.",
+          "es": "Terminales de pago centrales bloquean víveres y farmacias locales cuando riadas rompen puentes de fibra.",
+          "ar": "تتوقف أجهزة الدفع السحابية عن توفير الغذاء والدواء في البلدات المعزولة بمجرد جرف الجسور."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do Kiwi towns and marae turn strong hydro capacity into 13 days of earthquake-safe resilience?",
+          "es": "¿Cómo convierten pueblos y marae la fuerza hidroeléctrica en 13 días seguros tras un sismo?",
+          "ar": "كيف تحوّل البلدات ومراكز الماراي قدراتها المائية إلى 13 يوماً من الصمود الزلزالي؟"
+        },
+        "transcript": {
+          "en": "How do Kiwi towns and marae turn strong hydro capacity into 13 days of earthquake-safe resilience?",
+          "es": "¿Cómo convierten pueblos y marae la fuerza hidroeléctrica en 13 días seguros tras un sismo?",
+          "ar": "كيف تحوّل البلدات ومراكز الماراي قدراتها المائية إلى 13 يوماً من الصمود الزلزالي؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Fund solar-battery microgrids inside community marae, halls, and rural clinics.",
+              "es": "Financiar microrredes solares en marae, salones y clínicas rurales.",
+              "ar": "تمويل شبكات شمسية مزودة ببطاريات في مراكز الماراي والقاعات والعيادات."
+            },
+            "light": "Capability",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Keep cash, paper prescription rosters, and Civil Defence local radio live.",
+              "es": "Conservar efectivo, recetas impresas y radio local de Defensa Civil.",
+              "ar": "الحفاظ على النقد والوصفات الورقية وإذاعات الدفاع المدني المحلية."
+            },
+            "light": "Fairness",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Practice manual turbine & road-bridge emergency triage across regions.",
+              "es": "Ensayar maniobras manuales de presas y puentes en cada región.",
+              "ar": "تدريب الفرق الإقليمية على تشغيل التوربينات وفرز طوارئ الجسور يدوياً."
+            },
+            "light": "Foresight",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Aotearoa's community marae consistently step up after cyclones and quakes; equipping them with solar & offline medical buffers doubles safety.",
+          "es": "Los marae comunitarios siempre responden tras ciclones y sismos; dotarlos de energía solar multiplica el abrigo.",
+          "ar": "هبت مراكز الماراي دائماً لنجدة الجميع بعد الزلازل والأعاصير، وتجهيزها بالشمس والدواء يضاعف الأمان."
+        },
+        "actionCardTitle": {
+          "en": "Check your household emergency Grab Bag & Civil Defence notice",
+          "es": "Prepara mochila de emergencia y consulta Defensa Civil",
+          "ar": "تفقد حقيبة الطوارئ المنزلية وإرشادات الدفاع المدني"
+        },
+        "actionCardStep": {
+          "en": "Pack water, torch, whistle, offline medications, cash, and sturdy shoes per Aotearoa's Drop-Cover-Hold preparedness.",
+          "es": "Incluye agua, linterna, silbato, medicación, efectivo y calzado resistente para emergencias sísmicas.",
+          "ar": "جهّز الماء والمصباح والصفارة والأدوية والنقد والأحذية المتينة لحالات الزلازل."
+        },
+        "pledgeLabel": {
+          "en": "I'll pair solar community halls with household kits",
+          "es": "Combinaré centros solares vecinales y mochila en casa",
+          "ar": "سأجمع بين تجهيز المراكز المجتمعية وحقيبة المنزل"
+        },
+        "transcript": {
+          "en": "Aotearoa's community marae consistently step up after cyclones and quakes; equipping them with solar & offline medical buffers doubles safety.",
+          "es": "Los marae comunitarios siempre responden tras ciclones y sismos; dotarlos de energía solar multiplica el abrigo.",
+          "ar": "هبت مراكز الماراي دائماً لنجدة الجميع بعد الزلازل والأعاصير، وتجهيزها بالشمس والدواء يضاعف الأمان."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "GeoNet hazard tools and regional Civil Defence marae networks actively strengthen multi-day readiness nationwide today.",
+          "es": "GeoNet y redes marae de Defensa Civil fortalecen hoy la preparación comunitaria en toda Nueva Zelanda.",
+          "ar": "تعزز أدوات جيونيت وشبكات الماراي الجاهزية المجتمعية لأيام متعددة اليوم."
+        },
+        "observedMetric": null,
+        "source": "GeoNet Tsunami & Shake Preparedness",
+        "sourceUrl": "https://www.geonet.org.nz/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "GeoNet Tsunami & Shake Preparedness",
+          "url": "https://www.geonet.org.nz/",
+          "note": "Providing immediate community Drop-Cover-Hold and coastal evacuation guidance."
+        },
+        {
+          "title": "NIWA Flood & Cyclone Monitoring",
+          "url": "https://niwa.co.nz/",
+          "note": "Supporting rural corridor readiness ahead of severe atmospheric rivers."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for New Zealand civic & scholarly review",
+        "es": "Abierto a revisión cívica en New Zealand",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول New Zealand"
+      },
+      "status": "review_open"
+    },
+    "epic": {
+      "id": "nzl-epic",
+      "door": "epic",
+      "icon": "eye",
+      "doorTitle": {
+        "en": "Transformative Powers",
+        "es": "Poderes Transformadores",
+        "ar": "قدرات تحولية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Kaitiakitanga & Te Papa Commons",
+        "es": "Kaitiakitanga y comunes Te Papa",
+        "ar": "رعاية كايتياكيتانغا وتي بابا الوطنية"
+      },
+      "chipTitle": {
+        "en": "Protect service, agri-food, and creative workers across New Zealand…",
+        "es": "Proteger trabajadores de servicio, campo y creatividad",
+        "ar": "حماية العاملين في الخدمات والزراعة والإبداع عبر المدن النيوزيلندية"
+      },
+      "title": {
+        "en": "Kaitiakitanga & Just Transitions: fair rules & living buffers",
+        "es": "Kaitiakitanga y transición justa: reglas y soporte",
+        "ar": "الرعاية والتحول العادل: قواعد نزيهة وحماية المعيشة"
+      },
+      "summary": {
+        "en": "New Zealand clears governance cleanly — yet faces livelihood cushioning gaps as service, banking, and export industries adopt rapid automation.",
+        "es": "Nueva Zelanda destaca en gobernanza — pero su colchón económico pide soporte al automatizarse bancos, servicios y agro.",
+        "ar": "تتفوق نيوزيلندا في الحوكمة، لكنها تواجه فجوة في وسادة الأمان الاقتصادي مع تسارع الأتمتة في البنوك والخدمات."
+      },
+      "honestyLabel": "Possible soon",
+      "honestyNote": {
+        "en": "New Zealand passes 300h resilience and high governance (70+/100) yet lags in economic shock cushion, infrastructure, and discernment.",
+        "es": "Nueva Zelanda supera 300h y alta gobernanza (70+/100), restando reforzar colchón laboral, red base y criterio.",
+        "ar": "تجتاز نيوزيلندا عتبة 300 ساعة والحوكمة الرفيعة، بينما تحتاج تقوية وسادة العمل والبنية والتمحيص."
+      },
+      "shadowTag": "Control",
+      "binding": {
+        "primary": "p8_post_labor",
+        "secondary": "governance",
+        "dependencyLabel": {
+          "en": "Charter-level public algorithm transparency paired with regional retraining",
+          "es": "Transparencia algorítmica pública unida a recualificación regional",
+          "ar": "شفافية ميثاقية للخوارزميات العامة مع إعادة تأهيل إقليمية"
+        },
+        "safeguardChecklistIdx": 4
+      },
+      "atlasRefs": [
+        "SC-09",
+        "SC-12"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto watches an Auckland administrative specialist and Dunedin farm coordinator pivot into ecological & hydro compliance roles.",
+          "es": "Toto ve a una administrativa en Auckland y coordinador en Dunedin pasar a cumplimiento ecológico e hídrico.",
+          "ar": "يشاهد توتو موظفة إدارية في أوكلاند ومنسق مزرعة في دنيدن ينتقلان إلى أدوار الامتثال البيئي والمائي."
+        },
+        "totoLine": {
+          "en": "Toto: Charter rules guided humane transition.",
+          "es": "Toto: Carta ética guió transición humana.",
+          "ar": "توتو: قواعد الميثاق وجّهت التحول بإنسانية."
+        },
+        "transcript": {
+          "en": "Toto watches an Auckland administrative specialist and Dunedin farm coordinator pivot into ecological & hydro compliance roles.",
+          "es": "Toto ve a una administrativa en Auckland y coordinador en Dunedin pasar a cumplimiento ecológico e hídrico.",
+          "ar": "يشاهد توتو موظفة إدارية في أوكلاند ومنسق مزرعة في دنيدن ينتقلان إلى أدوار الامتثال البيئي والمائي."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Automated tenancy, credit, or social agency scoring runs quietly behind opaque contractor code when housing costs climb.",
+          "es": "Sistemas opacos de vivienda, crédito y ayudas deciden sin explicación mientras sube el coste de vida.",
+          "ar": "تبت أنظمة الإسكان والائتمان والخدمات الاجتماعية بصمت خلف شيفرات متعاقدين مغلقة مع ارتفاع تكاليف المعيشة."
+        },
+        "transcript": {
+          "en": "Automated tenancy, credit, or social agency scoring runs quietly behind opaque contractor code when housing costs climb.",
+          "es": "Sistemas opacos de vivienda, crédito y ayudas deciden sin explicación mientras sube el coste de vida.",
+          "ar": "تبت أنظمة الإسكان والائتمان والخدمات الاجتماعية بصمت خلف شيفرات متعاقدين مغلقة مع ارتفاع تكاليف المعيشة."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How does New Zealand link its pioneering Algorithm Charter with stronger regional livelihood protection?",
+          "es": "¿Cómo enlaza Nueva Zelanda su Carta Algorítmica pionera con mayor protección laboral regional?",
+          "ar": "كيف تربط نيوزيلندا ميثاقها الرائد للخوارزميات بحماية أمتن لأرزاق الأقاليم؟"
+        },
+        "transcript": {
+          "en": "How does New Zealand link its pioneering Algorithm Charter with stronger regional livelihood protection?",
+          "es": "¿Cómo enlaza Nueva Zelanda su Carta Algorítmica pionera con mayor protección laboral regional?",
+          "ar": "كيف تربط نيوزيلندا ميثاقها الرائد للخوارزميات بحماية أمتن لأرزاق الأقاليم؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Audit public social and housing software openly under the Algorithm Charter.",
+              "es": "Auditar software público social y de vivienda bajo la Carta Algorítmica.",
+              "ar": "تدقيق برمجيات الإسكان والرعاية العامة علناً بموجب الميثاق."
+            },
+            "light": "Clarity",
+            "shadow": "Control"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Fund clean-grid, water restoration, and native forest jobs across provinces.",
+              "es": "Financiar empleos en redes limpias, ríos y bosques nativos.",
+              "ar": "تمويل وظائف الشبكات النظيفة وإعادة تأهيل الأنهار والغابات بالأقاليم."
+            },
+            "light": "Fairness",
+            "shadow": "Speed"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Preserve clear Te Reo Māori and English human appeal windows everywhere.",
+              "es": "Mantener ventanillas humanas claras en maorí e inglés en servicios.",
+              "ar": "الإبقاء على مراجعة بشرية واضحة بالماورية والإنجليزية في كل خدمة."
+            },
+            "light": "Wisdom",
+            "shadow": "Power"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Enforcing Aotearoa's transparent public-sector governance across workplaces pairs high civic trust with durable livelihoods.",
+          "es": "Extender la gobernanza transparente neozelandesa al entorno laboral une alta confianza cívica con empleo firme.",
+          "ar": "يربط تطبيق الحوكمة العامة الشفافة في أماكن العمل الثقة المدنية العالية باستقرار الأرزاق."
+        },
+        "actionCardTitle": {
+          "en": "Explore bicultural governance & civic transparency standards",
+          "es": "Explora gobernanza bicultural y transparencia pública abierta",
+          "ar": "تعرّف على الحوكمة الثنائية الثقافة ومعايير الشفافية"
+        },
+        "actionCardStep": {
+          "en": "Browse public cultural and research collections via tepapa.govt.nz and natlib.govt.nz to see open governance in action.",
+          "es": "Visita tepapa.govt.nz y natlib.govt.nz para descubrir prácticas abiertas de gobernanza y custodia.",
+          "ar": "تصفح المجموعات العامة في tepapa.govt.nz وnatlib.govt.nz لترى الحوكمة المفتوحة عملياً."
+        },
+        "pledgeLabel": {
+          "en": "I'll back transparent algorithms & fair regional work",
+          "es": "Apoyaré transparencia algorítmica y trabajo justo",
+          "ar": "سأدعم شفافية الخوارزميات وعدالة العمل الإقليمي"
+        },
+        "transcript": {
+          "en": "Enforcing Aotearoa's transparent public-sector governance across workplaces pairs high civic trust with durable livelihoods.",
+          "es": "Extender la gobernanza transparente neozelandesa al entorno laboral une alta confianza cívica con empleo firme.",
+          "ar": "يربط تطبيق الحوكمة العامة الشفافة في أماكن العمل الثقة المدنية العالية باستقرار الأرزاق."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Possible soon",
+        "reason": {
+          "en": "Te Papa and National Library Aotearoa embody public-interest accountability and bicultural stewardship nationwide today.",
+          "es": "Te Papa y la Biblioteca Nacional encarnan hoy rendición de cuentas pública y custodia bicultural.",
+          "ar": "يجسد متحف تي بابا والمكتبة الوطنية المساءلة العامة والرعاية الثنائية الثقافة اليوم."
+        },
+        "observedMetric": null,
+        "source": "Te Papa Public Accountability & Policy",
+        "sourceUrl": "https://www.tepapa.govt.nz/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "Te Papa Public Accountability & Policy",
+          "url": "https://www.tepapa.govt.nz/",
+          "note": "Open national steward honoring Treaty-aligned transparent public governance."
+        },
+        {
+          "title": "National Library Aotearoa Civic Access",
+          "url": "https://natlib.govt.nz/",
+          "note": "Democratizing verifiable public records and digital literacy nationwide."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for New Zealand civic & scholarly review",
+        "es": "Abierto a revisión cívica en New Zealand",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول New Zealand"
+      },
+      "status": "review_open"
+    },
+    "movie": {
+      "id": "nzl-movie",
+      "door": "movie",
+      "icon": "frame",
+      "doorTitle": {
+        "en": "Culture & Creativity",
+        "es": "Cultura y Creatividad",
+        "ar": "الثقافة والإبداع"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Kaitiakitanga & Te Papa Commons",
+        "es": "Kaitiakitanga y comunes Te Papa",
+        "ar": "رعاية كايتياكيتانغا وتي بابا الوطنية"
+      },
+      "chipTitle": {
+        "en": "Honor Te Reo Māori, Pacific voices, and Te Papa taonga provenance",
+        "es": "Honrar el Te Reo maorí, voces del Pacífico y taonga Te Papa",
+        "ar": "تكريم لغة الماوري وأصوات المحيط الهادئ وتوثيق كنوز تي بابا"
+      },
+      "title": {
+        "en": "Te Papa & NatLib NZ: Te Reo Māori & living taonga intact",
+        "es": "Te Papa y NatLib: Te Reo maorí y taonga vivos",
+        "ar": "تي بابا والمكتبة الوطنية: لغة الماوري والكنوز الحية"
+      },
+      "summary": {
+        "en": "Foreign chatbots mispronounce Te Reo Māori place names, mash whakapapa genealogies, and harvest Pacific stories without permission.",
+        "es": "Chatbots estropean nombres en Te Reo maorí, mezclan genealogías whakapapa y toman relatos del Pacífico sin permiso.",
+        "ar": "تُشوّه الدردشات أسماء الأمكنة بلغة الماوري وتخلط سلاسل الأنساب وتجمع قصص الهادئ دون إذن."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Te Papa and National Library of New Zealand (natlib.govt.nz) pioneer Māori Data Governance guarding sacred taonga openly.",
+        "es": "Te Papa y la Biblioteca Nacional (natlib.govt.nz) impulsan gobernanza de datos maoríes que resguarda taonga vivos.",
+        "ar": "تقود مؤسسة تي بابا والمكتبة الوطنية ريادة حوكمة البيانات الماورية لصون التراث الحي."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "discernment",
+        "secondary": "governance",
+        "dependencyLabel": {
+          "en": "Iwi community stewardship and Māori Data Governance protecting Te Reo taonga",
+          "es": "Custodia comunitaria iwi y gobernanza de datos maoríes para taonga",
+          "ar": "رعاية القبائل وحوكمة البيانات الماورية لحماية اللغة والتراث"
+        },
+        "safeguardChecklistIdx": 2
+      },
+      "atlasRefs": [
+        "SC-17",
+        "SC-18"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto verifies a Te Reo proverb and Pacific voyaging chart through National Library NZ records stamped with iwi approval notes.",
+          "es": "Toto verifica un proverbio en Te Reo y carta polinesia en registros de NatLib NZ con aval comunitario iwi.",
+          "ar": "يتحقق توتو من مثل ماوري وخريطة إبحار بولينيزية في سجلات المكتبة الوطنية المعتمدة بملاحظات المجتمع المحلي."
+        },
+        "totoLine": {
+          "en": "Toto: Taonga provenance and mana upheld.",
+          "es": "Toto: Origen taonga y respeto intactos.",
+          "ar": "توتو: مصدر التراث ومكانته محفوظان."
+        },
+        "transcript": {
+          "en": "Toto verifies a Te Reo proverb and Pacific voyaging chart through National Library NZ records stamped with iwi approval notes.",
+          "es": "Toto verifica un proverbio en Te Reo y carta polinesia en registros de NatLib NZ con aval comunitario iwi.",
+          "ar": "يتحقق توتو من مثل ماوري وخريطة إبحار بولينيزية في سجلات المكتبة الوطنية المعتمدة بملاحظات المجتمع المحلي."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Unsourced travel bots fabricate fake Māori legends around Rotorua landmarks while overlooking verified museum records.",
+          "es": "Bots turísticos inventan leyendas maoríes falsas sobre Rotorua ignorando archivos reales de museos.",
+          "ar": "تختلق روبوتات السياحة أساطير وهمية حول معالم روتوروا متجاهلة سجلات المتاحف الموثقة."
+        },
+        "transcript": {
+          "en": "Unsourced travel bots fabricate fake Māori legends around Rotorua landmarks while overlooking verified museum records.",
+          "es": "Bots turísticos inventan leyendas maoríes falsas sobre Rotorua ignorando archivos reales de museos.",
+          "ar": "تختلق روبوتات السياحة أساطير وهمية حول معالم روتوروا متجاهلة سجلات المتاحف الموثقة."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do Aotearoa's museums uphold mana (dignity) and accuracy for Te Reo Māori and Pacific memory?",
+          "es": "¿Cómo defienden los museos de Aotearoa el mana (dignidad) y exactitud del Te Reo y memoria pacífica?",
+          "ar": "كيف تصون متاحف نيوزيلندا كرامة ودقة لغة الماوري وذاكرة شعوب المحيط الهادئ؟"
+        },
+        "transcript": {
+          "en": "How do Aotearoa's museums uphold mana (dignity) and accuracy for Te Reo Māori and Pacific memory?",
+          "es": "¿Cómo defienden los museos de Aotearoa el mana (dignidad) y exactitud del Te Reo y memoria pacífica?",
+          "ar": "كيف تصون متاحف نيوزيلندا كرامة ودقة لغة الماوري وذاكرة شعوب المحيط الهادئ؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Follow Māori Data Sovereignty and iwi consent on every Te Reo cultural model.",
+              "es": "Seguir soberanía de datos maorí y permiso iwi en cada modelo.",
+              "ar": "احترام سيادة البيانات الماورية وموافقة القبائل في كل أداة ثقافية."
+            },
+            "light": "Fairness",
+            "shadow": "Control"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Anchor Aotearoa stories strictly to verified natlib.govt.nz and Te Papa catalogs.",
+              "es": "Anclar relatos a catálogos verificados de natlib.govt.nz y Te Papa.",
+              "ar": "ربط القصص الوطنية بفهارس المكتبة الوطنية ومتحف تي بابا الموثقة."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Preserve offline print editions and audio taonga in marae and regional hubs.",
+              "es": "Conservar libros impresos y audios taonga en marae y regiones.",
+              "ar": "حفظ المطبوعات والتسجيلات الصوتية التراثية في المراكز الإقليمية."
+            },
+            "light": "Wisdom",
+            "shadow": "Dependence"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Treating cultural works as living taonga with whakapapa (lineage) teaches machines humility before community consent.",
+          "es": "Tratar obras como taonga vivos con whakapapa (linaje) enseña humildad técnica ante el permiso comunitario.",
+          "ar": "تعلم معاملة التراث ككنز حي ذي نسب متصل التواضعَ واحترامَ موافقة الجماعة."
+        },
+        "actionCardTitle": {
+          "en": "Explore verified taonga & histories on tepapa.govt.nz",
+          "es": "Explora historias y taonga verificados en tepapa.govt.nz",
+          "ar": "تصفح التراث والوثائق الموثقة في tepapa.govt.nz"
+        },
+        "actionCardStep": {
+          "en": "Browse collections on tepapa.govt.nz or natlib.govt.nz to read authentic Māori, Pacific, and settler histories firsthand.",
+          "es": "Visita tepapa.govt.nz o natlib.govt.nz para leer historias auténticas maoríes, pacíficas y nacionales.",
+          "ar": "تصفح المجموعات في tepapa.govt.nz أو natlib.govt.nz لقراءة التاريخ الأصيل مباشرة."
+        },
+        "pledgeLabel": {
+          "en": "I'll honor Te Reo accuracy & taonga provenance",
+          "es": "Respetaré precisión del Te Reo y origen de taonga",
+          "ar": "سأصون دقة لغة الماوري وأصل الكنوز التراثية"
+        },
+        "transcript": {
+          "en": "Treating cultural works as living taonga with whakapapa (lineage) teaches machines humility before community consent.",
+          "es": "Tratar obras como taonga vivos con whakapapa (linaje) enseña humildad técnica ante el permiso comunitario.",
+          "ar": "تعلم معاملة التراث ككنز حي ذي نسب متصل التواضعَ واحترامَ موافقة الجماعة."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Te Papa Tongarewa and National Library of New Zealand lead globally admired bicultural curation standards today.",
+          "es": "Te Papa Tongarewa y la Biblioteca Nacional lideran hoy estándares admirados de curaduría bicultural.",
+          "ar": "يقود متحف تي بابا والمكتبة الوطنية النيوزيلندية اليوم معايير حفظ ثنائية الثقافة مرموقة عالمياً."
+        },
+        "observedMetric": null,
+        "source": "Te Papa Collections & Taonga Governance",
+        "sourceUrl": "https://www.tepapa.govt.nz/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "Te Papa Collections & Taonga Governance",
+          "url": "https://www.tepapa.govt.nz/",
+          "note": "Bicultural curation grounding cultural knowledge in verifiable community lineage."
+        },
+        {
+          "title": "National Library of New Zealand (NatLib)",
+          "url": "https://natlib.govt.nz/",
+          "note": "Stewarding Papers Past, oral recordings, and Te Reo Māori documentary memory."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for New Zealand civic & scholarly review",
+        "es": "Abierto a revisión cívica en New Zealand",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول New Zealand"
+      },
+      "status": "review_open"
+    },
+    "world": {
+      "id": "nzl-world",
+      "door": "world",
+      "icon": "lamp",
+      "doorTitle": {
+        "en": "Public Good",
+        "es": "Bien Público",
+        "ar": "الصالح العام"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Kaitiakitanga & Te Papa Commons",
+        "es": "Kaitiakitanga y comunes Te Papa",
+        "ar": "رعاية كايتياكيتانغا وتي بابا الوطنية"
+      },
+      "chipTitle": {
+        "en": "Unite tsunami alerts, alpine hydro lakes, and storm recovery cleanly",
+        "es": "Unir alertas de tsunami, lagos hidro y tormentas",
+        "ar": "توحيد إنذار التسونامي والبحيرات المائية والتعافي من العواصف"
+      },
+      "title": {
+        "en": "Te Ika-a-Māui & Te Waipounamu shield: open hazard & water care",
+        "es": "Escudo norte-sur: alerta abierta y cuidado del agua",
+        "ar": "درع الجزيرتين: إنذار مفتوح ورعاية المياه والطاقة"
+      },
+      "summary": {
+        "en": "Cross-Cook Strait HVDC cables link South Island hydro dams to North Island cities across active faults and atmospheric cyclones.",
+        "es": "Cables HVDC cruzan el estrecho de Cook uniendo hidro del sur con ciudades del norte sobre fallas y ciclones.",
+        "ar": "تربط كابلات الجهد العالي عبر مضيق كوك سدود الجزيرة الجنوبية بمدن الشمالية فوق صدوع نشطة وعواصف مدارية."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "New Zealand holds 300h endurance and strong governance (70+/100), turning open GeoNet and NIWA systems into fast national mutual aid.",
+        "es": "Nueva Zelanda une 300h autónomas y fuerte gobernanza (70+/100), convirtiendo GeoNet y NIWA en ayuda mutua ágil.",
+        "ar": "تجمع نيوزيلندا 300 ساعة صمود وحوكمة قوية، محولة أنظمة جيونيت ونيوا المفتوحة إلى تعاضد وطني سريع."
+      },
+      "shadowTag": "Power",
+      "binding": {
+        "primary": "governance",
+        "secondary": "t_half",
+        "dependencyLabel": {
+          "en": "Universal open GeoNet & NIWA tsunami/river alerts paired with local marae hubs",
+          "es": "Alertas libres GeoNet y NIWA unidas a refugios comunitarios marae",
+          "ar": "تنبيهات تسونامي وأنهار مفتوحة للجميع مقترنة بمراكز الماراي المحلية"
+        },
+        "safeguardChecklistIdx": 3
+      },
+      "atlasRefs": [
+        "SC-19",
+        "SC-21"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto watches Gisborne, Napier, and West Coast towns coordinate tsunami higher-ground drills cleanly using open GeoNet beacons.",
+          "es": "Toto ve a Gisborne, Napier y la Costa Oeste coordinar simulacros de tsunami hacia zonas altas con balizas GeoNet.",
+          "ar": "يشاهد توتو بلدات الساحل تنسق تدريبات الصعود للمرتفعات عند التسونامي بوضوح عبر إشارات جيونيت المفتوحة."
+        },
+        "totoLine": {
+          "en": "Toto: Coastal higher-ground drills synced.",
+          "es": "Toto: Simulacros costeros sincronizados.",
+          "ar": "توتو: تدريبات الساحل للمرتفعات متزامنة."
+        },
+        "transcript": {
+          "en": "Toto watches Gisborne, Napier, and West Coast towns coordinate tsunami higher-ground drills cleanly using open GeoNet beacons.",
+          "es": "Toto ve a Gisborne, Napier y la Costa Oeste coordinar simulacros de tsunami hacia zonas altas con balizas GeoNet.",
+          "ar": "يشاهد توتو بلدات الساحل تنسق تدريبات الصعود للمرتفعات عند التسونامي بوضوح عبر إشارات جيونيت المفتوحة."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Private disaster mapping mirrors charge fees or lose sync mid-cyclone while isolated valleys wait for road crews.",
+          "es": "Espejos privados de mapas cobran o pierden sincronía en pleno ciclón mientras valles aislados esperan auxilio.",
+          "ar": "تعرض منصات خاصة رسوماً أو تفقد التزامن وقت الإعصار بينما تنتظر الوديان المعزولة فرق الطرق."
+        },
+        "transcript": {
+          "en": "Private disaster mapping mirrors charge fees or lose sync mid-cyclone while isolated valleys wait for road crews.",
+          "es": "Espejos privados de mapas cobran o pierden sincronía en pleno ciclón mientras valles aislados esperan auxilio.",
+          "ar": "تعرض منصات خاصة رسوماً أو تفقد التزامن وقت الإعصار بينما تنتظر الوديان المعزولة فرق الطرق."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do Kaitiakitanga governance and GeoNet openness protect both islands across extreme quakes and storms?",
+          "es": "¿Cómo protegen Kaitiakitanga y GeoNet abierto a ambas islas ante sismos y tormentas?",
+          "ar": "كيف تحمي حوكمة الرعاية وانفتاح جيونيت الجزيرتين معاً أمام الزلازل والعواصف؟"
+        },
+        "transcript": {
+          "en": "How do Kaitiakitanga governance and GeoNet openness protect both islands across extreme quakes and storms?",
+          "es": "¿Cómo protegen Kaitiakitanga y GeoNet abierto a ambas islas ante sismos y tormentas?",
+          "ar": "كيف تحمي حوكمة الرعاية وانفتاح جيونيت الجزيرتين معاً أمام الزلازل والعواصف؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Keep GeoNet tsunami sirens and NIWA river flood gauges 100% open and free.",
+              "es": "Mantener 100 % gratuitas sirenas de tsunami GeoNet y alturas NIWA.",
+              "ar": "إبقاء صفارات تسونامي جيونيت ومقاييس الأنهار مجانية ومفتوحة 100%."
+            },
+            "light": "Clarity",
+            "shadow": "Power"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Build solar-charged VHF and satellite links across isolated coastal & marae communities.",
+              "es": "Instalar enlaces solares VHF y satélite en costas y marae aislados.",
+              "ar": "تركيب وصلات شمسية لاسلكية وفضائية في السواحل المعزولة ومراكز الماراي."
+            },
+            "light": "Capability",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Include tangata whenua (local tribes) inside regional flood-wall & hydro decisions.",
+              "es": "Integrar a tangata whenua en decisiones de presas y contención fluvial.",
+              "ar": "إشراك القبائل المحلية في قرارات السدود وحواجز الفيضان الإقليمية."
+            },
+            "light": "Fairness",
+            "shadow": "Control"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Weaving iwi Kaitiakitanga guardianship together with open GeoNet science gives Aotearoa clear-eyed coastal courage.",
+          "es": "Tejer custodia iwi Kaitiakitanga con ciencia abierta GeoNet brinda a Aotearoa valentía costera lúcida.",
+          "ar": "يمنح نسج رعاية القبائل المحلية بعلوم جيونيت المفتوحة نيوزيلندا شجاعة ساحلية واعية."
+        },
+        "actionCardTitle": {
+          "en": "Learn NZ tsunami 'Long or Strong: Get Gone' & local plans",
+          "es": "Conoce la regla sísmica neozelandesa y rutas en alto",
+          "ar": "تعرّف على قاعدة تسونامي النيوزيلندية ومسارات المرتفعات"
+        },
+        "actionCardStep": {
+          "en": "Confirm coastal higher-ground walking routes at home and verify open alerts directly at geonet.org.nz and niwa.co.nz.",
+          "es": "Confirma rutas a pie hacia zonas altas desde casa y revisa alertas abiertas en geonet.org.nz y niwa.co.nz.",
+          "ar": "تأكد من مسارات السير نحو المرتفعات وتابع التنبيهات المفتوحة على geonet.org.nz وniwa.co.nz."
+        },
+        "pledgeLabel": {
+          "en": "I'll support Kaitiakitanga & open island warnings",
+          "es": "Apoyaré custodia Kaitiakitanga y alertas abiertas",
+          "ar": "سأدعم رعاية الأجيال والإنذارات المفتوحة في الجزر"
+        },
+        "transcript": {
+          "en": "Weaving iwi Kaitiakitanga guardianship together with open GeoNet science gives Aotearoa clear-eyed coastal courage.",
+          "es": "Tejer custodia iwi Kaitiakitanga con ciencia abierta GeoNet brinda a Aotearoa valentía costera lúcida.",
+          "ar": "يمنح نسج رعاية القبائل المحلية بعلوم جيونيت المفتوحة نيوزيلندا شجاعة ساحلية واعية."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "GeoNet and NIWA sustain public-good earth, marine, and coastal resilience visibility across New Zealand today.",
+          "es": "GeoNet y NIWA sostienen hoy vigilancia pública de tierra, mar y costas en toda Nueva Zelanda.",
+          "ar": "تدعم جيونيت ونيوا اليوم شفافية سلامة الأرض والبحار والسواحل في عموم نيوزيلندا."
+        },
+        "observedMetric": null,
+        "source": "GeoNet Tsunami & Seismic Public Commons",
+        "sourceUrl": "https://www.geonet.org.nz/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "GeoNet Tsunami & Seismic Public Commons",
+          "url": "https://www.geonet.org.nz/",
+          "note": "Real-time hazard reporting guiding calm Long-or-Strong coastal preparedness."
+        },
+        {
+          "title": "NIWA Coastal & Freshwater Research",
+          "url": "https://niwa.co.nz/",
+          "note": "Science protecting estuaries, alpine reservoirs, and severe weather readiness."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for New Zealand civic & scholarly review",
+        "es": "Abierto a revisión cívica en New Zealand",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول New Zealand"
+      },
+      "status": "review_open"
+    }
+  }
+}

@@ -1,0 +1,971 @@
+{
+  "iso": "EST",
+  "countryName": "Estonia",
+  "countryTradition": {
+    "traditionLabel": {
+      "en": "Tiigrihüpe & X-Road Federation",
+      "es": "Tiigrihüpe y federación X-Road",
+      "ar": "تيغريهوبه واتحاد إكس-رود"
+    },
+    "era": "living",
+    "originRegion": {
+      "en": "Estonia",
+      "es": "Estonia",
+      "ar": "إستونيا"
+    },
+    "originNote": {
+      "en": "Estonia pairs 1990s school computing (Tiigrihüpe) and federated X-Road consent logs with Singing Revolution civic memory.",
+      "es": "Estonia une alfabetización escolar Tiigrihüpe y registros federados X-Road con la memoria cívica de la Revolución Cantada.",
+      "ar": "تجمع إستونيا بين مشروع تيغريهوبه المدرسي وسجلات إكس-رود الموزعة وذاكرة الثورة المغنّاة."
+    },
+    "sources": [
+      {
+        "title": "e-Estonia Official Portal",
+        "url": "https://e-estonia.com/",
+        "note": "Documents Estonia's federated public digital infrastructure and Tiigrihüpe legacy."
+      },
+      {
+        "title": "X-Road Open Exchange Standard",
+        "url": "https://x-road.global/",
+        "note": "Open-source federated data-exchange layer linking public agencies without one giant hub."
+      }
+    ]
+  },
+  "domains": {
+    "mysteries": {
+      "id": "est-mysteries",
+      "door": "mysteries",
+      "icon": "chalkboard",
+      "doorTitle": {
+        "en": "Open Problems",
+        "es": "Problemas Abiertos",
+        "ar": "مشكلات مفتوحة"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Tiigrihüpe & X-Road Federation",
+        "es": "Tiigrihüpe y federación X-Road",
+        "ar": "تيغريهوبه واتحاد إكس-رود"
+      },
+      "chipTitle": {
+        "en": "Prove distributed registry integrity without trusting a black box",
+        "es": "Probar integridad de registros sin caja negra",
+        "ar": "إثبات سلامة السجلات الموزعة دون صندوق مغلق"
+      },
+      "title": {
+        "en": "Cryptographic verification: readable citizen logs on X-Road",
+        "es": "Verificación criptográfica: registros legibles en X-Road",
+        "ar": "التحقق التشفيري: سجلات واضحة للمواطن في إكس-رود"
+      },
+      "summary": {
+        "en": "Automated exchanges verify every state record in milliseconds — until citizens need plain proof of who read their file.",
+        "es": "Intercambios digitales validan registros al instante — hasta pedir prueba clara de quién leyó cada dato.",
+        "ar": "تتحقق التبادلات الآلية من السجلات في أجزاء الثانية — حتى يطلب المواطن دليلاً واضحاً على من اطلع على ملفه."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Estonia's X-Road data tracker lets citizens inspect public queries today; scaling AI queries tests explainability.",
+        "es": "El visor X-Road permite auditar consultas hoy; la IA exige trazabilidad aún más clara.",
+        "ar": "يتيح سجل إكس-رود تتبع الاستعلامات اليوم، لكن تعدد الوكلاء يختبر وضوح الشرح."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "discernment",
+        "secondary": "governance",
+        "dependencyLabel": {
+          "en": "Citizen ability to audit automated queries across federated registries",
+          "es": "Capacidad ciudadana para auditar consultas automáticas en registros federados",
+          "ar": "قدرة المواطن على تدقيق الاستعلامات الآلية في السجلات الموزعة"
+        },
+        "safeguardChecklistIdx": 2
+      },
+      "atlasRefs": [
+        "SC-06",
+        "SC-14"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto links tax, clinic, and school updates across Estonia without pooling sensitive databases onto one vulnerable server.",
+          "es": "Toto enlaza salud, escuela y fisco en Estonia sin reunir datos sensibles en un único servidor.",
+          "ar": "يربط توتو تحديثات الصحة والمدرسة والضرائب دون جمع البيانات في خادم واحد."
+        },
+        "totoLine": {
+          "en": "Toto: Federated links verified.",
+          "es": "Toto: Enlaces federados verificados.",
+          "ar": "توتو: تم التحقق من الروابط الموزعة."
+        },
+        "transcript": {
+          "en": "Toto links tax, clinic, and school updates across Estonia without pooling sensitive databases onto one vulnerable server.",
+          "es": "Toto enlaza salud, escuela y fisco en Estonia sin reunir datos sensibles en un único servidor.",
+          "ar": "يربط توتو تحديثات الصحة والمدرسة والضرائب دون جمع البيانات في خادم واحد."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Agents fire thousands of micro-queries across ministries per minute, burying citizen audit logs under impenetrable machine codes.",
+          "es": "Agentes lanzan miles de microconsultas por minuto y sepultan el historial bajo códigos opacos.",
+          "ar": "تطلق البرمجيات آلاف الاستعلامات في الدقيقة فتغرق سجل المواطن برموز تقنية غامضة."
+        },
+        "transcript": {
+          "en": "Agents fire thousands of micro-queries across ministries per minute, burying citizen audit logs under impenetrable machine codes.",
+          "es": "Agentes lanzan miles de microconsultas por minuto y sepultan el historial bajo códigos opacos.",
+          "ar": "تطلق البرمجيات آلاف الاستعلامات في الدقيقة فتغرق سجل المواطن برموز تقنية غامضة."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do citizens keep real visibility when automated tools query public registries?",
+          "es": "¿Cómo conservan visibilidad los ciudadanos ante consultas automáticas?",
+          "ar": "كيف يحتفظ المواطن بالرؤية الواضحة حين تستعلم البرامج عن سجلاته؟"
+        },
+        "transcript": {
+          "en": "How do citizens keep real visibility when automated tools query public registries?",
+          "es": "¿Cómo conservan visibilidad los ciudadanos ante consultas automáticas?",
+          "ar": "كيف يحتفظ المواطن بالرؤية الواضحة حين تستعلم البرامج عن سجلاته؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Translate every automated query into plain-language purpose entries.",
+              "es": "Traducir cada consulta automática a lenguaje claro y motivo.",
+              "ar": "ترجمة كل استعلام آلي إلى سبب مفهوم بلغة بسيطة."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Require citizen consent tokens for cross-agency profiling.",
+              "es": "Exigir consentimiento explícito para cruces entre agencias.",
+              "ar": "اشتراط موافقة مسبقة للربط التحليلي بين الجهات."
+            },
+            "light": "Fairness",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Let Estonian Academy scientists audit query aggregators openly.",
+              "es": "Permitir auditorías científicas independientes del tráfico.",
+              "ar": "إتاحة تدقيق مستقل من أكاديمية العلوم لحركة الاستعلامات."
+            },
+            "light": "Foresight",
+            "shadow": "Power"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Estonia's X-Road principle puts a citizen Data Tracker beside every record so curiosity and trust rely on visible proof.",
+          "es": "El principio X-Road coloca un rastreador ciudadano junto a cada registro.",
+          "ar": "يضع نظام إكس-رود متتبعاً للمواطن بجانب كل سجل لتبقى الثقة قائمة على البرهان."
+        },
+        "actionCardTitle": {
+          "en": "Check who accessed your public or app data this week",
+          "es": "Revisa quién consultó tus datos esta semana",
+          "ar": "راجع من وصل إلى بياناتك العامة هذا الأسبوع"
+        },
+        "actionCardStep": {
+          "en": "Open one privacy dashboard on a public service or device and review which third parties queried your record.",
+          "es": "Abre un panel de privacidad oficial o de cuenta y revisa qué entidades consultaron tus datos.",
+          "ar": "افتح لوحة الخصوصية في خدمة عامة أو حسابك وراجع الجهات التي اطلعت على بياناتك."
+        },
+        "pledgeLabel": {
+          "en": "I'll inspect data-access logs regularly",
+          "es": "Revisaré registros de acceso a mis datos",
+          "ar": "سأراجع سجلات الوصول إلى بياناتي بانتظام"
+        },
+        "transcript": {
+          "en": "Estonia's X-Road principle puts a citizen Data Tracker beside every record so curiosity and trust rely on visible proof.",
+          "es": "El principio X-Road coloca un rastreador ciudadano junto a cada registro.",
+          "ar": "يضع نظام إكس-رود متتبعاً للمواطن بجانب كل سجل لتبقى الثقة قائمة على البرهان."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "X-Road operates across Estonia today with cryptographically signed exchange logs.",
+          "es": "X-Road opera hoy en toda Estonia con registros firmados criptográficamente.",
+          "ar": "يعمل إكس-رود في إستونيا اليوم بسجلات تبادل موقعة تشفيرياً."
+        },
+        "observedMetric": null,
+        "source": "X-Road Open Exchange Architecture",
+        "sourceUrl": "https://x-road.global/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "X-Road Open Exchange Architecture",
+          "url": "https://x-road.global/",
+          "note": "Open-source distributed data exchange and citizen logging standard."
+        },
+        {
+          "title": "Estonian Academy of Sciences",
+          "url": "https://www.akadeemia.ee/",
+          "note": "Independent scientific council advising on national cryptography and resilience."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Estonia civic & scholarly review",
+        "es": "Abierto a revisión cívica en Estonia",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Estonia"
+      },
+      "status": "review_open"
+    },
+    "gadgets": {
+      "id": "est-gadgets",
+      "door": "gadgets",
+      "icon": "pocket",
+      "doorTitle": {
+        "en": "Everyday Technologies",
+        "es": "Tecnologías Cotidianas",
+        "ar": "تقنيات يومية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Tiigrihüpe & X-Road Federation",
+        "es": "Tiigrihüpe y federación X-Road",
+        "ar": "تيغريهوبه واتحاد إكس-رود"
+      },
+      "chipTitle": {
+        "en": "Keep Tallinn smart cards and power grids ready offline",
+        "es": "Tarjetas y redes listas en Tallinn si cae la conexión",
+        "ar": "إبقاء بطاقات تالين الذكية والشبكة جاهزة دون اتصال"
+      },
+      "title": {
+        "en": "Offline e-identity: paper & smart-card backups beyond cloud",
+        "es": "Identidad offline: tarjeta física y papel más allá de la nube",
+        "ar": "الهوية غير المتصلة: البطاقة والورق خلف السحابة"
+      },
+      "summary": {
+        "en": "Tallinn's paperless city moves seamlessly on mobile ID — until fiber cuts test local cache and power reserves.",
+        "es": "Tallinn opera sin papel con móvil — hasta que un corte de fibra prueba reservas locales.",
+        "ar": "تسير تالين بلا أوراق عبر الهوية المحمولة — حتى يختبر قطع الألياف الاحتياطي المحلي."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Estonia holds 180h (8 days) offline readiness; syncing Baltic power grids and offline smartcards addresses cloud reliance.",
+        "es": "Estonia sostiene 8 días autónomos; respaldos físicos cubren cortes de red.",
+        "ar": "تمتلك إستونيا صمود 8 أيام، وتغطي البطاقات الاحتياطية مخاطر الانقطاع."
+      },
+      "shadowTag": "Dependence",
+      "binding": {
+        "primary": "t_half",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "Offline municipal service continuity and physical backup IDs during fiber or grid cuts",
+          "es": "Continuidad municipal offline e identidad física ante cortes de red",
+          "ar": "استمرارية الخدمات البلدية والهوية المادية عند انقطاع الشبكة"
+        },
+        "safeguardChecklistIdx": 0
+      },
+      "atlasRefs": [
+        "SC-19",
+        "SC-20"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto syncs school lunches, tram passes, and clinic prescriptions seamlessly through one encrypted national card.",
+          "es": "Toto enlaza comedor escolar, tranvía y recetas con una sola tarjeta cifrada.",
+          "ar": "يربط توتو وجبات المدارس وتذاكر النقل والوصفات عبر بطاقة مشفرة واحدة."
+        },
+        "totoLine": {
+          "en": "Toto: Smart card ready.",
+          "es": "Toto: Tarjeta lista.",
+          "ar": "توتو: البطاقة الذكية جاهزة."
+        },
+        "transcript": {
+          "en": "Toto syncs school lunches, tram passes, and clinic prescriptions seamlessly through one encrypted national card.",
+          "es": "Toto enlaza comedor escolar, tranvía y recetas con una sola tarjeta cifrada.",
+          "ar": "يربط توتو وجبات المدارس وتذاكر النقل والوصفات عبر بطاقة مشفرة واحدة."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "When mobile networks drop during a Baltic storm, cloud-only QR apps freeze while clinics and pharmacies queue for manual verification.",
+          "es": "Si cae la red móvil en tormenta báltica, apps QR se congelan y las farmacias esperan validación manual.",
+          "ar": "عند انقطاع شبكة المحمول في عاصفة البلطيق تتجمد التطبيقات وتنتظر الصيدليات التحقق اليدوي."
+        },
+        "transcript": {
+          "en": "When mobile networks drop during a Baltic storm, cloud-only QR apps freeze while clinics and pharmacies queue for manual verification.",
+          "es": "Si cae la red móvil en tormenta báltica, apps QR se congelan y las farmacias esperan validación manual.",
+          "ar": "عند انقطاع شبكة المحمول في عاصفة البلطيق تتجمد التطبيقات وتنتظر الصيدليات التحقق اليدوي."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How does a hyper-digital society stay calm during a sudden fiber cut?",
+          "es": "¿Cómo mantiene la calma una sociedad digital ante un corte de fibra?",
+          "ar": "كيف يحافظ مجتمع فائق الرقمنة على هدوئه عند انقطاع الألياف فجأة؟"
+        },
+        "transcript": {
+          "en": "How does a hyper-digital society stay calm during a sudden fiber cut?",
+          "es": "¿Cómo mantiene la calma una sociedad digital ante un corte de fibra?",
+          "ar": "كيف يحافظ مجتمع فائق الرقمنة على هدوئه عند انقطاع الألياف فجأة؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Keep physical ID cards, offline pharmacy ledgers, and cash fallback active.",
+              "es": "Mantener cédula física, recetario offline y efectivo activo.",
+              "ar": "إبقاء البطاقة المادية وسجلات الصيدليات الورقية والنقد متاحاً."
+            },
+            "light": "Capability",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Ensure neighborhood pharmacies store 72-hour local patient prescription caches.",
+              "es": "Guardar copias locales de 72 h en farmacias de barrio.",
+              "ar": "حفظ نسخ محلية للوصفات لمدة 72 ساعة في كل صيدلية."
+            },
+            "light": "Foresight",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Include rural island ferries in offline verification drills.",
+              "es": "Incluir ferris de islas rurales en simulacros sin conexión.",
+              "ar": "إشراك عبّارات الجزر الريفية في تدريبات العمل دون إنترنت."
+            },
+            "light": "Fairness",
+            "shadow": "Power"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Estonia's Tiigrihüpe builders stress backup channels: smart digital speed paired with hardened physical ID cards and local power.",
+          "es": "Los constructores de Tiigrihüpe unen rapidez digital con cédulas físicas y energía de respaldo.",
+          "ar": "يجمع مهندسو تيغريهوبه السرعة الرقمية مع البطاقات المادية والطاقة الاحتياطية."
+        },
+        "actionCardTitle": {
+          "en": "Keep a physical copy of key IDs and prescriptions",
+          "es": "Guarda copia física de documentos y recetas clave",
+          "ar": "احتفظ بنسخة ورقية من الهوية والوصفات الطبية"
+        },
+        "actionCardStep": {
+          "en": "Store one printed copy of your ID number, active medicines, and emergency contacts outside your smartphone.",
+          "es": "Guarda fuera del móvil una copia impresa de documentos, medicinas activas y teléfonos clave.",
+          "ar": "احفظ نسخة مطبوعة من بيانات الهوية والأدوية وأرقام الطوارئ خارج هاتفك."
+        },
+        "pledgeLabel": {
+          "en": "I'll keep physical backups alongside digital IDs",
+          "es": "Guardaré respaldo físico junto a mi ID digital",
+          "ar": "سأحتفظ بنسخة مادية بجانب الهوية الرقمية"
+        },
+        "transcript": {
+          "en": "Estonia's Tiigrihüpe builders stress backup channels: smart digital speed paired with hardened physical ID cards and local power.",
+          "es": "Los constructores de Tiigrihüpe unen rapidez digital con cédulas físicas y energía de respaldo.",
+          "ar": "يجمع مهندسو تيغريهوبه السرعة الرقمية مع البطاقات المادية والطاقة الاحتياطية."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Estonia tests offline readiness continuously alongside Baltic grid synchronization.",
+          "es": "Estonia prueba su resiliencia offline junto con la sincronización eléctrica báltica.",
+          "ar": "تختبر إستونيا جاهزيتها غير المتصلة باستمرار بالتوازي مع مواءمة شبكة البلطيق."
+        },
+        "observedMetric": null,
+        "source": "e-Estonia — Digital Resilience & Continuity",
+        "sourceUrl": "https://e-estonia.com/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "e-Estonia — Digital Resilience & Continuity",
+          "url": "https://e-estonia.com/",
+          "note": "Tracks Estonian cyber and physical continuity buffers across public services."
+        },
+        {
+          "title": "Elering — Estonian Electricity & Gas Transmission",
+          "url": "https://elering.ee/",
+          "note": "Manages Baltic electricity grid desynchronization and island-mode stability."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Estonia civic & scholarly review",
+        "es": "Abierto a revisión cívica en Estonia",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Estonia"
+      },
+      "status": "review_open"
+    },
+    "epic": {
+      "id": "est-epic",
+      "door": "epic",
+      "icon": "eye",
+      "doorTitle": {
+        "en": "Transformative Powers",
+        "es": "Poderes Transformadores",
+        "ar": "قدرات تحولية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Tiigrihüpe & X-Road Federation",
+        "es": "Tiigrihüpe y federación X-Road",
+        "ar": "تيغريهوبه واتحاد إكس-رود"
+      },
+      "chipTitle": {
+        "en": "Ensure Estonia's fast tech adoption keeps independent local roots",
+        "es": "Asegurar que la rápida adopción digital mantenga raíces locales",
+        "ar": "ضمان احتفاظ التحول الرقمي السريع بجذوره المحلية"
+      },
+      "title": {
+        "en": "Baltic grid independence & digital sovereignty beyond one cloud",
+        "es": "Autonomía eléctrica báltica y soberanía más allá de una nube",
+        "ar": "استقلال شبكة البلطيق والسيادة الرقمية خارج سحابة واحدة"
+      },
+      "summary": {
+        "en": "Estonia ranks #7 in adoption worldwide — until a fast pause tests how long hospitals and ports run independently.",
+        "es": "Estonia es 7.ª en adopción global — hasta medir cuánto resisten puertos y clínicas sin nube externa.",
+        "ar": "تحتل إستونيا المرتبة السابعة عالمياً في التبني — حتى يختبر التوقف استقلالية الموانئ والمشافي."
+      },
+      "honestyLabel": "Possible soon",
+      "honestyNote": {
+        "en": "Estonia passes 3/5 safeguards (180h offline); reducing cloud reliance (P6) and updating governance rules are key.",
+        "es": "Estonia cumple 3/5 salvaguardas (180 h); reducir dependencia externa (P6) y reglas es clave.",
+        "ar": "تجتاز إستونيا 3/5 ضوابط بصمود 180 ساعة؛ وتقليل الاعتماد السحابي أولوية."
+      },
+      "shadowTag": "Control",
+      "binding": {
+        "primary": "governance",
+        "secondary": "t_half",
+        "dependencyLabel": {
+          "en": "Independent national oversight and contingency rules over foreign cloud platforms",
+          "es": "Reglas nacionales independientes y planes de contingencia sobre plataformas externas",
+          "ar": "قواعد وطنية مستقلة وخطط طوارئ فوق المنصات السحابية الخارجية"
+        },
+        "safeguardChecklistIdx": 3
+      },
+      "atlasRefs": [
+        "SC-19",
+        "SC-24"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto links Baltic solar, offshore wind, and Estonian municipal clinics with transparent sovereign audit trails.",
+          "es": "Toto une energía eólica báltica y clínicas municipales con auditoría soberana clara.",
+          "ar": "يربط توتو طاقة البلطيق المتجددة بالعيادات البلدية بسجلات تدقيق وطنية واضحة."
+        },
+        "totoLine": {
+          "en": "Toto: Baltic nodes synchronized.",
+          "es": "Toto: Nodos bálticos sincronizados.",
+          "ar": "توتو: العُقد البلطيقية متزامنة."
+        },
+        "transcript": {
+          "en": "Toto links Baltic solar, offshore wind, and Estonian municipal clinics with transparent sovereign audit trails.",
+          "es": "Toto une energía eólica báltica y clínicas municipales con auditoría soberana clara.",
+          "ar": "يربط توتو طاقة البلطيق المتجددة بالعيادات البلدية بسجلات تدقيق وطنية واضحة."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Hospital diagnostics and school grading quietly depend on foreign AI subscriptions whose terms shift without parliament debate.",
+          "es": "Diagnósticos y aulas pasan a depender de suscripciones externas cuyas reglas cambian sin debate.",
+          "ar": "تعتمد تشخيصات المشافي وتقييمات المدارس على اشتراكات أجنبية تتغير شروطها دون نقاش برلماني."
+        },
+        "transcript": {
+          "en": "Hospital diagnostics and school grading quietly depend on foreign AI subscriptions whose terms shift without parliament debate.",
+          "es": "Diagnósticos y aulas pasan a depender de suscripciones externas cuyas reglas cambian sin debate.",
+          "ar": "تعتمد تشخيصات المشافي وتقييمات المدارس على اشتراكات أجنبية تتغير شروطها دون نقاش برلماني."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How does a nimble digital nation stay sovereign while adopting frontier AI?",
+          "es": "¿Cómo conserva soberanía un país ágil al adoptar IA avanzada?",
+          "ar": "كيف تحافظ دولة رقمية سريعة التبني على سيادتها مع الذكاء الاصطناعي المتقدم؟"
+        },
+        "transcript": {
+          "en": "How does a nimble digital nation stay sovereign while adopting frontier AI?",
+          "es": "¿Cómo conserva soberanía un país ágil al adoptar IA avanzada?",
+          "ar": "كيف تحافظ دولة رقمية سريعة التبني على سيادتها مع الذكاء الاصطناعي المتقدم؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Adopt open-weight local models hosted inside Baltic public data centers.",
+              "es": "Operar modelos abiertos en centros de datos públicos bálticos.",
+              "ar": "تشغيل نماذج مفتوحة محلياً داخل مراكز بيانات البلطيق العامة."
+            },
+            "light": "Capability",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Require Riigikogu oversight for any external vendor touching core clinics.",
+              "es": "Exigir control parlamentario si un proveedor toca clínicas clave.",
+              "ar": "اشتراط رقابة برلمانية لأي مزود خارجي يمس العيادات الحيوية."
+            },
+            "light": "Foresight",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Preserve local tech apprenticeships and open-source Estonian skills.",
+              "es": "Fomentar talento local en código abierto estonio.",
+              "ar": "دعم المهارات المحلية والبرمجيات مفتوحة المصدر."
+            },
+            "light": "Fairness",
+            "shadow": "Power"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Estonia's synchronization of its electricity grid with Continental Europe shows how deliberate engineering secures small-nation independence.",
+          "es": "Sincronizar la red eléctrica con Europa demuestra cómo la ingeniería protege la independencia.",
+          "ar": "يُظهر ربط شبكة البلطيق بأوروبا القارية كيف تحمي الهندسة المدروسة استقلال الدول الصغيرة."
+        },
+        "actionCardTitle": {
+          "en": "Check if your core work tools offer local export",
+          "es": "Comprueba si tus herramientas clave exportan en abierto",
+          "ar": "تأكد من إمكانية تصدير بيانات عملك بصيغ مفتوحة"
+        },
+        "actionCardStep": {
+          "en": "Test exporting your calendar, notes, or community list into a standard open file (CSV or Markdown) this week.",
+          "es": "Exporta tus notas, agenda o contactos a un formato estándar abierto (CSV o texto).",
+          "ar": "جرّب تصدير ملاحظاتك أو تقويمك إلى ملف قياسي مفتوح هذا الأسبوع."
+        },
+        "pledgeLabel": {
+          "en": "I'll choose open, portable formats for key work",
+          "es": "Usaré formatos abiertos y portables",
+          "ar": "سأختار صيغاً مفتوحة وقابلة للنقل لبياناتي"
+        },
+        "transcript": {
+          "en": "Estonia's synchronization of its electricity grid with Continental Europe shows how deliberate engineering secures small-nation independence.",
+          "es": "Sincronizar la red eléctrica con Europa demuestra cómo la ingeniería protege la independencia.",
+          "ar": "يُظهر ربط شبكة البلطيق بأوروبا القارية كيف تحمي الهندسة المدروسة استقلال الدول الصغيرة."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Possible soon",
+        "reason": {
+          "en": "HSRI flags P6 decoupling (180h) as Estonia's top bottleneck alongside governance updates (68.0/100).",
+          "es": "HSRI señala la autonomía tras desconexión (180 h) y reglas públicas como retos de Estonia.",
+          "ar": "يرصد المؤشر أن فك الارتباط (180 ساعة) وتحديث القواعد هما التحدي الأبرز لإستونيا."
+        },
+        "observedMetric": null,
+        "source": "Elering — Baltic Synchronization & Resilience",
+        "sourceUrl": "https://elering.ee/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "Elering — Baltic Synchronization & Resilience",
+          "url": "https://elering.ee/",
+          "note": "Independent grid synchronization protecting national continuity."
+        },
+        {
+          "title": "e-Estonia — Sovereign Data Embassies",
+          "url": "https://e-estonia.com/",
+          "note": "State continuity backups designed for rapid institutional resilience."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Estonia civic & scholarly review",
+        "es": "Abierto a revisión cívica en Estonia",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Estonia"
+      },
+      "status": "review_open"
+    },
+    "movie": {
+      "id": "est-movie",
+      "door": "movie",
+      "icon": "frame",
+      "doorTitle": {
+        "en": "Culture & Creativity",
+        "es": "Cultura y Creatividad",
+        "ar": "الثقافة والإبداع"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Tiigrihüpe & X-Road Federation",
+        "es": "Tiigrihüpe y federación X-Road",
+        "ar": "تيغريهوبه واتحاد إكس-رود"
+      },
+      "chipTitle": {
+        "en": "Preserve Singing Revolution songs and Finnic verse via DIGAR",
+        "es": "Preservar cantos de la Revolución Cantada en DIGAR",
+        "ar": "حفظ أغاني الثورة المغنّاة والشعر الفيني عبر ديغار"
+      },
+      "title": {
+        "en": "Singing Revolution archive: real choirs beyond synthetic voice",
+        "es": "Archivo de la Revolución Cantada: coros reales vs voz sintética",
+        "ar": "أرشيف الثورة المغنّاة: جوقات حقيقية لا أصوات مصطنعة"
+      },
+      "summary": {
+        "en": "Synthetic choirs replicate Estonian harmonies effortlessly — until digital archives risk blurring who actually sang on the Song Festival grounds.",
+        "es": "Coros sintéticos imitan armonías estonias — hasta confundir quién cantó realmente en la plaza.",
+        "ar": "تحاكي الجوقات الآلية التناغم الإستوني — حتى يضيع أثر من غنى فعلاً في ساحات المهرجان."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "National Library DIGAR and Singing Revolution archives preserve verifiable historical audio and sheet music today.",
+        "es": "DIGAR y los archivos nacionales conservan grabaciones verificables y partituras hoy.",
+        "ar": "تحفظ المكتبة الوطنية عبر ديغار تسجيلات صوتية ونوتات موثقة اليوم."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "discernment",
+        "secondary": "governance",
+        "dependencyLabel": {
+          "en": "Archival authenticity and choir attribution inside DIGAR digital heritage collections",
+          "es": "Autenticidad archivística y autoría coral en colecciones DIGAR",
+          "ar": "أصالة الأرشيف وتوثيق الجوقات في مجموعات ديغار الرقمية"
+        },
+        "safeguardChecklistIdx": 2
+      },
+      "atlasRefs": [
+        "SC-19",
+        "SC-22"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto indexes centuries of Estonian regilaul folk runes and Song Festival recordings across Tallinn and Tartu.",
+          "es": "Toto indexa siglos de cantos regilaul y festivales corales en Tallin y Tartu.",
+          "ar": "يفهرس توتو قروناً من أناشيد ريغيلاول وتسجيلات مهرجانات الغناء في تالين وتارتو."
+        },
+        "totoLine": {
+          "en": "Toto: Choir archives linked.",
+          "es": "Toto: Archivos corales enlazados.",
+          "ar": "توتو: رُبطت أرشيفات الجوقات."
+        },
+        "transcript": {
+          "en": "Toto indexes centuries of Estonian regilaul folk runes and Song Festival recordings across Tallinn and Tartu.",
+          "es": "Toto indexa siglos de cantos regilaul y festivales corales en Tallin y Tartu.",
+          "ar": "يفهرس توتو قروناً من أناشيد ريغيلاول وتسجيلات مهرجانات الغناء في تالين وتارتو."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Unlabeled synthetic arrangements flood streaming feeds, pushing student choirs away from original village recordings.",
+          "es": "Arreglos sintéticos sin etiqueta inundan las plataformas y desplazan grabaciones reales de aldea.",
+          "ar": "تغرق التوزيعات الآلية غير المصنفة المنصات، فتُبعد الجوقات الطلابية عن التسجيلات الأصلية."
+        },
+        "transcript": {
+          "en": "Unlabeled synthetic arrangements flood streaming feeds, pushing student choirs away from original village recordings.",
+          "es": "Arreglos sintéticos sin etiqueta inundan las plataformas y desplazan grabaciones reales de aldea.",
+          "ar": "تغرق التوزيعات الآلية غير المصنفة المنصات، فتُبعد الجوقات الطلابية عن التسجيلات الأصلية."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do living singing traditions stay grounded when voice tools scale?",
+          "es": "¿Cómo siguen arraigadas las tradiciones corales ante voces sintéticas?",
+          "ar": "كيف تبقى تقاليد الغناء الحي راسخة مع انتشار تقنيات الصوت؟"
+        },
+        "transcript": {
+          "en": "How do living singing traditions stay grounded when voice tools scale?",
+          "es": "¿Cómo siguen arraigadas las tradiciones corales ante voces sintéticas?",
+          "ar": "كيف تبقى تقاليد الغناء الحي راسخة مع انتشار تقنيات الصوت؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Preserve verified recordings in DIGAR with clear choir, date, and place notes.",
+              "es": "Conservar grabaciones en DIGAR con coro, fecha y lugar claros.",
+              "ar": "حفظ التسجيلات الموثقة في ديغار مع اسم الجوقة والمكان والتاريخ."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Keep municipal Song Festival rehearsals free and open to every school.",
+              "es": "Mantener ensayos corales gratuitos y abiertos en cada escuela.",
+              "ar": "إبقاء تدريبات مهرجانات الغناء مجانية ومتاحة لكل مدرسة."
+            },
+            "light": "Fairness",
+            "shadow": "Power"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Label AI-synthesized music separately from human archival voices.",
+              "es": "Etiquetar aparte la música sintética de voces humanas reales.",
+              "ar": "فصل الموسيقى المولدة آلياً وتمييزها عن أصوات الأرشيف البشرية."
+            },
+            "light": "Wisdom",
+            "shadow": "Control"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Estonia's Singing Revolution showed voices gathered in person carry civic strength no generated track can imitate.",
+          "es": "La Revolución Cantada demostró que las voces reunidas en persona tienen fuerza irrepetible.",
+          "ar": "أثبتت الثورة المغنّاة أن اجتماع الأصوات البشرية يحمل قوة مدنية لا تقلدها أي تقنية."
+        },
+        "actionCardTitle": {
+          "en": "Sing or listen to one local archival folk piece",
+          "es": "Canta o escucha una pieza folclórica de archivo",
+          "ar": "استمع أو شارك في قطعة تراثية موثقة من بلدك"
+        },
+        "actionCardStep": {
+          "en": "Visit your national digital library archive and listen to one documented regional choir or folk recording.",
+          "es": "Visita el archivo digital nacional y escucha una grabación coral o tradicional documentada.",
+          "ar": "زر الأرشيف الرقمي الوطني واستمع لتسجيل غنائي شعبي موثق."
+        },
+        "pledgeLabel": {
+          "en": "I'll support real human choirs and verified archives",
+          "es": "Apoyaré coros reales y archivos verificados",
+          "ar": "سأدعم الجوقات الحقيقية والأرشيفات الموثقة"
+        },
+        "transcript": {
+          "en": "Estonia's Singing Revolution showed voices gathered in person carry civic strength no generated track can imitate.",
+          "es": "La Revolución Cantada demostró que las voces reunidas en persona tienen fuerza irrepetible.",
+          "ar": "أثبتت الثورة المغنّاة أن اجتماع الأصوات البشرية يحمل قوة مدنية لا تقلدها أي تقنية."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "DIGAR and Singing Revolution collections preserve open primary cultural records today.",
+          "es": "DIGAR y los archivos de la Revolución Cantada conservan registros abiertos hoy.",
+          "ar": "تحفظ ديغار ومجموعات الثورة المغنّاة السجلات الثقافية الأصلية اليوم."
+        },
+        "observedMetric": null,
+        "source": "National Library of Estonia — DIGAR Archive",
+        "sourceUrl": "https://www.rara.ee/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "National Library of Estonia — DIGAR Archive",
+          "url": "https://www.rara.ee/",
+          "note": "Preserves Estonia's verified print, sheet music, and historical audio archives."
+        },
+        {
+          "title": "Estonian Academy of Sciences — Cultural Heritage",
+          "url": "https://www.akadeemia.ee/",
+          "note": "Advises on scholarly stewardship of Estonian language and heritage."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Estonia civic & scholarly review",
+        "es": "Abierto a revisión cívica en Estonia",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Estonia"
+      },
+      "status": "review_open"
+    },
+    "world": {
+      "id": "est-world",
+      "door": "world",
+      "icon": "lamp",
+      "doorTitle": {
+        "en": "Public Good",
+        "es": "Bien Público",
+        "ar": "الصالح العام"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Tiigrihüpe & X-Road Federation",
+        "es": "Tiigrihüpe y federación X-Road",
+        "ar": "تيغريهوبه واتحاد إكس-رود"
+      },
+      "chipTitle": {
+        "en": "Guarantee proactive e-services never hide silent algorithmic denials",
+        "es": "Garantizar que servicios proactivos no oculten rechazos",
+        "ar": "ضمان ألا تخفي الخدمات الرقمية الاستباقية حالات رفض صامتة"
+      },
+      "title": {
+        "en": "Proactive civic services: fast benefits with human appeal",
+        "es": "Servicios proactivos: ayudas rápidas con apelación humana",
+        "ar": "الخدمات الاستباقية: منافع سريعة مع حق التظلم البشري"
+      },
+      "summary": {
+        "en": "Automated state portals trigger child and health allowances cleanly — until edge-case families cannot tell who refused a claim.",
+        "es": "Portales proactivos activan ayudas al instante — hasta que casos atípicos no saben quién rechazó un trámite.",
+        "ar": "تفعل البوابات الإعانات تلقائياً — حتى تعجز الحالات الاستثنائية عن معرفة سبب الرفض."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Estonia runs proactive event-based public services today; clear human appeal lines protect trust.",
+        "es": "Estonia opera servicios públicos proactivos hoy; la apelación humana protege la confianza.",
+        "ar": "تشغّل إستونيا خدمات عامة استباقية اليوم، وتصون مسارات التظلم البشري الثقة."
+      },
+      "shadowTag": "Control",
+      "binding": {
+        "primary": "governance",
+        "secondary": "discernment",
+        "dependencyLabel": {
+          "en": "Clear public governance, appeal channels, and transparency in automated state services",
+          "es": "Gobernanza clara, apelación y transparencia en servicios automatizados",
+          "ar": "حوكمة واضحة وقنوات تظلم وشفافية في الخدمات الحكومية الآلية"
+        },
+        "safeguardChecklistIdx": 3
+      },
+      "atlasRefs": [
+        "SC-16",
+        "SC-19"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto prepares birth grants, school places, and elder stipends automatically the moment families need support.",
+          "es": "Toto activa ayudas por nacimiento, plaza escolar y apoyos a mayores en cuanto la familia los necesita.",
+          "ar": "يجهّز توتو منح الولادة والمقاعد المدرسية ودعم كبار السن فور حاجة الأسرة."
+        },
+        "totoLine": {
+          "en": "Toto: Proactive grant ready.",
+          "es": "Toto: Ayuda proactiva lista.",
+          "ar": "توتو: المنحة الاستباقية جاهزة."
+        },
+        "transcript": {
+          "en": "Toto prepares birth grants, school places, and elder stipends automatically the moment families need support.",
+          "es": "Toto activa ayudas por nacimiento, plaza escolar y apoyos a mayores en cuanto la familia los necesita.",
+          "ar": "يجهّز توتو منح الولادة والمقاعد المدرسية ودعم كبار السن فور حاجة الأسرة."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "A split-custody household or cross-border worker falls between automated rules, receiving silent automated denials with no officer named.",
+          "es": "Una familia con custodia compartida cae entre reglas automáticas y recibe rechazos sin responsable.",
+          "ar": "تقع أسرة أو عامل عابر للحدود بين قاعدتين آليتين فيتلقى رفضاً صامتاً بلا موظف مسؤول."
+        },
+        "transcript": {
+          "en": "A split-custody household or cross-border worker falls between automated rules, receiving silent automated denials with no officer named.",
+          "es": "Una familia con custodia compartida cae entre reglas automáticas y recibe rechazos sin responsable.",
+          "ar": "تقع أسرة أو عامل عابر للحدود بين قاعدتين آليتين فيتلقى رفضاً صامتاً بلا موظف مسؤول."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "What makes automated proactive government fair to edge-case households?",
+          "es": "¿Qué hace justo al gobierno proactivo ante casos particulares?",
+          "ar": "ما الذي يجعل الحكومة الاستباقية عادلة مع الحالات الخاصة؟"
+        },
+        "transcript": {
+          "en": "What makes automated proactive government fair to edge-case households?",
+          "es": "¿Qué hace justo al gobierno proactivo ante casos particulares?",
+          "ar": "ما الذي يجعل الحكومة الاستباقية عادلة مع الحالات الخاصة؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Attach a named caseworker contact and plain reason to every automated decision.",
+              "es": "Incluir contacto humano y motivo claro en cada decisión automática.",
+              "ar": "إرفاق اسم موظف مختص وسبب واضح مع كل قرار آلي."
+            },
+            "light": "Fairness",
+            "shadow": "Control"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Keep manual walk-in municipal offices open in every Estonian county.",
+              "es": "Mantener oficinas presenciales abiertas en cada condado.",
+              "ar": "إبقاء مكاتب الخدمة الحضورية مفتوحة في كل مقاطعة."
+            },
+            "light": "Capability",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Publish annual fairness audits of automated eligibility rules.",
+              "es": "Publicar auditorías anuales de equidad sobre reglas automáticas.",
+              "ar": "نشر تدقيقات عدالة سنوية لقواعد الاستحقاق الآلية."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Estonia's digital state holds citizen trust only when invisible automation stays backed by named human ombudsmen and clear rules.",
+          "es": "El estado digital conserva confianza cuando la automatización tiene defensores humanos y reglas claras.",
+          "ar": "تحتفظ الدولة الرقمية بالثقة عندما تبقى الأتمتة مدعومة بأمناء تظلم وقواعد واضحة."
+        },
+        "actionCardTitle": {
+          "en": "Know your right to human review on automated notices",
+          "es": "Conoce tu derecho a revisión humana de avisos",
+          "ar": "اعرف حقك في المراجعة البشرية لأي قرار آلي"
+        },
+        "actionCardStep": {
+          "en": "Whenever you receive an automated utility, tax, or school notice, check where the human appeal link sits.",
+          "es": "Al recibir una notificación automática de servicios o impuestos, verifica dónde está la vía de apelación humana.",
+          "ar": "عند تلقي أي إشعار آلي للضرائب أو الخدمات، تحقق من مسار التظلم البشري."
+        },
+        "pledgeLabel": {
+          "en": "I'll always demand a human appeal path",
+          "es": "Exigiré siempre una vía de revisión humana",
+          "ar": "سأطالب دائماً بمسار مراجعة بشري"
+        },
+        "transcript": {
+          "en": "Estonia's digital state holds citizen trust only when invisible automation stays backed by named human ombudsmen and clear rules.",
+          "es": "El estado digital conserva confianza cuando la automatización tiene defensores humanos y reglas claras.",
+          "ar": "تحتفظ الدولة الرقمية بالثقة عندما تبقى الأتمتة مدعومة بأمناء تظلم وقواعد واضحة."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Estonia's governance score (68.0/100) sits right near the 70-pt threshold; human appeal paths close the gap.",
+          "es": "La gobernanza de Estonia (68,0/100) roza el umbral de 70; las apelaciones humanas cierran la brecha.",
+          "ar": "تقترب حوكمة إستونيا (68.0/100) من عتبة 70، وتغلق مسارات التظلم الفجوة."
+        },
+        "observedMetric": null,
+        "source": "e-Estonia — Proactive Public Services",
+        "sourceUrl": "https://e-estonia.com/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "e-Estonia — Proactive Public Services",
+          "url": "https://e-estonia.com/",
+          "note": "Details automated life-event services and citizen-consent principles."
+        },
+        {
+          "title": "Estonian National Commission for UNESCO",
+          "url": "https://unesco.ee/",
+          "note": "Promotes human-rights-aligned digital governance and open education."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Estonia civic & scholarly review",
+        "es": "Abierto a revisión cívica en Estonia",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Estonia"
+      },
+      "status": "review_open"
+    }
+  }
+}

@@ -1,0 +1,971 @@
+{
+  "iso": "SAU",
+  "countryName": "Saudi Arabia",
+  "countryTradition": {
+    "traditionLabel": {
+      "en": "SASO Metrology, Desert Rain & KFCRIS",
+      "es": "Metrología SASO, clima árido y KFCRIS",
+      "ar": "معايرة ساسو ومناخ الجزيرة وأبحاث الملك فيصل"
+    },
+    "era": "living",
+    "originRegion": {
+      "en": "Saudi Arabia",
+      "es": "Arabia Saudita",
+      "ar": "المملكة العربية السعودية"
+    },
+    "originNote": {
+      "en": "Saudi Arabia joins oasis Al-Ahsa water craft and coastal navigation with SASO physical metrology, NCM desert monitoring, and KFCRIS manuscript research.",
+      "es": "Arabia Saudita une gestión hídrica de oasis con metrología física SASO, vigilancia climática NCM y manuscritos KFCRIS.",
+      "ar": "تجمع المملكة العربية السعودية بين حكمة إدارة مياه الواحات والقياس الدقيق في ساسو ورصد الأرصاد وأبحاث مركز الملك فيصل."
+    },
+    "sources": [
+      {
+        "title": "National Center for Meteorology Saudi Arabia (NCM)",
+        "url": "https://ncm.gov.sa/",
+        "note": "Issuing Red Sea, Gulf, mountain wadi flash-flood, and sandstorm early warnings."
+      },
+      {
+        "title": "SASO Saudi Standards, Metrology and Quality Organization",
+        "url": "https://www.saso.gov.sa/",
+        "note": "Maintaining physical calibration traceability, appliance durability, and safety standards."
+      }
+    ]
+  },
+  "domains": {
+    "mysteries": {
+      "id": "sau-mysteries",
+      "door": "mysteries",
+      "icon": "chalkboard",
+      "doorTitle": {
+        "en": "Open Problems",
+        "es": "Problemas Abiertos",
+        "ar": "مشكلات مفتوحة"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "SASO Metrology, Desert Rain & KFCRIS",
+        "es": "Metrología SASO, clima árido y KFCRIS",
+        "ar": "معايرة ساسو ومناخ الجزيرة وأبحاث الملك فيصل"
+      },
+      "chipTitle": {
+        "en": "Verify desert wadi rainstorms and industrial metrology openly at NCM &…",
+        "es": "Validar tormentas en wadis y metrología en NCM y SASO",
+        "ar": "التحقق المفتوح من أمطار الأودية والمعايرة الفيزيائية في ساسو والأرصاد"
+      },
+      "title": {
+        "en": "NCM & SASO Science: desert storms anchored in metrology",
+        "es": "Ciencia NCM y SASO: clima árido bajo metrología física",
+        "ar": "علوم الأرصاد وساسو: دقة المعايرة في قلب المناخ الصحراوي"
+      },
+      "summary": {
+        "en": "Asir mountain cloudbursts and sudden desert haboob winds build swiftly along dry valleys — coarse weather models misjudge flash-flood paths.",
+        "es": "Aguaceros en montes de Asir y vientos haboob crecen en minutos sobre cauces secos — modelos gruesos yerran crecidas.",
+        "ar": "تتشكل سيول جبال عسير وعواصف الهبوب سريعاً في الأودية الجافة — وتُخطئ النماذج الخشنة مسارات السيول."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Early Coverage Stage: 2 of 4 readiness pillars carry partial international tracking across Saudi Arabia while physical metrology standards run nationwide.",
+        "es": "Etapa inicial: 2 de 4 pilares base tienen seguimiento parcial; la trazabilidad metrológica SASO opera en todo el país.",
+        "ar": "مرحلة الرصد المبكر: يحظى ركنان من 4 بمتابعة جزئية بينما تعمل منظومة المعايرة الفيزيائية الوطنية بكفاءة."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "discernment",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "SASO calibrated instruments alongside live NCM radar and KFCRIS records",
+          "es": "Instrumentos calibrados SASO junto a radar directo NCM y archivos KFCRIS",
+          "ar": "أجهزة قياس معايرة من ساسو مقترنة برادار الأرصاد وسجلات مركز الملك فيصل"
+        },
+        "safeguardChecklistIdx": 2
+      },
+      "atlasRefs": [
+        "SC-06",
+        "SC-14"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto matches an Abha mountain rain-surge warning beside SASO-calibrated gauge stations and physical valley depth markers.",
+          "es": "Toto coteja un aviso de tormenta en Abha con estaciones calibradas SASO y marcas físicas de calado en wadis.",
+          "ar": "يقارن توتو تحذير أمطار عسير بمحطات القياس المعايرة وعلامات العمق الحجرية في الأودية."
+        },
+        "totoLine": {
+          "en": "Toto: Metrology-checked gauges tracked canyon runoff.",
+          "es": "Toto: Sensores calibrados midieron crecida real.",
+          "ar": "توتو: المقاييس المعايرة رصدت جريان الوادي."
+        },
+        "transcript": {
+          "en": "Toto matches an Abha mountain rain-surge warning beside SASO-calibrated gauge stations and physical valley depth markers.",
+          "es": "Toto coteja un aviso de tormenta en Abha con estaciones calibradas SASO y marcas físicas de calado en wadis.",
+          "ar": "يقارن توتو تحذير أمطار عسير بمحطات القياس المعايرة وعلامات العمق الحجرية في الأودية."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Uncalibrated private weather alerts inflate viral desert-snow or storm rumors without showing verified NCM mountain radar.",
+          "es": "Alertas privadas sin calibrar viralizan rumores extremos en redes sin mostrar lecturas de radar verificadas del NCM.",
+          "ar": "تنشر تطبيقات غير معايرة شائعات مناخية مضخمة دون الاستناد إلى رادار المركز الوطني للأرصاد."
+        },
+        "transcript": {
+          "en": "Uncalibrated private weather alerts inflate viral desert-snow or storm rumors without showing verified NCM mountain radar.",
+          "es": "Alertas privadas sin calibrar viralizan rumores extremos en redes sin mostrar lecturas de radar verificadas del NCM.",
+          "ar": "تنشر تطبيقات غير معايرة شائعات مناخية مضخمة دون الاستناد إلى رادار المركز الوطني للأرصاد."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do Saudi meteorologists and metrologists keep extreme heat, dust, and wadi forecasts verifiable?",
+          "es": "¿Cómo mantienen meteorólogos y metrólogos saudíes fiables sus pronósticos de calor extremo, polvo y crecidas?",
+          "ar": "كيف يحافظ خبراء الأرصاد والمقاييس على موثوقية توقعات الحر الشديد والغبار والسيول؟"
+        },
+        "transcript": {
+          "en": "How do Saudi meteorologists and metrologists keep extreme heat, dust, and wadi forecasts verifiable?",
+          "es": "¿Cómo mantienen meteorólogos y metrólogos saudíes fiables sus pronósticos de calor extremo, polvo y crecidas?",
+          "ar": "كيف يحافظ خبراء الأرصاد والمقاييس على موثوقية توقعات الحر الشديد والغبار والسيول؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Cross-verify rain, haboob dust, and extreme-heat alerts directly at ncm.gov.sa.",
+              "es": "Contrastar lluvias, tormentas de polvo y calor extremo directo en ncm.gov.sa.",
+              "ar": "مطابقة تحذيرات الأمطار والغبار والحرارة الشديدة مباشرة عبر ncm.gov.sa."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Anchor physical sensor accuracy strictly to calibrated standards at saso.gov.sa.",
+              "es": "Anclar exactitud de sensores físicos a patrones calibrados en saso.gov.sa.",
+              "ar": "ربط دقة المستشعرات الميدانية بمعايير المعايرة الوطنية في saso.gov.sa."
+            },
+            "light": "Wisdom",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Preserve multi-century climate chronicles held inside kfcris.com scholarly vaults.",
+              "es": "Conservar crónicas históricas climáticas resguardadas en fondos académicos kfcris.com.",
+              "ar": "صون السجلات المناخية والتاريخية المحفوظة في أبحاث مركز الملك فيصل."
+            },
+            "light": "Foresight",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Binding digital forecasts to SASO physical calibration traceability and raw NCM radar builds rock-solid public trust.",
+          "es": "Atar pronósticos digitales a calibración física SASO y radar NCM directo construye confianza pública firme.",
+          "ar": "يبني ربط التوقعات الرقمية بسلسلة المعايرة الفيزيائية ورادار الأرصاد المباشر ثقةً عامة راسخة."
+        },
+        "actionCardTitle": {
+          "en": "Check verified desert storms & standards at NCM & SASO",
+          "es": "Verifica clima oficial y estándares físicos en ncm.gov.sa y saso.gov.sa",
+          "ar": "تحقق من الأرصاد والمعايير الرسمية في NCM وSASO"
+        },
+        "actionCardStep": {
+          "en": "Verify severe dust, flash-flood, and heat advisories at ncm.gov.sa and appliance/safety calibration guides at saso.gov.sa.",
+          "es": "Revisa alertas de polvo, lluvias y calor en ncm.gov.sa y normas técnicas de seguridad en saso.gov.sa.",
+          "ar": "راجع تنبيهات الغبار والسيول والحرارة في ncm.gov.sa ومعايير السلامة في saso.gov.sa."
+        },
+        "pledgeLabel": {
+          "en": "I'll verify desert weather & safety specs on NCM & SASO",
+          "es": "Contrastaré alertas climáticas y normas en NCM y SASO",
+          "ar": "سأتحقق من الأرصاد والمواصفات مباشرة عبر NCM وSASO"
+        },
+        "transcript": {
+          "en": "Binding digital forecasts to SASO physical calibration traceability and raw NCM radar builds rock-solid public trust.",
+          "es": "Atar pronósticos digitales a calibración física SASO y radar NCM directo construye confianza pública firme.",
+          "ar": "يبني ربط التوقعات الرقمية بسلسلة المعايرة الفيزيائية ورادار الأرصاد المباشر ثقةً عامة راسخة."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "NCM radar bulletins and SASO physical metrology laboratories maintain open quality standards across cities today.",
+          "es": "Boletines radar NCM y laboratorios metrológicos SASO sostienen hoy estándares públicos de calidad.",
+          "ar": "تواصل نشرات الأرصاد ومختبرات ساسو للمعايرة اليوم تطبيق معايير الجودة والسلامة."
+        },
+        "observedMetric": null,
+        "source": "NCM National Weather & Wadi Radar",
+        "sourceUrl": "https://ncm.gov.sa/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "NCM National Weather & Wadi Radar",
+          "url": "https://ncm.gov.sa/",
+          "note": "Operating open storm, dust, and mountain flash-flood advisories."
+        },
+        {
+          "title": "SASO Physical Metrology Standards",
+          "url": "https://www.saso.gov.sa/",
+          "note": "Ensuring measurement precision and hardware safety across Saudi markets."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Saudi Arabia civic & scholarly review",
+        "es": "Abierto a revisión cívica en Saudi Arabia",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Saudi Arabia"
+      },
+      "status": "review_open"
+    },
+    "gadgets": {
+      "id": "sau-gadgets",
+      "door": "gadgets",
+      "icon": "pocket",
+      "doorTitle": {
+        "en": "Everyday Technologies",
+        "es": "Tecnologías Cotidianas",
+        "ar": "تقنيات يومية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "SASO Metrology, Desert Rain & KFCRIS",
+        "es": "Metrología SASO, clima árido y KFCRIS",
+        "ar": "معايرة ساسو ومناخ الجزيرة وأبحاث الملك فيصل"
+      },
+      "chipTitle": {
+        "en": "Keep highway rest stops, pilgrims' health clinics, and water desal…",
+        "es": "Paradas ruteras, clínicas y desalación estables offline",
+        "ar": "استمرار عيادات المشاعر والطرق ومحطات التحلية دون انقطاع"
+      },
+      "title": {
+        "en": "Hajj Hydration & SASO Durability: heat-proof reliability",
+        "es": "Hidratación y normas SASO: equipo probado ante calor",
+        "ar": "سقيا الحجاج ومعايير ساسو: موثوقية تقاوم الحر"
+      },
+      "summary": {
+        "en": "Intense 50C summer heat and million-crowd pilgrimage corridors leave zero room for failing cloud wristbands, clinics, or cooling mist pumps.",
+        "es": "Calor estival de 50°C y grandes rutas de peregrinación dejan cero margen ante fallos de nube en clínicas o refrigeración.",
+        "ar": "لا تترك حرارة الصيف البالغة 50 مئوية ومواسم الحشود مجالاً لتعطل العيادات أو مضخات التبريد بسبب السحابة."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Saudi Arabia tracks 2/4 baseline dimensions today while SASO electrical durability and solar pilgrimage shade stations harden field safety.",
+        "es": "Arabia Saudita sigue 2 de 4 pilares base hoy mientras normas eléctricas SASO y sombra solar protegen rutas reales.",
+        "ar": "يتتبع التقييم ركنين من 4 اليوم بينما تعزز مواصفات ساسو ومحطات الظل الميدانية السلامة."
+      },
+      "shadowTag": "Dependence",
+      "binding": {
+        "primary": "t_half",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "SASO heat-rated cooling batteries, paper wrist/ID tags, and manual mist valves",
+          "es": "Baterías certificadas al calor SASO, brazaletes físicos y válvulas manuales",
+          "ar": "بطاريات مبردة بمعايير ساسو وبطاقات تعريف ورقية وصمامات رذاذ يدوية"
+        },
+        "safeguardChecklistIdx": 0
+      },
+      "atlasRefs": [
+        "SC-19",
+        "SC-20"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto tests a Mina seasonal clinic whose SASO-inspected solar batteries and printed paper wrist-badges keep triage flowing even if wireless cells congest.",
+          "es": "Toto prueba una clínica estacional con baterías probadas SASO y fichas físicas funcionando fluida pese a saturación móvil.",
+          "ar": "يتفحص توتو عيادة موسمية تحافظ ببطاريات شمسية معتمدة وبطاقات ورقية على الفرز الطبي رغم ازدحام الشبكات."
+        },
+        "totoLine": {
+          "en": "Toto: Solar clinic batteries & physical tags held calm.",
+          "es": "Toto: Batería probada y fichas físicas sostuvieron calma.",
+          "ar": "توتو: البطاريات المختبرة والبطاقات المادية حفظت السكينة."
+        },
+        "transcript": {
+          "en": "Toto tests a Mina seasonal clinic whose SASO-inspected solar batteries and printed paper wrist-badges keep triage flowing even if wireless cells congest.",
+          "es": "Toto prueba una clínica estacional con baterías probadas SASO y fichas físicas funcionando fluida pese a saturación móvil.",
+          "ar": "يتفحص توتو عيادة موسمية تحافظ ببطاريات شمسية معتمدة وبطاقات ورقية على الفرز الطبي رغم ازدحام الشبكات."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "App-only transit boarding and remote smart mist controls stall travelers if summer dust or dense crowds overwhelm telecom cells.",
+          "es": "Embarques solo en app o nebulizadores remotos fallan si tormentas de polvo o multitudes saturan antenas celulares.",
+          "ar": "تتعثر خدمات الصعود والتحكم عن بُعد وحدها إذا أثقلت العواصف الترابية أو الكثافة العالية أبراج الاتصالات."
+        },
+        "transcript": {
+          "en": "App-only transit boarding and remote smart mist controls stall travelers if summer dust or dense crowds overwhelm telecom cells.",
+          "es": "Embarques solo en app o nebulizadores remotos fallan si tormentas de polvo o multitudes saturan antenas celulares.",
+          "ar": "تتعثر خدمات الصعود والتحكم عن بُعد وحدها إذا أثقلت العواصف الترابية أو الكثافة العالية أبراج الاتصالات."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do Saudi engineers keep clinics, desalination taps, and desert rest stops unbreakable in 50C heat?",
+          "es": "¿Cómo mantienen ingenieros saudíes clínicas, agua desalinizada y paradores infalibles bajo 50°C?",
+          "ar": "كيف يُبقي المهندسون السعوديون العيادات والمياه المحلاة ومحطات الطرق صامدةً في حرارة الخمسين؟"
+        },
+        "transcript": {
+          "en": "How do Saudi engineers keep clinics, desalination taps, and desert rest stops unbreakable in 50C heat?",
+          "es": "¿Cómo mantienen ingenieros saudíes clínicas, agua desalinizada y paradores infalibles bajo 50°C?",
+          "ar": "كيف يُبقي المهندسون السعوديون العيادات والمياه المحلاة ومحطات الطرق صامدةً في حرارة الخمسين؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Enforce strict SASO heat-stress certification and local batteries on clinic gear.",
+              "es": "Exigir certificación térmica SASO y baterías autónomas locales en equipo médico.",
+              "ar": "تطبيق اختبارات التحمل الحراري والبطاريات المحلية في الأجهزة الطبية."
+            },
+            "light": "Capability",
+            "shadow": "Control"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Keep physical ID wristbands, riyal cash fallbacks, and bilingual paper care sheets.",
+              "es": "Conservar brazaletes físicos, respaldo en efectivo riyal y guías médicas impresas.",
+              "ar": "الإبقاء على الأساور التعريفية المادية والنقد والأدلة الصحية المطبوعة."
+            },
+            "light": "Fairness",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Ensure misting stations, highway shade fans, and water kiosks run with manual switches.",
+              "es": "Equipar estaciones de niebla, ventilación vial y agua con mandos manuales directos.",
+              "ar": "تجهيز محطات الرذاذ والمظلات والمياه بمفاتيح تشغيل يدوية مباشرة."
+            },
+            "light": "Foresight",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Heat-tested SASO engineering combined with physical wrist-tags and manual shade switches turns extreme desert crowding into serene logistics.",
+          "es": "Ingeniería probada al calor SASO junto a tarjetas físicas e interruptores manuales vuelve serena la logística extrema.",
+          "ar": "يحوّل اقتران المعايير الحرارية بالبطاقات المادية والمفاتيح اليدوية إدارة الحشود في الحر إلى انسيابية هادئة."
+        },
+        "actionCardTitle": {
+          "en": "Check heat safety & quality standards via SASO",
+          "es": "Revisa calidad de equipos y seguridad térmica en saso.gov.sa",
+          "ar": "تحقق من معايير السلامة وجودة الأجهزة في ساسو"
+        },
+        "actionCardStep": {
+          "en": "Look up verified appliance thermal safety and product recall checks at saso.gov.sa and desert weather warnings at ncm.gov.sa.",
+          "es": "Verifica normas térmicas y seguridad eléctrica de equipos en saso.gov.sa y clima oficial en ncm.gov.sa.",
+          "ar": "تحقق من معايير السلامة الحرارية والأجهزة في saso.gov.sa وتنبيهات الطقس في ncm.gov.sa."
+        },
+        "pledgeLabel": {
+          "en": "I'll prioritize heat-tested hardware & manual backups",
+          "es": "Priorizaré equipos certificados al calor y mandos físicos",
+          "ar": "سأُولي الأجهزة المختبرة للحرارة والبدائل اليدوية الأولوية"
+        },
+        "transcript": {
+          "en": "Heat-tested SASO engineering combined with physical wrist-tags and manual shade switches turns extreme desert crowding into serene logistics.",
+          "es": "Ingeniería probada al calor SASO junto a tarjetas físicas e interruptores manuales vuelve serena la logística extrema.",
+          "ar": "يحوّل اقتران المعايير الحرارية بالبطاقات المادية والمفاتيح اليدوية إدارة الحشود في الحر إلى انسيابية هادئة."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "SASO certification laboratories verify extreme-temperature durability for cooling, electrical, and medical devices across the Kingdom today.",
+          "es": "Laboratorios SASO verifican hoy resistencia extrema al calor en equipos eléctricos, de frío y médicos en todo el país.",
+          "ar": "تختبر مختبرات ساسو اليوم تحمل درجات الحرارة القصوى للأجهزة الكهربائية والتبريد والطب."
+        },
+        "observedMetric": null,
+        "source": "SASO Thermal & Electrical Conformity",
+        "sourceUrl": "https://www.saso.gov.sa/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "SASO Thermal & Electrical Conformity",
+          "url": "https://www.saso.gov.sa/",
+          "note": "Testing hardware resilience engineered for Arabian Peninsula summer heat."
+        },
+        {
+          "title": "NCM Extreme Heat Safety Advisories",
+          "url": "https://ncm.gov.sa/",
+          "note": "Alerting outdoor crews and highway towns ahead of peak thermal load."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Saudi Arabia civic & scholarly review",
+        "es": "Abierto a revisión cívica en Saudi Arabia",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Saudi Arabia"
+      },
+      "status": "review_open"
+    },
+    "epic": {
+      "id": "sau-epic",
+      "door": "epic",
+      "icon": "eye",
+      "doorTitle": {
+        "en": "Transformative Powers",
+        "es": "Poderes Transformadores",
+        "ar": "قدرات تحولية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "SASO Metrology, Desert Rain & KFCRIS",
+        "es": "Metrología SASO, clima árido y KFCRIS",
+        "ar": "معايرة ساسو ومناخ الجزيرة وأبحاث الملك فيصل"
+      },
+      "chipTitle": {
+        "en": "Empower engineers, youth, and women leaders into clean & frontier trades",
+        "es": "Impulsar jóvenes y mujeres hacia oficios limpios y ciencia",
+        "ar": "تمكين الشباب والمرأة والمهندسين في المهن النظيفة والعلوم"
+      },
+      "title": {
+        "en": "Majlis & Oasis Labs: human skill bridges for youth",
+        "es": "Majlis y laboratorios: puentes de oficio para juventud",
+        "ar": "المجالس والمختبرات العلمية: جسور مهارة للشباب"
+      },
+      "summary": {
+        "en": "Large infrastructure, logistics, and digital service platforms scale rapidly — calling for deep homegrown technical mastery beyond turnkey software vendors.",
+        "es": "Grandes proyectos, logística y plataformas crecen rápido — pidiendo dominio técnico propio más allá de proveedores externos.",
+        "ar": "تتوسع المشروعات الكبرى والمنصات الرقمية سريعاً — ما يتطلب كفاءات وطنية متمكنة تتجاوز الاعتماد على الموردين."
+      },
+      "honestyLabel": "Possible soon",
+      "honestyNote": {
+        "en": "Saudi Arabia tracks 2/4 baseline dimensions today; building verified local engineering depth alongside Arab-language clarity ensures lasting agency.",
+        "es": "Arabia Saudita sigue 2 de 4 pilares hoy; consolidar ingeniería local verificada con claridad en árabe asegura autonomía.",
+        "ar": "يتتبع التقييم ركنين من 4 اليوم؛ ويرسخ بناء الهندسة الوطنية الموثقة باللغة العربية استقلالية القرار."
+      },
+      "shadowTag": "Control",
+      "binding": {
+        "primary": "p8_post_labor",
+        "secondary": "governance",
+        "dependencyLabel": {
+          "en": "Open Arabic engineering certifications paired with human arbitration desks",
+          "es": "Certificaciones técnicas abiertas en árabe junto a mesas claras de arbitraje",
+          "ar": "شهادات هندسية مفتوحة بالعربية مقترنة بلجان مراجعة بشرية"
+        },
+        "safeguardChecklistIdx": 4
+      },
+      "atlasRefs": [
+        "SC-09",
+        "SC-12"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto watches a young Dammam mechanical engineer and Riyadh data analyst pair up on SASO solar testing rigs rather than black-box imports.",
+          "es": "Toto ve a una ingeniera en Dammam y un analista en Riad probar equipos solares locales con normas SASO.",
+          "ar": "يشاهد توتو مهندسةً في الدمام ومحللاً في الرياض يختبران معاً منظومات شمسية وفق معايير ساسو الوطنية."
+        },
+        "totoLine": {
+          "en": "Toto: Local SASO test rigs grew real expertise.",
+          "es": "Toto: Bancos locales SASO formaron pericia propia.",
+          "ar": "توتو: مختبرات الاختبار المحلية صنعت خبرة حقيقية."
+        },
+        "transcript": {
+          "en": "Toto watches a young Dammam mechanical engineer and Riyadh data analyst pair up on SASO solar testing rigs rather than black-box imports.",
+          "es": "Toto ve a una ingeniera en Dammam y un analista en Riad probar equipos solares locales con normas SASO.",
+          "ar": "يشاهد توتو مهندسةً في الدمام ومحللاً في الرياض يختبران معاً منظومات شمسية وفق معايير ساسو الوطنية."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Turnkey foreign algorithms in finance, fleet tracking, or retail hiring operate with hidden rules workers cannot inspect or contest in Arabic.",
+          "es": "Algoritmos llave en mano en finanzas, flotas o selección aplican reglas ocultas que trabajadores no pueden revisar en árabe.",
+          "ar": "تُطبق خوارزميات مستوردة جاهزة في التمويل أو التوظيف قواعدَ غامضة يتعذر فحصها أو الطعن بها بالعربية."
+        },
+        "transcript": {
+          "en": "Turnkey foreign algorithms in finance, fleet tracking, or retail hiring operate with hidden rules workers cannot inspect or contest in Arabic.",
+          "es": "Algoritmos llave en mano en finanzas, flotas o selección aplican reglas ocultas que trabajadores no pueden revisar en árabe.",
+          "ar": "تُطبق خوارزميات مستوردة جاهزة في التمويل أو التوظيف قواعدَ غامضة يتعذر فحصها أو الطعن بها بالعربية."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How does Saudi Arabia build genuine domestic engineering mastery instead of renting opaque imported systems?",
+          "es": "¿Cómo construye Arabia Saudita dominio ingenieril propio sin depender de cajas negras importadas?",
+          "ar": "كيف تبني المملكة العربية السعودية تمكناً هندسياً ذاتياً أصيلاً بدلاً من استئجار أنظمة مغلقة؟"
+        },
+        "transcript": {
+          "en": "How does Saudi Arabia build genuine domestic engineering mastery instead of renting opaque imported systems?",
+          "es": "¿Cómo construye Arabia Saudita dominio ingenieril propio sin depender de cajas negras importadas?",
+          "ar": "كيف تبني المملكة العربية السعودية تمكناً هندسياً ذاتياً أصيلاً بدلاً من استئجار أنظمة مغلقة؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Invest youth training in metrology, solar microgrids, water tech, and open audits.",
+              "es": "Invertir formación juvenil en metrología, microrredes solares, agua y auditoría abierta.",
+              "ar": "استثمار تدريب الشباب في المعايرة والشبكات الشمسية والمياه والتدقيق المفتوح."
+            },
+            "light": "Capability",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Require clear Arabic explanation and human recourse in workplace & banking software.",
+              "es": "Exigir explicación clara en árabe y recurso humano en software laboral y bancario.",
+              "ar": "إلزام التفسير الواضح بالعربية والمراجعة البشرية في برمجيات العمل والبنوك."
+            },
+            "light": "Clarity",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Channel university research through KFCRIS & national labs into inspectable tools.",
+              "es": "Conectar centros como KFCRIS y laboratorios nacionales con herramientas inspeccionables.",
+              "ar": "ربط المراكز البحثية مثل مركز الملك فيصل والمختبرات بأدوات قابلة للفحص."
+            },
+            "light": "Wisdom",
+            "shadow": "Power"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Training youth inside inspectable metrology and Arabic scientific clarity builds enduring sovereign capability beyond vendor hype.",
+          "es": "Formar jóvenes en metrología verificable y claridad científica en árabe construye capacidad soberana duradera.",
+          "ar": "يبني تدريب الشباب على المعايرة القابلة للفحص والبيان العلمي العربي كفاءةً وطنية راسخة."
+        },
+        "actionCardTitle": {
+          "en": "Explore Arabic scholarship & calibration skills",
+          "es": "Explora investigación abierta en árabe y normas técnicas",
+          "ar": "استكشف الأبحاث العربية المفتوحة ومهارات المعايرة"
+        },
+        "actionCardStep": {
+          "en": "Discover open historical and social studies at kfcris.com and quality calibration guides published publicly by SASO at saso.gov.sa.",
+          "es": "Descubre estudios abiertos en kfcris.com y guías públicas de calidad técnica publicadas en saso.gov.sa.",
+          "ar": "تصفح الدراسات المفتوحة في kfcris.com وأدلة الجودة والمعايرة المنشورة للجميع في saso.gov.sa."
+        },
+        "pledgeLabel": {
+          "en": "I'll back homegrown engineering mastery & Arabic clarity",
+          "es": "Apoyaré ingeniería local verificable y claridad en árabe",
+          "ar": "سأدعم التمكن الهندسي الوطني والوضوح بالعربية"
+        },
+        "transcript": {
+          "en": "Training youth inside inspectable metrology and Arabic scientific clarity builds enduring sovereign capability beyond vendor hype.",
+          "es": "Formar jóvenes en metrología verificable y claridad científica en árabe construye capacidad soberana duradera.",
+          "ar": "يبني تدريب الشباب على المعايرة القابلة للفحص والبيان العلمي العربي كفاءةً وطنية راسخة."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Possible soon",
+        "reason": {
+          "en": "SASO quality standards academies and KFCRIS policy/heritage fellowships nurture Arabic scientific excellence across provinces today.",
+          "es": "Academias técnicas SASO e investigación KFCRIS cultivan hoy excelencia científica en árabe por todo el país.",
+          "ar": "تُنمّي أكاديميات ساسو وبرامج مركز الملك فيصل اليوم التميز العلمي بالعربية عبر المناطق."
+        },
+        "observedMetric": null,
+        "source": "KFCRIS Research & Policy Fellowships",
+        "sourceUrl": "https://kfcris.com/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "KFCRIS Research & Policy Fellowships",
+          "url": "https://kfcris.com/",
+          "note": "Cultivating rigorous independent Arabic and international scholarship in Riyadh."
+        },
+        {
+          "title": "SASO National Quality & Standards Labs",
+          "url": "https://www.saso.gov.sa/",
+          "note": "Training engineers in physical measurement, testing, and equipment verification."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Saudi Arabia civic & scholarly review",
+        "es": "Abierto a revisión cívica en Saudi Arabia",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Saudi Arabia"
+      },
+      "status": "review_open"
+    },
+    "movie": {
+      "id": "sau-movie",
+      "door": "movie",
+      "icon": "frame",
+      "doorTitle": {
+        "en": "Culture & Creativity",
+        "es": "Cultura y Creatividad",
+        "ar": "الثقافة والإبداع"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "SASO Metrology, Desert Rain & KFCRIS",
+        "es": "Metrología SASO, clima árido y KFCRIS",
+        "ar": "معايرة ساسو ومناخ الجزيرة وأبحاث الملك فيصل"
+      },
+      "chipTitle": {
+        "en": "Guard Classical Arabic manuscripts, Nabati poetry, and KFCRIS vaults",
+        "es": "Cuidar manuscritos árabes, poesía nabatí y fondos KFCRIS",
+        "ar": "حفظ المخطوطات العربية والشعر النبطي وخزائن مركز الملك فيصل"
+      },
+      "title": {
+        "en": "KFCRIS & Arabian Oral Lore: authentic classical vaults",
+        "es": "KFCRIS y tradición oral: manuscritos y poesía fieles",
+        "ar": "مركز الملك فيصل والمأثور العربي: مخطوطات وشعر أصيل"
+      },
+      "summary": {
+        "en": "Synthetic translators flatten nuanced Najdi, Hijazi, and Southern dialects alongside centuries of astronomical, botanical, and poetry manuscripts.",
+        "es": "Traductores planos borran dialectos del Najd, Hiyaz y el sur junto a siglos de manuscritos astronómicos y poéticos.",
+        "ar": "تُسطّح الأدوات الآلية لهجات نجد والحجاز والجنوب بجانب قرون من مخطوطات الفلك والنبات والشعر."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "King Faisal Center for Research and Islamic Studies (kfcris.com) stewards tens of thousands of historical Arabic manuscripts and rare archives openly.",
+        "es": "El Centro Rey Faisal KFCRIS (kfcris.com) custodia decenas de miles de manuscritos árabes históricos y fondos raros.",
+        "ar": "يرعى مركز الملك فيصل للبحوث والدراسات الإسلامية (kfcris.com) عشرات الآلاف من المخطوطات النادرة."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "discernment",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "KFCRIS verified manuscript catalog numbers paired with regional poet attribution",
+          "es": "Catalogación verificada KFCRIS unida a atribución fiel de poetas y regiones",
+          "ar": "أرقام فهارس المخطوطات الموثقة في مركز الملك فيصل مقترنة بإسناد الشعراء"
+        },
+        "safeguardChecklistIdx": 2
+      },
+      "atlasRefs": [
+        "SC-17",
+        "SC-18"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto verifies a medieval Hijazi astronomical astrolabe treatise and a traditional Najdi camel-driver chant inside KFCRIS's open manuscript library.",
+          "es": "Toto verifica un tratado medieval del Hiyaz sobre astrolabios y cantos tradicionales directos en catálogos KFCRIS.",
+          "ar": "يتحقق توتو من مخطوطة فلكية حجازية قديمة وأهازيج نجدية تراثية داخل فهارس مركز الملك فيصل."
+        },
+        "totoLine": {
+          "en": "Toto: Arabic manuscript call numbers checked clean.",
+          "es": "Toto: Signaturas árabes confirmaron procedencia.",
+          "ar": "توتو: أرقام المخطوطات أثبتت الأصالة."
+        },
+        "transcript": {
+          "en": "Toto verifies a medieval Hijazi astronomical astrolabe treatise and a traditional Najdi camel-driver chant inside KFCRIS's open manuscript library.",
+          "es": "Toto verifica un tratado medieval del Hiyaz sobre astrolabios y cantos tradicionales directos en catálogos KFCRIS.",
+          "ar": "يتحقق توتو من مخطوطة فلكية حجازية قديمة وأهازيج نجدية تراثية داخل فهارس مركز الملك فيصل."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Automated story generators invent misattributed Bedouin proverbs and flatten delicate classical Arabic root morphology into robotic prose.",
+          "es": "Generadores inventan proverbios falsos y reducen la morfología clásica árabe a prosa plana sin respaldo documental.",
+          "ar": "تختلق المولدات الآلية أمثالاً غير موثقة وتختزل بلاغة الصرف العربي الفصيح في نثر ركيك."
+        },
+        "transcript": {
+          "en": "Automated story generators invent misattributed Bedouin proverbs and flatten delicate classical Arabic root morphology into robotic prose.",
+          "es": "Generadores inventan proverbios falsos y reducen la morfología clásica árabe a prosa plana sin respaldo documental.",
+          "ar": "تختلق المولدات الآلية أمثالاً غير موثقة وتختزل بلاغة الصرف العربي الفصيح في نثر ركيك."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How does Saudi scholarship honor Nabati poetry, calligraphy, and KFCRIS manuscript treasures in digital education?",
+          "es": "¿Cómo honra la academia saudí la poesía nabatí, caligrafía y manuscritos KFCRIS en educación digital?",
+          "ar": "كيف يكرّم البحث العلمي السعودي الشعر النبطي والخط العربي ومخطوطات مركز الملك فيصل؟"
+        },
+        "transcript": {
+          "en": "How does Saudi scholarship honor Nabati poetry, calligraphy, and KFCRIS manuscript treasures in digital education?",
+          "es": "¿Cómo honra la academia saudí la poesía nabatí, caligrafía y manuscritos KFCRIS en educación digital?",
+          "ar": "كيف يكرّم البحث العلمي السعودي الشعر النبطي والخط العربي ومخطوطات مركز الملك فيصل؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Cite exact archival manuscript catalog entries from kfcris.com in historical queries.",
+              "es": "Citar signaturas archivísticas exactas de kfcris.com en consultas históricas.",
+              "ar": "الاستشهاد الدقيق بأرقام تصنيف المخطوطات في kfcris.com عند البحث التاريخي."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Protect Hijazi, Najdi, Asiri, and Eastern dialect poetry with living poet credits.",
+              "es": "Proteger poesía dialectal de Hiyaz, Najd, Asir y oriente acreditando autores vivos.",
+              "ar": "صون شعر لهجات الحجاز ونجد وعسير والشرقية مع توثيق الشعراء والرواة."
+            },
+            "light": "Fairness",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Preserve physical parchment manuscripts, Qatt Al-Asiri wall art patterns, and bindings.",
+              "es": "Conservar pergaminos físicos, arte mural Qatt Al-Asiri y encuadernaciones locales.",
+              "ar": "حفظ الرقوق والمخطوطات المادية ونقوش القط العسيري وأرشيفاتها محلياً."
+            },
+            "light": "Wisdom",
+            "shadow": "Dependence"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Anchoring Arabic literacy inside KFCRIS manuscript editions guarantees rapid tools serve heritage instead of inventing folklore.",
+          "es": "Anclar la alfabetización en ediciones KFCRIS garantiza que herramientas veloces sirvan al legado sin inventarlo.",
+          "ar": "يضمن ترسيخ المعرفة العربية في طبعات المخطوطات الموثقة أن تخدم الأدواتُ التراثَ دون تلفيق."
+        },
+        "actionCardTitle": {
+          "en": "Explore Arabic manuscript heritage at kfcris.com",
+          "es": "Explora manuscritos árabes e historia en kfcris.com",
+          "ar": "استكشف إرث المخطوطات العربية في kfcris.com"
+        },
+        "actionCardStep": {
+          "en": "Browse Saudi & Islamic manuscript exhibitions, bibliographies, and open monographs directly at kfcris.com.",
+          "es": "Consulta catálogos bibliográficos, exposiciones de manuscritos y monografías abiertas en kfcris.com.",
+          "ar": "تصفح معارض المخطوطات والفهارس والأبحاث المفتوحة مباشرة عبر kfcris.com."
+        },
+        "pledgeLabel": {
+          "en": "I'll verify classical Arabic sources at KFCRIS",
+          "es": "Verificaré fuentes árabes clásicas en catálogos KFCRIS",
+          "ar": "سأتحقق من المصادر العربية الكلاسيكية عبر مركز الملك فيصل"
+        },
+        "transcript": {
+          "en": "Anchoring Arabic literacy inside KFCRIS manuscript editions guarantees rapid tools serve heritage instead of inventing folklore.",
+          "es": "Anclar la alfabetización en ediciones KFCRIS garantiza que herramientas veloces sirvan al legado sin inventarlo.",
+          "ar": "يضمن ترسيخ المعرفة العربية في طبعات المخطوطات الموثقة أن تخدم الأدواتُ التراثَ دون تلفيق."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "King Faisal Center (kfcris.com) maintains accessible scholarly collections, exhibition archives, and heritage databases today.",
+          "es": "El Centro Rey Faisal (kfcris.com) mantiene hoy colecciones académicas accesibles, archivos y bases patrimoniales.",
+          "ar": "يُوفر مركز الملك فيصل (kfcris.com) اليوم مجموعات بحثية ميسرة وأرشيفات مخطوطات متخصصة."
+        },
+        "observedMetric": null,
+        "source": "KFCRIS Manuscript & Archive Library",
+        "sourceUrl": "https://kfcris.com/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "KFCRIS Manuscript & Archive Library",
+          "url": "https://kfcris.com/",
+          "note": "Preserving historical Arabic science, poetry, calligraphy, and social documents."
+        },
+        {
+          "title": "SASO Arabic Technical Terminology Standards",
+          "url": "https://www.saso.gov.sa/",
+          "note": "Maintaining clear standardized Arabic metrology and engineering vocabulary."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Saudi Arabia civic & scholarly review",
+        "es": "Abierto a revisión cívica en Saudi Arabia",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Saudi Arabia"
+      },
+      "status": "review_open"
+    },
+    "world": {
+      "id": "sau-world",
+      "door": "world",
+      "icon": "lamp",
+      "doorTitle": {
+        "en": "Public Good",
+        "es": "Bien Público",
+        "ar": "الصالح العام"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "SASO Metrology, Desert Rain & KFCRIS",
+        "es": "Metrología SASO, clima árido y KFCRIS",
+        "ar": "معايرة ساسو ومناخ الجزيرة وأبحاث الملك فيصل"
+      },
+      "chipTitle": {
+        "en": "Hold Al-Ahsa oasis irrigation, Red Sea desalination, and desert grids…",
+        "es": "Oasis Al-Ahsa, desalinización del Mar Rojo y red desertica",
+        "ar": "صون واحات الأحساء وتحلية البحر الأحمر واستقرار الشبكات"
+      },
+      "title": {
+        "en": "Al-Ahsa & Red Sea Shield: water & heat resilience",
+        "es": "Al-Ahsa y Mar Rojo: resiliencia hídrica y térmica",
+        "ar": "درع الأحساء والبحر الأحمر: صمود المياه والطاقة"
+      },
+      "summary": {
+        "en": "Coastal Red Sea and Gulf desalination plants alongside mountain Al-Ahsa & Jeddah wadi drains face severe summer power draws and sudden floods.",
+        "es": "Desalinizadoras del Mar Rojo y Golfo junto a drenajes de Yeda y Asir enfrentan picos estivales y riadas súbitas.",
+        "ar": "تواجه محطات التحلية الساحلية ومصارف سيول جدة وعسير أحمالَ الصيف القصوى والسيول المفاجئة."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Saudi Arabia blends world-scale coastal desalination with SASO energy-efficiency rules and NCM desert flood alerts daily.",
+        "es": "Arabia Saudita une desalinización costera masiva con eficiencia SASO y alertas fluviales NCM en el desierto.",
+        "ar": "تجمع المملكة بين التحلية الساحلية الكبرى ومعايير كفاءة ساسو وإنذارات الأرصاد للسيول."
+      },
+      "shadowTag": "Power",
+      "binding": {
+        "primary": "governance",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "Manual reservoir/wadi bypass gates paired with SASO solar cooling & NCM radar",
+          "es": "Compuertas manuales de alivio hídrico junto a refrigeración eficiente SASO y radar NCM",
+          "ar": "بوابات خزانات وأودية يدوية مقترنة بكفاءة التبريد ورادار الأرصاد"
+        },
+        "safeguardChecklistIdx": 3
+      },
+      "atlasRefs": [
+        "SC-19",
+        "SC-21"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto watches Al-Ahsa date-palm canal stewards adjust stone-edged irrigation sluices manually alongside calibrated groundwater meters.",
+          "es": "Toto ve a gestores de palmerales en Al-Ahsa ajustar acequias históricas manualmente junto a medidores calibrados de pozo.",
+          "ar": "يشاهد توتو أمناء نخيل الأحساء يضبطون قنوات الري الحجرية يدوياً بجانب عدادات الآبار المعايرة."
+        },
+        "totoLine": {
+          "en": "Toto: Oasis canals & calibrated pumps balanced flow.",
+          "es": "Toto: Canales del oasis y bombas calibradas equilibraron flujo.",
+          "ar": "توتو: قنوات الواحة والمضخات المعايرة وزنت التدفق."
+        },
+        "transcript": {
+          "en": "Toto watches Al-Ahsa date-palm canal stewards adjust stone-edged irrigation sluices manually alongside calibrated groundwater meters.",
+          "es": "Toto ve a gestores de palmerales en Al-Ahsa ajustar acequias históricas manualmente junto a medidores calibrados de pozo.",
+          "ar": "يشاهد توتو أمناء نخيل الأحساء يضبطون قنوات الري الحجرية يدوياً بجانب عدادات الآبار المعايرة."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Remote cloud power-load switches trip air conditioning cleanly only when well-tested — black-box load-shedding shocks elders in desert afternoons.",
+          "es": "Cortes remotos automáticos de climatización sorprenden a mayores en tardes desérticas si carecen de aviso claro.",
+          "ar": "تُفاجئ عمليات فصل أحمال التبريد الآلية دون تنبيه واضح كبارَ السن في ذروة حر الظهيرة."
+        },
+        "transcript": {
+          "en": "Remote cloud power-load switches trip air conditioning cleanly only when well-tested — black-box load-shedding shocks elders in desert afternoons.",
+          "es": "Cortes remotos automáticos de climatización sorprenden a mayores en tardes desérticas si carecen de aviso claro.",
+          "ar": "تُفاجئ عمليات فصل أحمال التبريد الآلية دون تنبيه واضح كبارَ السن في ذروة حر الظهيرة."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do Saudi desalination plants, desert cities, and oasis canals stay calm through 50C heat and sudden wadi rain?",
+          "es": "¿Cómo resisten desalinizadoras, ciudades desérticas y oasis saudíes calores de 50°C y lluvias súbitas?",
+          "ar": "كيف تصمد محطات التحلية ومدن الصحراء وقنوات الواحات أمام حرارة الخمسين وسيول الأودية؟"
+        },
+        "transcript": {
+          "en": "How do Saudi desalination plants, desert cities, and oasis canals stay calm through 50C heat and sudden wadi rain?",
+          "es": "¿Cómo resisten desalinizadoras, ciudades desérticas y oasis saudíes calores de 50°C y lluvias súbitas?",
+          "ar": "كيف تصمد محطات التحلية ومدن الصحراء وقنوات الواحات أمام حرارة الخمسين وسيول الأودية؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Require manual mechanical valve overrides at coastal desalination & water reservoirs.",
+              "es": "Exigir válvulas mecánicas manuales en plantas desalinizadoras y embalses costeros.",
+              "ar": "إلزام صمامات تجاوز ميكانيكية يدوية في محطات التحلية وخزانات المياه."
+            },
+            "light": "Capability",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Enforce SASO high-efficiency insulation and solar shading reducing peak cooling load.",
+              "es": "Aplicar aislamiento eficiente SASO y sombreado solar reduciendo picos térmicos.",
+              "ar": "تطبيق عزل ساسو العالي الكفاءة والتظليل الشمسي لتقليل أحمال التبريد."
+            },
+            "light": "Foresight",
+            "shadow": "Power"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Broadcast NCM wadi flood & dust alerts loudly across highway signs, radio, and SMS.",
+              "es": "Difundir alertas NCM de crecida y polvo en paneles viales, radio FM y SMS.",
+              "ar": "بث تحذيرات السيول والغبار من الأرصاد على لوحات الطرق والإذاعة والرسائل."
+            },
+            "light": "Clarity",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Pairing Red Sea water engineering with SASO insulation thrift and Al-Ahsa oasis wisdom stabilizes extreme desert seasons.",
+          "es": "Unir ingeniería hídrica del Mar Rojo con eficiencia térmica SASO y sabiduría de Al-Ahsa estabiliza estaciones extremas.",
+          "ar": "يحفظ اقتران هندسة التحلية بكفاءة العزل وحكمة واحات الأحساء استقرارَ المواسم الصحراوية القاسية."
+        },
+        "actionCardTitle": {
+          "en": "Follow desert weather & appliance efficiency at NCM & SASO",
+          "es": "Consulta clima oficial y eficiencia térmica en ncm.gov.sa y saso.gov.sa",
+          "ar": "تابع الأرصاد وكفاءة الطاقة عبر NCM وSASO"
+        },
+        "actionCardStep": {
+          "en": "Check NCM storm and heatwave warnings at ncm.gov.sa and home cooling efficiency labels via saso.gov.sa.",
+          "es": "Revisa alertas térmicas en ncm.gov.sa y etiquetas de eficiencia de refrigeración en el portal saso.gov.sa.",
+          "ar": "راجع تحذيرات الحر والعواصف في ncm.gov.sa وبطاقات كفاءة التبريد المنزلية عبر saso.gov.sa."
+        },
+        "pledgeLabel": {
+          "en": "I'll back passive shade, efficient cooling & NCM alerts",
+          "es": "Apoyaré sombra pasiva, eficiencia térmica y alertas NCM",
+          "ar": "سأدعم التظليل وكفاءة التبريد وإنذارات الأرصاد"
+        },
+        "transcript": {
+          "en": "Pairing Red Sea water engineering with SASO insulation thrift and Al-Ahsa oasis wisdom stabilizes extreme desert seasons.",
+          "es": "Unir ingeniería hídrica del Mar Rojo con eficiencia térmica SASO y sabiduría de Al-Ahsa estabiliza estaciones extremas.",
+          "ar": "يحفظ اقتران هندسة التحلية بكفاءة العزل وحكمة واحات الأحساء استقرارَ المواسم الصحراوية القاسية."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "NCM weather forecasting and SASO thermal efficiency standards actively protect urban grids across the Kingdom today.",
+          "es": "Pronósticos NCM y normas de eficiencia SASO protegen hoy activamente las redes eléctricas urbanas.",
+          "ar": "تحمي توقعات الأرصاد ومعايير كفاءة ساسو اليوم شبكات المدن والمنازل في أنحاء المملكة."
+        },
+        "observedMetric": null,
+        "source": "NCM Extreme Weather & Wadi Advisories",
+        "sourceUrl": "https://ncm.gov.sa/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "NCM Extreme Weather & Wadi Advisories",
+          "url": "https://ncm.gov.sa/",
+          "note": "Protecting coastal towns, mountain roads, and pilgrims during seasonal shifts."
+        },
+        {
+          "title": "SASO Energy Efficiency & Grid Thrift",
+          "url": "https://www.saso.gov.sa/",
+          "note": "Slashing summer peak air-conditioning stress through mandatory hardware standards."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Saudi Arabia civic & scholarly review",
+        "es": "Abierto a revisión cívica en Saudi Arabia",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Saudi Arabia"
+      },
+      "status": "review_open"
+    }
+  }
+}

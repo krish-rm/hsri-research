@@ -1,0 +1,976 @@
+{
+  "iso": "ARM",
+  "countryName": "Armenia",
+  "countryTradition": {
+    "traditionLabel": {
+      "en": "Matenadaran Scribes, Tuff Stone & Khachkars",
+      "es": "Escribas del Matenadaran, toba y jachkares",
+      "ar": "مخطوطات ماتيناداران وحجر الطف والخاتشكار"
+    },
+    "era": "living",
+    "originRegion": {
+      "en": "Armenia",
+      "es": "Armenia",
+      "ar": "أرمينيا"
+    },
+    "originNote": {
+      "en": "Armenia pairs Matenadaran manuscript conservation, carved tuff-stone crafts, and Lake Sevan water care with Hydromet, Armstat, and WHO.",
+      "es": "Armenia une conservación de manuscritos en Matenadaran, cantería en toba y lago Sevan con Hidromet, Armstat y OMS.",
+      "ar": "تجمع أرمينيا صون مخطوطات ماتيناداران ونقش حجر الطف ورعاية بحيرة سيفان مع الأرصاد وأرمستات."
+    },
+    "sources": [
+      {
+        "title": "Hydrometeorology & Monitoring Center Armenia",
+        "url": "https://www.meteomonitoring.am/",
+        "note": "Publishing official weather, Lake Sevan water-level, and basin alerts."
+      },
+      {
+        "title": "Statistical Committee of Armenia (Armstat)",
+        "url": "https://www.armstat.am/",
+        "note": "Providing open marz demographic, agriculture, energy, and municipal records."
+      },
+      {
+        "title": "WHO Armenia Health Overview",
+        "url": "https://www.who.int/countries/arm",
+        "note": "Supporting primary rural outpatient care and cold-season readiness."
+      }
+    ]
+  },
+  "domains": {
+    "mysteries": {
+      "id": "arm-mysteries",
+      "door": "mysteries",
+      "icon": "chalkboard",
+      "doorTitle": {
+        "en": "Open Problems",
+        "es": "Problemas Abiertos",
+        "ar": "مشكلات مفتوحة"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Matenadaran Scribes, Tuff Stone & Khachkars",
+        "es": "Escribas del Matenadaran, toba y jachkares",
+        "ar": "مخطوطات ماتيناداران وحجر الطف والخاتشكار"
+      },
+      "chipTitle": {
+        "en": "Verify Lake Sevan levels, snow & quakes via Hydromet & Armstat",
+        "es": "Validar nivel del Sevan, nieve y datos en Hidromet y Armstat",
+        "ar": "التحقق من منسوب سيفان والثلوج عبر الأرصاد وأرمستات"
+      },
+      "title": {
+        "en": "Highland Sevan Physics: gauged snow and stone truth",
+        "es": "Física del lago Sevan: nieve y nivel medidos",
+        "ar": "فيزياء هضبة سيفان: قياس الثلوج والبحيرة بدقة"
+      },
+      "summary": {
+        "en": "Lake Sevan seasonal balance across Gegharkunik, highland spring thaw in Ararat Valley, and seismic ridges demand clean verified gauges.",
+        "es": "El balance del lago Sevan, deshielos en el valle de Ararat y crestas sísmicas exigen mediciones verificadas.",
+        "ar": "يتطلب توازن بحيرة سيفان وذوبان ثلوج سهل أرارات والمرتفعات الزلزالية قراءاتٍ حوضيةً دقيقة."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Regional Coverage (2 of 4 baseline pillars tracked in Armenia); comprehensive empirical readiness scoring awaits testing.",
+        "es": "Cobertura regional (2 de 4 pilares base observados en Armenia); la nota empírica integral aguarda evaluación.",
+        "ar": "تغطية إقليمية (ركيزتان من أربع في أرمينيا)؛ والتقييم الشامل ينتظر الدراسة الكاملة."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "discernment",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "Hydromet Lake Sevan & marz watches paired with Armstat open data",
+          "es": "Observación de Hidromet en el lago Sevan junto a registros marz de Armstat",
+          "ar": "مراقبة الأرصاد لمنسوب بحيرة سيفان مع سجلات المحافظات في أرمستات"
+        },
+        "safeguardChecklistIdx": 2
+      },
+      "atlasRefs": [
+        "SC-06",
+        "SC-14"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto reads an official Lake Sevan level briefing at meteomonitoring.am beside a Lori valley observer logging morning snow depth.",
+          "es": "Toto consulta el nivel oficial del lago Sevan en meteomonitoring.am junto a un observador midiendo nieve en Lori.",
+          "ar": "يقرأ توتو نشرة بحيرة سيفان الرسمية في meteomonitoring.am بجانب مراقب بوادي لوري يسجل عمق الثلج."
+        },
+        "totoLine": {
+          "en": "Toto: Hydromet levels and valley depth matched cleanly.",
+          "es": "Toto: Medición Hidromet y dato de valle coincidieron.",
+          "ar": "توتو: تطابقت نشرة الأرصاد وقراءة الوادي بوضوح."
+        },
+        "transcript": {
+          "en": "Toto reads an official Lake Sevan level briefing at meteomonitoring.am beside a Lori valley observer logging morning snow depth.",
+          "es": "Toto consulta el nivel oficial del lago Sevan en meteomonitoring.am junto a un observador midiendo nieve en Lori.",
+          "ar": "يقرأ توتو نشرة بحيرة سيفان الرسمية في meteomonitoring.am بجانب مراقب بوادي لوري يسجل عمق الثلج."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Old hail-damage clips and unverified tremor screenshots jump across town chats before villagers open meteomonitoring.am.",
+          "es": "Videos viejos de granizo y capturas sísmicas dudosas corren antes de abrir meteomonitoring.am o armstat.am.",
+          "ar": "تسبق مقاطع البرد القديمة ولقطات الهزات غير المؤكدة تحقق الأهالي من موقع meteomonitoring.am."
+        },
+        "transcript": {
+          "en": "Old hail-damage clips and unverified tremor screenshots jump across town chats before villagers open meteomonitoring.am.",
+          "es": "Videos viejos de granizo y capturas sísmicas dudosas corren antes de abrir meteomonitoring.am o armstat.am.",
+          "ar": "تسبق مقاطع البرد القديمة ولقطات الهزات غير المؤكدة تحقق الأهالي من موقع meteomonitoring.am."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do Armenian hydrologists, highland farmers, and clinics verify Lake Sevan levels, hail, and cold alerts cleanly?",
+          "es": "¿Cómo verifican hidrólogos armenios, agricultores y clínicas el nivel del Sevan, granizo y heladas?",
+          "ar": "كيف يتحقق علماء المياه والمزارعون والعيادات في أرمينيا من منسوب سيفان والبرد والصقيع بدقة؟"
+        },
+        "transcript": {
+          "en": "How do Armenian hydrologists, highland farmers, and clinics verify Lake Sevan levels, hail, and cold alerts cleanly?",
+          "es": "¿Cómo verifican hidrólogos armenios, agricultores y clínicas el nivel del Sevan, granizo y heladas?",
+          "ar": "كيف يتحقق علماء المياه والمزارعون والعيادات في أرمينيا من منسوب سيفان والبرد والصقيع بدقة؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Cross-verify official Lake Sevan and mountain weather alerts at meteomonitoring.am.",
+              "es": "Contrastar alertas oficiales de tiempo y nivel del Sevan en meteomonitoring.am.",
+              "ar": "التحقق من تنبيهات الطقس ومنسوب بحيرة سيفان الرسمية عبر meteomonitoring.am."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Anchor regional water, demographic, and agricultural facts in tables at armstat.am.",
+              "es": "Sustentar cifras regionales hídricas, agrícolas y de población en tablas de armstat.am.",
+              "ar": "الاستناد في معطيات المياه والزراعة والسكان إلى جداول armstat.am."
+            },
+            "light": "Wisdom",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Preserve district hydro-station observers and village stone canal caretakers.",
+              "es": "Conservar observadores de estaciones locales y cuidadores de acequias empedradas.",
+              "ar": "صون مراقبي المحطات المحلية وحراس القنوات الحجرية بالقرى."
+            },
+            "light": "Foresight",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Uniting meteomonitoring.am bulletins with Armstat baselines and district weather observers stops storm rumors immediately.",
+          "es": "Unir boletines de meteomonitoring.am con tablas de armstat.am y observadores locales corta rumores de raíz.",
+          "ar": "يقطع ربط نشرات meteomonitoring.am بجداول armstat.am ومراقبي المناطق الشائعاتِ فوراً."
+        },
+        "actionCardTitle": {
+          "en": "Verify Hydromet Sevan data & Armstat baselines",
+          "es": "Consulta alertas en meteomonitoring.am y Armstat",
+          "ar": "تحقق من نشرات الأرصاد وأرقام أرمستات الرسمية"
+        },
+        "actionCardStep": {
+          "en": "Check current basin and Lake Sevan reports on meteomonitoring.am alongside regional series at armstat.am.",
+          "es": "Revisa boletines de cuenca y lago Sevan en meteomonitoring.am junto a series en armstat.am.",
+          "ar": "راجع تقارير الأحواض وبحيرة سيفان في meteomonitoring.am مع سلاسل armstat.am."
+        },
+        "pledgeLabel": {
+          "en": "I'll verify Sevan & weather notices at Hydromet first",
+          "es": "Confirmaré avisos climáticos y del Sevan en Hidromet",
+          "ar": "سأتحقق من تنبيهات الطقس وسيفان من الأرصاد أولاً"
+        },
+        "transcript": {
+          "en": "Uniting meteomonitoring.am bulletins with Armstat baselines and district weather observers stops storm rumors immediately.",
+          "es": "Unir boletines de meteomonitoring.am con tablas de armstat.am y observadores locales corta rumores de raíz.",
+          "ar": "يقطع ربط نشرات meteomonitoring.am بجداول armstat.am ومراقبي المناطق الشائعاتِ فوراً."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Armenia's Hydromet center, Armstat marz releases, and WHO health coordination keep public hazard verification open today.",
+          "es": "Hidromet, Armstat y la coordinación sanitaria OMS mantienen abierta hoy la verificación pública.",
+          "ar": "تتيح مراكز الأرصاد وإحصاءات أرمستات والتنسيق الصحي التحققَ العام المفتوح اليوم."
+        },
+        "observedMetric": null,
+        "source": "Hydrometeorology & Monitoring Center",
+        "sourceUrl": "https://www.meteomonitoring.am/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "Hydrometeorology & Monitoring Center",
+          "url": "https://www.meteomonitoring.am/",
+          "note": "Monitoring Lake Sevan levels, highland weather, and basin hydrology."
+        },
+        {
+          "title": "Statistical Committee of Armenia",
+          "url": "https://www.armstat.am/",
+          "note": "Publishing marz agriculture, utility, and demographic statistics."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Armenia civic & scholarly review",
+        "es": "Abierto a revisión cívica en Armenia",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Armenia"
+      },
+      "status": "review_open"
+    },
+    "gadgets": {
+      "id": "arm-gadgets",
+      "door": "gadgets",
+      "icon": "pocket",
+      "doorTitle": {
+        "en": "Everyday Technologies",
+        "es": "Tecnologías Cotidianas",
+        "ar": "تقنيات يومية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Matenadaran Scribes, Tuff Stone & Khachkars",
+        "es": "Escribas del Matenadaran, toba y jachkares",
+        "ar": "مخطوطات ماتيناداران وحجر الطف والخاتشكار"
+      },
+      "chipTitle": {
+        "en": "Keep clinic solar cold-chains, Dram cash & spring cisterns",
+        "es": "Frío solar clínico, efectivo Dram y agua de manantial segura",
+        "ar": "استمرار تبريد العيادات والدرام النقدي والينابيع بثبات"
+      },
+      "title": {
+        "en": "Highland Tuff Clinics & Dram Cash: subzero peace",
+        "es": "Clínicas en toba y efectivo Dram: calma invernal",
+        "ar": "عيادات الحجر والدرام النقدي: ثبات في البرد القارس"
+      },
+      "summary": {
+        "en": "Mobile wallets speed through Yerevan and Gyumri, while winter blizzards across Syunik and Shirak test high-elevation feeders.",
+        "es": "Pagos móviles avanzan en Ereván y Gyumri, pero ventiscas en Syunik y Shirak exigen redes de altura.",
+        "ar": "تتسارع المحافظ الرقمية في يريفان وغيومري، بينما تختبر عواصف الثلج في سيونيك وشيراك الشبكات المرتفعة."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Health-post solar batteries, Armenian Dram banknotes, printed clinical logs, and deep volcanic tuff stores preserve cold-winter steadiness.",
+        "es": "Baterías clínicas, billetes Dram AMD, fichas en papel y frescos almacenes de piedra toba cuidan el invierno.",
+        "ar": "تحفظ بطاريات العيادات وأوراق الدرام النقدية والسجلات الورقية ومخازن حجر الطف الباردة الدفء والدواء."
+      },
+      "shadowTag": "Dependence",
+      "binding": {
+        "primary": "t_half",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "Clinic solar-battery packs, AMD banknotes, and insulated tuff pantries",
+          "es": "Baterías solares en postas, efectivo AMD y despensas aisladas de piedra toba",
+          "ar": "بطاريات شمسية للعيادات ونقد AMD ومخازن الطف المعزولة"
+        },
+        "safeguardChecklistIdx": 0
+      },
+      "atlasRefs": [
+        "SC-19",
+        "SC-20"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto buys lavash with Dram cash in Dilijan while the clinic preserves cold insulin steady off rooftop solar packs.",
+          "es": "Toto compra pan lavash con billetes Dram en Dilijan mientras el centro preserva vacunas con su batería solar.",
+          "ar": "يشتري توتو خبز لافاش بأوراق الدرام في ديليجان بينما تحفظ العيادة الأنسولين ببطاريتها الشمسية."
+        },
+        "totoLine": {
+          "en": "Toto: Clinic batteries & Dram cash stayed crisp in snow.",
+          "es": "Toto: Batería médica y efectivo Dram rindieron limpio.",
+          "ar": "توتو: بطارية العيادة والدرام النقدي عملا بثبات في الثلج."
+        },
+        "transcript": {
+          "en": "Toto buys lavash with Dram cash in Dilijan while the clinic preserves cold insulin steady off rooftop solar packs.",
+          "es": "Toto compra pan lavash con billetes Dram en Dilijan mientras el centro preserva vacunas con su batería solar.",
+          "ar": "يشتري توتو خبز لافاش بأوراق الدرام في ديليجان بينما تحفظ العيادة الأنسولين ببطاريتها الشمسية."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Pure cloud tills and remote clinic portals strand mountain villages whenever high-pass icing interrupts cellular links.",
+          "es": "Cajas solo en nube y portales médicos remotos aíslan pueblos si el hielo corta enlaces de pasos altos.",
+          "ar": "تعطل صناديق الدفع السحابية والبوابات الطبية القرى الجبلية متى قطع الصقيع وصلات الهواتف."
+        },
+        "transcript": {
+          "en": "Pure cloud tills and remote clinic portals strand mountain villages whenever high-pass icing interrupts cellular links.",
+          "es": "Cajas solo en nube y portales médicos remotos aíslan pueblos si el hielo corta enlaces de pasos altos.",
+          "ar": "تعطل صناديق الدفع السحابية والبوابات الطبية القرى الجبلية متى قطع الصقيع وصلات الهواتف."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do towns across Shirak, Lori, and Syunik keep clinics warm, medicine chilled, and bread paid offline?",
+          "es": "¿Cómo mantienen pueblos de Shirak, Lori y Syunik clínicas cálidas, vacunas frías y pagos en invierno?",
+          "ar": "كيف تُبقي بلدات شيراك ولوري وسيونيك عياداتها دافئة والدواء بارداً والدفع متاحاً دون شبكة؟"
+        },
+        "transcript": {
+          "en": "How do towns across Shirak, Lori, and Syunik keep clinics warm, medicine chilled, and bread paid offline?",
+          "es": "¿Cómo mantienen pueblos de Shirak, Lori y Syunik clínicas cálidas, vacunas frías y pagos en invierno?",
+          "ar": "كيف تُبقي بلدات شيراك ولوري وسيونيك عياداتها دافئة والدواء بارداً والدفع متاحاً دون شبكة؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Equip every high-altitude outpatient station with insulated solar-battery cold backup.",
+              "es": "Dotar cada posta de altura con respaldo solar aislado y baterías para vacunas.",
+              "ar": "تزويد كل محطة صحية مرتفعة ببطاريات شمسية معزولة لحفظ اللقاحات."
+            },
+            "light": "Capability",
+            "shadow": "Control"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Keep Armenian Dram banknotes and printed medical cards accepted alongside phone payments.",
+              "es": "Conservar billetes Dram AMD y fichas clínicas impresas junto a pagos telefónicos.",
+              "ar": "إبقاء أوراق الدرام النقدية والملفات الورقية مقبولةً مع الدفع الهاتفي."
+            },
+            "light": "Fairness",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Preserve volcanic tuff cold-cellars and mountain gravity spring-water reservoirs.",
+              "es": "Preservar frescas bodegas en toba volcánica y reservas de manantial por gravedad.",
+              "ar": "صون أقبية حجر الطف البركاني وخزانات ينابيع الجبال الانسيابية."
+            },
+            "light": "Foresight",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Pairing insulated solar-battery clinics with Dram cash and volcanic tuff storage turns severe highland blizzards manageable.",
+          "es": "Unir clínicas solares aisladas con efectivo Dram y almacenes de toba domina las ventiscas sin sobresaltos.",
+          "ar": "يجعل اقتران بطاريات العيادات المعزولة بالدرام النقدي ومخازن الطف عواصفَ المرتفعات يسيرةً وآمنة."
+        },
+        "actionCardTitle": {
+          "en": "Keep paper medical card, Dram cash & storm reserves",
+          "es": "Guarda ficha impresa, efectivo Dram y reserva invernal",
+          "ar": "احتفظ بالملف الورقي والدرام النقدي واحتياط العواصف"
+        },
+        "actionCardStep": {
+          "en": "Check clinic cold-season support at who.int/countries/arm and regional infrastructure data at armstat.am.",
+          "es": "Revisa respaldo sanitario invernal en who.int/countries/arm y datos regionales en armstat.am.",
+          "ar": "راجع دعم العيادات في who.int/countries/arm وبيانات البنية التحتية في armstat.am."
+        },
+        "pledgeLabel": {
+          "en": "I'll back insulated clinic batteries & Dram cash",
+          "es": "Apoyaré baterías clínicas aisladas y efectivo Dram",
+          "ar": "سأدعم بطاريات العيادات المعزولة واستمرار الدرام النقدي"
+        },
+        "transcript": {
+          "en": "Pairing insulated solar-battery clinics with Dram cash and volcanic tuff storage turns severe highland blizzards manageable.",
+          "es": "Unir clínicas solares aisladas con efectivo Dram y almacenes de toba domina las ventiscas sin sobresaltos.",
+          "ar": "يجعل اقتران بطاريات العيادات المعزولة بالدرام النقدي ومخازن الطف عواصفَ المرتفعات يسيرةً وآمنة."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Armenia combines strong primary health logistics with thick thermal stone architecture and everyday winter household readiness today.",
+          "es": "Armenia une sólida logística sanitaria con arquitectura térmica de piedra y previsión invernal diaria hoy.",
+          "ar": "تجمع أرمينيا اللوجستيات الصحية الفعالة مع العمارة الحجرية العازلة وجاهزية الأسر شتاءً اليوم."
+        },
+        "observedMetric": null,
+        "source": "WHO Armenia Primary Health Support",
+        "sourceUrl": "https://www.who.int/countries/arm",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "WHO Armenia Primary Health Support",
+          "url": "https://www.who.int/countries/arm",
+          "note": "Supporting rural clinics, cold chains, and emergency care across marzes."
+        },
+        {
+          "title": "Armstat Regional Energy & Housing Tables",
+          "url": "https://www.armstat.am/",
+          "note": "Publishing municipal electricity, water, and rural clinic access figures."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Armenia civic & scholarly review",
+        "es": "Abierto a revisión cívica en Armenia",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Armenia"
+      },
+      "status": "review_open"
+    },
+    "epic": {
+      "id": "arm-epic",
+      "door": "epic",
+      "icon": "eye",
+      "doorTitle": {
+        "en": "Transformative Powers",
+        "es": "Poderes Transformadores",
+        "ar": "قدرات تحولية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Matenadaran Scribes, Tuff Stone & Khachkars",
+        "es": "Escribas del Matenadaran, toba y jachkares",
+        "ar": "مخطوطات ماتيناداران وحجر الطف والخاتشكار"
+      },
+      "chipTitle": {
+        "en": "Unite TUMO-style youth tech with orchard & stone craft clearly",
+        "es": "Unir jóvenes de TUMO, huertos y canteros con reglas claras",
+        "ar": "جمع شباب التقنية وبساتين المشمش وحرف الحجر بوضوح"
+      },
+      "title": {
+        "en": "Yerevan Tech & Valley Artisans: fair craft future",
+        "es": "Tecnología de Ereván y gremios de valle: futuro justo",
+        "ar": "تقنية يريفان وحرفيو الأودية: مستقبل عمل كريم"
+      },
+      "summary": {
+        "en": "Free youth engineering labs across Yerevan, Gyumri, and Vanadzor grow alongside apricot orchards, stone carvers, and wool weavers.",
+        "es": "Centros juveniles gratuitos en Ereván, Gyumri y Vanadzor conviven con huertos de albaricoque, canteros y telares.",
+        "ar": "تنمو معامل التقنية المجانية للشباب في يريفان وغيومري وفانادزور إلى جانب بساتين المشمش ونحاتي الحجر والنساجات."
+      },
+      "honestyLabel": "Possible soon",
+      "honestyNote": {
+        "en": "Regional Coverage (2 of 4 baseline pillars); clear Armenian written appeals and solar-water craft training lift every marz evenly.",
+        "es": "Cobertura regional (2 de 4 pilares); revisión clara en armenio y formación solar agrícola elevan cada provincia.",
+        "ar": "تغطية إقليمية (ركيزتان من أربع)؛ وتدعم المراجعة الواضحة بالأرمنية ومهارات الري الشمسي كل المحافظات."
+      },
+      "shadowTag": "Control",
+      "binding": {
+        "primary": "p8_post_labor",
+        "secondary": "governance",
+        "dependencyLabel": {
+          "en": "Clear Armenian human review paired with precision irrigation & stone trades",
+          "es": "Revisión clara en armenio junto a oficios de riego solar y cantería tradicional",
+          "ar": "مراجعة واضحة بالأرمنية مع مهارات الري الشمسي ونقش الحجر"
+        },
+        "safeguardChecklistIdx": 4
+      },
+      "atlasRefs": [
+        "SC-09",
+        "SC-12"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto watches Vanadzor robotics students build simple soil-moisture timers with Ararat apricot growers.",
+          "es": "Toto ve a estudiantes en Vanadzor armar sensores sencillos de humedad con fruticultores del Ararat.",
+          "ar": "يشاهد توتو طلبةً في فانادزور يبنون مجسات رطوبة مبسطة مع مزارعي المشمش في سهل أرارات."
+        },
+        "totoLine": {
+          "en": "Toto: Student moisture timers cut orchard water waste.",
+          "es": "Toto: Sensores estudiantiles ahorraron riego agrícola.",
+          "ar": "توتو: قلّصت مجسات الطلبة هدرَ مياه البساتين."
+        },
+        "transcript": {
+          "en": "Toto watches Vanadzor robotics students build simple soil-moisture timers with Ararat apricot growers.",
+          "es": "Toto ve a estudiantes en Vanadzor armar sensores sencillos de humedad con fruticultores del Ararat.",
+          "ar": "يشاهد توتو طلبةً في فانادزور يبنون مجسات رطوبة مبسطة مع مزارعي المشمش في سهل أرارات."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Opaque delivery-app bans and automated micro-loan filters sideline couriers and village workshops without clear Armenian review.",
+          "es": "Bloqueos automáticos y filtros crediticios apartan a repartidores y talleres sin revisión en armenio.",
+          "ar": "تُقصي حظورات المنصات الآلية ومرشحات القروض الموصلي والورش الريفية دون مراجعة واضحة بالأرمنية."
+        },
+        "transcript": {
+          "en": "Opaque delivery-app bans and automated micro-loan filters sideline couriers and village workshops without clear Armenian review.",
+          "es": "Bloqueos automáticos y filtros crediticios apartan a repartidores y talleres sin revisión en armenio.",
+          "ar": "تُقصي حظورات المنصات الآلية ومرشحات القروض الموصلي والورش الريفية دون مراجعة واضحة بالأرمنية."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How can Armenia turn open youth coding culture into durable rural livelihoods across every mountain valley?",
+          "es": "¿Cómo convierte Armenia sus centros técnicos juveniles en ingresos duraderos por cada valle?",
+          "ar": "كيف تحوّل أرمينيا ثقافة معامل الشباب إلى سبل عيش دائمة في كل الأودية الجبلية؟"
+        },
+        "transcript": {
+          "en": "How can Armenia turn open youth coding culture into durable rural livelihoods across every mountain valley?",
+          "es": "¿Cómo convierte Armenia sus centros técnicos juveniles en ingresos duraderos por cada valle?",
+          "ar": "كيف تحوّل أرمينيا ثقافة معامل الشباب إلى سبل عيش دائمة في كل الأودية الجبلية؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Link regional youth labs directly with apricot drip-irrigation, solar heat, and tuff masonry.",
+              "es": "Conectar centros juveniles locales con riego por goteo, calor solar y cantería en toba.",
+              "ar": "ربط معامل الشباب بمشاريع الري بالتنقيط والطاقة الشمسية ونقش حجر الطف."
+            },
+            "light": "Capability",
+            "shadow": "Power"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Enforce readable Armenian human review inside courier apps, trade portals, and small loans.",
+              "es": "Exigir revisión humana clara en armenio dentro de apps laborales y microcréditos rurales.",
+              "ar": "إلزام المراجعة البشرية الواضحة بالأرمنية في تطبيقات التوصيل والقروض الصغيرة."
+            },
+            "light": "Clarity",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Promote cooperative orchard cold-storage and drying hubs shared by village growers.",
+              "es": "Fomentar secaderos solares cooperativos y frío compartido entre productores aldeanos.",
+              "ar": "تشجيع المجففات الشمسية التعاونية وغرف التبريد المشتركة بين المزارعين."
+            },
+            "light": "Fairness",
+            "shadow": "Truth"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Pairing free Armenian youth tech labs with solar orchard craft and readable labor appeals anchors livelihoods across every marz.",
+          "es": "Unir centros juveniles con riego solar y apelación clara en armenio arraiga empleos dignos en todo el país.",
+          "ar": "يرسّخ الجمع بين معامل الشباب ومهارات البساتين الشمسية والتظلم الواضح بالأرمنية العملَ في كل محافظة."
+        },
+        "actionCardTitle": {
+          "en": "Support local craft skills & clear Armenian appeals",
+          "es": "Apoya oficios solares locales y revisión clara en armenio",
+          "ar": "ادعم المهارات الريفية ووضوح التظلم بالأرمنية"
+        },
+        "actionCardStep": {
+          "en": "Explore marz youth and farm labor series at armstat.am alongside basin seasonal calendars at meteomonitoring.am.",
+          "es": "Consulta estadísticas juveniles y agrarias por provincia en armstat.am y calendarios en meteomonitoring.am.",
+          "ar": "استكشف بيانات الشباب والزراعة في armstat.am وتقاويم الأحواض في meteomonitoring.am."
+        },
+        "pledgeLabel": {
+          "en": "I'll back readable Armenian appeals & valley craft labs",
+          "es": "Apoyaré revisión clara en armenio y talleres de oficio",
+          "ar": "سأدعم وضوح الاستئناف بالأرمنية ومعامل الحرف بالأودية"
+        },
+        "transcript": {
+          "en": "Pairing free Armenian youth tech labs with solar orchard craft and readable labor appeals anchors livelihoods across every marz.",
+          "es": "Unir centros juveniles con riego solar y apelación clara en armenio arraiga empleos dignos en todo el país.",
+          "ar": "يرسّخ الجمع بين معامل الشباب ومهارات البساتين الشمسية والتظلم الواضح بالأرمنية العملَ في كل محافظة."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Possible soon",
+        "reason": {
+          "en": "Regional TUMO-inspired engineering hubs, cooperative drying houses, and vocational masonry schools train mountain youth today.",
+          "es": "Centros técnicos regionales, cooperativas de secado y escuelas de cantería forman jóvenes en montaña hoy.",
+          "ar": "تُدرّب مراكز التقنية الإقليمية وتعاونيات التجفيف ومدارس الحجر الشبابَ في الجبال اليوم."
+        },
+        "observedMetric": null,
+        "source": "Armstat Regional Workforce & Agriculture",
+        "sourceUrl": "https://www.armstat.am/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "Armstat Regional Workforce & Agriculture",
+          "url": "https://www.armstat.am/",
+          "note": "Publishing marz youth training, farm cooperative, and craft figures."
+        },
+        {
+          "title": "Hydromet Agricultural Frost & Basin Alerts",
+          "url": "https://www.meteomonitoring.am/",
+          "note": "Supporting seasonal orchard planning and water allocation."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Armenia civic & scholarly review",
+        "es": "Abierto a revisión cívica en Armenia",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Armenia"
+      },
+      "status": "review_open"
+    },
+    "movie": {
+      "id": "arm-movie",
+      "door": "movie",
+      "icon": "frame",
+      "doorTitle": {
+        "en": "Culture & Creativity",
+        "es": "Cultura y Creatividad",
+        "ar": "الثقافة والإبداع"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Matenadaran Scribes, Tuff Stone & Khachkars",
+        "es": "Escribas del Matenadaran, toba y jachkares",
+        "ar": "مخطوطات ماتيناداران وحجر الطف والخاتشكار"
+      },
+      "chipTitle": {
+        "en": "Keep Matenadaran manuscripts, duduk & Khachkar makers named",
+        "es": "Proteger manuscritos del Matenadaran, duduk y maestros talladores",
+        "ar": "صون مخطوطات ماتيناداران والـدودوك ونحاتي الخاتشكار بأسمائهم"
+      },
+      "title": {
+        "en": "Matenadaran & Duduk: centuries of craft credited",
+        "es": "Matenadaran y duduk: siglos de oficio con nombre",
+        "ar": "ماتيناداران والدودوك: قرون من التراث الموثق"
+      },
+      "summary": {
+        "en": "Ancient Matenadaran parchment science in Yerevan meets apricot-wood duduk melodies and lacework woven by town guilds.",
+        "es": "La ciencia del pergamino en el Matenadaran se une al duduk de albaricoquero y al encaje de antiguos talleres.",
+        "ar": "تلتقي علوم صون الرقوق في ماتيناداران مع نغم الدودوك المصنوع من خشب المشمش ونقوش التطريز التقليدي."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Open Mesropian Armenian typography reserves, offline school books, and explicit artisan-guild credits check synthetic copying fairly.",
+        "es": "Fuentes armenias abiertas, libros escolares locales y crédito a maestros talladores frenan copias sin origen.",
+        "ar": "تحفظ الخطوط الأرمنية المفتوحة والكتب المدرسية المحلية وذكر الحرفيين والمطرزات الذاكرةَ من الاستنساخ الأعمى."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "governance",
+        "secondary": "discernment",
+        "dependencyLabel": {
+          "en": "Offline Armenian open texts plus named Khachkar and duduk master credits",
+          "es": "Textos armenios abiertos sin conexión y crédito a maestros de jachkar y duduk",
+          "ar": "نصوص أرمنية مفتوحة دون إنترنت مع ذكر أساتذة الخاتشكار والدودوك"
+        },
+        "safeguardChecklistIdx": 3
+      },
+      "atlasRefs": [
+        "SC-16",
+        "SC-17"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto listens to a duduk carver tune apricot wood in Ashtarak beside printed Armenian-script manuscript guides.",
+          "es": "Toto ve a un artesano afinar un duduk de albaricoquero en Ashtarak junto a guías impresas de grafía armenia.",
+          "ar": "يشاهد توتو صانع دودوك يضبط خشب المشمش في أشتاراك بجانب أدلة مطبوعة بالخط الأرمني."
+        },
+        "totoLine": {
+          "en": "Toto: Carved craft & script heritage stayed named cleanly.",
+          "es": "Toto: Madera, piedra y escritura conservaron su autoría.",
+          "ar": "توتو: بقي النحت والخط الأرمني منسوبين لأهلهما."
+        },
+        "transcript": {
+          "en": "Toto listens to a duduk carver tune apricot wood in Ashtarak beside printed Armenian-script manuscript guides.",
+          "es": "Toto ve a un artesano afinar un duduk de albaricoquero en Ashtarak junto a guías impresas de grafía armenia.",
+          "ar": "يشاهد توتو صانع دودوك يضبط خشب المشمش في أشتاراك بجانب أدلة مطبوعة بالخط الأرمني."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Stock music engines imitate warm duduk timbre and Armenian stone cross patterns without crediting master carvers or marzes.",
+          "es": "Motores de audio imitan el duduk y grecas de piedra sin citar maestros talladores, músicos ni provincias.",
+          "ar": "تُحاكي أدوات الموسيقى نبرة الدودوك وزخارف الحجر دون ذكر الحرفيين والمحافظات."
+        },
+        "transcript": {
+          "en": "Stock music engines imitate warm duduk timbre and Armenian stone cross patterns without crediting master carvers or marzes.",
+          "es": "Motores de audio imitan el duduk y grecas de piedra sin citar maestros talladores, músicos ni provincias.",
+          "ar": "تُحاكي أدوات الموسيقى نبرة الدودوك وزخارف الحجر دون ذكر الحرفيين والمحافظات."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How does Armenia safeguard Mesropian texts, Khachkar stone geometry, and duduk makers from uncredited imitation?",
+          "es": "¿Cómo resguarda Armenia manuscritos, geometría del jachkar y lutieres del duduk ante copias sin crédito?",
+          "ar": "كيف تحفظ أرمينيا مخطوطات ماتيناداران وزخارف الخاتشكار وصناع الدودوك من النسخ دون إسناد؟"
+        },
+        "transcript": {
+          "en": "How does Armenia safeguard Mesropian texts, Khachkar stone geometry, and duduk makers from uncredited imitation?",
+          "es": "¿Cómo resguarda Armenia manuscritos, geometría del jachkar y lutieres del duduk ante copias sin crédito?",
+          "ar": "كيف تحفظ أرمينيا مخطوطات ماتيناداران وزخارف الخاتشكار وصناع الدودوك من النسخ دون إسناد؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Keep open Armenian-script textbooks, literature, and dialect glossaries accessible offline.",
+              "es": "Mantener libros escolares, literatura y glosarios dialectales armenios sin conexión.",
+              "ar": "إتاحة الكتب المدرسية والأدب ومعاجم اللهجات الأرمنية دون اتصال بالشبكة."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Credit the exact Khachkar carver, duduk maker, and marz guild wherever work appears.",
+              "es": "Citar exactamente al tallador de jachkar, lutier de duduk y gremio regional en cada obra.",
+              "ar": "ذكر نحات الخاتشكار وصانع الدودوك والنقابة الإقليمية في كل عرض أو استخدام."
+            },
+            "light": "Wisdom",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Preserve school parchment illumination, stone geometry, and weaving circles across towns.",
+              "es": "Conservar talleres escolares de caligrafía, geometría pétrea y bordado en cada pueblo.",
+              "ar": "صون ورش الخط الأرمني والهندسة الحجرية والتطريز بالمدارس."
+            },
+            "light": "Fairness",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Offline open Armenian libraries joined with named Khachkar, duduk, and lace artisan credits honor living craft properly.",
+          "es": "Bibliotecas armenias sin conexión junto al nombre de talladores, lutieres y bordadoras honran cada creación.",
+          "ar": "يكرّم اقتران المكتبات الأرمنية المفتوحة بذكر نحاتي الخاتشكار وصناع الدودوك المبدعينَ بعدل."
+        },
+        "actionCardTitle": {
+          "en": "Name Armenia marzes, Khachkar & script masters openly",
+          "es": "Cita siempre provincias armenias y maestros del oficio",
+          "ar": "اذكر المحافظات وأساتذة الخاتشكار والخط الأرمني"
+        },
+        "actionCardStep": {
+          "en": "Explore cultural museum and library statistics at armstat.am and community health notes via who.int/countries/arm.",
+          "es": "Consulta datos de bibliotecas y cultura en armstat.am y redes comunitarias en who.int/countries/arm.",
+          "ar": "تصفح إحصاءات الثقافة والمكتبات في armstat.am والملاحظات المجتمعية في who.int/countries/arm."
+        },
+        "pledgeLabel": {
+          "en": "I'll credit Armenian craft guilds & open texts",
+          "es": "Citaré gremios artesanos armenios y textos abiertos",
+          "ar": "سأنسب الحرف الأرمنية لنقاباتها وأعتمد النصوص المفتوحة"
+        },
+        "transcript": {
+          "en": "Offline open Armenian libraries joined with named Khachkar, duduk, and lace artisan credits honor living craft properly.",
+          "es": "Bibliotecas armenias sin conexión junto al nombre de talladores, lutieres y bordadoras honran cada creación.",
+          "ar": "يكرّم اقتران المكتبات الأرمنية المفتوحة بذكر نحاتي الخاتشكار وصناع الدودوك المبدعينَ بعدل."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Matenadaran manuscript labs, UNESCO Khachkar traditions, and vibrant provincial workshops keep Armenian letters living today.",
+          "es": "El Matenadaran, jachkares UNESCO y talleres provinciales mantienen vivas hoy las artes y letras armenias.",
+          "ar": "تحيي مختبرات ماتيناداران وتقاليد الخاتشكار والورش الإقليمية الحرفَ والآداب الأرمنية اليوم."
+        },
+        "observedMetric": null,
+        "source": "Armstat Education & Cultural Heritage",
+        "sourceUrl": "https://www.armstat.am/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "Armstat Education & Cultural Heritage",
+          "url": "https://www.armstat.am/",
+          "note": "Publishing marz libraries, heritage sites, and school language figures."
+        },
+        {
+          "title": "WHO Armenia Community & Well-Being",
+          "url": "https://www.who.int/countries/arm",
+          "note": "Documenting regional social resilience across communities."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Armenia civic & scholarly review",
+        "es": "Abierto a revisión cívica en Armenia",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Armenia"
+      },
+      "status": "review_open"
+    },
+    "world": {
+      "id": "arm-world",
+      "door": "world",
+      "icon": "lamp",
+      "doorTitle": {
+        "en": "Public Good",
+        "es": "Bien Público",
+        "ar": "الصالح العام"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Matenadaran Scribes, Tuff Stone & Khachkars",
+        "es": "Escribas del Matenadaran, toba y jachkares",
+        "ar": "مخطوطات ماتيناداران وحجر الطف والخاتشكار"
+      },
+      "chipTitle": {
+        "en": "Defend Lake Sevan water balance, Dilijan forests & soil cover",
+        "es": "Cuidar equilibrio del lago Sevan, bosques de Dilijan y suelo",
+        "ar": "حماية توازن بحيرة سيفان وغابات ديليجان والتربة"
+      },
+      "title": {
+        "en": "Lake Sevan & Dilijan Forests: highland water vault",
+        "es": "Lago Sevan y bosques de Dilijan: reserva de altura",
+        "ar": "بحيرة سيفان وغابات ديليجان: خزان الهضبة المائي"
+      },
+      "summary": {
+        "en": "High-altitude Lake Sevan, mossy Dilijan beech forests, and volcanic mountain springs anchor clean drinking water nationwide.",
+        "es": "El lago alpino Sevan, hayedos de Dilijan y manantiales volcánicos garantizan agua limpia en todo el país.",
+        "ar": "تؤمن بحيرة سيفان المرتفعة وغابات الزان في ديليجان والينابيع البركانية مياهَ شرب نقية للبلاد."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Guarded Sevan inflows, lined mountain farm canals, and Dilijan-Lori forest cover steady summer irrigation and city wells alike.",
+        "es": "Afluentes protegidos del Sevan, canales revestidos y bosques de Dilijan equilibran riegos y manantiales.",
+        "ar": "تُوازن روافد سيفان المحمية والقنوات المبطنة وغابات ديليجان ولوري الريَّ الصيفي ومخزون المدن."
+      },
+      "shadowTag": "Dependence",
+      "binding": {
+        "primary": "infrastructure",
+        "secondary": "discernment",
+        "dependencyLabel": {
+          "en": "Balanced Lake Sevan inflows, lined canals, and Dilijan beech-oak forests",
+          "es": "Afluentes equilibrados del Sevan, canales estancos y hayedos de Dilijan",
+          "ar": "روافد سيفان المتوازنة والقنوات المبطنة وغابات ديليجان"
+        },
+        "safeguardChecklistIdx": 1
+      },
+      "atlasRefs": [
+        "SC-14",
+        "SC-18"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto sees young rangers log clean spring temperatures under Dilijan beech trees flowing gently toward Sevan rivers.",
+          "es": "Toto ve a guardabosques medir agua fresca bajo hayas en Dilijan fluyendo limpia hacia los tributarios del Sevan.",
+          "ar": "يرى توتو حراس الغابات يقيسون نقاء المياه تحت أشجار زان ديليجان المتجهة نحو روافد سيفان."
+        },
+        "totoLine": {
+          "en": "Toto: Dilijan forest cover kept Sevan inflows cool.",
+          "es": "Toto: El bosque de Dilijan mantuvo frescos los tributarios.",
+          "ar": "توتو: حفظ غطاء غابات ديليجان برودةَ روافد سيفان."
+        },
+        "transcript": {
+          "en": "Toto sees young rangers log clean spring temperatures under Dilijan beech trees flowing gently toward Sevan rivers.",
+          "es": "Toto ve a guardabosques medir agua fresca bajo hayas en Dilijan fluyendo limpia hacia los tributarios del Sevan.",
+          "ar": "يرى توتو حراس الغابات يقيسون نقاء المياه تحت أشجار زان ديليجان المتجهة نحو روافد سيفان."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Over-drawing Sevan summer water through leaky open ditches warms shallow shores and triggers thick green algae blooms.",
+          "es": "Extraer demasiado del Sevan por acequias sin revestir recalienta orillas y provoca algas verdes densas.",
+          "ar": "يؤدي السحب المفرط من سيفان عبر قنوات مسربة إلى تدفئة الضفاف وتكاثر الطحالب الصيفية."
+        },
+        "transcript": {
+          "en": "Over-drawing Sevan summer water through leaky open ditches warms shallow shores and triggers thick green algae blooms.",
+          "es": "Extraer demasiado del Sevan por acequias sin revestir recalienta orillas y provoca algas verdes densas.",
+          "ar": "يؤدي السحب المفرط من سيفان عبر قنوات مسربة إلى تدفئة الضفاف وتكاثر الطحالب الصيفية."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How can Armenia safeguard Lake Sevan depth, stop canal seepage, and keep Dilijan and Lori hills densely forested?",
+          "es": "¿Cómo protege Armenia el nivel del lago Sevan, reduce fugas en acequias y cuida bosques de Dilijan?",
+          "ar": "كيف تحفظ أرمينيا عمق بحيرة سيفان وتمنع تسرب القنوات وتصون غابات ديليجان ولوري؟"
+        },
+        "transcript": {
+          "en": "How can Armenia safeguard Lake Sevan depth, stop canal seepage, and keep Dilijan and Lori hills densely forested?",
+          "es": "¿Cómo protege Armenia el nivel del lago Sevan, reduce fugas en acequias y cuida bosques de Dilijan?",
+          "ar": "كيف تحفظ أرمينيا عمق بحيرة سيفان وتمنع تسرب القنوات وتصون غابات ديليجان ولوري؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Follow open Hydromet Lake Sevan level limits strictly and line leaky irrigation ditches.",
+              "es": "Respetar topes diarios de nivel en meteomonitoring.am y revestir acequias con fugas.",
+              "ar": "الالتزام الصارم بحدود سيفان المعلنة في meteomonitoring.am وتبطين قنوات الري."
+            },
+            "light": "Foresight",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Expand native beech, oak, and fruit-buffer planting across Dilijan, Tavush, and Lori.",
+              "es": "Ampliar plantaciones nativas de haya, roble y frutales protectores entre Dilijan y Lori.",
+              "ar": "توسيع تشجير الزان والبلوط المحلي والأحزمة الشجرية في ديليجان وتافوش ولوري."
+            },
+            "light": "Capability",
+            "shadow": "Speed"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Publish monthly spring purity and water-quality reports openly via Hydromet and WHO.",
+              "es": "Publicar controles mensuales de pureza en ríos y agua potable junto a Hidromet y OMS.",
+              "ar": "نشر فحوص نقاء المياه ومراقبة الأنهار شهرياً بشفافية عبر الأرصاد والصحة."
+            },
+            "light": "Wisdom",
+            "shadow": "Control"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Strict Hydromet Sevan water limits paired with lined farm canals and healthy Dilijan forests protect highland water for generations.",
+          "es": "Límites claros del Sevan junto a acequias revestidas y bosques de Dilijan resguardan el agua para futuras décadas.",
+          "ar": "تحمي ضوابط سيفان المعلنة مع تبطين القنوات وحماية غابات ديليجان المياهَ الجبلية لأجيال قادمة."
+        },
+        "actionCardTitle": {
+          "en": "Track Sevan daily levels on meteomonitoring.am",
+          "es": "Consulta nivel del Sevan en meteomonitoring.am y OMS",
+          "ar": "تابع منسوب بحيرة سيفان يومياً في الأرصاد"
+        },
+        "actionCardStep": {
+          "en": "Monitor official Lake Sevan levels at meteomonitoring.am and water-access trends via armstat.am.",
+          "es": "Consulta nivel oficial del Sevan en meteomonitoring.am y uso hídrico en armstat.am.",
+          "ar": "راقب منسوب بحيرة سيفان في meteomonitoring.am واستخدام المياه الإقليمي في armstat.am."
+        },
+        "pledgeLabel": {
+          "en": "I'll back lined irrigation & Lake Sevan protection",
+          "es": "Apoyaré acequias revestidas y el equilibrio del lago Sevan",
+          "ar": "سأدعم تبطين القنوات وحماية توازن بحيرة سيفان"
+        },
+        "transcript": {
+          "en": "Strict Hydromet Sevan water limits paired with lined farm canals and healthy Dilijan forests protect highland water for generations.",
+          "es": "Límites claros del Sevan junto a acequias revestidas y bosques de Dilijan resguardan el agua para futuras décadas.",
+          "ar": "تحمي ضوابط سيفان المعلنة مع تبطين القنوات وحماية غابات ديليجان المياهَ الجبلية لأجيال قادمة."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Active Lake Sevan level tracking by Hydromet and reforestation partnerships across Tavush and Lori guard key watersheds today.",
+          "es": "El monitoreo diario del Sevan en Hidromet y reforestación en Tavush y Lori protegen cuencas clave hoy.",
+          "ar": "تحمي متابعة الأرصاد اليومية لبحيرة سيفان وإعادة التشجير في تافوش ولوري الأحواضَ الرئيسية اليوم."
+        },
+        "observedMetric": null,
+        "source": "Hydromet Lake Sevan Hydrology",
+        "sourceUrl": "https://www.meteomonitoring.am/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "Hydromet Lake Sevan Hydrology",
+          "url": "https://www.meteomonitoring.am/",
+          "note": "Publishing official Lake Sevan water elevation, inflows, and alerts."
+        },
+        {
+          "title": "Armstat Water & Forest Statistics",
+          "url": "https://www.armstat.am/",
+          "note": "Reporting regional freshwater use, forests, and environmental care."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Armenia civic & scholarly review",
+        "es": "Abierto a revisión cívica en Armenia",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Armenia"
+      },
+      "status": "review_open"
+    }
+  }
+}

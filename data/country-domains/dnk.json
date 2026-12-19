@@ -1,0 +1,971 @@
+{
+  "iso": "DNK",
+  "countryName": "Denmark",
+  "countryTradition": {
+    "traditionLabel": {
+      "en": "Højskole & Cooperative Wind Grid",
+      "es": "Højskole y red eólica cooperativa",
+      "ar": "مدرسة هوغسكول وشبكة الرياح التعاونية"
+    },
+    "era": "living",
+    "originRegion": {
+      "en": "Denmark",
+      "es": "Dinamarca",
+      "ar": "الدنمارك"
+    },
+    "originNote": {
+      "en": "Denmark blends cooperative wind-energy commons and open Energi Data transparency with Højskole face-to-face civic deliberation.",
+      "es": "Dinamarca une cooperativas eólicas y datos abiertos energéticos con la deliberación cívica presencial de las Højskoler.",
+      "ar": "تجمع الدنمارك بين تعاونيات طاقة الرياح وبيانات الشبكة المفتوحة وحوارات مدارس هوغسكول المدنية."
+    },
+    "sources": [
+      {
+        "title": "Danish Folk High Schools (Højskolerne)",
+        "url": "https://www.hojskolerne.dk/",
+        "note": "Living civic tradition of non-exam residential adult education and dialogue."
+      },
+      {
+        "title": "Energinet — Danish National Transmission Grid",
+        "url": "https://en.energinet.dk/",
+        "note": "Balances high renewable wind penetration across Denmark with open system data."
+      }
+    ]
+  },
+  "domains": {
+    "mysteries": {
+      "id": "dnk-mysteries",
+      "door": "mysteries",
+      "icon": "chalkboard",
+      "doorTitle": {
+        "en": "Open Problems",
+        "es": "Problemas Abiertos",
+        "ar": "مشكلات مفتوحة"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Højskole & Cooperative Wind Grid",
+        "es": "Højskole y red eólica cooperativa",
+        "ar": "مدرسة هوغسكول وشبكة الرياح التعاونية"
+      },
+      "chipTitle": {
+        "en": "Model offshore North Sea wind wakes without obscuring raw data",
+        "es": "Modelar estelas eólicas marinas sin ocultar datos crudos",
+        "ar": "نمذجة تيارات الرياح البحرية دون حجب البيانات الخام"
+      },
+      "title": {
+        "en": "North Sea wakes: wind forecasts open to local co-ops",
+        "es": "Estelas del Mar del Norte: pronósticos abiertos a cooperativas",
+        "ar": "تيارات بحر الشمال: توقعات رياح مفتوحة للتعاونيات"
+      },
+      "summary": {
+        "en": "Offshore turbine models squeeze extra megawatts from gusts — until small island wind co-ops cannot audit shadow losses.",
+        "es": "Modelos marinos optimizan ráfagas — hasta que cooperativas vecinas no pueden auditar pérdidas.",
+        "ar": "تحسّن النماذج البحرية إنتاج التوربينات — حتى تعجز التعاونيات المحلية عن تدقيق الفواقد."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Energinet publishes real-time Danish grid data today; cooperative oversight prevents black-box allocation.",
+        "es": "Energinet publica datos reales de red hoy; la auditoría abierta evita repartos opacos.",
+        "ar": "تنشر إينرجينت بيانات الشبكة اليوم، والتدقيق التعاوني يمنع القرارات المغلقة."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "discernment",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "Public literacy to cross-check automated energy forecasts against open grid datasets",
+          "es": "Capacidad ciudadana de contrastar pronósticos con datos abiertos de red",
+          "ar": "قدرة المواطنين على مقارنة التوقعات ببيانات الشبكة المفتوحة"
+        },
+        "safeguardChecklistIdx": 2
+      },
+      "atlasRefs": [
+        "SC-06",
+        "SC-18"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto forecasts North Sea wind gusts across thousands of blades, feeding islands steady clean power through winter squalls.",
+          "es": "Toto predice ráfagas del Mar del Norte y nutre islas con energía limpia en temporales.",
+          "ar": "يتنبأ توتو بهبات رياح بحر الشمال ليغذي الجزر بطاقة نظيفة طوال العواصف."
+        },
+        "totoLine": {
+          "en": "Toto: Wind wakes balanced.",
+          "es": "Toto: Vientos marinos equilibrados.",
+          "ar": "توتو: تيارات الرياح متوازنة."
+        },
+        "transcript": {
+          "en": "Toto forecasts North Sea wind gusts across thousands of blades, feeding islands steady clean power through winter squalls.",
+          "es": "Toto predice ráfagas del Mar del Norte y nutre islas con energía limpia en temporales.",
+          "ar": "يتنبأ توتو بهبات رياح بحر الشمال ليغذي الجزر بطاقة نظيفة طوال العواصف."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "A proprietary dispatch engine prioritizes large commercial arrays while coastal village turbines are curtailed with no readable explanation.",
+          "es": "Un despacho propietario prioriza grandes parques mientras recorta molinos vecinales sin explicar por qué.",
+          "ar": "يفضّل محرك التشغيل التجاري المحطات الكبرى ويخفض إنتاج توربينات القرى دون تفسير واضح."
+        },
+        "transcript": {
+          "en": "A proprietary dispatch engine prioritizes large commercial arrays while coastal village turbines are curtailed with no readable explanation.",
+          "es": "Un despacho propietario prioriza grandes parques mientras recorta molinos vecinales sin explicar por qué.",
+          "ar": "يفضّل محرك التشغيل التجاري المحطات الكبرى ويخفض إنتاج توربينات القرى دون تفسير واضح."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do energy algorithms keep small wind co-ops fairly informed?",
+          "es": "¿Cómo mantienen los algoritmos informadas a las cooperativas eólicas?",
+          "ar": "كيف تُبقي خوارزميات الطاقة التعاونيات المحلية مطلعة بعدل؟"
+        },
+        "transcript": {
+          "en": "How do energy algorithms keep small wind co-ops fairly informed?",
+          "es": "¿Cómo mantienen los algoritmos informadas a las cooperativas eólicas?",
+          "ar": "كيف تُبقي خوارزميات الطاقة التعاونيات المحلية مطلعة بعدل؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Publish open hourly turbine and grid curtailment logs on Energi Data Service.",
+              "es": "Publicar cada hora registros de red y recortes en abierto.",
+              "ar": "نشر سجلات الإنتاج والتخفيض ساعياً للعموم على بوابة البيانات."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Require readable civic explanations whenever local co-op turbines are paused.",
+              "es": "Exigir explicaciones claras al frenar turbinas cooperativas.",
+              "ar": "اشتراط تفسير واضح عند إيقاف توربينات التعاونيات المحلية."
+            },
+            "light": "Fairness",
+            "shadow": "Power"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Pair weather models with open physical anemometers at island harbors.",
+              "es": "Unir modelos climáticos con anemómetros abiertos en puertos.",
+              "ar": "ربط النماذج بمقاييس رياح محلية مفتوحة في الموانئ."
+            },
+            "light": "Capability",
+            "shadow": "Dependence"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Denmark's Energi Data Service keeps generation and grid numbers open so engineers, students, and local co-ops share one truth.",
+          "es": "Energi Data Service mantiene abiertos datos eléctricos para ingenieros, escuelas y cooperativas.",
+          "ar": "تُبقي بوابة البيانات الدنماركية أرقام الشبكة مفتوحة للمهندسين والطلاب والتعاونيات."
+        },
+        "actionCardTitle": {
+          "en": "Inspect one open public grid or utility dataset",
+          "es": "Explora un conjunto abierto de datos eléctricos",
+          "ar": "اطلع على قاعدة بيانات طاقة مفتوحة"
+        },
+        "actionCardStep": {
+          "en": "Open your national electricity grid dashboard and see how wind, solar, hydro, and imports balance in real time.",
+          "es": "Abre el panel público de tu red eléctrica y observa cómo se equilibran las fuentes hoy.",
+          "ar": "افتح لوحة شبكة الكهرباء الوطنية وراقب توازن المصادر فعلياً."
+        },
+        "pledgeLabel": {
+          "en": "I'll inspect open public utility datasets",
+          "es": "Consultar datos abiertos de servicios públicos",
+          "ar": "سأتابع بيانات المرافق العامة المفتوحة"
+        },
+        "transcript": {
+          "en": "Denmark's Energi Data Service keeps generation and grid numbers open so engineers, students, and local co-ops share one truth.",
+          "es": "Energi Data Service mantiene abiertos datos eléctricos para ingenieros, escuelas y cooperativas.",
+          "ar": "تُبقي بوابة البيانات الدنماركية أرقام الشبكة مفتوحة للمهندسين والطلاب والتعاونيات."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Energi Data Service and Energinet provide public real-time grid tables today.",
+          "es": "Energi Data Service y Energinet ofrecen datos abiertos en vivo hoy.",
+          "ar": "توفر إينرجينت وبوابة بيانات الطاقة جداول شبكة عامة مباشرة اليوم."
+        },
+        "observedMetric": null,
+        "source": "Energi Data Service (Open Energy Data)",
+        "sourceUrl": "https://energidataservice.dk/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "Energi Data Service (Open Energy Data)",
+          "url": "https://energidataservice.dk/",
+          "note": "Open hourly grid, wind, consumption, and balance tables for Denmark."
+        },
+        {
+          "title": "Energinet — System Operation & Research",
+          "url": "https://en.energinet.dk/",
+          "note": "Public transmission system operator publishing grid stability reports."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Denmark civic & scholarly review",
+        "es": "Abierto a revisión cívica en Denmark",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Denmark"
+      },
+      "status": "review_open"
+    },
+    "gadgets": {
+      "id": "dnk-gadgets",
+      "door": "gadgets",
+      "icon": "pocket",
+      "doorTitle": {
+        "en": "Everyday Technologies",
+        "es": "Tecnologías Cotidianas",
+        "ar": "تقنيات يومية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Højskole & Cooperative Wind Grid",
+        "es": "Højskole y red eólica cooperativa",
+        "ar": "مدرسة هوغسكول وشبكة الرياح التعاونية"
+      },
+      "chipTitle": {
+        "en": "Keep heat pumps and EV chargers working when cloud links drop",
+        "es": "Bombas de calor y cargadores activos sin conexión",
+        "ar": "تشغيل المضخات الحرارية والشواحن عند انقطاع السحابة"
+      },
+      "title": {
+        "en": "Home grid gear: local manual timers beside smart meters",
+        "es": "Equipos domésticos: temporizadores locales junto al medidor",
+        "ar": "أجهزة الشبكة المنزلية: مؤقتات محلية بجانب العداد الذكي"
+      },
+      "summary": {
+        "en": "Smart meters shift home heating to cheap wind hours — until a cloud server outage freezes EV chargers overnight.",
+        "es": "Contadores inteligentes aprovechan horas eólicas — hasta que una caída bloquea cargadores en casa.",
+        "ar": "تستغل العدادات الذكية ساعات الرياح الرخيصة — حتى يجمّد عطل سحابي الشواحن ليلاً."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Denmark passes 5/5 core safeguards with 1,200h offline continuity; local hardware fallbacks safeguard smart homes.",
+        "es": "Dinamarca cumple 5/5 salvaguardas y 1.200 h autónomas; mandos locales blindan el hogar.",
+        "ar": "تحقق الدنمارك 5/5 ضوابط مع 1200 ساعة صمود، والتحكم المحلي يحمي المنازل الذكية."
+      },
+      "shadowTag": "Dependence",
+      "binding": {
+        "primary": "t_half",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "Offline fallback timers and local controls for heat pumps, EV chargers, and smart meters",
+          "es": "Temporizadores locales de respaldo para bombas de calor y cargadores",
+          "ar": "مؤقتات احتياطية محلية للمضخات الحرارية وشواحن المركبات"
+        },
+        "safeguardChecklistIdx": 0
+      },
+      "atlasRefs": [
+        "SC-19",
+        "SC-20"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto schedules neighborhood district heat and car charging smoothly whenever North Sea winds peak.",
+          "es": "Toto ajusta calefacción vecinal y recarga de autos justo cuando sopla el viento del Mar del Norte.",
+          "ar": "ينظم توتو تدفئة الأحياء وشحن المركبات تلقائياً عند ذروة رياح بحر الشمال."
+        },
+        "totoLine": {
+          "en": "Toto: Smart home synced to wind.",
+          "es": "Toto: Hogar ajustado al viento.",
+          "ar": "توتو: المنزل متناغم مع الرياح."
+        },
+        "transcript": {
+          "en": "Toto schedules neighborhood district heat and car charging smoothly whenever North Sea winds peak.",
+          "es": "Toto ajusta calefacción vecinal y recarga de autos justo cuando sopla el viento del Mar del Norte.",
+          "ar": "ينظم توتو تدفئة الأحياء وشحن المركبات تلقائياً عند ذروة رياح بحر الشمال."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Remote app updates disable offline mode, leaving households unable to heat water manually when telecom towers pause.",
+          "es": "Actualizaciones remotas quitan el modo local y dejan hogares sin poder calentar agua sin red.",
+          "ar": "تعطل التحديثات البعيدة الوضع المحلي، فتتعذر تدفئة المياه يدوياً عند انقطاع الاتصالات."
+        },
+        "transcript": {
+          "en": "Remote app updates disable offline mode, leaving households unable to heat water manually when telecom towers pause.",
+          "es": "Actualizaciones remotas quitan el modo local y dejan hogares sin poder calentar agua sin red.",
+          "ar": "تعطل التحديثات البعيدة الوضع المحلي، فتتعذر تدفئة المياه يدوياً عند انقطاع الاتصالات."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "What rule keeps smart home energy tools working offline?",
+          "es": "¿Qué regla mantiene útiles los equipos energéticos sin conexión?",
+          "ar": "أي قاعدة تحفظ عمل أجهزة الطاقة المنزلية دون اتصال؟"
+        },
+        "transcript": {
+          "en": "What rule keeps smart home energy tools working offline?",
+          "es": "¿Qué regla mantiene útiles los equipos energéticos sin conexión?",
+          "ar": "أي قاعدة تحفظ عمل أجهزة الطاقة المنزلية دون اتصال؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Mandate physical bypass switches and local schedules on every heat pump.",
+              "es": "Exigir interruptores físicos y horarios locales en cada bomba.",
+              "ar": "إلزام وجود مفاتيح يدوية وجداول محلية في كل مضخة."
+            },
+            "light": "Capability",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Use open local protocols so towns never lock into one app vendor.",
+              "es": "Usar protocolos locales abiertos sin atarse a un único proveedor.",
+              "ar": "اعتماد بروتوكولات محلية مفتوحة دون احتكار مورد واحد."
+            },
+            "light": "Foresight",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Protect basic warm-home tariffs for renters without smart apps.",
+              "es": "Proteger tarifas accesibles para inquilinos sin aplicaciones.",
+              "ar": "حماية التعرفة الأساسية للمستأجرين دون الحاجة لتطبيقات."
+            },
+            "light": "Fairness",
+            "shadow": "Power"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Open standards and physical local buttons let Danish homes ride wind surplus cleanly without handing off manual comfort.",
+          "es": "Estándares abiertos y botones físicos permiten aprovechar energía limpia sin perder control.",
+          "ar": "تتيح المعايير المفتوحة والأزرار الفيزيائية الاستفادة من فائض الرياح دون فقدان التحكم."
+        },
+        "actionCardTitle": {
+          "en": "Verify offline controls on home heating or chargers",
+          "es": "Comprueba mandos sin red en tu calefacción",
+          "ar": "تحقق من عمل التدفئة أو الشاحن دون اتصال"
+        },
+        "actionCardStep": {
+          "en": "Check whether your thermostat, router, or charger still operates via physical buttons when Wi-Fi is off.",
+          "es": "Verifica si tu termostato o cargador funciona con botones físicos al apagar el Wi-Fi.",
+          "ar": "تأكد من إمكانية تشغيل منظم الحرارة أو الشاحن بالأزرار عند فصل الإنترنت."
+        },
+        "pledgeLabel": {
+          "en": "I'll verify physical controls on home tools",
+          "es": "Probaré mandos físicos en equipos de casa",
+          "ar": "سأختبر المفاتيح الفيزيائية لأجهزة منزلي"
+        },
+        "transcript": {
+          "en": "Open standards and physical local buttons let Danish homes ride wind surplus cleanly without handing off manual comfort.",
+          "es": "Estándares abiertos y botones físicos permiten aprovechar energía limpia sin perder control.",
+          "ar": "تتيح المعايير المفتوحة والأزرار الفيزيائية الاستفادة من فائض الرياح دون فقدان التحكم."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Denmark combines 50 days of grid resilience with growing focus on open smart-appliance standards.",
+          "es": "Dinamarca une 50 días de respaldo en red con estándares abiertos para equipos.",
+          "ar": "تجمع الدنمارك صمود 50 يوماً في الشبكة مع التوجه للمعايير المفتوحة."
+        },
+        "observedMetric": null,
+        "source": "Danish Agency for Digital Government",
+        "sourceUrl": "https://en.digst.dk/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "Danish Agency for Digital Government",
+          "url": "https://en.digst.dk/",
+          "note": "Sets public digital resilience and open standards across Danish public life."
+        },
+        {
+          "title": "Energinet — Flexible Demand & Home Heating",
+          "url": "https://en.energinet.dk/",
+          "note": "Guides resilient heat-pump and EV integration into the national grid."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Denmark civic & scholarly review",
+        "es": "Abierto a revisión cívica en Denmark",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Denmark"
+      },
+      "status": "review_open"
+    },
+    "epic": {
+      "id": "dnk-epic",
+      "door": "epic",
+      "icon": "eye",
+      "doorTitle": {
+        "en": "Transformative Powers",
+        "es": "Poderes Transformadores",
+        "ar": "قدرات تحولية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Højskole & Cooperative Wind Grid",
+        "es": "Højskole y red eólica cooperativa",
+        "ar": "مدرسة هوغسكول وشبكة الرياح التعاونية"
+      },
+      "chipTitle": {
+        "en": "Adapt flexicurity safety nets cleanly when AI speeds white-collar work",
+        "es": "Adaptar la flexiguridad al ritmo de tareas de oficina",
+        "ar": "مواءمة شبكة الأمان المرن مع تسارع العمل المكتبي"
+      },
+      "title": {
+        "en": "Flexicurity & Højskole: livelihood resilience in fast AI shifts",
+        "es": "Flexiguridad y Højskole: sostén laboral en cambios rápidos",
+        "ar": "الأمان المرن وهوغسكول: صمود سبل العيش مع التحولات"
+      },
+      "summary": {
+        "en": "Office and municipal software accelerates workflows overnight — until flexicurity funds test rapid sector-wide retraining.",
+        "es": "El software acelera oficinas públicas — hasta poner a prueba los fondos de reciclaje laboral.",
+        "ar": "تسرّع البرمجيات عمل المكاتب — حتى تُختبر صناديق إعادة التأهيل السريع على نطاق واسع."
+      },
+      "honestyLabel": "Possible soon",
+      "honestyNote": {
+        "en": "Denmark holds 5/5 core safeguards; post-automation livelihood elasticity (P8) remains its key focus.",
+        "es": "Dinamarca logra 5/5 salvaguardas; la elasticidad laboral futura es su reto central.",
+        "ar": "تحقق الدنمارك 5/5 ضوابط؛ وتبقى مرونة سوق العمل والميزانيات أبرز اختبار مستقبلي."
+      },
+      "shadowTag": "Power",
+      "binding": {
+        "primary": "p8_post_labor",
+        "secondary": "governance",
+        "dependencyLabel": {
+          "en": "Workforce retraining and municipal budget resilience as AI absorbs routine office roles",
+          "es": "Resiliencia laboral y municipal cuando la IA absorbe tareas de oficina",
+          "ar": "مرونة إعادة التأهيل والميزانيات البلدية عند أتمتة المهام المكتبية"
+        },
+        "safeguardChecklistIdx": 4
+      },
+      "atlasRefs": [
+        "SC-19",
+        "SC-23"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto relieves nurses and municipal caseworkers from repetitive paperwork, opening time for human counseling and care.",
+          "es": "Toto alivia formularios médicos y municipales, liberando horas para el trato humano directo.",
+          "ar": "يخفف توتو الأعباء الورقية عن الممرضات والموظفين لإتاحة وقت أطول للرعاية الإنسانية."
+        },
+        "totoLine": {
+          "en": "Toto: Paperwork eased.",
+          "es": "Toto: Trámites aliviados.",
+          "ar": "توتو: خُففت الأعمال الورقية."
+        },
+        "transcript": {
+          "en": "Toto relieves nurses and municipal caseworkers from repetitive paperwork, opening time for human counseling and care.",
+          "es": "Toto alivia formularios médicos y municipales, liberando horas para el trato humano directo.",
+          "ar": "يخفف توتو الأعباء الورقية عن الممرضات والموظفين لإتاحة وقت أطول للرعاية الإنسانية."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "When entry-level administrative and accounting jobs shrink simultaneously across regions, short retraining vouchers cannot replace deeper career transitions.",
+          "es": "Si caen a la vez empleos iniciales administrativos, cursos breves no bastan para la transición.",
+          "ar": "عندما تنكمش وظائف الإدارة المبتدئة في وقت واحد، لا تكفي الدورات القصيرة للانتقال المهني."
+        },
+        "transcript": {
+          "en": "When entry-level administrative and accounting jobs shrink simultaneously across regions, short retraining vouchers cannot replace deeper career transitions.",
+          "es": "Si caen a la vez empleos iniciales administrativos, cursos breves no bastan para la transición.",
+          "ar": "عندما تنكمش وظائف الإدارة المبتدئة في وقت واحد، لا تكفي الدورات القصيرة للانتقال المهني."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How does Denmark's flexicurity stay humane when entire task tiers automate?",
+          "es": "¿Cómo sigue siendo humana la flexiguridad al automatizarse tareas enteras?",
+          "ar": "كيف يحافظ الأمان المرن على طابعه الإنساني عند أتمتة مستويات عمل كاملة؟"
+        },
+        "transcript": {
+          "en": "How does Denmark's flexicurity stay humane when entire task tiers automate?",
+          "es": "¿Cómo sigue siendo humana la flexiguridad al automatizarse tareas enteras?",
+          "ar": "كيف يحافظ الأمان المرن على طابعه الإنساني عند أتمتة مستويات عمل كاملة؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Expand Højskole-style paid sabbatical learning alongside income insurance.",
+              "es": "Ampliar estancias pagas tipo Højskole junto al seguro laboral.",
+              "ar": "توسيع إجازات التعلم المدفوعة بجانب تأمين الدخل."
+            },
+            "light": "Fairness",
+            "shadow": "Power"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Keep union-employer dialogue central when deploying municipal automation.",
+              "es": "Mantener diálogo sindical y patronal antes de automatizar oficinas.",
+              "ar": "إبقاء الحوار النقابي والمجتمعي أساساً قبل أتمتة البلديات."
+            },
+            "light": "Wisdom",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Measure worker autonomy and service quality, not only speed per case.",
+              "es": "Medir calidad humana y autonomía, no solo velocidad por expediente.",
+              "ar": "قياس جودة الخدمة واستقلالية العامل لا السرعة وحدها."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Denmark's Højskole civic tradition and tripartite bargaining pair income protection with real space for adults to reflect, retrain, and steer work together.",
+          "es": "Las Højskoler y el pacto social unen protección de ingresos con tiempo real para reinventarse.",
+          "ar": "يجمع تقليد هوغسكول والحوار الثلاثي بين حماية الدخل وفسحة حقيقية للتعلم وتوجيه العمل."
+        },
+        "actionCardTitle": {
+          "en": "Learn how local worker or civic councils govern new tools",
+          "es": "Averigua cómo participan gremios o vecinos en nuevas herramientas",
+          "ar": "اعرف دور المجالس المهنية والمدنية في ضبط الأدوات الجديدة"
+        },
+        "actionCardStep": {
+          "en": "Ask at work or in a civic group what voice staff have when new automated software is introduced.",
+          "es": "Pregunta en tu trabajo o asociación qué voz tienen las personas al adoptar software automático.",
+          "ar": "اسأل في عملك أو جمعيتك عن دور الموظفين في تقييم أي برنامج آلي جديد."
+        },
+        "pledgeLabel": {
+          "en": "I'll advocate worker voice in workplace automation",
+          "es": "Defenderé la voz humana en cambios laborales",
+          "ar": "سأدعم صوت العاملين في تحولات العمل"
+        },
+        "transcript": {
+          "en": "Denmark's Højskole civic tradition and tripartite bargaining pair income protection with real space for adults to reflect, retrain, and steer work together.",
+          "es": "Las Højskoler y el pacto social unen protección de ingresos con tiempo real para reinventarse.",
+          "ar": "يجمع تقليد هوغسكول والحوار الثلاثي بين حماية الدخل وفسحة حقيقية للتعلم وتوجيه العمل."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Possible soon",
+        "reason": {
+          "en": "Denmark scores 1,200h offline resilience; active P8 flexicurity keeps transitions inclusive.",
+          "es": "Dinamarca logra 1.200 h autónomas; la flexiguridad activa sostiene transiciones justas.",
+          "ar": "تحقق الدنمارك صمود 1200 ساعة، والأمان المرن النشط يضمن عدالة الانتقال."
+        },
+        "observedMetric": null,
+        "source": "Danish Folk High Schools (Højskolerne)",
+        "sourceUrl": "https://www.hojskolerne.dk/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "Danish Folk High Schools (Højskolerne)",
+          "url": "https://www.hojskolerne.dk/",
+          "note": "Residential adult civic learning nurturing reflection and democratic renewal."
+        },
+        {
+          "title": "Danish Agency for Digital Government",
+          "url": "https://en.digst.dk/",
+          "note": "Coordinates human-centered public sector digital governance."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Denmark civic & scholarly review",
+        "es": "Abierto a revisión cívica en Denmark",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Denmark"
+      },
+      "status": "review_open"
+    },
+    "movie": {
+      "id": "dnk-movie",
+      "door": "movie",
+      "icon": "frame",
+      "doorTitle": {
+        "en": "Culture & Creativity",
+        "es": "Cultura y Creatividad",
+        "ar": "الثقافة والإبداع"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Højskole & Cooperative Wind Grid",
+        "es": "Højskole y red eólica cooperativa",
+        "ar": "مدرسة هوغسكول وشبكة الرياح التعاونية"
+      },
+      "chipTitle": {
+        "en": "Keep live Højskole debate and Danish cinema human-centered",
+        "es": "Mantener vivo el debate Højskole y el cine humano",
+        "ar": "إبقاء نقاش هوغسكول والسينما الدنماركية متمركزين حول الإنسان"
+      },
+      "title": {
+        "en": "Højskole dialogue: stories shared face to face in rooms",
+        "es": "Diálogo Højskole: historias compartidas cara a cara",
+        "ar": "حوار هوغسكول: حكايات تُروى وجهاً لوجه"
+      },
+      "summary": {
+        "en": "Personalized streams serve flawless scripts at home — until town halls and Højskole singing circles grow quiet.",
+        "es": "Flujos a medida ofrecen guiones en casa — hasta vaciar los coros y salones de encuentro.",
+        "ar": "تقدم المنصات قصصاً مفصلة لكل فرد في بيته — حتى تخلو القاعات من اللقاءات."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Algorithmic feeds already fragment attention today; Denmark's Højskole commons preserves shared public conversation.",
+        "es": "Los flujos ya fragmentan la atención hoy; las Højskoler sostienen el diálogo común.",
+        "ar": "تشتت الخوارزميات الانتباه اليوم، وتحفظ مدارس هوغسكول الحوار المشترك."
+      },
+      "shadowTag": "Dependence",
+      "binding": {
+        "primary": "discernment",
+        "secondary": "p8_post_labor",
+        "dependencyLabel": {
+          "en": "Shared human conversation and critical discernment against isolated synthetic feeds",
+          "es": "Conversación compartida y criterio propio frente a burbujas sintéticas",
+          "ar": "الحوار الإنساني المشترك والتمييز أمام الفقاعات الرقمية"
+        },
+        "safeguardChecklistIdx": 2
+      },
+      "atlasRefs": [
+        "SC-19",
+        "SC-20"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto restores historic silent cinema reels and translates Nordic plays so neighboring towns share festivals across borders.",
+          "es": "Toto restaura cine mudo y traduce teatro nórdico para compartir festivales entre ciudades vecinas.",
+          "ar": "يرمم توتو الأفلام الصامتة ويترجم المسرحيات لتبادل المهرجانات بين المدن المتجاورة."
+        },
+        "totoLine": {
+          "en": "Toto: Film festival subtitled.",
+          "es": "Toto: Festival subtitulado.",
+          "ar": "توتو: تُرجم المهرجان."
+        },
+        "transcript": {
+          "en": "Toto restores historic silent cinema reels and translates Nordic plays so neighboring towns share festivals across borders.",
+          "es": "Toto restaura cine mudo y traduce teatro nórdico para compartir festivales entre ciudades vecinas.",
+          "ar": "يرمم توتو الأفلام الصامتة ويترجم المسرحيات لتبادل المهرجانات بين المدن المتجاورة."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Tailored home streams make real neighbors seem messy and slow, draining local film clubs and Højskole discussion evenings.",
+          "es": "Las pantallas a medida hacen que los vecinos parezcan lentos y vacían los cineclubs locales.",
+          "ar": "تجعل الشاشات المخصصة الجيران يبدون بطيئين، فتفرغ نوادي السينما وأمسيات النقاش."
+        },
+        "transcript": {
+          "en": "Tailored home streams make real neighbors seem messy and slow, draining local film clubs and Højskole discussion evenings.",
+          "es": "Las pantallas a medida hacen que los vecinos parezcan lentos y vacían los cineclubs locales.",
+          "ar": "تجعل الشاشات المخصصة الجيران يبدون بطيئين، فتفرغ نوادي السينما وأمسيات النقاش."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do towns keep shared storytelling alive beside smart screens?",
+          "es": "¿Cómo mantienen vivos los pueblos los relatos compartidos?",
+          "ar": "كيف تحفظ المدن الحكايات المشتركة بجانب الشاشات الذكية؟"
+        },
+        "transcript": {
+          "en": "How do towns keep shared storytelling alive beside smart screens?",
+          "es": "¿Cómo mantienen vivos los pueblos los relatos compartidos?",
+          "ar": "كيف تحفظ المدن الحكايات المشتركة بجانب الشاشات الذكية؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Host screen-free civic storytelling and debate nights in libraries.",
+              "es": "Organizar noches de relato y debate sin pantallas en bibliotecas.",
+              "ar": "إقامة أمسيات حوار وحكي بلا شاشات في المكتبات."
+            },
+            "light": "Wisdom",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Ensure public broadcasters fund local human filmmakers and playwrights.",
+              "es": "Financiar cineastas y dramaturgos locales desde medios públicos.",
+              "ar": "دعم صانعي الأفلام والكتاب المحليين عبر الإعلام العام."
+            },
+            "light": "Fairness",
+            "shadow": "Power"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Credit every human contributor clearly alongside archival restorations.",
+              "es": "Acreditar claramente a cada persona en restauraciones de archivo.",
+              "ar": "توثيق أسماء المبدعين والمرممين بوضوح في الأرشيف."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Inspired by Grundtvig's living-word Højskole tradition, communities keep stories rooted by singing, watching, and debating together in one room.",
+          "es": "Inspirados en la tradición de la palabra viva, los vecinos mantienen relatos debatiendo en persona.",
+          "ar": "بإلهام من تقليد الكلمة الحية، يبقي الناس القصص متجذرة باللقاء والنقاش معاً."
+        },
+        "actionCardTitle": {
+          "en": "Join one live community film or discussion evening",
+          "es": "Asiste a una noche presencial de cine o charla",
+          "ar": "احضر أمسية سينما أو نقاش حية في مجتمعك"
+        },
+        "actionCardStep": {
+          "en": "Watch a documentary or talk over a book in person with neighbors rather than scrolling solo this week.",
+          "es": "Mira un documental o comenta un libro en persona con vecinos esta semana.",
+          "ar": "شاهد وثائقياً أو ناقش كتاباً وجهاً لوجه مع الجيران هذا الأسبوع."
+        },
+        "pledgeLabel": {
+          "en": "I'll prioritize live community storytelling",
+          "es": "Priorizaré encuentros presenciales de cultura",
+          "ar": "سأمنح الأولوية للقاءات الثقافية الحية"
+        },
+        "transcript": {
+          "en": "Inspired by Grundtvig's living-word Højskole tradition, communities keep stories rooted by singing, watching, and debating together in one room.",
+          "es": "Inspirados en la tradición de la palabra viva, los vecinos mantienen relatos debatiendo en persona.",
+          "ar": "بإلهام من تقليد الكلمة الحية، يبقي الناس القصص متجذرة باللقاء والنقاش معاً."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Denmark's Folk High Schools operate across the country today as screen-optional civic spaces.",
+          "es": "Las Escuelas Populares operan hoy en toda Dinamarca como espacios cívicos vivos.",
+          "ar": "تعمل مدارس هوغسكول في أنحاء الدنمارك اليوم كفضاءات مدنية حية."
+        },
+        "observedMetric": null,
+        "source": "Danish Folk High Schools (Højskolerne)",
+        "sourceUrl": "https://www.hojskolerne.dk/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "Danish Folk High Schools (Højskolerne)",
+          "url": "https://www.hojskolerne.dk/",
+          "note": "Living tradition of communal song, film, and face-to-face civic dialogue."
+        },
+        {
+          "title": "Danish Agency for Digital Government — Media & Society",
+          "url": "https://en.digst.dk/",
+          "note": "Public digital literacy and open civic infrastructure initiatives."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Denmark civic & scholarly review",
+        "es": "Abierto a revisión cívica en Denmark",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Denmark"
+      },
+      "status": "review_open"
+    },
+    "world": {
+      "id": "dnk-world",
+      "door": "world",
+      "icon": "lamp",
+      "doorTitle": {
+        "en": "Public Good",
+        "es": "Bien Público",
+        "ar": "الصالح العام"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Højskole & Cooperative Wind Grid",
+        "es": "Højskole y red eólica cooperativa",
+        "ar": "مدرسة هوغسكول وشبكة الرياح التعاونية"
+      },
+      "chipTitle": {
+        "en": "Keep citizen digital identity open and paper-backed in emergencies",
+        "es": "Mantener identidad digital con respaldo en papel",
+        "ar": "إبقاء الهوية الرقمية مفتوحة ومدعومة بسجلات ورقية"
+      },
+      "title": {
+        "en": "Digital government commons: easy portals with human desks",
+        "es": "Gobierno digital común: portales ágiles con atención humana",
+        "ar": "الحكومة الرقمية المشتركة: بوابات ميسرة ومكاتب بشرية"
+      },
+      "summary": {
+        "en": "Every Danish municipal service flows through one fast citizen login — until an outage or elderly resident needs an offline counter.",
+        "es": "Todo trámite fluye por un acceso rápido — hasta que un fallo o mayor necesita ventanilla física.",
+        "ar": "تنساب كل المعاملات عبر دخول رقمي سريع — حتى يحتاج مسن أو منقطع إلى شباك بشري."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Denmark leads Europe in digital government via MitID/Borger.dk; human support counters prevent exclusion.",
+        "es": "Dinamarca lidera el gobierno digital europeo; las ventanillas humanas evitan exclusiones.",
+        "ar": "تتصدر الدنمارك الحكومة الرقمية أوروبياً، وتمنع مكاتب الدعم البشري الإقصاء."
+      },
+      "shadowTag": "Control",
+      "binding": {
+        "primary": "governance",
+        "secondary": "t_half",
+        "dependencyLabel": {
+          "en": "Human-staffed municipal counters and offline fallback procedures for essential digital portals",
+          "es": "Ventanillas humanas y procedimientos sin conexión para portales públicos",
+          "ar": "مكاتب خدمة بشرية وإجراءات دون اتصال للبوابات الحكومية"
+        },
+        "safeguardChecklistIdx": 3
+      },
+      "atlasRefs": [
+        "SC-19",
+        "SC-20"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto streamlines municipal healthcare, childcare, and taxes in plain Danish, saving citizens weeks of waiting.",
+          "es": "Toto agiliza salud, guarderías e impuestos en lenguaje claro, ahorrando semanas de espera.",
+          "ar": "يبسّط توتو خدمات الصحة والرعاية والضرائب بلغة واضحة ليوفر أسابيع من الانتظار."
+        },
+        "totoLine": {
+          "en": "Toto: Public portal smooth.",
+          "es": "Toto: Portal público fluido.",
+          "ar": "توتو: البوابة العامة ميسرة."
+        },
+        "transcript": {
+          "en": "Toto streamlines municipal healthcare, childcare, and taxes in plain Danish, saving citizens weeks of waiting.",
+          "es": "Toto agiliza salud, guarderías e impuestos en lenguaje claro, ahorrando semanas de espera.",
+          "ar": "يبسّط توتو خدمات الصحة والرعاية والضرائب بلغة واضحة ليوفر أسابيع من الانتظار."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "An elderly baker loses mobile login access after a phone break and finds the local bank and town desk closed without an appointment.",
+          "es": "Un panadero mayor pierde el acceso móvil y encuentra el banco y la oficina cerrados sin cita.",
+          "ar": "يفقد خباز مسن هاتفه فيجد البنك ومكتب البلدية مغلقين دون حجز إلكتروني مسبق."
+        },
+        "transcript": {
+          "en": "An elderly baker loses mobile login access after a phone break and finds the local bank and town desk closed without an appointment.",
+          "es": "Un panadero mayor pierde el acceso móvil y encuentra el banco y la oficina cerrados sin cita.",
+          "ar": "يفقد خباز مسن هاتفه فيجد البنك ومكتب البلدية مغلقين دون حجز إلكتروني مسبق."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "What guarantees public services never lock out people without working apps?",
+          "es": "¿Qué garantiza que ningún servicio excluya a quien no tiene app?",
+          "ar": "ما الذي يضمن ألا تُقصي الخدمات العامة من لا يملك تطبيقاً عاملاً؟"
+        },
+        "transcript": {
+          "en": "What guarantees public services never lock out people without working apps?",
+          "es": "¿Qué garantiza que ningún servicio excluya a quien no tiene app?",
+          "ar": "ما الذي يضمن ألا تُقصي الخدمات العامة من لا يملك تطبيقاً عاملاً؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Guarantee walk-in human service desks and paper forms by law.",
+              "es": "Garantizar por ley ventanillas presenciales y formularios en papel.",
+              "ar": "ضمان مكاتب خدمة مباشرة ونماذج ورقية بقوة القانون."
+            },
+            "light": "Fairness",
+            "shadow": "Control"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Issue physical offline ID alternatives alongside digital logins.",
+              "es": "Emitir alternativas físicas de identidad junto al acceso digital.",
+              "ar": "إتاحة بدائل هوية مادية إلى جانب الدخول الرقمي."
+            },
+            "light": "Capability",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Publish error and accessibility audits of automated civic portals.",
+              "es": "Publicar auditorías de accesibilidad y fallos en portales públicos.",
+              "ar": "نشر تدقيقات الوصول والأخطاء للبوابات العامة علناً."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Denmark's digital governance model enforces clear accessibility and citizen help centers (borgerservice) so automation serves people, never replaces recourse.",
+          "es": "Los centros borgerservice aseguran atención humana y accesibilidad junto al portal digital.",
+          "ar": "تضمن مراكز خدمة المواطنين في الدنمارك الدعم البشري وإتاحة البدائل للجميع."
+        },
+        "actionCardTitle": {
+          "en": "Check offline public-service options in your town",
+          "es": "Conoce las opciones presenciales de trámites locales",
+          "ar": "تعرّف على خيارات المعاملات الحضورية في بلديتك"
+        },
+        "actionCardStep": {
+          "en": "Look up the phone number and walk-in hours of your local municipal service office so you know your offline backup.",
+          "es": "Anota el teléfono y horario presencial de tu oficina municipal como respaldo sin conexión.",
+          "ar": "دوّن رقم الهاتف وساعات الدوام لمكتب بلديتك كخيار احتياطي دون إنترنت."
+        },
+        "pledgeLabel": {
+          "en": "I'll support walk-in human desks alongside digital portals",
+          "es": "Apoyaré ventanillas presenciales junto a portales",
+          "ar": "سأدعم وجود مكاتب بشرية بجانب البوابات الرقمية"
+        },
+        "transcript": {
+          "en": "Denmark's digital governance model enforces clear accessibility and citizen help centers (borgerservice) so automation serves people, never replaces recourse.",
+          "es": "Los centros borgerservice aseguran atención humana y accesibilidad junto al portal digital.",
+          "ar": "تضمن مراكز خدمة المواطنين في الدنمارك الدعم البشري وإتاحة البدائل للجميع."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Digitaliseringsstyrelsen oversees both digital infrastructure and citizen exemption/support paths today.",
+          "es": "Digitaliseringsstyrelsen coordina hoy portales digitales y rutas presenciales de apoyo.",
+          "ar": "تشرف وكالة الحكومة الرقمية اليوم على البوابات ومسارات الدعم البشري معاً."
+        },
+        "observedMetric": null,
+        "source": "Danish Agency for Digital Government",
+        "sourceUrl": "https://en.digst.dk/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "Danish Agency for Digital Government",
+          "url": "https://en.digst.dk/",
+          "note": "Oversees national digital public infrastructure and inclusion safeguards."
+        },
+        {
+          "title": "Danish Folk High Schools — Civic Participation",
+          "url": "https://www.hojskolerne.dk/",
+          "note": "Strengthens inclusive democratic literacy across generations."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Denmark civic & scholarly review",
+        "es": "Abierto a revisión cívica en Denmark",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Denmark"
+      },
+      "status": "review_open"
+    }
+  }
+}

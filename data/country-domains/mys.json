@@ -1,0 +1,971 @@
+{
+  "iso": "MYS",
+  "countryName": "Malaysia",
+  "countryTradition": {
+    "traditionLabel": {
+      "en": "Musyawarah Kampung & OpenDOSM Commons",
+      "es": "Musyawarah malasio y datos OpenDOSM",
+      "ar": "مشاورة القرى وبيانات ماليزيا المفتوحة"
+    },
+    "era": "living",
+    "originRegion": {
+      "en": "Malaysia",
+      "es": "Malasia",
+      "ar": "ماليزيا"
+    },
+    "originNote": {
+      "en": "Malaysia pairs village Musyawarah consensus and Sarawak/Sabah biodiversity stewardship with OpenDOSM transparent statistics, MOHE research, and PNM archives.",
+      "es": "Malasia une el consenso vecinal Musyawarah y saberes de Borneo con estadísticas abiertas OpenDOSM, MOHE y archivos PNM.",
+      "ar": "تجمع ماليزيا بين المشاورة المحلية وحفظ التنوع الحيوي مع الإحصاءات المفتوحة والبحث الجامعي والمكتبة الوطنية."
+    },
+    "sources": [
+      {
+        "title": "Department of Statistics Malaysia (DOSM / OpenDOSM)",
+        "url": "https://www.dosm.gov.my/",
+        "note": "Publishing granular open socioeconomic, cost-of-living, and district data."
+      },
+      {
+        "title": "Perpustakaan Negara Malaysia (PNM)",
+        "url": "https://www.pnm.gov.my/",
+        "note": "Safeguarding Jawi manuscripts, hikayat classics, and multi-ethnic national archives."
+      }
+    ]
+  },
+  "domains": {
+    "mysteries": {
+      "id": "mys-mysteries",
+      "door": "mysteries",
+      "icon": "chalkboard",
+      "doorTitle": {
+        "en": "Open Problems",
+        "es": "Problemas Abiertos",
+        "ar": "مشكلات مفتوحة"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Musyawarah Kampung & OpenDOSM Commons",
+        "es": "Musyawarah malasio y datos OpenDOSM",
+        "ar": "مشاورة القرى وبيانات ماليزيا المفتوحة"
+      },
+      "chipTitle": {
+        "en": "Audit floods, tropical ecology, and AI models openly with DOSM & MOHE",
+        "es": "Auditar crecidas, ecología y ciencia en DOSM y MOHE",
+        "ar": "تدقيق نماذج الفيضانات والبيئة والبحث مع الإحصاء والجامعات"
+      },
+      "title": {
+        "en": "DOSM & Borneo Science: open data meeting monsoon ecology",
+        "es": "DOSM y Borneo: datos abiertos en ecología monzónica",
+        "ar": "الإحصاء والجامعات: بيانات مفتوحة تلاقي بيئة الرياح الموسمية"
+      },
+      "summary": {
+        "en": "East Coast northeast monsoon floods and Borneo peatland hydrology shift sharply — unverified forecasting apps misjudge sudden Pahang and Kelantan river rises.",
+        "es": "Monzones del este y turberas de Borneo cambian abruptamente — apps sin contraste yerran crecidas en Pahang y Kelantan.",
+        "ar": "تتغير فيضانات الساحل الشرقي ومستنقعات بورنيو فجأة — وتخطئ التطبيقات غير المدققة ارتفاع الأنهار."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Context-Only Coverage: 7 of 9 readiness flags are observed across Malaysia; Malaysia remains unrated pending empirical full-cohort benchmarking.",
+        "es": "Cobertura contextual: 7 de 9 señales observadas en Malasia; sin calificación numérica definitiva aún.",
+        "ar": "تغطية سياقية: رُصدت 7 من 9 إشارات جاهزية في ماليزيا، وتبقى دون درجة شاملة بانتظار القياس الكامل."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "discernment",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "OpenDOSM granular district series paired with university MOHE peer validation",
+          "es": "Series abiertas OpenDOSM unidas a validación académica universitaria en MOHE",
+          "ar": "سلاسل البيانات المفتوحة للمناطق مقترنة بالتدقيق الجامعي"
+        },
+        "safeguardChecklistIdx": 2
+      },
+      "atlasRefs": [
+        "SC-06",
+        "SC-14"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto checks an automated Kota Bharu flood alert beside transparent DOSM river-district logs and university hydrology peers.",
+          "es": "Toto coteja una alerta automática en Kota Bharu con registros distritales reales y pares hidrológicos universitarios.",
+          "ar": "يقارن توتو إنذار فيضانات في كوتا بهارو بالسجلات المحلية المفتوحة ومراجعة خبراء المياه بالجامعات."
+        },
+        "totoLine": {
+          "en": "Toto: University hydrology checked basin flood lag.",
+          "es": "Toto: Hidrólogos locales validaron retardo fluvial.",
+          "ar": "توتو: خبراء المياه فحصوا تأخر الفيضان."
+        },
+        "transcript": {
+          "en": "Toto checks an automated Kota Bharu flood alert beside transparent DOSM river-district logs and university hydrology peers.",
+          "es": "Toto coteja una alerta automática en Kota Bharu con registros distritales reales y pares hidrológicos universitarios.",
+          "ar": "يقارن توتو إنذار فيضانات في كوتا بهارو بالسجلات المحلية المفتوحة ومراجعة خبراء المياه بالجامعات."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Opaque socio-economic dashboards claim universal rural prosperity using national averages that erase Sabah interior and kampung realities.",
+          "es": "Paneles opacos presumen promedios nacionales borrando disparidades reales en aldeas del interior de Sabah y la costa.",
+          "ar": "تُخفي لوحات الأداء المبهمة الفوارق الحقيقية بين القرى النائية في صباح والمدن عبر متوسطات عامة."
+        },
+        "transcript": {
+          "en": "Opaque socio-economic dashboards claim universal rural prosperity using national averages that erase Sabah interior and kampung realities.",
+          "es": "Paneles opacos presumen promedios nacionales borrando disparidades reales en aldeas del interior de Sabah y la costa.",
+          "ar": "تُخفي لوحات الأداء المبهمة الفوارق الحقيقية بين القرى النائية في صباح والمدن عبر متوسطات عامة."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do Malaysian statisticians and scientists keep climate, peatland, and household data grounded cleanly?",
+          "es": "¿Cómo mantienen estadísticos y científicos malayos sus datos climáticos, agrarios y de hogares firmes?",
+          "ar": "كيف يحافظ الإحصائيون والعلماء الماليزيون على دقة بيانات المناخ والبيئة والأسر؟"
+        },
+        "transcript": {
+          "en": "How do Malaysian statisticians and scientists keep climate, peatland, and household data grounded cleanly?",
+          "es": "¿Cómo mantienen estadísticos y científicos malayos sus datos climáticos, agrarios y de hogares firmes?",
+          "ar": "كيف يحافظ الإحصائيون والعلماء الماليزيون على دقة بيانات المناخ والبيئة والأسر؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Cross-verify income, inflation, and district trends directly on dosm.gov.my.",
+              "es": "Contrastar ingresos, precios y tendencias distritales directamente en dosm.gov.my.",
+              "ar": "مطابقة بيانات الدخل والأسعار والمناطق مباشرة عبر dosm.gov.my."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Anchor tropical peat and monsoon findings in peer-reviewed studies via mohe.gov.my.",
+              "es": "Anclar estudios de turberas y monzón en investigación universitaria de mohe.gov.my.",
+              "ar": "ربط دراسات المستنقعات والرياح بالأبحاث الجامعية المحكمة عبر mohe.gov.my."
+            },
+            "light": "Wisdom",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Preserve kampung community observers logging tides alongside automatic stations.",
+              "es": "Incluir observadores locales midiendo mareas junto a estaciones automáticas.",
+              "ar": "إبقاء مراقبي القرى لقياس المد والجزر بجانب المحطات الآلية."
+            },
+            "light": "Fairness",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Pairing Malaysia's world-class OpenDOSM district datasets with university hydrology stops average-blind policy errors.",
+          "es": "Unir los datos distritales abiertos de OpenDOSM con hidrología universitaria frena errores por promedio ciego.",
+          "ar": "يمنع اقتران بيانات المناطق المفتوحة بالبحوث الجامعية أخطاءَ الاعتماد على المتوسطات الصماء."
+        },
+        "actionCardTitle": {
+          "en": "Verify district economic & social facts on DOSM",
+          "es": "Verifica datos reales por distrito en dosm.gov.my",
+          "ar": "تحقق من حقائق المناطق والبيانات المفتوحة في dosm.gov.my"
+        },
+        "actionCardStep": {
+          "en": "Check open Malaysian statistics directly at dosm.gov.my and higher-education research updates at mohe.gov.my.",
+          "es": "Consulta estadísticas abiertas por distrito en dosm.gov.my y redes de estudio superior en mohe.gov.my.",
+          "ar": "راجع الإحصاءات الماليزية المفتوحة في dosm.gov.my ومبادرات التعليم العالي في mohe.gov.my."
+        },
+        "pledgeLabel": {
+          "en": "I'll verify socioeconomic & environmental data on DOSM",
+          "es": "Verificaré cifras sociales y climáticas directo en DOSM",
+          "ar": "سأتحقق من المؤشرات الاجتماعية والبيئية عبر DOSM"
+        },
+        "transcript": {
+          "en": "Pairing Malaysia's world-class OpenDOSM district datasets with university hydrology stops average-blind policy errors.",
+          "es": "Unir los datos distritales abiertos de OpenDOSM con hidrología universitaria frena errores por promedio ciego.",
+          "ar": "يمنع اقتران بيانات المناطق المفتوحة بالبحوث الجامعية أخطاءَ الاعتماد على المتوسطات الصماء."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Department of Statistics Malaysia and Ministry of Higher Education maintain transparent data and academic networks today.",
+          "es": "DOSM y el Ministerio de Educación Superior mantienen hoy datos transparentes y redes académicas.",
+          "ar": "تُدير هيئة الإحصاء ووزارة التعليم العالي اليوم بيانات شفافة وشبكات بحثية نشطة."
+        },
+        "observedMetric": null,
+        "source": "DOSM / OpenDOSM Public Data Commons",
+        "sourceUrl": "https://www.dosm.gov.my/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "DOSM / OpenDOSM Public Data Commons",
+          "url": "https://www.dosm.gov.my/",
+          "note": "Delivering granular district-level open statistics from Kuala Lumpur to Sarawak."
+        },
+        {
+          "title": "MOHE Higher Education Research Network",
+          "url": "https://www.mohe.gov.my/",
+          "note": "Stewarding university hydrology, rainforest, and computational research across states."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Malaysia civic & scholarly review",
+        "es": "Abierto a revisión cívica en Malaysia",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Malaysia"
+      },
+      "status": "review_open"
+    },
+    "gadgets": {
+      "id": "mys-gadgets",
+      "door": "gadgets",
+      "icon": "pocket",
+      "doorTitle": {
+        "en": "Everyday Technologies",
+        "es": "Tecnologías Cotidianas",
+        "ar": "تقنيات يومية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Musyawarah Kampung & OpenDOSM Commons",
+        "es": "Musyawarah malasio y datos OpenDOSM",
+        "ar": "مشاورة القرى وبيانات ماليزيا المفتوحة"
+      },
+      "chipTitle": {
+        "en": "Keep kampung clinics, ferries, and Kedai runcit steady off-grid",
+        "es": "Clínicas rurales, ferris y tiendas kedai estables offline",
+        "ar": "استمرار العيادات القروية والعبارات والمتاجر المحلية دون شبكة"
+      },
+      "title": {
+        "en": "Kampung Solar & Cash: dual-track tropical durability",
+        "es": "Solar kampung y efectivo: solidez tropical dual",
+        "ar": "الطاقة الشمسية القروية والنقد: صمود استوائي مزدوج"
+      },
+      "summary": {
+        "en": "Malaysia's DuitNow QR and digital tollways glide in cities — until monsoon floods and Sabah mountain slides sever power substations for days.",
+        "es": "Pagos QR DuitNow y peajes vuelan en urbes — hasta que monzones y deslaves cortan subestaciones durante días.",
+        "ar": "تعمل المدفوعات الرقمية والطرق السريعة بسلاسة — حتى تقطع الفيضانات والانزلاقات الجبلية المحطات أياماً."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Enabling Infrastructure is among the 7/9 observed flags in Malaysia; East Coast flood relief depends closely on cash and offline radios.",
+        "es": "Infraestructura integra las 7/9 señales observadas; en inundaciones de la costa este, efectivo y radio sostienen auxilio.",
+        "ar": "تندرج البنية التحتية ضمن 7 من 9 إشارات؛ وتعتمد إغاثة الساحل الشرقي على النقد والراديو عند الفيضان."
+      },
+      "shadowTag": "Dependence",
+      "binding": {
+        "primary": "t_half",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "Solar clinic batteries, MYKad offline verification, and MYR banknote options",
+          "es": "Baterías solares en clínicas, lectores locales MyKad y efectivo en ringgit MYR",
+          "ar": "بطاريات شمسية للعيادات وقراءة البطاقة محلياً وخيارات الرينغيت النقدي"
+        },
+        "safeguardChecklistIdx": 0
+      },
+      "atlasRefs": [
+        "SC-19",
+        "SC-20"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto tests a Terengganu coastal klinik desa keeping vaccine refrigeration and MyKad offline identification running during monsoon floodwaters.",
+          "es": "Toto ve una clínica rural en Terengganu mantener vacunas frías y registro MyKad local durante lluvias del monzón.",
+          "ar": "يرى توتو عيادة ريفية في ترينغانو تحافظ على تبريد اللقاحات وقراءة البطاقات محلياً أثناء الفيضانات."
+        },
+        "totoLine": {
+          "en": "Toto: Offline MyKad & clinic solar stayed steady.",
+          "es": "Toto: MyKad local y batería solar sostuvieron turnos.",
+          "ar": "توتو: القراءة المحلية والطاقة الشمسية حفظتا العمل."
+        },
+        "transcript": {
+          "en": "Toto tests a Terengganu coastal klinik desa keeping vaccine refrigeration and MyKad offline identification running during monsoon floodwaters.",
+          "es": "Toto ve una clínica rural en Terengganu mantener vacunas frías y registro MyKad local durante lluvias del monzón.",
+          "ar": "يرى توتو عيادة ريفية في ترينغانو تحافظ على تبريد اللقاحات وقراءة البطاقات محلياً أثناء الفيضانات."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Cashless-only highway tolls and QR clinic kiosks turn families back when monsoon floods cut mobile backhaul towers.",
+          "es": "Peajes exclusivamente digitales y quioscos QR bloquean familias cuando lluvias apagan torres móviles.",
+          "ar": "تُعيق البوابات الرقمية وحدها الأسرَ والمرضى عندما تُطفئ أمطار الرياح أبراج الاتصالات."
+        },
+        "transcript": {
+          "en": "Cashless-only highway tolls and QR clinic kiosks turn families back when monsoon floods cut mobile backhaul towers.",
+          "es": "Peajes exclusivamente digitales y quioscos QR bloquean familias cuando lluvias apagan torres móviles.",
+          "ar": "تُعيق البوابات الرقمية وحدها الأسرَ والمرضى عندما تُطفئ أمطار الرياح أبراج الاتصالات."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How can Malaysia pair smart DuitNow ease with uninterrupted kampung clinics and island markets during storms?",
+          "es": "¿Cómo combina Malasia agilidad digital con clínicas kampung y mercados insulares firmes en tormentas?",
+          "ar": "كيف تجمع ماليزيا بين سهولة الدفع الرقمي واستمرار العيادات القروية والأسواق أثناء العواصف؟"
+        },
+        "transcript": {
+          "en": "How can Malaysia pair smart DuitNow ease with uninterrupted kampung clinics and island markets during storms?",
+          "es": "¿Cómo combina Malasia agilidad digital con clínicas kampung y mercados insulares firmes en tormentas?",
+          "ar": "كيف تجمع ماليزيا بين سهولة الدفع الرقمي واستمرار العيادات القروية والأسواق أثناء العواصف؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Equip east-coast and Borneo rural clinics with solar battery storage and paper logs.",
+              "es": "Dotar clínicas rurales de la costa este y Borneo con baterías solares y papel.",
+              "ar": "تجهيز عيادات الساحل الشرقي وبورنيو الريفية ببطاريات شمسية وسجلات ورقية."
+            },
+            "light": "Fairness",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Keep Malaysian ringgit cash and offline MyKad chip readers standard at counters.",
+              "es": "Conservar efectivo en ringgit y lectura local del chip MyKad en todo mostrador.",
+              "ar": "الإبقاء على الرينغيت النقدي وقراءة رقاقة الهوية محلياً في المنافذ."
+            },
+            "light": "Capability",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Preserve local radio broadcasts and boat communication lines across flood villages.",
+              "es": "Mantener radio local y comunicación fluvial en aldeas expuestas a crecidas.",
+              "ar": "الحفاظ على البث الإذاعي المحلي ووسائل التواصل النهرية في القرى."
+            },
+            "light": "Clarity",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Malaysia's chip-based MyKad already supports local verification — pairing it with clinic solar packs and ringgit cash conquers blackouts.",
+          "es": "El chip local MyKad ya permite verificar sin red: unirlo a energía solar clínica y efectivo vence apagones.",
+          "ar": "تدعم شريحة البطاقة الوطنية التحقق المحلي بالفعل؛ وبإضافة البطاريات الشمسية والنقد تصمد الخدمة أمام الانقطاعات."
+        },
+        "actionCardTitle": {
+          "en": "Keep offline MyKad, emergency ringgit & dry kit",
+          "es": "Conserva tarjeta MyKad, efectivo ringgit y documentos secos",
+          "ar": "احتفظ ببطاقة الهوية والمبلغ النقدي والوثائق في حقيبة جافة"
+        },
+        "actionCardStep": {
+          "en": "Keep physical MyKad, printed family prescription slips, small ringgit cash, and battery torch sealed before northeast monsoon season.",
+          "es": "Guarda MyKad físico, recetas médicas impresas, billetes ringgit pequeños y linterna a pilas antes del monzón.",
+          "ar": "احفظ بطاقة الهوية والوصفات الورقية وفئات الرينغيت الصغيرة والمصباح في كيس جاف قبل موسم الرياح."
+        },
+        "pledgeLabel": {
+          "en": "I'll back MyKad offline reads & solar klinik readiness",
+          "es": "Apoyaré lectura offline MyKad y clínicas solares",
+          "ar": "سأدعم التحقق المحلي للبطاقات وعيادات الطاقة الشمسية"
+        },
+        "transcript": {
+          "en": "Malaysia's chip-based MyKad already supports local verification — pairing it with clinic solar packs and ringgit cash conquers blackouts.",
+          "es": "El chip local MyKad ya permite verificar sin red: unirlo a energía solar clínica y efectivo vence apagones.",
+          "ar": "تدعم شريحة البطاقة الوطنية التحقق المحلي بالفعل؛ وبإضافة البطاريات الشمسية والنقد تصمد الخدمة أمام الانقطاعات."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Perpustakaan Negara learning rooms and open DOSM infrastructure tracking reach rural Sarawak, Sabah, and Peninsula districts today.",
+          "es": "Bibliotecas PNM y seguimiento DOSM alcanzan hoy distritos rurales de Sarawak, Sabah y la Península.",
+          "ar": "تصل خدمات المكتبة الوطنية ومتابعات الإحصاء اليوم إلى الأرياف في شبه الجزيرة وصباح وسراواك."
+        },
+        "observedMetric": null,
+        "source": "DOSM Infrastructure Equity Indicators",
+        "sourceUrl": "https://www.dosm.gov.my/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "DOSM Infrastructure Equity Indicators",
+          "url": "https://www.dosm.gov.my/",
+          "note": "Documenting broadband and utility access gaps across urban and rural mukims."
+        },
+        {
+          "title": "PNM Community Digital Hubs",
+          "url": "https://www.pnm.gov.my/",
+          "note": "Supporting rural reading and community resilience centers nationwide."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Malaysia civic & scholarly review",
+        "es": "Abierto a revisión cívica en Malaysia",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Malaysia"
+      },
+      "status": "review_open"
+    },
+    "epic": {
+      "id": "mys-epic",
+      "door": "epic",
+      "icon": "eye",
+      "doorTitle": {
+        "en": "Transformative Powers",
+        "es": "Poderes Transformadores",
+        "ar": "قدرات تحولية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Musyawarah Kampung & OpenDOSM Commons",
+        "es": "Musyawarah malasio y datos OpenDOSM",
+        "ar": "مشاورة القرى وبيانات ماليزيا المفتوحة"
+      },
+      "chipTitle": {
+        "en": "Equip electronics technicians, smallholders, and youth across all states",
+        "es": "Formar técnicos, pequeños agricultores y jóvenes por igual",
+        "ar": "تمكين فنيي الإلكترونيات وصغار المزارعين والشباب في كل الولايات"
+      },
+      "title": {
+        "en": "Musyawarah Guilds & TVET: fair Peninsula-Borneo bridges",
+        "es": "Gremios Musyawarah y TVET: puentes Península-Borneo",
+        "ar": "تضامن المشاورة والتدريب المهني: جسور عادلة لكل الولايات"
+      },
+      "summary": {
+        "en": "Penang electronics assembly, palm smallholders, and multilingual office teams face swift automation shifts across disparate state economies.",
+        "es": "Fábricas en Penang, pequeños cultivos y oficinas enfrentan automatización acelerada entre economías estatales diversas.",
+        "ar": "يواجه فنيو المصانع وصغار المزارعين وموظفو المكاتب تحولات متسارعة عبر اقتصادات الولايات المتنوعة."
+      },
+      "honestyLabel": "Possible soon",
+      "honestyNote": {
+        "en": "Malaysia covers 7 of 9 flags including Decision Agency and AI Literacy Context, underscoring proactive TVET upgrades across all states.",
+        "es": "Malasia abarca 7 de 9 señales incluida Agencia de Decisión, subrayando mejoras técnicas TVET en cada estado.",
+        "ar": "تغطي ماليزيا 7 من 9 إشارات تشمل وكالة القرار؛ ما يبرز أهمية التأهيل المهني المبكر في كافة الولايات."
+      },
+      "shadowTag": "Control",
+      "binding": {
+        "primary": "p8_post_labor",
+        "secondary": "governance",
+        "dependencyLabel": {
+          "en": "Polytechnic TVET reskilling linked to MOHE universities and clear Bahasa appeals",
+          "es": "Formación técnica TVET ligada a universidades MOHE y apelación clara en bahasa",
+          "ar": "تأهيل مهني مرتبط بالجامعات مع حق مراجعة واضح بالملايوية"
+        },
+        "safeguardChecklistIdx": 4
+      },
+      "atlasRefs": [
+        "SC-09",
+        "SC-12"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto watches a Kuching smallholder co-op member and a Penang solder technician co-learn clean energy metering at a MOHE polytechnic.",
+          "es": "Toto ve a un miembro cooperativo en Kuching y una técnica de Penang aprender energía limpia en un politécnico MOHE.",
+          "ar": "يشاهد توتو عضواً في تعاونية بكوتشينغ وفنيةً في بينانغ يتعلمان معاً قياس الطاقة النظيفة في معهد تقني."
+        },
+        "totoLine": {
+          "en": "Toto: TVET labs united Peninsula and Borneo.",
+          "es": "Toto: Talleres TVET unieron Península y Borneo.",
+          "ar": "توتو: المختبرات التقنية جمعت الولايات معاً."
+        },
+        "transcript": {
+          "en": "Toto watches a Kuching smallholder co-op member and a Penang solder technician co-learn clean energy metering at a MOHE polytechnic.",
+          "es": "Toto ve a un miembro cooperativo en Kuching y una técnica de Penang aprender energía limpia en un politécnico MOHE.",
+          "ar": "يشاهد توتو عضواً في تعاونية بكوتشينغ وفنيةً في بينانغ يتعلمان معاً قياس الطاقة النظيفة في معهد تقني."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Automated shift scoring and closed credit portals overlook smallholders in Kelantan or interior Sarawak lacking seamless English interfaces.",
+          "es": "Sistemas opacos de turnos y crédito excluyen a pequeños productores de Kelantan o Sarawak sin interfaz clara.",
+          "ar": "تُقصي أنظمة الائتمان والعمل المغلقة صغار المنتجين في الأقاليم دون واجهات مفهومة."
+        },
+        "transcript": {
+          "en": "Automated shift scoring and closed credit portals overlook smallholders in Kelantan or interior Sarawak lacking seamless English interfaces.",
+          "es": "Sistemas opacos de turnos y crédito excluyen a pequeños productores de Kelantan o Sarawak sin interfaz clara.",
+          "ar": "تُقصي أنظمة الائتمان والعمل المغلقة صغار المنتجين في الأقاليم دون واجهات مفهومة."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How can Malaysia lift both Penang tech hubs and interior Borneo kampungs during industrial transitions?",
+          "es": "¿Cómo impulsa Malasia por igual polos en Penang y aldeas interiores de Borneo ante transiciones?",
+          "ar": "كيف تنهض ماليزيا بمراكز التقنية والقرى الداخلية في صباح وسراواك معاً خلال التحول الصناعي؟"
+        },
+        "transcript": {
+          "en": "How can Malaysia lift both Penang tech hubs and interior Borneo kampungs during industrial transitions?",
+          "es": "¿Cómo impulsa Malasia por igual polos en Penang y aldeas interiores de Borneo ante transiciones?",
+          "ar": "كيف تنهض ماليزيا بمراكز التقنية والقرى الداخلية في صباح وسراواك معاً خلال التحول الصناعي؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Expand MOHE polytechnic TVET bridges into solar grids, flood engineering, and biotech.",
+              "es": "Ampliar puentes politécnicos MOHE hacia redes solares, agua limpia y biotecnología.",
+              "ar": "توسيع جسور التعليم التقني نحو الشبكات الشمسية وهندسة المياه والتقنية الحيوية."
+            },
+            "light": "Capability",
+            "shadow": "Power"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Require plain Bahasa Melayu (and Tamil/Mandarin) appeal rights in work & bank filters.",
+              "es": "Exigir derecho claro en malayo, tamil o chino dentro de filtros laborales y bancarios.",
+              "ar": "إلزام التفسير الواضح بالملايوية واللغات المحلية في التوظيف والمصارف."
+            },
+            "light": "Clarity",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Anchor regional skill funding directly in DOSM district poverty & wage realities.",
+              "es": "Guiar fondos regionales por datos reales de ingresos y brechas distritales en DOSM.",
+              "ar": "توجيه تمويل التدريب استناداً إلى بيانات الدخل والفجوات المحلية المفتوحة."
+            },
+            "light": "Fairness",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Combining Musyawarah workplace consensus with OpenDOSM wage facts guides TVET training right where families need it most.",
+          "es": "Unir consenso Musyawarah con datos salariales OpenDOSM lleva la formación técnica justo donde más importa.",
+          "ar": "يوصل اقتران التوافق المجتمعي بحقائق الأجور المفتوحة التدريبَ المهني إلى حيث تحتاجه الأسر."
+        },
+        "actionCardTitle": {
+          "en": "Explore MOHE technical paths & OpenDOSM data",
+          "es": "Consulta rutas técnicas MOHE y salarios reales en DOSM",
+          "ar": "استكشف المسارات التقنية وبيانات العمل المفتوحة"
+        },
+        "actionCardStep": {
+          "en": "Review public higher-education & TVET pathways at mohe.gov.my alongside open district labor statistics at dosm.gov.my.",
+          "es": "Revisa rutas educativas y TVET en mohe.gov.my junto a estadísticas laborales abiertas por distrito en dosm.gov.my.",
+          "ar": "راجع مسارات التعليم العالي والمهني في mohe.gov.my بجانب إحصاءات العمل المفتوحة في dosm.gov.my."
+        },
+        "pledgeLabel": {
+          "en": "I'll back Peninsula-Borneo TVET & plain appeals",
+          "es": "Apoyaré formación TVET nacional y reglas claras",
+          "ar": "سأدعم التكافؤ التقني والتفسير الواضح في العمل"
+        },
+        "transcript": {
+          "en": "Combining Musyawarah workplace consensus with OpenDOSM wage facts guides TVET training right where families need it most.",
+          "es": "Unir consenso Musyawarah con datos salariales OpenDOSM lleva la formación técnica justo donde más importa.",
+          "ar": "يوصل اقتران التوافق المجتمعي بحقائق الأجور المفتوحة التدريبَ المهني إلى حيث تحتاجه الأسر."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Possible soon",
+        "reason": {
+          "en": "Ministry of Higher Education TVET polytechnics and DOSM district statistics serve all thirteen states today.",
+          "es": "Politécnicos TVET de MOHE y estadísticas abiertas DOSM sirven hoy a los trece estados de Malasia.",
+          "ar": "تخدم المعاهد التقنية وهيئة الإحصاء اليوم جميعَ الولايات الماليزية."
+        },
+        "observedMetric": null,
+        "source": "MOHE Polytechnic & Community College Network",
+        "sourceUrl": "https://www.mohe.gov.my/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "MOHE Polytechnic & Community College Network",
+          "url": "https://www.mohe.gov.my/",
+          "note": "Expanding accessible engineering and craft retraining across Peninsula, Sabah, and Sarawak."
+        },
+        {
+          "title": "DOSM Regional Labor & Household Statistics",
+          "url": "https://www.dosm.gov.my/",
+          "note": "Guiding equitable public skill investment across rural and urban mukims."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Malaysia civic & scholarly review",
+        "es": "Abierto a revisión cívica en Malaysia",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Malaysia"
+      },
+      "status": "review_open"
+    },
+    "movie": {
+      "id": "mys-movie",
+      "door": "movie",
+      "icon": "frame",
+      "doorTitle": {
+        "en": "Culture & Creativity",
+        "es": "Cultura y Creatividad",
+        "ar": "الثقافة والإبداع"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Musyawarah Kampung & OpenDOSM Commons",
+        "es": "Musyawarah malasio y datos OpenDOSM",
+        "ar": "مشاورة القرى وبيانات ماليزيا المفتوحة"
+      },
+      "chipTitle": {
+        "en": "Preserve Jawi manuscripts, Pantun verse, and Borneo oral epics at PNM",
+        "es": "Cuidar manuscritos Jawi, Pantun y épicas de Borneo en PNM",
+        "ar": "حفظ مخطوطات الجاوي والشعر التراثي وملاحم بورنيو في المكتبة الوطنية"
+      },
+      "title": {
+        "en": "PNM & Jawi Commons: Hikayat, Pantun & Borneo voices",
+        "es": "PNM y memoria Jawi: Hikayat, Pantun y Borneo",
+        "ar": "المكتبة الوطنية والجاوي: حكايات البانتون وتراث بورنيو"
+      },
+      "summary": {
+        "en": "Generic language tools confuse classical Jawi script, erase Kelantanese Mak Yong dance lore, and omit Iban, Kadazandusun, and Orang Asli voices.",
+        "es": "Motores planos confunden escritura clásica Jawi y omiten tradiciones Mak Yong y lenguas iban, kadazan u orang asli.",
+        "ar": "تُربك الأدوات العامة خط الجاوي الكلاسيكي وتُهمل رقص الماك يونغ ولغات السكان الأصليين في بورنيو وشبه الجزيرة."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Perpustakaan Negara Malaysia (pnm.gov.my) preserves UNESCO-recognized Hikayat Hang Tuah and Jawi manuscripts cleanly in public stewardship.",
+        "es": "Perpustakaan Negara Malaysia (pnm.gov.my) preserva manuscritos Jawi, Hikayat y archivos multiculturales.",
+        "ar": "تصون المكتبة الوطنية الماليزية (pnm.gov.my) المخطوطات الجاوية والسير التراثية والأرشيفات المتنوعة."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "discernment",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "PNM verified Jawi scans alongside community-credited Sabah/Sarawak oral lore",
+          "es": "Escaneos Jawi verificados PNM junto a tradición oral de Sabah y Sarawak con autoría",
+          "ar": "مسوحات الجاوي الموثقة في المكتبة الوطنية مع توثيق التراث الشفهي لمجتمعات صباح وسراواك"
+        },
+        "safeguardChecklistIdx": 2
+      },
+      "atlasRefs": [
+        "SC-17",
+        "SC-18"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto matches a classical Malay Pantun rhyme and Sarawak Dayak weaving pattern directly inside PNM archival collections and elder citations.",
+          "es": "Toto coteja una rima clásica Pantun y un tejido Dayak de Sarawak con fondos reales de PNM y crédito comunitario.",
+          "ar": "يطابق توتو أبيات بانتون كلاسيكية ونسيج داياك من سراواك مع مجموعات المكتبة الوطنية وتوثيق الرواة."
+        },
+        "totoLine": {
+          "en": "Toto: Jawi script & Borneo weaves credited cleanly.",
+          "es": "Toto: Escritura Jawi y tejidos acreditados con rigor.",
+          "ar": "توتو: خط الجاوي ومنسوجات بورنيو موثقة بأمانة."
+        },
+        "transcript": {
+          "en": "Toto matches a classical Malay Pantun rhyme and Sarawak Dayak weaving pattern directly inside PNM archival collections and elder citations.",
+          "es": "Toto coteja una rima clásica Pantun y un tejido Dayak de Sarawak con fondos reales de PNM y crédito comunitario.",
+          "ar": "يطابق توتو أبيات بانتون كلاسيكية ونسيج داياك من سراواك مع مجموعات المكتبة الوطنية وتوثيق الرواة."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Automated translation and pattern bots scramble East Malaysian song traditions and flatten Tamil, Mandarin, and Malay cultural idioms.",
+          "es": "Traductores mezclan tradiciones de Malasia oriental y borran modismos malayos, chinos, tamiles e indígenas.",
+          "ar": "تخلط الترجمة الآلية تقاليد شرق ماليزيا وتطمس تعابير الملايوية والتاميلية والصينية واللغات المحلية."
+        },
+        "transcript": {
+          "en": "Automated translation and pattern bots scramble East Malaysian song traditions and flatten Tamil, Mandarin, and Malay cultural idioms.",
+          "es": "Traductores mezclan tradiciones de Malasia oriental y borran modismos malayos, chinos, tamiles e indígenas.",
+          "ar": "تخلط الترجمة الآلية تقاليد شرق ماليزيا وتطمس تعابير الملايوية والتاميلية والصينية واللغات المحلية."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How can Malaysia steward classical Jawi manuscripts alongside Sabah, Sarawak, Tamil, Chinese, and Orang Asli heritage?",
+          "es": "¿Cómo custodia Malasia manuscritos Jawi junto a tradiciones de Sabah, Sarawak, tamiles, chinas y orang asli?",
+          "ar": "كيف ترعى ماليزيا مخطوطات الجاوي بجانب تراث صباح وسراواك والأقليات والمجتمعات الأصلية؟"
+        },
+        "transcript": {
+          "en": "How can Malaysia steward classical Jawi manuscripts alongside Sabah, Sarawak, Tamil, Chinese, and Orang Asli heritage?",
+          "es": "¿Cómo custodia Malasia manuscritos Jawi junto a tradiciones de Sabah, Sarawak, tamiles, chinas y orang asli?",
+          "ar": "كيف ترعى ماليزيا مخطوطات الجاوي بجانب تراث صباح وسراواك والأقليات والمجتمعات الأصلية؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Anchor Malay literature and Jawi manuscript claims inside pnm.gov.my archives.",
+              "es": "Anclar citas literarias y manuscritos Jawi directamente en archivos de pnm.gov.my.",
+              "ar": "ربط المراجع الأدبية ومخطوطات الجاوي مباشرة بأرشيف المكتبة الوطنية pnm.gov.my."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Honor community consent across Iban Pua Kumbu weaves, Mak Yong, and local music.",
+              "es": "Respetar consentimiento comunitario en tejidos Pua Kumbu, danza Mak Yong y música.",
+              "ar": "احترام موافقة المجتمعات على منسوجات بوا كومبو وفنون الماك يونغ والموسيقى."
+            },
+            "light": "Fairness",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Preserve physical palm manuscripts, songbooks, and state museums offline across states.",
+              "es": "Conservar manuscritos impresos, cancioneros y museos estatales fuera de la nube.",
+              "ar": "حفظ المخطوطات المطبوعة ودواوين الأغاني ومتاحف الولايات محلياً."
+            },
+            "light": "Wisdom",
+            "shadow": "Dependence"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Anchoring Jawi scholarship inside PNM and respecting indigenous weavers across Borneo honors Malaysia's rich living mosaic.",
+          "es": "Anclar la erudición Jawi en PNM y respetar tejedoras de Borneo honra el mosaico vivo de Malasia.",
+          "ar": "يكرّم ترسيخ دراسات الجاوي في المكتبة الوطنية واحترام النساجين الفسيفساءَ الماليزية الحية."
+        },
+        "actionCardTitle": {
+          "en": "Explore Jawi & cultural catalogs at pnm.gov.my",
+          "es": "Explora manuscritos Jawi y archivos reales en pnm.gov.my",
+          "ar": "استكشف مخطوطات الجاوي والفهارس الثقافية في pnm.gov.my"
+        },
+        "actionCardStep": {
+          "en": "Browse verified Malaysian manuscript archives and heritage publications publicly at Perpustakaan Negara Malaysia (pnm.gov.my).",
+          "es": "Consulta manuscritos Jawi digitalizados y fondos culturales de Malasia en pnm.gov.my.",
+          "ar": "تصفح مخطوطات الجاوي المرقمنة والمنشورات التراثية علناً عبر المكتبة الوطنية pnm.gov.my."
+        },
+        "pledgeLabel": {
+          "en": "I'll credit Borneo weaves & verify Jawi at PNM",
+          "es": "Acreditaré tejidos de Borneo y fondos Jawi PNM",
+          "ar": "سأوثق منسوجات بورنيو وأتحقق عبر المكتبة الوطنية"
+        },
+        "transcript": {
+          "en": "Anchoring Jawi scholarship inside PNM and respecting indigenous weavers across Borneo honors Malaysia's rich living mosaic.",
+          "es": "Anclar la erudición Jawi en PNM y respetar tejedoras de Borneo honra el mosaico vivo de Malasia.",
+          "ar": "يكرّم ترسيخ دراسات الجاوي في المكتبة الوطنية واحترام النساجين الفسيفساءَ الماليزية الحية."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Perpustakaan Negara Malaysia preserves national Jawi manuscripts alongside university repositories coordinated through MOHE today.",
+          "es": "Perpustakaan Negara preserva hoy manuscritos Jawi junto a repositorios universitarios del MOHE.",
+          "ar": "تصون المكتبة الوطنية اليوم مخطوطات الجاوي بجانب المستودعات الجامعية المنسقة."
+        },
+        "observedMetric": null,
+        "source": "PNM Jawi & National Manuscript Vaults",
+        "sourceUrl": "https://www.pnm.gov.my/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "PNM Jawi & National Manuscript Vaults",
+          "url": "https://www.pnm.gov.my/",
+          "note": "Preserving centuries of Nusantara letters, royal correspondence, and Pantun collections."
+        },
+        {
+          "title": "MOHE Cultural & Linguistic Preservation",
+          "url": "https://www.mohe.gov.my/",
+          "note": "Supporting Sabah and Sarawak university archives for Borneo indigenous heritage."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Malaysia civic & scholarly review",
+        "es": "Abierto a revisión cívica en Malaysia",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Malaysia"
+      },
+      "status": "review_open"
+    },
+    "world": {
+      "id": "mys-world",
+      "door": "world",
+      "icon": "lamp",
+      "doorTitle": {
+        "en": "Public Good",
+        "es": "Bien Público",
+        "ar": "الصالح العام"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Musyawarah Kampung & OpenDOSM Commons",
+        "es": "Musyawarah malasio y datos OpenDOSM",
+        "ar": "مشاورة القرى وبيانات ماليزيا المفتوحة"
+      },
+      "chipTitle": {
+        "en": "Manage northeast monsoon river basins, peatlands, and mudslides calmly",
+        "es": "Gestionar crecidas del monzón, turberas y deslaves",
+        "ar": "إدارة أحواض الفيضانات الموسمية والمستنقعات والانزلاقات بهدوء"
+      },
+      "title": {
+        "en": "Monsoon Basin & Peatland Shield: flood & hillside poise",
+        "es": "Cuencas del monzón y turberas: firmeza ante crecidas",
+        "ar": "أحواض الرياح الموسمية والأراضي الخثية: توازن أمام السيول"
+      },
+      "summary": {
+        "en": "November-March northeast monsoons swell Kelantan, Terengganu, Pahang, and Johor rivers while urban cloudbursts hit Kuala Lumpur tunnels fast.",
+        "es": "Monzones de noviembre a marzo crecen ríos desde Kelantan a Johor mientras tormentas llenan túneles de Kuala Lumpur.",
+        "ar": "تُفيض الرياح الموسمية الشمالية الشرقية أنهار كلنتن وترينغانو وباهانغ بينما تغمر السيول السريعة أنفاق المدن."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Malaysia balances dual-purpose stormwater/traffic tunnels with village Musyawarah evacuation boats across Peninsula and Borneo basins.",
+        "es": "Malasia combina túneles de desvío pluvial con lanchas comunitarias Musyawarah en la Península y Borneo.",
+        "ar": "تمزج ماليزيا بين أنفاق تصريف العواصف وقوارب الإخلاء المجتمعية في شبه الجزيرة وبورنيو."
+      },
+      "shadowTag": "Power",
+      "binding": {
+        "primary": "governance",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "SMART-style tunnel manual gates paired with rural riverboats and gauge checks",
+          "es": "Compuertas manuales en túneles pluviales junto a lanchas rurales y regletas físicas",
+          "ar": "بوابات أنفاق يدوية مقترنة بقوارب الإنقاذ الريفية ومقاييس الأنهار"
+        },
+        "safeguardChecklistIdx": 3
+      },
+      "atlasRefs": [
+        "SC-19",
+        "SC-21"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto watches Kuala Lumpur tunnel engineers and Pahang village boatmen verify spillway clearance in person before switching traffic tunnels to storm drain.",
+          "es": "Toto ve a operarios de túneles y barqueros de Pahang verificar en persona el paso limpio antes de desviar agua.",
+          "ar": "يشاهد توتو مهندسي الأنفاق وملاحي القوارب يفحصون الممرات ميدانياً قبل تحويل الأنفاق لتصريف المياه."
+        },
+        "totoLine": {
+          "en": "Toto: Physical tunnel sweeps confirmed clear flow.",
+          "es": "Toto: Revisión física aseguró desvío de agua limpio.",
+          "ar": "توتو: الفحص الميداني للنفق ضمن تصريفاً آمناً."
+        },
+        "transcript": {
+          "en": "Toto watches Kuala Lumpur tunnel engineers and Pahang village boatmen verify spillway clearance in person before switching traffic tunnels to storm drain.",
+          "es": "Toto ve a operarios de túneles y barqueros de Pahang verificar en persona el paso limpio antes de desviar agua.",
+          "ar": "يشاهد توتو مهندسي الأنفاق وملاحي القوارب يفحصون الممرات ميدانياً قبل تحويل الأنفاق لتصريف المياه."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Remote pump sensors and hillside moisture alarms misread clogged culverts after heavy logging, giving motorists minimal warning.",
+          "es": "Sensores remotos y alarmas de ladera yerran ante alcantarillas obstruidas dando escaso margen a conductores.",
+          "ar": "تُخطئ المستشعرات البعيدة عند انسداد العبارات بعد الأمطار الغزيرة فتُعطي السائقين إنذاراً متأخراً."
+        },
+        "transcript": {
+          "en": "Remote pump sensors and hillside moisture alarms misread clogged culverts after heavy logging, giving motorists minimal warning.",
+          "es": "Sensores remotos y alarmas de ladera yerran ante alcantarillas obstruidas dando escaso margen a conductores.",
+          "ar": "تُخطئ المستشعرات البعيدة عند انسداد العبارات بعد الأمطار الغزيرة فتُعطي السائقين إنذاراً متأخراً."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do Malaysian cities and kampung river basins handle monsoon peaks while guarding peatland forests?",
+          "es": "¿Cómo gestionan ciudades malayas y cuencas rurales el pico monzónico cuidando selvas de turba?",
+          "ar": "كيف تدير المدن الماليزية والأحواض القروية ذروة الرياح الموسمية مع صون غابات الخث؟"
+        },
+        "transcript": {
+          "en": "How do Malaysian cities and kampung river basins handle monsoon peaks while guarding peatland forests?",
+          "es": "¿Cómo gestionan ciudades malayas y cuencas rurales el pico monzónico cuidando selvas de turba?",
+          "ar": "كيف تدير المدن الماليزية والأحواض القروية ذروة الرياح الموسمية مع صون غابات الخث؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Inspect storm culverts physically before rains and keep tunnel locks manually switchable.",
+              "es": "Inspeccionar alcantarillas antes de lluvias y mantener cierres manuales en túneles.",
+              "ar": "فحص العبارات الميداني قبل الأمطار وإبقاء أقفال الأنفاق قابلة للتحويل اليدوي."
+            },
+            "light": "Capability",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Protect peat swamp wetlands and highland trees absorbing monsoon cloudbursts.",
+              "es": "Proteger humedales de turba y bosques altos que retienen aguaceros del monzón.",
+              "ar": "حماية مستنقعات الخث وغابات المرتفعات الممتصة لأمطار الرياح الموسمية."
+            },
+            "light": "Foresight",
+            "shadow": "Power"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Ensure flood relief boats, fuel, and multilingual sirens stand ready before November.",
+              "es": "Alistar botes vecinales, combustible y sirenas multilingües antes de noviembre.",
+              "ar": "تجهيز قوارب الإغاثة والوقود وصفارات الإنذار متعددة اللغات قبل نوفمبر."
+            },
+            "light": "Clarity",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Blending engineering innovations with kampung riverboat patrols and healthy swamp forests keeps monsoon seasons calm.",
+          "es": "Mezclar ingeniería hidráulica con lanchas vecinales y bosques de pantano sanos mantiene serena la temporada de lluvias.",
+          "ar": "يُبقي مزج الابتكار الهندسي بدوريات القوارب القروية وصحة المستنقعات موسمَ الأمطار آمناً."
+        },
+        "actionCardTitle": {
+          "en": "Check open state infrastructure & river data on DOSM",
+          "es": "Consulta datos reales de infraestructura y riesgo en dosm.gov.my",
+          "ar": "راجع بيانات البنية والمخاطر المفتوحة في dosm.gov.my"
+        },
+        "actionCardStep": {
+          "en": "Check district environmental, household, and monsoon safety indicators directly on dosm.gov.my and local library notices.",
+          "es": "Consulta indicadores ambientales, de hogares y seguridad distrital directamente en dosm.gov.my.",
+          "ar": "اطلع على المؤشرات البيئية والأسرية للولايات في dosm.gov.my وإعلانات المكتبات المحلية."
+        },
+        "pledgeLabel": {
+          "en": "I'll back wetland sponges & manual flood culvert checks",
+          "es": "Apoyaré humedales esponja y revisión física de desagües",
+          "ar": "سأدعم الأراضي الرطبة الإسفنجية وفحص العبارات ميدانياً"
+        },
+        "transcript": {
+          "en": "Blending engineering innovations with kampung riverboat patrols and healthy swamp forests keeps monsoon seasons calm.",
+          "es": "Mezclar ingeniería hidráulica con lanchas vecinales y bosques de pantano sanos mantiene serena la temporada de lluvias.",
+          "ar": "يُبقي مزج الابتكار الهندسي بدوريات القوارب القروية وصحة المستنقعات موسمَ الأمطار آمناً."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "DOSM environmental metrics and MOHE flood researchers track Peninsula, Sabah, and Sarawak basin vulnerabilities today.",
+          "es": "Métricas ambientales DOSM e investigadores MOHE siguen hoy vulnerabilidades en cuencas de Península, Sabah y Sarawak.",
+          "ar": "ترصد مؤشرات البيئة والباحثون الجامعيون اليوم مواطن الهشاشة في أحواض شبه الجزيرة وصباح وسراواك."
+        },
+        "observedMetric": null,
+        "source": "DOSM Environmental & Mukim Indicators",
+        "sourceUrl": "https://www.dosm.gov.my/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "DOSM Environmental & Mukim Indicators",
+          "url": "https://www.dosm.gov.my/",
+          "note": "Documenting district flood vulnerability and peatland conservation indicators."
+        },
+        {
+          "title": "MOHE Climate & Hydrology Research",
+          "url": "https://www.mohe.gov.my/",
+          "note": "Studying Northeast Monsoon river crests across Peninsula and Borneo basins."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Malaysia civic & scholarly review",
+        "es": "Abierto a revisión cívica en Malaysia",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Malaysia"
+      },
+      "status": "review_open"
+    }
+  }
+}

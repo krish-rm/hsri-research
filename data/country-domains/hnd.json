@@ -1,0 +1,976 @@
+{
+  "iso": "HND",
+  "countryName": "Honduras",
+  "countryTradition": {
+    "traditionLabel": {
+      "en": "Mosquitia Pine-Savanna, Lenca Clay & Río Plátano",
+      "es": "Pinar de la Mosquitia, barro lenca y Río Plátano",
+      "ar": "صنوبر موسكيتيا وفخار اللينكا ونهر بلاتانو"
+    },
+    "era": "living",
+    "originRegion": {
+      "en": "Honduras",
+      "es": "Honduras",
+      "ar": "هندوراس"
+    },
+    "originNote": {
+      "en": "Honduras pairs Río Plátano Mosquitia lagoon care and burnished Lenca mountain pottery with INE baselines, SECAPPH archives, and WHO health care.",
+      "es": "Honduras une el cuidado lagunar de la Mosquitia en Río Plátano y barro lenca con datos INE, cultura SECAPPH y OMS.",
+      "ar": "تجمع هندوراس صون أهوار موسكيتيا في نهر بلاتانو وفخار اللينكا الجبلي مع بيانات المعهد الوطني والصحة."
+    },
+    "sources": [
+      {
+        "title": "National Statistics Institute Honduras (INE)",
+        "url": "https://www.ine.gob.hn/",
+        "note": "Publishing departmental population, housing, farm, and utility baselines."
+      },
+      {
+        "title": "SECAPPH Cultures & Heritage Honduras",
+        "url": "https://secapph.gob.hn/",
+        "note": "Stewarding Lenca, Garífuna, Miskito, Pech, and library heritage archives."
+      },
+      {
+        "title": "WHO Honduras Health Overview",
+        "url": "https://www.who.int/countries/hnd",
+        "note": "Supporting rural health centers, dengue prevention, and storm sanitation."
+      }
+    ]
+  },
+  "domains": {
+    "mysteries": {
+      "id": "hnd-mysteries",
+      "door": "mysteries",
+      "icon": "chalkboard",
+      "doorTitle": {
+        "en": "Open Problems",
+        "es": "Problemas Abiertos",
+        "ar": "مشكلات مفتوحة"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Mosquitia Pine-Savanna, Lenca Clay & Río Plátano",
+        "es": "Pinar de la Mosquitia, barro lenca y Río Plátano",
+        "ar": "صنوبر موسكيتيا وفخار اللينكا ونهر بلاتانو"
+      },
+      "chipTitle": {
+        "en": "Verify hurricane floods & stats via INE & WHO",
+        "es": "Validar crecidas ciclónicas y datos en INE y OMS",
+        "ar": "التحقق من فيضانات الأعاصير عبر الإحصاء وWHO"
+      },
+      "title": {
+        "en": "Ulúa, Choluteca & Caribbean Physics: gauges first",
+        "es": "Cuencas del Ulúa y Choluteca: medidores primero",
+        "ar": "فيزياء نهري أولوا وتشولوتيكا: القياس أولاً"
+      },
+      "summary": {
+        "en": "Late Caribbean hurricanes swelling the Sula Valley Ulúa-Chamelecón rivers alongside southern dry spells demand verified river notices.",
+        "es": "Huracanes caribeños tardíos sobre los ríos Ulúa y Chamelecón en Sula junto a sequías al sur exigen avisos claros.",
+        "ar": "تستدعي الأعاصير الكاريبية على وادي سولا ونهري أولوا وتشاميليكون مع الجفاف جنوباً بياناتٍ موثوقةً ومفتوحة."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Regional Coverage (1 of 4 baseline pillars tracked in Honduras); comprehensive empirical readiness scoring awaits testing.",
+        "es": "Cobertura regional (1 de 4 pilares base observados en Honduras); la nota empírica integral aguarda evaluación.",
+        "ar": "تغطية إقليمية (ركيزة واحدة من أربع في هندوراس)؛ والتقييم الشامل ينتظر الدراسة الكاملة."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "discernment",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "INE municipal baselines paired with river-bridge & clinic checks",
+          "es": "Series municipales de ine.gob.hn junto a vigías de puente y clínicas",
+          "ar": "سلاسل البلديات في ine.gob.hn مقترنةً بمراقبي الجسور والعيادات"
+        },
+        "safeguardChecklistIdx": 2
+      },
+      "atlasRefs": [
+        "SC-06",
+        "SC-14"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto reads a municipal population release at ine.gob.hn beside a La Lima levee steward logging clear Ulúa water height.",
+          "es": "Toto consulta una serie municipal en ine.gob.hn junto a un vigilante de bordos midiendo el nivel del Ulúa.",
+          "ar": "يقرأ توتو نشرة السكان والخدمات في ine.gob.hn بجانب مراقب سدود في لا ليما يسجل منسوب نهر أولوا."
+        },
+        "totoLine": {
+          "en": "Toto: Open INE tables & Ulúa bridge marks matched.",
+          "es": "Toto: Cifras del INE y puente del Ulúa coincidieron.",
+          "ar": "توتو: تطابقت جداول الإحصاء وعلامات جسر أولوا."
+        },
+        "transcript": {
+          "en": "Toto reads a municipal population release at ine.gob.hn beside a La Lima levee steward logging clear Ulúa water height.",
+          "es": "Toto consulta una serie municipal en ine.gob.hn junto a un vigilante de bordos midiendo el nivel del Ulúa.",
+          "ar": "يقرأ توتو نشرة السكان والخدمات في ine.gob.hn بجانب مراقب سدود في لا ليما يسجل منسوب نهر أولوا."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Old Eta-Iota flood footage and doctored dam-breach screenshots race through chats before residents check official portals.",
+          "es": "Imágenes viejas de huracanes y falsas brechas de presas corren por chats antes de abrir avisos verificados.",
+          "ar": "تنتشر مقاطع أعاصير قديمة ولقطات كسور سدود مفبركة في المحادثات قبل فتح البيانات الرسمية."
+        },
+        "transcript": {
+          "en": "Old Eta-Iota flood footage and doctored dam-breach screenshots race through chats before residents check official portals.",
+          "es": "Imágenes viejas de huracanes y falsas brechas de presas corren por chats antes de abrir avisos verificados.",
+          "ar": "تنتشر مقاطع أعاصير قديمة ولقطات كسور سدود مفبركة في المحادثات قبل فتح البيانات الرسمية."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do Sula Valley levee keepers, Mosquitia boatmen, and clinics verify storm-flood reports soberly?",
+          "es": "¿Cómo verifican custodios de bordos en Sula, barqueros de la Mosquitia y clínicas alertas climáticas?",
+          "ar": "كيف يتحقق مراقبو سدود سولا وقوارب موسكيتيا والعيادات في هندوراس من أخبار العواصف بهدوء؟"
+        },
+        "transcript": {
+          "en": "How do Sula Valley levee keepers, Mosquitia boatmen, and clinics verify storm-flood reports soberly?",
+          "es": "¿Cómo verifican custodios de bordos en Sula, barqueros de la Mosquitia y clínicas alertas climáticas?",
+          "ar": "كيف يتحقق مراقبو سدود سولا وقوارب موسكيتيا والعيادات في هندوراس من أخبار العواصف بهدوء؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Anchor departmental demographic, housing, and utility baselines openly at ine.gob.hn.",
+              "es": "Sustentar cifras departamentales de vivienda, población y servicios abiertamente en ine.gob.hn.",
+              "ar": "الاستناد في معطيات الأقاليم للسكان والمساكن والخدمات إلى البيانات المفتوحة في ine.gob.hn."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Cross-verify flood sanitation, potable water boiling, and dengue advisories via who.int/countries/hnd.",
+              "es": "Contrastar saneamiento tras crecidas, agua segura y prevención de dengue en who.int/countries/hnd.",
+              "ar": "التحقق من إرشادات المياه الآمنة ومكافحة الضنك في الفيضانات عبر who.int/countries/hnd."
+            },
+            "light": "Wisdom",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Preserve local community radio warnings and river-bridge flood staff gauges along the Ulúa and Aguán.",
+              "es": "Conservar radios comunitarias locales y escalas métricas físicas en puentes del Ulúa y Aguán.",
+              "ar": "صون الإذاعات المجتمعية ومقاييس الجسور الفيزيائية على امتداد نهري أولوا وأغوان."
+            },
+            "light": "Foresight",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Linking INE municipal figures with local community radio and Ulúa bridge staff gauges cools hurricane rumors immediately.",
+          "es": "Unir bases de ine.gob.hn con radio comunitaria y escalas locales del Ulúa disipa rumores con rapidez.",
+          "ar": "يُنهي ربط بيانات ine.gob.hn بالإذاعات المحلية ومقاييس نهر أولوا الشائعاتِ سريعاً."
+        },
+        "actionCardTitle": {
+          "en": "Check Honduras INE baselines & WHO health guidance",
+          "es": "Consulta datos en ine.gob.hn y salud OMS Honduras",
+          "ar": "راجع إحصاءات هندوراس في INE وإرشادات الصحة"
+        },
+        "actionCardStep": {
+          "en": "Review departmental baselines at ine.gob.hn alongside flood health briefs at who.int/countries/hnd and secapph.gob.hn.",
+          "es": "Revisa bases departamentales en ine.gob.hn junto a guías sanitarias en who.int/countries/hnd y secapph.gob.hn.",
+          "ar": "استعرض سلاسل الأقاليم في ine.gob.hn مع نشرات الصحة في who.int/countries/hnd وموقع التراث SECAPPH."
+        },
+        "pledgeLabel": {
+          "en": "I'll verify river swells & municipal data at real portals",
+          "es": "Confirmaré reportes de crecidas y municipios en fuentes reales",
+          "ar": "سأتحقق من أخبار السيول والبلديات من المصادر الرسمية"
+        },
+        "transcript": {
+          "en": "Linking INE municipal figures with local community radio and Ulúa bridge staff gauges cools hurricane rumors immediately.",
+          "es": "Unir bases de ine.gob.hn con radio comunitaria y escalas locales del Ulúa disipa rumores con rapidez.",
+          "ar": "يُنهي ربط بيانات ine.gob.hn بالإذاعات المحلية ومقاييس نهر أولوا الشائعاتِ سريعاً."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Open INE national releases, community emergency committees (CODEL), and WHO primary clinic coordination inform towns today.",
+          "es": "Publicaciones del INE, comités CODEL locales y coordinación sanitaria OMS informan hoy a comunidades.",
+          "ar": "تسند نشرات المعهد الوطني ولجان الطوارئ المحلية والتنسيق الصحي وعيَ البلدات اليوم."
+        },
+        "observedMetric": null,
+        "source": "National Statistics Institute (INE)",
+        "sourceUrl": "https://www.ine.gob.hn/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "National Statistics Institute (INE)",
+          "url": "https://www.ine.gob.hn/",
+          "note": "Publishing departmental housing, farm, and household water data."
+        },
+        {
+          "title": "WHO Honduras Health Overview",
+          "url": "https://www.who.int/countries/hnd",
+          "note": "Supporting flood hygiene, dengue care, and primary rural clinics."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Honduras civic & scholarly review",
+        "es": "Abierto a revisión cívica en Honduras",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Honduras"
+      },
+      "status": "review_open"
+    },
+    "gadgets": {
+      "id": "hnd-gadgets",
+      "door": "gadgets",
+      "icon": "pocket",
+      "doorTitle": {
+        "en": "Everyday Technologies",
+        "es": "Tecnologías Cotidianas",
+        "ar": "تقنيات يومية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Mosquitia Pine-Savanna, Lenca Clay & Río Plátano",
+        "es": "Pinar de la Mosquitia, barro lenca y Río Plátano",
+        "ar": "صنوبر موسكيتيا وفخار اللينكا ونهر بلاتانو"
+      },
+      "chipTitle": {
+        "en": "Keep clinic solar cold-chains, Lempira cash & filters",
+        "es": "Frío solar en postas, efectivo Lempira HNL y filtros",
+        "ar": "بقاء تبريد العيادات الشمسية والليمبيرا النقدية والمرشحات"
+      },
+      "title": {
+        "en": "Highland & Coast Solar Clinics: storm steadiness",
+        "es": "Clínicas solares y Lempira HNL: calma en tormentas",
+        "ar": "عيادات المرتفعات والساحل الشمسية: أمان العواصف"
+      },
+      "summary": {
+        "en": "Mobile transfers speed across Tegucigalpa and San Pedro Sula, while Gracias a Dios coast and Lempira hills rely on solar backups.",
+        "es": "Pagos móviles crecen en Tegucigalpa y San Pedro Sula, mientras Gracias a Dios y Lempira confían en respaldo solar.",
+        "ar": "تنتشر المدفوعات الرقمية في المدن الكبرى، بينما تعتمد سواحل غراسياس آ ديوس وتلال ليمبيرا على الطاقة الشمسية."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Health-center solar packs, Honduran Lempira notes, laminated vaccination booklets, and rainwater filters hold calm across outages.",
+        "es": "Baterías solares en centros, billetes Lempira HNL, cartillas plastificadas y filtros de agua dan calma.",
+        "ar": "تحفظ بطاريات المراكز الصحية الشمسية وأوراق الليمبيرا النقدية والسجلات المغلفة ومرشحات المياه الهدوء."
+      },
+      "shadowTag": "Dependence",
+      "binding": {
+        "primary": "t_half",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "Solar clinic fridges, HNL banknotes, and coastal rain-filtration jars",
+          "es": "Neveras solares clínicas, efectivo HNL y tinajas filtrantes de lluvia",
+          "ar": "ثلاجات شمسية للعيادات ونقد HNL وجرار ترشيح مياه الأمطار"
+        },
+        "safeguardChecklistIdx": 0
+      },
+      "atlasRefs": [
+        "SC-19",
+        "SC-20"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto buys fresh corn tortillas with crisp Lempira notes in Gracias while the hill clinic chills vaccines calmly on solar power.",
+          "es": "Toto compra tortillas calientes con billetes Lempira en Gracias mientras la clínica rural enfría vacunas con su solar.",
+          "ar": "يشترى توتو خبز الذرة بأوراق الليمبيرا في غراسياس فيما تحفظ العيادة القروية اللقاحات بالطاقة الشمسية."
+        },
+        "totoLine": {
+          "en": "Toto: Rural solar clinics & Lempira cash ran smoothly.",
+          "es": "Toto: Solar clínico rural y efectivo HNL operaron firme.",
+          "ar": "توتو: العيادات الشمسية والليمبيرا النقدية عملا بثبات."
+        },
+        "transcript": {
+          "en": "Toto buys fresh corn tortillas with crisp Lempira notes in Gracias while the hill clinic chills vaccines calmly on solar power.",
+          "es": "Toto compra tortillas calientes con billetes Lempira en Gracias mientras la clínica rural enfría vacunas con su solar.",
+          "ar": "يشترى توتو خبز الذرة بأوراق الليمبيرا في غراسياس فيما تحفظ العيادة القروية اللقاحات بالطاقة الشمسية."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Pure cloud tills and internet-locked patient lists stall mountain towns and lagoons whenever coastal gusts drop relay masts.",
+          "es": "Cajas solo en nube y archivos médicos remotos frenan pueblos si las ráfagas tumban torres rurales.",
+          "ar": "تعطل صناديق الدفع السحابية والملفات البعيدة البلدات متى أسقطت العواصف أبراج الإرسال."
+        },
+        "transcript": {
+          "en": "Pure cloud tills and internet-locked patient lists stall mountain towns and lagoons whenever coastal gusts drop relay masts.",
+          "es": "Cajas solo en nube y archivos médicos remotos frenan pueblos si las ráfagas tumban torres rurales.",
+          "ar": "تعطل صناديق الدفع السحابية والملفات البعيدة البلدات متى أسقطت العواصف أبراج الإرسال."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do towns from Copán pine ridges to Mosquitia lagoons keep medicine cold, water clean, and markets open off-grid?",
+          "es": "¿Cómo mantienen pueblos de Copán a la Mosquitia vacunas frías, agua limpia y comercio abierto sin red?",
+          "ar": "كيف تحفظ البلدات من تلال كوبان إلى أهوار موسكيتيا برودة الدواء ونظافة المياه وعمل الأسواق دون شبكة؟"
+        },
+        "transcript": {
+          "en": "How do towns from Copán pine ridges to Mosquitia lagoons keep medicine cold, water clean, and markets open off-grid?",
+          "es": "¿Cómo mantienen pueblos de Copán a la Mosquitia vacunas frías, agua limpia y comercio abierto sin red?",
+          "ar": "كيف تحفظ البلدات من تلال كوبان إلى أهوار موسكيتيا برودة الدواء ونظافة المياه وعمل الأسواق دون شبكة؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Equip every isolated coastal and hillside clinic with autonomous solar-battery cold chains.",
+              "es": "Dotar cada clínica costera y serrana aislada con cadena de frío solar autónoma.",
+              "ar": "تجهيز كل عيادة ساحلية وجبلية معزولة بسلاسل تبريد شمسية وبطاريات مستقلة."
+            },
+            "light": "Capability",
+            "shadow": "Control"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Keep Honduran Lempira banknotes and laminated paper health cards valid along boats and buses.",
+              "es": "Aceptar billetes Lempira HNL y cartillas médicas plastificadas en lanchas, mercados y buses.",
+              "ar": "إبقاء أوراق الليمبيرا النقدية والبطاقات الطبية المغلفة مقبولة في القوارب والحافلات."
+            },
+            "light": "Fairness",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Promote household ceramic clay filters, elevated rain tanks, and battery HF community radios.",
+              "es": "Impulsar filtros cerámicos de barro, tanques elevados de lluvia y radios comunitarias con pilas.",
+              "ar": "نشر مرشحات المياه الفخارية والخزانات المرتفعة وأجهزة الراديو المجتمعية بالبطاريات."
+            },
+            "light": "Foresight",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Autonomous solar health stations paired with Lempira cash and clay water filters protect mountains and lagoons smoothly.",
+          "es": "Postas solares autónomas junto a efectivo Lempira y filtros cerámicos cuidan sierra y lagunas sin tropiezos.",
+          "ar": "يجمع استقلال المراكز الصحية الشمسية مع الليمبيرا النقدية ومرشحات الفخار حمايةَ الجبال والأهوار."
+        },
+        "actionCardTitle": {
+          "en": "Protect paper health card, carry Lempira & clay filter",
+          "es": "Protege cartilla médica, lleva HNL y filtro de barro",
+          "ar": "احتفظ بالبطاقة المغلفة والليمبيرا ومرشح المياه الفخاري"
+        },
+        "actionCardStep": {
+          "en": "Verify rural clinic safe-water guidance at who.int/countries/hnd alongside regional access figures on ine.gob.hn.",
+          "es": "Consulta agua segura rural en who.int/countries/hnd junto a cifras regionales de acceso en ine.gob.hn.",
+          "ar": "راجع إرشادات المياه والعيادات في who.int/countries/hnd وبيانات الوصول في ine.gob.hn."
+        },
+        "pledgeLabel": {
+          "en": "I'll back autonomous lagoon solar & HNL cash access",
+          "es": "Apoyaré solar autónomo en costa y sierra más efectivo HNL",
+          "ar": "سأدعم شمسية العيادات المستقلة واستمرار الليمبيرا النقدية"
+        },
+        "transcript": {
+          "en": "Autonomous solar health stations paired with Lempira cash and clay water filters protect mountains and lagoons smoothly.",
+          "es": "Postas solares autónomas junto a efectivo Lempira y filtros cerámicos cuidan sierra y lagunas sin tropiezos.",
+          "ar": "يجمع استقلال المراكز الصحية الشمسية مع الليمبيرا النقدية ومرشحات الفخار حمايةَ الجبال والأهوار."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Rural ceramic filter workshops in Lenca towns, Mosquitia boat solar packs, and everyday HNL notes serve families today.",
+          "es": "Talleres de filtros cerámicos lencas, paquetes solares en barcas y efectivo HNL sirven hoy a las familias.",
+          "ar": "تخدم ورش المرشحات الفخارية في مدن اللينكا ووحدات القوارب الشمسية وتداول الليمبيرا العائلاتِ اليوم."
+        },
+        "observedMetric": null,
+        "source": "WHO Honduras Rural Health Logistics",
+        "sourceUrl": "https://www.who.int/countries/hnd",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "WHO Honduras Rural Health Logistics",
+          "url": "https://www.who.int/countries/hnd",
+          "note": "Supporting rural vaccine refrigeration, water boiling, and storm care."
+        },
+        {
+          "title": "INE Honduras Household Utilities",
+          "url": "https://www.ine.gob.hn/",
+          "note": "Tracking municipal electricity, drinking water, and rural access."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Honduras civic & scholarly review",
+        "es": "Abierto a revisión cívica en Honduras",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Honduras"
+      },
+      "status": "review_open"
+    },
+    "epic": {
+      "id": "hnd-epic",
+      "door": "epic",
+      "icon": "eye",
+      "doorTitle": {
+        "en": "Transformative Powers",
+        "es": "Poderes Transformadores",
+        "ar": "قدرات تحولية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Mosquitia Pine-Savanna, Lenca Clay & Río Plátano",
+        "es": "Pinar de la Mosquitia, barro lenca y Río Plátano",
+        "ar": "صنوبر موسكيتيا وفخار اللينكا ونهر بلاتانو"
+      },
+      "chipTitle": {
+        "en": "Unite San Pedro engineers, coffee co-ops & Lenca potters",
+        "es": "Unir técnicos de Sula, cafetales y alfareras lencas",
+        "ar": "ربط مهندسي سان بيدرو وتعاونيات القهوة وخزافات اللينكا"
+      },
+      "title": {
+        "en": "Marcala Coffee & Lenca Looms: fair town craft",
+        "es": "Café de Marcala y barro lenca: oficio con dignidad",
+        "ar": "قهوة ماركالا وفخار اللينكا: مهارات ريفية كريمة"
+      },
+      "summary": {
+        "en": "Tech graduates in Tegucigalpa and San Pedro Sula share Honduras with Marcala highland coffee co-ops and Lenca-Garífuna guilds.",
+        "es": "Egresados técnicos de Tegucigalpa y San Pedro Sula conviven con cafetales de Marcala y gremios lencas y garífunas.",
+        "ar": "يعمل خريجو التقنية في تيغوسيغالبا وسان بيدرو سولا إلى جانب تعاونيات قهوة ماركالا ونقابات اللينكا والغاريفونا."
+      },
+      "honestyLabel": "Possible soon",
+      "honestyNote": {
+        "en": "Regional Coverage (1 of 4 baseline pillars); clear Spanish-Indigenous human appeals and clean solar crafts uplift towns evenly.",
+        "es": "Cobertura regional (1 de 4 pilares); revisión clara en español y lenguas locales más oficios solares elevan pueblos.",
+        "ar": "تغطية إقليمية (ركيزة واحدة من أربع)؛ وتدعم المراجعة الواضحة بالإسبانية واللغات المحلية ومهارات الطاقة البلدات."
+      },
+      "shadowTag": "Control",
+      "binding": {
+        "primary": "p8_post_labor",
+        "secondary": "governance",
+        "dependencyLabel": {
+          "en": "Clear Spanish & local appeals plus solar coffee-drying & clean kiln skills",
+          "es": "Apelación clara local junto a secado solar de café y hornos cerámicos limpios",
+          "ar": "مراجعة واضحة محلياً مع مهارات التجفيف الشمسي للقهوة والأفران النظيفة"
+        },
+        "safeguardChecklistIdx": 4
+      },
+      "atlasRefs": [
+        "SC-09",
+        "SC-12"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto watches young Marcala growers tune clean parabolic solar coffee dryers protecting high-elevation beans from sudden showers.",
+          "es": "Toto ve a jóvenes caficultores en Marcala ajustar secadores solares parabólicos cuidando granos ante lloviznas.",
+          "ar": "يشاهد توتو مزارعي قهوة شباباً في ماركالا يضبطون مجففات شمسية تحمي حبوب البن الجبلية من رذاذ المطر."
+        },
+        "totoLine": {
+          "en": "Toto: Solar parabolic beds preserved coffee quality.",
+          "es": "Toto: Secadores parabólicos cuidaron el café de altura.",
+          "ar": "توتو: حفظت المجففات الشمسية جودةَ قهوة المرتفعات."
+        },
+        "transcript": {
+          "en": "Toto watches young Marcala growers tune clean parabolic solar coffee dryers protecting high-elevation beans from sudden showers.",
+          "es": "Toto ve a jóvenes caficultores en Marcala ajustar secadores solares parabólicos cuidando granos ante lloviznas.",
+          "ar": "يشاهد توتو مزارعي قهوة شباباً في ماركالا يضبطون مجففات شمسية تحمي حبوب البن الجبلية من رذاذ المطر."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Opaque delivery-app bans and rigid remote loan filters sideline couriers and village potters without clear written appeal.",
+          "es": "Bloqueos opacos en apps y filtros crediticios cerrados marginan a repartidores y alfareras sin apelación clara.",
+          "ar": "تُقصي الحظورات المبهمة ومرشحات القروض الموصلين والخزافات دون استئناف مكتوب واضح."
+        },
+        "transcript": {
+          "en": "Opaque delivery-app bans and rigid remote loan filters sideline couriers and village potters without clear written appeal.",
+          "es": "Bloqueos opacos en apps y filtros crediticios cerrados marginan a repartidores y alfareras sin apelación clara.",
+          "ar": "تُقصي الحظورات المبهمة ومرشحات القروض الموصلين والخزافات دون استئناف مكتوب واضح."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How can Honduras connect urban engineering with Marcala solar coffee drying, Lenca clean kilns, and coastal boat mechanics?",
+          "es": "¿Cómo enlaza Honduras ingeniería urbana con secado solar en Marcala, hornos lencas limpios y mecánica naval?",
+          "ar": "كيف تصل هندوراس الهندسة الحضرية بالتجفيف الشمسي في ماركالا وأفران اللينكا النظيفة وميكانيكا القوارب؟"
+        },
+        "transcript": {
+          "en": "How can Honduras connect urban engineering with Marcala solar coffee drying, Lenca clean kilns, and coastal boat mechanics?",
+          "es": "¿Cómo enlaza Honduras ingeniería urbana con secado solar en Marcala, hornos lencas limpios y mecánica naval?",
+          "ar": "كيف تصل هندوراس الهندسة الحضرية بالتجفيف الشمسي في ماركالا وأفران اللينكا النظيفة وميكانيكا القوارب؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Expand vocational tracks in solar coffee-cacao drying, efficient Lenca kilns, and coastal marine solar.",
+              "es": "Ampliar escuelas técnicas en secado solar de café-cacao, hornos lencas eficientes y solar naval.",
+              "ar": "توسيع التدريب المهني في التجفيف الشمسي للقهوة والكاكاو وأفران اللينكا الكفؤة والطاقة البحرية."
+            },
+            "light": "Capability",
+            "shadow": "Power"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Enforce readable Spanish, Miskito, and Garífuna appeal options inside gig apps and farm credit.",
+              "es": "Exigir motivos escritos claros en español, misquito y garífuna en apps de empleo y microcréditos.",
+              "ar": "إلزام خيارات التظلم المكتوبة بالإسبانية والميسكيتو والغاريفونا في التطبيقات والقروض الزراعية."
+            },
+            "light": "Clarity",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Back women-led pottery, Marcala coffee, and cacao co-ops with open shared grading ledgers.",
+              "es": "Respaldar cooperativas de alfareras, café de Marcala y cacao con registros abiertos compartidos.",
+              "ar": "دعم تعاونيات الخزافات وقهوة ماركالا والكاكاو بسجلات جودة مشتركة مفتوحة."
+            },
+            "light": "Fairness",
+            "shadow": "Truth"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Readable human appeals across Honduran tongues joined with solar coffee-drying and clean pottery guilds spread solid income.",
+          "es": "Apelación humana clara junto a secado solar de café y alfarería limpia expande ingresos firmes por todo el país.",
+          "ar": "يُوسّع التظلم البشري الواضح مع مهارات التجفيف الشمسي ونقابات الخزف النظيف الدخلَ المستقر."
+        },
+        "actionCardTitle": {
+          "en": "Back rural agro-co-ops & clear work appeals",
+          "es": "Apoya cooperativas agro-artesanales y apelación clara",
+          "ar": "ادعم التعاونيات الريفية ووضوح استئناف العمل"
+        },
+        "actionCardStep": {
+          "en": "Explore departmental agricultural and workforce tables at ine.gob.hn alongside artisan cultural programs at secapph.gob.hn.",
+          "es": "Consulta datos agrícolas y laborales en ine.gob.hn junto a programas culturales en secapph.gob.hn.",
+          "ar": "استكشف بيانات الزراعة والعمل في ine.gob.hn والبرامج الحرفية والثقافية في secapph.gob.hn."
+        },
+        "pledgeLabel": {
+          "en": "I'll back readable appeals & solar agro-craft guilds",
+          "es": "Apoyaré revisión laboral clara y gremios agro-solares",
+          "ar": "سأدعم وضوح استئناف العمل وتعاونيات الزراعة الشمسية"
+        },
+        "transcript": {
+          "en": "Readable human appeals across Honduran tongues joined with solar coffee-drying and clean pottery guilds spread solid income.",
+          "es": "Apelación humana clara junto a secado solar de café y alfarería limpia expande ingresos firmes por todo el país.",
+          "ar": "يُوسّع التظلم البشري الواضح مع مهارات التجفيف الشمسي ونقابات الخزف النظيف الدخلَ المستقر."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Possible soon",
+        "reason": {
+          "en": "La Campa women Lenca pottery guilds, Marcala cooperative coffee houses, and Mosquitia cacao associations build steady income today.",
+          "es": "Gremios alfareros lencas de La Campa, cooperativas de Marcala y cacao de Mosquitia crean empleo hoy.",
+          "ar": "تبني نقابات خزف اللينكا في لا كامبا وتعاونيات قهوة ماركالا وكاكاو موسكيتيا دخلاً مستقراً اليوم."
+        },
+        "observedMetric": null,
+        "source": "INE Honduras Employment & Farming",
+        "sourceUrl": "https://www.ine.gob.hn/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "INE Honduras Employment & Farming",
+          "url": "https://www.ine.gob.hn/",
+          "note": "Tracking departmental smallholder crops, craft shops, and youth work."
+        },
+        {
+          "title": "SECAPPH Artisan Craft Promotion",
+          "url": "https://secapph.gob.hn/",
+          "note": "Supporting traditional pottery, weaving, and coastal artisan guilds."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Honduras civic & scholarly review",
+        "es": "Abierto a revisión cívica en Honduras",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Honduras"
+      },
+      "status": "review_open"
+    },
+    "movie": {
+      "id": "hnd-movie",
+      "door": "movie",
+      "icon": "frame",
+      "doorTitle": {
+        "en": "Culture & Creativity",
+        "es": "Cultura y Creatividad",
+        "ar": "الثقافة والإبداع"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Mosquitia Pine-Savanna, Lenca Clay & Río Plátano",
+        "es": "Pinar de la Mosquitia, barro lenca y Río Plátano",
+        "ar": "صنوبر موسكيتيا وفخار اللينكا ونهر بلاتانو"
+      },
+      "chipTitle": {
+        "en": "Credit Garífuna drums, Lenca potters & Miskito lore",
+        "es": "Citar tambores garífunas, alfareras lencas y relatos",
+        "ar": "نسبة طبول الغاريفونا وخزافات اللينكا وتراث الشعوب لأهله"
+      },
+      "title": {
+        "en": "Garífuna Punta, Lenca Clay & Libraries: voices named",
+        "es": "Punta garífuna, barro lenca y bibliotecas: con nombre",
+        "ar": "بونتا الغاريفونا وفخار اللينكا والمكتبات: تراث موثق"
+      },
+      "summary": {
+        "en": "UNESCO-listed Garífuna Atlantic rhythms and dances join hand-burnished Lenca clay, Copán stone lore, and Miskito-Tolupán stories.",
+        "es": "Ritmos y danzas garífunas UNESCO se unen al barro lenca bruñido, legado maya de Copán y relatos misquito-tolupán.",
+        "ar": "تتصل إيقاعات الغاريفونا ورقصاتها بفخار اللينكا المصقول وحكايات ميسكيتو وتولوبان وتراث كوبان."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Explicit naming of Garífuna coastal communities, La Campa Lenca potters, Pech, Ch'orti', and Tawahka bearers halts erasure.",
+        "es": "Citar con precisión comunidades garífunas, alfareras de La Campa, pech, ch'orti' y tawahka frena el plagio.",
+        "ar": "يمنع ذكر مجتمعات الغاريفونا وخزافات لا كامبا وشعوب بيتش وتاواهكا وشورتي طمسَ الهوية في التوليد الآلي."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "governance",
+        "secondary": "discernment",
+        "dependencyLabel": {
+          "en": "Offline multilingual books via SECAPPH plus named village credits",
+          "es": "Textos multilingües locales vía SECAPPH junto al crédito exacto por pueblo",
+          "ar": "كتب متعددة اللغات دون اتصال عبر SECAPPH مع ذكر القرى والشعوب"
+        },
+        "safeguardChecklistIdx": 3
+      },
+      "atlasRefs": [
+        "SC-16",
+        "SC-17"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto listens to a Garífuna elder drum Punta beats in Triunfo de la Cruz beside a printed bilingual Miskito-Spanish storybook.",
+          "es": "Toto escucha tambores garífunas de Punta en Triunfo de la Cruz junto a cuentos bilingües misquito-español impresos.",
+          "ar": "يستمع توتو لطبول بونتا الغاريفونية في تريونفو دي لا كروز بجانب كتاب قصص ثنائي اللغة بالميسكيتو والإسبانية."
+        },
+        "totoLine": {
+          "en": "Toto: Garífuna towns & Miskito stories stayed named.",
+          "es": "Toto: Pueblos garífunas y relatos conservaron crédito.",
+          "ar": "توتو: احتفظت بلدات الغاريفونا وقصص الميسكيتو بالتوثيق."
+        },
+        "transcript": {
+          "en": "Toto listens to a Garífuna elder drum Punta beats in Triunfo de la Cruz beside a printed bilingual Miskito-Spanish storybook.",
+          "es": "Toto escucha tambores garífunas de Punta en Triunfo de la Cruz junto a cuentos bilingües misquito-español impresos.",
+          "ar": "يستمع توتو لطبول بونتا الغاريفونية في تريونفو دي لا كروز بجانب كتاب قصص ثنائي اللغة بالميسكيتو والإسبانية."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Audio and pattern tools mimic Garífuna Wanaragua beats and Lenca burnished vessels without crediting coastal towns or guilds.",
+          "es": "Herramientas imitan compases Wanaragua garífunas y vasijas lencas sin nombrar aldeas costeras ni alfareras.",
+          "ar": "تنسخ أدوات الصوت والتصميم إيقاعات واناراغوا وأواني اللينكا دون ذكر القرى الساحلية أو الصانعات."
+        },
+        "transcript": {
+          "en": "Audio and pattern tools mimic Garífuna Wanaragua beats and Lenca burnished vessels without crediting coastal towns or guilds.",
+          "es": "Herramientas imitan compases Wanaragua garífunas y vasijas lencas sin nombrar aldeas costeras ni alfareras.",
+          "ar": "تنسخ أدوات الصوت والتصميم إيقاعات واناراغوا وأواني اللينكا دون ذكر القرى الساحلية أو الصانعات."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How does Honduras preserve Garífuna, Miskito, Lenca, Pech, Tawahka, Tolupán, Ch'orti', and Spanish literature with credit?",
+          "es": "¿Cómo conserva Honduras voces garífuna, misquita, lenca, pech, tawahka, tolupán, ch'orti' y letras nacionales?",
+          "ar": "كيف تحفظ هندوراس لغات الغاريفونا والميسكيتو واللينكا وبيتش وتاواهكا وتولوبان وشورتي والأدب الوطني بالإسناد؟"
+        },
+        "transcript": {
+          "en": "How does Honduras preserve Garífuna, Miskito, Lenca, Pech, Tawahka, Tolupán, Ch'orti', and Spanish literature with credit?",
+          "es": "¿Cómo conserva Honduras voces garífuna, misquita, lenca, pech, tawahka, tolupán, ch'orti' y letras nacionales?",
+          "ar": "كيف تحفظ هندوراس لغات الغاريفونا والميسكيتو واللينكا وبيتش وتاواهكا وتولوبان وشورتي والأدب الوطني بالإسناد؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Credit exact communities—La Campa clay, Triunfo Garífuna, Wampusirpi Miskito—and makers.",
+              "es": "Citar con precisión comunidades —barro de La Campa, Triunfo garífuna, Wampusirpi— y creadores.",
+              "ar": "ذكر المجتمعات والمبدعين بدقة — فخار لا كامبا، غاريفونا تريونفو، ميسكيتو وامبوسيربي."
+            },
+            "light": "Wisdom",
+            "shadow": "Control"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Keep offline Spanish, Garífuna, Miskito, and Pech books and heritage archives free via SECAPPH.",
+              "es": "Mantener libros y fondos abiertos sin conexión en español, garífuna, misquito y pech vía secapph.gob.hn.",
+              "ar": "حفظ الكتب والأرشيف التراثي بالإسبانية والغاريفونا والميسكيتو وبيتش مفتوحاً عبر secapph.gob.hn."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Preserve town marimba schools, Garífuna drumming youth circles, and library reading rooms.",
+              "es": "Cuidar escuelas locales de marimba, tambores garífunas juveniles y salas municipales de lectura.",
+              "ar": "صون مدارس الماريمبا وحلقات طبول الغاريفونا للشباب وقاعات المطالعة بالبلديات."
+            },
+            "light": "Fairness",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Open SECAPPH heritage archives paired with explicit Garífuna, Lenca, and Miskito community attribution keep Honduran voices clear.",
+          "es": "Fondos abiertos en secapph.gob.hn junto al crédito garífuna, lenca y misquito mantienen vivas todas las voces.",
+          "ar": "تحفظ أرشيفات secapph.gob.hn المفتوحة مع ذكر مجتمعات الغاريفونا واللينكا والميسكيتو الأصواتَ حيةً."
+        },
+        "actionCardTitle": {
+          "en": "Browse SECAPPH & credit Honduras's living peoples",
+          "es": "Consulta secapph.gob.hn y cita pueblos artesanos",
+          "ar": "تصفح SECAPPH وانسب التراث لشعوب هندوراس الحية"
+        },
+        "actionCardStep": {
+          "en": "Explore cultural initiatives and public library portals at secapph.gob.hn alongside literacy data on ine.gob.hn.",
+          "es": "Explora iniciativas culturales y bibliotecas en secapph.gob.hn junto a datos educativos en ine.gob.hn.",
+          "ar": "استكشف المبادرات الثقافية والمكتبات في secapph.gob.hn ومؤشرات التعليم في ine.gob.hn."
+        },
+        "pledgeLabel": {
+          "en": "I'll credit Honduras's Indigenous, Garífuna & clay towns",
+          "es": "Citaré pueblos indígenas, garífunas y alfareras lencas",
+          "ar": "سأنسب التراث للشعوب الأصلية والغاريفونا وبلدات الخزف"
+        },
+        "transcript": {
+          "en": "Open SECAPPH heritage archives paired with explicit Garífuna, Lenca, and Miskito community attribution keep Honduran voices clear.",
+          "es": "Fondos abiertos en secapph.gob.hn junto al crédito garífuna, lenca y misquito mantienen vivas todas las voces.",
+          "ar": "تحفظ أرشيفات secapph.gob.hn المفتوحة مع ذكر مجتمعات الغاريفونا واللينكا والميسكيتو الأصواتَ حيةً."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "UNESCO Garífuna oral heritage, La Campa Lenca guilds, and SECAPPH municipal library programs strengthen living expression today.",
+          "es": "La herencia garífuna UNESCO, alfarería de La Campa y bibliotecas SECAPPH fortalecen hoy la expresión viva.",
+          "ar": "تُعزّز تقاليد الغاريفونا ونقابات لا كامبا وبرامج المكتبات في SECAPPH الإبداعَ الحي اليوم."
+        },
+        "observedMetric": null,
+        "source": "SECAPPH Cultures & Libraries",
+        "sourceUrl": "https://secapph.gob.hn/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "SECAPPH Cultures & Libraries",
+          "url": "https://secapph.gob.hn/",
+          "note": "Stewarding multilingual cultural heritage and national library access."
+        },
+        {
+          "title": "INE Honduras Education & Diversity",
+          "url": "https://www.ine.gob.hn/",
+          "note": "Documenting diverse municipal populations and literacy."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Honduras civic & scholarly review",
+        "es": "Abierto a revisión cívica en Honduras",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Honduras"
+      },
+      "status": "review_open"
+    },
+    "world": {
+      "id": "hnd-world",
+      "door": "world",
+      "icon": "lamp",
+      "doorTitle": {
+        "en": "Public Good",
+        "es": "Bien Público",
+        "ar": "الصالح العام"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Mosquitia Pine-Savanna, Lenca Clay & Río Plátano",
+        "es": "Pinar de la Mosquitia, barro lenca y Río Plátano",
+        "ar": "صنوبر موسكيتيا وفخار اللينكا ونهر بلاتانو"
+      },
+      "chipTitle": {
+        "en": "Guard Río Plátano rainforest, Mosquitia pines & mangroves",
+        "es": "Cuidar selva de Río Plátano, pinar Mosquitia y manglares",
+        "ar": "حماية غابة نهر بلاتانو وصنوبر موسكيتيا والمانغروف"
+      },
+      "title": {
+        "en": "Río Plátano & Bay Coral Reefs: watershed shield",
+        "es": "Río Plátano y arrecife caribeño: escudo natural",
+        "ar": "نهر بلاتانو والشعاب الكاريبية: درع الغابة والساحل"
+      },
+      "summary": {
+        "en": "Central America's vast UNESCO Río Plátano forest joins Mosquitia fire-adapted pine savannas and Bay Islands reefs shielding coasts.",
+        "es": "La gran reserva UNESCO de Río Plátano se une a pinares de la Mosquitia y arrecifes caribeños protegiendo la costa.",
+        "ar": "تتصل غابة نهر بلاتانو الشاسعة بسافانا صنوبر موسكيتيا وشعاب جزر الخليج لحماية السواحل والمناخ."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Indigenous Miskito-Tawahka forest rangers, Gulf of Fonseca mangroves, and shade-coffee cloud ridges anchor clean water nationwide.",
+        "es": "Guardabosques indígenas misquitos y tawahkas, manglares de Fonseca y café bajo sombra cuidan manantiales.",
+        "ar": "يَصون حراس الغابات الأصليون ومانغروف خليج فونسيكا وتلال البن المظللة مصادرَ المياه النقية في البلاد."
+      },
+      "shadowTag": "Dependence",
+      "binding": {
+        "primary": "infrastructure",
+        "secondary": "discernment",
+        "dependencyLabel": {
+          "en": "Río Plátano ranger zones, Fonseca-Caribbean mangroves, and shade coffee",
+          "es": "Custodia indígena en Río Plátano, manglares costeros y café de sombra",
+          "ar": "مناطق حماية نهر بلاتانو والمانغروف الساحلي ومزارع البن المظللة"
+        },
+        "safeguardChecklistIdx": 1
+      },
+      "atlasRefs": [
+        "SC-14",
+        "SC-18"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto rides beside Indigenous river monitors checking healthy broadleaf banks along clear Plátano tributaries above lagoons.",
+          "es": "Toto navega junto a vigilantes indígenas revisando orillas frondosas del río Plátano sobre lagunas limpias.",
+          "ar": "يبحر توتو بجانب مراقبي الأنهار الأصليين وهم يتفقدون ضفاف روافد بلاتانو الخضراء فوق البحيرات الصافية."
+        },
+        "totoLine": {
+          "en": "Toto: Indigenous river care guarded Río Plátano clean.",
+          "es": "Toto: Custodia indígena conservó limpio el Río Plátano.",
+          "ar": "توتو: حفظت رعاية السكان الأصليين صفاء نهر بلاتانو."
+        },
+        "transcript": {
+          "en": "Toto rides beside Indigenous river monitors checking healthy broadleaf banks along clear Plátano tributaries above lagoons.",
+          "es": "Toto navega junto a vigilantes indígenas revisando orillas frondosas del río Plátano sobre lagunas limpias.",
+          "ar": "يبحر توتو بجانب مراقبي الأنهار الأصليين وهم يتفقدون ضفاف روافد بلاتانو الخضراء فوق البحيرات الصافية."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Illegal pasture clearing into cloud forests and cutting Gulf of Fonseca mangroves unravels mountain water and coastal fisheries.",
+          "es": "Talar bosques nubosos para pastura y desmontar manglares en Fonseca agota manantiales y pesca costera.",
+          "ar": "يستنزف قطع غابات الضباب وتجريف مانغروف خليج فونسيكا الينابيعَ الجبلية ومصائد الساحل معاً."
+        },
+        "transcript": {
+          "en": "Illegal pasture clearing into cloud forests and cutting Gulf of Fonseca mangroves unravels mountain water and coastal fisheries.",
+          "es": "Talar bosques nubosos para pastura y desmontar manglares en Fonseca agota manantiales y pesca costera.",
+          "ar": "يستنزف قطع غابات الضباب وتجريف مانغروف خليج فونسيكا الينابيعَ الجبلية ومصائد الساحل معاً."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How can Honduras protect Río Plátano rainforest, cool cloud-forest coffee ridges, and Gulf of Fonseca-Caribbean mangroves?",
+          "es": "¿Cómo protege Honduras la selva de Río Plátano, bosques nubosos de café y manglares en ambos mares?",
+          "ar": "كيف تصون هندوراس غابة نهر بلاتانو وتلال البن الضبابية وأحزمة المانغروف في الساحلين؟"
+        },
+        "transcript": {
+          "en": "How can Honduras protect Río Plátano rainforest, cool cloud-forest coffee ridges, and Gulf of Fonseca-Caribbean mangroves?",
+          "es": "¿Cómo protege Honduras la selva de Río Plátano, bosques nubosos de café y manglares en ambos mares?",
+          "ar": "كيف تصون هندوراس غابة نهر بلاتانو وتلال البن الضبابية وأحزمة المانغروف في الساحلين؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Back Miskito, Pech, and Tawahka territorial councils guarding Río Plátano intact forest corridors.",
+              "es": "Respaldar consejos territoriales misquito, pech y tawahka cuidando corredores intactos en Río Plátano.",
+              "ar": "دعم المجالس الإقليمية للميسكيتو والبيتش والتاواهكا في حماية ممرات نهر بلاتانو."
+            },
+            "light": "Foresight",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Expand shade-tree agroforestry above Tegucigalpa-Sula springs and protect Fonseca mangroves.",
+              "es": "Ampliar agroforestería de sombra sobre fuentes urbanas y cuidar manglares del Golfo de Fonseca.",
+              "ar": "توسيع الزراعة الحرجية المظللة فوق ينابيع المدن وحماية مانغروف خليج فونسيكا."
+            },
+            "light": "Capability",
+            "shadow": "Speed"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Publish rural potable water checks and forest-basin updates openly via WHO and INE.",
+              "es": "Difundir pureza de agua potable rural y estado de cuencas abiertamente mediante OMS e INE.",
+              "ar": "نشر فحوص نقاء مياه الشرب الريفية وتحديثات الأحواض بشفافية عبر الصحة وINE."
+            },
+            "light": "Wisdom",
+            "shadow": "Control"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Indigenous Río Plátano guardianship paired with shade-coffee springs and mangrove bays preserves mountain and reef waters.",
+          "es": "Custodia indígena en Río Plátano junto a manantiales de café bajo sombra y manglares cuida sierra y mar.",
+          "ar": "يصون إشراف السكان الأصليين على نهر بلاتانو مع تلال البن المظللة والمانغروف المياهَ والشعاب."
+        },
+        "actionCardTitle": {
+          "en": "Track Río Plátano & water safety with INE & WHO",
+          "es": "Sigue medio ambiente en INE y agua segura OMS",
+          "ar": "تابع صون نهر بلاتانو وسلامة المياه في هندوراس"
+        },
+        "actionCardStep": {
+          "en": "Examine forestry and rural water coverage at ine.gob.hn alongside clean water guidance on who.int/countries/hnd.",
+          "es": "Revisa cobertura forestal y agua rural en ine.gob.hn junto a guías de agua segura en who.int/countries/hnd.",
+          "ar": "استعرض بيانات الغابات والمياه الريفية في ine.gob.hn وإرشادات المياه الآمنة في who.int/countries/hnd."
+        },
+        "pledgeLabel": {
+          "en": "I'll back Indigenous forest care & mangrove bays",
+          "es": "Apoyaré custodia forestal indígena y manglares costeros",
+          "ar": "سأدعم رعاية السكان الأصليين للغابات وحماية المانغروف"
+        },
+        "transcript": {
+          "en": "Indigenous Río Plátano guardianship paired with shade-coffee springs and mangrove bays preserves mountain and reef waters.",
+          "es": "Custodia indígena en Río Plátano junto a manantiales de café bajo sombra y manglares cuida sierra y mar.",
+          "ar": "يصون إشراف السكان الأصليين على نهر بلاتانو مع تلال البن المظللة والمانغروف المياهَ والشعاب."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Community forest boards in La Tigra and Río Plátano alongside coastal mangrove committees sustain mountain water and fish today.",
+          "es": "Juntas locales de agua en La Tigra, Río Plátano y comités de manglar sostienen agua y pesca hoy.",
+          "ar": "تحفظ مجالس المياه المحلية في لا تيغرا ونهر بلاتانو ولجان المانغروف المياهَ والأسماك اليوم."
+        },
+        "observedMetric": null,
+        "source": "INE Honduras Water & Land Indicators",
+        "sourceUrl": "https://www.ine.gob.hn/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "INE Honduras Water & Land Indicators",
+          "url": "https://www.ine.gob.hn/",
+          "note": "Reporting departmental forest cover, rural water pipes, and coastal zones."
+        },
+        {
+          "title": "WHO Honduras Safe Drinking Water",
+          "url": "https://www.who.int/countries/hnd",
+          "note": "Supporting spring protection and storm-season clean water safety."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Honduras civic & scholarly review",
+        "es": "Abierto a revisión cívica en Honduras",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Honduras"
+      },
+      "status": "review_open"
+    }
+  }
+}

@@ -1,0 +1,971 @@
+{
+  "iso": "TUR",
+  "countryName": "Turkey",
+  "countryTradition": {
+    "traditionLabel": {
+      "en": "Imecê Mutual Work & MGM-Kütüphane Craft",
+      "es": "Imecê solidario y red meteorológico-archivo",
+      "ar": "التعاون الشعبي إيميتشي والأرصاد والمكتبة الوطنية"
+    },
+    "era": "living",
+    "originRegion": {
+      "en": "Turkey",
+      "es": "Turquía",
+      "ar": "تركيا"
+    },
+    "originNote": {
+      "en": "Turkey pairs Anatolian Imece village cooperation and neighborhood muhtar networks with nationwide MGM weather observation and Milli Kutuphane archives.",
+      "es": "Turquía une cooperación rural imece y redes vecinales muhtar con estaciones meteorológicas MGM y la Biblioteca Nacional.",
+      "ar": "تجمع تركيا بين تقليد العمل التشاركي الريفي إيميتشي ومختاري الأحياء مع شبكة الأرصاد الوطنية وأرشيف المكتبة الوطنية."
+    },
+    "sources": [
+      {
+        "title": "Turkish State Meteorological Service (MGM)",
+        "url": "https://www.mgm.gov.tr/",
+        "note": "Operating automated coastal, steppe, and Black Sea mountain stations statewide."
+      },
+      {
+        "title": "National Library of Turkiye (Milli Kutuphane)",
+        "url": "https://millikutuphane.gov.tr/",
+        "note": "Preserving manuscripts, periodicals, digital deposits, and multilingual Anatolian heritage."
+      }
+    ]
+  },
+  "domains": {
+    "mysteries": {
+      "id": "tur-mysteries",
+      "door": "mysteries",
+      "icon": "chalkboard",
+      "doorTitle": {
+        "en": "Open Problems",
+        "es": "Problemas Abiertos",
+        "ar": "مشكلات مفتوحة"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Imecê Mutual Work & MGM-Kütüphane Craft",
+        "es": "Imecê solidario y red meteorológico-archivo",
+        "ar": "التعاون الشعبي إيميتشي والأرصاد والمكتبة الوطنية"
+      },
+      "chipTitle": {
+        "en": "Verify Black Sea cloudbursts, quakes & records via MGM & Library",
+        "es": "Validar lluvias del mar Negro y archivos en MGM y Biblioteca",
+        "ar": "التحقق من أمطار البحر الأسود والسجلات في الأرصاد والمكتبة"
+      },
+      "title": {
+        "en": "Anatolian Steppe-to-Sea: local station proof",
+        "es": "Estepa y costa anatolia: prueba en estaciones",
+        "ar": "فيزياء الأناضول والبحر: البرهان من المحطات"
+      },
+      "summary": {
+        "en": "Black Sea steep cloudbursts, Aegean summer wildfires, and Anatolian steppe frosts differ within kilometers — simple global apps miss valley relief.",
+        "es": "Lluvias del mar Negro, incendios egeos y heladas esteparias varían por valle — modelos globales omiten relieve real.",
+        "ar": "تختلف سيول البحر الأسود وحرائق إيجة وصقيع الأناضول عبر مسافات قصيرة — وتغفل النماذج العالمية تعقيد الوديان."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Context-Only Coverage: 4 of 9 readiness flags are tracked across Turkey; comprehensive empirical ratings await full evaluation.",
+        "es": "Cobertura contextual: 4 de 9 señales observadas en Turquía; la evaluación numérica completa aguarda calibración.",
+        "ar": "تغطية سياقية: رُصدت 4 من 9 إشارات في تركيا؛ والتقييم العددي الكامل ينتظر الدراسة الشاملة."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "discernment",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "MGM district stations alongside historical logs at Milli Kutuphane",
+          "es": "Estaciones MGM distritales junto a crónicas en Millî Kütüphane",
+          "ar": "محطات الأرصاد الإقليمية مقترنة بالسجلات التاريخية في المكتبة الوطنية"
+        },
+        "safeguardChecklistIdx": 2
+      },
+      "atlasRefs": [
+        "SC-06",
+        "SC-14"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto matches a Trabzon valley rain warning on mgm.gov.tr beside historic basin flood chronicles archived in Millî Kütüphane.",
+          "es": "Toto coteja un aviso de lluvia en Trebisonda de mgm.gov.tr junto a crónicas fluviales conservadas en Millî Kütüphane.",
+          "ar": "يقارن توتو تحذير أمطار وادي طرابزون من الأرصاد الوطنية مع سجلات الفيضانات التاريخية في المكتبة الوطنية."
+        },
+        "totoLine": {
+          "en": "Toto: MGM stations & chronicles checked valleys.",
+          "es": "Toto: Estaciones MGM y crónicas validaron valles.",
+          "ar": "توتو: محطات الأرصاد والسجلات راجعت الأودية."
+        },
+        "transcript": {
+          "en": "Toto matches a Trabzon valley rain warning on mgm.gov.tr beside historic basin flood chronicles archived in Millî Kütüphane.",
+          "es": "Toto coteja un aviso de lluvia en Trebisonda de mgm.gov.tr junto a crónicas fluviales conservadas en Millî Kütüphane.",
+          "ar": "يقارن توتو تحذير أمطار وادي طرابزون من الأرصاد الوطنية مع سجلات الفيضانات التاريخية في المكتبة الوطنية."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Forwarded past-year hail and wildfire videos flood social feeds during warm gusts before residents open real MGM provincial forecasts.",
+          "es": "Vídeos pasados de granizo e incendios inundan redes ante ráfagas cálidas antes de consultar partes locales MGM.",
+          "ar": "تنتشر مقاطع برد وحرائق من أعوام ماضية أثناء الرياح الدافئة قبل مراجعة توقعات الأرصاد المحلية."
+        },
+        "transcript": {
+          "en": "Forwarded past-year hail and wildfire videos flood social feeds during warm gusts before residents open real MGM provincial forecasts.",
+          "es": "Vídeos pasados de granizo e incendios inundan redes ante ráfagas cálidas antes de consultar partes locales MGM.",
+          "ar": "تنتشر مقاطع برد وحرائق من أعوام ماضية أثناء الرياح الدافئة قبل مراجعة توقعات الأرصاد المحلية."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do Turkish scientists and province monitors balance fast hazard messaging with real valley-by-valley measurements?",
+          "es": "¿Cómo equilibran científicos turcos y monitores provinciales avisos rápidos con mediciones reales valle por valle?",
+          "ar": "كيف يوازن العلماء ومراقبو المحافظات في تركيا بين سرعة الإنذار والقياس الفعلي لكل وادٍ؟"
+        },
+        "transcript": {
+          "en": "How do Turkish scientists and province monitors balance fast hazard messaging with real valley-by-valley measurements?",
+          "es": "¿Cómo equilibran científicos turcos y monitores provinciales avisos rápidos con mediciones reales valle por valle?",
+          "ar": "كيف يوازن العلماء ومراقبو المحافظات في تركيا بين سرعة الإنذار والقياس الفعلي لكل وادٍ؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Cross-verify provincial rain, wind, frost, and fire danger directly at mgm.gov.tr.",
+              "es": "Validar lluvias provinciales, heladas, viento e incendios directamente en mgm.gov.tr.",
+              "ar": "مطابقة تحذيرات الأمطار والرياح والصقيع والحرائق مباشرة عبر mgm.gov.tr."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Check verified historical flood, agricultural, and cultural chronicles via millikutuphane.gov.tr.",
+              "es": "Consultar crónicas históricas hídricas, agrícolas y culturales en millikutuphane.gov.tr.",
+              "ar": "مراجعة السجلات التاريخية للمياه والزراعة والتراث في millikutuphane.gov.tr."
+            },
+            "light": "Wisdom",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Include neighborhood muhtar emergency checks beside district meteorological gauges.",
+              "es": "Incluir verificaciones vecinales de muhtares locales junto a estaciones provinciales.",
+              "ar": "إشراك متابعة مختاري الأحياء الميدانية إلى جانب محطات الأرصاد الإقليمية."
+            },
+            "light": "Foresight",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Checking MGM provincial stations alongside Milli Kutuphane primary records stops recycled hazard footage at the neighborhood gate.",
+          "es": "Consultar estaciones MGM junto a fuentes de Millî Kütüphane frena vídeos reciclados antes de propagarse.",
+          "ar": "يوقف الجمع بين محطات الأرصاد الإقليمية ومصادر المكتبة الوطنية تداول المقاطع القديمة."
+        },
+        "actionCardTitle": {
+          "en": "Check provincial forecasts at MGM & archives",
+          "es": "Consulta partes provinciales en MGM y archivos nacionales",
+          "ar": "تحقق من نشرات الأرصاد والأرشيف الوطني مباشرة"
+        },
+        "actionCardStep": {
+          "en": "Verify provincial storm, agricultural frost, and marine alerts at mgm.gov.tr and historic documents at millikutuphane.gov.tr.",
+          "es": "Verifica tormentas, heladas agrícolas y mar en mgm.gov.tr y documentos históricos en millikutuphane.gov.tr.",
+          "ar": "راجع تحذيرات العواصف والصقيع والبحار في mgm.gov.tr والوثائق التاريخية في millikutuphane.gov.tr."
+        },
+        "pledgeLabel": {
+          "en": "I'll verify provincial alerts at MGM first",
+          "es": "Confirmaré partes provinciales en mgm.gov.tr primero",
+          "ar": "سأتحقق من تنبيهات المحافظات عبر mgm.gov.tr أولاً"
+        },
+        "transcript": {
+          "en": "Checking MGM provincial stations alongside Milli Kutuphane primary records stops recycled hazard footage at the neighborhood gate.",
+          "es": "Consultar estaciones MGM junto a fuentes de Millî Kütüphane frena vídeos reciclados antes de propagarse.",
+          "ar": "يوقف الجمع بين محطات الأرصاد الإقليمية ومصادر المكتبة الوطنية تداول المقاطع القديمة."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Turkish State Meteorological Service district stations and National Library archives operate continuously across eighty-one provinces today.",
+          "es": "Estaciones distritales MGM y fondos de Millî Kütüphane operan hoy continuamente en las ochenta y una provincias.",
+          "ar": "تعمل محطات الأرصاد والمكتبة الوطنية باستمرار في المحافظات الحادية والثمانين اليوم."
+        },
+        "observedMetric": null,
+        "source": "MGM Provincial Forecast Network",
+        "sourceUrl": "https://www.mgm.gov.tr/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "MGM Provincial Forecast Network",
+          "url": "https://www.mgm.gov.tr/",
+          "note": "Publishing district rain, snow, frost, wind, and marine warnings across 81 provinces."
+        },
+        {
+          "title": "Milli Kutuphane Public Deposits",
+          "url": "https://millikutuphane.gov.tr/",
+          "note": "Preserving historical Anatolian periodicals, maps, and verifiable national documents."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Turkey civic & scholarly review",
+        "es": "Abierto a revisión cívica en Turkey",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Turkey"
+      },
+      "status": "review_open"
+    },
+    "gadgets": {
+      "id": "tur-gadgets",
+      "door": "gadgets",
+      "icon": "pocket",
+      "doorTitle": {
+        "en": "Everyday Technologies",
+        "es": "Tecnologías Cotidianas",
+        "ar": "تقنيات يومية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Imecê Mutual Work & MGM-Kütüphane Craft",
+        "es": "Imecê solidario y red meteorológico-archivo",
+        "ar": "التعاون الشعبي إيميتشي والأرصاد والمكتبة الوطنية"
+      },
+      "chipTitle": {
+        "en": "Keep Istanbulkart, muhtar boards, and village clinics calm offline",
+        "es": "Istanbulkart, tablones vecinales y clínicas rurales activos sin red",
+        "ar": "استمرار بطاقة إسطنبول ومجالس المختار والعيادات القروية دون شبكة"
+      },
+      "title": {
+        "en": "Muhtar Boards & Transit Cards: neighborhood backup",
+        "es": "Muhtares y tarjetas urbanas: apoyo offline",
+        "ar": "مجالس المختار وبطاقات النقل: سند الحي عند الانقطاع"
+      },
+      "summary": {
+        "en": "Istanbulkart and Ankara transit cards glide across ferries and rail daily, while earthquakes or Black Sea storms test grid substations.",
+        "es": "Istanbulkart y tarjetas de metro agilizan ferris y trenes — pero sismos o lluvias severas prueban subestaciones eléctricas.",
+        "ar": "تُسرّع بطاقات النقل حركة القطارات والعبارات — لكن الزلازل وعواصف البحر الأسود تختبر المحطات الفرعية."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Enabling Infrastructure sits among Turkey's 4/9 context flags; stored-value cards, Lira bills, and muhtar boards bridge disruptions.",
+        "es": "Infraestructura integra las 4/9 señales en Turquía; tarjetas offline, liras físicas y muhtares sostienen ante cortes.",
+        "ar": "تندرج البنية التحتية ضمن الإشارات الأربع؛ وتساعد البطاقات المخزنة والليرة النقدية ومجالس المختار على تجاوز الانقطاع."
+      },
+      "shadowTag": "Dependence",
+      "binding": {
+        "primary": "t_half",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "Offline city transit chips, Lira notes, and battery-solar clinic kits",
+          "es": "Tarjetas físicas de transporte, billetes TRY y respaldo solar en clínicas rurales",
+          "ar": "بطاقات النقل غير المتصلة والليرة النقدية وبطاريات العيادات القروية"
+        },
+        "safeguardChecklistIdx": 0
+      },
+      "atlasRefs": [
+        "SC-19",
+        "SC-20"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto taps a physical Istanbulkart on a Bosphorus ferry while an Artvin village nurse checks solar battery charge beside paper logs.",
+          "es": "Toto pasa una tarjeta física Istanbulkart en un ferry del Bósforo mientras en Artvin revisan batería solar clínica y fichas.",
+          "ar": "يمرّر توتو بطاقة نقل مادية على عبارة البوسفور فيما تتحقق ممرضة في أرتفين من بطارية العيادة الشمسية والسجلات الورقية."
+        },
+        "totoLine": {
+          "en": "Toto: Offline cards & village solar stayed ready.",
+          "es": "Toto: Tarjetas físicas y solar rural respondieron.",
+          "ar": "توتو: البطاقات المادية والطاقة الشمسية القروية صمدتا."
+        },
+        "transcript": {
+          "en": "Toto taps a physical Istanbulkart on a Bosphorus ferry while an Artvin village nurse checks solar battery charge beside paper logs.",
+          "es": "Toto pasa una tarjeta física Istanbulkart en un ferry del Bósforo mientras en Artvin revisan batería solar clínica y fichas.",
+          "ar": "يمرّر توتو بطاقة نقل مادية على عبارة البوسفور فيما تتحقق ممرضة في أرتفين من بطارية العيادة الشمسية والسجلات الورقية."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "QR-only transit phones and pure cloud pharmacy validation halt elders and visitors whenever towers saturate during heavy tremors.",
+          "es": "Validaciones solo por QR y farmacias dependientes de nube detienen a mayores y vecinos cuando saturan antenas.",
+          "ar": "تُعطل أنظمة الدفع بالرمز والصيدليات السحابية وحدها كبار السن والأهالي عند ازدحام الأبراج وقت الهزات."
+        },
+        "transcript": {
+          "en": "QR-only transit phones and pure cloud pharmacy validation halt elders and visitors whenever towers saturate during heavy tremors.",
+          "es": "Validaciones solo por QR y farmacias dependientes de nube detienen a mayores y vecinos cuando saturan antenas.",
+          "ar": "تُعطل أنظمة الدفع بالرمز والصيدليات السحابية وحدها كبار السن والأهالي عند ازدحام الأبراج وقت الهزات."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do cities and Anatolian villages keep ferries, pharmacies, and health centers reliable when power or mobile cells jam?",
+          "es": "¿Cómo mantienen ciudades y aldeas anatolias ferris, farmacias y clínicas funcionando cuando fallan luz o antenas?",
+          "ar": "كيف تحافظ المدن والقرى الأناضولية على العبارات والصيدليات والعيادات عاملة عند انقطاع الكهرباء أو الشبكات؟"
+        },
+        "transcript": {
+          "en": "How do cities and Anatolian villages keep ferries, pharmacies, and health centers reliable when power or mobile cells jam?",
+          "es": "¿Cómo mantienen ciudades y aldeas anatolias ferris, farmacias y clínicas funcionando cuando fallan luz o antenas?",
+          "ar": "كيف تحافظ المدن والقرى الأناضولية على العبارات والصيدليات والعيادات عاملة عند انقطاع الكهرباء أو الشبكات؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Preserve offline physical transit chips alongside cash Turkish Lira banknotes daily.",
+              "es": "Conservar tarjetas físicas offline de transporte junto a efectivo en liras turcas.",
+              "ar": "الإبقاء على بطاقات النقل المادية غير المتصلة وقبول الأوراق النقدية لليرة التركية."
+            },
+            "light": "Fairness",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Equip neighborhood muhtar assembly points and mountain clinics with solar VHF power.",
+              "es": "Dotar puntos vecinales de muhtares y clínicas serranas con respaldo solar y VHF.",
+              "ar": "تزويد نقاط تجمع المختار وعيادات الجبال بالطاقة الشمسية واتصالات VHF."
+            },
+            "light": "Capability",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Promote household emergency bags with battery radio, whistle, water, and paper IDs.",
+              "es": "Promover mochilas de emergencia con radio a pilas, silbato, agua y documentos en papel.",
+              "ar": "تشجيع حقيبة الطوارئ المنزلية براديو البطاريات والصفارة والوثائق الورقية."
+            },
+            "light": "Foresight",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "When physical transit cards, muhtar solar hubs, and paper clinic records work alongside phones, neighborhoods stay calm under stress.",
+          "es": "Cuando tarjetas físicas, puntos solares vecinales y fichas en papel acompañan al móvil, los barrios conservan calma.",
+          "ar": "حين تساند البطاقات المادية ومراكز الأحياء الشمسية والملفات الورقية الهواتفَ تظل الأحياء هادئة."
+        },
+        "actionCardTitle": {
+          "en": "Keep household emergency bag & local radio ready",
+          "es": "Prepara bolsa de emergencia con radio a pilas y copias",
+          "ar": "جهّز حقيبة الطوارئ العائلية مع راديو البطاريات والنسخ"
+        },
+        "actionCardStep": {
+          "en": "Check district alerts at mgm.gov.tr alongside pre-packed whistle, flashlight, water, paper health summary, and offline card balances.",
+          "es": "Combina alertas en mgm.gov.tr con linterna, silbato, agua, historial médico en papel y saldo físico de transporte.",
+          "ar": "ادمج متابعة الأرصاد في mgm.gov.tr مع توفر المصباح والصفارة والملف الطبي الورقي ورصيد النقل المادي."
+        },
+        "pledgeLabel": {
+          "en": "I'll keep physical transit cards & home emergency gear",
+          "es": "Tendré tarjeta física cargada y equipo básico en casa",
+          "ar": "سأحافظ على بطاقة النقل المادية ومستلزمات الطوارئ جاهزة"
+        },
+        "transcript": {
+          "en": "When physical transit cards, muhtar solar hubs, and paper clinic records work alongside phones, neighborhoods stay calm under stress.",
+          "es": "Cuando tarjetas físicas, puntos solares vecinales y fichas en papel acompañan al móvil, los barrios conservan calma.",
+          "ar": "حين تساند البطاقات المادية ومراكز الأحياء الشمسية والملفات الورقية الهواتفَ تظل الأحياء هادئة."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Prepaid physical municipal transport cards, elected neighborhood muhtar coordination, and regional clinics operate statewide today.",
+          "es": "Tarjetas urbanas prepagadas, red vecinal de muhtares y clínicas provinciales respaldan la vida diaria hoy.",
+          "ar": "تعمل بطاقات النقل المسبقة وشبكة مختاري الأحياء والعيادات الإقليمية في جميع أنحاء البلاد اليوم."
+        },
+        "observedMetric": null,
+        "source": "MGM Extreme Weather Alerts",
+        "sourceUrl": "https://www.mgm.gov.tr/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "MGM Extreme Weather Alerts",
+          "url": "https://www.mgm.gov.tr/",
+          "note": "Providing early provincial frost, storm, and gale alerts for local grid preparation."
+        },
+        {
+          "title": "Milli Kutuphane Civic History",
+          "url": "https://millikutuphane.gov.tr/",
+          "note": "Documenting longstanding neighborhood solidarity and civic resilience institutions."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Turkey civic & scholarly review",
+        "es": "Abierto a revisión cívica en Turkey",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Turkey"
+      },
+      "status": "review_open"
+    },
+    "epic": {
+      "id": "tur-epic",
+      "door": "epic",
+      "icon": "eye",
+      "doorTitle": {
+        "en": "Transformative Powers",
+        "es": "Poderes Transformadores",
+        "ar": "قدرات تحولية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Imecê Mutual Work & MGM-Kütüphane Craft",
+        "es": "Imecê solidario y red meteorológico-archivo",
+        "ar": "التعاون الشعبي إيميتشي والأرصاد والمكتبة الوطنية"
+      },
+      "chipTitle": {
+        "en": "Connect Anatolian craft guilds, couriers, and engineers fairly",
+        "es": "Unir gremios anatolios, repartidores e ingenieros con equidad",
+        "ar": "ربط الحرفيين الأناضوليين والموصلين والمهندسين بإنصاف"
+      },
+      "title": {
+        "en": "Ahilik & Imece Craft: transparent skill bridges",
+        "es": "Gremios ahilik e imece: puentes de oficio justos",
+        "ar": "نقابات آهيليك وإيميتشي: جسور مهارات شفافة"
+      },
+      "summary": {
+        "en": "Industrial mechanics in Bursa and Gaziantep, rapid motokurye couriers, and Black Sea orchard growers adjust to automation and climate.",
+        "es": "Mecánicos industriales, mensajeros motokurye y productores agrícolas afrontan automatización y variabilidad climática.",
+        "ar": "يواجه فنيو الصناعة وموصلو الدراجات ومزارعو البساتين تغيرات الأتمتة والمناخ معاً."
+      },
+      "honestyLabel": "Possible soon",
+      "honestyNote": {
+        "en": "4 of 9 context flags are tracked including Decision Agency; Anatolian Ahilik fairness plus Turkish plain-language appeals uplift workers.",
+        "es": "4 de 9 señales incluida Agencia; equidad artesanal ahilik junto a apelación clara en turco fortalecen a trabajadores.",
+        "ar": "رُصدت 4 من 9 إشارات تشمل وكالة القرار؛ وتدعم قيم العدالة الحرفية وحق المراجعة الواضحة بالتركية جميع العاملين."
+      },
+      "shadowTag": "Control",
+      "binding": {
+        "primary": "p8_post_labor",
+        "secondary": "governance",
+        "dependencyLabel": {
+          "en": "Turkish-language written human appeals plus technical guild schools",
+          "es": "Apelación humana escrita clara en turco más escuelas técnicas gremiales",
+          "ar": "حق تظلم بشري مكتوب بالتركية الواضحة مقترن بمدارس الحرف التقنية"
+        },
+        "safeguardChecklistIdx": 4
+      },
+      "atlasRefs": [
+        "SC-09",
+        "SC-12"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto visits a Kayseri clean-machinery technical school and a Black Sea hazelnut workshop testing low-power solar crop dryers.",
+          "es": "Toto visita una escuela técnica limpia en Kayseri y una planta en el mar Negro probando secadores solares de avellana.",
+          "ar": "يزور توتو مدرسة تقنية للصناعات النظيفة في قيصري وورشة بندق تختبر مجففات شمسية موفرة للطاقة."
+        },
+        "totoLine": {
+          "en": "Toto: Guild schools paired clean power & craft.",
+          "es": "Toto: Escuelas técnicas unieron energía y oficio.",
+          "ar": "توتو: المدارس المهنية جمعت الطاقة النظيفة بالحرفة."
+        },
+        "transcript": {
+          "en": "Toto visits a Kayseri clean-machinery technical school and a Black Sea hazelnut workshop testing low-power solar crop dryers.",
+          "es": "Toto visita una escuela técnica limpia en Kayseri y una planta en el mar Negro probando secadores solares de avellana.",
+          "ar": "يزور توتو مدرسة تقنية للصناعات النظيفة في قيصري وورشة بندق تختبر مجففات شمسية موفرة للطاقة."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Opaque courier-app account locks and silent software hiring screens penalize riders and apprentices without Turkish human review.",
+          "es": "Bloqueos automáticos a repartidores y filtros cerrados de empleo sancionan sin revisión humana clara en turco.",
+          "ar": "تفرض التجميدات الآلية ومرشحات التوظيف المغلقة عقوبات على الموصلين والمتدربين دون مراجعة بشرية بالتركية."
+        },
+        "transcript": {
+          "en": "Opaque courier-app account locks and silent software hiring screens penalize riders and apprentices without Turkish human review.",
+          "es": "Bloqueos automáticos a repartidores y filtros cerrados de empleo sancionan sin revisión humana clara en turco.",
+          "ar": "تفرض التجميدات الآلية ومرشحات التوظيف المغلقة عقوبات على الموصلين والمتدربين دون مراجعة بشرية بالتركية."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How can Turkey bridge Ahilik craftsmanship, vocational high schools, and platform work with dignity?",
+          "es": "¿Cómo une Turquía ética gremial ahilik, escuelas técnicas y trabajo de plataformas con dignidad?",
+          "ar": "كيف تجمع تركيا أخلاقيات نقابات آهيليك والمدارس المهنية وعمل المنصات بكرامة؟"
+        },
+        "transcript": {
+          "en": "How can Turkey bridge Ahilik craftsmanship, vocational high schools, and platform work with dignity?",
+          "es": "¿Cómo une Turquía ética gremial ahilik, escuelas técnicas y trabajo de plataformas con dignidad?",
+          "ar": "كيف تجمع تركيا أخلاقيات نقابات آهيليك والمدارس المهنية وعمل المنصات بكرامة؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Enforce clear Turkish written human explanations inside gig apps and hiring filters.",
+              "es": "Exigir explicación humana escrita clara en turco en apps de reparto y empleo.",
+              "ar": "إلزام التفسير البشري المكتوب بالتركية الواضحة في التطبيقات والتوظيف."
+            },
+            "light": "Clarity",
+            "shadow": "Control"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Expand provincial technical schools in solar maintenance, clean heat, and water reuse.",
+              "es": "Ampliar escuelas técnicas provinciales en mantenimiento solar, calor limpio y agua.",
+              "ar": "توسيع المدارس المهنية الإقليمية في صيانة الطاقة الشمسية والتدفئة النظيفة والمياه."
+            },
+            "light": "Capability",
+            "shadow": "Power"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Preserve village Imece irrigation and orchard cooperatives governing harvest tools jointly.",
+              "es": "Conservar cooperativas agrícolas imece que gestionan riego y secado en común.",
+              "ar": "صون التعاونيات القروية لإدارة الري وتجفيف المحاصيل بشكل مشترك."
+            },
+            "light": "Fairness",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "When Anatolian technical schools teach clean engineering beside enforceable Turkish appeal rules, craftsmen and couriers rise together.",
+          "es": "Cuando escuelas técnicas enseñan oficio limpio junto a apelación clara en turco, artesanos y mensajeros prosperan.",
+          "ar": "حين تُعلّم المدارس التقنية الهندسة النظيفة إلى جانب قواعد الطعن الواضحة بالتركية يرتقي الحرفيون والموصلون معاً."
+        },
+        "actionCardTitle": {
+          "en": "Explore national libraries & weather agro-tools",
+          "es": "Explora archivos técnicos y avisos agrícolas en Turquía",
+          "ar": "استكشف المكتبات الوطنية والخدمات الزراعية في تركيا"
+        },
+        "actionCardStep": {
+          "en": "Consult district agricultural weather advice at mgm.gov.tr and historical engineering guilds via millikutuphane.gov.tr.",
+          "es": "Consulta avisos agrometeorológicos en mgm.gov.tr e historia gremial y técnica en millikutuphane.gov.tr.",
+          "ar": "راجع الإرشادات الزراعية الجوية في mgm.gov.tr وتاريخ النقابات الهندسية في millikutuphane.gov.tr."
+        },
+        "pledgeLabel": {
+          "en": "I'll back transparent Turkish worker recourse",
+          "es": "Respaldaré apelaciones claras en turco y formación técnica",
+          "ar": "سأدعم حقوق التظلم الواضحة بالتركية والتدريب المهني"
+        },
+        "transcript": {
+          "en": "When Anatolian technical schools teach clean engineering beside enforceable Turkish appeal rules, craftsmen and couriers rise together.",
+          "es": "Cuando escuelas técnicas enseñan oficio limpio junto a apelación clara en turco, artesanos y mensajeros prosperan.",
+          "ar": "حين تُعلّم المدارس التقنية الهندسة النظيفة إلى جانب قواعد الطعن الواضحة بالتركية يرتقي الحرفيون والموصلون معاً."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Possible soon",
+        "reason": {
+          "en": "Turkey's provincial vocational technical tradition and agricultural weather guidance actively serve growers and technicians today.",
+          "es": "La enseñanza técnica provincial y guías agrometeorológicas sirven hoy activamente a productores y técnicos.",
+          "ar": "يخدم التعليم المهني الإقليمي والإرشاد الجوي الزراعي المنتجين والفنيين في أنحاء البلاد اليوم."
+        },
+        "observedMetric": null,
+        "source": "MGM Agricultural Frost & Rain Advisories",
+        "sourceUrl": "https://www.mgm.gov.tr/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "MGM Agricultural Frost & Rain Advisories",
+          "url": "https://www.mgm.gov.tr/",
+          "note": "Providing timely frost and storm notices to Aegean, Black Sea, and Anatolian growers."
+        },
+        {
+          "title": "Milli Kutuphane Technical Periodicals",
+          "url": "https://millikutuphane.gov.tr/",
+          "note": "Preserving Turkey's industrial and scientific journal archive openly."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Turkey civic & scholarly review",
+        "es": "Abierto a revisión cívica en Turkey",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Turkey"
+      },
+      "status": "review_open"
+    },
+    "movie": {
+      "id": "tur-movie",
+      "door": "movie",
+      "icon": "frame",
+      "doorTitle": {
+        "en": "Culture & Creativity",
+        "es": "Cultura y Creatividad",
+        "ar": "الثقافة والإبداع"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Imecê Mutual Work & MGM-Kütüphane Craft",
+        "es": "Imecê solidario y red meteorológico-archivo",
+        "ar": "التعاون الشعبي إيميتشي والأرصاد والمكتبة الوطنية"
+      },
+      "chipTitle": {
+        "en": "Protect Asik minstrels, Karagoz craft, kilims, and manuscripts",
+        "es": "Proteger trovadores asik, karagöz, kilims y manuscritos locales",
+        "ar": "حماية شعراء الآشيك وفن قره غوز والمنسوجات والمخطوطات"
+      },
+      "title": {
+        "en": "Milli Kutuphane & Asik Saz: credited Anatolian voice",
+        "es": "Millî Kütüphane y saz asik: memoria acreditada",
+        "ar": "المكتبة الوطنية وساز الآشيك: ذاكرة أناضولية موثقة"
+      },
+      "summary": {
+        "en": "Ottoman-Turkish manuscripts, Anatolian Asik folk minstrels, Black Sea kemence tunes, and regional kilim weaving encode centuries of memory.",
+        "es": "Manuscritos en Millî Kütüphane, trovadores asik, kemençe del mar Negro y kilims guardan siglos de memoria regional.",
+        "ar": "تحفظ مخطوطات المكتبة الوطنية وألحان الآشيك والكمانجة وسجاد الكيليم قروناً من الذاكرة الإقليمية."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "4 of 9 context flags are tracked across Turkey; National Library deposits and village carpet-guild naming prevent uncredited scraping.",
+        "es": "4 de 9 señales en Turquía; depósitos de Millî Kütüphane y mención aldeana de tejedoras frenan plagios sin crédito.",
+        "ar": "رُصدت 4 من 9 إشارات في تركيا؛ ويمنع الإيداع في المكتبة الوطنية وتسمية قرى النسج النسخ غير المنسوب."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "discernment",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "Milli Kutuphane legal deposits plus named weaving village records",
+          "es": "Depósito legal en Millî Kütüphane más registro nominal de aldeas tejedoras",
+          "ar": "الإيداع الوطني في المكتبة مع توثيق أسماء قرى النسج والحرفيين"
+        },
+        "safeguardChecklistIdx": 2
+      },
+      "atlasRefs": [
+        "SC-04",
+        "SC-16"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto watches a National Library conservator catalog Ottoman-Turkish manuscripts beside a Konya kilim cooperative tagging village motifs.",
+          "es": "Toto ve a una restauradora de Millî Kütüphane catalogar manuscritos junto a una cooperativa de kilims de Konya.",
+          "ar": "يشاهد توتو مرممة في المكتبة الوطنية تفهرس مخطوطات إلى جانب تعاونية سجاد في قونيا توثق نقوش قريتها."
+        },
+        "totoLine": {
+          "en": "Toto: Library & kilim tags kept village roots.",
+          "es": "Toto: Archivo y kilims conservaron raíz aldeana.",
+          "ar": "توتو: المكتبة وبطاقات الكيليم حفظتا جذور القرى."
+        },
+        "transcript": {
+          "en": "Toto watches a National Library conservator catalog Ottoman-Turkish manuscripts beside a Konya kilim cooperative tagging village motifs.",
+          "es": "Toto ve a una restauradora de Millî Kütüphane catalogar manuscritos junto a una cooperativa de kilims de Konya.",
+          "ar": "يشاهد توتو مرممة في المكتبة الوطنية تفهرس مخطوطات إلى جانب تعاونية سجاد في قونيا توثق نقوش قريتها."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Mass-market pattern tools copy sacred Anatolian kilim geometry and Asik saz tunes without crediting Konya, Kars, or Rize communities.",
+          "es": "Herramientas masivas copian geometría tradicional de kilims y melodías saz sin mencionar comunidades de Konya o Rize.",
+          "ar": "تنسخ أدوات التصاميم السريعة هندسة الكيليم وألحان الساز دون نسبتها إلى مجتمعات قونيا أو قارص أو ريزه."
+        },
+        "transcript": {
+          "en": "Mass-market pattern tools copy sacred Anatolian kilim geometry and Asik saz tunes without crediting Konya, Kars, or Rize communities.",
+          "es": "Herramientas masivas copian geometría tradicional de kilims y melodías saz sin mencionar comunidades de Konya o Rize.",
+          "ar": "تنسخ أدوات التصاميم السريعة هندسة الكيليم وألحان الساز دون نسبتها إلى مجتمعات قونيا أو قارص أو ريزه."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do Turkish librarians, musicians, and weavers preserve regional dialect, carpet craft, and manuscripts faithfully?",
+          "es": "¿Cómo preservan bibliotecarios, músicos y tejedoras de Turquía lenguas locales, kilims y manuscritos fielmente?",
+          "ar": "كيف يحافظ أمناء المكتبات والموسيقيون والنساجون في تركيا على التنوع الثقافي والسجاد والمخطوطات بأمانة؟"
+        },
+        "transcript": {
+          "en": "How do Turkish librarians, musicians, and weavers preserve regional dialect, carpet craft, and manuscripts faithfully?",
+          "es": "¿Cómo preservan bibliotecarios, músicos y tejedoras de Turquía lenguas locales, kilims y manuscritos fielmente?",
+          "ar": "كيف يحافظ أمناء المكتبات والموسيقيون والنساجون في تركيا على التنوع الثقافي والسجاد والمخطوطات بأمانة؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Strengthen open preservation and verified provenance inside Millî Kütüphane deposits.",
+              "es": "Fortalecer la preservación abierta y procedencia verificada dentro de Millî Kütüphane.",
+              "ar": "تعزيز الحفظ المفتوح وإثبات الأصول الموثوقة في مقتنيات المكتبة الوطنية."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Require village cooperative naming and royalties whenever traditional kilim motifs go commercial.",
+              "es": "Exigir crédito a la cooperativa aldeana y pago justo al comercializar motivos de kilim.",
+              "ar": "اشتراط ذكر التعاونيات القروية والحقوق العادلة عند تسويق نقوش الكيليم التقليدية."
+            },
+            "light": "Fairness",
+            "shadow": "Power"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Connect school youth with living Asik minstrels, ebru paper marblers, and kemence luthiers.",
+              "es": "Conectar escolares con maestros asik, artesanos de ebru y luthieres de kemençe.",
+              "ar": "ربط طلبة المدارس بشعراء الآشيك وصنّاع فن الإبرو والآلات الوترية."
+            },
+            "light": "Wisdom",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Verified National Library holdings paired with named Konya-Kars weaving guilds honor centuries of craft in living villages.",
+          "es": "Fondos verificados de Millî Kütüphane junto a gremios nombrados de Konya y Kars honran siglos de oficio vivo.",
+          "ar": "تُكرّم مقتنيات المكتبة الوطنية الموثقة ونقابات النسج القروية قروناً من الإبداع الحي في بلداته الحقيقية."
+        },
+        "actionCardTitle": {
+          "en": "Explore verified Turkish archival heritage",
+          "es": "Explora el acervo histórico verificado en Millî Kütüphane",
+          "ar": "استكشف التراث الأرشيفي الموثق في المكتبة الوطنية التركية"
+        },
+        "actionCardStep": {
+          "en": "Visit millikutuphane.gov.tr to discover open national manuscripts, historic newspapers, and cultural preservation catalogs.",
+          "es": "Visita millikutuphane.gov.tr para descubrir manuscritos abiertos, prensa histórica y catálogos culturales.",
+          "ar": "تفضل بزيارة millikutuphane.gov.tr للاطلاع على المخطوطات المفتوحة والصحف التاريخية والفهارس الثقافية."
+        },
+        "pledgeLabel": {
+          "en": "I'll credit weaving villages & verified archives",
+          "es": "Citaré siempre pueblos tejedores y archivos reales",
+          "ar": "سأنسب التراث دوماً إلى قرى النسج والأرشيفات الموثوقة"
+        },
+        "transcript": {
+          "en": "Verified National Library holdings paired with named Konya-Kars weaving guilds honor centuries of craft in living villages.",
+          "es": "Fondos verificados de Millî Kütüphane junto a gremios nombrados de Konya y Kars honran siglos de oficio vivo.",
+          "ar": "تُكرّم مقتنيات المكتبة الوطنية الموثقة ونقابات النسج القروية قروناً من الإبداع الحي في بلداته الحقيقية."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Millî Kütüphane holds one of Eurasia's richest national manuscript, book, and digitized periodical collections open to study today.",
+          "es": "Millî Kütüphane custodia hoy una de las colecciones más ricas de manuscritos, libros y prensa histórica en Eurasia.",
+          "ar": "تحتضن المكتبة الوطنية اليوم إحدى أغنى مجموعات المخطوطات والكتب والدوريات الرقمية في أوراسيا."
+        },
+        "observedMetric": null,
+        "source": "Milli Kutuphane National Manuscripts",
+        "sourceUrl": "https://millikutuphane.gov.tr/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "Milli Kutuphane National Manuscripts",
+          "url": "https://millikutuphane.gov.tr/",
+          "note": "Archiving Turkey's written, cartographic, and musical heritage cleanly."
+        },
+        {
+          "title": "MGM Regional Climate Chronicles",
+          "url": "https://www.mgm.gov.tr/",
+          "note": "Connecting century-long local climate logs with Anatolian agricultural life."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Turkey civic & scholarly review",
+        "es": "Abierto a revisión cívica en Turkey",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Turkey"
+      },
+      "status": "review_open"
+    },
+    "world": {
+      "id": "tur-world",
+      "door": "world",
+      "icon": "lamp",
+      "doorTitle": {
+        "en": "Public Good",
+        "es": "Bien Público",
+        "ar": "الصالح العام"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Imecê Mutual Work & MGM-Kütüphane Craft",
+        "es": "Imecê solidario y red meteorológico-archivo",
+        "ar": "التعاون الشعبي إيميتشي والأرصاد والمكتبة الوطنية"
+      },
+      "chipTitle": {
+        "en": "Protect earthquake parks, pine firebreaks, and river walls via Imece",
+        "es": "Proteger parques sísmicos, cortafuegos y riberas mediante imece",
+        "ar": "حماية حدائق التجمع للزلازل وفواصل الحرائق وجدران الأنهار"
+      },
+      "title": {
+        "en": "Imece Seismic & Forest Shield: valley to coast",
+        "es": "Escudo sísmico y forestal imece: valle al mar",
+        "ar": "درع الزلازل والغابات التشاركي: من الوادي للساحل"
+      },
+      "summary": {
+        "en": "Fault lines across Anatolia, Black Sea flash flood valleys, and summer Aegean pine blazes require fast, localized physical protection.",
+        "es": "Fallas sísmicas anatolias, valles del mar Negro e incendios del Egeo exigen protección física local inmediata.",
+        "ar": "تستدعي الصدوع الزلزالية وأودية البحر الأسود وحرائق الصيف الساحلية حماية مادية محلية سريعة."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "4 of 9 context flags are tracked across Turkey; signed urban assembly parks, stone valley terraces, and solar clinics protect all regions.",
+        "es": "4 de 9 señales en Turquía; parques de reunión sísmica, terrazas de piedra y clínicas solares protegen cada región.",
+        "ar": "رُصدت 4 من 9 إشارات في تركيا؛ وتُؤمّن حدائق التجمع ومدرجات الحجر والعيادات الشمسية كافة الأقاليم."
+      },
+      "shadowTag": "Speed",
+      "binding": {
+        "primary": "infrastructure",
+        "secondary": "t_half",
+        "dependencyLabel": {
+          "en": "Urban assembly park water-power lockers plus MGM coastal fire stations",
+          "es": "Parques sísmicos equipados más estaciones MGM contra incendios y crecidas",
+          "ar": "حدائق التجمع المجهزة بالماء والطاقة مقترنة بمحطات الأرصاد والإنذار"
+        },
+        "safeguardChecklistIdx": 1
+      },
+      "atlasRefs": [
+        "SC-14",
+        "SC-25"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto checks an urban earthquake assembly park's solar water locker beside a Black Sea stone-walled stream channel cleared ahead of rain.",
+          "es": "Toto revisa un punto solar de reunión sísmica urbano junto a un cauce empedrado del mar Negro despejado antes de lluvias.",
+          "ar": "يفحص توتو خزانة طوارئ شمسية في حديقة تجمع حضرية بجوار مجرى حجري منظّف في البحر الأسود قبل الأمطار."
+        },
+        "totoLine": {
+          "en": "Toto: Assembly parks & clear streams stood firm.",
+          "es": "Toto: Parques sísmicos y cauces respondieron.",
+          "ar": "توتو: حدائق التجمع والمجاري النظيفة صمدت بثبات."
+        },
+        "transcript": {
+          "en": "Toto checks an urban earthquake assembly park's solar water locker beside a Black Sea stone-walled stream channel cleared ahead of rain.",
+          "es": "Toto revisa un punto solar de reunión sísmica urbano junto a un cauce empedrado del mar Negro despejado antes de lluvias.",
+          "ar": "يفحص توتو خزانة طوارئ شمسية في حديقة تجمع حضرية بجوار مجرى حجري منظّف في البحر الأسود قبل الأمطار."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Overbuilding steep river floodways or parking over designated neighborhood assembly parks steals vital life-saving buffer space.",
+          "es": "Construir sobre cauces de torrente o bloquear parques de reunión vecinal elimina amortiguadores esenciales.",
+          "ar": "يُفقد البناء فوق مجاري السيول أو التضييق على حدائق التجمع السكانَ مساحات الحماية الحاسمة."
+        },
+        "transcript": {
+          "en": "Overbuilding steep river floodways or parking over designated neighborhood assembly parks steals vital life-saving buffer space.",
+          "es": "Construir sobre cauces de torrente o bloquear parques de reunión vecinal elimina amortiguadores esenciales.",
+          "ar": "يُفقد البناء فوق مجاري السيول أو التضييق على حدائق التجمع السكانَ مساحات الحماية الحاسمة."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How can Turkish cities and villages strengthen earthquake assembly areas, flood valleys, and Aegean wildfire buffers together?",
+          "es": "¿Cómo fortalecen ciudades y pueblos de Turquía parques de reunión sísmica, valles y cortafuegos juntos?",
+          "ar": "كيف تعزّز المدن والقرى في تركيا حدائق التجمع الزلزالية وأودية السيول وصدّادات الحرائق معاً؟"
+        },
+        "transcript": {
+          "en": "How can Turkish cities and villages strengthen earthquake assembly areas, flood valleys, and Aegean wildfire buffers together?",
+          "es": "¿Cómo fortalecen ciudades y pueblos de Turquía parques de reunión sísmica, valles y cortafuegos juntos?",
+          "ar": "كيف تعزّز المدن والقرى في تركيا حدائق التجمع الزلزالية وأودية السيول وصدّادات الحرائق معاً؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Keep urban earthquake assembly parks unobstructed and stocked with solar batteries and water.",
+              "es": "Mantener libres los parques urbanos de reunión sísmica con baterías solares y reservas de agua.",
+              "ar": "إبقاء حدائق التجمع الحضرية مفتوحة ومجهزة بالبطاريات الشمسية وخزانات المياه."
+            },
+            "light": "Foresight",
+            "shadow": "Speed"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Preserve Black Sea hillside tree cover and stone terrace check-dams slowing flood surges.",
+              "es": "Conservar bosques en laderas del mar Negro y muros de piedra que frenan torrentes.",
+              "ar": "صون الغطاء الحرجي على منحدرات البحر الأسود والسدود الحجرية المبطئة للسيول."
+            },
+            "light": "Capability",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Pair district muhtar emergency drills with clear MGM wind-fire advisories.",
+              "es": "Unir simulacros vecinales con avisos claros de viento e incendio de mgm.gov.tr.",
+              "ar": "الربط بين تدريبات الأحياء ونشرات الرياح والحرائق الواضحة في mgm.gov.tr."
+            },
+            "light": "Fairness",
+            "shadow": "Control"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Unblocked assembly parks with solar lockboxes and living stone-terrace forests hold both city blocks and Black Sea valleys.",
+          "es": "Parques libres con cajas solares y bosques con muros de piedra protegen tanto barrios urbanos como valles.",
+          "ar": "تُؤمّن الحدائق المفتوحة بصناديقها الشمسية والغابات ذات المدرجات الحجرية الأحياء والوديان معاً."
+        },
+        "actionCardTitle": {
+          "en": "Locate your neighborhood assembly point & MGM alerts",
+          "es": "Ubica tu punto de reunión vecinal y alertas en mgm.gov.tr",
+          "ar": "حدّد نقطة التجمع المحلية وتابع تنبيهات mgm.gov.tr"
+        },
+        "actionCardStep": {
+          "en": "Verify official weather hazards at mgm.gov.tr and keep household locations of nearby municipal assembly parks clearly written down.",
+          "es": "Consulta riesgos oficiales en mgm.gov.tr y ten anotado por escrito el parque de reunión vecinal cercano.",
+          "ar": "راجع المخاطر الرسمية في mgm.gov.tr ودوّن موقع حديقة التجمع البلدية القريبة بخط واضح."
+        },
+        "pledgeLabel": {
+          "en": "I'll verify my neighborhood assembly park & weather alerts",
+          "es": "Anotaré nuestro punto de reunión y consultaré mgm.gov.tr",
+          "ar": "سأوثّق نقطة التجمع المحلية وأتابع mgm.gov.tr"
+        },
+        "transcript": {
+          "en": "Unblocked assembly parks with solar lockboxes and living stone-terrace forests hold both city blocks and Black Sea valleys.",
+          "es": "Parques libres con cajas solares y bosques con muros de piedra protegen tanto barrios urbanos como valles.",
+          "ar": "تُؤمّن الحدائق المفتوحة بصناديقها الشمسية والغابات ذات المدرجات الحجرية الأحياء والوديان معاً."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Eighty-one provincial MGM warning units and designated municipal emergency assembly parks operate continuously across Turkey today.",
+          "es": "Ochenta y una unidades provinciales MGM y parques municipales de reunión operan hoy continuamente por toda Turquía.",
+          "ar": "تعمل وحدات الإنذار في 81 محافظة وحدائق التجمع البلدية باستمرار في عموم تركيا اليوم."
+        },
+        "observedMetric": null,
+        "source": "MGM 81-Province Hazard Desk",
+        "sourceUrl": "https://www.mgm.gov.tr/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "MGM 81-Province Hazard Desk",
+          "url": "https://www.mgm.gov.tr/",
+          "note": "Issuing real-time fire-wind, snow, flash-flood, and frost bulletins."
+        },
+        {
+          "title": "Milli Kutuphane Historical Risk Maps",
+          "url": "https://millikutuphane.gov.tr/",
+          "note": "Preserving centuries of Anatolian seismic and flood geography."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Turkey civic & scholarly review",
+        "es": "Abierto a revisión cívica en Turkey",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Turkey"
+      },
+      "status": "review_open"
+    }
+  }
+}

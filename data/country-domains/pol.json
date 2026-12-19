@@ -1,0 +1,971 @@
+{
+  "iso": "POL",
+  "countryName": "Poland",
+  "countryTradition": {
+    "traditionLabel": {
+      "en": "Solidarność Civic & NASK Cyber",
+      "es": "Civismo Solidarność y NASK",
+      "ar": "تضامن سوليدارنوش وبحوث ناسك"
+    },
+    "era": "living",
+    "originRegion": {
+      "en": "Poland",
+      "es": "Polonia",
+      "ar": "بولندا"
+    },
+    "originNote": {
+      "en": "Poland joins Solidarność grassroots civic solidarity with NASK open AI defense, AGH Krakow engineering, and IMGW flood data.",
+      "es": "Polonia une la solidaridad cívica Solidarność con la defensa digital NASK, ingeniería AGH en Cracovia e hidrología IMGW.",
+      "ar": "تجمع بولندا بين روح التضامن الشعبي ودفاع ناسك الرقمي المفتوح وهندسة كراكوف وبيانات الأنهار والأرصاد."
+    },
+    "sources": [
+      {
+        "title": "NASK National Cybersecurity & Research Institute",
+        "url": "https://www.nask.pl/",
+        "note": "Public Polish institute researching synthetic media verification and resilient networks."
+      },
+      {
+        "title": "IMGW Public Hydro-Meteorological Data",
+        "url": "https://dane.imgw.pl/",
+        "note": "Open national river basin, snowmelt, and weather observation portal across Poland."
+      }
+    ]
+  },
+  "domains": {
+    "mysteries": {
+      "id": "pol-mysteries",
+      "door": "mysteries",
+      "icon": "chalkboard",
+      "doorTitle": {
+        "en": "Open Problems",
+        "es": "Problemas Abiertos",
+        "ar": "مشكلات مفتوحة"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Solidarność Civic & NASK Cyber",
+        "es": "Civismo Solidarność y NASK",
+        "ar": "تضامن سوليدارنوش وبحوث ناسك"
+      },
+      "chipTitle": {
+        "en": "Verify Polish medical, climate, and speech models with open benchmarks",
+        "es": "Validar modelos climáticos y de habla con datos abiertos",
+        "ar": "التحقق المفتوح من نماذج المناخ واللغة البولندية"
+      },
+      "title": {
+        "en": "NASK & AGH inquiry: open scientific benchmarks across Poland",
+        "es": "NASK y AGH: evaluación científica abierta",
+        "ar": "ناسك وجامعة كراكوف: اختبارات علمية مفتوحة"
+      },
+      "summary": {
+        "en": "Synthetic vision and forecasting algorithms model Oder floods and grid loads — until closed datasets hide local edge errors.",
+        "es": "Algoritmos modelan crecidas del Óder y cargas eléctricas — hasta que datos cerrados ocultan errores locales.",
+        "ar": "تحاكي الخوارزميات فيضانات نهر أودر وأحمال الشبكة — حتى تخفي البيانات المغلقة أخطاء الحواف المحلية."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Poland holds 200h (8-day) offline resilience while public discernment and infrastructure require transparent verification tools.",
+        "es": "Polonia sostiene 200h autónomas, pero su criterio público e infraestructura exigen herramientas abiertas de contraste.",
+        "ar": "تملك بولندا 200 ساعة صمود، بينما يتطلب التمحيص العام والبنية أدوات تحقق شفافة."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "discernment",
+        "secondary": "governance",
+        "dependencyLabel": {
+          "en": "Open NASK evaluation benchmarks alongside IMGW river gauge access",
+          "es": "Bancos de prueba abiertos NASK junto a aforos IMGW",
+          "ar": "معايير اختبار مفتوحة في ناسك مع قراءات الأنهار المباشرة"
+        },
+        "safeguardChecklistIdx": 2
+      },
+      "atlasRefs": [
+        "SC-06",
+        "SC-14"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto checks an AI Baltic storm model against open dane.imgw.pl Vistula river logs in Krakow before releasing alerts.",
+          "es": "Toto coteja un modelo de tormenta báltica con lecturas abiertas del Vístula en Cracovia en dane.imgw.pl.",
+          "ar": "يقارن توتو نموذج عاصفة البلطيق بسجلات نهر فيستولا المفتوحة في كراكوف قبل إطلاق أي تحذير."
+        },
+        "totoLine": {
+          "en": "Toto: Vistula gauge data matched openly.",
+          "es": "Toto: Aforo del Vístula verificado.",
+          "ar": "توتو: قراءات فيستولا متطابقة علناً."
+        },
+        "transcript": {
+          "en": "Toto checks an AI Baltic storm model against open dane.imgw.pl Vistula river logs in Krakow before releasing alerts.",
+          "es": "Toto coteja un modelo de tormenta báltica con lecturas abiertas del Vístula en Cracovia en dane.imgw.pl.",
+          "ar": "يقارن توتو نموذج عاصفة البلطيق بسجلات نهر فيستولا المفتوحة في كراكوف قبل إطلاق أي تحذير."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Commercial flood dashboards conceal missing Carpathian rain gauges, issuing crisp but false downstream confidence.",
+          "es": "Paneles comerciales ocultan pluviómetros faltantes en los Cárpatos y dan seguridad falsa río abajo.",
+          "ar": "تُخفي لوحات تجارية تعطل مقاييس المطر في الكاربات فتمنح ثقة زائفة للمدن الواقعة على المصب."
+        },
+        "transcript": {
+          "en": "Commercial flood dashboards conceal missing Carpathian rain gauges, issuing crisp but false downstream confidence.",
+          "es": "Paneles comerciales ocultan pluviómetros faltantes en los Cárpatos y dan seguridad falsa río abajo.",
+          "ar": "تُخفي لوحات تجارية تعطل مقاييس المطر في الكاربات فتمنح ثقة زائفة للمدن الواقعة على المصب."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do Polish researchers keep computational models grounded in real river and lab facts?",
+          "es": "¿Cómo mantienen los científicos polacos anclados sus modelos a ríos y laboratorios?",
+          "ar": "كيف يُبقي الباحثون البولنديون نماذجهم الحاسوبية متصلة بواقع الأنهار والمختبرات؟"
+        },
+        "transcript": {
+          "en": "How do Polish researchers keep computational models grounded in real river and lab facts?",
+          "es": "¿Cómo mantienen los científicos polacos anclados sus modelos a ríos y laboratorios?",
+          "ar": "كيف يُبقي الباحثون البولنديون نماذجهم الحاسوبية متصلة بواقع الأنهار والمختبرات؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Cross-verify flood and storm scores openly against dane.imgw.pl raw series.",
+              "es": "Contrastar modelos de crecida con series crudas en dane.imgw.pl.",
+              "ar": "مقارنة توقعات الفيضان علناً بسلاسل dane.imgw.pl الخام."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Fund open Polish engineering benchmarks at NASK and AGH Krakow.",
+              "es": "Financiar pruebas abiertas de ingeniería en NASK y AGH.",
+              "ar": "تمويل معايير هندسية مفتوحة في ناسك وجامعة كراكوف."
+            },
+            "light": "Wisdom",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Teach high-school critical source literacy around deepfakes.",
+              "es": "Enseñar en institutos lectura crítica frente a montajes falsos.",
+              "ar": "تدريس قراءة المصادر وكشف التزييف الرقمي في المدارس."
+            },
+            "light": "Foresight",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Checking sleek models against raw Vistula and Oder sensor records makes open Polish engineering trustworthy.",
+          "es": "Contrastando modelos con sensores reales del Vístula y Óder vuelve fiable la ingeniería polaca.",
+          "ar": "يحفظ فحص النماذج أمام مجسات فيستولا وأودر الحقيقية موثوقية الهندسة البولندية."
+        },
+        "actionCardTitle": {
+          "en": "Inspect raw Polish weather & river series online",
+          "es": "Consulta series reales de ríos y tiempo en dane.imgw.pl",
+          "ar": "راجع قياسات الطقس والأنهار الخام في بولندا"
+        },
+        "actionCardStep": {
+          "en": "Visit dane.imgw.pl to view direct historical rainfall or river height data behind headline climate stories.",
+          "es": "Entra en dane.imgw.pl para comprobar lluvias y niveles fluviales reales tras cualquier titular.",
+          "ar": "تصفح dane.imgw.pl لمراجعة بيانات الأمطار ومناسيب الأنهار الحقيقية خلف الأخبار."
+        },
+        "pledgeLabel": {
+          "en": "I'll verify environmental claims with open gauges",
+          "es": "Contrastaré pronósticos con mediciones abiertas",
+          "ar": "سأطابق التوقعات البيئية مع القياسات المفتوحة"
+        },
+        "transcript": {
+          "en": "Checking sleek models against raw Vistula and Oder sensor records makes open Polish engineering trustworthy.",
+          "es": "Contrastando modelos con sensores reales del Vístula y Óder vuelve fiable la ingeniería polaca.",
+          "ar": "يحفظ فحص النماذج أمام مجسات فيستولا وأودر الحقيقية موثوقية الهندسة البولندية."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "NASK and IMGW actively maintain open cybersecurity, verification, and environmental measurement datasets across Poland today.",
+          "es": "NASK e IMGW operan hoy bancos abiertos de verificación digital y datos ambientales en toda Polonia.",
+          "ar": "تُدير مؤسستا ناسك وأرصاد IMGW اليوم قواعد مفتوحة للتحقق والبيانات البيئية."
+        },
+        "observedMetric": null,
+        "source": "IMGW Open Hydrological Archive",
+        "sourceUrl": "https://dane.imgw.pl/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "IMGW Open Hydrological Archive",
+          "url": "https://dane.imgw.pl/",
+          "note": "Direct citizen and research access to Polish river, weather, and climate logs."
+        },
+        {
+          "title": "NASK National Research Institute",
+          "url": "https://www.nask.pl/",
+          "note": "Researching deepfake detection, cybersecurity, and transparent AI evaluation."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Poland civic & scholarly review",
+        "es": "Abierto a revisión cívica en Poland",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Poland"
+      },
+      "status": "review_open"
+    },
+    "gadgets": {
+      "id": "pol-gadgets",
+      "door": "gadgets",
+      "icon": "pocket",
+      "doorTitle": {
+        "en": "Everyday Technologies",
+        "es": "Tecnologías Cotidianas",
+        "ar": "تقنيات يومية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Solidarność Civic & NASK Cyber",
+        "es": "Civismo Solidarność y NASK",
+        "ar": "تضامن سوليدارنوش وبحوث ناسك"
+      },
+      "chipTitle": {
+        "en": "Keep Silesian mines, clean heating grids, and clinics running offline",
+        "es": "Mantener calefacción, minería limpia y clínicas sin red",
+        "ar": "تشغيل شبكات التدفئة والعيادات البولندية دون اتصال"
+      },
+      "title": {
+        "en": "AGH & clinic backups: 200h heating & power continuity",
+        "es": "Respaldo AGH y clínicas: 200h de calor y luz",
+        "ar": "احتياطي التدفئة والعيادات: 200 ساعة استمرارية محلية"
+      },
+      "summary": {
+        "en": "Smart district-heating valves and cloud medical records streamline Polish cities — until winter power cuts isolate rural towns.",
+        "es": "Válvulas inteligentes y recetas facilitan inviernos urbanos — hasta que cortes aíslan pueblos rurales.",
+        "ar": "تسهل صمامات التدفئة الذكية والسجلات الطبية الحياة — حتى تعزل انقطاعات الشتاء البلدات الريفية."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Poland holds a 200h (8-day) offline buffer yet needs modernized grid hardware and local clinic fallbacks.",
+        "es": "Polonia alcanza 200h autónomas, pero requiere modernizar red y respaldo físico en centros locales.",
+        "ar": "تملك بولندا 200 ساعة صمود مادي، لكنها تحتاج تحديث الشبكة وتعزيز بدائل العيادات المحلية."
+      },
+      "shadowTag": "Dependence",
+      "binding": {
+        "primary": "infrastructure",
+        "secondary": "t_half",
+        "dependencyLabel": {
+          "en": "Manual district-heating valves and offline clinic records across voivodeships",
+          "es": "Válvulas manuales de calefacción y fichas clínicas sin red en provincias",
+          "ar": "صمامات تدفئة يدوية وسجلات عيادات غير متصلة بالأقاليم"
+        },
+        "safeguardChecklistIdx": 1
+      },
+      "atlasRefs": [
+        "SC-19",
+        "SC-20"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto checks a Gdańsk heating station switching cleanly to local manual steam controls when freezing sleet breaks fiber cables.",
+          "es": "Toto verifica una central térmica en Gdańsk operando por mandos manuales locales tras heladas en fibra óptica.",
+          "ar": "يتحقق توتو من محطة تدفئة في غدانسك تتحول بسلاسة إلى التحكم اليدوي المحلي بعد انقطاع الألياف بالصقيع."
+        },
+        "totoLine": {
+          "en": "Toto: Winter district heat running cleanly.",
+          "es": "Toto: Calefacción invernal estable offline.",
+          "ar": "توتو: التدفئة الشتوية تعمل بأمان دون شبكة."
+        },
+        "transcript": {
+          "en": "Toto checks a Gdańsk heating station switching cleanly to local manual steam controls when freezing sleet breaks fiber cables.",
+          "es": "Toto verifica una central térmica en Gdańsk operando por mandos manuales locales tras heladas en fibra óptica.",
+          "ar": "يتحقق توتو من محطة تدفئة في غدانسك تتحول بسلاسة إلى التحكم اليدوي المحلي بعد انقطاع الألياف بالصقيع."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Cloud-only clinic logins leave rural pharmacies unable to verify critical chronic prescriptions during winter storms.",
+          "es": "Accesos únicos en la nube impiden a boticas rurales confirmar recetas crónicas durante temporales de nieve.",
+          "ar": "تمنع بوابات الدخول السحابية وحدها الصيدليات الريفية من صرف الوصفات المزمنة وقت العواصف الثلجية."
+        },
+        "transcript": {
+          "en": "Cloud-only clinic logins leave rural pharmacies unable to verify critical chronic prescriptions during winter storms.",
+          "es": "Accesos únicos en la nube impiden a boticas rurales confirmar recetas crónicas durante temporales de nieve.",
+          "ar": "تمنع بوابات الدخول السحابية وحدها الصيدليات الريفية من صرف الوصفات المزمنة وقت العواصف الثلجية."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do Polish municipalities preserve eight days of heat and health readiness offline?",
+          "es": "¿Cómo sostienen los municipios polacos ocho días de calefacción y salud sin conexión?",
+          "ar": "كيف تحافظ البلديات البولندية على ثمانية أيام من التدفئة والرعاية الصحية دون إنترنت؟"
+        },
+        "transcript": {
+          "en": "How do Polish municipalities preserve eight days of heat and health readiness offline?",
+          "es": "¿Cómo sostienen los municipios polacos ocho días de calefacción y salud sin conexión?",
+          "ar": "كيف تحافظ البلديات البولندية على ثمانية أيام من التدفئة والرعاية الصحية دون إنترنت؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Maintain manual bypass controls on district heating and local substations.",
+              "es": "Conservar mandos manuales en calefacción urbana y subestaciones.",
+              "ar": "الحفاظ على مفاتيح التشغيل اليدوي في التدفئة المركزية والمحطات."
+            },
+            "light": "Capability",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Equip rural pharmacies and clinics with offline cached chronic-care rosters.",
+              "es": "Dotar farmacias rurales de listas crónicas cacheadas sin conexión.",
+              "ar": "تزويد الصيدليات والعيادات الريفية بقوائم علاج مزمنة محلية."
+            },
+            "light": "Fairness",
+            "shadow": "Speed"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Pair AGH Krakow battery storage research with municipal backup shelters.",
+              "es": "Aplicar baterías estudiadas en AGH a refugios municipales.",
+              "ar": "تطبيق أبحاث التخزين الكهربائي في مراكز الإيواء البلدية."
+            },
+            "light": "Foresight",
+            "shadow": "Control"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Manual heating bypasses plus local clinic files protect Poland's 200-hour buffer through harsh Baltic winters.",
+          "es": "Válvulas manuales y fichas locales protegen el margen polaco de 200 horas durante duros inviernos.",
+          "ar": "تحمي المفاتيح اليدوية وسجلات العيادات المحلية رصيد الـ 200 ساعة خلال الشتاء القارس."
+        },
+        "actionCardTitle": {
+          "en": "Keep winter medical & outage contacts on paper",
+          "es": "Ten contactos médicos e invernales en papel",
+          "ar": "احتفظ بهواتف الطوارئ الشتوية وقائمة الأدوية ورقياً"
+        },
+        "actionCardStep": {
+          "en": "Store key family prescriptions, clinic numbers, and district heating emergency lines accessible without Wi-Fi.",
+          "es": "Anota recetas esenciales, teléfonos médicos y urgencias de calefacción fuera del móvil.",
+          "ar": "دوّن الوصفات الطبية الضرورية وأرقام العيادات وطوارئ التدفئة بعيداً عن الإنترنت."
+        },
+        "pledgeLabel": {
+          "en": "I'll back offline winter safety in utilities",
+          "es": "Defenderé seguridad invernal sin red en servicios",
+          "ar": "سأدعم جاهزية شتوية دون اتصال في المرافق"
+        },
+        "transcript": {
+          "en": "Manual heating bypasses plus local clinic files protect Poland's 200-hour buffer through harsh Baltic winters.",
+          "es": "Válvulas manuales y fichas locales protegen el margen polaco de 200 horas durante duros inviernos.",
+          "ar": "تحمي المفاتيح اليدوية وسجلات العيادات المحلية رصيد الـ 200 ساعة خلال الشتاء القارس."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "AGH Krakow energy engineering and NASK resilience initiatives support reliable Polish grid transition today.",
+          "es": "AGH Cracovia y NASK impulsan hoy transición energética segura y resiliencia digital en Polonia.",
+          "ar": "تدعم أبحاث الطاقة في كراكوف ومعهد ناسك تحول الشبكة وأمنها في بولندا اليوم."
+        },
+        "observedMetric": null,
+        "source": "AGH Krakow Energy & Clean Grid Lab",
+        "sourceUrl": "https://www.agh.edu.pl/en",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "AGH Krakow Energy & Clean Grid Lab",
+          "url": "https://www.agh.edu.pl/en",
+          "note": "Applied mining-to-clean-energy storage and grid resilience engineering."
+        },
+        {
+          "title": "NASK National Infrastructure Cyber Resilience",
+          "url": "https://www.nask.pl/",
+          "note": "Strengthening operational hospital and municipal network durability."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Poland civic & scholarly review",
+        "es": "Abierto a revisión cívica en Poland",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Poland"
+      },
+      "status": "review_open"
+    },
+    "epic": {
+      "id": "pol-epic",
+      "door": "epic",
+      "icon": "eye",
+      "doorTitle": {
+        "en": "Transformative Powers",
+        "es": "Poderes Transformadores",
+        "ar": "قدرات تحولية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Solidarność Civic & NASK Cyber",
+        "es": "Civismo Solidarność y NASK",
+        "ar": "تضامن سوليدارنوش وبحوث ناسك"
+      },
+      "chipTitle": {
+        "en": "Steer Silesian coal-to-tech transition and clerical shifts transparently",
+        "es": "Guiar transición industrial y laboral con transparencia",
+        "ar": "إدارة التحول الصناعي والمكتبي في بولندا بشفافية"
+      },
+      "title": {
+        "en": "Solidarność spirit: fair coal-to-clean & digital transitions",
+        "es": "Espíritu Solidarność: transición industrial justa",
+        "ar": "روح التضامن: تحول عادل نحو الصناعة النظيفة والرقمية"
+      },
+      "summary": {
+        "en": "Poland's booming tech corridors automate coding, logistics, and accounting rapidly — while Silesian energy workers also retrain.",
+        "es": "Los polos tecnológicos automatizan gestión y logística rápido — mientras regiones energéticas de Silesia también se reconvierten.",
+        "ar": "تُؤتمت قطاعات البرمجة واللوجستيات والمحاسبة سريعاً — بينما ينتقل عمال الطاقة في سيليزيا نحو الصناعات النظيفة."
+      },
+      "honestyLabel": "Possible soon",
+      "honestyNote": {
+        "en": "Poland holds 200h endurance yet sits below benchmark bars in infrastructure, governance, discernment, and livelihood cushion.",
+        "es": "Polonia tiene 200h autónomas pero requiere reforzar infraestructura, gobernanza, criterio y colchón laboral.",
+        "ar": "تمتلك بولندا 200 ساعة صمود، لكنها تحتاج تقوية البنية والحوكمة والتمحيص ووسادة المعيشة."
+      },
+      "shadowTag": "Control",
+      "binding": {
+        "primary": "p8_post_labor",
+        "secondary": "governance",
+        "dependencyLabel": {
+          "en": "Union-negotiated technical retraining and regional transition charters",
+          "es": "Recualificación negociada con sindicatos y cartas regionales justas",
+          "ar": "برامج تأهيل متفق عليها نقابياً ومواثيق تحول إقليمي عادلة"
+        },
+        "safeguardChecklistIdx": 4
+      },
+      "atlasRefs": [
+        "SC-09",
+        "SC-12"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto watches a Katowice turbine technician retrain cleanly at AGH labs to balance offshore Baltic wind and batteries.",
+          "es": "Toto ve a un técnico de Katowice formarse en laboratorios de AGH para operar eólica báltica y baterías.",
+          "ar": "يشاهد توتو فنياً من كاتوفيتشي يتدرب في مختبرات كراكوف لإدارة طاقة الرياح البلطيقية والبطاريات."
+        },
+        "totoLine": {
+          "en": "Toto: Solidarity kept transitions humane.",
+          "es": "Toto: La solidaridad hizo humano el tránsito.",
+          "ar": "توتو: روح التضامن جعلت الانتقال إنسانياً."
+        },
+        "transcript": {
+          "en": "Toto watches a Katowice turbine technician retrain cleanly at AGH labs to balance offshore Baltic wind and batteries.",
+          "es": "Toto ve a un técnico de Katowice formarse en laboratorios de AGH para operar eólica báltica y baterías.",
+          "ar": "يشاهد توتو فنياً من كاتوفيتشي يتدرب في مختبرات كراكوف لإدارة طاقة الرياح البلطيقية والبطاريات."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Warehouse and office platforms enforce sudden algorithmic productivity quotas with no worker voice or safety cushion.",
+          "es": "Plataformas de almacén y oficina imponen cuotas algorítmicas bruscas sin voz sindical ni resguardo.",
+          "ar": "تفرض منصات المستودعات والمكاتب حصصاً خوارزمية مفاجئة دون حوار نقابي أو شبكة حماية."
+        },
+        "transcript": {
+          "en": "Warehouse and office platforms enforce sudden algorithmic productivity quotas with no worker voice or safety cushion.",
+          "es": "Plataformas de almacén y oficina imponen cuotas algorítmicas bruscas sin voz sindical ni resguardo.",
+          "ar": "تفرض منصات المستودعات والمكاتب حصصاً خوارزمية مفاجئة دون حوار نقابي أو شبكة حماية."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How can Poland honor its Solidarność civic heritage during both green energy and digital shifts?",
+          "es": "¿Cómo honra Polonia el legado Solidarność durante el cambio energético y digital?",
+          "ar": "كيف تصون بولندا إرث التضامن المدني خلال التحول الطاقي والرقمي معاً؟"
+        },
+        "transcript": {
+          "en": "How can Poland honor its Solidarność civic heritage during both green energy and digital shifts?",
+          "es": "¿Cómo honra Polonia el legado Solidarność durante el cambio energético y digital?",
+          "ar": "كيف تصون بولندا إرث التضامن المدني خلال التحول الطاقي والرقمي معاً؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Expand tripartite regional transition compacts covering clerical and industrial staff.",
+              "es": "Ampliar pactos tripartitos para trabajadores de industria y oficina.",
+              "ar": "توسيع مواثيق التحول الثلاثية لتشمل عمال المصانع والمكاتب."
+            },
+            "light": "Fairness",
+            "shadow": "Control"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Ensure human appeal and open explanation on benefit and work-permit systems.",
+              "es": "Asegurar explicación y recurso humano en prestaciones y permisos.",
+              "ar": "ضمان التفسير والتظلم البشري في أنظمة الإعانات والتصاريح."
+            },
+            "light": "Clarity",
+            "shadow": "Power"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Fund university-municipal reskilling hubs in Silesia, Pomerania, and Lubelskie.",
+              "es": "Financiar centros universidad-municipio en Silesia y regiones.",
+              "ar": "تمويل مراكز تأهيل مشتركة بين الجامعات والبلديات في الأقاليم."
+            },
+            "light": "Capability",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Bringing workers, municipal halls, and universities into one open compact ensures fast automation builds broad dignity.",
+          "es": "Sentar a trabajadores, alcaldías y universidades en un pacto abierto vuelve digno el cambio técnico.",
+          "ar": "يضمن إشراك العمال والبلديات والجامعات في ميثاق مفتوح أن يبني التحديث كرامة مشتركة."
+        },
+        "actionCardTitle": {
+          "en": "Check open public transition & digital literacy guides",
+          "es": "Consulta guías públicas locales de formación digital",
+          "ar": "اطلع على أدلة التحول المهني والثقافة الرقمية العامة"
+        },
+        "actionCardStep": {
+          "en": "Explore community training centers or NASK/AGH open resources supporting clean energy and digital-safety careers.",
+          "es": "Consulta programas comunitarios o guías abiertas de NASK y AGH sobre carreras limpias y ciberseguridad.",
+          "ar": "تصفح برامج التدريب المفتوحة ومبادرات الأمان الرقمي والطاقة النظيفة."
+        },
+        "pledgeLabel": {
+          "en": "I'll support negotiated, worker-respecting transitions",
+          "es": "Apoyaré transiciones negociadas que respeten al trabajador",
+          "ar": "سأدعم تحولات مهنية متفاوضاً عليها تحترم العامل"
+        },
+        "transcript": {
+          "en": "Bringing workers, municipal halls, and universities into one open compact ensures fast automation builds broad dignity.",
+          "es": "Sentar a trabajadores, alcaldías y universidades en un pacto abierto vuelve digno el cambio técnico.",
+          "ar": "يضمن إشراك العمال والبلديات والجامعات في ميثاق مفتوح أن يبني التحديث كرامة مشتركة."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Possible soon",
+        "reason": {
+          "en": "AGH Krakow clean-transition engineering and NASK public literacy programs support adaptive workforce skills today.",
+          "es": "AGH Cracovia y programas públicos de NASK apoyan hoy competencias adaptativas en Polonia.",
+          "ar": "تدعم هندسة التحول النظيف ومبادرات ناسك التوعوية بناء مهارات مرنة في بولندا اليوم."
+        },
+        "observedMetric": null,
+        "source": "AGH University Energy Transition Training",
+        "sourceUrl": "https://www.agh.edu.pl/en",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "AGH University Energy Transition Training",
+          "url": "https://www.agh.edu.pl/en",
+          "note": "Training engineers and technicians across industrial and clean-tech sectors."
+        },
+        {
+          "title": "NASK Public Digital Competencies",
+          "url": "https://www.nask.pl/",
+          "note": "Educational programs strengthening civic digital safety and preparedness."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Poland civic & scholarly review",
+        "es": "Abierto a revisión cívica en Poland",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Poland"
+      },
+      "status": "review_open"
+    },
+    "movie": {
+      "id": "pol-movie",
+      "door": "movie",
+      "icon": "frame",
+      "doorTitle": {
+        "en": "Culture & Creativity",
+        "es": "Cultura y Creatividad",
+        "ar": "الثقافة والإبداع"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Solidarność Civic & NASK Cyber",
+        "es": "Civismo Solidarność y NASK",
+        "ar": "تضامن سوليدارنوش وبحوث ناسك"
+      },
+      "chipTitle": {
+        "en": "Protect Polish press, film heritage, and NASK disinformation defense",
+        "es": "Cuidar cine polaco y defensa NASK ante bulos",
+        "ar": "حماية التراث الصحفي والسينمائي ودفاع ناسك ضد التضليل"
+      },
+      "title": {
+        "en": "Wajda & NASK spirit: verifying media & defending real memory",
+        "es": "Espíritu crítico y NASK: defensa de la memoria real",
+        "ar": "حس التحقق وناسك: صون الذاكرة الحقيقية"
+      },
+      "summary": {
+        "en": "Deepfake clips and synthetic press farms target regional social channels — testing citizens' ability to trace real reporting.",
+        "es": "Vídeos falsos y granjas de contenido saturan redes locales — poniendo a prueba la trazabilidad informativa.",
+        "ar": "تغرق المقاطع المفبركة والشبكات المولدة القنوات المحلية — ما يختبر قدرة الناس على تتبع المصدر الصادق."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "NASK runs Poland's leading open deepfake-reporting and school media verification lab today.",
+        "es": "NASK opera hoy el laboratorio público líder en verificación escolar y detección de montajes en Polonia.",
+        "ar": "يدير معهد ناسك اليوم المختبر الوطني الرائد لكشف التزييف وتعليم التحقق في المدارس."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "discernment",
+        "secondary": "governance",
+        "dependencyLabel": {
+          "en": "Public deepfake reporting channels alongside open archival verification",
+          "es": "Canales públicos contra montajes junto a verificación documental",
+          "ar": "قنوات عامة للإبلاغ عن التزييف مع تدقيق أرشيفي مفتوح"
+        },
+        "safeguardChecklistIdx": 2
+      },
+      "atlasRefs": [
+        "SC-17",
+        "SC-18"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto screens a viral historical clip through NASK's verification checklist, catching synthetic audio edits in seconds.",
+          "es": "Toto pasa un clip viral por la guía de verificación de NASK detectando edición sintética al instante.",
+          "ar": "يفحص توتو مقطعاً تاريخياً شائعاً عبر قائمة تحقق ناسك فيكشف التعديل الصوتي المصطنع فوراً."
+        },
+        "totoLine": {
+          "en": "Toto: Audio manipulation spotted fast.",
+          "es": "Toto: Manipulación de audio detectada.",
+          "ar": "توتو: التلاعب الصوتي مكشوف بسرعة."
+        },
+        "transcript": {
+          "en": "Toto screens a viral historical clip through NASK's verification checklist, catching synthetic audio edits in seconds.",
+          "es": "Toto pasa un clip viral por la guía de verificación de NASK detectando edición sintética al instante.",
+          "ar": "يفحص توتو مقطعاً تاريخياً شائعاً عبر قائمة تحقق ناسك فيكشف التعديل الصوتي المصطنع فوراً."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Synthetic celebrity voices endorse bogus financial schemes targeting Polish pensioners via encrypted messengers.",
+          "es": "Voces sintéticas imitan figuras públicas para estafar a pensionistas por mensajería.",
+          "ar": "تقلد أصوات مركبة شخصيات معروفة لترويج احتيال مالي يستهدف المتقاعدين عبر الرسائل."
+        },
+        "transcript": {
+          "en": "Synthetic celebrity voices endorse bogus financial schemes targeting Polish pensioners via encrypted messengers.",
+          "es": "Voces sintéticas imitan figuras públicas para estafar a pensionistas por mensajería.",
+          "ar": "تقلد أصوات مركبة شخصيات معروفة لترويج احتيال مالي يستهدف المتقاعدين عبر الرسائل."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How does Polish society build collective discernment against deepfakes and historical distortion?",
+          "es": "¿Cómo construye Polonia criterio colectivo frente a montajes falsos y distorsiones?",
+          "ar": "كيف تبني بولندا مناعة مجتمعية جماعية ضد التزييف العميق وتحريف التاريخ؟"
+        },
+        "transcript": {
+          "en": "How does Polish society build collective discernment against deepfakes and historical distortion?",
+          "es": "¿Cómo construye Polonia criterio colectivo frente a montajes falsos y distorsiones?",
+          "ar": "كيف تبني بولندا مناعة مجتمعية جماعية ضد التزييف العميق وتحريف التاريخ؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Expand NASK public deepfake literacy workshops across schools and senior hubs.",
+              "es": "Ampliar talleres NASK contra montajes en colegios y mayores.",
+              "ar": "توسيع ورش ناسك للوعي بالتزييف في المدارس ومراكز كبار السن."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Preserve regional Kashubian, Silesian, and highland cultural audio openly.",
+              "es": "Conservar audio cultural casubio, silesio y montañés en abierto.",
+              "ar": "حفظ التسجيلات الثقافية الكاشوبية والسيليزية والجبلية علناً."
+            },
+            "light": "Wisdom",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Require prominent labels on synthetic political or historical reconstructions.",
+              "es": "Exigir etiquetas claras en recreaciones políticas o históricas.",
+              "ar": "إلزام وضع شارة واضحة على أي محاكاة سياسية أو تاريخية."
+            },
+            "light": "Fairness",
+            "shadow": "Power"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Teaching both teens and grandparents simple NASK source checks strengthens Poland's cultural immunity faster than censorship.",
+          "es": "Enseñar a jóvenes y mayores pruebas sencillas de fuentes fortalece la inmunidad cívica.",
+          "ar": "يبني تعليم الصغار والكبار خطوات فحص المصادر البسيطة مناعة مجتمعية أسرع من الحظر."
+        },
+        "actionCardTitle": {
+          "en": "Practice a 3-step deepfake check from NASK",
+          "es": "Practica un chequeo rápido de fuentes y montajes",
+          "ar": "تدرب على فحص سريع للتزييف والمصادر"
+        },
+        "actionCardStep": {
+          "en": "Look up nask.pl public cyber-safety guides and verify surprising audio or video clips against two known outlets.",
+          "es": "Consulta guías ciudadanas de nask.pl y contrasta cualquier clip sorprendente en dos medios fiables.",
+          "ar": "راجع أدلة الأمان الرقمي في nask.pl وتحقق من أي مقطع مفاجئ في وسيلتين موثوقتين."
+        },
+        "pledgeLabel": {
+          "en": "I'll verify surprising clips before sharing",
+          "es": "Comprobaré clips llamativos antes de compartir",
+          "ar": "سأتحقق من المقاطع المثيرة قبل مشاركتها"
+        },
+        "transcript": {
+          "en": "Teaching both teens and grandparents simple NASK source checks strengthens Poland's cultural immunity faster than censorship.",
+          "es": "Enseñar a jóvenes y mayores pruebas sencillas de fuentes fortalece la inmunidad cívica.",
+          "ar": "يبني تعليم الصغار والكبار خطوات فحص المصادر البسيطة مناعة مجتمعية أسرع من الحظر."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "NASK operates nationwide deepfake awareness and incident reporting teams protecting Polish citizens today.",
+          "es": "NASK opera equipos nacionales activos de reporte de incidentes y alfabetización frente a montajes hoy.",
+          "ar": "تشغّل مؤسسة ناسك فرق توعية ورصد وتبليغ نشطة لحماية المواطنين في بولندا اليوم."
+        },
+        "observedMetric": null,
+        "source": "NASK Disinformation & Verification Portal",
+        "sourceUrl": "https://www.nask.pl/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "NASK Disinformation & Verification Portal",
+          "url": "https://www.nask.pl/",
+          "note": "Public institute countering synthetic scams and building school media resilience."
+        },
+        {
+          "title": "IMGW Historical Climate & Public Press Context",
+          "url": "https://dane.imgw.pl/",
+          "note": "Factual longitudinal archive grounding weather and public reporting."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Poland civic & scholarly review",
+        "es": "Abierto a revisión cívica en Poland",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Poland"
+      },
+      "status": "review_open"
+    },
+    "world": {
+      "id": "pol-world",
+      "door": "world",
+      "icon": "lamp",
+      "doorTitle": {
+        "en": "Public Good",
+        "es": "Bien Público",
+        "ar": "الصالح العام"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Solidarność Civic & NASK Cyber",
+        "es": "Civismo Solidarność y NASK",
+        "ar": "تضامن سوليدارنوش وبحوث ناسك"
+      },
+      "chipTitle": {
+        "en": "Coordinate Oder & Vistula flood defense with transparent NASK/IMGW data",
+        "es": "Coordinar crecidas del Óder y Vístula con datos abiertos",
+        "ar": "تنسيق دفاعات فيضان أودر وفيستولا ببيانات مفتوحة"
+      },
+      "title": {
+        "en": "Vistula & Oder commons: open flood forecasting & grid stability",
+        "es": "Vístula y Óder: alerta abierta y red estable",
+        "ar": "مشاع فيستولا وأودر: إنذار فيضان مفتوح واستقرار الشبكة"
+      },
+      "summary": {
+        "en": "Melting snowpack and sudden summer cloudbursts test Polish levees along the Oder and Vistula — requiring fast local coordination.",
+        "es": "Deshielos y tormentas ponen a prueba diques del Óder y Vístula — exigiendo coordinación local ágil.",
+        "ar": "تختبر ثلوج الربيع وعواصف الصيف سدود نهري أودر وفيستولا — ما يتطلب تنسيقاً محلياً سريعاً."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Poland's open dane.imgw.pl river sensors give towns live public clarity while infrastructure & governance upgrades proceed.",
+        "es": "Sensores abiertos en dane.imgw.pl dan claridad en tiempo real mientras avanzan mejoras de infraestructura.",
+        "ar": "تمنح مجسات الأنهار المفتوحة على dane.imgw.pl البلدات رؤية واضحة بالتوازي مع تحديث البنية التحتية."
+      },
+      "shadowTag": "Power",
+      "binding": {
+        "primary": "governance",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "Direct open IMGW basin alerts coupled with local fire-brigade autonomy",
+          "es": "Alertas directas IMGW unidas a autonomía de bomberos locales",
+          "ar": "تنبيهات أحواض مفتوحة مباشرة مع استقلالية فرق الإطفاء المحلية"
+        },
+        "safeguardChecklistIdx": 3
+      },
+      "atlasRefs": [
+        "SC-19",
+        "SC-21"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto watches Wrocław and Opole municipal levee crews reading dane.imgw.pl gauges beside volunteer OSP fire chiefs.",
+          "es": "Toto ve a brigadas de diques en Breslavia leer dane.imgw.pl junto a jefes de bomberos voluntarios OSP.",
+          "ar": "يرى توتو طواقم سدود فروتسواف يتابعون قراءات النهر المفتوحة مع قادة فرق الإطفاء التطوعية."
+        },
+        "totoLine": {
+          "en": "Toto: Volunteer OSP and river gauges synced.",
+          "es": "Toto: Bomberos OSP y ríos sincronizados.",
+          "ar": "توتو: فرق الإطفاء ومقاييس النهر متزامنة."
+        },
+        "transcript": {
+          "en": "Toto watches Wrocław and Opole municipal levee crews reading dane.imgw.pl gauges beside volunteer OSP fire chiefs.",
+          "es": "Toto ve a brigadas de diques en Breslavia leer dane.imgw.pl junto a jefes de bomberos voluntarios OSP.",
+          "ar": "يرى توتو طواقم سدود فروتسواف يتابعون قراءات النهر المفتوحة مع قادة فرق الإطفاء التطوعية."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Competing vendor flood-mapping startups lock municipal crisis data behind fees during peak river crests.",
+          "es": "Empresas privadas cobran por mapas de crecidas durante picos críticos y frenan la coordinación municipal.",
+          "ar": "تغلق شركات تجارية خرائط الفيضانات خلف رسوم اشتراك وقت الذروة فتعرقل التنسيق البلدي."
+        },
+        "transcript": {
+          "en": "Competing vendor flood-mapping startups lock municipal crisis data behind fees during peak river crests.",
+          "es": "Empresas privadas cobran por mapas de crecidas durante picos críticos y frenan la coordinación municipal.",
+          "ar": "تغلق شركات تجارية خرائط الفيضانات خلف رسوم اشتراك وقت الذروة فتعرقل التنسيق البلدي."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do open data portals and volunteer brigades keep Polish river basins safer together?",
+          "es": "¿Cómo protegen juntos los datos abiertos y brigadas voluntarias las cuencas polacas?",
+          "ar": "كيف تحمي البيانات المفتوحة وفرق المتطوعين أحواض الأنهار البولندية معاً؟"
+        },
+        "transcript": {
+          "en": "How do open data portals and volunteer brigades keep Polish river basins safer together?",
+          "es": "¿Cómo protegen juntos los datos abiertos y brigadas voluntarias las cuencas polacas?",
+          "ar": "كيف تحمي البيانات المفتوحة وفرق المتطوعين أحواض الأنهار البولندية معاً؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Keep dane.imgw.pl river and rainfall data strictly open and zero-fee forever.",
+              "es": "Mantener dane.imgw.pl estrictamente abierto y gratuito siempre.",
+              "ar": "إبقاء بيانات الأنهار والأمطار في dane.imgw.pl مفتوحة ومجانية دائماً."
+            },
+            "light": "Clarity",
+            "shadow": "Power"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Pair NASK cyber-hardening with municipal water & levee radio backups.",
+              "es": "Unir ciberprotección NASK con radio local para agua y diques.",
+              "ar": "قرن الحماية السيبرانية لناسك براديو محلي لمحطات المياه والسدود."
+            },
+            "light": "Capability",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Include Poland's rural volunteer OSP fire halls in disaster software design.",
+              "es": "Incluir bomberos voluntarios rurales OSP al diseñar alertas.",
+              "ar": "إشراك فرق الإطفاء الريفية التطوعية في تصميم أنظمة الإنذار."
+            },
+            "light": "Fairness",
+            "shadow": "Control"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Linking Poland's remarkable rural OSP volunteer fire network with open IMGW river gauges turns solidarity into swift action.",
+          "es": "Unir la red de bomberos voluntarios OSP con aforos abiertos IMGW convierte la solidaridad en acción ágil.",
+          "ar": "يحوّل ربط شبكة المتطوعين الريفية بمقاييس الأنهار المفتوحة التضامنَ إلى استجابة سريعة."
+        },
+        "actionCardTitle": {
+          "en": "Check Poland's open river & storm alerts on dane.imgw.pl",
+          "es": "Consulta alertas abiertas de ríos y tormentas en dane.imgw.pl",
+          "ar": "تابع تنبيهات الأنهار والعواصف المفتوحة على dane.imgw.pl"
+        },
+        "actionCardStep": {
+          "en": "Explore your local basin indicators on dane.imgw.pl and locate the nearest municipal alert channel offline.",
+          "es": "Explora tu cuenca en dane.imgw.pl y confirma el canal de aviso municipal o de bomberos locales.",
+          "ar": "تصفح مؤشرات حوض منطقتك وتأكد من قناة الإنذار المحلية دون اتصال."
+        },
+        "pledgeLabel": {
+          "en": "I'll back open environmental alerts & local readiness",
+          "es": "Apoyaré alertas abiertas y brigadas locales listas",
+          "ar": "سأدعم التنبيهات البيئية المفتوحة والجاهزية المحلية"
+        },
+        "transcript": {
+          "en": "Linking Poland's remarkable rural OSP volunteer fire network with open IMGW river gauges turns solidarity into swift action.",
+          "es": "Unir la red de bomberos voluntarios OSP con aforos abiertos IMGW convierte la solidaridad en acción ágil.",
+          "ar": "يحوّل ربط شبكة المتطوعين الريفية بمقاييس الأنهار المفتوحة التضامنَ إلى استجابة سريعة."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "IMGW-PIB open data portal and NASK infrastructure security programs fortify Polish basin readiness today.",
+          "es": "El portal IMGW-PIB y programas de NASK fortalecen hoy la preparación hídrica y digital polaca.",
+          "ar": "تعزز بوابة IMGW-PIB وأبحاث ناسك اليوم جاهزية الأحواض والأمن الرقمي في بولندا."
+        },
+        "observedMetric": null,
+        "source": "IMGW Public Basin Monitoring",
+        "sourceUrl": "https://dane.imgw.pl/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "IMGW Public Basin Monitoring",
+          "url": "https://dane.imgw.pl/",
+          "note": "Free continuous access to Polish hydro-meteorological measurements."
+        },
+        {
+          "title": "NASK National Resilience Network",
+          "url": "https://www.nask.pl/",
+          "note": "Protecting emergency communications and civic digital infrastructure."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Poland civic & scholarly review",
+        "es": "Abierto a revisión cívica en Poland",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Poland"
+      },
+      "status": "review_open"
+    }
+  }
+}

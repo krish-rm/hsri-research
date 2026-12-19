@@ -1,0 +1,971 @@
+{
+  "iso": "UKR",
+  "countryName": "Ukraine",
+  "countryTradition": {
+    "traditionLabel": {
+      "en": "Toloka Mutual Aid & Resilient Grid Hubs",
+      "es": "Toloka comunitaria y nodos resilientes",
+      "ar": "التضامن الشعبي تولوكا ومراكز الصمود الشبكي"
+    },
+    "era": "living",
+    "originRegion": {
+      "en": "Ukraine",
+      "es": "Ucrania",
+      "ar": "أوكرانيا"
+    },
+    "originNote": {
+      "en": "Ukraine unites centuries-old Toloka neighborhood building and repair solidarity with Vernadsky National Library stewardship and Ukrhydro meteorology.",
+      "es": "Ucrania une la solidaridad vecinal toloka de reparación con la Biblioteca Nacional Vernadski y el centro hidrometeorológico.",
+      "ar": "تجمع أوكرانيا بين تقليد البناء والتضامن المجتمعي تولوكا وأمانة مكتبة فرنادسكي الوطنية ومركز الأرصاد المائية."
+    },
+    "sources": [
+      {
+        "title": "Vernadsky National Library of Ukraine",
+        "url": "https://www.nbuv.gov.ua/",
+        "note": "Stewarding Ukraine's principal scientific periodicals, rare manuscripts, and digital heritage."
+      },
+      {
+        "title": "Ukrainian Hydrometeorological Center",
+        "url": "https://www.meteo.gov.ua/",
+        "note": "Issuing basin flood watches, agricultural frost advisories, and atmospheric baselines."
+      }
+    ]
+  },
+  "domains": {
+    "mysteries": {
+      "id": "ukr-mysteries",
+      "door": "mysteries",
+      "icon": "chalkboard",
+      "doorTitle": {
+        "en": "Open Problems",
+        "es": "Problemas Abiertos",
+        "ar": "مشكلات مفتوحة"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Toloka Mutual Aid & Resilient Grid Hubs",
+        "es": "Toloka comunitaria y nodos resilientes",
+        "ar": "التضامن الشعبي تولوكا ومراكز الصمود الشبكي"
+      },
+      "chipTitle": {
+        "en": "Verify basin hydrology and open science via Meteo & Vernadsky",
+        "es": "Validar hidrología y ciencia abierta en Meteo y Vernadski",
+        "ar": "التحقق من الأنهار والعلوم المفتوحة عبر الأرصاد ومكتبة فرنادسكي"
+      },
+      "title": {
+        "en": "Dnipro-Carpathian Science: open station check",
+        "es": "Ciencia del Dniéper y Cárpatos: dato abierto",
+        "ar": "علوم الدنيبر والكاربات: التحقق من المحطات المفتوحة"
+      },
+      "summary": {
+        "en": "Carpathian snowmelt crests, Dnipro seasonal ice breakup, and steppe heatwaves require local gauge proof against manipulated feeds.",
+        "es": "Deshielos en Cárpatos, deshielo del Dniéper y olas secas exigen pruebas reales frente a canales manipulados.",
+        "ar": "يتطلب ذوبان ثلوج الكاربات وجليد الدنيبر وموجات الجفاف قياسات محلية موثوقة لمواجهة البث المضلل."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Context-Only Coverage: 6 of 9 flags (including AI Literacy, Critical Discernment, Decision Agency, and Enabling Infrastructure) are observed in Ukraine.",
+        "es": "Cobertura contextual: 6 de 9 señales observadas en Ucrania (incluyendo alfabetización, discernimiento, agencia e infraestructura).",
+        "ar": "تغطية سياقية: رُصدت 6 من 9 إشارات في أوكرانيا (تشمل الوعي التقني والتمييز النقدي والوكالة والبنية التحتية)."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "discernment",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "Ukrhydro river gauges paired with peer-reviewed NBUV holdings",
+          "es": "Regletas hidrometeorológicas Meteo junto a revistas verificadas en NBUV",
+          "ar": "مقاييس الأنهار الوطنية مقترنة بالدوريات المحكمة في المكتبة الوطنية"
+        },
+        "safeguardChecklistIdx": 2
+      },
+      "atlasRefs": [
+        "SC-06",
+        "SC-14"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto checks an Ukrhydro spring snowmelt report on meteo.gov.ua beside long-term Dniester journals archived in nbuv.gov.ua.",
+          "es": "Toto coteja un parte de deshielo en meteo.gov.ua junto a revistas históricas del Dniéster conservadas en nbuv.gov.ua.",
+          "ar": "يقارن توتو نشرة ذوبان الثلوج في الأرصاد المائية مع مجلات علمية طويلة الأمد محفوظة في مكتبة فرنادسكي."
+        },
+        "totoLine": {
+          "en": "Toto: Meteo gauges & NBUV logs matched cleanly.",
+          "es": "Toto: Medidores Meteo y NBUV coincidieron.",
+          "ar": "توتو: تطابقت المقاييس المائية وسجلات المكتبة بدقة."
+        },
+        "transcript": {
+          "en": "Toto checks an Ukrhydro spring snowmelt report on meteo.gov.ua beside long-term Dniester journals archived in nbuv.gov.ua.",
+          "es": "Toto coteja un parte de deshielo en meteo.gov.ua junto a revistas históricas del Dniéster conservadas en nbuv.gov.ua.",
+          "ar": "يقارن توتو نشرة ذوبان الثلوج في الأرصاد المائية مع مجلات علمية طويلة الأمد محفوظة في مكتبة فرنادسكي."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Manipulated hydrology alerts and deepfake weather posts spread rapidly online before readers check primary Ukrhydro gauges.",
+          "es": "Avisos hidrológicos alterados y publicaciones sintéticas circulan rápido antes de comprobar estaciones reales en meteo.gov.ua.",
+          "ar": "تنتشر تنبيهات مائية مفبركة ومنشورات مزيفة بسرعة قبل التحقق من محطات الأرصاد المائية الرسمية."
+        },
+        "transcript": {
+          "en": "Manipulated hydrology alerts and deepfake weather posts spread rapidly online before readers check primary Ukrhydro gauges.",
+          "es": "Avisos hidrológicos alterados y publicaciones sintéticas circulan rápido antes de comprobar estaciones reales en meteo.gov.ua.",
+          "ar": "تنتشر تنبيهات مائية مفبركة ومنشورات مزيفة بسرعة قبل التحقق من محطات الأرصاد المائية الرسمية."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do Ukrainian engineers and librarians verify hydrology, climate shifts, and scientific facts when rumor streams spike?",
+          "es": "¿Cómo verifican ingenieros y bibliotecarios ucranianos hidrología, clima y hechos ante oleadas de desinformación?",
+          "ar": "كيف يتحقق المهندسون وأمناء المكتبات في أوكرانيا من المياه والمناخ والحقائق العلمية وقت تصاعد الشائعات؟"
+        },
+        "transcript": {
+          "en": "How do Ukrainian engineers and librarians verify hydrology, climate shifts, and scientific facts when rumor streams spike?",
+          "es": "¿Cómo verifican ingenieros y bibliotecarios ucranianos hidrología, clima y hechos ante oleadas de desinformación?",
+          "ar": "كيف يتحقق المهندسون وأمناء المكتبات في أوكرانيا من المياه والمناخ والحقائق العلمية وقت تصاعد الشائعات؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Cross-verify river snowmelt, frost, and storm warnings directly at meteo.gov.ua.",
+              "es": "Contrastar deshielo fluvial, heladas y avisos directamente en meteo.gov.ua.",
+              "ar": "مطابقة ذوبان الثلوج والصقيع وتحذيرات العواصف مباشرة عبر meteo.gov.ua."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Anchor technical and ecological claims in peer-reviewed archives at nbuv.gov.ua.",
+              "es": "Basar datos técnicos y ecológicos en repositorios académicos abiertos de nbuv.gov.ua.",
+              "ar": "الاستناد في المعطيات التقنية والبيئية إلى الأبحاث المحكمة في nbuv.gov.ua."
+            },
+            "light": "Wisdom",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Preserve local municipal water-gate observers logging bridge heights in plain notebooks.",
+              "es": "Conservar observadores locales que registran alturas de río en cuadernos físicos.",
+              "ar": "الحفاظ على المراقبين المحليين لتدوين ارتفاعات الأنهار في سجلات ورقية."
+            },
+            "light": "Foresight",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Pairing Ukrhydro river stations directly with Vernadsky scientific repositories equips citizens to spot forged data instantly.",
+          "es": "Unir estaciones meteo.gov.ua con acervos científicos NBUV permite detectar al instante gráficos falsos.",
+          "ar": "يمكّن الجمع بين محطات الأرصاد المائية ومستودعات المكتبة الوطنية المواطنين من كشف البيانات المزورة فوراً."
+        },
+        "actionCardTitle": {
+          "en": "Verify hydrology & scientific records directly",
+          "es": "Verifica datos hídricos y ciencia abierta en Meteo y NBUV",
+          "ar": "تحقق من الأرصاد المائية والعلوم المفتوحة مباشرة"
+        },
+        "actionCardStep": {
+          "en": "Consult daily hydrometeorological bulletins at meteo.gov.ua and verified research periodicals at nbuv.gov.ua.",
+          "es": "Consulta partes diarios en meteo.gov.ua y revistas científicas verificadas en nbuv.gov.ua.",
+          "ar": "راجع النشرات اليومية في meteo.gov.ua والدوريات العلمية الموثوقة في nbuv.gov.ua."
+        },
+        "pledgeLabel": {
+          "en": "I'll verify primary Meteo & Vernadsky records",
+          "es": "Verificaré registros en meteo.gov.ua y nbuv.gov.ua primero",
+          "ar": "سأتحقق من السجلات الأولية في الأرصاد ومكتبة فرنادسكي أولاً"
+        },
+        "transcript": {
+          "en": "Pairing Ukrhydro river stations directly with Vernadsky scientific repositories equips citizens to spot forged data instantly.",
+          "es": "Unir estaciones meteo.gov.ua con acervos científicos NBUV permite detectar al instante gráficos falsos.",
+          "ar": "يمكّن الجمع بين محطات الأرصاد المائية ومستودعات المكتبة الوطنية المواطنين من كشف البيانات المزورة فوراً."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "The Ukrainian Hydrometeorological Center and Vernadsky National Library deliver verified public monitoring and open research today.",
+          "es": "El centro hidrometeorológico y la Biblioteca Vernadski mantienen hoy monitoreo verificado y ciencia abierta.",
+          "ar": "يوفر مركز الأرصاد المائية ومكتبة فرنادسكي الوطنية رصداً عاماً موثقاً وبحثاً مفتوحاً اليوم."
+        },
+        "observedMetric": null,
+        "source": "Ukrainian Hydrometeorological Center",
+        "sourceUrl": "https://www.meteo.gov.ua/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "Ukrainian Hydrometeorological Center",
+          "url": "https://www.meteo.gov.ua/",
+          "note": "Publishing basin flood, snowmelt, and provincial agricultural weather advisories."
+        },
+        {
+          "title": "Vernadsky National Library Portal",
+          "url": "https://www.nbuv.gov.ua/",
+          "note": "Providing open scientific journals and verifiable historical climate records."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Ukraine civic & scholarly review",
+        "es": "Abierto a revisión cívica en Ukraine",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Ukraine"
+      },
+      "status": "review_open"
+    },
+    "gadgets": {
+      "id": "ukr-gadgets",
+      "door": "gadgets",
+      "icon": "pocket",
+      "doorTitle": {
+        "en": "Everyday Technologies",
+        "es": "Tecnologías Cotidianas",
+        "ar": "تقنيات يومية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Toloka Mutual Aid & Resilient Grid Hubs",
+        "es": "Toloka comunitaria y nodos resilientes",
+        "ar": "التضامن الشعبي تولوكا ومراكز الصمود الشبكي"
+      },
+      "chipTitle": {
+        "en": "Keep neighborhood battery hubs, trams, and clinics running offline",
+        "es": "Centros barriales con baterías, tranvías y clínicas activos sin red",
+        "ar": "إبقاء مراكز البطاريات المحلية والترام والعيادات عاملة دون شبكة"
+      },
+      "title": {
+        "en": "Battery Hubs & Trams: decentralized daily keep",
+        "es": "Centros con batería y tranvías: vida descentralizada",
+        "ar": "مراكز البطاريات والترام: صمود يومي لا مركزي"
+      },
+      "summary": {
+        "en": "Ukrainian cities combine agile mobile apps with neighborhood charging-warming hubs, cash UAH, and sturdy railway-clinic backups.",
+        "es": "Las ciudades combinan ágiles apps con centros vecinales de carga y calor, efectivo UAH y respaldo férreo y clínico.",
+        "ar": "تجمع المدن الأوكرانية بين التطبيقات السريعة ومراكز الشحن والتدفئة المحلية والنقد وبدائل السكك والعيادات."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Enabling Infrastructure sits among Ukraine's 6/9 context flags; distributed solar-inverter stations keep essential services running smoothly.",
+        "es": "Infraestructura integra las 6/9 señales en Ucrania; estaciones locales con inversores y baterías sostienen servicios clave.",
+        "ar": "تندرج البنية التحتية ضمن الإشارات الست؛ وتحافظ محطات المحولات والبطاريات المحلية على الخدمات الأساسية."
+      },
+      "shadowTag": "Dependence",
+      "binding": {
+        "primary": "t_half",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "Decentralized solar-inverter hubs, transit chips, and printed rail schedules",
+          "es": "Centros barriales con inversor y batería, tarjetas físicas y horarios impresos",
+          "ar": "مراكز أحياء بمحولات وبطاريات وبطاقات نقل وجداول قطارات مطبوعة"
+        },
+        "safeguardChecklistIdx": 0
+      },
+      "atlasRefs": [
+        "SC-19",
+        "SC-20"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto charges a school reading tablet at a neighborhood battery-inverter hub while Lviv trams accept offline transit cards steadily.",
+          "es": "Toto carga una tableta escolar en un centro vecinal con inversor mientras el tranvía en Lviv acepta tarjeta offline.",
+          "ar": "يشحن توتو جهازاً تعليمياً في مركز حي مزود بمحول وبطارية فيما يقبل الترام بطاقات النقل غير المتصلة."
+        },
+        "totoLine": {
+          "en": "Toto: Decentralized inverters & cards stayed calm.",
+          "es": "Toto: Inversores locales y tarjetas operaron serenos.",
+          "ar": "توتو: المحولات اللامركزية والبطاقات عملت بهدوء."
+        },
+        "transcript": {
+          "en": "Toto charges a school reading tablet at a neighborhood battery-inverter hub while Lviv trams accept offline transit cards steadily.",
+          "es": "Toto carga una tableta escolar en un centro vecinal con inversor mientras el tranvía en Lviv acepta tarjeta offline.",
+          "ar": "يشحن توتو جهازاً تعليمياً في مركز حي مزود بمحول وبطارية فيما يقبل الترام بطاقات النقل غير المتصلة."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Over-centralized heating pumps or app-only prescriptions fail patients when regional substations trip during winter cold snaps.",
+          "es": "Calefacción central rígida o recetas solo en nube fallan a pacientes cuando subestaciones caen en invierno.",
+          "ar": "تتعطل مضخات التدفئة المركزية الجامدة أو الوصفات السحابية وحدها متى توقفت المحطات الفرعية في برد الشتاء."
+        },
+        "transcript": {
+          "en": "Over-centralized heating pumps or app-only prescriptions fail patients when regional substations trip during winter cold snaps.",
+          "es": "Calefacción central rígida o recetas solo en nube fallan a pacientes cuando subestaciones caen en invierno.",
+          "ar": "تتعطل مضخات التدفئة المركزية الجامدة أو الوصفات السحابية وحدها متى توقفت المحطات الفرعية في برد الشتاء."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do Ukrainian municipalities keep trams, clinics, schools, and warming rooms running cleanly across grid interruptions?",
+          "es": "¿Cómo mantienen municipios ucranianos tranvías, clínicas, escuelas y salas de calor operando ante cortes eléctricos?",
+          "ar": "كيف تحافظ البلديات الأوكرانية على الترام والعيادات والمدارس وقاعات التدفئة عاملة وقت انقطاع الشبكة؟"
+        },
+        "transcript": {
+          "en": "How do Ukrainian municipalities keep trams, clinics, schools, and warming rooms running cleanly across grid interruptions?",
+          "es": "¿Cómo mantienen municipios ucranianos tranvías, clínicas, escuelas y salas de calor operando ante cortes eléctricos?",
+          "ar": "كيف تحافظ البلديات الأوكرانية على الترام والعيادات والمدارس وقاعات التدفئة عاملة وقت انقطاع الشبكة؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Expand decentralized battery-inverter charging hubs in libraries, schools, and clinics.",
+              "es": "Ampliar puntos descentralizados con baterías e inversores en bibliotecas, escuelas y clínicas.",
+              "ar": "توسيع نقاط الشحن اللامركزية بالبطاريات والمحولات في المكتبات والمدارس والعيادات."
+            },
+            "light": "Capability",
+            "shadow": "Control"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Keep offline city transit cards, cash hryvnia notes, and printed railway schedules ready.",
+              "es": "Conservar tarjetas urbanas offline, billetes grivna y horarios ferroviarios impresos.",
+              "ar": "الإبقاء على بطاقات النقل غير المتصلة والهريفنيا النقدية وجداول القطارات المطبوعة."
+            },
+            "light": "Fairness",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Promote household insulation habits, solar banks, and battery FM radios for winter.",
+              "es": "Fomentar aislamiento doméstico, bancos solares y radios FM a pilas para el invierno.",
+              "ar": "تعزيز العزل الحراري وبنوك الطاقة الشمسية وراديو البطاريات المنزلي للشتاء."
+            },
+            "light": "Foresight",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Decentralized battery-inverter schools paired with offline transit cards keep winter neighborhoods calm through grid stress.",
+          "es": "Escuelas con inversores y baterías junto a tarjetas urbanas offline sostienen barrios invernales con serenidad.",
+          "ar": "يُبقي تزويد المدارس بالمحولات والبطاريات مع بطاقات النقل غير المتصلة الأحياءَ هادئةً في الشتاء."
+        },
+        "actionCardTitle": {
+          "en": "Strengthen decentralized home & clinic readiness",
+          "es": "Fortalece preparación energética en hogar y bibliotecas",
+          "ar": "عزّز الجاهزية اللامركزية للبطاريات والخدمات المحلية"
+        },
+        "actionCardStep": {
+          "en": "Consult local severe cold notices at meteo.gov.ua and keep printed neighborhood hub directories, cash UAH, and battery banks handy.",
+          "es": "Consulta avisos de helada en meteo.gov.ua y ten a mano directorio impreso de centros, efectivo UAH y baterías.",
+          "ar": "راجع تنبيهات البرد الشديد في meteo.gov.ua واحتفظ بدليل المراكز المطبوع والنقد والبطاريات الاحتياطية."
+        },
+        "pledgeLabel": {
+          "en": "I'll back local inverter hubs & offline backups",
+          "es": "Apoyaré nodos locales con baterías y copias físicas",
+          "ar": "سأدعم مراكز البطاريات المحلية والنسخ المادية غير المتصلة"
+        },
+        "transcript": {
+          "en": "Decentralized battery-inverter schools paired with offline transit cards keep winter neighborhoods calm through grid stress.",
+          "es": "Escuelas con inversores y baterías junto a tarjetas urbanas offline sostienen barrios invernales con serenidad.",
+          "ar": "يُبقي تزويد المدارس بالمحولات والبطاريات مع بطاقات النقل غير المتصلة الأحياءَ هادئةً في الشتاء."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Distributed battery-solar community hubs and multimodal offline transit resilience operate across Ukrainian municipalities today.",
+          "es": "Nodos comunitarios con baterías e inversores y transporte multimodal offline operan hoy por toda Ucrania.",
+          "ar": "تعمل مراكز البطاريات المجتمعية الموزعة وبدائل النقل غير المتصلة عبر البلديات الأوكرانية اليوم."
+        },
+        "observedMetric": null,
+        "source": "Meteo Winter & Cold Wave Bulletins",
+        "sourceUrl": "https://www.meteo.gov.ua/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "Meteo Winter & Cold Wave Bulletins",
+          "url": "https://www.meteo.gov.ua/",
+          "note": "Guiding municipal heating and grid-load preparedness ahead of deep freezes."
+        },
+        {
+          "title": "Vernadsky Civic Digital Continuity",
+          "url": "https://www.nbuv.gov.ua/",
+          "note": "Maintaining distributed scholarly and municipal reference copies."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Ukraine civic & scholarly review",
+        "es": "Abierto a revisión cívica en Ukraine",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Ukraine"
+      },
+      "status": "review_open"
+    },
+    "epic": {
+      "id": "ukr-epic",
+      "door": "epic",
+      "icon": "eye",
+      "doorTitle": {
+        "en": "Transformative Powers",
+        "es": "Poderes Transformadores",
+        "ar": "قدرات تحولية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Toloka Mutual Aid & Resilient Grid Hubs",
+        "es": "Toloka comunitaria y nodos resilientes",
+        "ar": "التضامن الشعبي تولوكا ومراكز الصمود الشبكي"
+      },
+      "chipTitle": {
+        "en": "Build decentralized clean microgrid skills and clear digital rights",
+        "es": "Impulsar oficios en microrredes limpias y derechos digitales claros",
+        "ar": "بناء مهارات الشبكات المصغرة النظيفة والحقوق الرقمية الواضحة"
+      },
+      "title": {
+        "en": "Toloka Microgrids & Coders: distributed skill strength",
+        "es": "Microrredes toloka y técnicos: fuerza distribuida",
+        "ar": "شبكات تولوكا والمبرمجون: قوة مهارات موزعة"
+      },
+      "summary": {
+        "en": "Electrical grid linemen, Kyiv-Lviv open software engineers, and Cherkasy-Poltava grain technicians innovate rapidly under pressure.",
+        "es": "Linieros eléctricos, ingenieros de software libre y técnicos agrarios en Cherkasy y Poltava innovan en red distribuida.",
+        "ar": "يبتكر فنيو الشبكات الكهربائية ومبرمجو البرمجيات المفتوحة وفنيو الزراعة بسرعة وكفاءة موزعة."
+      },
+      "honestyLabel": "Possible soon",
+      "honestyNote": {
+        "en": "6 of 9 flags are tracked including Decision Agency and AI Literacy; linking vocational grid trades with clear worker recourse builds sovereignty.",
+        "es": "6 de 9 señales observadas incluida Agencia y Alfabetización; unir oficios eléctricos limpios y apelación clara da autonomía.",
+        "ar": "رُصدت 6 من 9 إشارات بينها وكالة القرار والمعرفة التقنية؛ ويدعم ربط مهن الطاقة بالطعون الواضحة الاستقلال."
+      },
+      "shadowTag": "Control",
+      "binding": {
+        "primary": "p8_post_labor",
+        "secondary": "governance",
+        "dependencyLabel": {
+          "en": "Ukrainian human appeal rights plus distributed microgrid training",
+          "es": "Apelación humana clara en ucraniano más formación en microrredes locales",
+          "ar": "حق تظلم بشري واضح بالأوكرانية مقترن بالتدريب على الشبكات المصغرة"
+        },
+        "safeguardChecklistIdx": 4
+      },
+      "atlasRefs": [
+        "SC-09",
+        "SC-12"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto watches a Ternopil technician apprentice and an IT volunteer wire solar-battery heating controls using open schematics.",
+          "es": "Toto ve a un aprendiz técnico en Ternópil y un voluntario TI conectar controles solares-batería con esquemas abiertos.",
+          "ar": "يشاهد توتو متدرباً تقنياً ومتطوع برمجة يربطان لوحات تحكم شمسية للبطاريات وفق مخططات مفتوحة."
+        },
+        "totoLine": {
+          "en": "Toto: Open schematics trained local electricians.",
+          "es": "Toto: Esquemas abiertos formaron electricistas locales.",
+          "ar": "توتو: المخططات المفتوحة درّبت فنيي الكهرباء المحليين."
+        },
+        "transcript": {
+          "en": "Toto watches a Ternopil technician apprentice and an IT volunteer wire solar-battery heating controls using open schematics.",
+          "es": "Toto ve a un aprendiz técnico en Ternópil y un voluntario TI conectar controles solares-batería con esquemas abiertos.",
+          "ar": "يشاهد توتو متدرباً تقنياً ومتطوع برمجة يربطان لوحات تحكم شمسية للبطاريات وفق مخططات مفتوحة."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Black-box remote client vetting and unverified payment locks penalize independent Ukrainian engineers and rural farms unfairly.",
+          "es": "Verificaciones remotas opacas y bloqueos automáticos de pago perjudican injustamente a técnicos independientes y granjas.",
+          "ar": "تُلحق مرشحات التحقق المغلقة وحظر المدفوعات الآلي ضرراً غير عادل بالمهندسين المستقلين والمزارع."
+        },
+        "transcript": {
+          "en": "Black-box remote client vetting and unverified payment locks penalize independent Ukrainian engineers and rural farms unfairly.",
+          "es": "Verificaciones remotas opacas y bloqueos automáticos de pago perjudican injustamente a técnicos independientes y granjas.",
+          "ar": "تُلحق مرشحات التحقق المغلقة وحظر المدفوعات الآلي ضرراً غير عادل بالمهندسين المستقلين والمزارع."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How can Ukraine turn rapid grid repair, open tech fluency, and Toloka cooperation into permanent decentralized livelihoods?",
+          "es": "¿Cómo convierte Ucrania su ágil reparación de redes, fluidez digital y toloka en medios de vida descentralizados?",
+          "ar": "كيف تحوّل أوكرانيا سرعة إصلاح الشبكات والكفاءة التقنية وتقاليد تولوكا إلى سبل عيش لا مركزية مستدامة؟"
+        },
+        "transcript": {
+          "en": "How can Ukraine turn rapid grid repair, open tech fluency, and Toloka cooperation into permanent decentralized livelihoods?",
+          "es": "¿Cómo convierte Ucrania su ágil reparación de redes, fluidez digital y toloka en medios de vida descentralizados?",
+          "ar": "كيف تحوّل أوكرانيا سرعة إصلاح الشبكات والكفاءة التقنية وتقاليد تولوكا إلى سبل عيش لا مركزية مستدامة؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Expand open vocational guilds teaching solar microgrids, heat pumps, and inverter repair.",
+              "es": "Ampliar escuelas técnicas abiertas en microrredes solares, bombas de calor e inversores.",
+              "ar": "توسيع المدارس المهنية المفتوحة في الشبكات الشمسية ومضخات الحرارة وإصلاح المحولات."
+            },
+            "light": "Capability",
+            "shadow": "Power"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Enforce plain Ukrainian written human review inside work, banking, and export filters.",
+              "es": "Exigir revisión humana clara en ucraniano ante bloqueos laborales, bancarios y digitales.",
+              "ar": "إلزام المراجعة البشرية المكتوبة بالأوكرانية الواضحة في منصات العمل والمصارف."
+            },
+            "light": "Clarity",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Preserve local municipal Toloka workshops sharing tools and modular spare parts openly.",
+              "es": "Mantener talleres municipales toloka compartiendo herramientas y repuestos modulares abiertos.",
+              "ar": "صون ورش البلديات التعاونية لمشاركة الأدوات وقطع الغيار الموحدة."
+            },
+            "light": "Fairness",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Modular open-schematic grid guilds paired with clear Ukrainian platform appeals keep technical craft decentralized and strong.",
+          "es": "Talleres modulares de esquemas abiertos junto a apelaciones claras en ucraniano fortalecen el oficio distribuido.",
+          "ar": "تحافظ ورش الشبكات المفتوحة وحق الطعن الواضح بالأوكرانية على قوة المهارات اللامركزية."
+        },
+        "actionCardTitle": {
+          "en": "Explore open scientific & vocational holdings",
+          "es": "Explora repositorios científicos y técnicos abiertos en NBUV",
+          "ar": "استكشف المستودعات العلمية والمهنية المفتوحة في NBUV"
+        },
+        "actionCardStep": {
+          "en": "Read open engineering, electrical microgrid, and agricultural research papers transparently at nbuv.gov.ua.",
+          "es": "Consulta artículos abiertos de ingeniería, microrredes eléctricas y agronomía directamente en nbuv.gov.ua.",
+          "ar": "اقرأ أوراق الهندسة والشبكات المصغرة والزراعة المفتوحة مباشرة عبر nbuv.gov.ua."
+        },
+        "pledgeLabel": {
+          "en": "I'll back open schematics & modular grid trades",
+          "es": "Apoyaré esquemas abiertos y oficios distribuidos locales",
+          "ar": "سأدعم المخططات المفتوحة ومهن الشبكات الموزعة"
+        },
+        "transcript": {
+          "en": "Modular open-schematic grid guilds paired with clear Ukrainian platform appeals keep technical craft decentralized and strong.",
+          "es": "Talleres modulares de esquemas abiertos junto a apelaciones claras en ucraniano fortalecen el oficio distribuido.",
+          "ar": "تحافظ ورش الشبكات المفتوحة وحق الطعن الواضح بالأوكرانية على قوة المهارات اللامركزية."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Possible soon",
+        "reason": {
+          "en": "Vernadsky open journals and thousands of local Ukrainian electrician and farm repair crews demonstrate distributed technical depth today.",
+          "es": "Revistas abiertas en NBUV y brigadas locales de reparación eléctrica y agrícola demuestran hoy honda destreza distribuida.",
+          "ar": "تُثبت دوريات مكتبة فرنادسكي المفتوحة وآلاف فرق الإصلاح الكهربائية والزراعية عمق الكفاءة الموزعة اليوم."
+        },
+        "observedMetric": null,
+        "source": "Vernadsky Open Engineering Journals",
+        "sourceUrl": "https://www.nbuv.gov.ua/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "Vernadsky Open Engineering Journals",
+          "url": "https://www.nbuv.gov.ua/",
+          "note": "Publishing open peer-reviewed Ukrainian electrical, agricultural, and IT papers."
+        },
+        {
+          "title": "Meteo Agricultural & Grid Timing",
+          "url": "https://www.meteo.gov.ua/",
+          "note": "Supporting farm cooperatives and provincial power crews with exact lead warnings."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Ukraine civic & scholarly review",
+        "es": "Abierto a revisión cívica en Ukraine",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Ukraine"
+      },
+      "status": "review_open"
+    },
+    "movie": {
+      "id": "ukr-movie",
+      "door": "movie",
+      "icon": "frame",
+      "doorTitle": {
+        "en": "Culture & Creativity",
+        "es": "Cultura y Creatividad",
+        "ar": "الثقافة والإبداع"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Toloka Mutual Aid & Resilient Grid Hubs",
+        "es": "Toloka comunitaria y nodos resilientes",
+        "ar": "التضامن الشعبي تولوكا ومراكز الصمود الشبكي"
+      },
+      "chipTitle": {
+        "en": "Guard Petrykivka painting, Vyshyvanka, Kobzar songs, and rare books",
+        "es": "Resguardar Petrykivka, vyshyvanka, cantos kobzar y fondos raros",
+        "ar": "حماية فن بتريكيفكا والتطريز وأناشيد الكوبزار والكتب النادرة"
+      },
+      "title": {
+        "en": "Vernadsky Vaults & Vyshyvanka: unerasable roots",
+        "es": "Bóvedas Vernadski y vyshyvanka: raíz imborrable",
+        "ar": "خزائن فرنادسكي والتطريز التراثي: جذور راسخة"
+      },
+      "summary": {
+        "en": "Petrykivka brush art, regional Vyshyvanka geometry, Bandura-Kobzar ballads, and rare Cyrillic/multilingual books at NBUV hold living memory.",
+        "es": "Arte Petrykivka, bordados vyshyvanka por región, baladas de bandura y fondos raros en NBUV guardan memoria viva.",
+        "ar": "تحفظ زخارف بتريكيفكا وهندسة التطريز الإقليمي وأناشيد الباندورا ومخطوطات المكتبة الوطنية ذاكرة حيّة."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "6 of 9 flags are tracked across Ukraine; distributed offline Vernadsky backups and regional embroiderer credits protect heritage.",
+        "es": "6 de 9 señales en Ucrania; copias offline distribuidas de NBUV y crédito regional al bordado protegen el patrimonio.",
+        "ar": "رُصدت 6 من 9 إشارات في أوكرانيا؛ وتصون النسخ الموزعة للمكتبة وتوثيق أقاليم التطريز التراث الحي."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "discernment",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "Distributed NBUV offline copies plus named regional stitch guides",
+          "es": "Copias distribuidas offline NBUV más origen regional de bordados y cantos",
+          "ar": "نسخ مكتبية موزعة دون سحابة مقترنة بإسناد التطريز والأناشيد لأقاليمها"
+        },
+        "safeguardChecklistIdx": 2
+      },
+      "atlasRefs": [
+        "SC-04",
+        "SC-16"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto watches a Chernihiv museum archivist match regional Vyshyvanka stitch codes beside mirrored Vernadsky manuscript scans.",
+          "es": "Toto ve a una archivista de Chernígov cotejar puntos regionales vyshyvanka junto a copias espejo de manuscritos NBUV.",
+          "ar": "يشاهد توتو أمينة أرشيف في تشيرنيهيف تطابق غرز التطريز الإقليمية مع نسخ مخطوطات المكتبة الوطنية."
+        },
+        "totoLine": {
+          "en": "Toto: Mirror archives & stitches named towns.",
+          "es": "Toto: Copias espejo y bordados citaron regiones.",
+          "ar": "توتو: النسخ الاحتياطية والغرز حفظت أسماء الأقاليم."
+        },
+        "transcript": {
+          "en": "Toto watches a Chernihiv museum archivist match regional Vyshyvanka stitch codes beside mirrored Vernadsky manuscript scans.",
+          "es": "Toto ve a una archivista de Chernígov cotejar puntos regionales vyshyvanka junto a copias espejo de manuscritos NBUV.",
+          "ar": "يشاهد توتو أمينة أرشيف في تشيرنيهيف تطابق غرز التطريز الإقليمية مع نسخ مخطوطات المكتبة الوطنية."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Automated textile engines strip Poltava, Bukovina, and Hutsul stitch meanings into generic floral prints without regional credit.",
+          "es": "Motores textiles mezclan bordados de Poltava, Bucovina y Hutsulia en estampados genéricos sin nombre regional.",
+          "ar": "تدمج أدوات النسيج الآلية رموز التطريز المحلية من مختلف الأقاليم في أنماط عامة دون إسناد إقليمي."
+        },
+        "transcript": {
+          "en": "Automated textile engines strip Poltava, Bukovina, and Hutsul stitch meanings into generic floral prints without regional credit.",
+          "es": "Motores textiles mezclan bordados de Poltava, Bucovina y Hutsulia en estampados genéricos sin nombre regional.",
+          "ar": "تدمج أدوات النسيج الآلية رموز التطريز المحلية من مختلف الأقاليم في أنماط عامة دون إسناد إقليمي."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do Ukrainian archivists, embroiderers, and bandura schools safeguard rare texts and regional folk meanings intact?",
+          "es": "¿Cómo protegen archivistas, bordadoras y escuelas de bandura textos raros y sentido regional íntegro?",
+          "ar": "كيف يحمي أمناء الأرشيف والحرفيات ومدارس الباندورا النصوص النادرة ومعاني التراث الإقليمي كاملة؟"
+        },
+        "transcript": {
+          "en": "How do Ukrainian archivists, embroiderers, and bandura schools safeguard rare texts and regional folk meanings intact?",
+          "es": "¿Cómo protegen archivistas, bordadoras y escuelas de bandura textos raros y sentido regional íntegro?",
+          "ar": "كيف يحمي أمناء الأرشيف والحرفيات ومدارس الباندورا النصوص النادرة ومعاني التراث الإقليمي كاملة؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Maintain mirrored offline copies of rare prints, maps, and recordings via nbuv.gov.ua.",
+              "es": "Mantener copias espejo offline de impresos raros, mapas y grabaciones con nbuv.gov.ua.",
+              "ar": "الحفاظ على نسخ مرآوية غير متصلة للمطبوعات النادرة والخرائط والتسجيلات عبر nbuv.gov.ua."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Credit exact oblast and village provenance for Vyshyvanka motifs and Petrykivka craft.",
+              "es": "Acreditar óblast y aldea exacta al documentar motivos vyshyvanka y arte Petrykivka.",
+              "ar": "نسبة نقوش التطريز وفن بتريكيفكا إلى مقاطعاتها وقراها الأصلية بدقة."
+            },
+            "light": "Fairness",
+            "shadow": "Power"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Pair youth digital restoration skills with village elders fluent in regional dialects and dumas.",
+              "es": "Unir restauración digital juvenil con mayores conocedores de dialectos y dumas regionales.",
+              "ar": "الربط بين مهارات الترميم الرقمي الشبابية وشيوخ اللهجات والملاحم الإقليمية."
+            },
+            "light": "Wisdom",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Multi-region mirrored archives paired with oblast stitch naming preserve cultural memory against both erasure and homogenization.",
+          "es": "Copias espejo multirregionales junto a mención exacta de bordados por óblast protegen memoria frente a borrado o mezcla.",
+          "ar": "تحفظ النسخ الموزعة عبر الأقاليم وتسمية أنماط التطريز الذاكرة الثقافية من المحو أو الطمس."
+        },
+        "actionCardTitle": {
+          "en": "Explore Vernadsky digital heritage holdings",
+          "es": "Explora colecciones digitales históricas en nbuv.gov.ua",
+          "ar": "استكشف المجموعات التراثية الرقمية في nbuv.gov.ua"
+        },
+        "actionCardStep": {
+          "en": "Search open Ukrainian manuscripts, ethnographic periodicals, and regional archives directly at nbuv.gov.ua.",
+          "es": "Explora manuscritos abiertos, prensa etnográfica y archivos regionales en nbuv.gov.ua.",
+          "ar": "تصفح المخطوطات المفتوحة والدوريات الإثنوغرافية والأرشيفات الإقليمية في nbuv.gov.ua."
+        },
+        "pledgeLabel": {
+          "en": "I'll credit exact regions & mirrored archives",
+          "es": "Citaré regiones exactas y archivos verificados en NBUV",
+          "ar": "سأوثّق أسماء الأقاليم بدقة وأستشهد بالأرشيفات الموثوقة"
+        },
+        "transcript": {
+          "en": "Multi-region mirrored archives paired with oblast stitch naming preserve cultural memory against both erasure and homogenization.",
+          "es": "Copias espejo multirregionales junto a mención exacta de bordados por óblast protegen memoria frente a borrado o mezcla.",
+          "ar": "تحفظ النسخ الموزعة عبر الأقاليم وتسمية أنماط التطريز الذاكرة الثقافية من المحو أو الطمس."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Vernadsky National Library collections and UNESCO-listed Petrykivka decorative painting remain deeply supported nationwide today.",
+          "es": "Fondos de la Biblioteca Vernadski y la pintura decorativa Petrykivka cuentan hoy con sólido respaldo cultural.",
+          "ar": "تحظى مجموعات مكتبة فرنادسكي وفن بتريكيفكا المسجل دولياً برعاية مجتمعية راسخة اليوم."
+        },
+        "observedMetric": null,
+        "source": "Vernadsky Rare & Cultural Vaults",
+        "sourceUrl": "https://www.nbuv.gov.ua/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "Vernadsky Rare & Cultural Vaults",
+          "url": "https://www.nbuv.gov.ua/",
+          "note": "Stewarding Ukraine's rare books, regional periodicals, and ethnographic heritage."
+        },
+        {
+          "title": "Meteo Geographic Naming Records",
+          "url": "https://www.meteo.gov.ua/",
+          "note": "Mapping every oblast and basin across Ukraine cleanly."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Ukraine civic & scholarly review",
+        "es": "Abierto a revisión cívica en Ukraine",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Ukraine"
+      },
+      "status": "review_open"
+    },
+    "world": {
+      "id": "ukr-world",
+      "door": "world",
+      "icon": "lamp",
+      "doorTitle": {
+        "en": "Public Good",
+        "es": "Bien Público",
+        "ar": "الصالح العام"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Toloka Mutual Aid & Resilient Grid Hubs",
+        "es": "Toloka comunitaria y nodos resilientes",
+        "ar": "التضامن الشعبي تولوكا ومراكز الصمود الشبكي"
+      },
+      "chipTitle": {
+        "en": "Defend decentralized water, winter heat, and Carpathian watersheds",
+        "es": "Defender agua descentralizada, calor invernal y cuencas Cárpatos",
+        "ar": "حماية المياه اللامركزية والتدفئة الشتوية ومستجمعات الكاربات"
+      },
+      "title": {
+        "en": "Toloka Microgrid & Forest Shield: hill to steppe",
+        "es": "Escudo microrred y bosque: de Cárpatos a estepa",
+        "ar": "درع الشبكات والغابات التشاركي: من الجبال للسهوب"
+      },
+      "summary": {
+        "en": "Carpathian spring floods, Black Sea steppe droughts, and winter frost surges demand distributed backup water, heat, and watershed forests.",
+        "es": "Crecientes de Cárpatos, sequías esteparias y heladas invernales exigen agua, calor y bosques distribuidos.",
+        "ar": "تتطلب فيضانات الكاربات وجفاف السهوب وصقيع الشتاء بدائل موزعة للمياه والتدفئة وحماية غابات المستجمعات."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "6 of 9 flags are tracked across Ukraine; modular heat-water boilers, intact Carpathian woods, and local Meteo alerts defend towns.",
+        "es": "6 de 9 señales en Ucrania; calderas modulares de calor-agua, bosques en Cárpatos y alertas Meteo defienden ciudades.",
+        "ar": "رُصدت 6 من 9 إشارات في أوكرانيا؛ وتُؤمّن مراجل التدفئة الموزعة وغابات الكاربات وتنبيهات الأرصاد المدن."
+      },
+      "shadowTag": "Speed",
+      "binding": {
+        "primary": "infrastructure",
+        "secondary": "t_half",
+        "dependencyLabel": {
+          "en": "Modular municipal water-heat hubs plus Carpathian flood forests",
+          "es": "Nodos modulares municipales de agua-calor más bosques de los Cárpatos",
+          "ar": "مراكز مياه وتدفئة بلدية مرنة مقترنة بغابات الكاربات الواقية من الفيضان"
+        },
+        "safeguardChecklistIdx": 1
+      },
+      "atlasRefs": [
+        "SC-14",
+        "SC-25"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto checks an artisanal neighborhood wood-and-solar pump beside intact Carpathian spruce slopes above the Tisza basin.",
+          "es": "Toto revisa una bomba vecinal solar y térmica junto a laderas preservadas de píceas en los Cárpatos sobre el Tisza.",
+          "ar": "يفحص توتو مضخة حي شمسية وحرارية بجانب منحدرات التنوب المحمية في الكاربات."
+        },
+        "totoLine": {
+          "en": "Toto: Modular pumps & spruce slopes held firm.",
+          "es": "Toto: Bombas modulares y laderas protegieron valles.",
+          "ar": "توتو: المضخات المرنة وغابات المنحدرات صمدت."
+        },
+        "transcript": {
+          "en": "Toto checks an artisanal neighborhood wood-and-solar pump beside intact Carpathian spruce slopes above the Tisza basin.",
+          "es": "Toto revisa una bomba vecinal solar y térmica junto a laderas preservadas de píceas en los Cárpatos sobre el Tisza.",
+          "ar": "يفحص توتو مضخة حي شمسية وحرارية بجانب منحدرات التنوب المحمية في الكاربات."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Relying on one central pump station or clear-cutting upstream mountain slopes leaves valley towns cold and flooded at once.",
+          "es": "Depender de una sola central o talar bosques altos deja a valles sin calefacción ni defensa ante crecidas.",
+          "ar": "يُعرّض الاعتماد على محطة ضخ واحدة أو قطع غابات المنابع المدنَ للبرد والفيضان معاً."
+        },
+        "transcript": {
+          "en": "Relying on one central pump station or clear-cutting upstream mountain slopes leaves valley towns cold and flooded at once.",
+          "es": "Depender de una sola central o talar bosques altos deja a valles sin calefacción ni defensa ante crecidas.",
+          "ar": "يُعرّض الاعتماد على محطة ضخ واحدة أو قطع غابات المنابع المدنَ للبرد والفيضان معاً."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do Ukrainian communities build decentralized winter security alongside Carpathian and Dnipro river care?",
+          "es": "¿Cómo construyen comunidades ucranianas seguridad invernal descentralizada junto al cuidado de Cárpatos y Dniéper?",
+          "ar": "كيف تبني المجتمعات الأوكرانية أماناً شتوياً لا مركزياً مع صون أنهار الكاربات والدنيبر؟"
+        },
+        "transcript": {
+          "en": "How do Ukrainian communities build decentralized winter security alongside Carpathian and Dnipro river care?",
+          "es": "¿Cómo construyen comunidades ucranianas seguridad invernal descentralizada junto al cuidado de Cárpatos y Dniéper?",
+          "ar": "كيف تبني المجتمعات الأوكرانية أماناً شتوياً لا مركزياً مع صون أنهار الكاربات والدنيبر؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Replace single-point heat-water reliance with distributed municipal pumps and batteries.",
+              "es": "Sustituir puntos únicos de calor y agua por bombas municipales y baterías distribuidas.",
+              "ar": "استبدال نقاط التدفئة والمياه المركزية المفردة بمضخات وبطاريات بلدية موزعة."
+            },
+            "light": "Capability",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Protect natural Carpathian watershed forests slowing spring snowmelt safely.",
+              "es": "Proteger bosques naturales de cuenca en los Cárpatos frenando el deshielo primaveral.",
+              "ar": "حماية غابات المستجمعات الطبيعية في الكاربات لإبطاء ذوبان ثلوج الربيع."
+            },
+            "light": "Foresight",
+            "shadow": "Speed"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Pair Toloka street teams checking neighbors with early cold alerts from meteo.gov.ua.",
+              "es": "Unir brigadas vecinales toloka que revisan vecinos con alertas de meteo.gov.ua.",
+              "ar": "ربط فرق تولوكا المتفقدة للجيران مع تنبيهات البرد المبكرة من meteo.gov.ua."
+            },
+            "light": "Fairness",
+            "shadow": "Control"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Distributed neighborhood boilers, intact Carpathian forests, and Toloka neighbor checks carry towns safely through deep winter.",
+          "es": "Calderas vecinales distribuidas, bosques de Cárpatos intactos y cuidado mutuo toloka atraviesan el invierno firmes.",
+          "ar": "تعبر المراجل الموزعة وغابات الكاربات السليمة وتفقد الجيران بالتولوكا فصل الشتاء القارس بأمان."
+        },
+        "actionCardTitle": {
+          "en": "Check frost, flood & open municipal guidance",
+          "es": "Consulta alertas invernales y crecidas en meteo.gov.ua",
+          "ar": "راجع تنبيهات الصقيع والفيضانات والإرشادات البلدية"
+        },
+        "actionCardStep": {
+          "en": "Monitor extreme frost, spring river peaks, and farm advisories at meteo.gov.ua while supporting local decentralized hubs.",
+          "es": "Sigue heladas extremas y crecidas primaverales en meteo.gov.ua apoyando nodos comunitarios descentralizados.",
+          "ar": "تابع الصقيع الشديد وذروة الأنهار في meteo.gov.ua مع دعم المراكز المجتمعية اللامركزية."
+        },
+        "pledgeLabel": {
+          "en": "I'll back distributed water-heat & river care",
+          "es": "Apoyaré calor y agua distribuidos y cuidado fluvial",
+          "ar": "سأدعم أنظمة المياه والتدفئة الموزعة وصون الأنهار"
+        },
+        "transcript": {
+          "en": "Distributed neighborhood boilers, intact Carpathian forests, and Toloka neighbor checks carry towns safely through deep winter.",
+          "es": "Calderas vecinales distribuidas, bosques de Cárpatos intactos y cuidado mutuo toloka atraviesan el invierno firmes.",
+          "ar": "تعبر المراجل الموزعة وغابات الكاربات السليمة وتفقد الجيران بالتولوكا فصل الشتاء القارس بأمان."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Decentralized utility engineering, river basin forecasting at meteo.gov.ua, and Toloka solidarity strengthen local towns across Ukraine today.",
+          "es": "Ingeniería distribuida, pronósticos de cuenca en meteo.gov.ua y solidaridad toloka fortalecen hoy ciudades en Ucrania.",
+          "ar": "تعزّز الهندسة الموزعة وتوقعات الأحواض والتضامن الشعبي صمود المدن في أوكرانيا اليوم."
+        },
+        "observedMetric": null,
+        "source": "Meteo Basin & Frost Advisories",
+        "sourceUrl": "https://www.meteo.gov.ua/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "Meteo Basin & Frost Advisories",
+          "url": "https://www.meteo.gov.ua/",
+          "note": "Delivering winter freeze and Carpathian snowmelt forecasts to municipalities."
+        },
+        {
+          "title": "Vernadsky Environmental Engineering Archive",
+          "url": "https://www.nbuv.gov.ua/",
+          "note": "Supporting decentralized energy and ecological watershed research."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Ukraine civic & scholarly review",
+        "es": "Abierto a revisión cívica en Ukraine",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Ukraine"
+      },
+      "status": "review_open"
+    }
+  }
+}

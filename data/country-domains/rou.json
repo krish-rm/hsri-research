@@ -1,0 +1,971 @@
+{
+  "iso": "ROU",
+  "countryName": "Romania",
+  "countryTradition": {
+    "traditionLabel": {
+      "en": "Danube Delta & ELI-NP Laser Lab",
+      "es": "Delta del Danubio y ELI-NP",
+      "ar": "دلتا الدانوب ومختبر ليزر ماغوريلي"
+    },
+    "era": "living",
+    "originRegion": {
+      "en": "Romania",
+      "es": "Rumania",
+      "ar": "رومانيا"
+    },
+    "originNote": {
+      "en": "Romania combines Danube Delta biosphere stewardship (DDNI) and ELI-NP Măgurele laser science with Transelectrica and National Library archives.",
+      "es": "Rumania une el cuidado del Delta del Danubio (DDNI) y ciencia láser ELI-NP con Transelectrica y la Biblioteca Nacional.",
+      "ar": "تجمع رومانيا بين حماية محمية دلتا الدانوب وفيزياء الليزر الفائقة وشبكة الكهرباء الوطنية وأرشيف المكتبة الوطنية."
+    },
+    "sources": [
+      {
+        "title": "Danube Delta National Institute (DDNI)",
+        "url": "https://ddni.ro/",
+        "note": "Public ecological research institute monitoring wetland biodiversity and Danube resilience."
+      },
+      {
+        "title": "ELI-NP Extreme Light Infrastructure",
+        "url": "https://www.eli-np.ro/",
+        "note": "European extreme-laser and nuclear physics research center hosted at Măgurele, Romania."
+      }
+    ]
+  },
+  "domains": {
+    "mysteries": {
+      "id": "rou-mysteries",
+      "door": "mysteries",
+      "icon": "chalkboard",
+      "doorTitle": {
+        "en": "Open Problems",
+        "es": "Problemas Abiertos",
+        "ar": "مشكلات مفتوحة"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Danube Delta & ELI-NP Laser Lab",
+        "es": "Delta del Danubio y ELI-NP",
+        "ar": "دلتا الدانوب ومختبر ليزر ماغوريلي"
+      },
+      "chipTitle": {
+        "en": "Keep ELI-NP high-power laser discovery and Delta wetlands empirically…",
+        "es": "Ciencia láser ELI-NP y humedales con rigor abierto",
+        "ar": "الحفاظ على نزاهة أبحاث الليزر وحماية أراضي الدلتا الرطبة"
+      },
+      "title": {
+        "en": "Măgurele ELI-NP & DDNI: peer proof in physics and wetlands",
+        "es": "ELI-NP y DDNI: prueba científica en física y Delta",
+        "ar": "ماغوريلي والدلتا: برهان علمي في الفيزياء والبيئة"
+      },
+      "summary": {
+        "en": "Automated models scan ELI-NP petawatt laser shots and Danube Delta reedbeds — until closed black boxes mask sensor calibration errors.",
+        "es": "Modelos analizan pulsos láser ELI-NP y juncos del Delta — hasta que cajas cerradas ocultan errores de sensor.",
+        "ar": "تفحص النماذج نبضات الليزر الفائق وقصب دلتا الدانوب — حتى تُخفي الصناديق المغلقة أخطاء المعايرة."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Romania holds a 120h (5-day) offline horizon; ELI-NP and DDNI show how field sensors anchor automated models in reality.",
+        "es": "Rumania tiene 120h (5 días) autónomas; ELI-NP y DDNI muestran cómo mediciones reales anclan modelos automáticos.",
+        "ar": "تملك رومانيا 120 ساعة صمود، ويبرهن معهد الدلتا ومختبر الليزر كيف تثبت القياسات الواقعية دقة النماذج."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "discernment",
+        "secondary": "governance",
+        "dependencyLabel": {
+          "en": "Reproducible beam-line metrology at ELI-NP and DDNI boat surveys",
+          "es": "Metrología física replicable en ELI-NP y sondeos en barca DDNI",
+          "ar": "قياس فيزيائي قابل للتكرار ومسوحات قوارب ميدانية في الدلتا"
+        },
+        "safeguardChecklistIdx": 2
+      },
+      "atlasRefs": [
+        "SC-06",
+        "SC-14"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto checks an AI wetland map side by side with DDNI biologists wading through Tulcea reed channels in wooden boats.",
+          "es": "Toto coteja un mapa del Delta junto a biólogos del DDNI remando entre cañaverales de Tulcea para comprobar especies.",
+          "ar": "يقارن توتو خريطة الأراضي الرطبة مع علماء الأحياء المبحرين بقوارب خشبية بين قنوات القصب في تولتشا."
+        },
+        "totoLine": {
+          "en": "Toto: Wetland channels verified by boat.",
+          "es": "Toto: Canales del Delta medidos en barca.",
+          "ar": "توتو: قنوات الدلتا محققة بالقارب."
+        },
+        "transcript": {
+          "en": "Toto checks an AI wetland map side by side with DDNI biologists wading through Tulcea reed channels in wooden boats.",
+          "es": "Toto coteja un mapa del Delta junto a biólogos del DDNI remando entre cañaverales de Tulcea para comprobar especies.",
+          "ar": "يقارن توتو خريطة الأراضي الرطبة مع علماء الأحياء المبحرين بقوارب خشبية بين قنوات القصب في تولتشا."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Proprietary carbon-credit platforms overestimate marsh storage from blurred satellite pixels without ever checking Tulcea water salinity.",
+          "es": "Plataformas de carbono sobreestiman reservas desde satélites borrosos sin pisar ni medir la salinidad del Delta.",
+          "ar": "تبالغ منصات تجارية في تقدير تخزين الكربون من صور ضبابية دون قياس ملوحة مياه الدلتا فعلياً."
+        },
+        "transcript": {
+          "en": "Proprietary carbon-credit platforms overestimate marsh storage from blurred satellite pixels without ever checking Tulcea water salinity.",
+          "es": "Plataformas de carbono sobreestiman reservas desde satélites borrosos sin pisar ni medir la salinidad del Delta.",
+          "ar": "تبالغ منصات تجارية في تقدير تخزين الكربون من صور ضبابية دون قياس ملوحة مياه الدلتا فعلياً."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do Romanian physicists and Danube biologists keep machine synthesis grounded in evidence?",
+          "es": "¿Cómo mantienen anclados en evidencia física el láser y el Delta los científicos rumanos?",
+          "ar": "كيف يُبقي الفيزيائيون وعلماء الدلتا في رومانيا النماذج الآلية متصلة بالأدلة الميدانية؟"
+        },
+        "transcript": {
+          "en": "How do Romanian physicists and Danube biologists keep machine synthesis grounded in evidence?",
+          "es": "¿Cómo mantienen anclados en evidencia física el láser y el Delta los científicos rumanos?",
+          "ar": "كيف يُبقي الفيزيائيون وعلماء الدلتا في رومانيا النماذج الآلية متصلة بالأدلة الميدانية؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Validate satellite wetland claims against open DDNI Tulcea water surveys.",
+              "es": "Contrastar mapas satelitales con sondeos abiertos del DDNI.",
+              "ar": "مطابقة تقديرات الأقمار علناً مع مسوحات معهد الدلتا في تولتشا."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Require peer-reviewed metrology standards at Măgurele ELI-NP beamlines.",
+              "es": "Exigir metrología abierta revisada por pares en ELI-NP.",
+              "ar": "اشتراط معايير قياس محكمة ومفتوحة في مختبرات الليزر."
+            },
+            "light": "Wisdom",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Include Danube fishers and rural teachers in monitoring bird & water health.",
+              "es": "Sumar pescadores locales y escuelas al seguimiento del Delta.",
+              "ar": "إشراك صيادي الدانوب والمدارس الريفية في رصد صحة المياه والطيور."
+            },
+            "light": "Fairness",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Combining Măgurele photon-precision with Tulcea wooden-boat surveys anchors high tech inside living nature.",
+          "es": "Unir precisión fotónica en Măgurele con sondeos en barca por Tulcea ancla la técnica en la naturaleza viva.",
+          "ar": "يربط الجمع بين دقة الفوتونات ومسوحات القوارب في الدلتا التقنيةَ الرفيعة بالطبيعة الحية."
+        },
+        "actionCardTitle": {
+          "en": "Verify environmental or physics stories via primary institutes",
+          "es": "Contrasta ciencia ambiental o física en fuentes primarias",
+          "ar": "تحقق من أخبار البيئة والفيزياء عبر المعاهد الأصلية"
+        },
+        "actionCardStep": {
+          "en": "Visit ddni.ro or eli-np.ro briefings before accepting unverified claims about Danube wetlands or frontier energy.",
+          "es": "Consulta boletines en ddni.ro o eli-np.ro antes de dar por ciertas noticias sin fuente sobre el Delta o física.",
+          "ar": "اطلع على تقارير ddni.ro أو eli-np.ro قبل قبول مزاعم غير موثقة عن الدلتا أو الفيزياء."
+        },
+        "pledgeLabel": {
+          "en": "I'll verify scientific headlines against real labs",
+          "es": "Contrastaré titulares científicos con laboratorios reales",
+          "ar": "سأطابق العناوين العلمية بالمختبرات والهيئات الحقيقية"
+        },
+        "transcript": {
+          "en": "Combining Măgurele photon-precision with Tulcea wooden-boat surveys anchors high tech inside living nature.",
+          "es": "Unir precisión fotónica en Măgurele con sondeos en barca por Tulcea ancla la técnica en la naturaleza viva.",
+          "ar": "يربط الجمع بين دقة الفوتونات ومسوحات القوارب في الدلتا التقنيةَ الرفيعة بالطبيعة الحية."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "ELI-NP at Măgurele and DDNI in Tulcea publish open scientific missions strengthening verification across Romania today.",
+          "es": "ELI-NP y el Instituto DDNI publican hoy misiones científicas abiertas de verificación en Rumania.",
+          "ar": "تنشر مؤسستا ELI-NP ومعهد الدلتا برامج أبحاث مفتوحة تعزز التحقق العلمي اليوم."
+        },
+        "observedMetric": null,
+        "source": "ELI-NP Physics Research Măgurele",
+        "sourceUrl": "https://www.eli-np.ro/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "ELI-NP Physics Research Măgurele",
+          "url": "https://www.eli-np.ro/",
+          "note": "Landmark Romanian extreme-laser facility operating under strict European peer metrology."
+        },
+        {
+          "title": "DDNI Danube Delta Biosphere Institute",
+          "url": "https://ddni.ro/",
+          "note": "Field research stewarding Europe's largest wetland biodiversity and flood buffers."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Romania civic & scholarly review",
+        "es": "Abierto a revisión cívica en Romania",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Romania"
+      },
+      "status": "review_open"
+    },
+    "gadgets": {
+      "id": "rou-gadgets",
+      "door": "gadgets",
+      "icon": "pocket",
+      "doorTitle": {
+        "en": "Everyday Technologies",
+        "es": "Tecnologías Cotidianas",
+        "ar": "تقنيات يومية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Danube Delta & ELI-NP Laser Lab",
+        "es": "Delta del Danubio y ELI-NP",
+        "ar": "دلتا الدانوب ومختبر ليزر ماغوريلي"
+      },
+      "chipTitle": {
+        "en": "Keep Carpathian villages, Danube ferries, and clinics working over 120h",
+        "es": "Pueblos cárpatos, ferris y clínicas activos en 120 horas",
+        "ar": "إبقاء القرى الكارباتية وعبارات الدانوب والعيادات عاملة لـ 120 ساعة"
+      },
+      "title": {
+        "en": "Transelectrica & rural pharmacies: five-day offline care",
+        "es": "Transelectrica y farmacias rurales: 120h sin red",
+        "ar": "ترانس إلكتريكا والصيدليات الريفية: صمود خمسة أيام"
+      },
+      "summary": {
+        "en": "Electronic prescriptions and Transelectrica grid dispatch serve cities well — until winter sleet isolates delta and mountain towns.",
+        "es": "Recetas digitales y red Transelectrica sirven bien — hasta que heladas invernales aíslan el Delta o los Cárpatos.",
+        "ar": "تخدم الوصفات الإلكترونية وشبكة الكهرباء المدن بكفاءة — حتى تعزل موجات الصقيع قرى الدلتا والجبال."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Romania maintains a 120h (5-day) offline durability horizon, requiring robust pharmacy backups and substation island controls.",
+        "es": "Rumania conserva 120h (5 días) autónomas: respaldos en farmacia y control local en subestaciones son clave.",
+        "ar": "تملك رومانيا أفق صمود لمدة 120 ساعة، مما يجعل مخزون الصيدليات والتحكم المحلي بالمحطات أمراً حيوياً."
+      },
+      "shadowTag": "Dependence",
+      "binding": {
+        "primary": "t_half",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "Signed offline chronic prescription cards and Danube micro-storage generators",
+          "es": "Fichas médicas locales y generadores locales en delta y sierra",
+          "ar": "بطاقات دواء مزمنة موقعة ومولدات محلية في الدلتا والجبال"
+        },
+        "safeguardChecklistIdx": 0
+      },
+      "atlasRefs": [
+        "SC-19",
+        "SC-20"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto visits a Suceava village dispensary still able to issue chronic heart pills smoothly from offline booklets while ice snaps fiber.",
+          "es": "Toto ve una botica rural en Suceava dispensar fármacos cardíacos con talonario offline mientras reparan fibra helada.",
+          "ar": "يشاهد توتو صيدلية قروية في سوتشيافا تصرف أدوية القلب بسلاسة من دفاتر غير متصلة أثناء إصلاح الألياف المتجمدة."
+        },
+        "totoLine": {
+          "en": "Toto: Rural clinic issued medicine offline.",
+          "es": "Toto: Botica rural atendió sin conexión.",
+          "ar": "توتو: العيادة الريفية صرفت الدواء دون شبكة."
+        },
+        "transcript": {
+          "en": "Toto visits a Suceava village dispensary still able to issue chronic heart pills smoothly from offline booklets while ice snaps fiber.",
+          "es": "Toto ve una botica rural en Suceava dispensar fármacos cardíacos con talonario offline mientras reparan fibra helada.",
+          "ar": "يشاهد توتو صيدلية قروية في سوتشيافا تصرف أدوية القلب بسلاسة من دفاتر غير متصلة أثناء إصلاح الألياف المتجمدة."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "App-only pharmacy and parcel lockers stall across mountain roads when winter windstorms sever mobile links.",
+          "es": "Farmacias dependientes de app y casilleros se bloquean en puertos de montaña tras vendavales invernales.",
+          "ar": "تتعطل الصيدليات المرتبطة بالتطبيقات وحدها عبر الطرق الجبلية عند انقطاع شبكات المحمول في العواصف."
+        },
+        "transcript": {
+          "en": "App-only pharmacy and parcel lockers stall across mountain roads when winter windstorms sever mobile links.",
+          "es": "Farmacias dependientes de app y casilleros se bloquean en puertos de montaña tras vendavales invernales.",
+          "ar": "تتعطل الصيدليات المرتبطة بالتطبيقات وحدها عبر الطرق الجبلية عند انقطاع شبكات المحمول في العواصف."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do mountain and Delta towns stay supplied across five isolated winter days?",
+          "es": "¿Cómo se sostienen aldeas serranas y del Delta durante cinco días aislados?",
+          "ar": "كيف تحافظ بلدات الجبال والدلتا على إمداداتها طوال خمسة أيام من العزلة؟"
+        },
+        "transcript": {
+          "en": "How do mountain and Delta towns stay supplied across five isolated winter days?",
+          "es": "¿Cómo se sostienen aldeas serranas y del Delta durante cinco días aislados?",
+          "ar": "كيف تحافظ بلدات الجبال والدلتا على إمداداتها طوال خمسة أيام من العزلة؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Preserve signed offline prescription cards and cash options in rural pharmacies.",
+              "es": "Conservar recetas locales firmadas y efectivo en farmacias rurales.",
+              "ar": "الإبقاء على بطاقات الوصفات الموقعة والدفع النقدي في صيدليات الريف."
+            },
+            "light": "Fairness",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Ensure Transelectrica regional substations drill local blackout island starts.",
+              "es": "Practicar arranques locales autónomos en subestaciones Transelectrica.",
+              "ar": "إجراء تدريبات تشغيل محلي معزول في محطات شبكة الكهرباء."
+            },
+            "light": "Capability",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Pre-stage solar battery kits for isolated Tulcea Delta clinics before winter.",
+              "es": "Equipar clínicas del Delta de Tulcea con kits solares antes del invierno.",
+              "ar": "تزويد عيادات دلتا الدانوب بأطقم بطاريات شمسية قبل الشتاء."
+            },
+            "light": "Foresight",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Five-day readiness across mountain passes and Danube canals depends on simple paper prescription cards plus practiced substation switches.",
+          "es": "Estar listos cinco días en sierra y canales exige talonarios simples junto a maniobras ensayadas de subestación.",
+          "ar": "يعتمد الصمود لخمسة أيام في الممرات الجبلية وقنوات الدلتا على بساطة السجلات الورقية وتدريبات المحطات."
+        },
+        "actionCardTitle": {
+          "en": "Keep offline prescription notes & cash reserves ready",
+          "es": "Guarda recetas médicas y efectivo de reserva en papel",
+          "ar": "احتفظ بنسخ الوصفات الطبية ونقد طوارئ خارج الهاتف"
+        },
+        "actionCardStep": {
+          "en": "Keep three days of family emergency medicines, flashlights, and local municipal hotline numbers outside phone apps.",
+          "es": "Conserva medicación familiar esencial para 3 días, linterna y teléfonos municipales fuera de apps móviles.",
+          "ar": "احتفظ بأدوية الأسرة الضرورية لثلاثة أيام ومصباح وهواتف البلدية بعيداً عن التطبيقات."
+        },
+        "pledgeLabel": {
+          "en": "I'll back five-day offline rural clinic safety",
+          "es": "Apoyaré respaldo rural de cinco días sin red",
+          "ar": "سأدعم جاهزية العيادات الريفية لخمسة أيام دون شبكة"
+        },
+        "transcript": {
+          "en": "Five-day readiness across mountain passes and Danube canals depends on simple paper prescription cards plus practiced substation switches.",
+          "es": "Estar listos cinco días en sierra y canales exige talonarios simples junto a maniobras ensayadas de subestación.",
+          "ar": "يعتمد الصمود لخمسة أيام في الممرات الجبلية وقنوات الدلتا على بساطة السجلات الورقية وتدريبات المحطات."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Transelectrica coordinates grid adequacy while rural community networks maintain essential service access nationwide today.",
+          "es": "Transelectrica coordina la red eléctrica nacional mientras redes rurales mantienen acceso básico hoy.",
+          "ar": "تُنسق ترانس إلكتريكا استقرار الشبكة الوطنية بالتوازي مع مواصلة خدمات الريف اليوم."
+        },
+        "observedMetric": null,
+        "source": "Transelectrica National Grid Adequacy",
+        "sourceUrl": "https://www.transelectrica.ro/en/web/tel/home",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "Transelectrica National Grid Adequacy",
+          "url": "https://www.transelectrica.ro/en/web/tel/home",
+          "note": "Romanian transmission operator publishing open system load and backup standards."
+        },
+        {
+          "title": "DDNI Delta Community Access Studies",
+          "url": "https://ddni.ro/",
+          "note": "Researching seasonal flood isolation and wetland village infrastructure needs."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Romania civic & scholarly review",
+        "es": "Abierto a revisión cívica en Romania",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Romania"
+      },
+      "status": "review_open"
+    },
+    "epic": {
+      "id": "rou-epic",
+      "door": "epic",
+      "icon": "eye",
+      "doorTitle": {
+        "en": "Transformative Powers",
+        "es": "Poderes Transformadores",
+        "ar": "قدرات تحولية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Danube Delta & ELI-NP Laser Lab",
+        "es": "Delta del Danubio y ELI-NP",
+        "ar": "دلتا الدانوب ومختبر ليزر ماغوريلي"
+      },
+      "chipTitle": {
+        "en": "Keep Romania's fast software talent connected to broad domestic…",
+        "es": "Conectar talento digital rumano con empleo local amplio",
+        "ar": "ربط الكفاءات البرمجية الرومانية بسوق العمل المحلي الواسع"
+      },
+      "title": {
+        "en": "Cluj-Bucharest-Iași bridges: sharing automation gains",
+        "es": "Puentes Cluj-Bucarest-Iași: compartir la mejora",
+        "ar": "جسور كلوج وبوخارست وياش: تقاسم عوائد الأتمتة"
+      },
+      "summary": {
+        "en": "Booming software outsourcing and automated admin services from Cluj to Bucharest contrast with fragile rural incomes and governance gaps.",
+        "es": "El auge del software en Cluj y Bucarest contrasta con ingresos rurales frágiles y brechas en reglas públicas.",
+        "ar": "يتباين ازدهار البرمجيات في كلوج وبوخارست مع هشاشة الدخول الريفية وفجوات الحوكمة العامة."
+      },
+      "honestyLabel": "Possible soon",
+      "honestyNote": {
+        "en": "Romania crosses 72h backup duration (120h) while infrastructure, discernment, governance, and shock cushioning remain unpassed.",
+        "es": "Rumania supera 72h (120h) pero base, criterio, gobernanza y colchón económico aún piden fortalecimiento.",
+        "ar": "تتخطى رومانيا 72 ساعة صمود (120 ساعة)، بينما تحتاج البنية والتمحيص والحوكمة ووسادة العمل لتعزيز."
+      },
+      "shadowTag": "Control",
+      "binding": {
+        "primary": "p8_post_labor",
+        "secondary": "governance",
+        "dependencyLabel": {
+          "en": "Regional vocational retraining connecting software cities with county SMEs",
+          "es": "Recualificación regional que une polos de software con pymes locales",
+          "ar": "تأهيل مهني إقليمي يربط مدن البرمجيات بالمنشآت الصغيرة في المقاطعات"
+        },
+        "safeguardChecklistIdx": 4
+      },
+      "atlasRefs": [
+        "SC-09",
+        "SC-12"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto watches a Galați steel logistics clerk join a regional clean-grid automation diploma led by local polytechnic teachers.",
+          "es": "Toto ve a un logístico en Galați formarse en redes limpias mediante programas politécnicos locales.",
+          "ar": "يشاهد توتو منسق لوجستيات في غالاتسي يلتحق بدبلوم محلي لأتمتة الشبكات النظيفة في المعهد التقني."
+        },
+        "totoLine": {
+          "en": "Toto: Industrial town gained clean skills.",
+          "es": "Toto: Ciudad industrial sumó oficios limpios.",
+          "ar": "توتو: المدينة الصناعية اكتسبت مهارات نظيفة."
+        },
+        "transcript": {
+          "en": "Toto watches a Galați steel logistics clerk join a regional clean-grid automation diploma led by local polytechnic teachers.",
+          "es": "Toto ve a un logístico en Galați formarse en redes limpias mediante programas politécnicos locales.",
+          "ar": "يشاهد توتو منسق لوجستيات في غالاتسي يلتحق بدبلوم محلي لأتمتة الشبكات النظيفة في المعهد التقني."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Entry-level BPO and outsourcing tasks automate overnight while small towns lack affordable vocational transition bridges.",
+          "es": "Puestos de soporte exterior se automatizan rápido mientras pueblos pequeños carecen de puentes formativos accesibles.",
+          "ar": "تُؤتمت وظائف الدعم الخارجي المبتدئة سريعاً بينما تفتقر البلدات الصغيرة لجسور التأهيل الميسورة."
+        },
+        "transcript": {
+          "en": "Entry-level BPO and outsourcing tasks automate overnight while small towns lack affordable vocational transition bridges.",
+          "es": "Puestos de soporte exterior se automatizan rápido mientras pueblos pequeños carecen de puentes formativos accesibles.",
+          "ar": "تُؤتمت وظائف الدعم الخارجي المبتدئة سريعاً بينما تفتقر البلدات الصغيرة لجسور التأهيل الميسورة."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How can Romania spread its renowned software mastery into resilient local industries nationwide?",
+          "es": "¿Cómo extiende Rumania su maestría en software hacia industrias locales resistentes en todo el país?",
+          "ar": "كيف تنشر رومانيا براعتها البرمجية في الصناعات المحلية المرنة عبر البلاد؟"
+        },
+        "transcript": {
+          "en": "How can Romania spread its renowned software mastery into resilient local industries nationwide?",
+          "es": "¿Cómo extiende Rumania su maestría en software hacia industrias locales resistentes en todo el país?",
+          "ar": "كيف تنشر رومانيا براعتها البرمجية في الصناعات المحلية المرنة عبر البلاد؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Fund adult clean-tech & industrial fellowships outside Bucharest and Cluj.",
+              "es": "Financiar becas industriales y limpias fuera de Bucarest y Cluj.",
+              "ar": "تمويل منح صناعية وتقنية نظيفة للكبار خارج بوخارست وكلوج."
+            },
+            "light": "Fairness",
+            "shadow": "Control"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Require plain Romanian human appeal windows across municipal benefit desks.",
+              "es": "Mantener atención humana clara en oficinas municipales de ayuda.",
+              "ar": "إبقاء مراجعة بشرية بلغة رومانية واضحة في مكاتب الدعم البلدي."
+            },
+            "light": "Clarity",
+            "shadow": "Power"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Connect DDNI ecological restoration and Transelectrica grid modernization to regional youth.",
+              "es": "Vincular restauración DDNI y red Transelectrica con empleo juvenil.",
+              "ar": "ربط مشاريع الدلتا وتحديث الشبكة بفرص تدريب الشباب الإقليمي."
+            },
+            "light": "Capability",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Connecting Romania's deep software talent to local power grids, ports, and ecological stewardship roots prosperity nationwide.",
+          "es": "Unir el talento informático rumano con redes eléctricas, puertos y ecología arraiga la prosperidad en todo el país.",
+          "ar": "يرسّخ ربط المواهب البرمجية الرومانية بشبكات الكهرباء والموانئ وحماية البيئة الازدهار في كل الأقاليم."
+        },
+        "actionCardTitle": {
+          "en": "Look up open public engineering & community initiatives",
+          "es": "Explora iniciativas públicas de ingeniería y formación",
+          "ar": "تعرّف على المبادرات الهندسية والتعليمية العامة"
+        },
+        "actionCardStep": {
+          "en": "Explore educational outreach from eli-np.ro and university lifelong programs connecting software with physical crafts.",
+          "es": "Consulta programas abiertos de eli-np.ro y universidades que enlazan informática con oficios físicos.",
+          "ar": "تصفح المبادرات التعليمية المفتوحة التي تجمع البرمجة بالمهن الهندسية والميدانية."
+        },
+        "pledgeLabel": {
+          "en": "I'll support balanced city-to-county career pathways",
+          "es": "Apoyaré oportunidades equilibradas entre ciudades y condados",
+          "ar": "سأدعم مسارات مهنية متوازنة بين المدن والمقاطعات"
+        },
+        "transcript": {
+          "en": "Connecting Romania's deep software talent to local power grids, ports, and ecological stewardship roots prosperity nationwide.",
+          "es": "Unir el talento informático rumano con redes eléctricas, puertos y ecología arraiga la prosperidad en todo el país.",
+          "ar": "يرسّخ ربط المواهب البرمجية الرومانية بشبكات الكهرباء والموانئ وحماية البيئة الازدهار في كل الأقاليم."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Possible soon",
+        "reason": {
+          "en": "ELI-NP research education and Transelectrica engineering initiatives foster broad technical talent across Romania today.",
+          "es": "La extensión de ELI-NP y Transelectrica fomentan hoy talento técnico amplio en toda Rumania.",
+          "ar": "تعزز برامج ELI-NP وترانس إلكتريكا تنمية الكوادر الهندسية عبر رومانيا اليوم."
+        },
+        "observedMetric": null,
+        "source": "ELI-NP Public Research & Talent",
+        "sourceUrl": "https://www.eli-np.ro/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "ELI-NP Public Research & Talent",
+          "url": "https://www.eli-np.ro/",
+          "note": "Cultivating young Romanian physicists, laser technicians, and computational builders."
+        },
+        {
+          "title": "Transelectrica Technical Workforce",
+          "url": "https://www.transelectrica.ro/en/web/tel/home",
+          "note": "Developing skilled grid protection engineers across regional dispatch centers."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Romania civic & scholarly review",
+        "es": "Abierto a revisión cívica en Romania",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Romania"
+      },
+      "status": "review_open"
+    },
+    "movie": {
+      "id": "rou-movie",
+      "door": "movie",
+      "icon": "frame",
+      "doorTitle": {
+        "en": "Culture & Creativity",
+        "es": "Cultura y Creatividad",
+        "ar": "الثقافة والإبداع"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Danube Delta & ELI-NP Laser Lab",
+        "es": "Delta del Danubio y ELI-NP",
+        "ar": "دلتا الدانوب ومختبر ليزر ماغوريلي"
+      },
+      "chipTitle": {
+        "en": "Keep Mihai Eminescu, Danube folklore, and BNR archives faithful",
+        "es": "Cuidar literatura de Eminescu, folclore y archivo BNR",
+        "ar": "صون أدب إمينيسكو والفولكلور الروماني وأرشيف المكتبة الوطنية"
+      },
+      "title": {
+        "en": "Biblioteca Națională (BNR): safeguarding Romanian print & story",
+        "es": "Biblioteca Națională (BNR): letras y memoria fiel",
+        "ar": "المكتبة الوطنية الرومانية: صون النشر والذاكرة الأصيلة"
+      },
+      "summary": {
+        "en": "Synthetic text generators distort Mihai Eminescu verses, invent false historical chronicles, and erase Maramureș regional oral songs.",
+        "es": "Generadores alteran versos de Mihai Eminescu, inventan crónicas y borran cantos orales de Maramureș.",
+        "ar": "تشوّه النماذج قصائد ميهاي إمينيسكو وتختلق حوليات تاريخية مزيفة وتطمس أناشيد ماراموريش الشعبية."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Biblioteca Națională a României (bibnat.ro) preserves authentic legal-deposit books, manuscripts, and press nationwide today.",
+        "es": "La Biblioteca Națională a României (bibnat.ro) conserva hoy depósito legal, manuscritos y prensa nacional.",
+        "ar": "تصون المكتبة الوطنية الرومانية (bibnat.ro) اليوم الإيداع القانوني والمخطوطات والصحافة التاريخية."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "discernment",
+        "secondary": "governance",
+        "dependencyLabel": {
+          "en": "Verified National Library (BNR) scans anchoring Romanian cultural literacy",
+          "es": "Escaneos de la Biblioteca Nacional BNR anclando cultura rumana",
+          "ar": "مسوحات المكتبة الوطنية الموثقة لتأصيل الثقافة الرومانية"
+        },
+        "safeguardChecklistIdx": 2
+      },
+      "atlasRefs": [
+        "SC-17",
+        "SC-18"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto checks an essay quoting 19th-century Bucharest journalism directly inside bibnat.ro digital holdings.",
+          "es": "Toto verifica una cita periodística bucarestina del siglo XIX directamente en los fondos digitales de bibnat.ro.",
+          "ar": "يتحقق توتو من اقتباس صحفي من بوخارست في القرن التاسع عشر داخل مقتنيات bibnat.ro الرقمية."
+        },
+        "totoLine": {
+          "en": "Toto: Historical Bucharest press confirmed.",
+          "es": "Toto: Prensa histórica verificada en BNR.",
+          "ar": "توتو: الصحافة التاريخية موثقة في المكتبة."
+        },
+        "transcript": {
+          "en": "Toto checks an essay quoting 19th-century Bucharest journalism directly inside bibnat.ro digital holdings.",
+          "es": "Toto verifica una cita periodística bucarestina del siglo XIX directamente en los fondos digitales de bibnat.ro.",
+          "ar": "يتحقق توتو من اقتباس صحفي من بوخارست في القرن التاسع عشر داخل مقتنيات bibnat.ro الرقمية."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Clickbait heritage channels blend fabricated medieval legends with real historical chronicles for student search traffic.",
+          "es": "Canales virales mezclan leyendas medievales inventadas con crónicas reales para atraer búsquedas escolares.",
+          "ar": "تمزج قنوات رقمية أساطير مختلقة بالحوليات الحقيقية لجذب زيارات الطلاب والباحثين."
+        },
+        "transcript": {
+          "en": "Clickbait heritage channels blend fabricated medieval legends with real historical chronicles for student search traffic.",
+          "es": "Canales virales mezclan leyendas medievales inventadas con crónicas reales para atraer búsquedas escolares.",
+          "ar": "تمزج قنوات رقمية أساطير مختلقة بالحوليات الحقيقية لجذب زيارات الطلاب والباحثين."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How does Romania protect literary precision and regional songs in an age of viral fabrication?",
+          "es": "¿Cómo protege Rumania la exactitud literaria y cantos regionales frente a invenciones?",
+          "ar": "كيف تحمي رومانيا الدقة الأدبية والأغاني الإقليمية في عصر التلفيق الشائع؟"
+        },
+        "transcript": {
+          "en": "How does Romania protect literary precision and regional songs in an age of viral fabrication?",
+          "es": "¿Cómo protege Rumania la exactitud literaria y cantos regionales frente a invenciones?",
+          "ar": "كيف تحمي رومانيا الدقة الأدبية والأغاني الإقليمية في عصر التلفيق الشائع؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Bind Romanian cultural study tools to verified bibnat.ro primary editions.",
+              "es": "Vincular asistentes culturales a ediciones verificadas en bibnat.ro.",
+              "ar": "ربط أدوات الدراسة الثقافية بالطبعات الأولية الموثقة في المكتبة الوطنية."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Credit Moldovan, Oltenian, Transylvanian, and minority archive contributors clearly.",
+              "es": "Acreditar aportaciones regionales y de minorías en los archivos.",
+              "ar": "توثيق المساهمين من جميع الأقاليم والأقليات في الأرشيف بوضوح."
+            },
+            "light": "Fairness",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Preserve offline print editions and audio tapes in county public libraries.",
+              "es": "Conservar ediciones impresas y cintas sonoras en bibliotecas locales.",
+              "ar": "حفظ الطبعات الورقية والأشرطة الصوتية في مكتبات المقاطعات."
+            },
+            "light": "Wisdom",
+            "shadow": "Dependence"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Linking every historical citation back to bibnat.ro catalogs equips students to tell living heritage from invented rumor.",
+          "es": "Enlazar cada cita histórica con bibnat.ro enseña a distinguir patrimonio vivo de rumor inventado.",
+          "ar": "يعين ربط الاقتباسات التاريخية بفهارس المكتبة الطلاب على التمييز بين التراث الحي والشائعات."
+        },
+        "actionCardTitle": {
+          "en": "Verify a literary or historical work in bibnat.ro",
+          "es": "Comprueba una obra clásica en el catálogo de bibnat.ro",
+          "ar": "تحقق من عمل أدبي أو تاريخي في فهرس المكتبة الوطنية"
+        },
+        "actionCardStep": {
+          "en": "Search any Romanian classic poem or historical periodical inside bibnat.ro before sharing secondhand quotes.",
+          "es": "Busca un poema clásico o diario antiguo directamente en bibnat.ro antes de reenviar citas sueltas.",
+          "ar": "ابحث عن أي قصيدة كلاسيكية أو دورية قديمة في bibnat.ro قبل نشر الاقتباسات."
+        },
+        "pledgeLabel": {
+          "en": "I'll verify heritage texts in primary national archives",
+          "es": "Contrastaré textos patrimoniales en archivos nacionales",
+          "ar": "سأطابق النصوص التراثية بأرشيفات المكتبة الوطنية"
+        },
+        "transcript": {
+          "en": "Linking every historical citation back to bibnat.ro catalogs equips students to tell living heritage from invented rumor.",
+          "es": "Enlazar cada cita histórica con bibnat.ro enseña a distinguir patrimonio vivo de rumor inventado.",
+          "ar": "يعين ربط الاقتباسات التاريخية بفهارس المكتبة الطلاب على التمييز بين التراث الحي والشائعات."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Biblioteca Națională a României maintains open legal-deposit catalogs and digital archives from Bucharest today.",
+          "es": "La Biblioteca Națională a României mantiene hoy catálogos abiertos de depósito legal desde Bucarest.",
+          "ar": "تدير المكتبة الوطنية الرومانية اليوم فهارس مفتوحة للإيداع القانوني والأرشيفات الرقمية."
+        },
+        "observedMetric": null,
+        "source": "Biblioteca Națională a României (BNR)",
+        "sourceUrl": "https://www.bibnat.ro/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "Biblioteca Națională a României (BNR)",
+          "url": "https://www.bibnat.ro/",
+          "note": "National repository protecting Romanian manuscripts, books, and historical periodicals."
+        },
+        {
+          "title": "DDNI Danube Cultural Ecology",
+          "url": "https://ddni.ro/",
+          "note": "Documenting traditional wetland boat craft and local community memory."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Romania civic & scholarly review",
+        "es": "Abierto a revisión cívica en Romania",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Romania"
+      },
+      "status": "review_open"
+    },
+    "world": {
+      "id": "rou-world",
+      "door": "world",
+      "icon": "lamp",
+      "doorTitle": {
+        "en": "Public Good",
+        "es": "Bien Público",
+        "ar": "الصالح العام"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Danube Delta & ELI-NP Laser Lab",
+        "es": "Delta del Danubio y ELI-NP",
+        "ar": "دلتا الدانوب ومختبر ليزر ماغوريلي"
+      },
+      "chipTitle": {
+        "en": "Coordinate Danube levees, Carpathian energy grids, and flood drills…",
+        "es": "Coordinar diques del Danubio y red con alertas abiertas",
+        "ar": "تنسيق سدود الدانوب وشبكات الكاربات وتدريبات الفيضان بشفافية"
+      },
+      "title": {
+        "en": "Iron Gates & Danube resilience: open power & flood defense",
+        "es": "Puertas de Hierro y Danubio: red y crecidas abiertas",
+        "ar": "البوابات الحديدية والدانوب: دفاع مفتوح للكهرباء والفيضان"
+      },
+      "summary": {
+        "en": "Iron Gates Danube hydro plants and Carpathian substations anchor regional stability — until fragmented municipal warning slows evacuation.",
+        "es": "Centrales de Puertas de Hierro y subestaciones cárpatas sostienen estabilidad — hasta que avisos locales dispares frenan respuesta.",
+        "ar": "تثبت محطات البوابات الحديدية ومحطات الكاربات الاستقرار الإقليمي — حتى يبطئ تشتت الإنذار المحلي الإخلاء."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Romania maintains 120h offline buffering alongside Transelectrica live load balancing while building stronger local preparedness.",
+        "es": "Rumania une 120h autónomas con datos abiertos Transelectrica mientras refuerza preparación local.",
+        "ar": "تمزج رومانيا 120 ساعة صمود ببيانات توازن ترانس إلكتريكا المفتوحة مع تعزيز الجاهزية المحلية."
+      },
+      "shadowTag": "Power",
+      "binding": {
+        "primary": "governance",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "Open Transelectrica grid transparency joined to county levee drills",
+          "es": "Transparencia eléctrica Transelectrica unida a simulacros locales",
+          "ar": "شفافية شبكة الكهرباء مقترنة بتدريبات السدود في المقاطعات"
+        },
+        "safeguardChecklistIdx": 3
+      },
+      "atlasRefs": [
+        "SC-19",
+        "SC-21"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto watches Braila and Giurgiu dyke engineers share plain daily water-level bulletins with school principals and mayors.",
+          "es": "Toto ve a ingenieros de diques en Brăila y Giurgiu compartir partes diarios claros con escuelas y alcaldías.",
+          "ar": "يرى توتو مهندسي السدود في براييلا وجورجيو يتشاركون نشرات المنسوب اليومية المبسطة مع المدارس والبلديات."
+        },
+        "totoLine": {
+          "en": "Toto: Dyke warnings reached every school.",
+          "es": "Toto: Avisos de dique llegaron a escuelas.",
+          "ar": "توتو: تنبيهات السد وصلت إلى المدارس."
+        },
+        "transcript": {
+          "en": "Toto watches Braila and Giurgiu dyke engineers share plain daily water-level bulletins with school principals and mayors.",
+          "es": "Toto ve a ingenieros de diques en Brăila y Giurgiu compartir partes diarios claros con escuelas y alcaldías.",
+          "ar": "يرى توتو مهندسي السدود في براييلا وجورجيو يتشاركون نشرات المنسوب اليومية المبسطة مع المدارس والبلديات."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Commercial storm dashboards sit behind sign-in walls just when mountain villages need clear flash-flood timing.",
+          "es": "Paneles privados de tormentas exigen suscripción justo cuando pueblos serranos necesitan avisos urgentes.",
+          "ar": "تضع لوحات تجارية بيانات العواصف خلف اشتراكات مدفوعة وقت احتياج القرى الجبلية لإنذار عاجل."
+        },
+        "transcript": {
+          "en": "Commercial storm dashboards sit behind sign-in walls just when mountain villages need clear flash-flood timing.",
+          "es": "Paneles privados de tormentas exigen suscripción justo cuando pueblos serranos necesitan avisos urgentes.",
+          "ar": "تضع لوحات تجارية بيانات العواصف خلف اشتراكات مدفوعة وقت احتياج القرى الجبلية لإنذار عاجل."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do open transmission statistics and river stewardship keep Romania steady in climate extremes?",
+          "es": "¿Cómo protegen a Rumania estadísticas eléctricas abiertas y vigilancia fluvial en extremos climáticos?",
+          "ar": "كيف تحمي بيانات الكهرباء المفتوحة وإدارة الأنهار استقرار رومانيا في الظواهر المناخية الحادة؟"
+        },
+        "transcript": {
+          "en": "How do open transmission statistics and river stewardship keep Romania steady in climate extremes?",
+          "es": "¿Cómo protegen a Rumania estadísticas eléctricas abiertas y vigilancia fluvial en extremos climáticos?",
+          "ar": "كيف تحمي بيانات الكهرباء المفتوحة وإدارة الأنهار استقرار رومانيا في الظواهر المناخية الحادة؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Keep Transelectrica grid load and Danube river gauge data free to all.",
+              "es": "Mantener gratis y abiertos datos de red Transelectrica y aforos.",
+              "ar": "إبقاء بيانات أحمال الشبكة ومقاييس نهر الدانوب مفتوحة للجميع."
+            },
+            "light": "Clarity",
+            "shadow": "Power"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Fund county emergency radio backups across Carpathian and Delta towns.",
+              "es": "Dotar de radio de emergencia municipios cárpatos y del Delta.",
+              "ar": "تزويد بلدات الكاربات والدلتا بأجهزة راديو طوارئ غير متصلة."
+            },
+            "light": "Capability",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Require transparent post-flood maintenance logs for dams and dykes.",
+              "es": "Publicar bitácoras transparentes de mantenimiento en presas y diques.",
+              "ar": "نشر سجلات صيانة السدود والحواجز بوضوح بعد كل فيضان."
+            },
+            "light": "Fairness",
+            "shadow": "Control"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Joining open Transelectrica transparency with parish emergency radio links Romania's rivers and communities securely.",
+          "es": "Unir transparencia Transelectrica con radios locales enlaza con firmeza los ríos y pueblos rumanos.",
+          "ar": "يربط الجمع بين شفافية شبكة الكهرباء وراديو البلديات الأنهارَ والقرى بأمان وثيق."
+        },
+        "actionCardTitle": {
+          "en": "Explore live Romanian grid generation on transelectrica.ro",
+          "es": "Consulta generación eléctrica en vivo en transelectrica.ro",
+          "ar": "استعرض التوليد الكهربائي المباشر في transelectrica.ro"
+        },
+        "actionCardStep": {
+          "en": "Check transelectrica.ro real-time grid charts and note your city hall's offline emergency siren assembly guidance.",
+          "es": "Consulta datos en vivo en transelectrica.ro y anota los avisos locales de emergencia de tu ayuntamiento.",
+          "ar": "راجع رسوم الشبكة المباشرة وتأكد من نقاط التجمع الطارئة في بلديتك."
+        },
+        "pledgeLabel": {
+          "en": "I'll back open river & power transparency",
+          "es": "Apoyaré transparencia abierta en ríos y energía",
+          "ar": "سأدعم شفافية الأنهار والطاقة المفتوحة"
+        },
+        "transcript": {
+          "en": "Joining open Transelectrica transparency with parish emergency radio links Romania's rivers and communities securely.",
+          "es": "Unir transparencia Transelectrica con radios locales enlaza con firmeza los ríos y pueblos rumanos.",
+          "ar": "يربط الجمع بين شفافية شبكة الكهرباء وراديو البلديات الأنهارَ والقرى بأمان وثيق."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Transelectrica and DDNI provide transparent real-time electricity and Danube ecological indicators nationwide today.",
+          "es": "Transelectrica y DDNI publican hoy indicadores abiertos de red eléctrica y ecología del Danubio en Rumania.",
+          "ar": "تنشر ترانس إلكتريكا ومعهد الدلتا اليوم مؤشرات علنية آنية للكهرباء وبيئة الدانوب."
+        },
+        "observedMetric": null,
+        "source": "Transelectrica Live Grid Data",
+        "sourceUrl": "https://www.transelectrica.ro/en/web/tel/home",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "Transelectrica Live Grid Data",
+          "url": "https://www.transelectrica.ro/en/web/tel/home",
+          "note": "Open real-time monitoring of Romanian hydro, wind, nuclear, and grid reserves."
+        },
+        {
+          "title": "DDNI Danube Flood & Wetland Research",
+          "url": "https://ddni.ro/",
+          "note": "Scientific monitoring protecting Lower Danube communities against surging water."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Romania civic & scholarly review",
+        "es": "Abierto a revisión cívica en Romania",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Romania"
+      },
+      "status": "review_open"
+    }
+  }
+}

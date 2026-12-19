@@ -1,0 +1,971 @@
+{
+  "iso": "LUX",
+  "countryName": "Luxembourg",
+  "countryTradition": {
+    "traditionLabel": {
+      "en": "Trilingual Open Data & BnL",
+      "es": "Datos abiertos trilingües y BnL",
+      "ar": "البيانات المفتوحة ثلاثية اللغات والمكتبة"
+    },
+    "era": "living",
+    "originRegion": {
+      "en": "Luxembourg",
+      "es": "Luxemburgo",
+      "ar": "لوكسمبورغ"
+    },
+    "originNote": {
+      "en": "Luxembourg anchors multilingual governance across Guichet.lu, data.public.lu open catalogs, BnL cultural data, and Space Agency norms.",
+      "es": "Luxemburgo ancla su gobierno multilingüe en Guichet.lu, datos abiertos data.public.lu, la BnL y su agencia espacial.",
+      "ar": "ترسخ لوكسمبورغ حوكمتها ثلاثية اللغات عبر منصة Guichet.lu وبوابة البيانات المفتوحة والمكتبة الوطنية ووكالة الفضاء."
+    },
+    "sources": [
+      {
+        "title": "Guichet.lu Citizen Portal",
+        "url": "https://guichet.public.lu/en.html",
+        "note": "Trilingual public services portal delivering plain-language administrative guidance."
+      },
+      {
+        "title": "Luxembourg Open Data Portal",
+        "url": "https://data.public.lu/",
+        "note": "National open data infrastructure linking civic registries, transport, and climate stats."
+      }
+    ]
+  },
+  "domains": {
+    "mysteries": {
+      "id": "lux-mysteries",
+      "door": "mysteries",
+      "icon": "chalkboard",
+      "doorTitle": {
+        "en": "Open Problems",
+        "es": "Problemas Abiertos",
+        "ar": "مشكلات مفتوحة"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Trilingual Open Data & BnL",
+        "es": "Datos abiertos trilingües y BnL",
+        "ar": "البيانات المفتوحة ثلاثية اللغات والمكتبة"
+      },
+      "chipTitle": {
+        "en": "Verify earth observation and satellite models openly at Uni.lu and LSA",
+        "es": "Verificar observación terrestre en Uni.lu y LSA",
+        "ar": "التحقق من نماذج الرصد الفضائي في الجامعة والوكالة"
+      },
+      "title": {
+        "en": "Luxembourg Space & Uni.lu: open orbit and climate proof",
+        "es": "Espacio y Uni.lu: prueba orbital abierta",
+        "ar": "الفضاء وجامعة لوكسمبورغ: براهين مدارية مفتوحة"
+      },
+      "summary": {
+        "en": "Automated satellite analytics track European rivers and forest carbon — until closed orbital pipelines obscure measurement limits.",
+        "es": "Análisis satelitales siguen ríos y bosques europeos — hasta que algoritmos cerrados ocultan sus límites reales.",
+        "ar": "تتابع تحليلات الأقمار الاصطناعية الأنهار والغابات — حتى تحجب القنوات المغلقة حدود دقة القياس."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Luxembourg clears offline buffer (180h) and governance (70+/100), yet public discernment lags below threshold.",
+        "es": "Luxemburgo supera 180h y gobernanza (70+/100), pero el discernimiento público requiere mayor refuerzo.",
+        "ar": "تنجح لوكسمبورغ في صمود 180 ساعة والحوكمة (70+/100)، بينما يحتاج التمحيص العام لتعزيز أكبر."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "discernment",
+        "secondary": "governance",
+        "dependencyLabel": {
+          "en": "Ground-truth validation of satellite feeds via open data.public.lu",
+          "es": "Validación terrestre de satélites mediante data.public.lu",
+          "ar": "تحقق أرضي من بيانات الأقمار عبر بوابة البيانات المفتوحة"
+        },
+        "safeguardChecklistIdx": 2
+      },
+      "atlasRefs": [
+        "SC-06",
+        "SC-14"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto matches European satellite flood images directly with local Moselle river height gauges published openly by citizens.",
+          "es": "Toto compara imágenes satelitales con alturas reales del río Mosela publicadas en abierto.",
+          "ar": "يقارن توتو صور الأقمار الاصطناعية للفيضانات مباشرة بمقاييس نهر موزيل المنشورة علناً."
+        },
+        "totoLine": {
+          "en": "Toto: Orbit data verified on the ground.",
+          "es": "Toto: Dato orbital comprobado en tierra.",
+          "ar": "توتو: بيانات المدار محققة على الأرض."
+        },
+        "transcript": {
+          "en": "Toto matches European satellite flood images directly with local Moselle river height gauges published openly by citizens.",
+          "es": "Toto compara imágenes satelitales con alturas reales del río Mosela publicadas en abierto.",
+          "ar": "يقارن توتو صور الأقمار الاصطناعية للفيضانات مباشرة بمقاييس نهر موزيل المنشورة علناً."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Proprietary earth-analytics vendors package noisy cloud pixels into polished carbon scores that investors never check.",
+          "es": "Empresas empaquetan píxeles borrosos en índices ambientales pulidos que nadie contrasta en tierra.",
+          "ar": "تغلف شركات تحليلات فضائية صوراً ضبابية في تقارير بيئية مصقولة لا يفحصها أحد ميدانياً."
+        },
+        "transcript": {
+          "en": "Proprietary earth-analytics vendors package noisy cloud pixels into polished carbon scores that investors never check.",
+          "es": "Empresas empaquetan píxeles borrosos en índices ambientales pulidos que nadie contrasta en tierra.",
+          "ar": "تغلف شركات تحليلات فضائية صوراً ضبابية في تقارير بيئية مصقولة لا يفحصها أحد ميدانياً."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How should Luxembourg pair frontier orbital data with ground verification?",
+          "es": "¿Cómo debe unir Luxemburgo observación orbital y verificación en tierra?",
+          "ar": "كيف تقرن لوكسمبورغ بيانات الفضاء المتقدمة بالتحقق الأرضي؟"
+        },
+        "transcript": {
+          "en": "How should Luxembourg pair frontier orbital data with ground verification?",
+          "es": "¿Cómo debe unir Luxemburgo observación orbital y verificación en tierra?",
+          "ar": "كيف تقرن لوكسمبورغ بيانات الفضاء المتقدمة بالتحقق الأرضي؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Cross-check satellite predictions openly against data.public.lu ground sensors.",
+              "es": "Cruzar predicciones orbitales con sensores abiertos de data.public.lu.",
+              "ar": "مقارنة التوقعات المدارية علناً مع الحساسات الأرضية المفتوحة."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Require reproducible University of Luxembourg peer benchmarks for space AI.",
+              "es": "Exigir pruebas abiertas de la Universidad de Luxemburgo.",
+              "ar": "اشتراط اختبارات موثقة من جامعة لوكسمبورغ لتطبيقات الفضاء."
+            },
+            "light": "Wisdom",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Publish uncertainty bars alongside satellite drought or carbon estimates.",
+              "es": "Publicar márgenes de duda junto a cada mapa satelital.",
+              "ar": "نشر هوامش الشك بجانب كل تقدير مناخي فضائي."
+            },
+            "light": "Foresight",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Checking space analytics against open river and soil sensors on data.public.lu keeps orbital claims accountable to Earth.",
+          "es": "Contrastar datos espaciales con sensores en data.public.lu somete el cielo al testimonio del suelo.",
+          "ar": "يربط فحص البيانات الفضائية أمام الحساسات الأرضية توقعات المدار بواقع الأرض."
+        },
+        "actionCardTitle": {
+          "en": "Cross-check an open dataset on data.public.lu",
+          "es": "Explora un conjunto de datos en data.public.lu",
+          "ar": "تصفح مجموعة بيانات مفتوحة على data.public.lu"
+        },
+        "actionCardStep": {
+          "en": "Visit data.public.lu to inspect raw public measurements behind one local transport, river, or air-quality map.",
+          "es": "Visita data.public.lu para consultar mediciones reales tras mapas de tráfico, ríos o calidad del aire.",
+          "ar": "زر بوابة data.public.lu للاطلاع على القياسات الخام خلف خرائط النقل أو الأنهار."
+        },
+        "pledgeLabel": {
+          "en": "I'll verify sky-high claims with open data",
+          "es": "Contrastaré grandes métricas con datos abiertos",
+          "ar": "سأتحقق من المزاعم الرقمية بالبيانات المفتوحة"
+        },
+        "transcript": {
+          "en": "Checking space analytics against open river and soil sensors on data.public.lu keeps orbital claims accountable to Earth.",
+          "es": "Contrastar datos espaciales con sensores en data.public.lu somete el cielo al testimonio del suelo.",
+          "ar": "يربط فحص البيانات الفضائية أمام الحساسات الأرضية توقعات المدار بواقع الأرض."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Luxembourg's Space Agency and data.public.lu run active public aerospace and open-data ecosystems today.",
+          "es": "La Agencia Espacial y data.public.lu sostienen ecosistemas abiertos activos en Luxemburgo hoy.",
+          "ar": "تشغّل وكالة الفضاء وبوابة البيانات المفتوحة منظومة معلومات شفافة في لوكسمبورغ اليوم."
+        },
+        "observedMetric": null,
+        "source": "Luxembourg Space Agency",
+        "sourceUrl": "https://space-agency.public.lu/en.html",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "Luxembourg Space Agency",
+          "url": "https://space-agency.public.lu/en.html",
+          "note": "Public institution guiding safe orbital resource and Earth-observation innovation."
+        },
+        {
+          "title": "University of Luxembourg Open Research",
+          "url": "https://www.uni.lu/",
+          "note": "Interdisciplinary public university advancing verifiable data science."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Luxembourg civic & scholarly review",
+        "es": "Abierto a revisión cívica en Luxembourg",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Luxembourg"
+      },
+      "status": "review_open"
+    },
+    "gadgets": {
+      "id": "lux-gadgets",
+      "door": "gadgets",
+      "icon": "pocket",
+      "doorTitle": {
+        "en": "Everyday Technologies",
+        "es": "Tecnologías Cotidianas",
+        "ar": "تقنيات يومية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Trilingual Open Data & BnL",
+        "es": "Datos abiertos trilingües y BnL",
+        "ar": "البيانات المفتوحة ثلاثية اللغات والمكتبة"
+      },
+      "chipTitle": {
+        "en": "Protect cross-border commuters and clinics across 180 hours offline",
+        "es": "Proteger fronteras, trenes y clínicas 180 horas sin red",
+        "ar": "حماية العابرين والعيادات لمدة 180 ساعة دون شبكة"
+      },
+      "title": {
+        "en": "Guichet local continuity: free transit & clinic backups",
+        "es": "Guichet sin red: transporte gratuito y clínicas",
+        "ar": "استمرارية محلية: مواصلات مجانية وبدائل عيادات"
+      },
+      "summary": {
+        "en": "Free national rail and cross-border cards work smoothly for 200,000 daily commuters — until cross-frontier fiber cuts hit hubs.",
+        "es": "Tren gratuito y tarjetas cruzan fronteras cada día — hasta que cortes externos bloquean sistemas locales.",
+        "ar": "تعمل السكك المجانية وبطاقات التنقل بسلاسة — حتى تؤثر انقطاعات الشبكة على المحطات والعيادات."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Luxembourg maintains 180h (8-day) endurance, yet core digital infrastructure sits below benchmark cutoff and depends on cross-border links.",
+        "es": "Luxemburgo sostiene 180h (8 días) autónomas, aunque su base técnica depende fuertemente de enlaces transfronterizos.",
+        "ar": "تملك لوكسمبورغ 180 ساعة صمود، لكن بنيتها التحتية الرقمية تعتمد بقوة على الروابط العابرة للحدود."
+      },
+      "shadowTag": "Dependence",
+      "binding": {
+        "primary": "infrastructure",
+        "secondary": "t_half",
+        "dependencyLabel": {
+          "en": "Local pharmacy dispensing files and offline border transit passes",
+          "es": "Listas locales de farmacia y pases de tránsito sin red",
+          "ar": "ملفات صيدلية محلية وتصاريح عبور دون اتصال"
+        },
+        "safeguardChecklistIdx": 1
+      },
+      "atlasRefs": [
+        "SC-19",
+        "SC-20"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto checks commuter buses running smoothly across Luxembourg City without external fare servers even during outages.",
+          "es": "Toto ve autobuses gratuitos circular por Luxemburgo sin depender de servidores externos de billetes.",
+          "ar": "يتابع توتو حافلات النقل المجانية تعمل بانتظام دون الحاجة لأي خادم تذاكر خارجي وقت الانقطاع."
+        },
+        "totoLine": {
+          "en": "Toto: Zero-barrier transit stays flowing.",
+          "es": "Toto: Transporte gratuito sigue fluido.",
+          "ar": "توتو: النقل الميسّر يواصل العمل بسلاسة."
+        },
+        "transcript": {
+          "en": "Toto checks commuter buses running smoothly across Luxembourg City without external fare servers even during outages.",
+          "es": "Toto ve autobuses gratuitos circular por Luxemburgo sin depender de servidores externos de billetes.",
+          "ar": "يتابع توتو حافلات النقل المجانية تعمل بانتظام دون الحاجة لأي خادم تذاكر خارجي وقت الانقطاع."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Cloud-dependent medical records stall between Trier, Metz, Arlon, and Luxembourg clinics when single cross-border providers fail.",
+          "es": "Historiales en nube única fallan entre clínicas fronterizas cuando cae un solo proveedor exterior.",
+          "ar": "تتوقف السجلات الصحية السحابية بين العيادات الحدودية عند تعطل مزود خدمة واحد."
+        },
+        "transcript": {
+          "en": "Cloud-dependent medical records stall between Trier, Metz, Arlon, and Luxembourg clinics when single cross-border providers fail.",
+          "es": "Historiales en nube única fallan entre clínicas fronterizas cuando cae un solo proveedor exterior.",
+          "ar": "تتوقف السجلات الصحية السحابية بين العيادات الحدودية عند تعطل مزود خدمة واحد."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How does a small hub keep cross-border health and civic essentials safe offline?",
+          "es": "¿Cómo protege un país pequeño salud y servicios clave si cae la conexión exterior?",
+          "ar": "كيف تحمي دولة صغيرة الصحة والخدمات الأساسية عند تعطل الربط الخارجي؟"
+        },
+        "transcript": {
+          "en": "How does a small hub keep cross-border health and civic essentials safe offline?",
+          "es": "¿Cómo protege un país pequeño salud y servicios clave si cae la conexión exterior?",
+          "ar": "كيف تحمي دولة صغيرة الصحة والخدمات الأساسية عند تعطل الربط الخارجي؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Mirror emergency health summaries across trilingual clinic local nodes.",
+              "es": "Replicar resúmenes de urgencia en nodos clínicos locales.",
+              "ar": "تخزين ملخصات الطوارئ الطبية محلياً في مراكز العيادات ثلاثية اللغة."
+            },
+            "light": "Capability",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Ensure offline Guichet paper and municipality counter options stay open.",
+              "es": "Conservar trámites en papel y ventanilla en Guichet.",
+              "ar": "الإبقاء على المعاملات الورقية والشبابيك الحضورية في المراكز."
+            },
+            "light": "Fairness",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Build 8-day battery reserves at national rail switches and hospital hubs.",
+              "es": "Instalar baterías para ocho días en nodos ferroviarios y hospitales.",
+              "ar": "تجهيز محولات السكك والمستشفيات ببطاريات تكفي ثمانية أيام."
+            },
+            "light": "Foresight",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Free barrier-free public transit already removes ticket-gate friction; adding offline health nodes secures all 180 hours cleanly.",
+          "es": "El transporte sin barreras ya evita tornos bloqueados; sumar nodos clínicos sella las 180 horas.",
+          "ar": "يزيل النقل المجاني عوائق التذاكر، وإضافة العقد الصحية المحلية تؤمّن الساعات الـ 180 كاملة."
+        },
+        "actionCardTitle": {
+          "en": "Check Guichet.lu offline documents you need ready",
+          "es": "Revisa documentos clave en Guichet.lu para llevar contigo",
+          "ar": "تحقق من مستنداتك المهمة للاحتفاظ بنسخة ورقية"
+        },
+        "actionCardStep": {
+          "en": "Keep printed copies of your national health card, emergency pharmacy list, and Guichet contact numbers at home.",
+          "es": "Guarda impresos tu tarjeta sanitaria, farmacias de guardia y teléfonos de Guichet.",
+          "ar": "احتفظ بنسخة مطبوعة لبطاقة الصحة وقائمة الصيدليات وأرقام الطوارئ."
+        },
+        "pledgeLabel": {
+          "en": "I'll pair small-state agility with local backups",
+          "es": "Uniré agilidad digital con respaldos locales",
+          "ar": "سأجمع بين المرونة الرقمية والنسخ المحلي"
+        },
+        "transcript": {
+          "en": "Free barrier-free public transit already removes ticket-gate friction; adding offline health nodes secures all 180 hours cleanly.",
+          "es": "El transporte sin barreras ya evita tornos bloqueados; sumar nodos clínicos sella las 180 horas.",
+          "ar": "يزيل النقل المجاني عوائق التذاكر، وإضافة العقد الصحية المحلية تؤمّن الساعات الـ 180 كاملة."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Luxembourg's Guichet.lu and free national public transit reduce everyday digital access barriers today.",
+          "es": "Guichet.lu y el transporte gratuito reducen barreras digitales cotidianas en Luxemburgo hoy.",
+          "ar": "تُقلل منصة Guichet.lu والمواصلات العامة المجانية عوائق الوصول اليومية اليوم."
+        },
+        "observedMetric": null,
+        "source": "Guichet.lu Offline & Citizen Access",
+        "sourceUrl": "https://guichet.public.lu/en.html",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "Guichet.lu Offline & Citizen Access",
+          "url": "https://guichet.public.lu/en.html",
+          "note": "Public administrative framework supporting accessible trilingual service channels."
+        },
+        {
+          "title": "Luxembourg Open Data Transport",
+          "url": "https://data.public.lu/",
+          "note": "Open mobility feeds supporting transparent cross-border continuity."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Luxembourg civic & scholarly review",
+        "es": "Abierto a revisión cívica en Luxembourg",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Luxembourg"
+      },
+      "status": "review_open"
+    },
+    "epic": {
+      "id": "lux-epic",
+      "door": "epic",
+      "icon": "eye",
+      "doorTitle": {
+        "en": "Transformative Powers",
+        "es": "Poderes Transformadores",
+        "ar": "قدرات تحولية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Trilingual Open Data & BnL",
+        "es": "Datos abiertos trilingües y BnL",
+        "ar": "البيانات المفتوحة ثلاثية اللغات والمكتبة"
+      },
+      "chipTitle": {
+        "en": "Prepare finance and EU office workers before automation accelerates",
+        "es": "Preparar empleo financiero antes de cambios rápidos",
+        "ar": "تهيئة موظفي المال والمؤسسات قبل تسارع الأتمتة"
+      },
+      "title": {
+        "en": "Financial hub resilience: bridging automated tax & law roles",
+        "es": "Resiliencia financiera: puentes en gestión y derecho",
+        "ar": "مرونة المركز المالي: جسور مهنية قبل تغير الوظائف"
+      },
+      "summary": {
+        "en": "Luxembourg's high governance stands ready — yet automation in fund compliance and cross-border banking tests small-economy livelihoods.",
+        "es": "Luxemburgo cuenta con gobernanza sólida — pero la automatización financiera y legal exige colchones económicos.",
+        "ar": "تتمتع لوكسمبورغ بحوكمة قوية، غير أن أتمتة الامتثال المالي والمصرفي تختبر وسادة الوظائف الصغيرة."
+      },
+      "honestyLabel": "Possible soon",
+      "honestyNote": {
+        "en": "Luxembourg passes governance (70+/100) cleanly while economic shock cushion lags — making reskilling crucial ahead of time.",
+        "es": "Luxemburgo supera gobernanza (70+/100), pero su colchón laboral requiere recualificación temprana.",
+        "ar": "تجتاز لوكسمبورغ معيار الحوكمة (70+/100)، بينما يحتاج التحصين المهني لتأهيل مبكر."
+      },
+      "shadowTag": "Control",
+      "binding": {
+        "primary": "p8_post_labor",
+        "secondary": "governance",
+        "dependencyLabel": {
+          "en": "Proactive mid-career transition funds and clean-tech roles via Uni.lu",
+          "es": "Fondos anticipados de transición y empleo verde vía Uni.lu",
+          "ar": "صناديق انتقال مهني مبكرة ومسارات تقنية نظيفة عبر الجامعة"
+        },
+        "safeguardChecklistIdx": 4
+      },
+      "atlasRefs": [
+        "SC-09",
+        "SC-12"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto watches a multilingual compliance clerk move smoothly into European open-data auditing with Uni.lu support.",
+          "es": "Toto sigue a una técnica de cumplimiento pasando con apoyo de Uni.lu hacia auditoría de datos abiertos.",
+          "ar": "يواكب توتو انتقال موظفة امتثال متعددة اللغات إلى تدقيق البيانات المفتوحة بدعم الجامعة."
+        },
+        "totoLine": {
+          "en": "Toto: Multilingual transition supported early.",
+          "es": "Toto: Transición multilingüe apoyada a tiempo.",
+          "ar": "توتو: التحول متعدد اللغات مدعوم مبكراً."
+        },
+        "transcript": {
+          "en": "Toto watches a multilingual compliance clerk move smoothly into European open-data auditing with Uni.lu support.",
+          "es": "Toto sigue a una técnica de cumplimiento pasando con apoyo de Uni.lu hacia auditoría de datos abiertos.",
+          "ar": "يواكب توتو انتقال موظفة امتثال متعددة اللغات إلى تدقيق البيانات المفتوحة بدعم الجامعة."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Specialized back-office tools deploy across cross-border banks before public budgets allocate retraining pathways.",
+          "es": "Herramientas de oficina se despliegan en bancos antes de habilitar vías claras de recualificación.",
+          "ar": "تنتشر أدوات الأتمتة المصرفية قبل تفعيل مسارات إعادة التأهيل ومخصصاتها."
+        },
+        "transcript": {
+          "en": "Specialized back-office tools deploy across cross-border banks before public budgets allocate retraining pathways.",
+          "es": "Herramientas de oficina se despliegan en bancos antes de habilitar vías claras de recualificación.",
+          "ar": "تنتشر أدوات الأتمتة المصرفية قبل تفعيل مسارات إعادة التأهيل ومخصصاتها."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How can a connected financial hub turn high governance into durable worker resilience?",
+          "es": "¿Cómo convierte un centro financiero su buena gobernanza en protección laboral real?",
+          "ar": "كيف يحوّل المركز المالي جودة الحوكمة إلى أمان مهني مستدام؟"
+        },
+        "transcript": {
+          "en": "How can a connected financial hub turn high governance into durable worker resilience?",
+          "es": "¿Cómo convierte un centro financiero su buena gobernanza en protección laboral real?",
+          "ar": "كيف يحوّل المركز المالي جودة الحوكمة إلى أمان مهني مستدام؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Expand trilingual upskilling grants via Uni.lu and Guichet.lu before shifts bite.",
+              "es": "Ampliar becas de recualificación trilingües antes del ajuste.",
+              "ar": "توسيع منح التدريب ثلاثية اللغة قبل اشتداد التحول الوظيفي."
+            },
+            "light": "Fairness",
+            "shadow": "Control"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Require explainable human sign-off on high-stakes financial & welfare scoring.",
+              "es": "Exigir firma humana explicable en evaluaciones financieras.",
+              "ar": "اشتراط توقيع بشري قابل للتفسير في التقييمات المالية والاجتماعية."
+            },
+            "light": "Clarity",
+            "shadow": "Power"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Diversify skilled roles into earth observation and open public infrastructure.",
+              "es": "Abrir rutas hacia observación terrestre e infraestructura abierta.",
+              "ar": "تنويع المهارات نحو رصد الأرض والبنية التحتية العامة المفتوحة."
+            },
+            "light": "Capability",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Using Luxembourg's strong regulatory governance to fund proactive transitions early shields households cleanly.",
+          "es": "Usar la sólida gobernanza para financiar transiciones tempranas protege los ingresos familiares.",
+          "ar": "يُحصّن استثمار قوة الحوكمة في تمويل التأهيل المبكر دخل الأسر بكفاءة."
+        },
+        "actionCardTitle": {
+          "en": "Check trilingual upskilling grants on Guichet.lu",
+          "es": "Consulta becas de formación en Guichet.lu",
+          "ar": "اطلع على منح التدريب المهني على Guichet.lu"
+        },
+        "actionCardStep": {
+          "en": "Review public continuing-education leave and digital training entitlements published cleanly on Guichet.lu.",
+          "es": "Revisa licencias pagadas y ayudas de formación continua publicadas en Guichet.lu.",
+          "ar": "راجع حقوق إجازة التعلم المستمر والمنح التدريبية المتاحة على Guichet.lu."
+        },
+        "pledgeLabel": {
+          "en": "I'll back early, trilingual workforce transitions",
+          "es": "Apoyaré transiciones tempranas y multilingües",
+          "ar": "سأدعم التحول المهني المبكر متعدد اللغات"
+        },
+        "transcript": {
+          "en": "Using Luxembourg's strong regulatory governance to fund proactive transitions early shields households cleanly.",
+          "es": "Usar la sólida gobernanza para financiar transiciones tempranas protege los ingresos familiares.",
+          "ar": "يُحصّن استثمار قوة الحوكمة في تمويل التأهيل المبكر دخل الأسر بكفاءة."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Possible soon",
+        "reason": {
+          "en": "Guichet.lu and the University of Luxembourg support structured continuing training and digital skills programs today.",
+          "es": "Guichet.lu y Uni.lu sostienen hoy programas públicos de formación continua en tres idiomas.",
+          "ar": "تدعم بوابة Guichet.lu وجامعة لوكسمبورغ برامج التعليم المستمر بثلاث لغات اليوم."
+        },
+        "observedMetric": null,
+        "source": "Guichet.lu Continuing Training Rights",
+        "sourceUrl": "https://guichet.public.lu/en.html",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "Guichet.lu Continuing Training Rights",
+          "url": "https://guichet.public.lu/en.html",
+          "note": "Statutory employee training leave and adult reskilling assistance portal."
+        },
+        {
+          "title": "University of Luxembourg Digital & Space Skills",
+          "url": "https://www.uni.lu/",
+          "note": "Public higher education diversifying Luxembourg's knowledge base."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Luxembourg civic & scholarly review",
+        "es": "Abierto a revisión cívica en Luxembourg",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Luxembourg"
+      },
+      "status": "review_open"
+    },
+    "movie": {
+      "id": "lux-movie",
+      "door": "movie",
+      "icon": "frame",
+      "doorTitle": {
+        "en": "Culture & Creativity",
+        "es": "Cultura y Creatividad",
+        "ar": "الثقافة والإبداع"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Trilingual Open Data & BnL",
+        "es": "Datos abiertos trilingües y BnL",
+        "ar": "البيانات المفتوحة ثلاثية اللغات والمكتبة"
+      },
+      "chipTitle": {
+        "en": "Keep Luxembourgish (Lëtzebuergesch) alive alongside French & German…",
+        "es": "Mantener vivo el luxemburgués junto al francés y alemán",
+        "ar": "حفظ اللغة اللوكسمبورغية حية بجانب الفرنسية والألمانية"
+      },
+      "title": {
+        "en": "BnL & data.bnl.lu: trilingual press and living Luxembourgish",
+        "es": "BnL y data.bnl.lu: prensa y luxemburgués vivo",
+        "ar": "المكتبة الوطنية: صحافة تاريخية ولغة لوكسمبورغية حية"
+      },
+      "summary": {
+        "en": "Automatic translators neglect Lëtzebuergesch nuance in historic newspapers — while synthetic bots fabricate misattributed local folklore.",
+        "es": "Traductores descuidan matices del luxemburgués — mientras bots inventan citas sobre prensa histórica.",
+        "ar": "تهمل المترجمات الآلية دقائق اللوكسمبورغية في الصحف — بينما تنسج الروبوتات حكايات تاريخية منسوبة خطأً."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "The National Library's open portal data.bnl.lu publishes clean digitized Luxembourgish, French, and German press datasets today.",
+        "es": "El portal data.bnl.lu ofrece hoy colecciones abiertas digitalizadas en luxemburgués, francés y alemán.",
+        "ar": "تنشر البوابة المفتوحة data.bnl.lu مجموعات صحفية رقمية دقيقة بثلاث لغات اليوم."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "discernment",
+        "secondary": "governance",
+        "dependencyLabel": {
+          "en": "Open BnL press corpora preserving Lëtzebuergesch, French, and German texts",
+          "es": "Corpus abiertos BnL que preservan luxemburgués, francés y alemán",
+          "ar": "مجاميع المكتبة المفتوحة التي تحفظ اللغات الثلاث بدقة"
+        },
+        "safeguardChecklistIdx": 2
+      },
+      "atlasRefs": [
+        "SC-17",
+        "SC-18"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto reads a 1920s Lëtzebuergesch feuilleton directly via data.bnl.lu OCR files rather than relying on distorted machine summaries.",
+          "es": "Toto lee un folletín en luxemburgués de 1920 directo en data.bnl.lu en lugar de resúmenes distorsionados.",
+          "ar": "يقرأ توتو مقالة من عشرينيات القرن الماضي باللوكسمبورغية مباشرة من data.bnl.lu بدل ملخص مشوه."
+        },
+        "totoLine": {
+          "en": "Toto: Lëtzebuergesch original preserved.",
+          "es": "Toto: Original en luxemburgués intacto.",
+          "ar": "توتو: النص اللوكسمبورغي الأصلي محفوظ."
+        },
+        "transcript": {
+          "en": "Toto reads a 1920s Lëtzebuergesch feuilleton directly via data.bnl.lu OCR files rather than relying on distorted machine summaries.",
+          "es": "Toto lee un folletín en luxemburgués de 1920 directo en data.bnl.lu en lugar de resúmenes distorsionados.",
+          "ar": "يقرأ توتو مقالة من عشرينيات القرن الماضي باللوكسمبورغية مباشرة من data.bnl.lu بدل ملخص مشوه."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Low-resource Lëtzebuergesch gets overwritten by standard German templates in commercial language apps.",
+          "es": "El luxemburgués queda borrado tras plantillas de alemán estándar en aplicaciones comerciales.",
+          "ar": "تطمس التطبيقات التجارية خصوصية اللوكسمبورغية باستبدالها بقوالب ألمانية نمطية."
+        },
+        "transcript": {
+          "en": "Low-resource Lëtzebuergesch gets overwritten by standard German templates in commercial language apps.",
+          "es": "El luxemburgués queda borrado tras plantillas de alemán estándar en aplicaciones comerciales.",
+          "ar": "تطمس التطبيقات التجارية خصوصية اللوكسمبورغية باستبدالها بقوالب ألمانية نمطية."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do small nations ensure living national languages stay visible in automated tools?",
+          "es": "¿Cómo aseguran los países pequeños que su lengua viva siga visible en sistemas automáticos?",
+          "ar": "كيف تحمي الدول الصغيرة لغاتها الوطنية الحية داخل الأدوات الرقمية؟"
+        },
+        "transcript": {
+          "en": "How do small nations ensure living national languages stay visible in automated tools?",
+          "es": "¿Cómo aseguran los países pequeños que su lengua viva siga visible en sistemas automáticos?",
+          "ar": "كيف تحمي الدول الصغيرة لغاتها الوطنية الحية داخل الأدوات الرقمية؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Anchor tools cleanly to National Library data.bnl.lu open collections.",
+              "es": "Anclar herramientas a las colecciones abiertas de data.bnl.lu.",
+              "ar": "ربط الأدوات اللغوية بمجموعات المكتبة الوطنية المفتوحة."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Credit regional contributors to Lëtzebuergesch voice & press datasets.",
+              "es": "Acreditar hablantes y fuentes en conjuntos lingüísticos locales.",
+              "ar": "توثيق المساهمين وأصحاب التسجيلات في مدونات اللغة."
+            },
+            "light": "Fairness",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Preserve offline print editions at municipal reading rooms across cantons.",
+              "es": "Conservar ediciones impresas en bibliotecas de cada cantón.",
+              "ar": "حفظ الطبعات الورقية في مكتبات الأقاليم دون اعتماد على الشبكة."
+            },
+            "light": "Wisdom",
+            "shadow": "Dependence"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Publishing open national corpora on data.bnl.lu lets communities and learners safeguard Lëtzebuergesch openly.",
+          "es": "Publicar corpus abiertos en data.bnl.lu permite cuidar el luxemburgués en comunidad.",
+          "ar": "يتيح نشر المدونات المفتوحة في data.bnl.lu للناس والمتعلمين صون اللغة اللوكسمبورغية بوضوح."
+        },
+        "actionCardTitle": {
+          "en": "Explore open historic press on bnl.public.lu",
+          "es": "Explora prensa histórica abierta en data.bnl.lu",
+          "ar": "تصفح الصحافة التاريخية المفتوحة على data.bnl.lu"
+        },
+        "actionCardStep": {
+          "en": "Visit data.bnl.lu or bnl.public.lu to read a historic Luxembourgish page with clear provenance.",
+          "es": "Visita data.bnl.lu o bnl.public.lu para consultar una página histórica con fuente verificada.",
+          "ar": "زر data.bnl.lu للاطلاع على صفحة تاريخية لوكسمبورغية موثقة المصدر."
+        },
+        "pledgeLabel": {
+          "en": "I'll support living multilingual archives",
+          "es": "Apoyaré archivos multilingües vivos",
+          "ar": "سأدعم الأرشيفات الحية متعددة اللغات"
+        },
+        "transcript": {
+          "en": "Publishing open national corpora on data.bnl.lu lets communities and learners safeguard Lëtzebuergesch openly.",
+          "es": "Publicar corpus abiertos en data.bnl.lu permite cuidar el luxemburgués en comunidad.",
+          "ar": "يتيح نشر المدونات المفتوحة في data.bnl.lu للناس والمتعلمين صون اللغة اللوكسمبورغية بوضوح."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Bibliothèque nationale du Luxembourg leads open GLAM data access at data.bnl.lu today.",
+          "es": "La Bibliothèque nationale lidera hoy el acceso abierto a archivos patrimoniales en data.bnl.lu.",
+          "ar": "تقود المكتبة الوطنية في لوكسمبورغ الوصول المفتوح للتراث الرقمي على data.bnl.lu اليوم."
+        },
+        "observedMetric": null,
+        "source": "BnL Open Data Portal",
+        "sourceUrl": "https://data.bnl.lu/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "BnL Open Data Portal",
+          "url": "https://data.bnl.lu/",
+          "note": "Open cultural heritage datasets across Luxembourgish, French, and German archives."
+        },
+        {
+          "title": "Bibliothèque nationale du Luxembourg",
+          "url": "https://bnl.public.lu/en.html",
+          "note": "National institution safeguarding legal deposits and digital preservation."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Luxembourg civic & scholarly review",
+        "es": "Abierto a revisión cívica en Luxembourg",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Luxembourg"
+      },
+      "status": "review_open"
+    },
+    "world": {
+      "id": "lux-world",
+      "door": "world",
+      "icon": "lamp",
+      "doorTitle": {
+        "en": "Public Good",
+        "es": "Bien Público",
+        "ar": "الصالح العام"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Trilingual Open Data & BnL",
+        "es": "Datos abiertos trilingües y BnL",
+        "ar": "البيانات المفتوحة ثلاثية اللغات والمكتبة"
+      },
+      "chipTitle": {
+        "en": "Govern cross-border power, rivers, and space data under open law",
+        "es": "Gobernar energía, ríos y datos orbitales bajo ley abierta",
+        "ar": "حوكمة الكهرباء والأنهار وبيانات الفضاء بقانون شفاف"
+      },
+      "title": {
+        "en": "Public-interest data: clear governance at small-state scale",
+        "es": "Datos de interés público: gobernanza clara",
+        "ar": "بيانات المصلحة العامة: حوكمة واضحة لدولة مترابطة"
+      },
+      "summary": {
+        "en": "Shared regional power, flood prediction, and satellite relays connect the Greater Region — until small states depend on one outside cloud.",
+        "es": "Energía regional, crecidas y satélites enlazan la Gran Región — hasta depender de una sola nube externa.",
+        "ar": "تربط شبكات الكهرباء والأنهار والأقمار الإقليم الكبير — حتى يعتمد البلد الصغير على سحابة خارجية وحيدة."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Luxembourg leads benchmark governance (70+/100) yet holds a 180h offline window that demands resilient regional mutual aid.",
+        "es": "Luxemburgo destaca en gobernanza (70+/100), pero su ventana de 180h exige coordinación regional resistente.",
+        "ar": "تتميز لوكسمبورغ في الحوكمة (70+/100)، بينما تستدعي نافذة 180 ساعة تعاوناً إقليمياً مرناً."
+      },
+      "shadowTag": "Power",
+      "binding": {
+        "primary": "governance",
+        "secondary": "t_half",
+        "dependencyLabel": {
+          "en": "Open sovereign data standards paired with multi-neighbor grid mutual aid",
+          "es": "Estándares de datos abiertos junto a ayuda energética vecinal",
+          "ar": "معايير بيانات مفتوحة مع مساندة شبكية متعددة الجيران"
+        },
+        "safeguardChecklistIdx": 3
+      },
+      "atlasRefs": [
+        "SC-19",
+        "SC-21"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto verifies flood warnings along the Moselle and Sûre switching smoothly between Luxembourg, German, and French responders.",
+          "es": "Toto comprueba avisos del Mosela y Sûre enlazando sin fricción equipos de Luxemburgo, Alemania y Francia.",
+          "ar": "يتحقق توتو من انتقال تحذيرات فيضان نهري موزيل وسور بسلاسة بين فرق لوكسمبورغ وألمانيا وفرنسا."
+        },
+        "totoLine": {
+          "en": "Toto: Cross-border rescue feeds synced.",
+          "es": "Toto: Alertas transfronterizas sincronizadas.",
+          "ar": "توتو: تنبيهات الطوارئ العابرة للحدود متزامنة."
+        },
+        "transcript": {
+          "en": "Toto verifies flood warnings along the Moselle and Sûre switching smoothly between Luxembourg, German, and French responders.",
+          "es": "Toto comprueba avisos del Mosela y Sûre enlazando sin fricción equipos de Luxemburgo, Alemania y Francia.",
+          "ar": "يتحقق توتو من انتقال تحذيرات فيضان نهري موزيل وسور بسلاسة بين فرق لوكسمبورغ وألمانيا وفرنسا."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Vendor clouds gate municipal water or energy data behind costly API licenses when neighboring cantons need rapid access.",
+          "es": "Nubes privadas cobran licencias costosas por datos de agua y energía cuando cantones vecinos necesitan actuar rápido.",
+          "ar": "تحجب سحب تجارية بيانات المياه أو الطاقة برسوم مقيدة حين تحتاج البلديات المجاورة لتحرك سريع."
+        },
+        "transcript": {
+          "en": "Vendor clouds gate municipal water or energy data behind costly API licenses when neighboring cantons need rapid access.",
+          "es": "Nubes privadas cobran licencias costosas por datos de agua y energía cuando cantones vecinos necesitan actuar rápido.",
+          "ar": "تحجب سحب تجارية بيانات المياه أو الطاقة برسوم مقيدة حين تحتاج البلديات المجاورة لتحرك سريع."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How does a globally connected nation stay self-governing across cross-border utilities?",
+          "es": "¿Cómo conserva su autonomía decisoria un país muy conectado en redes compartidas?",
+          "ar": "كيف تحافظ دولة شديدة الترابط على قرارها المستقل في المرافق العابرة للحدود؟"
+        },
+        "transcript": {
+          "en": "How does a globally connected nation stay self-governing across cross-border utilities?",
+          "es": "¿Cómo conserva su autonomía decisoria un país muy conectado en redes compartidas?",
+          "ar": "كيف تحافظ دولة شديدة الترابط على قرارها المستقل في المرافق العابرة للحدود؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Mandate open cross-border interoperability via data.public.lu.",
+              "es": "Exigir interoperabilidad abierta mediante data.public.lu.",
+              "ar": "إلزام التوافقية المفتوحة العابرة للحدود عبر بوابة البيانات."
+            },
+            "light": "Clarity",
+            "shadow": "Power"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Keep trilingual physical preparedness and water alerts ready locally.",
+              "es": "Mantener alertas trilingües de agua y emergencia en local.",
+              "ar": "إبقاء تنبيهات المياه والطوارئ متاحة محلياً بثلاث لغات."
+            },
+            "light": "Fairness",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Pair space-based hazard tracking with local municipal generator drills.",
+              "es": "Combinar vigilancia orbital con simulacros municipales locales.",
+              "ar": "دمج الرصد الفضائي للمخاطر بتدريبات المولدات البلدية."
+            },
+            "light": "Foresight",
+            "shadow": "Dependence"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Open data rules and trilingual Greater Region drills turn Luxembourg's small scale into nimble shared security.",
+          "es": "Datos abiertos y simulacros trilingües convierten la escala reducida de Luxemburgo en seguridad ágil.",
+          "ar": "تحوّل قواعد البيانات المفتوحة والتدريبات ثلاثية اللغة صغر المساحة إلى أمان مرن مشترك."
+        },
+        "actionCardTitle": {
+          "en": "Bookmark multilingual national alerts and open portals",
+          "es": "Guarda portales abiertos y avisos multilingües",
+          "ar": "احفظ بوابات التنبيه الرسمية ثلاثية اللغة"
+        },
+        "actionCardStep": {
+          "en": "Check Guichet.lu preparedness pages and data.public.lu hazard datasets for your canton.",
+          "es": "Consulta guichet.public.lu y conjuntos abiertos de data.public.lu para tu cantón.",
+          "ar": "راجع صفحات الاستعداد في Guichet.lu وبيانات المخاطر المفتوحة لمنطقتك."
+        },
+        "pledgeLabel": {
+          "en": "I'll support interoperable public-data treaties",
+          "es": "Apoyaré acuerdos abiertos de datos públicos",
+          "ar": "سأدعم اتفاقيات بيانات عامة متوافقة ومفتوحة"
+        },
+        "transcript": {
+          "en": "Open data rules and trilingual Greater Region drills turn Luxembourg's small scale into nimble shared security.",
+          "es": "Datos abiertos y simulacros trilingües convierten la escala reducida de Luxemburgo en seguridad ágil.",
+          "ar": "تحوّل قواعد البيانات المفتوحة والتدريبات ثلاثية اللغة صغر المساحة إلى أمان مرن مشترك."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Guichet.lu, data.public.lu, and LSA advance open European cross-border digital resilience today.",
+          "es": "Guichet.lu, data.public.lu y la Agencia Espacial impulsan hoy resiliencia digital transfronteriza abierta.",
+          "ar": "تدفع مؤسسات لوكسمبورغ اليوم قدماً بمرونة رقمية عابرة للحدود وقائمة على البيانات المفتوحة."
+        },
+        "observedMetric": null,
+        "source": "data.public.lu Civic Open Data",
+        "sourceUrl": "https://data.public.lu/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "data.public.lu Civic Open Data",
+          "url": "https://data.public.lu/",
+          "note": "Statutory open-data portal backing transparent cross-border utilities."
+        },
+        {
+          "title": "Luxembourg Space Agency Applications",
+          "url": "https://space-agency.public.lu/en.html",
+          "note": "Public infrastructure resilience via open Earth-observation programs."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Luxembourg civic & scholarly review",
+        "es": "Abierto a revisión cívica en Luxembourg",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Luxembourg"
+      },
+      "status": "review_open"
+    }
+  }
+}

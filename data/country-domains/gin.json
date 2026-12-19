@@ -1,0 +1,971 @@
+{
+  "iso": "GIN",
+  "countryName": "Guinea",
+  "countryTradition": {
+    "traditionLabel": {
+      "en": "Fouta Djallon Headwaters, Sosso-Bala & Kindia Groves",
+      "es": "Nacientes de Futa Yalon, Sosso-Bala y huertos Kindia",
+      "ar": "ينابيع فوتا جالون وآلة سوسو بالا وبساتين كينديا"
+    },
+    "era": "living",
+    "originRegion": {
+      "en": "Guinea",
+      "es": "Guinea",
+      "ar": "غينيا"
+    },
+    "originNote": {
+      "en": "Guinea joins the Fouta Djallon headwaters of West Africa, Niagassola's Sosso-Bala heritage, and Kindia groves with INS Guinée and WHO.",
+      "es": "Guinea une las nacientes de Futa Yalon, el legado Sosso-Bala de Niagassola y los huertos de Kindia con INS Guinée y OMS.",
+      "ar": "تجمع غينيا ينابيع فوتا جالون وميراث سوسو بالا في نياغاسولا وبساتين كينديا مع المعهد الوطني للإحصاء والصحة."
+    },
+    "sources": [
+      {
+        "title": "Institut National de la Statistique (INS Guinée)",
+        "url": "https://www.stat-guinee.org/",
+        "note": "Publishing demographic, agricultural, price, and regional infrastructure statistics."
+      },
+      {
+        "title": "WHO Guinea Health Overview",
+        "url": "https://www.who.int/countries/gin",
+        "note": "Coordinating rural health center cold chains, spring sanitation, and maternal care."
+      }
+    ]
+  },
+  "domains": {
+    "mysteries": {
+      "id": "gin-mysteries",
+      "door": "mysteries",
+      "icon": "chalkboard",
+      "doorTitle": {
+        "en": "Open Problems",
+        "es": "Problemas Abiertos",
+        "ar": "مشكلات مفتوحة"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Fouta Djallon Headwaters, Sosso-Bala & Kindia Groves",
+        "es": "Nacientes de Futa Yalon, Sosso-Bala y huertos Kindia",
+        "ar": "ينابيع فوتا جالون وآلة سوسو بالا وبساتين كينديا"
+      },
+      "chipTitle": {
+        "en": "Verify Fouta Djallon springs & stats via INS Guinée",
+        "es": "Validar nacientes de Futa Yalon y cifras vía INS Guinée",
+        "ar": "التحقق من ينابيع فوتا جالون والإحصاء عبر المعهد الغيني"
+      },
+      "title": {
+        "en": "Fouta Djallon Springs & Monsoon: highland gauges first",
+        "es": "Nacientes de Futa Yalon y lluvias: medición directa",
+        "ar": "ينابيع فوتا جالون والأمطار: القياس الميداني أولاً"
+      },
+      "summary": {
+        "en": "Heavy Atlantic monsoon rains on Conakry and the Fouta Djallon highlands feeding major West African rivers require verified baselines.",
+        "es": "Lluvias intensas en Conakri y mesetas de Futa Yalon —fuente de grandes ríos— exigen datos verificados.",
+        "ar": "تتطلب أمطار كوناكري الغزيرة وهضاب فوتا جالون المغذية لأنهار غرب إفريقيا بياناتٍ إحصائية ومائية موثقة."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Regional Coverage (1 of 4 baseline pillars tracked in Guinea); comprehensive empirical readiness scoring awaits testing.",
+        "es": "Cobertura regional (1 de 4 pilares base observados en Guinea); la nota empírica integral aguarda evaluación.",
+        "ar": "تغطية إقليمية (ركيزة واحدة من أربع في غينيا)؛ والتقييم التجريبي الشامل ينتظر الدراسة الكاملة."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "discernment",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "INS Guinée official bulletins paired with spring gauges & local radio",
+          "es": "Boletines oficiales stat-guinee.org junto a reglas de río y radio local",
+          "ar": "نشرات stat-guinee.org الرسمية مع مقاييس الجداول والإذاعات المحلية"
+        },
+        "safeguardChecklistIdx": 2
+      },
+      "atlasRefs": [
+        "SC-06",
+        "SC-14"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto watches a hydrologist near Labé record clean spring discharge beside official tables on stat-guinee.org and local Pular news.",
+          "es": "Toto ve cerca de Labé medir un manantial junto a cuadros oficiales en stat-guinee.org y radio en lengua pular.",
+          "ar": "يشاهد توتو باحثاً قرب لابي يسجل تدفق الينابيع بجانب جداول stat-guinee.org ونشرة إذاعية بالفولانية."
+        },
+        "totoLine": {
+          "en": "Toto: Labé spring measure & INS tables synced.",
+          "es": "Toto: Medición en Labé y cifras INS coincidieron.",
+          "ar": "توتو: تطابقت قياسات لابي وجداول المعهد بوضوح."
+        },
+        "transcript": {
+          "en": "Toto watches a hydrologist near Labé record clean spring discharge beside official tables on stat-guinee.org and local Pular news.",
+          "es": "Toto ve cerca de Labé medir un manantial junto a cuadros oficiales en stat-guinee.org y radio en lengua pular.",
+          "ar": "يشاهد توتو باحثاً قرب لابي يسجل تدفق الينابيع بجانب جداول stat-guinee.org ونشرة إذاعية بالفولانية."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Old hillside landslide clips spread quickly on mobile groups before households confirm local river heights or stat-guinee.org notes.",
+          "es": "Videos viejos de deslizamientos corren por grupos móviles antes de cotejar ríos locales o stat-guinee.org.",
+          "ar": "تنتشر مقاطع قديمة لانزلاقات التربة على الهواتف قبل التحقق من مناسيب الأنهار أو stat-guinee.org."
+        },
+        "transcript": {
+          "en": "Old hillside landslide clips spread quickly on mobile groups before households confirm local river heights or stat-guinee.org notes.",
+          "es": "Videos viejos de deslizamientos corren por grupos móviles antes de cotejar ríos locales o stat-guinee.org.",
+          "ar": "تنتشر مقاطع قديمة لانزلاقات التربة على الهواتف قبل التحقق من مناسيب الأنهار أو stat-guinee.org."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do Fouta Djallon herders, Kankan rice farmers, and Conakry clinics verify monsoon rains and facts calmly?",
+          "es": "¿Cómo verifican pastores de Futa Yalon, arroceros de Kankan y clínicas de Conakri lluvias y datos con calma?",
+          "ar": "كيف يتحقق رعاة فوتا جالون ومزارعو أرز كانكان وعيادات كوناكري من الأمطار والبيانات دون إشاعات؟"
+        },
+        "transcript": {
+          "en": "How do Fouta Djallon herders, Kankan rice farmers, and Conakry clinics verify monsoon rains and facts calmly?",
+          "es": "¿Cómo verifican pastores de Futa Yalon, arroceros de Kankan y clínicas de Conakri lluvias y datos con calma?",
+          "ar": "كيف يتحقق رعاة فوتا جالون ومزارعو أرز كانكان وعيادات كوناكري من الأمطار والبيانات دون إشاعات؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Anchor national census, household, food-price, and agricultural baselines at stat-guinee.org.",
+              "es": "Basar estadísticas de población, precios agrícolas y hogares directamente en stat-guinee.org.",
+              "ar": "الاعتماد في بيانات السكان والأسعار والزراعة والأسر مباشرةً على stat-guinee.org."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Cross-verify seasonal clinic water safety and health alerts at who.int/countries/gin.",
+              "es": "Contrastar alertas sanitarias estacionales y agua segura directamente en who.int/countries/gin.",
+              "ar": "مطابقة التنبيهات الصحية الموسمية ومؤشرات المياه الآمنة عبر who.int/countries/gin."
+            },
+            "light": "Wisdom",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Preserve local community broadcasts in Pular, Maninka, Susu, and Kpelle alongside spring gauges.",
+              "es": "Conservar radios locales en pular, maninka, susu y kpelle junto a reglas en nacientes y puentes.",
+              "ar": "صون البث الإذاعي المحلي بالفولانية والمانينكا والسوسو والكبيلي مع مقاييس الينابيع والجسور."
+            },
+            "light": "Foresight",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Official baselines at stat-guinee.org paired with highland spring gauges and Pular-Maninka-Susu radio calm storm rumors quickly.",
+          "es": "Datos oficiales en stat-guinee.org con reglas en nacientes y radio en pular, maninka y susu disipan rumores.",
+          "ar": "يبدد اقتران بيانات stat-guinee.org بمقاييس الينابيع وإذاعات الفولانية والمانينكا والسوسو الشائعاتِ سريعاً."
+        },
+        "actionCardTitle": {
+          "en": "Check INS Guinée tables & WHO health advisories",
+          "es": "Consulta datos stat-guinee.org y avisos OMS Guinea",
+          "ar": "راجع جداول INS Guinée ونشرات الصحة العالمية"
+        },
+        "actionCardStep": {
+          "en": "Verify demographic and market baselines at stat-guinee.org alongside clinic updates on who.int/countries/gin.",
+          "es": "Verifica cifras demográficas y agrícolas en stat-guinee.org junto a salud rural en who.int/countries/gin.",
+          "ar": "تحقق من أرقام السكان والأسواق في stat-guinee.org ومستجدات العيادات على who.int/countries/gin."
+        },
+        "pledgeLabel": {
+          "en": "I'll check INS Guinée stats & local spring radio",
+          "es": "Consultarás cifras en stat-guinee.org y radio local",
+          "ar": "سأتحقق عبر stat-guinee.org والإذاعة المحلية"
+        },
+        "transcript": {
+          "en": "Official baselines at stat-guinee.org paired with highland spring gauges and Pular-Maninka-Susu radio calm storm rumors quickly.",
+          "es": "Datos oficiales en stat-guinee.org con reglas en nacientes y radio en pular, maninka y susu disipan rumores.",
+          "ar": "يبدد اقتران بيانات stat-guinee.org بمقاييس الينابيع وإذاعات الفولانية والمانينكا والسوسو الشائعاتِ سريعاً."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "INS Guinée district statistical tables, Fouta Djallon spring stewards, and four-region community FM broadcasters work actively today.",
+          "es": "Tablas regionales stat-guinee.org, custodios de fuentes en Futa Yalon y emisoras comunitarias actúan hoy.",
+          "ar": "تعمل جداول stat-guinee.org الإقليمية وحماة ينابيع فوتا جالون والإذاعات المجتمعية بنشاط اليوم."
+        },
+        "observedMetric": null,
+        "source": "INS Guinée Statistical Portals",
+        "sourceUrl": "https://www.stat-guinee.org/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "INS Guinée Statistical Portals",
+          "url": "https://www.stat-guinee.org/",
+          "note": "Providing official national socio-economic, price, and agricultural statistics."
+        },
+        {
+          "title": "WHO Guinea Emergency & Health",
+          "url": "https://www.who.int/countries/gin",
+          "note": "Backing clinic readiness, safe water, and community surveillance nationwide."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Guinea civic & scholarly review",
+        "es": "Abierto a revisión cívica en Guinea",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Guinea"
+      },
+      "status": "review_open"
+    },
+    "gadgets": {
+      "id": "gin-gadgets",
+      "door": "gadgets",
+      "icon": "pocket",
+      "doorTitle": {
+        "en": "Everyday Technologies",
+        "es": "Tecnologías Cotidianas",
+        "ar": "تقنيات يومية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Fouta Djallon Headwaters, Sosso-Bala & Kindia Groves",
+        "es": "Nacientes de Futa Yalon, Sosso-Bala y huertos Kindia",
+        "ar": "ينابيع فوتا جالون وآلة سوسو بالا وبساتين كينديا"
+      },
+      "chipTitle": {
+        "en": "Keep clinic solar, GNF cash & Kindia drying trays",
+        "es": "Solar clínico, efectivo GNF y secadores de Kindia",
+        "ar": "بقاء شمسية العيادات ونقد الفرنك الغيني ومجففات كينديا"
+      },
+      "title": {
+        "en": "Clinic Solar, GNF Notes & Kindia Fruit Dryers: off-grid steadiness",
+        "es": "Solar clínico, GNF y secadores Kindia: calma diaria",
+        "ar": "شمسية العيادات والفرنك الغيني ومجففات كينديا: ثبات"
+      },
+      "summary": {
+        "en": "Mobile wallets circulate in Conakry and Kankan, yet mountain health centers and Forest Guinea villages rely on local solar backup.",
+        "es": "Pagos móviles circulan en Conakri y Kankan, pero postas serranas y aldeas forestales confían en respaldo solar.",
+        "ar": "تنتشر المحافظ الهاتفية في كوناكري وكانكان، غير أن مراكز الجبال وقرى غينيا الغابية تعتمد على الطاقة الشمسية."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Solar clinic vaccine chillers, Guinean Franc banknotes, printed maternal booklets, and Kindia solar fruit trays keep food and care steady.",
+        "es": "Neveras solares clínicas, billetes GNF, cartillas impresas y bandejas solares de fruta mantienen alimento y salud.",
+        "ar": "تحفظ ثلاجات اللقاحات الشمسية وأوراق الفرنك الغيني GNF ودفاتر الأمومة وصواني تجفيف كينديا الغذاءَ والرعاية."
+      },
+      "shadowTag": "Dependence",
+      "binding": {
+        "primary": "t_half",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "Rural clinic solar cold-chains, GNF banknotes & Kindia fruit dryers",
+          "es": "Cadena solar en clínicas, billetes GNF y secadores de fruta en Kindia",
+          "ar": "تبريد شمسي بالعيادات ونقد GNF ومجففات الفاكهة في كينديا"
+        },
+        "safeguardChecklistIdx": 0
+      },
+      "atlasRefs": [
+        "SC-19",
+        "SC-20"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto watches women farmers near Kindia lay golden pineapple rings inside mesh solar dryers beside clean GNF market change.",
+          "es": "Toto ve en Kindia a agricultoras tender rodajas de piña en secadores solares limpios junto a cambio exacto en GNF.",
+          "ar": "يشاهد توتو مزارعات قرب كينديا يرتبن شرائح الأناناس في مجففات شمسية نظيفة بجانب فكة الفرنك الغيني."
+        },
+        "totoLine": {
+          "en": "Toto: Solar dryer & clinic cold box ran calmly.",
+          "es": "Toto: Secador solar y nevera clínica operaron sin fallos.",
+          "ar": "توتو: المجفف الشمسي وصندوق تبريد العيادة عملا بهدوء."
+        },
+        "transcript": {
+          "en": "Toto watches women farmers near Kindia lay golden pineapple rings inside mesh solar dryers beside clean GNF market change.",
+          "es": "Toto ve en Kindia a agricultoras tender rodajas de piña en secadores solares limpios junto a cambio exacto en GNF.",
+          "ar": "يشاهد توتو مزارعات قرب كينديا يرتبن شرائح الأناناس في مجففات شمسية نظيفة بجانب فكة الفرنك الغيني."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Monsoon lightning or remote ridge blackouts freeze app-only mobile transactions across Kindia orchards and Nzérékoré markets.",
+          "es": "Rayos del monzón o cortes en sierras detienen cobros exclusivos por app en huertos de Kindia y mercados de Nzérékoré.",
+          "ar": "تعطل صواعق الموسم أو انقطاعات الجبال الدفعَ التطبيقي في بساتين كينديا وأسواق نزيريكوري."
+        },
+        "transcript": {
+          "en": "Monsoon lightning or remote ridge blackouts freeze app-only mobile transactions across Kindia orchards and Nzérékoré markets.",
+          "es": "Rayos del monzón o cortes en sierras detienen cobros exclusivos por app en huertos de Kindia y mercados de Nzérékoré.",
+          "ar": "تعطل صواعق الموسم أو انقطاعات الجبال الدفعَ التطبيقي في بساتين كينديا وأسواق نزيريكوري."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do Fouta Djallon clinics, Kindia fruit co-ops, and Kankan markets keep cold chains and commerce steady off-grid?",
+          "es": "¿Cómo mantienen clínicas de Futa Yalon, cooperativas de Kindia y mercados de Kankan frío y comercio sin red?",
+          "ar": "كيف تحفظ عيادات فوتا جالون وتعاونيات كينديا وأسواق كانكان التبريد والتبادل بلا شبكة؟"
+        },
+        "transcript": {
+          "en": "How do Fouta Djallon clinics, Kindia fruit co-ops, and Kankan markets keep cold chains and commerce steady off-grid?",
+          "es": "¿Cómo mantienen clínicas de Futa Yalon, cooperativas de Kindia y mercados de Kankan frío y comercio sin red?",
+          "ar": "كيف تحفظ عيادات فوتا جالون وتعاونيات كينديا وأسواق كانكان التبريد والتبادل بلا شبكة؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Equip rural health centers from Labé to Nzérékoré with autonomous solar-battery vaccine fridges.",
+              "es": "Dotar postas rurales de Labé a Nzérékoré con neveras solares de vacunas y respaldo de batería.",
+              "ar": "تجهيز المراكز الصحية من لابي إلى نزيريكوري بثلاجات لقاحات شمسية وبطاريات مستقلة."
+            },
+            "light": "Capability",
+            "shadow": "Control"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Keep Guinean Franc cash and printed maternal-child cards accepted beside mobile payment apps.",
+              "es": "Mantener billetes GNF y cartillas impresas aceptados junto a pagos móviles en mercados y clínicas.",
+              "ar": "إبقاء أوراق الفرنك الغيني GNF ودفاتر الأمومة الورقية مقبولةً مع تطبيقات الدفع."
+            },
+            "light": "Fairness",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Expand clean Kindia solar fruit-drying trays, shaded water jars, and hand-crank radio lamps.",
+              "es": "Ampliar secadores solares de fruta en Kindia, cántaros de agua fresca y radios manuales con luz.",
+              "ar": "توسيع مجففات الفاكهة الشمسية في كينديا وأواني الفخار المبردة ومصابيح الراديو اليدوية."
+            },
+            "light": "Foresight",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Autonomous solar cold rooms alongside GNF cash and Kindia solar dryers keep orchards and highland clinics steady in monsoon weather.",
+          "es": "Frío solar autónomo junto a billetes GNF y secadores en Kindia protegen huertos y clínicas bajo el monzón.",
+          "ar": "يحفظ التبريد الشمسي المستقل مع أوراق GNF ومجففات كينديا البساتينَ وعيادات الجبال وقت الأمطار."
+        },
+        "actionCardTitle": {
+          "en": "Keep printed card, GNF cash & solar drying rack",
+          "es": "Conserva cartilla impresa, efectivo GNF y rejilla solar",
+          "ar": "احتفظ بالدفتر الورقي ونقد GNF ورف التجفيف الشمسي"
+        },
+        "actionCardStep": {
+          "en": "Check clinic cold-chain readiness at who.int/countries/gin alongside consumer prices and rural access on stat-guinee.org.",
+          "es": "Revisa frío clínico y agua segura en who.int/countries/gin junto a precios rurales en stat-guinee.org.",
+          "ar": "راجع جاهزية تبريد العيادات في who.int/countries/gin والأسعار الريفية في stat-guinee.org."
+        },
+        "pledgeLabel": {
+          "en": "I'll back autonomous clinic solar & Kindia drying racks",
+          "es": "Apoyaré solar clínico autónomo y secadores solares",
+          "ar": "سأدعم شمسية العيادات ومجففات الفاكهة الشمسية"
+        },
+        "transcript": {
+          "en": "Autonomous solar cold rooms alongside GNF cash and Kindia solar dryers keep orchards and highland clinics steady in monsoon weather.",
+          "es": "Frío solar autónomo junto a billetes GNF y secadores en Kindia protegen huertos y clínicas bajo el monzón.",
+          "ar": "يحفظ التبريد الشمسي المستقل مع أوراق GNF ومجففات كينديا البساتينَ وعيادات الجبال وقت الأمطار."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Solar-cooled rural health posts, Kindia mango-pineapple drying collectives, and cash-plus-mobile stalls serve families daily.",
+          "es": "Postas rurales con frío solar, colectivos de fruta seca en Kindia y puestos mixtos operan cada día.",
+          "ar": "تعمل المراكز الصحية الشمسية وتعاونيات تجفيف فاكهة كينديا والأسواق المختلطة بالنقد والهاتف يومياً."
+        },
+        "observedMetric": null,
+        "source": "WHO Guinea Rural Cold Chains",
+        "sourceUrl": "https://www.who.int/countries/gin",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "WHO Guinea Rural Cold Chains",
+          "url": "https://www.who.int/countries/gin",
+          "note": "Backing solar immunization equipment and rural health clinic power."
+        },
+        {
+          "title": "INS Guinée Household & Prices",
+          "url": "https://www.stat-guinee.org/",
+          "note": "Tracking market staples, farm incomes, and rural electrification."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Guinea civic & scholarly review",
+        "es": "Abierto a revisión cívica en Guinea",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Guinea"
+      },
+      "status": "review_open"
+    },
+    "epic": {
+      "id": "gin-epic",
+      "door": "epic",
+      "icon": "eye",
+      "doorTitle": {
+        "en": "Transformative Powers",
+        "es": "Poderes Transformadores",
+        "ar": "قدرات تحولية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Fouta Djallon Headwaters, Sosso-Bala & Kindia Groves",
+        "es": "Nacientes de Futa Yalon, Sosso-Bala y huertos Kindia",
+        "ar": "ينابيع فوتا جالون وآلة سوسو بالا وبساتين كينديا"
+      },
+      "chipTitle": {
+        "en": "Link Conakry devs, Kindia orchards & Kankan scribes",
+        "es": "Unir código de Conakri, huertos de Kindia y Kankan",
+        "ar": "ربط مبرمجي كوناكري وبساتين كينديا ومبدعي كانكان"
+      },
+      "title": {
+        "en": "Conakry Youth, Kindia Fruit & Adlam-N'Ko Skills: fair growth",
+        "es": "Juventud de Conakri, fruta de Kindia y oficios: alza justa",
+        "ar": "تقنية كوناكري وفاكهة كينديا ومهارات الأقاليم: نمو عادل"
+      },
+      "summary": {
+        "en": "Kindia women pineapple-mango cooperatives and Fouta potato growers join Conakry youth tech builders and Nzérékoré forest crafters.",
+        "es": "Cooperativas femeninas de fruta en Kindia y papa en Futa se unen a jóvenes técnicos de Conakri y Nzérékoré.",
+        "ar": "تجتمع تعاونيات نساء الفاكهة في كينديا ومزارعو فوتا جالون مع شباب التقنية في كوناكري وحرفيي نزيريكوري."
+      },
+      "honestyLabel": "Possible soon",
+      "honestyNote": {
+        "en": "Regional Coverage (1 of 4 baseline pillars); readable Pular-Maninka-Susu-French appeals and solar processing widen opportunity.",
+        "es": "Cobertura regional (1 de 4 pilares); apelación clara en pular, maninka, susu y francés amplía el empleo.",
+        "ar": "تغطية إقليمية (ركيزة واحدة من أربع)؛ وتدعم مراجعة التظلم باللغات المحلية والتصنيع الشمسي الفرص."
+      },
+      "shadowTag": "Control",
+      "binding": {
+        "primary": "p8_post_labor",
+        "secondary": "governance",
+        "dependencyLabel": {
+          "en": "Clear French-Pular-Maninka-Susu appeals plus solar agro-processing",
+          "es": "Apelación clara en francés, pular, maninka y susu más agroproceso solar",
+          "ar": "مراجعة واضحة بالفرنسية والفولانية والمانينكا والسوسو مع التصنيع الزراعي"
+        },
+        "safeguardChecklistIdx": 4
+      },
+      "atlasRefs": [
+        "SC-09",
+        "SC-12"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto watches women co-ops in Dalaba weigh sorted highland potatoes with printed receipts and transparent microcredit schedules.",
+          "es": "Toto ve a cooperativas de Dalaba pesar papas serranas con recibos impresos y calendarios de microcrédito claros.",
+          "ar": "يشاهد توتو تعاونيةً في دالابا تزن بطاطس المرتفعات بوصولات مطبوعة وجداول قروضٍ شفافة."
+        },
+        "totoLine": {
+          "en": "Toto: Dalaba women co-op kept clear weight slips.",
+          "es": "Toto: Cooperativa de Dalaba conservó boletas claras.",
+          "ar": "توتو: حفظت تعاونية دالابا إيصالات وزنٍ واضحة وعادلة."
+        },
+        "transcript": {
+          "en": "Toto watches women co-ops in Dalaba weigh sorted highland potatoes with printed receipts and transparent microcredit schedules.",
+          "es": "Toto ve a cooperativas de Dalaba pesar papas serranas con recibos impresos y calendarios de microcrédito claros.",
+          "ar": "يشاهد توتو تعاونيةً في دالابا تزن بطاطس المرتفعات بوصولات مطبوعة وجداول قروضٍ شفافة."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Automated app locks and opaque loan scoring cut off Conakry courier riders and Kindia fruit packers without human explanation.",
+          "es": "Bloqueos automáticos y puntajes opacos dejan fuera a mensajeros de Conakri y empacadoras sin explicación.",
+          "ar": "يُقصي الحظر التطبيقي وتقييم القروض المغلق موصلي كوناكري وعاملات كينديا دون توضيح بشري."
+        },
+        "transcript": {
+          "en": "Automated app locks and opaque loan scoring cut off Conakry courier riders and Kindia fruit packers without human explanation.",
+          "es": "Bloqueos automáticos y puntajes opacos dejan fuera a mensajeros de Conakri y empacadoras sin explicación.",
+          "ar": "يُقصي الحظر التطبيقي وتقييم القروض المغلق موصلي كوناكري وعاملات كينديا دون توضيح بشري."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How does Guinea connect Conakry software skills with Dalaba-Kindia agro-processing, Kankan crafts, and clear credit appeals?",
+          "es": "¿Cómo enlaza Guinea talento de Conakri con agroproceso de Dalaba-Kindia, oficios de Kankan y crédito claro?",
+          "ar": "كيف تربط غينيا مهارات كوناكري بتصنيع دالابا وكينديا وحرف كانكان وقروضٍ واضحة المراجعة؟"
+        },
+        "transcript": {
+          "en": "How does Guinea connect Conakry software skills with Dalaba-Kindia agro-processing, Kankan crafts, and clear credit appeals?",
+          "es": "¿Cómo enlaza Guinea talento de Conakri con agroproceso de Dalaba-Kindia, oficios de Kankan y crédito claro?",
+          "ar": "كيف تربط غينيا مهارات كوناكري بتصنيع دالابا وكينديا وحرف كانكان وقروضٍ واضحة المراجعة؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Expand vocational training in solar fruit-drying, irrigation maintenance, and cooperative ledger software.",
+              "es": "Ampliar formación técnica en secado solar de fruta, riego y gestión cooperativa transparente.",
+              "ar": "توسيع التدريب المهني في التجفيف الشمسي وصيانة الري وإدارة سجلات التعاونيات بشفافية."
+            },
+            "light": "Capability",
+            "shadow": "Power"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Require readable Pular, Maninka, Susu, and French appeals in urban delivery and agro-credit apps.",
+              "es": "Exigir apelación legible en pular, maninka, susu y francés en apps de entrega y crédito agrario.",
+              "ar": "إلزام مسارات تظلم واضحة بالفولانية والمانينكا والسوسو والفرنسية في التطبيقات والقروض."
+            },
+            "light": "Clarity",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Back women potato, shea, and indigo dye cooperatives from Dalaba to Kankan with open price sheets.",
+              "es": "Respaldar cooperativas femeninas de papa, karité y añil entre Dalaba y Kankan con precios claros.",
+              "ar": "دعم تعاونيات النساء في البطاطس والشيا والنيلي من دالابا إلى كانكان بقوائم أسعار واضحة."
+            },
+            "light": "Fairness",
+            "shadow": "Truth"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Clear Pular-Maninka-Susu-French appeals joined with solar processing and indigo-potato guilds anchor dignified income across Guinea.",
+          "es": "Apelación clara en lenguas locales junto a proceso solar y gremios rurales afianza ingresos dignos en todo el país.",
+          "ar": "يرسّخ الاستئناف الواضح باللغات المحلية مع التصنيع الشمسي وتعاونيات النساء الدخلَ الكريم في غينيا."
+        },
+        "actionCardTitle": {
+          "en": "Back local-language appeals & women co-op trade",
+          "es": "Apoya apelación local y cooperativas femeninas",
+          "ar": "ادعم وضوح التظلم المحلي وتعاونيات النساء"
+        },
+        "actionCardStep": {
+          "en": "Track regional agricultural prices and youth workforce stats at stat-guinee.org alongside community health at who.int/countries/gin.",
+          "es": "Sigue precios rurales y empleo en stat-guinee.org junto a redes comunitarias en who.int/countries/gin.",
+          "ar": "تابع الأسعار الريفية ومؤشرات العمل في stat-guinee.org والشبكات الصحية على who.int/countries/gin."
+        },
+        "pledgeLabel": {
+          "en": "I'll back readable appeals & solar fruit guilds",
+          "es": "Apoyaré apelación clara y cooperativas solares de fruta",
+          "ar": "سأدعم وضوح الاستئناف وتعاونيات التجفيف الشمسي"
+        },
+        "transcript": {
+          "en": "Clear Pular-Maninka-Susu-French appeals joined with solar processing and indigo-potato guilds anchor dignified income across Guinea.",
+          "es": "Apelación clara en lenguas locales junto a proceso solar y gremios rurales afianza ingresos dignos en todo el país.",
+          "ar": "يرسّخ الاستئناف الواضح باللغات المحلية مع التصنيع الشمسي وتعاونيات النساء الدخلَ الكريم في غينيا."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Possible soon",
+        "reason": {
+          "en": "Kindia women fruit dryers, Dalaba agricultural unions, and Conakry tech workshops advance practical value-add nationwide today.",
+          "es": "Secadoras de fruta en Kindia, uniones de Dalaba y talleres técnicos de Conakri suman valor hoy.",
+          "ar": "تبني مجففات فاكهة كينديا واتحادات دالابا وورش كوناكري التقنية قيمةً عملية اليوم."
+        },
+        "observedMetric": null,
+        "source": "INS Guinée Agriculture & Prices",
+        "sourceUrl": "https://www.stat-guinee.org/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "INS Guinée Agriculture & Prices",
+          "url": "https://www.stat-guinee.org/",
+          "note": "Documenting highland crop yields, orchard output, and market statistics."
+        },
+        {
+          "title": "WHO Guinea Community Networks",
+          "url": "https://www.who.int/countries/gin",
+          "note": "Strengthening rural women groups, health volunteers, and clinic access."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Guinea civic & scholarly review",
+        "es": "Abierto a revisión cívica en Guinea",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Guinea"
+      },
+      "status": "review_open"
+    },
+    "movie": {
+      "id": "gin-movie",
+      "door": "movie",
+      "icon": "frame",
+      "doorTitle": {
+        "en": "Culture & Creativity",
+        "es": "Cultura y Creatividad",
+        "ar": "الثقافة والإبداع"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Fouta Djallon Headwaters, Sosso-Bala & Kindia Groves",
+        "es": "Nacientes de Futa Yalon, Sosso-Bala y huertos Kindia",
+        "ar": "ينابيع فوتا جالون وآلة سوسو بالا وبساتين كينديا"
+      },
+      "chipTitle": {
+        "en": "Credit Sosso-Bala, Adlam & N'Ko scripts & Kindia dye",
+        "es": "Citar Sosso-Bala, escrituras Adlam y N'Ko y añil de Kindia",
+        "ar": "نسبة سوسو بالا وأبجديتي أدلام ونكو ونيلي كينديا لأهلها"
+      },
+      "title": {
+        "en": "Sosso-Bala, Adlam & N'Ko Scribes: living credit kept",
+        "es": "Sosso-Bala, Adlam, N'Ko y añil: autoría intacta",
+        "ar": "سوسو بالا وكتابة أدلام ونكو: توثيق حي"
+      },
+      "summary": {
+        "en": "Niagassola's sacred 800-year Sosso-Bala balafon, homegrown Adlam and N'Ko writing systems, and Kindia indigo-cloth guilds shine.",
+        "es": "El balafón sagrado Sosso-Bala en Niagassola, las escrituras locales Adlam y N'Ko y el añil de Kindia brillan.",
+        "ar": "يتألق بالافون سوسو بالا العريق في نياغاسولا وأبجديتا أدلام ونكو المحليتان وصبغة النيلي في كينديا."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Explicit naming of Niagassola Kouyaté guardians, Fouta Djallon Adlam scribes, and Kankan N'Ko teachers preserves living heritage.",
+        "es": "Citar con precisión guardianes de Niagassola, escribas Adlam en Futa y maestros N'Ko de Kankan guarda el legado.",
+        "ar": "يصون ذكر أمناء سوسو بالا في نياغاسولا وكتّاب أدلام ونكو في فوتا وكانكان التراثَ الحي من النسخ المبتور."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "governance",
+        "secondary": "discernment",
+        "dependencyLabel": {
+          "en": "Multiscript Adlam, N'Ko, French & Latin books plus exact village credit",
+          "es": "Libros en Adlam, N'Ko, francés y alfabeto latino con cita exacta de origen",
+          "ar": "كتب بأبجديتي أدلام ونكو والفرنسية واللاتينية مع ذكر البلدة والنسب"
+        },
+        "safeguardChecklistIdx": 3
+      },
+      "atlasRefs": [
+        "SC-16",
+        "SC-17"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto reads a community health notice printed side-by-side in crisp Adlam Pular, N'Ko Maninka, and French in a Labé bookshop.",
+          "es": "Toto lee un folleto sanitario impreso en nítido Adlam pular, N'Ko maninka y francés dentro de una librería de Labé.",
+          "ar": "يقرأ توتو دليلاً صحياً مطبوعاً بأناقةٍ بأبجدية أدلام الفولانية ونكو المانينكا والفرنسية في مكتبة لابي."
+        },
+        "totoLine": {
+          "en": "Toto: Adlam, N'Ko & Sosso-Bala towns stayed credited.",
+          "es": "Toto: Adlam, N'Ko y Niagassola conservaron su crédito.",
+          "ar": "توتو: احتفظت أبجديتا أدلام ونكو ونياغاسولا بالإسناد."
+        },
+        "transcript": {
+          "en": "Toto reads a community health notice printed side-by-side in crisp Adlam Pular, N'Ko Maninka, and French in a Labé bookshop.",
+          "es": "Toto lee un folleto sanitario impreso en nítido Adlam pular, N'Ko maninka y francés dentro de una librería de Labé.",
+          "ar": "يقرأ توتو دليلاً صحياً مطبوعاً بأناقةٍ بأبجدية أدلام الفولانية ونكو المانينكا والفرنسية في مكتبة لابي."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Generic chatbots drop Adlam and N'Ko scripts completely and copy West African kora-balafon riffs without crediting Niagassola.",
+          "es": "Chatbots omiten las escrituras Adlam y N'Ko y copian ritmos de balafón sin mencionar a Niagassola.",
+          "ar": "تهمل النماذج الآلية أبجديتي أدلام ونكو وتنسخ ألحان البالافون دون ذكر نياغاسولا."
+        },
+        "transcript": {
+          "en": "Generic chatbots drop Adlam and N'Ko scripts completely and copy West African kora-balafon riffs without crediting Niagassola.",
+          "es": "Chatbots omiten las escrituras Adlam y N'Ko y copian ritmos de balafón sin mencionar a Niagassola.",
+          "ar": "تهمل النماذج الآلية أبجديتي أدلام ونكو وتنسخ ألحان البالافون دون ذكر نياغاسولا."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How does Guinea champion Niagassola's Sosso-Bala, Pular Adlam and Maninka N'Ko scripts, and Kindia indigo cloth openly?",
+          "es": "¿Cómo defiende Guinea el Sosso-Bala de Niagassola, las escrituras Adlam y N'Ko y el añil de Kindia?",
+          "ar": "كيف تصون غينيا بالافون سوسو بالا وأبجديتي أدلام ونكو المحليتين وصبغة كينديا مع توثيق أصحابها؟"
+        },
+        "transcript": {
+          "en": "How does Guinea champion Niagassola's Sosso-Bala, Pular Adlam and Maninka N'Ko scripts, and Kindia indigo cloth openly?",
+          "es": "¿Cómo defiende Guinea el Sosso-Bala de Niagassola, las escrituras Adlam y N'Ko y el añil de Kindia?",
+          "ar": "كيف تصون غينيا بالافون سوسو بالا وأبجديتي أدلام ونكو المحليتين وصبغة كينديا مع توثيق أصحابها؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Credit the exact village and lineage—Niagassola Kouyaté, Kankan N'Ko scribes, Kindia indigo dyers.",
+              "es": "Citar con exactitud pueblo y linaje —Niagassola Kouyaté, escribas N'Ko de Kankan, tintoreras de Kindia—.",
+              "ar": "توثيق البلدة والأسرة بدقة — كوياتي في نياغاسولا، ونساخ نكو في كانكان، وصباغات كينديا."
+            },
+            "light": "Wisdom",
+            "shadow": "Control"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Keep offline primers, keyboards, and health guides accessible in Adlam, N'Ko, Susu, Kpelle, and French.",
+              "es": "Mantener cartillas, teclados y guías accesibles sin conexión en Adlam, N'Ko, susu, kpelle y francés.",
+              "ar": "إتاحة الكتيبات ولوحات المفاتيح دون اتصال بأبجديات أدلام ونكو والسوسو والكبيلي والفرنسية."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Support Niagassola balafon youth circles, Kankan library presses, and Kindia resist-dye guilds.",
+              "es": "Respaldar escuelas del balafón en Niagassola, imprentas en Kankan y talleres textiles de Kindia.",
+              "ar": "دعم مدارس البالافون في نياغاسولا ومطابع كانكان ومشاغل الصباغة في كينديا."
+            },
+            "light": "Fairness",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "First-class Adlam and N'Ko script support joined with Niagassola lineage naming protects Guinea's remarkable literary and musical voice.",
+          "es": "Soporte vivo en Adlam y N'Ko junto a cita de Niagassola protege la voz literaria y musical de Guinea.",
+          "ar": "يحفظ دعم أبجديتي أدلام ونكو مع توثيق نياغاسولا صوتَ غينيا الأدبي والموسيقي الفريد."
+        },
+        "actionCardTitle": {
+          "en": "Back Adlam, N'Ko, Sosso-Bala & Kindia credit",
+          "es": "Cita Adlam, N'Ko, Sosso-Bala y tintoreras de Kindia",
+          "ar": "انسب أدلام ونكو وسوسو بالا وصبغة كينديا لأهلها"
+        },
+        "actionCardStep": {
+          "en": "Explore regional language, school literacy, and community data at stat-guinee.org alongside who.int/countries/gin.",
+          "es": "Consulta diversidad regional y escolar en stat-guinee.org junto a comunidad en who.int/countries/gin.",
+          "ar": "استكشف بيانات المناطق والتعليم في stat-guinee.org والمجتمعات في who.int/countries/gin."
+        },
+        "pledgeLabel": {
+          "en": "I'll credit Adlam, N'Ko & Niagassola guardians",
+          "es": "Citaré escribas Adlam, N'Ko y guardianes de Niagassola",
+          "ar": "سأنسب التراث لكتّاب أدلام ونكو وحفظة نياغاسولا"
+        },
+        "transcript": {
+          "en": "First-class Adlam and N'Ko script support joined with Niagassola lineage naming protects Guinea's remarkable literary and musical voice.",
+          "es": "Soporte vivo en Adlam y N'Ko junto a cita de Niagassola protege la voz literaria y musical de Guinea.",
+          "ar": "يحفظ دعم أبجديتي أدلام ونكو مع توثيق نياغاسولا صوتَ غينيا الأدبي والموسيقي الفريد."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Community Adlam-Pular presses, Kankan N'Ko teachers, Niagassola griot elders, and Kindia women dyers thrive across Guinea today.",
+          "es": "Prensas comunitarias Adlam, maestros N'Ko en Kankan, mayores de Niagassola y tintoreras de Kindia florecen hoy.",
+          "ar": "تزدهر مطابع أدلام ومعلمو نكو في كانكان وشيوخ نياغاسولا وصباغات كينديا اليوم."
+        },
+        "observedMetric": null,
+        "source": "INS Guinée Regions & Education",
+        "sourceUrl": "https://www.stat-guinee.org/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "INS Guinée Regions & Education",
+          "url": "https://www.stat-guinee.org/",
+          "note": "Documenting Guinea's maritime, central, upper, and forest-region demographics."
+        },
+        {
+          "title": "WHO Guinea Community Literacy & Health",
+          "url": "https://www.who.int/countries/gin",
+          "note": "Delivering clear local-language health awareness across all prefectures."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Guinea civic & scholarly review",
+        "es": "Abierto a revisión cívica en Guinea",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Guinea"
+      },
+      "status": "review_open"
+    },
+    "world": {
+      "id": "gin-world",
+      "door": "world",
+      "icon": "lamp",
+      "doorTitle": {
+        "en": "Public Good",
+        "es": "Bien Público",
+        "ar": "الصالح العام"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Fouta Djallon Headwaters, Sosso-Bala & Kindia Groves",
+        "es": "Nacientes de Futa Yalon, Sosso-Bala y huertos Kindia",
+        "ar": "ينابيع فوتا جالون وآلة سوسو بالا وبساتين كينديا"
+      },
+      "chipTitle": {
+        "en": "Guard Fouta Djallon springs, Ziama & Conakry mangroves",
+        "es": "Cuidar fuentes de Futa Yalon, Ziama y manglares costeros",
+        "ar": "حماية ينابيع فوتا جالون وغابات زياما والمانغروف"
+      },
+      "title": {
+        "en": "Fouta Djallon Water-Tower & Mangroves: regional shield",
+        "es": "Torre de agua Futa Yalon y manglares: escudo regional",
+        "ar": "خزان مياه فوتا جالون والمانغروف: درع غرب إفريقيا"
+      },
+      "summary": {
+        "en": "Protecting Fouta Djallon gallery springs, Nimba-Ziama montane forests, and Dubréka mangroves safeguards rivers across five nations.",
+        "es": "Proteger fuentes de Futa Yalon, bosques de Nimba-Ziama y manglares en Dubréka cuida ríos de cinco países.",
+        "ar": "تصون حماية ينابيع فوتا جالون وغابات نيمبا وزياما ومانغروف دوبريكا منابعَ أنهار غرب إفريقيا."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Community *tapade* fenced home orchards, watershed spring groves, and coastal rice-mangrove bunds preserve water year-round.",
+        "es": "Huertos cercados tapade, bosquecillos de fuentes y diques de manglar costeros conservan agua todo el año.",
+        "ar": "تحافظ بساتين تاباد المسوّرة وأحراج الينابيع وسدود الأرز والمانغروف الساحلية على المياه طوال العام."
+      },
+      "shadowTag": "Dependence",
+      "binding": {
+        "primary": "infrastructure",
+        "secondary": "discernment",
+        "dependencyLabel": {
+          "en": "Fouta spring sacred groves, Ziama forests & Dubréka mangroves",
+          "es": "Bosques de fuentes en Futa, selva Ziama y manglares de Dubréka",
+          "ar": "أحراج ينابيع فوتا وغابة زياما ومانغروف دوبريكا"
+        },
+        "safeguardChecklistIdx": 1
+      },
+      "atlasRefs": [
+        "SC-14",
+        "SC-18"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto walks beside a shaded spring grove near Pita guarded cleanly by community elders above fertile stone-terraced tapade plots.",
+          "es": "Toto camina junto a un manantial arbolado cerca de Pita cuidado por mayores sobre huertos aterrazados tapade.",
+          "ar": "يمشي توتو قرب نبعٍ ظليل للأشجار في بيتا يحميه شيوخ القرية فوق مدرجات تاباد الخصبة."
+        },
+        "totoLine": {
+          "en": "Toto: Spring grove held clear cool water year-round.",
+          "es": "Toto: El bosque del manantial mantuvo agua fresca todo el año.",
+          "ar": "توتو: حفظ حرج النبع صفاءَ المياه وبرودتها طوال العام."
+        },
+        "transcript": {
+          "en": "Toto walks beside a shaded spring grove near Pita guarded cleanly by community elders above fertile stone-terraced tapade plots.",
+          "es": "Toto camina junto a un manantial arbolado cerca de Pita cuidado por mayores sobre huertos aterrazados tapade.",
+          "ar": "يمشي توتو قرب نبعٍ ظليل للأشجار في بيتا يحميه شيوخ القرية فوق مدرجات تاباد الخصبة."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Dry-season bushfires above highland springs and mangrove clearing along Conakry inlets dry out dry-season wells and coastal rice.",
+          "es": "Incendios de estación seca sobre nacientes y tala de manglar en ensenadas secan pozos y arrozales costeros.",
+          "ar": "تجفف حرائق الجفاف فوق الينابيع وقطع المانغروف الساحلي الآبارَ ومزارع الأرز الساحلية."
+        },
+        "transcript": {
+          "en": "Dry-season bushfires above highland springs and mangrove clearing along Conakry inlets dry out dry-season wells and coastal rice.",
+          "es": "Incendios de estación seca sobre nacientes y tala de manglar en ensenadas secan pozos y arrozales costeros.",
+          "ar": "تجفف حرائق الجفاف فوق الينابيع وقطع المانغروف الساحلي الآبارَ ومزارع الأرز الساحلية."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How can Guinea keep Fouta Djallon's springs flowing cleanly, buffer coastal mangroves, and guard Nimba-Ziama hillsides?",
+          "es": "¿Cómo conserva Guinea manantiales claros en Futa Yalon, manglares costeros y laderas de Nimba-Ziama?",
+          "ar": "كيف تحفظ غينيا تدفق ينابيع فوتا جالون وحزام المانغروف الساحلي ومنحدرات نيمبا وزياما؟"
+        },
+        "transcript": {
+          "en": "How can Guinea keep Fouta Djallon's springs flowing cleanly, buffer coastal mangroves, and guard Nimba-Ziama hillsides?",
+          "es": "¿Cómo conserva Guinea manantiales claros en Futa Yalon, manglares costeros y laderas de Nimba-Ziama?",
+          "ar": "كيف تحفظ غينيا تدفق ينابيع فوتا جالون وحزام المانغروف الساحلي ومنحدرات نيمبا وزياما؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Expand village firebreaks and shade-tree belts around Fouta Djallon springs feeding Bafing, Tinkisso, and Konkouré.",
+              "es": "Ampliar cortafuegos comunales y franjas arboladas en torno a nacientes de Futa Yalon.",
+              "ar": "توسيع خطوط صد الحرائق والأحزمة الشجرية حول ينابيع فوتا جالون المغذية للأنهار."
+            },
+            "light": "Foresight",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Restore coastal mangrove rice-bund corridors from Boffa through Dubréka to Forécariah.",
+              "es": "Restaurar corredores de manglar y diques arroceros de Boffa a Dubréka y Forécariah.",
+              "ar": "استعادة ممرات المانغروف وسدود الأرز الساحلية من بوفا ودوبريكا إلى فوريكاريا."
+            },
+            "light": "Capability",
+            "shadow": "Speed"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Track spring sanitation, borehole cleanliness, and forest rainfall via INS Guinée & WHO clinic patrols.",
+              "es": "Vigilar higiene de manantiales, pozos y lluvias vía stat-guinee.org y equipos OMS.",
+              "ar": "مراقبة سلامة الينابيع والآبار والأمطار عبر المعهد الإحصائي ودوريات الصحة."
+            },
+            "light": "Wisdom",
+            "shadow": "Control"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Community-guarded highland springs joined with traditional tapade agroforestry and Boffa mangroves sustain West Africa's water tower.",
+          "es": "Nacientes cuidados junto a huertos tapade y manglares de Boffa sostienen la gran reserva hídrica regional.",
+          "ar": "تصون الينابيع المحمية مجتمعياً مع بساتين تاباد ومانغروف بوفا خزانَ المياه الإقليمي."
+        },
+        "actionCardTitle": {
+          "en": "Follow INS Guinée climate & WHO water bulletins",
+          "es": "Sigue datos rurales en stat-guinee.org y agua segura OMS",
+          "ar": "تابع بيانات الريف في stat-guinee.org وإرشادات المياه"
+        },
+        "actionCardStep": {
+          "en": "Monitor regional water and agricultural trends at stat-guinee.org alongside safe water support on who.int/countries/gin.",
+          "es": "Consulta tendencias hídricas y rurales en stat-guinee.org junto a agua segura en who.int/countries/gin.",
+          "ar": "راقب اتجاهات المياه والزراعة في stat-guinee.org ودعم المياه الآمنة في who.int/countries/gin."
+        },
+        "pledgeLabel": {
+          "en": "I'll back Fouta spring groves & Dubréka mangroves",
+          "es": "Apoyaré bosques de manantial en Futa y manglares",
+          "ar": "سأدعم أحراج ينابيع فوتا ومانغروف الساحل"
+        },
+        "transcript": {
+          "en": "Community-guarded highland springs joined with traditional tapade agroforestry and Boffa mangroves sustain West Africa's water tower.",
+          "es": "Nacientes cuidados junto a huertos tapade y manglares de Boffa sostienen la gran reserva hídrica regional.",
+          "ar": "تصون الينابيع المحمية مجتمعياً مع بساتين تاباد ومانغروف بوفا خزانَ المياه الإقليمي."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Fouta Djallon spring committees, Boffa-Dubréka mangrove cooperatives, and Nimba-Ziama biosphere guards actively protect watersheds today.",
+          "es": "Comités de manantiales en Futa Yalon, cooperativas de manglar y guardias en Nimba-Ziama protegen hoy sus cuencas.",
+          "ar": "تعمل لجان ينابيع فوتا جالون وتعاونيات مانغروف بوفا وحماة محمية نيمبا وزياما بفاعلية اليوم."
+        },
+        "observedMetric": null,
+        "source": "WHO Guinea Safe Water & Springs",
+        "sourceUrl": "https://www.who.int/countries/gin",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "WHO Guinea Safe Water & Springs",
+          "url": "https://www.who.int/countries/gin",
+          "note": "Supporting community drinking-water protection and spring sanitation."
+        },
+        {
+          "title": "INS Guinée Regional Ecology & Farming",
+          "url": "https://www.stat-guinee.org/",
+          "note": "Tracking rural land, water access, and household resilience across prefectures."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Guinea civic & scholarly review",
+        "es": "Abierto a revisión cívica en Guinea",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Guinea"
+      },
+      "status": "review_open"
+    }
+  }
+}
