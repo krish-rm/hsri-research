@@ -93,8 +93,27 @@
       "worst_case_blue_t_half_hours": 19
     },
     "archetype_c": {
-      "cumulative_generations": 60,
+      "cumulative_generations": 72,
       "red_elites": [
+        {
+          "shocks": [
+            {
+              "hour": 70,
+              "subsystem": "financial_clearing",
+              "severity": 0.145
+            },
+            {
+              "hour": 72,
+              "subsystem": "financial_clearing",
+              "severity": 0.339
+            },
+            {
+              "hour": 72,
+              "subsystem": "financial_clearing",
+              "severity": 0.516
+            }
+          ]
+        },
         {
           "shocks": [
             {
@@ -170,25 +189,6 @@
               "severity": 0.516
             }
           ]
-        },
-        {
-          "shocks": [
-            {
-              "hour": 33,
-              "subsystem": "financial_clearing",
-              "severity": 0.145
-            },
-            {
-              "hour": 42,
-              "subsystem": "financial_clearing",
-              "severity": 0.339
-            },
-            {
-              "hour": 54,
-              "subsystem": "financial_clearing",
-              "severity": 0.516
-            }
-          ]
         }
       ],
       "blue_elites": [
@@ -230,12 +230,12 @@
         },
         {
           "buffer_bonus_hours": {
-            "power_grid": 2.73,
-            "financial_clearing": 21.27,
+            "power_grid": 0.0,
+            "financial_clearing": 24.0,
             "food_logistics": 0.0,
             "telecommunications": 0.0
           },
-          "airgap_hour": 57
+          "airgap_hour": 66
         }
       ],
       "worst_case_blue_t_half_hours": 336
