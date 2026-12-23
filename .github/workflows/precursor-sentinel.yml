@@ -62,5 +62,5 @@ jobs:
           git add site-astro/src/data/
           git add site-astro/public/data/
           git add site-astro/public/badges/
-          git diff --staged --quiet || git commit -m "telemetry(sentinel): live sync $(date -u +%Y-%m-%dT%H:%M:%SZ) [provenance=$(jq -r .provenance data/telemetry/precursor_summary.json 2>/dev/null || echo unknown)]"
+          git diff --staged --quiet || git commit -m "telemetry(sentinel): live sync $(date -u +%Y-%m-%dT%H:%M:%SZ) [provenance=$(jq -er '.provenance // empty' site-astro/public/data/precursor_summary.json 2>/dev/null || jq -er '.provenance // empty' data/telemetry/precursor_summary.json 2>/dev/null || echo unknown)]"
           git push

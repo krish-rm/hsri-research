@@ -410,60 +410,12 @@ def run_literature_scan(offline_mode: bool = False) -> Tuple[List[Dict[str, Any]
             ss_results = fetch_semantic_scholar_papers(kw, limit=2)
             raw_candidates.extend(ss_results)
 
-    # Fallback / baseline empirical anchors if API returned 0 due to network/rate-limiting
     if not raw_candidates:
-        logger.info("Using curated benchmark candidates for literature scan cycle.")
-        raw_candidates = [
-            {
-                "title": "Mitigating Automation Bias Through Cognitive Forcing Functions in High-Stakes Decision Environments",
-                "doi": "https://doi.org/10.1145/3449287.2026",
-                "year": 2026,
-                "source_api": "openalex",
-                "study_type": "RCT",
-                "sample_size": 420,
-                "weird_flag": True,
-                "effect_size_metric": "Cohen's d",
-                "effect_size_value": 0.38,
-                "pre_registered": True,
-                "replication_count": 2,
-                "hsri_pillar": "Critical Discernment",
-                "claim_verdict": "Supports",
-                "abstract": "We evaluate cognitive forcing functions across 420 participants in simulated diagnostic triage. Forced deliberation significantly reduced automation bias without increasing total task duration.",
-            },
-            {
-                "title": "Cross-Cultural Measurement Invariance of AI Literacy and Discernment in the Global South",
-                "doi": "https://doi.org/10.1016/j.chb.2026.108221",
-                "year": 2026,
-                "source_api": "semantic_scholar",
-                "study_type": "quasi-experiment",
-                "sample_size": 750,
-                "weird_flag": False,
-                "effect_size_metric": "Cohen's d",
-                "effect_size_value": 0.44,
-                "pre_registered": True,
-                "replication_count": 1,
-                "hsri_pillar": "AI Literacy",
-                "claim_verdict": "Supports",
-                "abstract": "Investigating cognitive offloading and AI literacy across representative urban and rural samples in Kenya and India (N = 750). Confirms that heuristic reliance varies systematically with digital infrastructure access.",
-            },
-            {
-                "title": "Institutional AI Governance Agility: A Comparative Meta-Analysis of Algorithmic Accountability Policies",
-                "doi": "https://doi.org/10.1038/s42256-026-00892-1",
-                "year": 2026,
-                "source_api": "openalex",
-                "study_type": "meta-analysis",
-                "sample_size": 18,
-                "study_count": 18,
-                "weird_flag": True,
-                "effect_size_metric": "OR",
-                "effect_size_value": 1.45,
-                "pre_registered": True,
-                "replication_count": 0,
-                "hsri_pillar": "Institutional Governance",
-                "claim_verdict": "Supports",
-                "abstract": "Systematic review and meta-analysis of 18 empirical policy trials evaluating algorithmic transparency mandates and red-teaming enforceability.",
-            },
-        ]
+        logger.warning(
+            "No live papers returned from OpenAlex or Semantic Scholar "
+            "(offline_mode=%s); skipping synthetic fallback entries.",
+            offline_mode,
+        )
 
     # Convert to standard schema
     structured_records = []

@@ -112,7 +112,9 @@ def reconcile_evidence(
                 pillar_match = (p_pillar == pillar or p_pillar == "Cross-Pillar" or pillar == "Cross-Pillar")
                 if pillar_match and p_verdict in ["Contradicts", "Challenges"] and p_escalation:
                     flag = "REVIEW_REQUIRED"
-                    matched_dois.append((p_doi, p_verdict))
+                    entry = (p_doi, p_verdict)
+                    if entry not in matched_dois:
+                        matched_dois.append(entry)
 
             if flag == "REVIEW_REQUIRED":
                 review_required.append({
@@ -133,7 +135,9 @@ def reconcile_evidence(
                 pillar_match = (p_pillar == pillar or p_pillar == "Cross-Pillar" or pillar == "Cross-Pillar")
                 if pillar_match and p_verdict == "Supports" and p_study_type in ["RCT", "meta-analysis"]:
                     flag = "UPGRADE_CANDIDATE"
-                    matched_dois.append((p_doi, p_study_type))
+                    entry = (p_doi, p_study_type)
+                    if entry not in matched_dois:
+                        matched_dois.append(entry)
 
             if flag == "UPGRADE_CANDIDATE":
                 upgrade_candidates.append({

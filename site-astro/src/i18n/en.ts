@@ -16,8 +16,8 @@ export const en = {
   label: 'English',
 
   headerUi: {
-    homeAria: 'HSRI — Home',
-    tagline: 'Humanity Superintelligence Readiness Index',
+    homeAria: 'Humanity Readiness (HSRI) — Home',
+    tagline: 'Humanity Readiness · Superintelligence Index',
     primaryNavAria: 'Primary navigation',
     nav: {
       sandbox: 'Shock Simulator',
@@ -597,8 +597,8 @@ export const en = {
   },
 
   footerUi: {
-    brandTitle: 'Humanity Superintelligence Readiness Index',
-    tagline: 'Open Research Consortium · Permanent DOI: 10.5281/zenodo.23441742',
+    brandTitle: 'Humanity Readiness',
+    tagline: 'Humanity Superintelligence Readiness Index (HSRI) · DOI: 10.5281/zenodo.23441742',
     brandDesc:
       'Open-source research benchmark and monitoring framework pairing country-specific scenarios with national readiness data to strengthen public safeguards, institutional oversight, and societal resilience in the era of advanced AI.',
     researchHeading: 'Inquiry & Research',

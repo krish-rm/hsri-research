@@ -73,6 +73,12 @@ jobs:
               f'Route to `@hsri-ops debate` if REVIEW_REQUIRED > 0.'
           )
           subprocess.run([
+              'gh', 'label', 'create', 'evidence-review',
+              '--color', 'd97706',
+              '--description', 'Weekly literature reconciliation flags',
+              '--force'
+          ], check=False)
+          subprocess.run([
               'gh', 'issue', 'create',
               '--title', title, '--body', body,
               '--label', 'evidence-review'

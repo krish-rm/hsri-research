@@ -115,6 +115,7 @@ export function buildSiteGraphJsonLd(): Record<string, unknown> {
         description:
           'Independent open-science consortium publishing the Humanity Superintelligence Readiness Index (HSRI) across 148 countries, interactive crisis simulations, and open CC BY-SA 4.0 datasets.',
         alternateName: [
+          'Humanity Readiness',
           'Humanity Superintelligence Readiness Index',
           'Humanity Readiness Index',
           'HSRI 2.0'
