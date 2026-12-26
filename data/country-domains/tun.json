@@ -1,0 +1,971 @@
+{
+  "iso": "TUN",
+  "countryName": "Tunisia",
+  "countryTradition": {
+    "traditionLabel": {
+      "en": "Jessour Mountain Terraces & INM Craft",
+      "es": "Terrazas jessour, medina e INM",
+      "ar": "جسور مطماطة الجبلية والمعهد التونسي للأرصاد"
+    },
+    "era": "living",
+    "originRegion": {
+      "en": "Tunisia",
+      "es": "Túnez",
+      "ar": "تونس"
+    },
+    "originNote": {
+      "en": "Tunisia pairs Matmata-Dahar Jessour stone rainfall-capture terraces and Tozeur oasis water clocks with INM meteorology and INS public data.",
+      "es": "Túnez une terrazas jessour de Matmata-Dahar y relojes de agua en Tozeur con meteorología INM y estadísticas abiertas del INS.",
+      "ar": "تجمع تونس بين جسور مطماطة الحجرية لحصاد الأمطار وساعات الماء في واحات توزر مع المعهد الوطني للرصد الجوي والإحصاء."
+    },
+    "sources": [
+      {
+        "title": "INM National Institute of Meteorology",
+        "url": "https://www.meteo.tn/",
+        "note": "Issuing Mediterranean gale, Medjerda basin flood, and drought watches nationwide."
+      },
+      {
+        "title": "INS National Institute of Statistics",
+        "url": "https://www.ins.tn/",
+        "note": "Publishing transparent national demographic, agricultural, and regional data."
+      }
+    ]
+  },
+  "domains": {
+    "mysteries": {
+      "id": "tun-mysteries",
+      "door": "mysteries",
+      "icon": "chalkboard",
+      "doorTitle": {
+        "en": "Open Problems",
+        "es": "Problemas Abiertos",
+        "ar": "مشكلات مفتوحة"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Jessour Mountain Terraces & INM Craft",
+        "es": "Terrazas jessour, medina e INM",
+        "ar": "جسور مطماطة الجبلية والمعهد التونسي للأرصاد"
+      },
+      "chipTitle": {
+        "en": "Verify Medjerda floods, sea gales & stats via INM & INS",
+        "es": "Validar crecidas del Medjerda, vientos y datos en INM e INS",
+        "ar": "التحقق من فيضانات مجردة والرياح والإحصاءات في INM وINS"
+      },
+      "title": {
+        "en": "Medjerda-to-Dahar Science: rain measured on stone",
+        "es": "Medjerda y Dahar: lluvia medida en roca",
+        "ar": "علوم مجردة والظاهر: قياس المطر على الحجر"
+      },
+      "summary": {
+        "en": "Cap Bon autumn Mediterranean cloudbursts, Medjerda valley crests, and Saharan drought cycles shift steeply — simple phone apps flatten hills.",
+        "es": "Lluvias otoñales en Cabo Bon, crecidas del Medjerda y sequías del sur cambian bruscamente — apps simples fallan.",
+        "ar": "تشتد أمطار الخريف في الوطن القبلي وسيول وادي مجردة وموجات الجفاف بالجنوب — وتغفل التطبيقات المبسطة التضاريس."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Regional Coverage (2 of 4 baseline pillars tracked in Tunisia); comprehensive numerical readiness scores await full evaluation.",
+        "es": "Cobertura regional (2 de 4 pilares base en Túnez); la nota numérica completa aguarda evaluación.",
+        "ar": "تغطية إقليمية (ركيزتان من أربع في تونس)؛ والتقييم الشامل ينتظر الدراسة الكاملة."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "discernment",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "INM weather gauges paired with open INS statistical baselines",
+          "es": "Pluviómetros INM junto a series abiertas públicas del instituto INS",
+          "ar": "محطات الرصد الجوي مقترنة بسلاسل الإحصاء الوطنية المفتوحة"
+        },
+        "safeguardChecklistIdx": 2
+      },
+      "atlasRefs": [
+        "SC-06",
+        "SC-14"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto matches a Medjerda flood alert on meteo.tn beside transparent governorate water indicators published openly at ins.tn.",
+          "es": "Toto coteja un aviso fluvial del Medjerda en meteo.tn junto a cifras hídricas abiertas por gobernación en ins.tn.",
+          "ar": "يقارن توتو تحذير فيضانات وادي مجردة في meteo.tn مع مؤشرات المياه الإقليمية المنشورة بشفافية في ins.tn."
+        },
+        "totoLine": {
+          "en": "Toto: INM river alerts & INS stats aligned.",
+          "es": "Toto: Avisos INM y datos INS coincidieron claro.",
+          "ar": "توتو: تطابقت تنبيهات الرصد الجوي وبيانات الإحصاء."
+        },
+        "transcript": {
+          "en": "Toto matches a Medjerda flood alert on meteo.tn beside transparent governorate water indicators published openly at ins.tn.",
+          "es": "Toto coteja un aviso fluvial del Medjerda en meteo.tn junto a cifras hídricas abiertas por gobernación en ins.tn.",
+          "ar": "يقارن توتو تحذير فيضانات وادي مجردة في meteo.tn مع مؤشرات المياه الإقليمية المنشورة بشفافية في ins.tn."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Old coastal deluge videos circulate rapidly in local chats before households check official meteo.tn color vigilance bulletins.",
+          "es": "Vídeos pasados de lluvias costeras circulan en chats antes de abrir los mapas oficiales de vigilancia en meteo.tn.",
+          "ar": "تتداول الدردشات مقاطع قديمة لسيول ساحلية قبل مراجعة خرائط اليقظة الرسمية في meteo.tn."
+        },
+        "transcript": {
+          "en": "Old coastal deluge videos circulate rapidly in local chats before households check official meteo.tn color vigilance bulletins.",
+          "es": "Vídeos pasados de lluvias costeras circulan en chats antes de abrir los mapas oficiales de vigilancia en meteo.tn.",
+          "ar": "تتداول الدردشات مقاطع قديمة لسيول ساحلية قبل مراجعة خرائط اليقظة الرسمية في meteo.tn."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do Tunisian hydrologists and oasis water elders verify Cap Bon squalls and Medjerda flow carefully?",
+          "es": "¿Cómo verifican hidrólogos tunecinos y gestores de oasis chubascos en Cabo Bon y caudales del Medjerda?",
+          "ar": "كيف يتحقق علماء المياه وشيوخ الواحات في تونس من زوابع الوطن القبلي ومنسوب وادي مجردة بدقة؟"
+        },
+        "transcript": {
+          "en": "How do Tunisian hydrologists and oasis water elders verify Cap Bon squalls and Medjerda flow carefully?",
+          "es": "¿Cómo verifican hidrólogos tunecinos y gestores de oasis chubascos en Cabo Bon y caudales del Medjerda?",
+          "ar": "كيف يتحقق علماء المياه وشيوخ الواحات في تونس من زوابع الوطن القبلي ومنسوب وادي مجردة بدقة؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Cross-verify rain, wind, heat, and marine vigilance directly at meteo.tn.",
+              "es": "Contrastar mapas de vigilancia pluvial, viento, calor y mar directamente en meteo.tn.",
+              "ar": "مطابقة خرائط اليقظة للأمطار والرياح والحر والبحر مباشرة عبر meteo.tn."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Anchor regional water, agricultural, and census facts transparently inside ins.tn.",
+              "es": "Basar debates sobre agua, agro y censo en estadísticas abiertas de ins.tn.",
+              "ar": "الاستناد في قضايا المياه والزراعة والسكان إلى إحصاءات ins.tn المفتوحة."
+            },
+            "light": "Wisdom",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Preserve Tozeur gadous water elders and Medjerda bridge-gauge municipal patrols.",
+              "es": "Conservar repartidores locales gadous y patrullas municipales midiendo puentes del Medjerda.",
+              "ar": "الحفاظ على أمناء توزيع مياه الواحات ودوريات قياس جسور مجردة الميدانية."
+            },
+            "light": "Foresight",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Combining INM vigilance stations directly with INS data and local Medjerda checks turns sudden flood clips into calm prep.",
+          "es": "Combinar estaciones INM con cifras INS y vigías del Medjerda convierte alarma viral en preparación calma.",
+          "ar": "يُحوّل الجمع بين محطات الرصد الجوي وبيانات الإحصاء ومراقبة وادي مجردة الفزعَ إلى استعداد هادئ."
+        },
+        "actionCardTitle": {
+          "en": "Check INM weather & INS open figures",
+          "es": "Consulta mapas de vigilancia INM y datos públicos INS",
+          "ar": "تحقق من يقظة الرصد الجوي وإحصاءات INS المفتوحة"
+        },
+        "actionCardStep": {
+          "en": "Verify provincial marine and rain color alerts at meteo.tn alongside regional water and economic indicators at ins.tn.",
+          "es": "Revisa alertas marinas y pluviales en meteo.tn junto a cifras regionales de agua y economía en ins.tn.",
+          "ar": "راجع تنبيهات الأمطار والبحار اللونية في meteo.tn والمؤشرات الإقليمية للمياه والاقتصاد في ins.tn."
+        },
+        "pledgeLabel": {
+          "en": "I'll verify storm & water facts at INM & INS",
+          "es": "Confirmaré avisos climáticos en meteo.tn y cifras en ins.tn",
+          "ar": "سأتحقق من أخبار الطقس والمياه من INM وINS"
+        },
+        "transcript": {
+          "en": "Combining INM vigilance stations directly with INS data and local Medjerda checks turns sudden flood clips into calm prep.",
+          "es": "Combinar estaciones INM con cifras INS y vigías del Medjerda convierte alarma viral en preparación calma.",
+          "ar": "يُحوّل الجمع بين محطات الرصد الجوي وبيانات الإحصاء ومراقبة وادي مجردة الفزعَ إلى استعداد هادئ."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Tunisia's National Institute of Meteorology and INS open series serve twenty-four governorates consistently today.",
+          "es": "El Instituto de Meteorología INM y las series del INS sirven hoy continuamente a las veinticuatro gobernaciones.",
+          "ar": "يخدم المعهد الوطني للرصد الجوي والمعهد الوطني للإحصاء الولايات الأربع والعشرين باستمرار اليوم."
+        },
+        "observedMetric": null,
+        "source": "INM Regional Vigilance Maps",
+        "sourceUrl": "https://www.meteo.tn/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "INM Regional Vigilance Maps",
+          "url": "https://www.meteo.tn/",
+          "note": "Publishing governorate weather, marine swell, and flood alerts nationwide."
+        },
+        {
+          "title": "INS National Open Statistics",
+          "url": "https://www.ins.tn/",
+          "note": "Providing open data covering hydrology access, jobs, and governorate indicators."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Tunisia civic & scholarly review",
+        "es": "Abierto a revisión cívica en Tunisia",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Tunisia"
+      },
+      "status": "review_open"
+    },
+    "gadgets": {
+      "id": "tun-gadgets",
+      "door": "gadgets",
+      "icon": "pocket",
+      "doorTitle": {
+        "en": "Everyday Technologies",
+        "es": "Tecnologías Cotidianas",
+        "ar": "تقنيات يومية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Jessour Mountain Terraces & INM Craft",
+        "es": "Terrazas jessour, medina e INM",
+        "ar": "جسور مطماطة الجبلية والمعهد التونسي للأرصاد"
+      },
+      "chipTitle": {
+        "en": "Keep Tunis Metro Leger cards, clinics, and oases calm off-grid",
+        "es": "Metro ligero de Túnez, clínicas y oasis firmes sin conexión",
+        "ar": "استمرار المترو الخفيف والعيادات والواحات هادئة دون شبكة"
+      },
+      "title": {
+        "en": "TGM Tickets & Oasis Clinics: quiet outage buffer",
+        "es": "Tranvía TGM y clínicas: respaldo sin red",
+        "ar": "تذاكر المترو والعيادات: سند وقت الانقطاع"
+      },
+      "summary": {
+        "en": "Tunis Metro Leger and TGM rail speed northern commutes daily, while August heatwaves and interior cloudbursts strain rural lines.",
+        "es": "Metro ligero y tren TGM agilizan el norte — mientras olas de calor agosteñas y tormentas prueban redes interiores.",
+        "ar": "يُسرّع المترو الخفيف وقطار الضواحي التنقل يومياً — بينما تضغط موجات حر الصيف وعواصف الداخل على الخطوط."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Daily resilience mixes physical transit cards, Dinar banknotes, neighborhood clinic batteries, and shaded Medina stone vaults.",
+        "es": "La rutina diaria combina tarjetas y boletos físicos, billetes TND, clínicas con batería solar y bóvedas frescas de medina.",
+        "ar": "تمزج المرونة اليومية بين بطاقات وتذاكر النقل المادية والدينار التونسي وبطاريات العيادات وعمارة المدينة العتيقة الظليلة."
+      },
+      "shadowTag": "Dependence",
+      "binding": {
+        "primary": "t_half",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "Physical Metro Leger cards, TND notes, and solar health posts",
+          "es": "Boletos físicos de Metro ligero, dinares TND y frío solar en centros médicos",
+          "ar": "تذاكر المترو الخفيف المادية والدينار النقدي والتبريد الشمسي بالعيادات"
+        },
+        "safeguardChecklistIdx": 0
+      },
+      "atlasRefs": [
+        "SC-19",
+        "SC-20"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto boards the Tunis-La Marsa TGM rail with a paper stub while a Tataouine clinic keeps insulin chilled smoothly on solar panels.",
+          "es": "Toto toma el tren TGM hacia La Marsa con boleto impreso mientras en Tataouine enfrían insulina con placas solares.",
+          "ar": "يركب توتو قطار المرسى بتذكرة ورقية فيما تحفظ عيادة في تطاوين الأنسولين مبرداً بالطاقة الشمسية بثبات."
+        },
+        "totoLine": {
+          "en": "Toto: Paper TGM stubs & Tataouine solar held.",
+          "es": "Toto: Boletos TGM y frío solar respondieron firme.",
+          "ar": "توتو: التذاكر الورقية والتبريد الشمسي صمدا بثبات."
+        },
+        "transcript": {
+          "en": "Toto boards the Tunis-La Marsa TGM rail with a paper stub while a Tataouine clinic keeps insulin chilled smoothly on solar panels.",
+          "es": "Toto toma el tren TGM hacia La Marsa con boleto impreso mientras en Tataouine enfrían insulina con placas solares.",
+          "ar": "يركب توتو قطار المرسى بتذكرة ورقية فيما تحفظ عيادة في تطاوين الأنسولين مبرداً بالطاقة الشمسية بثبات."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "App-only transit barcodes and cloud-tethered clinic cards stall shoppers whenever coastal storms or summer loads trip towers.",
+          "es": "Boletos solo móviles y fichas médicas solo en nube detienen traslados cuando tormentas o picos estivales cortan red.",
+          "ar": "تُعطّل التذاكر الهاتفية والملفات السحابية وحدها التنقل والعلاج متى أثّرت العواصف أو أحمال الصيف على الشبكة."
+        },
+        "transcript": {
+          "en": "App-only transit barcodes and cloud-tethered clinic cards stall shoppers whenever coastal storms or summer loads trip towers.",
+          "es": "Boletos solo móviles y fichas médicas solo en nube detienen traslados cuando tormentas o picos estivales cortan red.",
+          "ar": "تُعطّل التذاكر الهاتفية والملفات السحابية وحدها التنقل والعلاج متى أثّرت العواصف أو أحمال الصيف على الشبكة."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do Tunis suburbs, Sfax markets, and Tataouine desert clinics keep rail and care moving steadily during grid dips?",
+          "es": "¿Cómo mantienen barrios de Túnez, mercados de Sfax y clínicas en Tataouine transporte y cuidado activos ante cortes?",
+          "ar": "كيف تحافظ ضواحي تونس وأسواق صفاقس وعيادات تطاوين على النقل والرعاية الصحية مستمرة وقت الانقطاع؟"
+        },
+        "transcript": {
+          "en": "How do Tunis suburbs, Sfax markets, and Tataouine desert clinics keep rail and care moving steadily during grid dips?",
+          "es": "¿Cómo mantienen barrios de Túnez, mercados de Sfax y clínicas en Tataouine transporte y cuidado activos ante cortes?",
+          "ar": "كيف تحافظ ضواحي تونس وأسواق صفاقس وعيادات تطاوين على النقل والرعاية الصحية مستمرة وقت الانقطاع؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Preserve paper-and-chip Metro Leger/TGM tickets alongside Tunisian Dinar cash daily.",
+              "es": "Mantener boletos y tarjetas físicas de Metro/TGM junto a aceptación diaria de dinares TND.",
+              "ar": "الإبقاء على تذاكر وبطاقات المترو المادية وقبول أوراق الدينار التونسي النقدية."
+            },
+            "light": "Fairness",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Equip interior and desert health dispensaries from Siliana to Tataouine with solar storage.",
+              "es": "Dotar dispensarios interiores de Siliana a Tataouine con baterías solares y registros en papel.",
+              "ar": "تزويد المستوصفات الداخلية والجنوبية ببطاريات شمسية وسجلات ورقية مساندة."
+            },
+            "light": "Capability",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Preserve shaded stone medina water cooling and battery FM weather radios in heatwaves.",
+              "es": "Conservar frescor pasivo de bóvedas de medina y radios FM a pilas ante olas de calor.",
+              "ar": "صون التبريد الطبيعي لعمارة المدن العتيقة وأجهزة الراديو بالبطاريات في موجات الحر."
+            },
+            "light": "Foresight",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Offline rail stubs paired with shaded stone medina architecture and solar desert clinics carry both coast and Sahara calmly.",
+          "es": "Boletos físicos junto a frescor tradicional de medina y clínicas solares llevan en calma costa y sur.",
+          "ar": "تجمع التذاكر المادية وعمارة المدينة الظليلة والعيادات الشمسية بالجنوب راحة الساحل والصحراء معاً."
+        },
+        "actionCardTitle": {
+          "en": "Check health readiness & extreme-heat habits",
+          "es": "Lleva dinares menores, cartilla médica y avisa ante calor",
+          "ar": "احتفظ بالنقد الصغير والملف الطبي وتابع تنبيهات الحر"
+        },
+        "actionCardStep": {
+          "en": "Check heat and storm alerts at meteo.tn alongside primary health guidance at who.int/countries/tun.",
+          "es": "Combina avisos de calor y tormenta en meteo.tn con guías de salud comunitaria en who.int/countries/tun.",
+          "ar": "اجمع متابعة تنبيهات الحر والعواصف في meteo.tn مع الإرشادات الصحية في who.int/countries/tun."
+        },
+        "pledgeLabel": {
+          "en": "I'll back physical rail tickets & interior clinic solar",
+          "es": "Apoyaré boletos físicos y energía solar en clínicas rurales",
+          "ar": "سأدعم تذاكر السكك المادية والطاقة الشمسية بالعيادات الريفية"
+        },
+        "transcript": {
+          "en": "Offline rail stubs paired with shaded stone medina architecture and solar desert clinics carry both coast and Sahara calmly.",
+          "es": "Boletos físicos junto a frescor tradicional de medina y clínicas solares llevan en calma costa y sur.",
+          "ar": "تجمع التذاكر المادية وعمارة المدينة الظليلة والعيادات الشمسية بالجنوب راحة الساحل والصحراء معاً."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Urban Metro Leger networks, rural public health dispensaries, and solar desert energy projects operate across governorates today.",
+          "es": "Red de Metro ligero, dispensarios rurales públicos y proyectos solares operan hoy en todas las gobernaciones.",
+          "ar": "تعمل شبكة المترو الخفيف والمستوصفات الريفية العامة ومشاريع الطاقة الشمسية عبر الولايات اليوم."
+        },
+        "observedMetric": null,
+        "source": "WHO Tunisia Primary Clinic Network",
+        "sourceUrl": "https://www.who.int/countries/tun",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "WHO Tunisia Primary Clinic Network",
+          "url": "https://www.who.int/countries/tun",
+          "note": "Supporting primary healthcare clinic continuity across all twenty-four regions."
+        },
+        {
+          "title": "INM Summer Heat & Cold Warnings",
+          "url": "https://www.meteo.tn/",
+          "note": "Alerting municipalities and transit teams ahead of extreme peaks."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Tunisia civic & scholarly review",
+        "es": "Abierto a revisión cívica en Tunisia",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Tunisia"
+      },
+      "status": "review_open"
+    },
+    "epic": {
+      "id": "tun-epic",
+      "door": "epic",
+      "icon": "eye",
+      "doorTitle": {
+        "en": "Transformative Powers",
+        "es": "Poderes Transformadores",
+        "ar": "قدرات تحولية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Jessour Mountain Terraces & INM Craft",
+        "es": "Terrazas jessour, medina e INM",
+        "ar": "جسور مطماطة الجبلية والمعهد التونسي للأرصاد"
+      },
+      "chipTitle": {
+        "en": "Connect olive-harissa co-ops, coders, and solar craft fairly",
+        "es": "Unir cooperativas de olivo y harissa, jóvenes tech y oficios solares",
+        "ar": "ربط تعاونيات الزيتون والهريسة والشباب التقني بإنصاف"
+      },
+      "title": {
+        "en": "Tozeur Co-ops & Youth Tech: shared clean growth",
+        "es": "Cooperativas y jóvenes técnicos: avance justo",
+        "ar": "التعاونيات والشباب التقني: نمو نظيف مشترك"
+      },
+      "summary": {
+        "en": "University software engineers in Tunis and Sfax work alongside Sahel olive oil mills, Nabeul harissa-ceramic artisans, and Gabes oasis farms.",
+        "es": "Ingenieros en Túnez y Sfax conviven con almazaras del Sahel, ceramistas en Nabeul y agricultores en Gabes.",
+        "ar": "يعمل مهندسو البرمجيات في تونس وصفاقس إلى جانب معاصر الزيتون وخزافي نابل ومزارعي واحات قابس."
+      },
+      "honestyLabel": "Possible soon",
+      "honestyNote": {
+        "en": "Regional Coverage (2 of 4 baseline pillars); solar cold-water engineering plus transparent Arabic-French appeals grow dignified jobs.",
+        "es": "Cobertura regional (2 de 4 pilares base); frío solar hídrico y apelación clara árabe-francés fortalecen empleo digno.",
+        "ar": "تغطية إقليمية (ركيزتان من أربع)؛ ويدعم التدريب الشمسي المائي والطعون الواضحة بالعربية والفرنسية فرص العمل الكريمة."
+      },
+      "shadowTag": "Control",
+      "binding": {
+        "primary": "p8_post_labor",
+        "secondary": "governance",
+        "dependencyLabel": {
+          "en": "Readable Arabic & French work appeals plus olive-solar technical labs",
+          "es": "Revisión clara en árabe y francés en apps más oficios agrícolas solares",
+          "ar": "مراجعة واضحة بالعربية والفرنسية في التطبيقات مقترنة بتدريب الطاقة والزراعة"
+        },
+        "safeguardChecklistIdx": 4
+      },
+      "atlasRefs": [
+        "SC-09",
+        "SC-12"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto watches a Kairouan olive co-op inspect solar wastewater reuse tanks designed cleanly with Sfax engineering students.",
+          "es": "Toto ve a una cooperativa olivarera de Kairuán probar tanques solares de reuso diseñados con estudiantes de Sfax.",
+          "ar": "يشاهد توتو تعاونية زيتون في القيروان تفحص أحواض إعادة استخدام المياه بالطاقة الشمسية صُممت مع طلبة هندسة صفاقس."
+        },
+        "totoLine": {
+          "en": "Toto: Sfax youth & olive mills saved scarce water.",
+          "es": "Toto: Estudiantes de Sfax y almazaras cuidaron agua.",
+          "ar": "توتو: طلبة صفاقس ومعاصر الزيتون صانوا المياه الشحيحة."
+        },
+        "transcript": {
+          "en": "Toto watches a Kairouan olive co-op inspect solar wastewater reuse tanks designed cleanly with Sfax engineering students.",
+          "es": "Toto ve a una cooperativa olivarera de Kairuán probar tanques solares de reuso diseñados con estudiantes de Sfax.",
+          "ar": "يشاهد توتو تعاونية زيتون في القيروان تفحص أحواض إعادة استخدام المياه بالطاقة الشمسية صُممت مع طلبة هندسة صفاقس."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Opaque delivery-app bans and closed automated banking scorings cut off independent youths and small artisan exporters silently.",
+          "es": "Bloqueos automáticos de reparto y filtros bancarios opacos cierran salidas a jóvenes y artesanos sin diálogo.",
+          "ar": "تُغلق قرارات الحظر الآلي وتصنيفات التمويل المغلقة الفرص أمام الشباب والحرفيين الصغار دون حوار واضح."
+        },
+        "transcript": {
+          "en": "Opaque delivery-app bans and closed automated banking scorings cut off independent youths and small artisan exporters silently.",
+          "es": "Bloqueos automáticos de reparto y filtros bancarios opacos cierran salidas a jóvenes y artesanos sin diálogo.",
+          "ar": "تُغلق قرارات الحظر الآلي وتصنيفات التمويل المغلقة الفرص أمام الشباب والحرفيين الصغار دون حوار واضح."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How can Tunisia link public engineering graduates with interior olive mills, oasis co-ops, and coastal artisans fairly?",
+          "es": "¿Cómo conecta Túnez graduados de ingeniería pública con almazaras del interior, oasis y artesanos costeros?",
+          "ar": "كيف تربط تونس خريجي الهندسة العامة بمعاصر الزيتون الداخلية وتعاونيات الواحات والحرفيين الساحليين بإنصاف؟"
+        },
+        "transcript": {
+          "en": "How can Tunisia link public engineering graduates with interior olive mills, oasis co-ops, and coastal artisans fairly?",
+          "es": "¿Cómo conecta Túnez graduados de ingeniería pública con almazaras del interior, oasis y artesanos costeros?",
+          "ar": "كيف تربط تونس خريجي الهندسة العامة بمعاصر الزيتون الداخلية وتعاونيات الواحات والحرفيين الساحليين بإنصاف؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Expand vocational workshops in solar desalination, olive water-reuse, and clean cold rooms.",
+              "es": "Ampliar formación técnica en desalación solar, reuso hídrico en almazaras y frío limpio.",
+              "ar": "توسيع الورش المهنية في التحلية الشمسية وتدوير مياه المعاصر والتبريد النظيف."
+            },
+            "light": "Capability",
+            "shadow": "Power"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Enforce plain Arabic and French written appeals inside freelance, delivery, and bank tools.",
+              "es": "Exigir explicación escrita clara en árabe y francés en plataformas laborales y crédito.",
+              "ar": "إلزام التفسير المكتوب الواضح بالعربية والفرنسية في منصات العمل والمصارف."
+            },
+            "light": "Clarity",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Back rural women's harissa and carpet guilds owning export pricing and labels directly.",
+              "es": "Respaldar cooperativas femeninas de harissa y tejidos dueñas directas de precios y marca.",
+              "ar": "دعم تعاونيات النساء في الهريسة والنسيج لامتلاك التسعير والعلامة التجارية مباشرة."
+            },
+            "light": "Fairness",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "When engineering graduates design solar wastewater filters straight with Kairouan olive mills and women's guilds, all regions gain.",
+          "es": "Cuando ingenieros crean filtros solares directamente con almazaras de Kairuán y gremios locales, todo el país gana.",
+          "ar": "حين يصمّم المهندسون مرشحات شمسية مباشرة مع معاصر القيروان وتعاونيات النساء يربح كل الإقليم."
+        },
+        "actionCardTitle": {
+          "en": "Explore INS regional jobs & agro outlooks",
+          "es": "Explora indicadores laborales INS y clima agrícola INM",
+          "ar": "استكشف مؤشرات العمل في INS والتوقعات الزراعية"
+        },
+        "actionCardStep": {
+          "en": "Inspect provincial graduate skills and cooperative data at ins.tn alongside planting rain series at meteo.tn.",
+          "es": "Consulta datos provinciales de formación y empleo en ins.tn junto a lluvias estacionales en meteo.tn.",
+          "ar": "تصفح بيانات المهارات والتوظيف الإقليمية في ins.tn ومعدلات الأمطار الموسمية في meteo.tn."
+        },
+        "pledgeLabel": {
+          "en": "I'll back local engineering co-ops & clear appeals",
+          "es": "Apoyaré cooperativas locales y apelaciones laborales claras",
+          "ar": "سأدعم التعاونيات الهندسية المحلية والطعون الواضحة"
+        },
+        "transcript": {
+          "en": "When engineering graduates design solar wastewater filters straight with Kairouan olive mills and women's guilds, all regions gain.",
+          "es": "Cuando ingenieros crean filtros solares directamente con almazaras de Kairuán y gremios locales, todo el país gana.",
+          "ar": "حين يصمّم المهندسون مرشحات شمسية مباشرة مع معاصر القيروان وتعاونيات النساء يربح كل الإقليم."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Possible soon",
+        "reason": {
+          "en": "Tunisia's public engineering faculties, traditional olive-oil guilds, and regional agricultural statistics anchor practical talent today.",
+          "es": "Facultades públicas de ingeniería, gremios olivareros y estadística abierta ins.tn sostienen talento técnico hoy.",
+          "ar": "تدعم كليات الهندسة العامة ونقابات الزيتون والإحصاءات الإقليمية المفتوحة المواهب العملية اليوم."
+        },
+        "observedMetric": null,
+        "source": "INS Governorate Labor & Skills",
+        "sourceUrl": "https://www.ins.tn/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "INS Governorate Labor & Skills",
+          "url": "https://www.ins.tn/",
+          "note": "Publishing regional youth education, agriculture, and enterprise statistics."
+        },
+        {
+          "title": "INM Agro-Climate Planning",
+          "url": "https://www.meteo.tn/",
+          "note": "Guiding olive, citrus, and date cooperatives on storm and heat timing."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Tunisia civic & scholarly review",
+        "es": "Abierto a revisión cívica en Tunisia",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Tunisia"
+      },
+      "status": "review_open"
+    },
+    "movie": {
+      "id": "tun-movie",
+      "door": "movie",
+      "icon": "frame",
+      "doorTitle": {
+        "en": "Culture & Creativity",
+        "es": "Cultura y Creatividad",
+        "ar": "الثقافة والإبداع"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Jessour Mountain Terraces & INM Craft",
+        "es": "Terrazas jessour, medina e INM",
+        "ar": "جسور مطماطة الجبلية والمعهد التونسي للأرصاد"
+      },
+      "chipTitle": {
+        "en": "Guard Sejnane earthen pottery, Andalusi Malouf, and Kairouan lore",
+        "es": "Proteger alfarería de Sejnane, maluf andalusí y legado de Kairuán",
+        "ar": "حماية فخار سجنان والمالوف الأندلسي ومخطوطات القيروان"
+      },
+      "title": {
+        "en": "Sejnane Clay & Malouf: women's guild credit",
+        "es": "Barro de Sejnane y maluf: autoría viva",
+        "ar": "فخار سجنان والمالوف: إبداع نسائي موثق"
+      },
+      "summary": {
+        "en": "UNESCO-listed Sejnane hand-shaped women's pottery, Testour Malouf suites, Kairouan manuscripts, and Carthage-Amazigh crafts guard deep memory.",
+        "es": "Alfarería femenina de Sejnane, suites maluf de Testour, códices de Kairuán y oficios del Djerid guardan honda memoria.",
+        "ar": "تحفظ صناعة الفخار اليدوي لنساء سجنان وموسيقى مالوف تستور ومخطوطات القيروان ذاكرة ثقافية راسخة."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Regional Coverage (2 of 4 pillars); naming Sejnane potter cooperatives and Testour music libraries protects makers against extraction.",
+        "es": "Cobertura regional (2 de 4 pilares); citar alfareras de Sejnane y escuelas de Testour protege frente a copias.",
+        "ar": "تغطية إقليمية (ركيزتان من أربع)؛ ويحفظ تسمية فخاريات سجنان ومدارس تستور المبدعات من الاقتباس الصامت."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "discernment",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "Named Sejnane potter communities plus offline music & book archives",
+          "es": "Autoría nominal de alfareras en Sejnane más fonotecas locales de maluf",
+          "ar": "توثيق أسماء فخاريات سجنان مقترناً بأرشيفات محلية للموسيقى والمخطوطات"
+        },
+        "safeguardChecklistIdx": 2
+      },
+      "atlasRefs": [
+        "SC-04",
+        "SC-16"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto watches a Sejnane clay potter sign village origin stamps beside a Testour music teacher archiving handwritten Malouf notebooks.",
+          "es": "Toto ve a una alfarera de Sejnane marcar su sello de origen junto a un maestro de Testour archivar partituras de maluf.",
+          "ar": "يشاهد توتو صانعة فخار في سجنان تضع ختم قريتها بجانب أستاذ في تستور يوثّق دفاتر المالوف المكتوبة يدوياً."
+        },
+        "totoLine": {
+          "en": "Toto: Sejnane clay & Malouf kept town origin.",
+          "es": "Toto: Sejnane y maluf conservaron su origen real.",
+          "ar": "توتو: حفظ فخار سجنان والمالوف أصولهما المحلية."
+        },
+        "transcript": {
+          "en": "Toto watches a Sejnane clay potter sign village origin stamps beside a Testour music teacher archiving handwritten Malouf notebooks.",
+          "es": "Toto ve a una alfarera de Sejnane marcar su sello de origen junto a un maestro de Testour archivar partituras de maluf.",
+          "ar": "يشاهد توتو صانعة فخار في سجنان تضع ختم قريتها بجانب أستاذ في تستور يوثّق دفاتر المالوف المكتوبة يدوياً."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Automated ceramic templates and stock audio platforms imitate Sejnane clay motifs and Malouf suites without crediting Tunisian towns.",
+          "es": "Plantillas cerámicas y bancos sonoros imitan formas de Sejnane y suites maluf sin nombrar ni retribuir pueblos reales.",
+          "ar": "تُقلد قوالب خارجية أشكال فخار سجنان ومقامات المالوف دون ذكر البلدات التونسية أو مكافأتها."
+        },
+        "transcript": {
+          "en": "Automated ceramic templates and stock audio platforms imitate Sejnane clay motifs and Malouf suites without crediting Tunisian towns.",
+          "es": "Plantillas cerámicas y bancos sonoros imitan formas de Sejnane y suites maluf sin nombrar ni retribuir pueblos reales.",
+          "ar": "تُقلد قوالب خارجية أشكال فخار سجنان ومقامات المالوف دون ذكر البلدات التونسية أو مكافأتها."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do Tunisian women potters, Testour musicians, and regional libraries preserve living heritage with real origin pride?",
+          "es": "¿Cómo preservan alfareras, músicos de Testour y bibliotecas tunecinas su patrimonio vivo con orgullo de origen?",
+          "ar": "كيف تحافظ فخاريات سجنان وموسيقيو تستور والمكتبات التونسية على التراث الحي مع الاعتزاز بالأصل؟"
+        },
+        "transcript": {
+          "en": "How do Tunisian women potters, Testour musicians, and regional libraries preserve living heritage with real origin pride?",
+          "es": "¿Cómo preservan alfareras, músicos de Testour y bibliotecas tunecinas su patrimonio vivo con orgullo de origen?",
+          "ar": "كيف تحافظ فخاريات سجنان وموسيقيو تستور والمكتبات التونسية على التراث الحي مع الاعتزاز بالأصل؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Preserve printed Malouf notebooks, Kairouan manuscripts, and oral stories offline in libraries.",
+              "es": "Conservar cuadernos de maluf, manuscritos de Kairuán y relatos orales offline en bibliotecas.",
+              "ar": "حفظ دفاتر المالوف ومخطوطات القيروان والقصص الشفهية في المكتبات محلياً."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Require village guild provenance tags and royalties on Sejnane pottery and Djerid weaving.",
+              "es": "Exigir sello de aldea y regalías justas en alfarería de Sejnane y tejidos tradicionales.",
+              "ar": "اشتراط علامة منشأ القرية والعوائد العادلة لفخار سجنان ومنسوجات الجريد."
+            },
+            "light": "Fairness",
+            "shadow": "Power"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Connect primary schools with living women potters in Sejnane and Nabeul ceramic painters.",
+              "es": "Conectar escuelas con maestras alfareras de Sejnane y ceramistas vivos de Nabeul.",
+              "ar": "ربط طلبة المدارس بفخاريات سجنان وفناني الخزف في نابل."
+            },
+            "light": "Wisdom",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Origin stamps on Sejnane hand-coiled clay alongside Testour library scores keep authentic artistry rooted in its towns.",
+          "es": "Sellos de origen en el barro de Sejnane junto a partituras locales en Testour arraigan el arte en sus pueblos.",
+          "ar": "تحفظ أختام المنشأ لفخار سجنان ونوتات مكتبات تستور أصالةَ الفن متجذراً في بلداته."
+        },
+        "actionCardTitle": {
+          "en": "Credit Sejnane potters & Tunisian cultural houses",
+          "es": "Cita alfareras de Sejnane, Testour y archivos locales",
+          "ar": "انسب التراث لفخاريات سجنان والبيوت الثقافية"
+        },
+        "actionCardStep": {
+          "en": "Tag exact towns and master guilds whenever citing Sejnane pottery, Tunisian harissa, Nabeul tiles, or Malouf suites.",
+          "es": "Menciona ciudades exactas y gremios al compartir alfarería de Sejnane, azulejos de Nabeul o suites maluf.",
+          "ar": "اذكر أسماء البلدات والنقابات بدقة عند نشر تراث فخار سجنان أو خزف نابل أو المالوف."
+        },
+        "pledgeLabel": {
+          "en": "I'll credit Tunisian craft towns & guild masters",
+          "es": "Citaré ciudades artesanas y gremios reales tunecinos",
+          "ar": "سأوثّق أسماء بلدات الحرف والنقابات التونسية"
+        },
+        "transcript": {
+          "en": "Origin stamps on Sejnane hand-coiled clay alongside Testour library scores keep authentic artistry rooted in its towns.",
+          "es": "Sellos de origen en el barro de Sejnane junto a partituras locales en Testour arraigan el arte en sus pueblos.",
+          "ar": "تحفظ أختام المنشأ لفخار سجنان ونوتات مكتبات تستور أصالةَ الفن متجذراً في بلداته."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "UNESCO-honored Sejnane women's pottery skills, Nabeul harissa heritage, and historic Testour music guilds endure today.",
+          "es": "La alfarería femenina de Sejnane reconocida por UNESCO, la harissa y escuelas de Testour perduran hoy activas.",
+          "ar": "تزدهر اليوم مهارات فخار نساء سجنان المسجلة عالمياً وتراث الهريسة ومدارس موسيقى تستور."
+        },
+        "observedMetric": null,
+        "source": "INS Governorate Cultural Atlas",
+        "sourceUrl": "https://www.ins.tn/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "INS Governorate Cultural Atlas",
+          "url": "https://www.ins.tn/",
+          "note": "Documenting regional crafts, public libraries, and rural community life."
+        },
+        {
+          "title": "INM Community Event Planning",
+          "url": "https://www.meteo.tn/",
+          "note": "Supporting outdoor Testour, Kairouan, and Carthage cultural festivals."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Tunisia civic & scholarly review",
+        "es": "Abierto a revisión cívica en Tunisia",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Tunisia"
+      },
+      "status": "review_open"
+    },
+    "world": {
+      "id": "tun-world",
+      "door": "world",
+      "icon": "lamp",
+      "doorTitle": {
+        "en": "Public Good",
+        "es": "Bien Público",
+        "ar": "الصالح العام"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Jessour Mountain Terraces & INM Craft",
+        "es": "Terrazas jessour, medina e INM",
+        "ar": "جسور مطماطة الجبلية والمعهد التونسي للأرصاد"
+      },
+      "chipTitle": {
+        "en": "Restore Matmata Jessour terraces, oases, and Kerkennah shores",
+        "es": "Restaurar terrazas jessour de Matmata, oasis y costas Kerkennah",
+        "ar": "ترميم جسور مطماطة والواحات وشواطئ قرقنة"
+      },
+      "title": {
+        "en": "Jessour & Island Shield: Matmata ridge to Kerkennah",
+        "es": "Escudo jessour e islas: de sierra a Kerkennah",
+        "ar": "درع الجسور والجزر: من مطماطة إلى قرقنة"
+      },
+      "summary": {
+        "en": "Multi-year central Tunisian drought, flash floods down Matmata ridges, and sea-level erosion on Kerkennah and Djerba islands challenge water and coast.",
+        "es": "Sequía central prolongada, torrentes en sierras de Matmata y erosión marina en Kerkennah y Yerba retan agua y costa.",
+        "ar": "يختبر الجفاف الطويل في الوسط وسيول جبال مطماطة وتعرية الشواطئ في قرقنة وجربة أمنَ المياه والسواحل."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Regional Coverage (2 of 4 pillars); maintaining traditional stone Jessour check-dams, olive terraces, and island seagrass dunes protects.",
+        "es": "Cobertura regional (2 de 4 pilares); cuidar muros jessour de piedra, olivares y posidonia insular protege tierra y mar.",
+        "ar": "تغطية إقليمية (ركيزتان من أربع)؛ وتحمي صيانة الجسور الحجرية ومدرجات الزيتون وأعشاب البحر الساحلية البر والبحر."
+      },
+      "shadowTag": "Speed",
+      "binding": {
+        "primary": "infrastructure",
+        "secondary": "t_half",
+        "dependencyLabel": {
+          "en": "Matmata dry-stone Jessour dams plus Posidonia island shore care",
+          "es": "Diques jessour de piedra seca más praderas posidonia frente a erosión",
+          "ar": "سدود الجسور الحجرية الجافة في مطماطة مقترنة بحماية أعشاب البحر الساحلية"
+        },
+        "safeguardChecklistIdx": 1
+      },
+      "atlasRefs": [
+        "SC-14",
+        "SC-25"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto inspects a dry-stone Jessour dam in Matmata holding autumn storm runoff smoothly beside a coastal Kerkennah Posidonia dune reef.",
+          "es": "Toto revisa un dique jessour en Matmata reteniendo lluvia otoñal junto a dunas marinas con posidonia en Kerkennah.",
+          "ar": "يتفقد توتو سداً حجرياً في مطماطة يحتجز سيول الخريف برفق بجوار شاطئ تحميه أعشاب البوسيدونيا في قرقنة."
+        },
+        "totoLine": {
+          "en": "Toto: Jessour stones held soil & island reefs.",
+          "es": "Toto: Muros jessour guardaron suelo y costa.",
+          "ar": "توتو: جسور الحجر حفظت التربة والشعاب الجزرية."
+        },
+        "transcript": {
+          "en": "Toto inspects a dry-stone Jessour dam in Matmata holding autumn storm runoff smoothly beside a coastal Kerkennah Posidonia dune reef.",
+          "es": "Toto revisa un dique jessour en Matmata reteniendo lluvia otoñal junto a dunas marinas con posidonia en Kerkennah.",
+          "ar": "يتفقد توتو سداً حجرياً في مطماطة يحتجز سيول الخريف برفق بجوار شاطئ تحميه أعشاب البوسيدونيا في قرقنة."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Neglecting hillside stone Jessour repairs or dredging coastal seagrass leaves dryland farms washed out and islands eroding fast.",
+          "es": "Descuidar diques jessour serranos o dragar posidonia costera erosiona fincas secas y playas insulares con rapidez.",
+          "ar": "يُسرّع إهمال صيانة الجسور الجبلية أو جرف الأعشاب البحرية انجراف المزارع الجافة وتآكل الجزر الساحلية."
+        },
+        "transcript": {
+          "en": "Neglecting hillside stone Jessour repairs or dredging coastal seagrass leaves dryland farms washed out and islands eroding fast.",
+          "es": "Descuidar diques jessour serranos o dragar posidonia costera erosiona fincas secas y playas insulares con rapidez.",
+          "ar": "يُسرّع إهمال صيانة الجسور الجبلية أو جرف الأعشاب البحرية انجراف المزارع الجافة وتآكل الجزر الساحلية."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do dry Dahar villages and low Kerkennah islands store brief autumn rains and soften rising Mediterranean swells?",
+          "es": "¿Cómo almacenan aldeas secas del Dahar e islas bajas de Kerkennah lluvias breves y frenan el oleaje marino?",
+          "ar": "كيف تخزن قرى الظاهر الجافة وجزر قرقنة المنخفضة أمطار الخريف القصيرة وتخفف أمواج المتوسط؟"
+        },
+        "transcript": {
+          "en": "How do dry Dahar villages and low Kerkennah islands store brief autumn rains and soften rising Mediterranean swells?",
+          "es": "¿Cómo almacenan aldeas secas del Dahar e islas bajas de Kerkennah lluvias breves y frenan el oleaje marino?",
+          "ar": "كيف تخزن قرى الظاهر الجافة وجزر قرقنة المنخفضة أمطار الخريف القصيرة وتخفف أمواج المتوسط؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Repair stone Jessour retention walls across southern dry wadis trapping rain soil.",
+              "es": "Reparar muros tradicionales jessour en wadis secos del sur reteniendo agua y suelo.",
+              "ar": "ترميم الجدران الحجرية الجسور في أودية الجنوب لحجز المياه والتربة الخصبة."
+            },
+            "light": "Foresight",
+            "shadow": "Speed"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Protect Posidonia coastal seagrass meadows softening wave erosion around Kerkennah & Djerba.",
+              "es": "Proteger praderas marinas de posidonia frenando la erosión de olas en Kerkennah y Yerba.",
+              "ar": "حماية مروج البوسيدونيا البحرية الكاسرة لتآكل الأمواج حول قرقنة وجربة."
+            },
+            "light": "Capability",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Pair municipal olive-zone rain capture with early INM flash-flood advisories.",
+              "es": "Unir captación vecinal de lluvia en olivares con alertas tempranas en meteo.tn.",
+              "ar": "الربط بين حصاد الأمطار في بساتين الزيتون وتنبيهات السيول المبكرة في meteo.tn."
+            },
+            "light": "Fairness",
+            "shadow": "Control"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Hand-stacked Jessour walls capturing scarce rain inland alongside healthy Posidonia reefs offshore guard Tunisia ridge to reef.",
+          "es": "Muros jessour captando lluvia en tierra junto a praderas marinas sanas protegen Túnez de monte a isla.",
+          "ar": "تحمي الجدران الحجرية الحاصدة للمطر في الداخل ومروج البحر السليمة في الساحل تونس من الجبال إلى الجزر."
+        },
+        "actionCardTitle": {
+          "en": "Track INM alerts & water resilience data",
+          "es": "Sigue alertas de lluvia INM y cifras hídricas INS",
+          "ar": "تابع تنبيهات الأمطار في INM وإحصاءات المياه في INS"
+        },
+        "actionCardStep": {
+          "en": "Check coastal swell and inland torrent warnings at meteo.tn alongside regional infrastructure tracking via ins.tn.",
+          "es": "Consulta avisos de marejada y torrentes en meteo.tn junto a cifras regionales en ins.tn.",
+          "ar": "راجع تحذيرات الأمواج والسيول في meteo.tn ومتابعة البنية التحتية في ins.tn."
+        },
+        "pledgeLabel": {
+          "en": "I'll support Jessour terraces & Posidonia shores",
+          "es": "Apoyaré muros jessour del sur y praderas marinas",
+          "ar": "سأدعم مدرجات الجسور الحجرية وحماية الأعشاب البحرية"
+        },
+        "transcript": {
+          "en": "Hand-stacked Jessour walls capturing scarce rain inland alongside healthy Posidonia reefs offshore guard Tunisia ridge to reef.",
+          "es": "Muros jessour captando lluvia en tierra junto a praderas marinas sanas protegen Túnez de monte a isla.",
+          "ar": "تحمي الجدران الحجرية الحاصدة للمطر في الداخل ومروج البحر السليمة في الساحل تونس من الجبال إلى الجزر."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Matmata-Tataouine Jessour conservation, Posidonia reef protection, and INM coastal monitoring anchor environmental balance today.",
+          "es": "Conservación de jessour en Matmata-Tataouine, cuidado marino y vigilancia INM sostienen hoy el equilibrio.",
+          "ar": "تدعم صيانة جسور مطماطة وتطاوين وحماية السواحل ورصد INM التوازن البيئي اليوم."
+        },
+        "observedMetric": null,
+        "source": "INM Marine & Valley Warnings",
+        "sourceUrl": "https://www.meteo.tn/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "INM Marine & Valley Warnings",
+          "url": "https://www.meteo.tn/",
+          "note": "Guiding island ferry safety and inland flash-flood drainage preparation."
+        },
+        {
+          "title": "INS Agriculture & Regional Water",
+          "url": "https://www.ins.tn/",
+          "note": "Monitoring regional water stress, olive resilience, and rural infrastructure."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Tunisia civic & scholarly review",
+        "es": "Abierto a revisión cívica en Tunisia",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Tunisia"
+      },
+      "status": "review_open"
+    }
+  }
+}

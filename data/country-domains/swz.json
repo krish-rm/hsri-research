@@ -1,0 +1,976 @@
+{
+  "iso": "SWZ",
+  "countryName": "Eswatini",
+  "countryTradition": {
+    "traditionLabel": {
+      "en": "Malolotja Watersheds, Lutsango Reed Craft & Marula",
+      "es": "Cuencas de Malolotja, cestería Lutsango y marula",
+      "ar": "مستجمعات مالولوتجا وحرف لوتسانغو وزيت المارولا"
+    },
+    "era": "living",
+    "originRegion": {
+      "en": "Eswatini",
+      "es": "Eswatini",
+      "ar": "إسواتيني"
+    },
+    "originNote": {
+      "en": "Eswatini pairs Malolotja and Lubombo mountain watersheds, Lutsango lutindzi grass weaving, and women's marula co-ops with WHO, UNESCO, and World Bank baselines.",
+      "es": "Eswatini une cuencas serranas de Malolotja y Lubombo, cestería Lutsango en junco y cooperativas de marula con OMS, UNESCO y Banco Mundial.",
+      "ar": "تجمع إسواتيني مستجمعات مالولوتجا ولوبومبو وحياكة حشائش لوتسانغو وتعاونيات المارولا مع الصحة واليونسكو والبنك الدولي."
+    },
+    "sources": [
+      {
+        "title": "World Bank Eswatini Country Profile",
+        "url": "https://www.worldbank.org/en/country/eswatini",
+        "note": "Documenting agriculture, rural water resilience, clean energy, and local enterprise."
+      },
+      {
+        "title": "WHO Eswatini Health Overview",
+        "url": "https://www.who.int/countries/swz",
+        "note": "Supporting clinic vaccine cold chains, drinking water, and community health literacy."
+      },
+      {
+        "title": "UNESCO Eswatini Culture & Nature",
+        "url": "https://www.unesco.org/en/countries/sz",
+        "note": "Advancing living cultural heritage, Malolotja ecology, and mother-tongue schooling."
+      }
+    ]
+  },
+  "domains": {
+    "mysteries": {
+      "id": "swz-mysteries",
+      "door": "mysteries",
+      "icon": "chalkboard",
+      "doorTitle": {
+        "en": "Open Problems",
+        "es": "Problemas Abiertos",
+        "ar": "مشكلات مفتوحة"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Malolotja Watersheds, Lutsango Reed Craft & Marula",
+        "es": "Cuencas de Malolotja, cestería Lutsango y marula",
+        "ar": "مستجمعات مالولوتجا وحرف لوتسانغو وزيت المارولا"
+      },
+      "chipTitle": {
+        "en": "Verify Lowveld drought, cyclones & WHO-WB data",
+        "es": "Validar sequía Lowveld, ciclones y datos OMS-BM",
+        "ar": "التحقق من جفاف لوفيلد والأعاصير وبيانات الصحة والبنك الدولي"
+      },
+      "title": {
+        "en": "Lowveld Dry Spells, Malolotja & Cyclones: verify",
+        "es": "Estiaje en Lowveld, lluvias en Malolotja y datos",
+        "ar": "جفاف لوفيلد وأمطار مالولوتجا والأعاصير: تحقق أولاً"
+      },
+      "summary": {
+        "en": "Heavy subtropical storms sweeping the Lubombo ridge alongside prolonged dry spells across the Lowveld demand calm verified updates.",
+        "es": "Fuertes tormentas desde los montes Lubombo junto a sequías en el Lowveld exigen información verificada con serenidad.",
+        "ar": "تتطلب العواصف الاستوائية عبر مرتفعات لوبومبو مع موجات الجفاف في لوفيلد تحديثاتٍ هادئة وموثقة."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Regional Coverage (1 of 4 baseline pillars tracked in Eswatini); comprehensive empirical readiness awaits testing.",
+        "es": "Cobertura regional (1 de 4 pilares base observados en Eswatini); la evaluación integral aguarda pruebas.",
+        "ar": "تغطية إقليمية (ركيزة واحدة من أربع في إسواتيني)؛ والتقييم التجريبي الشامل ينتظر الدراسة الكاملة."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "discernment",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "World Bank & WHO Eswatini briefs plus *tinkhundla* & siSwati radio",
+          "es": "Informes BM y OMS junto a boletines locales en siswati",
+          "ar": "تقارير البنك الدولي والصحة مع إذاعات السيسواتي"
+        },
+        "safeguardChecklistIdx": 2
+      },
+      "atlasRefs": [
+        "SC-06",
+        "SC-14"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto listens in Siteki as community radio pairs verified clinic water notices with who.int/countries/swz and Lusutfu gauge readings.",
+          "es": "Toto oye en Siteki una radio local unir avisos de agua segura con who.int/countries/swz y lecturas del río Lusutfu.",
+          "ar": "يستمع توتو في سيتيكي لإذاعةٍ تطابق تنبيهات مياه العيادات بمؤشرات منظمة الصحة وقراءات نهر لوسوتفو."
+        },
+        "totoLine": {
+          "en": "Toto: WHO brief & Lusutfu river gauge synced.",
+          "es": "Toto: Nota OMS y nivel del Lusutfu coincidieron.",
+          "ar": "توتو: تطابقت نشرة الصحة ومقياس نهر لوسوتفو."
+        },
+        "transcript": {
+          "en": "Toto listens in Siteki as community radio pairs verified clinic water notices with who.int/countries/swz and Lusutfu gauge readings.",
+          "es": "Toto oye en Siteki una radio local unir avisos de agua segura con who.int/countries/swz y lecturas del río Lusutfu.",
+          "ar": "يستمع توتو في سيتيكي لإذاعةٍ تطابق تنبيهات مياه العيادات بمؤشرات منظمة الصحة وقراءات نهر لوسوتفو."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Recycled cyclone river clips and rumors about dry rural dams spread across town messages faster than official *siSwati* briefs.",
+          "es": "Videos viejos de crecidas y rumores sobre presas secas corren por mensajería antes que los boletines oficiales en siswati.",
+          "ar": "تنتشر مقاطع أعاصير قديمة وشائعات جفاف السدود في الرسائل قبل مراجعة البيانات الرسمية بالسيسواتي."
+        },
+        "transcript": {
+          "en": "Recycled cyclone river clips and rumors about dry rural dams spread across town messages faster than official *siSwati* briefs.",
+          "es": "Videos viejos de crecidas y rumores sobre presas secas corren por mensajería antes que los boletines oficiales en siswati.",
+          "ar": "تنتشر مقاطع أعاصير قديمة وشائعات جفاف السدود في الرسائل قبل مراجعة البيانات الرسمية بالسيسواتي."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do Manzini traders, Big Bend irrigators, and Piggs Peak clinics verify rivers, reservoirs, and health bulletins calmly?",
+          "es": "¿Cómo confirman mercados de Manzini, riegos de Big Bend y clínicas de Piggs Peak ríos, embalses y avisos?",
+          "ar": "كيف يتحقق تجار مانزيني ومزارعو بيغ بيند وعيادات بيغز بيك من الأنهار والخزانات والصحة بهدوء؟"
+        },
+        "transcript": {
+          "en": "How do Manzini traders, Big Bend irrigators, and Piggs Peak clinics verify rivers, reservoirs, and health bulletins calmly?",
+          "es": "¿Cómo confirman mercados de Manzini, riegos de Big Bend y clínicas de Piggs Peak ríos, embalses y avisos?",
+          "ar": "كيف يتحقق تجار مانزيني ومزارعو بيغ بيند وعيادات بيغز بيك من الأنهار والخزانات والصحة بهدوء؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Cross-verify national water, drought, and clinic preparedness briefs at who.int/countries/swz and worldbank.org.",
+              "es": "Contrastar avisos de agua, sequía y red clínica en who.int/countries/swz y worldbank.org/en/country/eswatini.",
+              "ar": "مطابقة بيانات المياه والجفاف وجاهزية العيادات في منظمة الصحة وموقع البنك الدولي لإسواتيني."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Use unesco.org/en/countries/sz cultural and biosphere notes for mountain watershed and heritage verification.",
+              "es": "Consultar notas de biosfera y cultura en unesco.org/en/countries/sz para cuencas altas y patrimonio vivo.",
+              "ar": "الرجوع إلى تقارير اليونسكو للتحقق من المستجمعات الجبلية والموروث الثقافي الحي."
+            },
+            "light": "Wisdom",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Preserve *siSwati* and English community radio updates alongside *tinkhundla* local council noticeboards.",
+              "es": "Conservar avisos radiales en siswati e inglés junto a tablones informativos en cada tinkhundla.",
+              "ar": "صون النشرات الإذاعية بالسيسواتي والإنجليزية بجانب لوحات مجالس تينخوندلا المحلية."
+            },
+            "light": "Foresight",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Official WHO and World Bank baselines paired with *siSwati* radio and *tinkhundla* noticeboards keep storm rumors calm cleanly.",
+          "es": "Boletines oficiales OMS y BM junto a radio en siswati y avisos de tinkhundla frenan rumores climáticos con claridad.",
+          "ar": "تحد بيانات الصحة والبنك الدولي مع إذاعة السيسواتي ولوحات تينخوندلا من ذعر العواصف بفاعلية."
+        },
+        "actionCardTitle": {
+          "en": "Check World Bank & WHO Eswatini briefs",
+          "es": "Consulta informes Banco Mundial y OMS Eswatini",
+          "ar": "تحقق من تقارير البنك الدولي ومنظمة الصحة لإسواتيني"
+        },
+        "actionCardStep": {
+          "en": "Verify health readiness and rural water support on who.int/countries/swz alongside worldbank.org/en/country/eswatini.",
+          "es": "Revisa salud pública y apoyo hídrico en who.int/countries/swz junto a worldbank.org/en/country/eswatini.",
+          "ar": "راجع جاهزية الصحة ودعم المياه الريفية في who.int/countries/swz وموقع البنك الدولي لإسواتيني."
+        },
+        "pledgeLabel": {
+          "en": "I'll verify WHO & World Bank Eswatini briefs first",
+          "es": "Verificaré en OMS y Banco Mundial antes de difundir",
+          "ar": "سأتحقق من تقارير الصحة والبنك الدولي أولاً"
+        },
+        "transcript": {
+          "en": "Official WHO and World Bank baselines paired with *siSwati* radio and *tinkhundla* noticeboards keep storm rumors calm cleanly.",
+          "es": "Boletines oficiales OMS y BM junto a radio en siswati y avisos de tinkhundla frenan rumores climáticos con claridad.",
+          "ar": "تحد بيانات الصحة والبنك الدولي مع إذاعة السيسواتي ولوحات تينخوندلا من ذعر العواصف بفاعلية."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Tinkhundla community noticeboards, *siSwati* radio stations, and Lusutfu basin water teams share updates across four regions today.",
+          "es": "Tablones de tinkhundla, radios en siswati y equipos de cuenca del Lusutfu informan hoy en las cuatro regiones.",
+          "ar": "تعمل لوحات تينخوندلا وإذاعات السيسواتي وفرق حوض لوسوتفو لخدمة الأقاليم الأربعة اليوم."
+        },
+        "observedMetric": null,
+        "source": "WHO Eswatini Health & Water Advisories",
+        "sourceUrl": "https://www.who.int/countries/swz",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "WHO Eswatini Health & Water Advisories",
+          "url": "https://www.who.int/countries/swz",
+          "note": "Tracking rural water sanitation, cholera readiness, and clinic operations."
+        },
+        {
+          "title": "World Bank Eswatini Resilience & Data",
+          "url": "https://www.worldbank.org/en/country/eswatini",
+          "note": "Publishing national agricultural, hydrological, and economic indicators."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Eswatini civic & scholarly review",
+        "es": "Abierto a revisión cívica en Eswatini",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Eswatini"
+      },
+      "status": "review_open"
+    },
+    "gadgets": {
+      "id": "swz-gadgets",
+      "door": "gadgets",
+      "icon": "pocket",
+      "doorTitle": {
+        "en": "Everyday Technologies",
+        "es": "Tecnologías Cotidianas",
+        "ar": "تقنيات يومية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Malolotja Watersheds, Lutsango Reed Craft & Marula",
+        "es": "Cuencas de Malolotja, cestería Lutsango y marula",
+        "ar": "مستجمعات مالولوتجا وحرف لوتسانغو وزيت المارولا"
+      },
+      "chipTitle": {
+        "en": "Keep clinic solar, SZL cash & borehole pumps",
+        "es": "Solar clínico, efectivo SZL y bombas de pozo",
+        "ar": "بقاء شمسية العيادات ونقد الليلانغيني ومضخات الآبار"
+      },
+      "title": {
+        "en": "Clinic Solar, Lilangeni SZL & Boreholes: steady",
+        "es": "Solar clínico, Lilangeni SZL y pozos solares: firmes",
+        "ar": "شمسية العيادات ونقد الليلانغيني ومضخات الآبار: ثبات"
+      },
+      "summary": {
+        "en": "Subtropical storms knocking down Highveld trees and feeder lines make solar clinic coolers, Lilangeni cash, and boreholes essential.",
+        "es": "Tormentas sobre montes Highveld derriban postes, volviendo vitales cámaras solares, efectivo SZL y bombas de pozo.",
+        "ar": "تُسقط العواصف خطوط الشبكة في المرتفعات، ما يجعل التبريد الشمسي بالعيادات ونقد SZL والآبار ضروريةً."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Regional health clinic solar cold chains, Lilangeni (SZL) notes, solar community boreholes, and paper booklets run offline.",
+        "es": "Cámaras solares clínicas, billetes Lilangeni (SZL), bombas solares comunitarias y cartillas impresas funcionan sin red.",
+        "ar": "تعمل سلاسل التبريد الشمسية بالعيادات وأوراق الليلانغيني SZL ومضخات الآبار الشمسية ودفاتر الصحة بلا إنترنت."
+      },
+      "shadowTag": "Dependence",
+      "binding": {
+        "primary": "t_half",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "Rural clinic solar coolers, SZL cash & solar village boreholes",
+          "es": "Frío solar rural, efectivo SZL y bombas solares comunitarias",
+          "ar": "تبريد العيادات الشمسي ونقد SZL ومضخات الآبار القروية"
+        },
+        "safeguardChecklistIdx": 0
+      },
+      "atlasRefs": [
+        "SC-19",
+        "SC-20"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto watches a clinic nurse near Nhlangano check solar battery charge beside tidy rows of chilled pediatric vaccines after a gale.",
+          "es": "Toto ve cerca de Nhlangano revisar baterías solares de la clínica junto a dosis infantiles bien frías tras un temporal.",
+          "ar": "يشاهد توتو ممرضةً قرب نهلانغانو تتفقد بطاريات العيادة الشمسية بجانب لقاحات الأطفال المحفوظة بعد عاصفة."
+        },
+        "totoLine": {
+          "en": "Toto: Clinic solar battery & borehole pump held.",
+          "es": "Toto: Batería solar clínica y bomba de pozo resistieron.",
+          "ar": "توتو: صمدت بطارية العيادة الشمسية ومضخة البئر."
+        },
+        "transcript": {
+          "en": "Toto watches a clinic nurse near Nhlangano check solar battery charge beside tidy rows of chilled pediatric vaccines after a gale.",
+          "es": "Toto ve cerca de Nhlangano revisar baterías solares de la clínica junto a dosis infantiles bien frías tras un temporal.",
+          "ar": "يشاهد توتو ممرضةً قرب نهلانغانو تتفقد بطاريات العيادة الشمسية بجانب لقاحات الأطفال المحفوظة بعد عاصفة."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Fallen lines across steep forest passes stall digital payment apps and cut valley pumping unless batteries and cash sit ready.",
+          "es": "Caídas de líneas en pasos serranos frenan pagos móviles y detienen bombeo si faltan baterías solares y efectivo.",
+          "ar": "يعطل انقطاع الخطوط في الممرات الجبلية الدفع الهاتفي والضخ ما لم تتوفر البطاريات والنقد الورقي."
+        },
+        "transcript": {
+          "en": "Fallen lines across steep forest passes stall digital payment apps and cut valley pumping unless batteries and cash sit ready.",
+          "es": "Caídas de líneas en pasos serranos frenan pagos móviles y detienen bombeo si faltan baterías solares y efectivo.",
+          "ar": "يعطل انقطاع الخطوط في الممرات الجبلية الدفع الهاتفي والضخ ما لم تتوفر البطاريات والنقد الورقي."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do Shiselweni homesteads, Lubombo escarpment clinics, and Manzini workshops keep cold care, water, and trade steady?",
+          "es": "¿Cómo mantienen Shiselweni, clínicas de Lubombo y talleres de Manzini frío vacunal, agua y comercio activo?",
+          "ar": "كيف تحافظ منازل شيسيلويني وعيادات لوبومبو وورش مانزيني على اللقاحات والمياه والتجارة؟"
+        },
+        "transcript": {
+          "en": "How do Shiselweni homesteads, Lubombo escarpment clinics, and Manzini workshops keep cold care, water, and trade steady?",
+          "es": "¿Cómo mantienen Shiselweni, clínicas de Lubombo y talleres de Manzini frío vacunal, agua y comercio activo?",
+          "ar": "كيف تحافظ منازل شيسيلويني وعيادات لوبومبو وورش مانزيني على اللقاحات والمياه والتجارة؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Equip rural clinics across Hhohho, Manzini, Lubombo, and Shiselweni with autonomous solar-battery cold storage.",
+              "es": "Equipar clínicas rurales en Hhohho, Manzini, Lubombo y Shiselweni con cámaras solares autónomas de vacunas.",
+              "ar": "تجهيز العيادات الريفية في هوهو ومانزيني ولوبومبو وشيسيلويني بغرف تبريد شمسية مستقلة."
+            },
+            "light": "Capability",
+            "shadow": "Control"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Keep Lilangeni (SZL) banknotes and printed maternal-child booklets accepted beside phone wallets everywhere.",
+              "es": "Mantener billetes Lilangeni (SZL) y cartillas materno-infantiles impresas válidos junto a pagos telefónicos.",
+              "ar": "إبقاء أوراق الليلانغيني SZL ودفاتر صحة الأم والطفل الورقية مقبولةً مع المحافظ الرقمية."
+            },
+            "light": "Fairness",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Expand community solar borehole pumps, rainwater roof cisterns, and solar homestead produce dryers.",
+              "es": "Ampliar bombas solares comunales de pozo, aljibes pluviales en techos y secadores solares de cosecha.",
+              "ar": "توسيع مضخات الآبار الشمسية المجتمعية وخزانات حصاد أمطار الأسطح ومجففات المحاصيل الشمسية."
+            },
+            "light": "Foresight",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Autonomous solar clinics joined with SZL cash, roof rainwater tanks, and solar boreholes guard families through every gale.",
+          "es": "Clínicas solares autónomas junto a efectivo SZL, aljibes y pozos solares protegen familias ante cualquier temporal.",
+          "ar": "تصون العيادات الشمسية المستقلة مع نقد SZL وخزانات الأمطار ومضخات الآبار الأسرَ خلال العواصف."
+        },
+        "actionCardTitle": {
+          "en": "Keep paper health booklet, SZL cash & rainwater tank",
+          "es": "Conserva cartilla impresa, efectivo SZL y aljibe",
+          "ar": "احتفظ بدفتر الصحة ونقد SZL وخزان المطر"
+        },
+        "actionCardStep": {
+          "en": "Track clinic preparedness on who.int/countries/swz alongside rural water support on worldbank.org/en/country/eswatini.",
+          "es": "Consulta frío clínico en who.int/countries/swz junto a agua rural en worldbank.org/en/country/eswatini.",
+          "ar": "راجع جاهزية العيادات في who.int/countries/swz ودعم المياه الريفية في البنك الدولي لإسواتيني."
+        },
+        "pledgeLabel": {
+          "en": "I'll back rural clinic solar & village solar pumps",
+          "es": "Apoyaré frío solar rural y bombas comunitarias",
+          "ar": "سأدعم شمسية العيادات ومضخات الآبار القروية"
+        },
+        "transcript": {
+          "en": "Autonomous solar clinics joined with SZL cash, roof rainwater tanks, and solar boreholes guard families through every gale.",
+          "es": "Clínicas solares autónomas junto a efectivo SZL, aljibes y pozos solares protegen familias ante cualquier temporal.",
+          "ar": "تصون العيادات الشمسية المستقلة مع نقد SZL وخزانات الأمطار ومضخات الآبار الأسرَ خلال العواصف."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Regional clinic vaccine cold rooms, solar Lowveld water boreholes, and dual SZL cash-plus-phone trade run steadily today.",
+          "es": "Cámaras vacunales solares, pozos solares en el Lowveld y comercio con efectivo SZL funcionan firmes hoy.",
+          "ar": "تعمل غرف تبريد اللقاحات الشمسية وآبار لوفيلد الشمسية والتجارة المزدوجة بنقد SZL اليوم."
+        },
+        "observedMetric": null,
+        "source": "WHO Eswatini Clinic Cold-Chain Readiness",
+        "sourceUrl": "https://www.who.int/countries/swz",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "WHO Eswatini Clinic Cold-Chain Readiness",
+          "url": "https://www.who.int/countries/swz",
+          "note": "Backing reliable clinic refrigeration across all four administrative regions."
+        },
+        {
+          "title": "World Bank Eswatini Rural Water & Solar",
+          "url": "https://www.worldbank.org/en/country/eswatini",
+          "note": "Supporting off-grid solar water pumping and clean community resilience."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Eswatini civic & scholarly review",
+        "es": "Abierto a revisión cívica en Eswatini",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Eswatini"
+      },
+      "status": "review_open"
+    },
+    "epic": {
+      "id": "swz-epic",
+      "door": "epic",
+      "icon": "eye",
+      "doorTitle": {
+        "en": "Transformative Powers",
+        "es": "Poderes Transformadores",
+        "ar": "قدرات تحولية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Malolotja Watersheds, Lutsango Reed Craft & Marula",
+        "es": "Cuencas de Malolotja, cestería Lutsango y marula",
+        "ar": "مستجمعات مالولوتجا وحرف لوتسانغو وزيت المارولا"
+      },
+      "chipTitle": {
+        "en": "Join *Lutsango* guilds, *marula* co-ops & craft tech",
+        "es": "Unir gremios Lutsango, marula y tecnología limpia",
+        "ar": "ربط نقابات لوتسانغو وتعاونيات المارولا والمهارات"
+      },
+      "title": {
+        "en": "*Lutsango* Weavers, *Emaganu* Oils & Youth Skills: rise",
+        "es": "Tejedoras Lutsango, aceite marula y juventud: auge",
+        "ar": "نساجات لوتسانغو وزيوت المارولا ومهارات الشباب: نمو"
+      },
+      "summary": {
+        "en": "Women's *Lutsango* *lutindzi* grass guilds join Mankayane-Siteki *emaganu* (marula) nut co-ops and Manzini-Mbabane clean-tech learners.",
+        "es": "Gremios femeninos lutsango de junco lutindzi se unen a cooperativas de marula y jóvenes técnicos de Manzini y Mbabane.",
+        "ar": "تلتقي نقابات لوتسانغو النسائية لنسج حشائش لوتيندزي بتعاونيات زيت المارولا وشباب التقنية في مانزيني ومباباني."
+      },
+      "honestyLabel": "Possible soon",
+      "honestyNote": {
+        "en": "Regional Coverage (1 of 4 baseline pillars); clear *siSwati* appeals and cold-pressed oil/honey skills lift rural incomes fairly.",
+        "es": "Cobertura regional (1 de 4 pilares); apelación clara en siswati y proceso limpio de marula-miel elevan ingresos.",
+        "ar": "تغطية إقليمية (ركيزة واحدة من أربع)؛ وتدعم مراجعة التظلم بالسيسواتي ومهارات عصر المارولا الدخلَ المحلي."
+      },
+      "shadowTag": "Control",
+      "binding": {
+        "primary": "p8_post_labor",
+        "secondary": "governance",
+        "dependencyLabel": {
+          "en": "Clear *siSwati*-English appeals plus *marula* & solar craft training",
+          "es": "Apelación clara en siswati-inglés más oficio en marula y micro-solar",
+          "ar": "مراجعة واضحة بالسيسواتي والإنجليزية مع مهارات المارولا والشمسية"
+        },
+        "safeguardChecklistIdx": 4
+      },
+      "atlasRefs": [
+        "SC-09",
+        "SC-12"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto watches women in Siteki weigh crisp wild *marula* kernels beside solar oil presses and clear *siSwati*-English pay tickets.",
+          "es": "Toto ve en Siteki pesar nueces de marula junto a prensas solares de aceite y recibos claros en siswati e inglés.",
+          "ar": "يشاهد توتو نساءً في سيتيكي يزنّ لبّ المارولا بجانب معصرة زيتٍ شمسية وبإيصالات دفع واضحة بالسيسواتي."
+        },
+        "totoLine": {
+          "en": "Toto: Solar marula press & clear weight paid fair.",
+          "es": "Toto: Prensa solar de marula y peso claro pagaron justo.",
+          "ar": "توتو: ضمنت المعصرة الشمسية والميزان الواضح أجراً عادلاً."
+        },
+        "transcript": {
+          "en": "Toto watches women in Siteki weigh crisp wild *marula* kernels beside solar oil presses and clear *siSwati*-English pay tickets.",
+          "es": "Toto ve en Siteki pesar nueces de marula junto a prensas solares de aceite y recibos claros en siswati e inglés.",
+          "ar": "يشاهد توتو نساءً في سيتيكي يزنّ لبّ المارولا بجانب معصرة زيتٍ شمسية وبإيصالات دفع واضحة بالسيسواتي."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Opaque delivery-app blocks and sudden cross-border fee freezes lock small weavers and riders out without plain *siSwati* appeals.",
+          "es": "Bloqueos opacos en apps y retenciones repentinas dejan fuera a artesanas y choferes sin apelación clara en siswati.",
+          "ar": "تُقصي قيود التطبيقات الغامضة وتعليق الرسوم الآلي الحرفياتِ والسائقين دون تظلم مفهوم بالسيسواتي."
+        },
+        "transcript": {
+          "en": "Opaque delivery-app blocks and sudden cross-border fee freezes lock small weavers and riders out without plain *siSwati* appeals.",
+          "es": "Bloqueos opacos en apps y retenciones repentinas dejan fuera a artesanas y choferes sin apelación clara en siswati.",
+          "ar": "تُقصي قيود التطبيقات الغامضة وتعليق الرسوم الآلي الحرفياتِ والسائقين دون تظلم مفهوم بالسيسواتي."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How can Eswatini connect *Lutsango* weaving cooperatives, *marula*-honey presses, solar technicians, and clear *siSwati* safeguards?",
+          "es": "¿Cómo conecta Eswatini tejedoras Lutsango, prensas de marula y miel, técnicos solares y salvaguardas en siswati?",
+          "ar": "كيف تصل إسواتيني تعاونيات نسج لوتسانغو ومعاصر المارولا والعسل وفنيي الشمسية بضمانات السيسواتي؟"
+        },
+        "transcript": {
+          "en": "How can Eswatini connect *Lutsango* weaving cooperatives, *marula*-honey presses, solar technicians, and clear *siSwati* safeguards?",
+          "es": "¿Cómo conecta Eswatini tejedoras Lutsango, prensas de marula y miel, técnicos solares y salvaguardas en siswati?",
+          "ar": "كيف تصل إسواتيني تعاونيات نسج لوتسانغو ومعاصر المارولا والعسل وفنيي الشمسية بضمانات السيسواتي؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Expand youth vocational training in solar-cold agro-processing, cold-pressed marula oil, and pump servicing.",
+              "es": "Ampliar formación juvenil en agroproceso solar-frío, prensa fría de marula y mantenimiento de bombas.",
+              "ar": "توسيع تدريب الشباب في التصنيع الغذائي الشمسي وعصر زيت المارولا البارد وصيانة المضخات."
+            },
+            "light": "Capability",
+            "shadow": "Power"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Require readable human appeals in *siSwati* and English across mobile wallets, loans, and craft marketplaces.",
+              "es": "Exigir apelación humana clara en siswati e inglés en billeteras móviles, microcréditos y portales comerciales.",
+              "ar": "إلزام مسارات تظلم بشرية مفهومة بالسيسواتي والإنجليزية في المحافظ والقروض والأسواق الرقمية."
+            },
+            "light": "Clarity",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Back women's *Lutsango* reed-weaving circles, *marula*-honey co-ops, and transparent export weights.",
+              "es": "Apoyar círculos femeninos de cestería Lutsango, cooperativas de marula-miel y básculas abiertas de exportación.",
+              "ar": "دعم دوائر لوتسانغو النسائية لنسج القصب وتعاونيات المارولا والعسل وموازين التصدير الشفافة."
+            },
+            "light": "Fairness",
+            "shadow": "Truth"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Plain *siSwati* appeals joined with solar marula-honey skills and *Lutsango* guilds keep fair craft earnings inside *tinkhundla*.",
+          "es": "Apelaciones claras en siswati junto a oficio solar de marula-miel y gremios Lutsango dejan valor justo en cada tinkhundla.",
+          "ar": "يبقي اقتران وضوح التظلم بالسيسواتي بمهارات المارولا ونقابات لوتسانغو العوائدَ العادلة داخل المجتمعات."
+        },
+        "actionCardTitle": {
+          "en": "Back siSwati-clear appeals & Lutsango-marula co-ops",
+          "es": "Apoya apelación en siswati y cooperativas Lutsango",
+          "ar": "ادعم وضوح التظلم بالسيسواتي وتعاونيات لوتسانغو"
+        },
+        "actionCardStep": {
+          "en": "Consult youth skills, smallholder co-ops, and energy access on worldbank.org/en/country/eswatini and unesco.org/en/countries/sz.",
+          "es": "Consulta empleo juvenil y cooperativas en worldbank.org/en/country/eswatini y unesco.org/en/countries/sz.",
+          "ar": "استكشف بيانات الشباب والتعاونيات والطاقة في موقع البنك الدولي لإسواتيني واليونسكو."
+        },
+        "pledgeLabel": {
+          "en": "I'll support clear siSwati appeals & marula guilds",
+          "es": "Apoyaré apelación clara en siswati y gremios de marula",
+          "ar": "سأدعم وضوح التظلم بالسيسواتي وتعاونيات المارولا"
+        },
+        "transcript": {
+          "en": "Plain *siSwati* appeals joined with solar marula-honey skills and *Lutsango* guilds keep fair craft earnings inside *tinkhundla*.",
+          "es": "Apelaciones claras en siswati junto a oficio solar de marula-miel y gremios Lutsango dejan valor justo en cada tinkhundla.",
+          "ar": "يبقي اقتران وضوح التظلم بالسيسواتي بمهارات المارولا ونقابات لوتسانغو العوائدَ العادلة داخل المجتمعات."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Possible soon",
+        "reason": {
+          "en": "Women's *Lutsango* weaving cooperatives, community *marula* processors, and solar craft workshops operate across Eswatini today.",
+          "es": "Cooperativas femeninas Lutsango, procesadoras comunales de marula y talleres técnicos locales operan hoy.",
+          "ar": "تنشط تعاونيات نسج لوتسانغو ومعالجات المارولا المجتمعية وورش التقنية الشمسية اليوم."
+        },
+        "observedMetric": null,
+        "source": "World Bank Eswatini Smallholder & Women Co-ops",
+        "sourceUrl": "https://www.worldbank.org/en/country/eswatini",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "World Bank Eswatini Smallholder & Women Co-ops",
+          "url": "https://www.worldbank.org/en/country/eswatini",
+          "note": "Supporting agricultural value chains, youth training, and rural craft jobs."
+        },
+        {
+          "title": "UNESCO Eswatini Creative & Craft Guilds",
+          "url": "https://www.unesco.org/en/countries/sz",
+          "note": "Documenting living craft industries and community cultural enterprises."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Eswatini civic & scholarly review",
+        "es": "Abierto a revisión cívica en Eswatini",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Eswatini"
+      },
+      "status": "review_open"
+    },
+    "movie": {
+      "id": "swz-movie",
+      "door": "movie",
+      "icon": "frame",
+      "doorTitle": {
+        "en": "Culture & Creativity",
+        "es": "Cultura y Creatividad",
+        "ar": "الثقافة والإبداع"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Malolotja Watersheds, Lutsango Reed Craft & Marula",
+        "es": "Cuencas de Malolotja, cestería Lutsango y marula",
+        "ar": "مستجمعات مالولوتجا وحرف لوتسانغو وزيت المارولا"
+      },
+      "chipTitle": {
+        "en": "Credit *lutindzi* weave, *makhoyane* bow & *siSwati*",
+        "es": "Citar tejido lutindzi, arco makhoyane y siswati",
+        "ar": "نسبة نسج لوتيندزي وقوس ماخوياني ولغة السيسواتي"
+      },
+      "title": {
+        "en": "*Lutindzi* Baskets, *Makhoyane* Bow & *siSwati*: honored",
+        "es": "Cestos lutindzi, arco makhoyane y siswati: cita",
+        "ar": "سلال لوتيندزي وقوس ماخوياني والسيسواتي: توثيق"
+      },
+      "summary": {
+        "en": "Highveld *lutindzi* spiral grass baskets, resonant *makhoyane* musical bows, and oral *siSwati* praise lore carry named makers.",
+        "es": "Cestos en espiral de junco lutindzi, arcos musicales makhoyane y poesía oral siswati llevan nombres de sus maestras.",
+        "ar": "تحمل سلال حشائش لوتيندزي الحلزونية وآلة ماخوياني الموسيقية والأدب الشفهي بالسيسواتي أسماءَ مبدعاتها."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Explicitly crediting Lobamba-Ngwenya *lutindzi* weavers, *makhoyane* musicians, and *siSwati* storytellers guards living heritage.",
+        "es": "Nombrar a tejedoras lutindzi de Lobamba y Ngwenya, intérpretes de makhoyane y narradores en siswati evita copias.",
+        "ar": "يصون ذكر نساجات لوتيندزي في لوبامبا ونغوينيا وعازفي ماخوياني ورواة السيسواتي التراثَ الحي."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "governance",
+        "secondary": "discernment",
+        "dependencyLabel": {
+          "en": "Open offline *siSwati* readers plus exact weaver-musician credit",
+          "es": "Lectores abiertos en siswati con crédito exacto de maestras y regiones",
+          "ar": "كتيبات سيسواتي مفتوحة مع توثيق الحرفيات والموسيقيين بدقة"
+        },
+        "safeguardChecklistIdx": 3
+      },
+      "atlasRefs": [
+        "SC-16",
+        "SC-17"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto watches Ngwenya basket weavers braid crimson-dyed *lutindzi* grass coils cleanly while adding their homestead and guild tag.",
+          "es": "Toto ve en Ngwenya trenzar espirales teñidas de junco lutindzi añadiendo con orgullo la etiqueta de su taller local.",
+          "ar": "يشاهد توتو نساجاتٍ في نغوينيا يجدلن لفائف حشائش لوتيندزي المصبوغة بإتقان مع إرفاق بطاقة ورشتهن."
+        },
+        "totoLine": {
+          "en": "Toto: Lutindzi weave guild & homestead kept credit.",
+          "es": "Toto: Gremio lutindzi y localidad conservaron cita.",
+          "ar": "توتو: حُفظ توثيق نقابة لوتيندزي واسم المنطقة."
+        },
+        "transcript": {
+          "en": "Toto watches Ngwenya basket weavers braid crimson-dyed *lutindzi* grass coils cleanly while adding their homestead and guild tag.",
+          "es": "Toto ve en Ngwenya trenzar espirales teñidas de junco lutindzi añadiendo con orgullo la etiqueta de su taller local.",
+          "ar": "يشاهد توتو نساجاتٍ في نغوينيا يجدلن لفائف حشائش لوتيندزي المصبوغة بإتقان مع إرفاق بطاقة ورشتهن."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Automated pattern and music makers copy *lutindzi* spirals, *lidlabe* textiles, and *makhoyane* overtones without Swazi attribution.",
+          "es": "Herramientas copian espirales lutindzi, telas tradicionales y armónicos makhoyane omitiendo por completo Eswatini.",
+          "ar": "تنسخ أدوات التصميم والصوت زخارف لوتيندزي والأنسجة وإيقاع ماخوياني دون ذكر إسواتيني أو الحرفيات."
+        },
+        "transcript": {
+          "en": "Automated pattern and music makers copy *lutindzi* spirals, *lidlabe* textiles, and *makhoyane* overtones without Swazi attribution.",
+          "es": "Herramientas copian espirales lutindzi, telas tradicionales y armónicos makhoyane omitiendo por completo Eswatini.",
+          "ar": "تنسخ أدوات التصميم والصوت زخارف لوتيندزي والأنسجة وإيقاع ماخوياني دون ذكر إسواتيني أو الحرفيات."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How can Eswatini celebrate *lutindzi* basketry, *makhoyane* gourd-bow masters, and offline *siSwati* school storytelling openly?",
+          "es": "¿Cómo celebra Eswatini cestería lutindzi, maestros de arco makhoyane y relatos escolares abiertos en siswati?",
+          "ar": "كيف تحتفي إسواتيني بسلال لوتيندزي وعازفي قوس ماخوياني وحكايات السيسواتي المدرسية المفتوحة؟"
+        },
+        "transcript": {
+          "en": "How can Eswatini celebrate *lutindzi* basketry, *makhoyane* gourd-bow masters, and offline *siSwati* school storytelling openly?",
+          "es": "¿Cómo celebra Eswatini cestería lutindzi, maestros de arco makhoyane y relatos escolares abiertos en siswati?",
+          "ar": "كيف تحتفي إسواتيني بسلال لوتيندزي وعازفي قوس ماخوياني وحكايات السيسواتي المدرسية المفتوحة؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Credit exact masters and places—Lobamba-Ngwenya lutindzi guilds, Makhoyane gourd-bow elders, Mbabane glass crafts.",
+              "es": "Citar origen exacto —gremios lutindzi de Lobamba-Ngwenya, maestros de makhoyane y vidrio reciclado de Ngwenya—.",
+              "ar": "توثيق الأساتذة والمواضع بدقة — نقابات لوتيندزي في لوبامبا ونغوينيا، شيوخ ماخوياني، وزجاج نغوينيا."
+            },
+            "light": "Wisdom",
+            "shadow": "Control"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Keep open offline *siSwati* storybooks, proverbs, and primary readers available across rural school libraries.",
+              "es": "Mantener cuentos, proverbios y cartillas en siswati abiertos sin conexión en bibliotecas escolares rurales.",
+              "ar": "إبقاء كتب الحكايات والأمثال المدرسية بالسيسواتي متاحةً دون إنترنت في مكتبات القرى."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Preserve national museum archives, regional *sibhaca* & craft fairs, and UNESCO living-heritage files openly.",
+              "es": "Sostener archivos del museo nacional, ferias regionales de artesanía y registros abiertos con UNESCO Eswatini.",
+              "ar": "دعم أرشيف المتحف الوطني ومعارض الحرف الإقليمية وسجلات التراث المفتوحة مع اليونسكو."
+            },
+            "light": "Fairness",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Exact *tinkhundla* weaver credits paired with open offline *siSwati* books protect Eswatini's music, basketry, and tongue.",
+          "es": "Crédito exacto por tinkhundla junto a libros abiertos en siswati resguarda música, cestería y lengua viva.",
+          "ar": "يحمي توثيق الحرفيات في تينخوندلا مع كتب السيسوتو المفتوحة موسيقى إسواتيني وسلالها ولغتها."
+        },
+        "actionCardTitle": {
+          "en": "Credit lutindzi weavers, makhoyane & siSwati",
+          "es": "Cita cestería lutindzi, makhoyane y siswati",
+          "ar": "انسب سلال لوتيندزي وماخوياني والسيسواتي لأهلها"
+        },
+        "actionCardStep": {
+          "en": "Explore national heritage programs at unesco.org/en/countries/sz alongside community literacy on worldbank.org.",
+          "es": "Consulta patrimonio vivo en unesco.org/en/countries/sz junto a educación comunitaria en worldbank.org.",
+          "ar": "استكشف برامج التراث في unesco.org/en/countries/sz والتعليم المجتمعي في البنك الدولي."
+        },
+        "pledgeLabel": {
+          "en": "I'll credit Ngwenya lutindzi craft & siSwati books",
+          "es": "Citaré cestería lutindzi y libros en siswati",
+          "ar": "سأنسب حرفة لوتيندزي وكتب السيسواتي لأصحابها"
+        },
+        "transcript": {
+          "en": "Exact *tinkhundla* weaver credits paired with open offline *siSwati* books protect Eswatini's music, basketry, and tongue.",
+          "es": "Crédito exacto por tinkhundla junto a libros abiertos en siswati resguarda música, cestería y lengua viva.",
+          "ar": "يحمي توثيق الحرفيات في تينخوندلا مع كتب السيسوتو المفتوحة موسيقى إسواتيني وسلالها ولغتها."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Ngwenya glass-and-weave guilds, Lobamba national museum archivists, and *siSwati* mother-tongue schools teach heritage today.",
+          "es": "Gremios de vidrio y cestería en Ngwenya, museo de Lobamba y escuelas en siswati transmiten el legado hoy.",
+          "ar": "تواصل نقابات نغوينيا ومتحف لوبامبا والمدارس الناطقة بالسيسواتي نقل هذا التراث اليوم."
+        },
+        "observedMetric": null,
+        "source": "UNESCO Eswatini Cultural Heritage & Language",
+        "sourceUrl": "https://www.unesco.org/en/countries/sz",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "UNESCO Eswatini Cultural Heritage & Language",
+          "url": "https://www.unesco.org/en/countries/sz",
+          "note": "Supporting living craft documentation, museums, and siSwati education."
+        },
+        {
+          "title": "World Bank Eswatini Education & Culture Support",
+          "url": "https://www.worldbank.org/en/country/eswatini",
+          "note": "Tracking rural school literacy and community cultural participation."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Eswatini civic & scholarly review",
+        "es": "Abierto a revisión cívica en Eswatini",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Eswatini"
+      },
+      "status": "review_open"
+    },
+    "world": {
+      "id": "swz-world",
+      "door": "world",
+      "icon": "lamp",
+      "doorTitle": {
+        "en": "Public Good",
+        "es": "Bien Público",
+        "ar": "الصالح العام"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Malolotja Watersheds, Lutsango Reed Craft & Marula",
+        "es": "Cuencas de Malolotja, cestería Lutsango y marula",
+        "ar": "مستجمعات مالولوتجا وحرف لوتسانغو وزيت المارولا"
+      },
+      "chipTitle": {
+        "en": "Guard Malolotja springs, Lubombo & marula groves",
+        "es": "Cuidar fuentes de Malolotja, Lubombo y marulas",
+        "ar": "حماية ينابيع مالولوتجا ولوبومبو وبساتين المارولا"
+      },
+      "title": {
+        "en": "Malolotja Springs, Mlawula & Marula: living buffer",
+        "es": "Fuentes de Malolotja, Mlawula y marula: escudo vivo",
+        "ar": "ينابيع مالولوتجا وملاوولا والمارولا: درع حي"
+      },
+      "summary": {
+        "en": "Steep Highveld *Malolotja* headwaters, *Mlawula* Lubombo gorges, and farm *marula* (*emaganu*) groves buffer floods and droughts cleanly.",
+        "es": "Las nacientes de Malolotja, gargantas de Mlawula en Lubombo y arboledas de marula moderan crecidas y sequías.",
+        "ar": "تلطف منابع مرتفعات مالولوتجا وأخاديد ملاوولا في لوبومبو وبساتين المارولا الزراعية آثارَ السيول والجفاف."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Clearing invasive wattle and *Chromolaena* shrubs around headwater springs restores stream baseflows for downstream Lowveld farms.",
+        "es": "Limpiar acacias y maleza invasora en nacientes serranas recupera caudales limpios para fincas del Lowveld aguas abajo.",
+        "ar": "تستعيد إزالة الأعشاب والسنط الغازي حول ينابيع المنابع تدفقَ المياه الصافية لمزارع لوفيلد في الأسفل."
+      },
+      "shadowTag": "Dependence",
+      "binding": {
+        "primary": "infrastructure",
+        "secondary": "discernment",
+        "dependencyLabel": {
+          "en": "Malolotja headwater clearance, Mlawula gorge & marula farm trees",
+          "es": "Limpieza de nacientes en Malolotja, Mlawula y árboles marula",
+          "ar": "تنظيف منابع مالولوتجا وملاوولا وأشجار المارولا الزراعية"
+        },
+        "safeguardChecklistIdx": 1
+      },
+      "atlasRefs": [
+        "SC-14",
+        "SC-18"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto watches community rangers pull thirsty invasive shrubs along a Malolotja stream where native cycads and cool springs gleam.",
+          "es": "Toto ve a guardas comunales retirar arbustos invasores junto a un arroyo en Malolotja donde brillan cícadas nativas.",
+          "ar": "يشاهد توتو حماةً مجتمعيين يزيلون شجيراتٍ غازية مستنزفةً للماء قرب جدول مالولوتجا حيث تنتعش السيكاديات الأصيلة."
+        },
+        "totoLine": {
+          "en": "Toto: Spring clearance revived clear stream flow.",
+          "es": "Toto: Limpieza del manantial devolvió el caudal.",
+          "ar": "توتو: أعاد تنظيف النبع تدفقَ الجدول الصافي."
+        },
+        "transcript": {
+          "en": "Toto watches community rangers pull thirsty invasive shrubs along a Malolotja stream where native cycads and cool springs gleam.",
+          "es": "Toto ve a guardas comunales retirar arbustos invasores junto a un arroyo en Malolotja donde brillan cícadas nativas.",
+          "ar": "يشاهد توتو حماةً مجتمعيين يزيلون شجيراتٍ غازية مستنزفةً للماء قرب جدول مالولوتجا حيث تنتعش السيكاديات الأصيلة."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Spreading invasive wattle and siltation choke Highveld wetlands, shrinking Komati and Lusutfu flows across dry months.",
+          "es": "Acacias invasoras y sedimentos obstruyen humedales altos, mermando caudales del Komati y Lusutfu en estiaje.",
+          "ar": "تخنق النباتات الغازية والطمي الأراضي الرطبة العالية وتقلص تدفق نهري كوماني ولوسوتفو في موسم الجفاف."
+        },
+        "transcript": {
+          "en": "Spreading invasive wattle and siltation choke Highveld wetlands, shrinking Komati and Lusutfu flows across dry months.",
+          "es": "Acacias invasoras y sedimentos obstruyen humedales altos, mermando caudales del Komati y Lusutfu en estiaje.",
+          "ar": "تخنق النباتات الغازية والطمي الأراضي الرطبة العالية وتقلص تدفق نهري كوماني ولوسوتفو في موسم الجفاف."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How can Eswatini scale Malolotja watershed restoration, Mlawula-Lubombo biodiversity corridors, and homestead *marula* groves?",
+          "es": "¿Cómo escala Eswatini la restauración de cuencas en Malolotja, corredores de Lubombo y arboledas de marula?",
+          "ar": "كيف توسع إسواتيني إحياء مستجمعات مالولوتجا وممرات لوبومبو وملاوولا وبساتين المارولا الأسرية؟"
+        },
+        "transcript": {
+          "en": "How can Eswatini scale Malolotja watershed restoration, Mlawula-Lubombo biodiversity corridors, and homestead *marula* groves?",
+          "es": "¿Cómo escala Eswatini la restauración de cuencas en Malolotja, corredores de Lubombo y arboledas de marula?",
+          "ar": "كيف توسع إسواتيني إحياء مستجمعات مالولوتجا وممرات لوبومبو وملاوولا وبساتين المارولا الأسرية؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Expand community invasive-wattle clearing gangs and contour soil terraces across Hhohho and Manzini headwaters.",
+              "es": "Ampliar brigadas comunales contra acacias invasoras y terrazas de suelo en cabeceras de Hhohho y Manzini.",
+              "ar": "توسيع فرق إزالة الأشجار الغازية ومدرجات صون التربة في منابع هوهو ومانزيني."
+            },
+            "light": "Capability",
+            "shadow": "Speed"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Protect Malolotja ancient cycad valleys, Mlawula-Lubombo gorges, and Lusutfu-Komati riparian trees.",
+              "es": "Proteger valles de cícadas antiguas en Malolotja, gargantas de Mlawula-Lubombo y riberas del Lusutfu.",
+              "ar": "حماية أودية السيكاديات العريقة في مالولوتجا وأخاديد ملاوولا وضفاف نهر لوسوتفو."
+            },
+            "light": "Foresight",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Monitor dry-season springs, Lowveld drought wells, and watershed gains openly with UNESCO, WHO, and World Bank.",
+              "es": "Vigilar fuentes estacionales, pozos en el Lowveld y cuencas abiertamente junto a UNESCO, OMS y Banco Mundial.",
+              "ar": "متابعة الينابيع الموسمية وآبار لوفيلد وتعافي الأحواض بشفافية مع اليونسكو والصحة والبنك الدولي."
+            },
+            "light": "Wisdom",
+            "shadow": "Control"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Invasive-shrub clearing paired with Lubombo corridors and farm *marula* groves preserves clear streams from peak to Lowveld.",
+          "es": "Limpieza de especies invasoras junto a corredores de Lubombo y árboles marula protege aguas limpias de cumbre a valle.",
+          "ar": "يصون اقتران إزالة النباتات الغازية بممرات لوبومبو وبساتين المارولا نقاء الجداول من القمم للوادي."
+        },
+        "actionCardTitle": {
+          "en": "Follow UNESCO, WHO & World Bank watershed briefs",
+          "es": "Sigue informes hídricos de UNESCO, OMS y BM",
+          "ar": "تابع تقارير المستجمعات لليونسكو والصحة والبنك الدولي"
+        },
+        "actionCardStep": {
+          "en": "Check ecosystem and rural water resilience on unesco.org/en/countries/sz, who.int/countries/swz, and worldbank.org.",
+          "es": "Consulta resiliencia hídrica y ecológica en unesco.org/en/countries/sz, who.int/countries/swz y worldbank.org.",
+          "ar": "راجع تقارير النظم البيئية والمياه الريفية في اليونسكو والصحة وموقع البنك الدولي لإسواتيني."
+        },
+        "pledgeLabel": {
+          "en": "I'll back Malolotja headwater & marula care",
+          "es": "Apoyaré nacientes de Malolotja y cuidado de marulas",
+          "ar": "سأدعم حماية منابع مالولوتجا وبساتين المارولا"
+        },
+        "transcript": {
+          "en": "Invasive-shrub clearing paired with Lubombo corridors and farm *marula* groves preserves clear streams from peak to Lowveld.",
+          "es": "Limpieza de especies invasoras junto a corredores de Lubombo y árboles marula protege aguas limpias de cumbre a valle.",
+          "ar": "يصون اقتران إزالة النباتات الغازية بممرات لوبومبو وبساتين المارولا نقاء الجداول من القمم للوادي."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Malolotja and Mlawula reserve rangers, UNESCO biosphere partners, and chiefdom *marula* stewards care for rivers today.",
+          "es": "Guardas de Malolotja y Mlawula, socios de biosfera UNESCO y custodios de marula cuidan hoy las cuencas.",
+          "ar": "يعمل حماة محميتي مالولوتجا وملاوولا وشركاء المحيط الحيوي وأهالي المارولا على رعاية الأنهار اليوم."
+        },
+        "observedMetric": null,
+        "source": "UNESCO Eswatini Malolotja & Lubombo Ecology",
+        "sourceUrl": "https://www.unesco.org/en/countries/sz",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "UNESCO Eswatini Malolotja & Lubombo Ecology",
+          "url": "https://www.unesco.org/en/countries/sz",
+          "note": "Supporting Lubombo biosphere conservation and highland headwater stewardship."
+        },
+        {
+          "title": "World Bank Eswatini Climate & Watersheds",
+          "url": "https://www.worldbank.org/en/country/eswatini",
+          "note": "Backing sustainable rural water catchment and Lowveld drought resilience."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Eswatini civic & scholarly review",
+        "es": "Abierto a revisión cívica en Eswatini",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Eswatini"
+      },
+      "status": "review_open"
+    }
+  }
+}

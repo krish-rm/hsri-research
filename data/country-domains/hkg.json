@@ -1,0 +1,971 @@
+{
+  "iso": "HKG",
+  "countryName": "Hong Kong",
+  "countryTradition": {
+    "traditionLabel": {
+      "en": "Observatory No. 8 Discipline & Octopus",
+      "es": "Señal N.º 8 y tarjetas Octopus",
+      "ar": "انضباط إشارة الإعصار 8 وبطاقة أوكتوبوس"
+    },
+    "era": "living",
+    "originRegion": {
+      "en": "Hong Kong",
+      "es": "Hong Kong",
+      "ar": "هونغ كونغ"
+    },
+    "originNote": {
+      "en": "Hong Kong unites century-tested Observatory No. 8 typhoon readiness and Octopus offline transit cards with ASTRI lab rigor and HKPL archives.",
+      "es": "Hong Kong une avisos de tifón del Observatorio y tarjetas Octopus offline con laboratorios ASTRI y archivos HKPL.",
+      "ar": "تجمع هونغ كونغ بين إنذار الأعاصير العريق وبطاقة أوكتوبوس المحلية مع مختبرات أستري وأرشيف المكتبات العامة."
+    },
+    "sources": [
+      {
+        "title": "Hong Kong Observatory (HKO)",
+        "url": "https://www.hko.gov.hk/",
+        "note": "Public tropical cyclone signal warnings and open meteorological verification."
+      },
+      {
+        "title": "Hong Kong Public Libraries (HKPL)",
+        "url": "https://www.hkpl.gov.hk/",
+        "note": "Digital documentary preservation across Cantonese oral memory and historical Hong Kong press."
+      }
+    ]
+  },
+  "domains": {
+    "mysteries": {
+      "id": "hkg-mysteries",
+      "door": "mysteries",
+      "icon": "chalkboard",
+      "doorTitle": {
+        "en": "Open Problems",
+        "es": "Problemas Abiertos",
+        "ar": "مشكلات مفتوحة"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Observatory No. 8 Discipline & Octopus",
+        "es": "Señal N.º 8 y tarjetas Octopus",
+        "ar": "انضباط إشارة الإعصار 8 وبطاقة أوكتوبوس"
+      },
+      "chipTitle": {
+        "en": "Verify slope landslide alerts, typhoon tracks, and lab tests at HKO &…",
+        "es": "Validar deslaves, tifones y pruebas ASTRI",
+        "ar": "التحقق من إنذارات الانزلاق الأرضي والأعاصير في المرصد وأستري"
+      },
+      "title": {
+        "en": "HKO Slope & Typhoon Science: physics under steep peaks",
+        "es": "HKO: física de tifones y laderas empinadas",
+        "ar": "مرصد هونغ كونغ وأستري: فيزياء الأعاصير والمنحدرات"
+      },
+      "summary": {
+        "en": "Steep granite hillsides and vertical towers depend on sub-hourly landslide and wind-shear forecasts — black-box models miss localized rainbursts.",
+        "es": "Laderas escarpadas y rascacielos dependen de alertas rápidas — modelos opacos fallan ante trombas locales.",
+        "ar": "تعتمد المنحدرات الجبلية والأبراج الشاهقة على تنبؤات ساعية للانزلاقات — وتخطئ النماذج المغلقة الأمطار الموضعية."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Hong Kong clears infrastructure (74.3) and AI literacy (83.8) — yet public discernment sits just below cutoff (70.0), making open checks essential.",
+        "es": "Hong Kong supera base (74.3) y alfabetización (83.8) — pero el criterio queda justo bajo 70.0 y pide contraste abierto.",
+        "ar": "تجتاز هونغ كونغ البنية (74.3) والمعرفة (83.8)، غير أن التمحيص يقف دون 70.0 مما يوجب الفحص المفتوح."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "discernment",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "Open Hong Kong Observatory gauge logs beside ASTRI engineering validation",
+          "es": "Lecturas directas de lluvia HKO junto a validación técnica ASTRI",
+          "ar": "قراءات المطر والرياح المباشرة في المرصد مع تدقيق أستري الهندسي"
+        },
+        "safeguardChecklistIdx": 2
+      },
+      "atlasRefs": [
+        "SC-06",
+        "SC-14"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto checks an automatic Mid-Levels rain-slope forecast beside physical HKO rain gauges before clearing mountain road access.",
+          "es": "Toto coteja un aviso de ladera en Mid-Levels con pluviómetros físicos de HKO antes de reabrir vías.",
+          "ar": "يقارن توتو توقع انزلاق منحدرات بمقاييس المطر الميدانية للمرصد قبل فتح الطريق الجبلي."
+        },
+        "totoLine": {
+          "en": "Toto: Slope rain gauges caught local bursts.",
+          "es": "Toto: Pluviómetros captaron trombas reales.",
+          "ar": "توتو: مقاييس المطر رصدت الزخات الموضعية."
+        },
+        "transcript": {
+          "en": "Toto checks an automatic Mid-Levels rain-slope forecast beside physical HKO rain gauges before clearing mountain road access.",
+          "es": "Toto coteja un aviso de ladera en Mid-Levels con pluviómetros físicos de HKO antes de reabrir vías.",
+          "ar": "يقارن توتو توقع انزلاق منحدرات بمقاييس المطر الميدانية للمرصد قبل فتح الطريق الجبلي."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Commercial traffic and storm-betting bots amplify unverified wind tracks over HKO's calibrated radar maps during fast Signal 8 transitions.",
+          "es": "Bots comerciales difunden rutas de tifón sin verificar sobre el radar oficial de HKO en alertas Signal 8.",
+          "ar": "تنشر برمجيات تجارية مسارات أعاصير غير موثقة متجاوزة خرائط رادار المرصد المعايرة أثناء إشارة 8."
+        },
+        "transcript": {
+          "en": "Commercial traffic and storm-betting bots amplify unverified wind tracks over HKO's calibrated radar maps during fast Signal 8 transitions.",
+          "es": "Bots comerciales difunden rutas de tifón sin verificar sobre el radar oficial de HKO en alertas Signal 8.",
+          "ar": "تنشر برمجيات تجارية مسارات أعاصير غير موثقة متجاوزة خرائط رادار المرصد المعايرة أثناء إشارة 8."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do Hong Kong meteorologists and labs keep typhoon and slope predictions accurate in dense vertical terrain?",
+          "es": "¿Cómo mantienen HKO y laboratorios precisos los avisos de tifón y ladera entre rascacielos?",
+          "ar": "كيف تحافظ أرصاد هونغ كونغ ومختبراتها على دقة تنبؤات الأعاصير والمنحدرات في التضاريس الكثيفة؟"
+        },
+        "transcript": {
+          "en": "How do Hong Kong meteorologists and labs keep typhoon and slope predictions accurate in dense vertical terrain?",
+          "es": "¿Cómo mantienen HKO y laboratorios precisos los avisos de tifón y ladera entre rascacielos?",
+          "ar": "كيف تحافظ أرصاد هونغ كونغ ومختبراتها على دقة تنبؤات الأعاصير والمنحدرات في التضاريس الكثيفة؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Cross-check automated weather feeds directly against hko.gov.hk official signals.",
+              "es": "Contrastar avisos climáticos directamente con señales oficiales de hko.gov.hk.",
+              "ar": "مطابقة التنبيهات الآلية مباشرة مع إشارات مرصد hko.gov.hk الرسمية."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Benchmark urban sensing and safety models transparently at astri.org.",
+              "es": "Evaluar modelos urbanos de seguridad con transparencia en astri.org.",
+              "ar": "مقارنة نماذج الاستشعار الحضري والسلامة بشفافية في أستري."
+            },
+            "light": "Wisdom",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Teach secondary media verification so students spot altered radar clips early.",
+              "es": "Enseñar en escuelas verificación visual para detectar radares alterados.",
+              "ar": "تعليم التحقق المرئي بالمدارس لكشف مقاطع الرادار المفبركة مبكراً."
+            },
+            "light": "Foresight",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Anchoring Hong Kong's vertical cities to direct Hong Kong Observatory signals and ASTRI lab rigor stops fast rumor cascades.",
+          "es": "Anclar las torres de Hong Kong a señales directas HKO y rigor ASTRI detiene rumores en tormentas.",
+          "ar": "يوقف ربط المدينة العمودية بإشارات المرصد المباشرة ودقة أستري انتشار الشائعات أثناء العواصف."
+        },
+        "actionCardTitle": {
+          "en": "Check cyclone signals & rain gauges at hko.gov.hk",
+          "es": "Consulta señales oficiales de tifón en hko.gov.hk",
+          "ar": "تحقق من إشارات الأعاصير والمطر في hko.gov.hk"
+        },
+        "actionCardStep": {
+          "en": "Verify tropical cyclone numbers, landslide warnings, and rainfall maps directly at hko.gov.hk before acting.",
+          "es": "Verifica número de ciclón, alerta de deslave y mapa real de lluvias directo en hko.gov.hk.",
+          "ar": "راجع إشارة الإعصار وتحذير الانهيار الأرضي وخريطة المطر مباشرة في hko.gov.hk."
+        },
+        "pledgeLabel": {
+          "en": "I'll verify storm & slope alerts at hko.gov.hk",
+          "es": "Verificaré avisos oficiales en hko.gov.hk",
+          "ar": "سأتحقق من تحذيرات العواصف مباشرة عبر المرصد"
+        },
+        "transcript": {
+          "en": "Anchoring Hong Kong's vertical cities to direct Hong Kong Observatory signals and ASTRI lab rigor stops fast rumor cascades.",
+          "es": "Anclar las torres de Hong Kong a señales directas HKO y rigor ASTRI detiene rumores en tormentas.",
+          "ar": "يوقف ربط المدينة العمودية بإشارات المرصد المباشرة ودقة أستري انتشار الشائعات أثناء العواصف."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Hong Kong Observatory provides sub-hourly radar, rain-gauge, and tide tables publicly across the territory today.",
+          "es": "El Observatorio de Hong Kong ofrece hoy radar, pluviómetros y tablas de mareas abiertos en todo el territorio.",
+          "ar": "يُوفر مرصد هونغ كونغ اليوم بيانات الرادار ومقاييس المطر والمد والجزر علناً للجميع."
+        },
+        "observedMetric": null,
+        "source": "Hong Kong Observatory Open Data",
+        "sourceUrl": "https://www.hko.gov.hk/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "Hong Kong Observatory Open Data",
+          "url": "https://www.hko.gov.hk/",
+          "note": "Delivering verified Tropical Cyclone Warnings and Landslip alerts."
+        },
+        {
+          "title": "ASTRI Applied Science Research",
+          "url": "https://www.astri.org/",
+          "note": "Advancing trusted edge sensing and transparent verification technologies."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Hong Kong civic & scholarly review",
+        "es": "Abierto a revisión cívica en Hong Kong",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Hong Kong"
+      },
+      "status": "review_open"
+    },
+    "gadgets": {
+      "id": "hkg-gadgets",
+      "door": "gadgets",
+      "icon": "pocket",
+      "doorTitle": {
+        "en": "Everyday Technologies",
+        "es": "Tecnologías Cotidianas",
+        "ar": "تقنيات يومية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Observatory No. 8 Discipline & Octopus",
+        "es": "Señal N.º 8 y tarjetas Octopus",
+        "ar": "انضباط إشارة الإعصار 8 وبطاقة أوكتوبوس"
+      },
+      "chipTitle": {
+        "en": "Stretch 18-hour cloud buffer across MTR gates, clinics, and Octopus…",
+        "es": "Ampliar margen de 18h en MTR, clínicas y Octopus",
+        "ar": "تمديد هامش 18 ساعة في المترو والعيادات وأوكتوبوس"
+      },
+      "title": {
+        "en": "18-hour vertical edge: stored-value Octopus & manual elevators",
+        "es": "Margen vertical 18h: tarjeta Octopus y rescates locales",
+        "ar": "هامش 18 ساعة العمودي: أوكتوبوس المحلية وخطط الأبراج"
+      },
+      "summary": {
+        "en": "MTR turnstiles, tower lifts, and wet-market QR terminals hum constantly — while only 18 hours (`tHalfH=18`) separate dense life from external cloud bottlenecks.",
+        "es": "Tornos MTR, ascensores y pagos QR corren sin pausa — pero solo 18h separan la ciudad densa de depender de la nube.",
+        "ar": "تعمل بوابات المترو والمصاعد ومدفوعات الأسواق بلا توقف — لكن 18 ساعة فقط تفصل المدينة الكثيفة عن الاختناق السحابي."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Hong Kong scores 74.3 on infrastructure yet carries the region's shortest decoupling buffer (18h, `1/5`), relying heavily on continuous grids and external servers.",
+        "es": "Hong Kong suma 74.3 en base, pero su margen sin red es de solo 18h (1/5), dependiendo de redes continuas.",
+        "ar": "تحرز هونغ كونغ 74.3 في البنية لكنها تملك أقصر هامش انفصال (18 ساعة، 1/5) لاعتمادها الكثيف على الشبكة."
+      },
+      "shadowTag": "Dependence",
+      "binding": {
+        "primary": "t_half",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "Offline NFC stored-value Octopus cards, stairwell floor kits, and clinic backups",
+          "es": "Tarjetas NFC Octopus de valor local, kits de escalera y respaldo clínico",
+          "ar": "بطاقات أوكتوبوس المخزنة محلياً ومستلزمات السلالم وبطاريات العيادات"
+        },
+        "safeguardChecklistIdx": 0
+      },
+      "atlasRefs": [
+        "SC-19",
+        "SC-20"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto rides an MTR station whose offline Octopus card readers and neighborhood cha chaan teng cash boxes stay open smoothly through a telecom blackout.",
+          "es": "Toto pasa por tornos MTR con lectores Octopus offline y cafés vecinales cobrando sin caída durante un corte de red.",
+          "ar": "يعبر توتو بوابات المترو حيث تواصل قارئات أوكتوبوس غير المتصلة وصناديق المقاهي العمل بسلاسة أثناء انقطاع الشبكة."
+        },
+        "totoLine": {
+          "en": "Toto: Offline Octopus & neighborhood cash held calm.",
+          "es": "Toto: Octopus offline y efectivo sostuvieron calma.",
+          "ar": "توتو: أوكتوبوس غير المتصلة والنقد حفظا الهدوء."
+        },
+        "transcript": {
+          "en": "Toto rides an MTR station whose offline Octopus card readers and neighborhood cha chaan teng cash boxes stay open smoothly through a telecom blackout.",
+          "es": "Toto pasa por tornos MTR con lectores Octopus offline y cafés vecinales cobrando sin caída durante un corte de red.",
+          "ar": "يعبر توتو بوابات المترو حيث تواصل قارئات أوكتوبوس غير المتصلة وصناديق المقاهي العمل بسلاسة أثناء انقطاع الشبكة."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "QR-only ordering and cloud access badges lock apartment deliveries, clinics, and elevators whenever fiber hubs lose power.",
+          "es": "Pedidos solo por QR y llaves en la nube bloquean repartos, clínicas y ascensores cuando cae la fibra.",
+          "ar": "تعطل الطلبات المعتمدة على الرموز فقط وأقفال السحابة خدمات التوصيل والعيادات والمصاعد عند انقطاع الألياف."
+        },
+        "transcript": {
+          "en": "QR-only ordering and cloud access badges lock apartment deliveries, clinics, and elevators whenever fiber hubs lose power.",
+          "es": "Pedidos solo por QR y llaves en la nube bloquean repartos, clínicas y ascensores cuando cae la fibra.",
+          "ar": "تعطل الطلبات المعتمدة على الرموز فقط وأقفال السحابة خدمات التوصيل والعيادات والمصاعد عند انقطاع الألياف."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How can dense Hong Kong widen its 18-hour buffer across skyscrapers, wet markets, and clinics?",
+          "es": "¿Cómo amplía Hong Kong su margen de 18h entre rascacielos, mercados y clínicas?",
+          "ar": "كيف توّسع هونغ كونغ الكثيفة هامشها البالغ 18 ساعة عبر ناطحات السحاب والأسواق والعيادات؟"
+        },
+        "transcript": {
+          "en": "How can dense Hong Kong widen its 18-hour buffer across skyscrapers, wet markets, and clinics?",
+          "es": "¿Cómo amplía Hong Kong su margen de 18h entre rascacielos, mercados y clínicas?",
+          "ar": "كيف توّسع هونغ كونغ الكثيفة هامشها البالغ 18 ساعة عبر ناطحات السحاب والأسواق والعيادات؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Keep physical offline Octopus stored-value cards and small cash accepted everywhere.",
+              "es": "Mantener tarjetas Octopus físicas de saldo local y efectivo en todo comercio.",
+              "ar": "إلزام قبول بطاقة أوكتوبوس المادية المخزنة محلياً والنقد في جميع المتاجر."
+            },
+            "light": "Fairness",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Equip high-rise estate pump rooms and clinics with >= 72-hour generator/battery reserve.",
+              "es": "Dotar bombas hídricas de torres y clínicas con baterías para >= 72 horas.",
+              "ar": "تجهيز مضخات الأبراج والعيادات ببطاريات ومولدات احتياطية لـ >= 72 ساعة."
+            },
+            "light": "Capability",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Require digital service counters under digitalpolicy.gov.hk to offer paper fallbacks.",
+              "es": "Mantener ventanillas físicas y respaldo en papel junto a digitalpolicy.gov.hk.",
+              "ar": "ضمان شبابيك ورقية بديلة بجانب البوابات الرقمية الرسمية."
+            },
+            "light": "Foresight",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Hong Kong invented offline stored-value transit resilience with Octopus — pairing it with 72-hour tower pumps protects vertical neighborhoods.",
+          "es": "Hong Kong creó resiliencia offline con Octopus — unirla a bombeo de torres a 72h protege barrios verticales.",
+          "ar": "ابتكرت هونغ كونغ صمود التنقل غير المتصل ببطاقة أوكتوبوس؛ وباقرانه بمضخات طوارئ لـ 72 ساعة تُحمى الأحياء الشاهقة."
+        },
+        "actionCardTitle": {
+          "en": "Carry physical Octopus card, cash & tower flashlight",
+          "es": "Lleva tarjeta Octopus física, efectivo y linterna de torre",
+          "ar": "احمل بطاقة أوكتوبوس مادية ونقداً ومصباحاً للطوابق العليا"
+        },
+        "actionCardStep": {
+          "en": "Keep a topped-up physical Octopus card, Hong Kong banknotes, and water for >= 72 hours at home during typhoon season.",
+          "es": "Lleva tarjeta Octopus física cargada, billetes y agua para 72 horas en casa en temporada de tifones.",
+          "ar": "احمل بطاقة أوكتوبوس مادية مشحونة وأوراقاً نقدية ومياهاً تكفي 72 ساعة خلال موسم الأعاصير."
+        },
+        "pledgeLabel": {
+          "en": "I'll keep physical Octopus & offline readiness ready",
+          "es": "Mantendré tarjeta Octopus física y reservas en casa",
+          "ar": "سأحافظ على بطاقة أوكتوبوس المادية وجاهزية الطوارئ"
+        },
+        "transcript": {
+          "en": "Hong Kong invented offline stored-value transit resilience with Octopus — pairing it with 72-hour tower pumps protects vertical neighborhoods.",
+          "es": "Hong Kong creó resiliencia offline con Octopus — unirla a bombeo de torres a 72h protege barrios verticales.",
+          "ar": "ابتكرت هونغ كونغ صمود التنقل غير المتصل ببطاقة أوكتوبوس؛ وباقرانه بمضخات طوارئ لـ 72 ساعة تُحمى الأحياء الشاهقة."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Hong Kong's Digital Policy Office and ASTRI work alongside stored-value card standards supporting uninterrupted urban commerce today.",
+          "es": "Digital Policy Office y ASTRI acompañan hoy estándares locales de pago resiliente y servicios continuos.",
+          "ar": "تعمل مكتب السياسات الرقمية وأستري اليوم مع معايير الدفع المخزن لضمان استمرارية المدينة."
+        },
+        "observedMetric": null,
+        "source": "Hong Kong Digital Policy Office",
+        "sourceUrl": "https://www.digitalpolicy.gov.hk/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "Hong Kong Digital Policy Office",
+          "url": "https://www.digitalpolicy.gov.hk/",
+          "note": "Coordinating citizen digital infrastructure alongside inclusive public access."
+        },
+        {
+          "title": "ASTRI Edge & Resilient Systems",
+          "url": "https://www.astri.org/",
+          "note": "Advancing fault-tolerant connectivity and financial resilience research."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Hong Kong civic & scholarly review",
+        "es": "Abierto a revisión cívica en Hong Kong",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Hong Kong"
+      },
+      "status": "review_open"
+    },
+    "epic": {
+      "id": "hkg-epic",
+      "door": "epic",
+      "icon": "eye",
+      "doorTitle": {
+        "en": "Transformative Powers",
+        "es": "Poderes Transformadores",
+        "ar": "قدرات تحولية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Observatory No. 8 Discipline & Octopus",
+        "es": "Señal N.º 8 y tarjetas Octopus",
+        "ar": "انضباط إشارة الإعصار 8 وبطاقة أوكتوبوس"
+      },
+      "chipTitle": {
+        "en": "Close Hong Kong's governance and shock-buffer gap cleanly for local SMEs",
+        "es": "Cerrar brecha de gobernanza y amortiguación en pymes",
+        "ar": "سد فجوة الحوكمة وصمود الدخل للمنشآت الصغيرة والأسر"
+      },
+      "title": {
+        "en": "Lion Rock & neighborhood SMEs: fair rules in fast finance",
+        "es": "Roca del León y pymes: reglas claras en finanzas rápidas",
+        "ar": "روح صخرة الأسد والمنشآت الصغيرة: قواعد عادلة للتحول"
+      },
+      "summary": {
+        "en": "High-speed finance, logistics, and property services move quickly — leaving public algorithmic accountability (under 10) and worker buffers exposed.",
+        "es": "Finanzas veloces y logística avanzan rápido — exponiendo baja transparencia normativa (<10) y colchón laboral.",
+        "ar": "تتحرك قطاعات المال واللوجستيات بسرعة فائقة — ما يكشف ضعف الحوكمة المعلنة (<10) وهشاشة وسادة العاملين."
+      },
+      "honestyLabel": "Possible soon",
+      "honestyNote": {
+        "en": "Hong Kong registers 83.8 AI literacy yet faces deep gaps on institutional governance (9.8) and livelihood cushioning (`1/5`).",
+        "es": "Hong Kong registra 83.8 en alfabetización, pero gobernanza (9.8) y colchón laboral muestran brechas profundas (1/5).",
+        "ar": "تسجل هونغ كونغ 83.8 في المعرفة، لكن الحوكمة (9.8) ووسادة المعيشة تعانيان فجوات كبيرة (1/5)."
+      },
+      "shadowTag": "Control",
+      "binding": {
+        "primary": "governance",
+        "secondary": "p8_post_labor",
+        "dependencyLabel": {
+          "en": "Enforceable clear-reason loan/hiring appeals plus SME transition credit",
+          "es": "Apelación clara obligatoria en crédito y empleo más apoyo a pymes",
+          "ar": "حق استئناف واضح في القروض والتوظيف مع ائتمان انتقال للمنشآت الصغيرة"
+        },
+        "safeguardChecklistIdx": 3
+      },
+      "atlasRefs": [
+        "SC-09",
+        "SC-12"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto meets a Sham Shui Po electronics repair shop using open digital-literacy tools while retaining human trade arbitration.",
+          "es": "Toto visita un taller en Sham Shui Po que adopta pruebas abiertas manteniendo mediación laboral humana.",
+          "ar": "يزور توتو ورشة صيانة إلكترونيات في شام شوي بو تستخدم أدوات اختبار مفتوحة مع احتفاظها بالتحكيم المهني البشري."
+        },
+        "totoLine": {
+          "en": "Toto: Human appeal & repair skills kept SMEs strong.",
+          "es": "Toto: Oficios y revisión humana sostuvieron pymes.",
+          "ar": "توتو: مهارات الإصلاح والمراجعة البشرية ثبتت المنشآت."
+        },
+        "transcript": {
+          "en": "Toto meets a Sham Shui Po electronics repair shop using open digital-literacy tools while retaining human trade arbitration.",
+          "es": "Toto visita un taller en Sham Shui Po que adopta pruebas abiertas manteniendo mediación laboral humana.",
+          "ar": "يزور توتو ورشة صيانة إلكترونيات في شام شوي بو تستخدم أدوات اختبار مفتوحة مع احتفاظها بالتحكيم المهني البشري."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Opaque automated credit and HR scoring quietly squeeze family businesses and older clerks without plain written grounds.",
+          "es": "Puntuaciones opacas de crédito y empleo presionan a comercios familiares y mayores sin dar razones por escrito.",
+          "ar": "تضغط تقييمات الائتمان والتوظيف الآلية المبهمة على المتاجر العائلية والموظفين الأكبر سناً دون تسبيب مكتوب."
+        },
+        "transcript": {
+          "en": "Opaque automated credit and HR scoring quietly squeeze family businesses and older clerks without plain written grounds.",
+          "es": "Puntuaciones opacas de crédito y empleo presionan a comercios familiares y mayores sin dar razones por escrito.",
+          "ar": "تضغط تقييمات الائتمان والتوظيف الآلية المبهمة على المتاجر العائلية والموظفين الأكبر سناً دون تسبيب مكتوب."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How can Hong Kong pair dynamic finance with accountable rules and stronger household cushions?",
+          "es": "¿Cómo combina Hong Kong dinamismo financiero con reglas transparentes y respaldo familiar sólido?",
+          "ar": "كيف تقرن هونغ كونغ الحيوية المالية بقواعد مسؤولة ووسادة حماية أوسع للأسر؟"
+        },
+        "transcript": {
+          "en": "How can Hong Kong pair dynamic finance with accountable rules and stronger household cushions?",
+          "es": "¿Cómo combina Hong Kong dinamismo financiero con reglas transparentes y respaldo familiar sólido?",
+          "ar": "كيف تقرن هونغ كونغ الحيوية المالية بقواعد مسؤولة ووسادة حماية أوسع للأسر؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Establish public algorithmic transparency & right-to-explanation rules via gov portals.",
+              "es": "Establecer reglas públicas de transparencia y explicación en portales oficiales.",
+              "ar": "إرساء قواعد عامة للشفافية وحق التفسير عبر البوابات الرسمية."
+            },
+            "light": "Clarity",
+            "shadow": "Control"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Expand district retraining vouchers and repair-economy workshops in every estate.",
+              "es": "Ampliar bonos de reciclaje y talleres de oficio técnico en cada distrito.",
+              "ar": "توسيع قسائم إعادة التأهيل وورش المهارات التقنية في كل منطقة."
+            },
+            "light": "Fairness",
+            "shadow": "Power"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Require open safety review of automated tenant, insurance, and hiring filters.",
+              "es": "Exigir auditoría pública en filtros automáticos de alquiler, seguro y empleo.",
+              "ar": "إلزام تدقيق السلامة العلني لمرشحات السكن والتأمين والتوظيف."
+            },
+            "light": "Wisdom",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Replacing opaque automated screening with plain statutory rights to explanation lifts Hong Kong's weakest institutional score cleanly.",
+          "es": "Sustituir filtros opacos por derecho legal a explicación clara eleva directamente la gobernanza de Hong Kong.",
+          "ar": "يرفع استبدال الفرز الغامض بحق قانوني في التفسير أضعفَ مؤشرات الحوكمة في هونغ كونغ مباشرة."
+        },
+        "actionCardTitle": {
+          "en": "Read Hong Kong open digital policy guides",
+          "es": "Consulta guías de política digital en digitalpolicy.gov.hk",
+          "ar": "اطلع على سياسات التحول الرقمي المفتوحة"
+        },
+        "actionCardStep": {
+          "en": "Explore public digital inclusion and AI ethical framework resources published at digitalpolicy.gov.hk.",
+          "es": "Revisa recursos públicos de inclusión y marco ético digital en digitalpolicy.gov.hk.",
+          "ar": "تصفح موارد الشمول والإطار الأخلاقي الرقمي المنشورة على digitalpolicy.gov.hk."
+        },
+        "pledgeLabel": {
+          "en": "I'll advocate clear explanation rights in finance & hiring",
+          "es": "Pediré derecho a explicación en banca y empleo",
+          "ar": "سأطالب بحق التفسير الواضح في المالية والتوظيف"
+        },
+        "transcript": {
+          "en": "Replacing opaque automated screening with plain statutory rights to explanation lifts Hong Kong's weakest institutional score cleanly.",
+          "es": "Sustituir filtros opacos por derecho legal a explicación clara eleva directamente la gobernanza de Hong Kong.",
+          "ar": "يرفع استبدال الفرز الغامض بحق قانوني في التفسير أضعفَ مؤشرات الحوكمة في هونغ كونغ مباشرة."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Possible soon",
+        "reason": {
+          "en": "Digital Policy Office ethical guidance and ASTRI community engineering partnerships operate across Hong Kong districts today.",
+          "es": "Guías éticas del Digital Policy Office y alianzas ASTRI operan hoy en distritos de Hong Kong.",
+          "ar": "تعمل توجيهات مكتب السياسات الرقمية وشراكات أستري البحثية اليوم في أحياء هونغ كونغ."
+        },
+        "observedMetric": null,
+        "source": "Digital Policy Office Ethics & Frameworks",
+        "sourceUrl": "https://www.digitalpolicy.gov.hk/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "Digital Policy Office Ethics & Frameworks",
+          "url": "https://www.digitalpolicy.gov.hk/",
+          "note": "Promoting ethical principles and citizen digital literacy across sectors."
+        },
+        {
+          "title": "ASTRI Industry & SME Tech Transfer",
+          "url": "https://www.astri.org/",
+          "note": "Equipping smaller enterprises with inspectable diagnostic engineering."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Hong Kong civic & scholarly review",
+        "es": "Abierto a revisión cívica en Hong Kong",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Hong Kong"
+      },
+      "status": "review_open"
+    },
+    "movie": {
+      "id": "hkg-movie",
+      "door": "movie",
+      "icon": "frame",
+      "doorTitle": {
+        "en": "Culture & Creativity",
+        "es": "Cultura y Creatividad",
+        "ar": "الثقافة والإبداع"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Observatory No. 8 Discipline & Octopus",
+        "es": "Señal N.º 8 y tarjetas Octopus",
+        "ar": "انضباط إشارة الإعصار 8 وبطاقة أوكتوبوس"
+      },
+      "chipTitle": {
+        "en": "Preserve Cantonese heritage, neon typography, and HKPL public archives",
+        "es": "Cuidar patrimonio cantonés, neón y archivos HKPL",
+        "ar": "صون التراث الكانتوني وفن النيون وأرشيف المكتبات العامة"
+      },
+      "title": {
+        "en": "HKPL & Cantonese Oral Memory: living city archives",
+        "es": "HKPL y memoria cantonesa: archivo vivo urbano",
+        "ar": "أرشيف المكتبات والذاكرة الكانتونية: مدينة توثق صوتها"
+      },
+      "summary": {
+        "en": "Automated transcription and voice synthesis frequently mishear rich Cantonese nine-tone poetry, street Opera, and Hong Kong print classics.",
+        "es": "Transcriptors y voces sintéticas fallan ante los nueve tonos del cantonés, ópera callejera y prensa clásica en HKPL.",
+        "ar": "تُخطئ أدوات النسخ والتوليد غالباً في نغمات الكانتونية التسع والأوبرا الشعبية ومطبوعات هونغ كونغ التراثية."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Hong Kong Public Libraries (hkpl.gov.hk) preserves historical newspapers, Cantonese operas, and neighborhood collections in public trust.",
+        "es": "Hong Kong Public Libraries (hkpl.gov.hk) conserva prensa antigua, ópera cantonesa y fondos barriales en acceso público.",
+        "ar": "تصون مكتبات هونغ كونغ العامة (hkpl.gov.hk) الصحف التاريخية والأوبرا الكانتونية ومجموعات الأحياء لعموم الناس."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "discernment",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "Verified HKPL digital archives paired with native Cantonese tonal lexicons",
+          "es": "Archivos digitales HKPL verificados junto a léxicos tonales cantoneses",
+          "ar": "أرشيفات المكتبات العامة الموثقة مع معاجم النغمات الكانتونية الأصلية"
+        },
+        "safeguardChecklistIdx": 2
+      },
+      "atlasRefs": [
+        "SC-17",
+        "SC-18"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto verifies a 1960s Sham Shui Po tea-house handbill and Cantonese opera libretto directly inside HKPL Multimedia Information System.",
+          "es": "Toto verifica un libreto de ópera cantonesa y folleto de casa de té de los sesenta directo en el archivo de HKPL.",
+          "ar": "يتحقق توتو من نص أوبرا كانتونية وملصق مقهى من الستينيات مباشرة داخل أرشيف مكتبات هونغ كونغ العامة."
+        },
+        "totoLine": {
+          "en": "Toto: Cantonese text verified against HKPL scans.",
+          "es": "Toto: Texto cantonés validado con escaneos HKPL.",
+          "ar": "توتو: النص الكانتوني موثق بمسوحات المكتبة."
+        },
+        "transcript": {
+          "en": "Toto verifies a 1960s Sham Shui Po tea-house handbill and Cantonese opera libretto directly inside HKPL Multimedia Information System.",
+          "es": "Toto verifica un libreto de ópera cantonesa y folleto de casa de té de los sesenta directo en el archivo de HKPL.",
+          "ar": "يتحقق توتو من نص أوبرا كانتونية وملصق مقهى من الستينيات مباشرة داخل أرشيف مكتبات هونغ كونغ العامة."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Standardized non-tonal language engines overwrite classical Cantonese idioms and miscredit historic Hong Kong cinema craft.",
+          "es": "Motores genéricos borran modismos cantoneses clásicos y atribuyen mal la artesanía histórica del cine hongkonés.",
+          "ar": "تُهمل محركات اللغة القياسية التعابير الكانتونية الأصيلة وتُسيء نسب إبداعات سينما هونغ كونغ."
+        },
+        "transcript": {
+          "en": "Standardized non-tonal language engines overwrite classical Cantonese idioms and miscredit historic Hong Kong cinema craft.",
+          "es": "Motores genéricos borran modismos cantoneses clásicos y atribuyen mal la artesanía histórica del cine hongkonés.",
+          "ar": "تُهمل محركات اللغة القياسية التعابير الكانتونية الأصيلة وتُسيء نسب إبداعات سينما هونغ كونغ."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How can Hong Kong protect rich Cantonese nine-tone art and local craft from flattening tools?",
+          "es": "¿Cómo protege Hong Kong el arte cantonés de nueve tonos y la memoria local frente a motores planos?",
+          "ar": "كيف تحمي هونغ كونغ فن الكانتونية ذي النغمات التسع والحرف المحلية من المحو؟"
+        },
+        "transcript": {
+          "en": "How can Hong Kong protect rich Cantonese nine-tone art and local craft from flattening tools?",
+          "es": "¿Cómo protege Hong Kong el arte cantonés de nueve tonos y la memoria local frente a motores planos?",
+          "ar": "كيف تحمي هونغ كونغ فن الكانتونية ذي النغمات التسع والحرف المحلية من المحو؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Anchor Cantonese history and film quotes directly inside hkpl.gov.hk catalogs.",
+              "es": "Anclar citas de historia cantonesa y cine en catálogos de hkpl.gov.hk.",
+              "ar": "ربط اقتباسات التاريخ الكانتوني والسينما مباشرة بفهارس hkpl.gov.hk."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Build open community datasets honoring written Cantonese idioms and theater craft.",
+              "es": "Crear bancos abiertos comunitarios de modismo cantonés y arte teatral.",
+              "ar": "إنشاء مجموعات بيانات مجتمعية مفتوحة تصون التعابير الكانتونية والفنون المسرحية."
+            },
+            "light": "Fairness",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Preserve physical neon sign craft blueprints, woodblocks, and cinema stills offline.",
+              "es": "Conservar planos físicos de rótulos de neón, xilografías y fotogramas sin red.",
+              "ar": "حفظ مخططات لافتات النيون والألواح والصور السينمائية محلياً دون شبكة."
+            },
+            "light": "Wisdom",
+            "shadow": "Dependence"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Anchoring Hong Kong storytelling to HKPL's public stacks and native Cantonese stewardship keeps nine vibrant tones singing clear.",
+          "es": "Anclar la memoria urbana en catálogos HKPL y custodia cantonesa mantiene vivos sus nueve tonos.",
+          "ar": "يُبقي ربط الذاكرة المحلية بمكتبات هونغ كونغ العامة والرعاية الكانتونية النغمات التسع صادحة بصفائها."
+        },
+        "actionCardTitle": {
+          "en": "Explore Hong Kong memory collections at hkpl.gov.hk",
+          "es": "Explora colecciones históricas en hkpl.gov.hk",
+          "ar": "استكشف مجموعات ذاكرة هونغ كونغ في hkpl.gov.hk"
+        },
+        "actionCardStep": {
+          "en": "Browse historic newspapers, old photos, and Cantonese heritage inside hkpl.gov.hk before citing online remixes.",
+          "es": "Explora periódicos antiguos y herencia cantonesa en hkpl.gov.hk antes de citar mezclas en línea.",
+          "ar": "تصفح الصحف التاريخية والتراث الكانتوني في hkpl.gov.hk قبل تداول أي رواية مقتطعة."
+        },
+        "pledgeLabel": {
+          "en": "I'll verify Cantonese & urban heritage via HKPL",
+          "es": "Verificaré historia cantonesa en catálogos HKPL",
+          "ar": "سأتحقق من التراث الكانتوني عبر المكتبات العامة"
+        },
+        "transcript": {
+          "en": "Anchoring Hong Kong storytelling to HKPL's public stacks and native Cantonese stewardship keeps nine vibrant tones singing clear.",
+          "es": "Anclar la memoria urbana en catálogos HKPL y custodia cantonesa mantiene vivos sus nueve tonos.",
+          "ar": "يُبقي ربط الذاكرة المحلية بمكتبات هونغ كونغ العامة والرعاية الكانتونية النغمات التسع صادحة بصفائها."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Hong Kong Public Libraries stewards extensive digitized press, theater scripts, and multi-district oral records publicly today.",
+          "es": "Hong Kong Public Libraries custodia hoy prensa digitalizada, guiones teatrales y memoria oral pública.",
+          "ar": "ترعى مكتبات هونغ كونغ العامة اليوم الصحافة المؤرشفة ونصوص المسرح والذاكرة الشفهية علناً."
+        },
+        "observedMetric": null,
+        "source": "Hong Kong Public Libraries Archives",
+        "sourceUrl": "https://www.hkpl.gov.hk/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "Hong Kong Public Libraries Archives",
+          "url": "https://www.hkpl.gov.hk/",
+          "note": "Preserving historical Hong Kong newspapers, Cantonese drama, and civic documents."
+        },
+        {
+          "title": "Digital Policy Office Cultural Access",
+          "url": "https://www.digitalpolicy.gov.hk/",
+          "note": "Supporting accessible public portals across Hong Kong communities."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Hong Kong civic & scholarly review",
+        "es": "Abierto a revisión cívica en Hong Kong",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Hong Kong"
+      },
+      "status": "review_open"
+    },
+    "world": {
+      "id": "hkg-world",
+      "door": "world",
+      "icon": "lamp",
+      "doorTitle": {
+        "en": "Public Good",
+        "es": "Bien Público",
+        "ar": "الصالح العام"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Observatory No. 8 Discipline & Octopus",
+        "es": "Señal N.º 8 y tarjetas Octopus",
+        "ar": "انضباط إشارة الإعصار 8 وبطاقة أوكتوبوس"
+      },
+      "chipTitle": {
+        "en": "Guard Victoria Harbour typhoons, steep hillside slopes, and transit…",
+        "es": "Vigilar tifones en Victoria Harbour, laderas y metro",
+        "ar": "حماية ميناء فيكتوريا والمنحدرات وسلامة المترو أثناء الأعاصير"
+      },
+      "title": {
+        "en": "Signal 8 & Slope Watch: calm collective city defense",
+        "es": "Señal 8 y vigía de laderas: defensa urbana serena",
+        "ar": "إشارة 8 ومراقبة المنحدرات: دفاع مدني هادئ"
+      },
+      "summary": {
+        "en": "Super typhoons hitting Victoria Harbour unleash storm surge, flying scaffolding, and soaked slopes simultaneously in tight canyons.",
+        "es": "Supertifones en Victoria Harbour desatan marejada, viento en torres y laderas saturadas al mismo tiempo.",
+        "ar": "تُطلق الأعاصير الكبرى في ميناء فيكتوريا أمواج عرام ورياحاً وتشبعاً بالمنحدرات في آن واحد."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Hong Kong's Signal 8 civic drill excels on rapid storm warning, yet its 18-hour offline buffer leaves dense high-rises reliant on power & pump uptime.",
+        "es": "El protocolo Signal 8 sobresale en alerta, pero 18h sin red dejan rascacielos muy atados a bombeo eléctrico.",
+        "ar": "يتفوق بروتوكول إشارة 8 في الإنذار المبكر، لكن هامش 18 ساعة يبقي الأبراج شديدة الاعتماد على المضخات والطاقة."
+      },
+      "shadowTag": "Power",
+      "binding": {
+        "primary": "infrastructure",
+        "secondary": "t_half",
+        "dependencyLabel": {
+          "en": "HKO Signal triggers coupled with estate-level pump batteries and slope inspections",
+          "es": "Avisos HKO unidos a baterías de bombeo en torres e inspección física",
+          "ar": "إشارات المرصد مقترنة ببطاريات ضخ في الأبراج وفحص ميداني للمنحدرات"
+        },
+        "safeguardChecklistIdx": 1
+      },
+      "atlasRefs": [
+        "SC-19",
+        "SC-21"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto watches HKO Signal 8 sirens trigger ordered early ferries home while estate caretakers check manual drain grates before peak tide.",
+          "es": "Toto ve a ferris volver en orden tras Signal 8 mientras conserjes revisan desagües manuales antes del pico.",
+          "ar": "يرى توتو العبارات تعود بانتظام فور إشارة 8 بينما يفحص مشرفو المباني المصارف يدوياً قبل ذروة المد."
+        },
+        "totoLine": {
+          "en": "Toto: Physical drains cleared before storm peak.",
+          "es": "Toto: Desagües revisados antes de la cresta.",
+          "ar": "توتو: فحص المصارف يدوياً سبق ذروة العاصفة."
+        },
+        "transcript": {
+          "en": "Toto watches HKO Signal 8 sirens trigger ordered early ferries home while estate caretakers check manual drain grates before peak tide.",
+          "es": "Toto ve a ferris volver en orden tras Signal 8 mientras conserjes revisan desagües manuales antes del pico.",
+          "ar": "يرى توتو العبارات تعود بانتظام فور إشارة 8 بينما يفحص مشرفو المباني المصارف يدوياً قبل ذروة المد."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Automated smart-building shutters and gate locks jam occupants if remote servers drop during typhoon pressure spikes.",
+          "es": "Persianas y cierres inteligentes bloquean salidas si servidores remotos caen durante picos de tifón.",
+          "ar": "تقفل المصاريع والأبواب الذكية المرتبطة بالسحابة المسارات إذا انقطعت الخوادم في ذروة الإعصار."
+        },
+        "transcript": {
+          "en": "Automated smart-building shutters and gate locks jam occupants if remote servers drop during typhoon pressure spikes.",
+          "es": "Persianas y cierres inteligentes bloquean salidas si servidores remotos caen durante picos de tifón.",
+          "ar": "تقفل المصاريع والأبواب الذكية المرتبطة بالسحابة المسارات إذا انقطعت الخوادم في ذروة الإعصار."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How can vertical Hong Kong hold slopes, pumps, and harbors steady when typhoon Signal 8 rises?",
+          "es": "¿Cómo mantiene firme Hong Kong vertical laderas, bombas y puerto al subir la Señal 8?",
+          "ar": "كيف تحفظ هونغ كونغ العمودية منحدراتها ومضخاتها ومرفأها ثابتة عند رفع إشارة 8؟"
+        },
+        "transcript": {
+          "en": "How can vertical Hong Kong hold slopes, pumps, and harbors steady when typhoon Signal 8 rises?",
+          "es": "¿Cómo mantiene firme Hong Kong vertical laderas, bombas y puerto al subir la Señal 8?",
+          "ar": "كيف تحفظ هونغ كونغ العمودية منحدراتها ومضخاتها ومرفأها ثابتة عند رفع إشارة 8؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Equip every high-rise estate pump and lift alarm with >= 72h local battery fallback.",
+              "es": "Dotar bombas hídricas y alarmas de ascensor con baterías locales de >= 72h.",
+              "ar": "تجهيز مضخات كل برج وإنذارات مصاعده ببطاريات محلية لـ >= 72 ساعة."
+            },
+            "light": "Capability",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Keep all apartment shutters, lobby doors, and estate drains manually releasable.",
+              "es": "Exigir apertura manual directa en persianas, portales y compuertas locales.",
+              "ar": "إلزام إمكانية الفتح اليدوي المباشر للأبواب والمصاريع وبوابات التصريف."
+            },
+            "light": "Foresight",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Preserve clear multilingual HKO typhoon advisories over radio as well as apps.",
+              "es": "Emitir avisos claros multilingües HKO por radio FM además de apps.",
+              "ar": "بث تحذيرات المرصد بلغات متعددة عبر إذاعة FM إلى جانب التطبيقات."
+            },
+            "light": "Clarity",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Merging Hong Kong's famously disciplined Signal 8 choreography with manual latches and 72-hour pump power protects towering estates.",
+          "es": "Unir la disciplina histórica de Signal 8 con cierres manuales y bombas de 72h protege barrios verticales.",
+          "ar": "يحمي دمج انضباط إشارة 8 العريق بالأقفال اليدوية ومضخات 72 ساعة الأحياءَ الشاهقة."
+        },
+        "actionCardTitle": {
+          "en": "Prepare household typhoon supplies & check hko.gov.hk",
+          "es": "Prepara provisiones de tifón y consulta hko.gov.hk",
+          "ar": "جهز عدة الإعصار المنزلية وتابع hko.gov.hk"
+        },
+        "actionCardStep": {
+          "en": "Review Hong Kong Observatory typhoon signal definitions, emergency contacts, and home readiness guides at hko.gov.hk.",
+          "es": "Revisa definiciones Signal de tifón, contactos de emergencia y guías vecinales en hko.gov.hk.",
+          "ar": "راجع تعريفات إشارات الأعاصير وأرقام الطوارئ وإرشادات الاستعداد على hko.gov.hk."
+        },
+        "pledgeLabel": {
+          "en": "I'll verify Signal 8 updates & keep home buffers 72h",
+          "es": "Seguiré avisos oficiales y guardaré reservas 72h",
+          "ar": "سأتابع الإشارات الرسمية وأحافظ على مخزون 72 ساعة"
+        },
+        "transcript": {
+          "en": "Merging Hong Kong's famously disciplined Signal 8 choreography with manual latches and 72-hour pump power protects towering estates.",
+          "es": "Unir la disciplina histórica de Signal 8 con cierres manuales y bombas de 72h protege barrios verticales.",
+          "ar": "يحمي دمج انضباط إشارة 8 العريق بالأقفال اليدوية ومضخات 72 ساعة الأحياءَ الشاهقة."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Hong Kong Observatory and emergency district crews run clear civil Signal readiness drills every typhoon season today.",
+          "es": "HKO y equipos distritales ejecutan hoy protocolos cívicos claros en cada temporada de tifones.",
+          "ar": "ينفذ مرصد هونغ كونغ وفرق الأحياء اليوم تدريبات إشارة الطوارئ في كل موسم أعاصير."
+        },
+        "observedMetric": null,
+        "source": "Hong Kong Observatory Signal System",
+        "sourceUrl": "https://www.hko.gov.hk/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "Hong Kong Observatory Signal System",
+          "url": "https://www.hko.gov.hk/",
+          "note": "Guiding orderly territory-wide typhoon preparation since 1917."
+        },
+        {
+          "title": "Digital Policy Office Public Alerts",
+          "url": "https://www.digitalpolicy.gov.hk/",
+          "note": "Supporting resilient civic communications during severe weather events."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Hong Kong civic & scholarly review",
+        "es": "Abierto a revisión cívica en Hong Kong",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Hong Kong"
+      },
+      "status": "review_open"
+    }
+  }
+}

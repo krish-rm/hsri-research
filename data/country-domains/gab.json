@@ -1,0 +1,971 @@
+{
+  "iso": "GAB",
+  "countryName": "Gabon",
+  "countryTradition": {
+    "traditionLabel": {
+      "en": "Ogooué Forest Parks, Mvett Bards & Ivindo Watersheds",
+      "es": "Parques del Ogooué, bardos Mvett y cuencas de Ivindo",
+      "ar": "محميات غابات أوغووي وشعراء مفيت وأحواض إيفيندو"
+    },
+    "era": "living",
+    "originRegion": {
+      "en": "Gabon",
+      "es": "Gabón",
+      "ar": "الغابون"
+    },
+    "originNote": {
+      "en": "Gabon pairs Ogooué-Ivindo national park stewardship, Fang Mvett harp epics, and Libreville marine bays with INSTAT Gabon and WHO.",
+      "es": "Gabón une la custodia de parques del Ogooué-Ivindo, epopeyas Mvett y bahías costeras con INSTAT Gabón y OMS.",
+      "ar": "تجمع الغابون حماية متنزهات أوغووي وإيفيندو الوطنية وملاحم مفيت وخلجان الساحل مع المعهد الإحصائي والصحة."
+    },
+    "sources": [
+      {
+        "title": "INSTAT Gabon (Direction Générale de la Statistique)",
+        "url": "https://www.instatgabon.org/",
+        "note": "Publishing demographic, price, forestry-sector, and regional infrastructure indicators."
+      },
+      {
+        "title": "WHO Gabon Health Overview",
+        "url": "https://www.who.int/countries/gab",
+        "note": "Supporting rural riverine health posts, vaccine cold chains, and water sanitation."
+      }
+    ]
+  },
+  "domains": {
+    "mysteries": {
+      "id": "gab-mysteries",
+      "door": "mysteries",
+      "icon": "chalkboard",
+      "doorTitle": {
+        "en": "Open Problems",
+        "es": "Problemas Abiertos",
+        "ar": "مشكلات مفتوحة"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Ogooué Forest Parks, Mvett Bards & Ivindo Watersheds",
+        "es": "Parques del Ogooué, bardos Mvett y cuencas de Ivindo",
+        "ar": "محميات غابات أوغووي وشعراء مفيت وأحواض إيفيندو"
+      },
+      "chipTitle": {
+        "en": "Verify Ogooué river floods & stats via INSTAT & WHO",
+        "es": "Validar crecidas del Ogooué y datos vía INSTAT y OMS",
+        "ar": "التحقق من فيضانات أوغووي والإحصاء عبر المعهد والصحة"
+      },
+      "title": {
+        "en": "Ogooué Basin & Atlantic Squalls: river posts first",
+        "es": "Cuenca del Ogooué y chubascos: escalas primero",
+        "ar": "حوض أوغووي وعواصف الأطلسي: مقاييس النهر أولاً"
+      },
+      "summary": {
+        "en": "Equatorial rains swelling the Ogooué and Nyanga valleys alongside Estuaire coastal surges near Libreville require calm open facts.",
+        "es": "Lluvias ecuatoriales sobre el Ogooué y Nyanga junto a marejadas frente a Libreville requieren datos claros.",
+        "ar": "تتطلب الأمطار الاستوائية على أوغووي ونيانغا وأمواج خليج ليبرفيل بياناتٍ وطنية وميدانية دقيقة."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Regional Coverage (1 of 4 baseline pillars tracked in Gabon); comprehensive empirical readiness scoring awaits testing.",
+        "es": "Cobertura regional (1 de 4 pilares base observados en Gabón); la nota empírica integral aguarda evaluación.",
+        "ar": "تغطية إقليمية (ركيزة واحدة من أربع في الغابون)؛ والتقييم التجريبي الشامل ينتظر الدراسة الكاملة."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "discernment",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "INSTAT Gabon open indicators paired with WHO & riverside gauges",
+          "es": "Indicadores de instatgabon.org junto a avisos OMS y reglas en puertos",
+          "ar": "مؤشرات instatgabon.org مع نشرات الصحة ومقاييس الأنهار"
+        },
+        "safeguardChecklistIdx": 2
+      },
+      "atlasRefs": [
+        "SC-06",
+        "SC-14"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto listens in Lambaréné as a river station pairs WHO clinic water-safety checks with painted Ogooué flood steps cleanly.",
+          "es": "Toto ve en Lambaréné cotejar avisos sanitarios de la OMS con escalas de crecida pintadas junto al río Ogooué.",
+          "ar": "يشاهد توتو في لامباريني مطابقة إرشادات سلامة المياه الصحية مع تدريجات منسوب نهر أوغووي بدقة."
+        },
+        "totoLine": {
+          "en": "Toto: Lambaréné river post & health brief synced.",
+          "es": "Toto: Regla de Lambaréné y guía sanitaria coincidieron.",
+          "ar": "توتو: تطابقت علامات لامباريني مع الدليل الصحي بوضوح."
+        },
+        "transcript": {
+          "en": "Toto listens in Lambaréné as a river station pairs WHO clinic water-safety checks with painted Ogooué flood steps cleanly.",
+          "es": "Toto ve en Lambaréné cotejar avisos sanitarios de la OMS con escalas de crecida pintadas junto al río Ogooué.",
+          "ar": "يشاهد توتو في لامباريني مطابقة إرشادات سلامة المياه الصحية مع تدريجات منسوب نهر أوغووي بدقة."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Edited Libreville street-flood videos travel across chats before residents verify harbor tides or instatgabon.org figures.",
+          "es": "Videos editados de calles inundadas en Libreville circulan antes de comprobar mareas reales o cifras instatgabon.org.",
+          "ar": "تنتشر مقاطع معدلة لغمر شوارع ليبرفيل قبل التحقق من المدّ البحري أو أرقام instatgabon.org."
+        },
+        "transcript": {
+          "en": "Edited Libreville street-flood videos travel across chats before residents verify harbor tides or instatgabon.org figures.",
+          "es": "Videos editados de calles inundadas en Libreville circulan antes de comprobar mareas reales o cifras instatgabon.org.",
+          "ar": "تنتشر مقاطع معدلة لغمر شوارع ليبرفيل قبل التحقق من المدّ البحري أو أرقام instatgabon.org."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do Ogooué river villages, Makokou park posts, and Libreville ports verify rains and official statistics reliably?",
+          "es": "¿Cómo comprueban aldeas del Ogooué, postas de Makokou y barrios de Libreville lluvias y datos sin sobresaltos?",
+          "ar": "كيف تتحقق قرى أوغووي ومراكز ماكوكو وموانئ ليبرفيل من الأمطار والأرقام الرسمية دون شائعات؟"
+        },
+        "transcript": {
+          "en": "How do Ogooué river villages, Makokou park posts, and Libreville ports verify rains and official statistics reliably?",
+          "es": "¿Cómo comprueban aldeas del Ogooué, postas de Makokou y barrios de Libreville lluvias y datos sin sobresaltos?",
+          "ar": "كيف تتحقق قرى أوغووي ومراكز ماكوكو وموانئ ليبرفيل من الأمطار والأرقام الرسمية دون شائعات؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Anchor national household, demographic, price, and forestry statistics openly at instatgabon.org.",
+              "es": "Basar estadísticas oficiales de hogares, precios y sector forestal directamente en instatgabon.org.",
+              "ar": "الاعتماد في بيانات السكان والأسعار والأسر والغابات مباشرةً على المنصة المفتوحة instatgabon.org."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Cross-verify riverine clinic readiness and clean drinking-water guidance at who.int/countries/gab.",
+              "es": "Contrastar alertas sanitarias fluviales y agua segura directamente en who.int/countries/gab.",
+              "ar": "مطابقة جاهزية العيادات النهرية ومؤشرات المياه الآمنة عبر who.int/countries/gab."
+            },
+            "light": "Wisdom",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Preserve local community radio reports in French, Fang, Myéné, and Nzebi beside ferry dock gauges.",
+              "es": "Conservar boletines radiales en francés, fang, myéné y nzebi junto a escalas en muelles fluviales.",
+              "ar": "صون البث الإذاعي المحلي بالفرنسية والفانغ والمييني والنزيبي بجانب مقاييس مراسي القوارب."
+            },
+            "light": "Foresight",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Open national statistics paired with Ogooué pier gauges and Fang-Myéné-French radio stop storm confusion before it grows.",
+          "es": "Cifras abiertas en instatgabon.org junto a escalas fluviales y radio local frenan rumores de tormentas pronto.",
+          "ar": "يوقف اقتران إحصاءات instatgabon.org المفتوحة بمقاييس النهر والإذاعات المحلية شائعاتِ العواصف مبكراً."
+        },
+        "actionCardTitle": {
+          "en": "Check INSTAT Gabon stats & WHO health notes",
+          "es": "Consulta cifras en instatgabon.org y avisos OMS",
+          "ar": "راجع إحصاءات المعهد الغابوني وتنبيهات الصحة"
+        },
+        "actionCardStep": {
+          "en": "Verify provincial price and population figures at instatgabon.org alongside health notices on who.int/countries/gab.",
+          "es": "Verifica cifras provinciales y precios en instatgabon.org junto a salud comunitaria en who.int/countries/gab.",
+          "ar": "تحقق من أرقام الأقاليم والأسعار في instatgabon.org والمستجدات الصحية في who.int/countries/gab."
+        },
+        "pledgeLabel": {
+          "en": "I'll check INSTAT Gabon & river dock gauges",
+          "es": "Consultarás instatgabon.org y escalas de muelles fluviales",
+          "ar": "سأتحقق عبر instatgabon.org ومقاييس المراسي النهرية"
+        },
+        "transcript": {
+          "en": "Open national statistics paired with Ogooué pier gauges and Fang-Myéné-French radio stop storm confusion before it grows.",
+          "es": "Cifras abiertas en instatgabon.org junto a escalas fluviales y radio local frenan rumores de tormentas pronto.",
+          "ar": "يوقف اقتران إحصاءات instatgabon.org المفتوحة بمقاييس النهر والإذاعات المحلية شائعاتِ العواصف مبكراً."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "INSTAT Gabon statistical tables, Ogooué ferry captains, and provincial FM broadcasts connect river basins nationwide today.",
+          "es": "Tablas estadísticas de instatgabon.org, capitanes del Ogooué y radios provinciales enlazan las cuencas hoy.",
+          "ar": "تعمل جداول instatgabon.org وقادة قوارب أوغووي والإذاعات الإقليمية لربط الأحواض اليوم."
+        },
+        "observedMetric": null,
+        "source": "INSTAT Gabon Official Statistics",
+        "sourceUrl": "https://www.instatgabon.org/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "INSTAT Gabon Official Statistics",
+          "url": "https://www.instatgabon.org/",
+          "note": "Providing provincial demographic, price, and infrastructure data."
+        },
+        {
+          "title": "WHO Gabon Country Health",
+          "url": "https://www.who.int/countries/gab",
+          "note": "Backing riverine clinic preparedness and clean drinking-water checks."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Gabon civic & scholarly review",
+        "es": "Abierto a revisión cívica en Gabon",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Gabon"
+      },
+      "status": "review_open"
+    },
+    "gadgets": {
+      "id": "gab-gadgets",
+      "door": "gadgets",
+      "icon": "pocket",
+      "doorTitle": {
+        "en": "Everyday Technologies",
+        "es": "Tecnologías Cotidianas",
+        "ar": "تقنيات يومية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Ogooué Forest Parks, Mvett Bards & Ivindo Watersheds",
+        "es": "Parques del Ogooué, bardos Mvett y cuencas de Ivindo",
+        "ar": "محميات غابات أوغووي وشعراء مفيت وأحواض إيفيندو"
+      },
+      "chipTitle": {
+        "en": "Keep clinic solar, CFA cash & river cold-boxes",
+        "es": "Solar clínico, efectivo CFA y cajas frías fluviales",
+        "ar": "بقاء شمسية العيادات ونقد CFA وصناديق التبريد النهرية"
+      },
+      "title": {
+        "en": "Ivindo Solar Dispensaries & CFA Cash: rainforest calm",
+        "es": "Dispensarios solares Ivindo y efectivo CFA: calma",
+        "ar": "شمسية مستوصفات إيفيندو ونقد CFA: ثبات الغابات"
+      },
+      "summary": {
+        "en": "Mobile money speeds checkout in Libreville and Port-Gentil, while upstream Ogooué and Nyanga dispensaries rely on solar power.",
+        "es": "Pagos móviles agilizan Libreville y Port-Gentil, mientras dispensarios río arriba en Ogooué y Nyanga usan solar.",
+        "ar": "تنتشر المحافظ في ليبرفيل وبور جونتي، غير أن مستوصفات أعالي أوغووي ونيانغا تعتمد على الطاقة الشمسية."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Autonomous solar vaccine chillers, CFA notes, printed health booklets, and rain-sealed dry boxes endure forest storms calmly.",
+        "es": "Neveras solares autónomas, billetes CFA, cartillas impresas y cajas estancas resisten lluvias ecuatoriales con calma.",
+        "ar": "تصمد الثلاجات الشمسية المستقلة وأوراق CFA ودفاتر التطعيم الورقية وصناديق الحفظ المحكمة أثناء عواصف الغابة."
+      },
+      "shadowTag": "Dependence",
+      "binding": {
+        "primary": "t_half",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "Forest clinic solar cold-chains, CFA notes & waterproof storage",
+          "es": "Cadena solar en dispensarios, billetes CFA y cajas estancas",
+          "ar": "تبريد شمسي بالمستوصفات ونقد CFA وصناديق حفظ مقاومة للرطوبة"
+        },
+        "safeguardChecklistIdx": 0
+      },
+      "atlasRefs": [
+        "SC-19",
+        "SC-20"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto watches a clinic boat reach an Ivindo landing with a sealed solar vaccine box while families trade plantains with CFA notes.",
+          "es": "Toto ve llegar a un embarcadero del Ivindo una barca clínica con caja fría solar mientras pagan plátanos en CFA.",
+          "ar": "يشاهد توتو وصول قاربٍ طبي إلى مرسى بإيفيندو بصندوق لقاحاتٍ شمسي فيما تتبادل الأسر المحاصيل بنقد CFA."
+        },
+        "totoLine": {
+          "en": "Toto: Boat solar box & CFA notes ran cleanly.",
+          "es": "Toto: Caja solar fluvial y efectivo CFA operaron bien.",
+          "ar": "توتو: صندوق القارب الشمسي وأوراق CFA عملا بسلاسة."
+        },
+        "transcript": {
+          "en": "Toto watches a clinic boat reach an Ivindo landing with a sealed solar vaccine box while families trade plantains with CFA notes.",
+          "es": "Toto ve llegar a un embarcadero del Ivindo una barca clínica con caja fría solar mientras pagan plátanos en CFA.",
+          "ar": "يشاهد توتو وصول قاربٍ طبي إلى مرسى بإيفيندو بصندوق لقاحاتٍ شمسي فيما تتبادل الأسر المحاصيل بنقد CFA."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Canopy storms and cell dead zones interrupt app payments along Ogooué lumber-to-park towns and remote coastal villages.",
+          "es": "Tormentas selváticas y zonas sin antena frenan cobros en app entre pueblos del Ogooué y calas costeras.",
+          "ar": "تعطل عواصف الغابات ومناطق انعدام الإشارة الدفعَ التطبيقي في بلدات أعالي أوغووي والقرى الساحلية."
+        },
+        "transcript": {
+          "en": "Canopy storms and cell dead zones interrupt app payments along Ogooué lumber-to-park towns and remote coastal villages.",
+          "es": "Tormentas selváticas y zonas sin antena frenan cobros en app entre pueblos del Ogooué y calas costeras.",
+          "ar": "تعطل عواصف الغابات ومناطق انعدام الإشارة الدفعَ التطبيقي في بلدات أعالي أوغووي والقرى الساحلية."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do Makokou forest clinics, Mayumba fishing towns, and Koulamoutou growers maintain reliable cold care and trade?",
+          "es": "¿Cómo mantienen clínicas de Makokou, pescadores de Mayumba y productores de Koulamoutou frío y comercio estables?",
+          "ar": "كيف تحافظ عيادات ماكوكو وصيادو مايومبا ومزارعو كولاموتو على التبريد والتجارة بثبات؟"
+        },
+        "transcript": {
+          "en": "How do Makokou forest clinics, Mayumba fishing towns, and Koulamoutou growers maintain reliable cold care and trade?",
+          "es": "¿Cómo mantienen clínicas de Makokou, pescadores de Mayumba y productores de Koulamoutou frío y comercio estables?",
+          "ar": "كيف تحافظ عيادات ماكوكو وصيادو مايومبا ومزارعو كولاموتو على التبريد والتجارة بثبات؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Equip riverine dispensaries and park health stations with autonomous solar-battery cold boxes.",
+              "es": "Equipar dispensarios fluviales y postas selváticas con cajas frías y neveras solares autónomas.",
+              "ar": "تجهيز المستوصفات النهرية ونقاط الغابات بصناديق وثلاجات تبريد شمسية وبطاريات مستقلة."
+            },
+            "light": "Capability",
+            "shadow": "Control"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Keep CFA Franc notes and printed health booklets accepted alongside mobile money apps.",
+              "es": "Mantener billetes CFA y cartillas sanitarias impresas aceptados junto a billeteras telefónicas.",
+              "ar": "إبقاء أوراق الفرنك CFA ودفاتر الصحة الورقية مقبولةً مع المحافظ الهاتفية."
+            },
+            "light": "Fairness",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Promote waterproof seed-and-document cases, solar lanterns, and smoke-free drying racks.",
+              "es": "Fomentar arcas estancas para semillas y documentos, lámparas solares y secadores limpios.",
+              "ar": "تعزيز الصناديق المحكمة لحفظ البذور والوثائق والمصابيح الشمسية ومجففات الحصاد النظيفة."
+            },
+            "light": "Foresight",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Autonomous solar boat cold-boxes combined with CFA cash and dry waterproof kits shield upstream communities cleanly.",
+          "es": "Frío solar fluvial junto a efectivo CFA y cajas estancas protege comunidades río arriba con firmeza.",
+          "ar": "يحفظ التبريد الشمسي النهري مع أوراق CFA والعلب المقاومة للرطوبة المجتمعاتِ النهرية بأمان."
+        },
+        "actionCardTitle": {
+          "en": "Keep paper card, CFA cash & waterproof dry-box",
+          "es": "Conserva cartilla impresa, efectivo CFA y caja estanca",
+          "ar": "احتفظ بالبطاقة الورقية ونقد CFA وصندوق الحفظ الجاف"
+        },
+        "actionCardStep": {
+          "en": "Check clinic cold-chain coverage at who.int/countries/gab alongside infrastructure data on instatgabon.org.",
+          "es": "Revisa frío sanitario en who.int/countries/gab junto a infraestructura provincial en instatgabon.org.",
+          "ar": "راجع تغطية التبريد الصحي في who.int/countries/gab ومؤشرات البنية في instatgabon.org."
+        },
+        "pledgeLabel": {
+          "en": "I'll back riverine clinic solar & CFA access",
+          "es": "Apoyaré solar clínico fluvial y acceso en CFA y móvil",
+          "ar": "سأدعم شمسية العيادات النهرية وتكامل النقد والهاتف"
+        },
+        "transcript": {
+          "en": "Autonomous solar boat cold-boxes combined with CFA cash and dry waterproof kits shield upstream communities cleanly.",
+          "es": "Frío solar fluvial junto a efectivo CFA y cajas estancas protege comunidades río arriba con firmeza.",
+          "ar": "يحفظ التبريد الشمسي النهري مع أوراق CFA والعلب المقاومة للرطوبة المجتمعاتِ النهرية بأمان."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "WHO-backed riverine immunization cold chains, park ranger solar camps, and cash-plus-mobile stalls serve families today.",
+          "es": "Cadena de frío solar OMS en ríos, campamentos solares de guardas y comercio mixto sirven hoy en Gabón.",
+          "ar": "تعمل سلاسل التبريد الشمسية النهرية ومعسكرات الحماية الشمسية وأسواق النقد والهاتف اليوم."
+        },
+        "observedMetric": null,
+        "source": "WHO Gabon Clinic Logistics",
+        "sourceUrl": "https://www.who.int/countries/gab",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "WHO Gabon Clinic Logistics",
+          "url": "https://www.who.int/countries/gab",
+          "note": "Supporting rural health center immunization cold chains and safe clinics."
+        },
+        {
+          "title": "INSTAT Gabon Provincial Services",
+          "url": "https://www.instatgabon.org/",
+          "note": "Tracking electricity, transport, and living conditions across provinces."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Gabon civic & scholarly review",
+        "es": "Abierto a revisión cívica en Gabon",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Gabon"
+      },
+      "status": "review_open"
+    },
+    "epic": {
+      "id": "gab-epic",
+      "door": "epic",
+      "icon": "eye",
+      "doorTitle": {
+        "en": "Transformative Powers",
+        "es": "Poderes Transformadores",
+        "ar": "قدرات تحولية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Ogooué Forest Parks, Mvett Bards & Ivindo Watersheds",
+        "es": "Parques del Ogooué, bardos Mvett y cuencas de Ivindo",
+        "ar": "محميات غابات أوغووي وشعراء مفيت وأحواض إيفيندو"
+      },
+      "chipTitle": {
+        "en": "Grow eco-park science, fair woodcraft & youth tech",
+        "es": "Impulsar ciencia forestal, ebanistería justa y jóvenes tech",
+        "ar": "تنمية أبحاث المحميات ونجارة الأخشاب المستدامة وشباب التقنية"
+      },
+      "title": {
+        "en": "Ivindo Park Science, Nzebi Craft & Youth: fair lift",
+        "es": "Ciencia en parques, madera justa y juventud: alza",
+        "ar": "أبحاث المحميات والحرف المستدامة والشباب: نمو عادل"
+      },
+      "summary": {
+        "en": "Gabon combines community-guarded rainforest sanctuaries and certified sustainable timber workshops with Libreville tech youth.",
+        "es": "Gabón combina santuarios forestales comunales y carpintería sostenible certificada con juventud digital de Libreville.",
+        "ar": "تجمع الغابون محميات الغابات بإدارة المجتمعات وورش الأخشاب المستدامة المعتمدة مع شباب ليبرفيل التقني."
+      },
+      "honestyLabel": "Possible soon",
+      "honestyNote": {
+        "en": "Regional Coverage (1 of 4 baseline pillars); clear multilingual appeals and value-added wood-agro skills expand green jobs.",
+        "es": "Cobertura regional (1 de 4 pilares); apelación clara en lenguas locales y oficios verdes amplían empleo.",
+        "ar": "تغطية إقليمية (ركيزة واحدة من أربع)؛ وتدعم مراجعة التظلم المحلية ومهارات التصنيع الأخضر الوظائف."
+      },
+      "shadowTag": "Control",
+      "binding": {
+        "primary": "p8_post_labor",
+        "secondary": "governance",
+        "dependencyLabel": {
+          "en": "Clear French-Fang-Myéné-Nzebi appeals plus green forestry & solar skills",
+          "es": "Apelación clara en francés, fang, myéné y nzebi más formación forestal verde",
+          "ar": "مراجعة واضحة بالفرنسية والفانغ والمييني والنزيبي مع مهارات الغابات والطاقة"
+        },
+        "safeguardChecklistIdx": 4
+      },
+      "atlasRefs": [
+        "SC-09",
+        "SC-12"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto visits a certified community timber studio near Franceville where young artisans mill local furniture off solar-battery lathes.",
+          "es": "Toto visita cerca de Franceville un taller certificado donde jóvenes ebanistas tallan muebles con energía solar limpia.",
+          "ar": "يزور توتو قرب فرانسفيل ورشةَ أخشابٍ معتمدةً يصمم فيها الشباب الأثاث بآلاتٍ تعمل بالطاقة الشمسية النظيفة."
+        },
+        "totoLine": {
+          "en": "Toto: Solar wood workshop kept timber value local.",
+          "es": "Toto: Taller solar dejó el valor maderero en la región.",
+          "ar": "توتو: حفظت الورشة الشمسية قيمة الأخشاب داخل الإقليم."
+        },
+        "transcript": {
+          "en": "Toto visits a certified community timber studio near Franceville where young artisans mill local furniture off solar-battery lathes.",
+          "es": "Toto visita cerca de Franceville un taller certificado donde jóvenes ebanistas tallan muebles con energía solar limpia.",
+          "ar": "يزور توتو قرب فرانسفيل ورشةَ أخشابٍ معتمدةً يصمم فيها الشباب الأثاث بآلاتٍ تعمل بالطاقة الشمسية النظيفة."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Opaque delivery-app bans and rigid credit rules exclude rural farm groups and young Libreville mechanics without clear review.",
+          "es": "Bloqueos opacos en apps y crédito rígido excluyen agricultores rurales y mecánicos jóvenes sin revisión clara.",
+          "ar": "يُقصي الحظر التطبيقي وقواعد الائتمان المعقدة مزارعي الريف وشباب ليبرفيل دون مراجعةٍ واضحة."
+        },
+        "transcript": {
+          "en": "Opaque delivery-app bans and rigid credit rules exclude rural farm groups and young Libreville mechanics without clear review.",
+          "es": "Bloqueos opacos en apps y crédito rígido excluyen agricultores rurales y mecánicos jóvenes sin revisión clara.",
+          "ar": "يُقصي الحظر التطبيقي وقواعد الائتمان المعقدة مزارعي الريف وشباب ليبرفيل دون مراجعةٍ واضحة."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How can Gabon connect Libreville youth software skills with park-guardian science, value-added woodcraft, and cassava co-ops?",
+          "es": "¿Cómo une Gabón talento digital de Libreville con ciencia de parques, carpintería local y cooperativas rurales?",
+          "ar": "كيف تصل الغابون مهارات شباب ليبرفيل بأبحاث المحميات ونجارة الأخشاب المحلية وتعاونيات الريف؟"
+        },
+        "transcript": {
+          "en": "How can Gabon connect Libreville youth software skills with park-guardian science, value-added woodcraft, and cassava co-ops?",
+          "es": "¿Cómo une Gabón talento digital de Libreville con ciencia de parques, carpintería local y cooperativas rurales?",
+          "ar": "كيف تصل الغابون مهارات شباب ليبرفيل بأبحاث المحميات ونجارة الأخشاب المحلية وتعاونيات الريف؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Expand vocational schools in ecological forestry monitoring, solar maintenance, and fine wood joinery.",
+              "es": "Ampliar escuelas técnicas en manejo forestal ecológico, mantenimiento solar y ebanistería fina.",
+              "ar": "توسيع المدارس المهنية في رصد الغابات البيئي وصيانة الطاقة الشمسية والنجارة الرفيعة."
+            },
+            "light": "Capability",
+            "shadow": "Power"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Require readable French, Fang, Myéné, Nzebi, and Punu appeals in transport apps and microcredit.",
+              "es": "Exigir apelación legible en francés, fang, myéné, nzebi y punu en plataformas y microcréditos.",
+              "ar": "إلزام مسارات تظلم مقروءة بالفرنسية والفانغ والمييني والنزيبي والبونو في المنصات والقروض."
+            },
+            "light": "Clarity",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Back women manioc-plantain and rainforest spice collectives with open transparent market slips.",
+              "es": "Apoyar colectivos femeninos de mandioca, plátano y especias forestales con boletas transparentes.",
+              "ar": "دعم جمعيات النساء في الكسافا والموز وتوابل الغابة بوصولات تسعير شفافة."
+            },
+            "light": "Fairness",
+            "shadow": "Truth"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Green eco-forestry fellowships joined with clear multilingual appeals create steady jobs across towns without clearing old forests.",
+          "es": "Becas ecológicas forestales junto a apelaciones locales claras crean empleo urbano y rural sin talar selva.",
+          "ar": "تخلق زمالات الغابات الخضراء مع وضوح التظلم المحلي وظائفَ مستقرة دون المساس بالغابات المعمرة."
+        },
+        "actionCardTitle": {
+          "en": "Back green woodcraft & clear local-language appeals",
+          "es": "Apoya oficios verdes y apelación en lenguas locales",
+          "ar": "ادعم الحرف الخضراء ووضوح التظلم المحلي"
+        },
+        "actionCardStep": {
+          "en": "Check youth employment and sectoral indicators at instatgabon.org alongside community health at who.int/countries/gab.",
+          "es": "Revisa empleo y sectores productivos en instatgabon.org junto a comunidad en who.int/countries/gab.",
+          "ar": "راجع مؤشرات العمل والقطاعات الإنتاجية في instatgabon.org والمجتمعات في who.int/countries/gab."
+        },
+        "pledgeLabel": {
+          "en": "I'll back eco-forestry skills & fair rural credit",
+          "es": "Apoyaré formación forestal verde y crédito rural justo",
+          "ar": "سأدعم مهارات الغابات المستدامة وعدالة القروض"
+        },
+        "transcript": {
+          "en": "Green eco-forestry fellowships joined with clear multilingual appeals create steady jobs across towns without clearing old forests.",
+          "es": "Becas ecológicas forestales junto a apelaciones locales claras crean empleo urbano y rural sin talar selva.",
+          "ar": "تخلق زمالات الغابات الخضراء مع وضوح التظلم المحلي وظائفَ مستقرة دون المساس بالغابات المعمرة."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Possible soon",
+        "reason": {
+          "en": "National park community eco-guides, Ndjolé-Franceville certified woodcraft teams, and Libreville youth incubators build locally today.",
+          "es": "Guías ecológicos de parques, carpinteros certificados e incubadoras juveniles de Libreville crean valor hoy.",
+          "ar": "يعمل المرشدون البيئيون وورش الأخشاب المعتمدة وحاضنات ليبرفيل الشبابية بنشاط اليوم."
+        },
+        "observedMetric": null,
+        "source": "INSTAT Gabon Workforce & Timber Value-Add",
+        "sourceUrl": "https://www.instatgabon.org/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "INSTAT Gabon Workforce & Timber Value-Add",
+          "url": "https://www.instatgabon.org/",
+          "note": "Tracking processed wood industries, youth employment, and regional trade."
+        },
+        {
+          "title": "WHO Gabon Community Livelihoods",
+          "url": "https://www.who.int/countries/gab",
+          "note": "Partnering with rural women groups and health clinics nationwide."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Gabon civic & scholarly review",
+        "es": "Abierto a revisión cívica en Gabon",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Gabon"
+      },
+      "status": "review_open"
+    },
+    "movie": {
+      "id": "gab-movie",
+      "door": "movie",
+      "icon": "frame",
+      "doorTitle": {
+        "en": "Culture & Creativity",
+        "es": "Cultura y Creatividad",
+        "ar": "الثقافة والإبداع"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Ogooué Forest Parks, Mvett Bards & Ivindo Watersheds",
+        "es": "Parques del Ogooué, bardos Mvett y cuencas de Ivindo",
+        "ar": "محميات غابات أوغووي وشعراء مفيت وأحواض إيفيندو"
+      },
+      "chipTitle": {
+        "en": "Credit Mvett bards, Kota-Punu arts & village tongues",
+        "es": "Citar bardos Mvett, tallas Kota-Punu y lenguas vivas",
+        "ar": "نسبة شعراء مفيت ومنحوتات كوتا-بونو ولغات الغابون لأهلها"
+      },
+      "title": {
+        "en": "Mvett Harp Epics & Forest Carving Guilds: credited",
+        "es": "Epopeyas de arpa Mvett y talla Kota-Punu: autoría",
+        "ar": "ملاحم قيثارة مفيت ونحت كوتا وبونو: توثيق أصيل"
+      },
+      "summary": {
+        "en": "Fang *Mvett* four-string stick-zither epics, Kota-Punu carved mask traditions, and Tsogo-Baka polyphony form Gabon's living library.",
+        "es": "Epopeyas mvett sobre arpa-cítara, máscaras talladas kota-punu y polifonía tsogo-baka forman la biblioteca viva de Gabón.",
+        "ar": "تشكّل ملاحم قيثارة مفيت الفانغية وفنون كوتا وبونو وتعدد أصوات تسوغو وباكا مكتبةَ الغابون الحية."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Explicit naming of Bitam-Oyem Mvett storytellers, Mbigou stone carvers, and Gabon's 40+ languages blocks nameless scraping.",
+        "es": "Citar narradores mvett de Bitam-Oyem, talladores de Mbigou y más de 40 lenguas impide copias anónimas.",
+        "ar": "يمنع ذكر رواة مفيت في بيتام وأويم ونحاتي حجر مبيغو وتنوّع اللغات الطمسَ الآلي."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "governance",
+        "secondary": "discernment",
+        "dependencyLabel": {
+          "en": "Offline Fang-Myéné-Nzebi-Punu primers plus exact guild town citations",
+          "es": "Textos libres en fang, myéné, nzebi y punu con mención de pueblos y gremios",
+          "ar": "كتيبات مفتوحة بالفانغ والمييني والنزيبي والبونو مع ذكر البلدة والنقابة"
+        },
+        "safeguardChecklistIdx": 3
+      },
+      "atlasRefs": [
+        "SC-16",
+        "SC-17"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto listens in Oyem as an elder plays crisp Mvett rhythms while youth transcribe every Fang epic line beside guild credits cleanly.",
+          "es": "Toto escucha en Oyem a un mayor tocar el mvett mientras jóvenes transcriben los versos en fang citando su escuela.",
+          "ar": "يستمع توتو في أويم إلى معلمٍ يعزف مفيت فيما يدون الشباب أبيات الملحمة بالفانغ مع ذكر المدرسة والبلدة."
+        },
+        "totoLine": {
+          "en": "Toto: Oyem Mvett line & Mbigou carvers stayed credited.",
+          "es": "Toto: Poemas de Oyem y talladores de Mbigou citados.",
+          "ar": "توتو: حُفظ توثيق رواة أويم ونحاتي مبيغو."
+        },
+        "transcript": {
+          "en": "Toto listens in Oyem as an elder plays crisp Mvett rhythms while youth transcribe every Fang epic line beside guild credits cleanly.",
+          "es": "Toto escucha en Oyem a un mayor tocar el mvett mientras jóvenes transcriben los versos en fang citando su escuela.",
+          "ar": "يستمع توتو في أويم إلى معلمٍ يعزف مفيت فيما يدون الشباب أبيات الملحمة بالفانغ مع ذكر المدرسة والبلدة."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Automated art and music models imitate Kota copper-wood forms and Punu white masks while erasing village elders and Mvett lineages.",
+          "es": "Modelos imitan formas de cobre kota y máscaras blancas punu omitiendo pueblos, maestros y linajes del mvett.",
+          "ar": "تنسخ الأدوات أشكال كوتا النحاسية وأقنعة بونو دون ذكر القرى أو شيوخ مفيت."
+        },
+        "transcript": {
+          "en": "Automated art and music models imitate Kota copper-wood forms and Punu white masks while erasing village elders and Mvett lineages.",
+          "es": "Modelos imitan formas de cobre kota y máscaras blancas punu omitiendo pueblos, maestros y linajes del mvett.",
+          "ar": "تنسخ الأدوات أشكال كوتا النحاسية وأقنعة بونو دون ذكر القرى أو شيوخ مفيت."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How does Gabon protect Mvett epic singing, Mbigou soapstone craft, Punu-Kota traditions, and oral forest languages?",
+          "es": "¿Cómo protege Gabón cantos épicos mvett, esteatita de Mbigou, talla punu-kota y lenguas orales?",
+          "ar": "كيف تصون الغابون أناشيد مفيت ونحت حجر مبيغو وفنون بونو وكوتا واللغات الشفوية؟"
+        },
+        "transcript": {
+          "en": "How does Gabon protect Mvett epic singing, Mbigou soapstone craft, Punu-Kota traditions, and oral forest languages?",
+          "es": "¿Cómo protege Gabón cantos épicos mvett, esteatita de Mbigou, talla punu-kota y lenguas orales?",
+          "ar": "كيف تصون الغابون أناشيد مفيت ونحت حجر مبيغو وفنون بونو وكوتا واللغات الشفوية؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Credit exact towns and traditions—Oyem-Bitam Mvett, Mbigou soapstone carvers, Mouila Punu artisans.",
+              "es": "Citar pueblos y tradiciones —mvett de Oyem-Bitam, esteatita de Mbigou, artesanos punu en Mouila—.",
+              "ar": "ذكر البلدات والتقاليد بدقة — مفيت أويم وبيتم، نحاتو مبيغو، وحرفيو بونو في مويلا."
+            },
+            "light": "Wisdom",
+            "shadow": "Control"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Keep offline audio stories and books open in Fang, Myéné, Nzebi, Punu, Bateke, and French.",
+              "es": "Mantener cuentos sonoros y libros abiertos en fang, myéné, nzebi, punu, bateke y francés.",
+              "ar": "حفظ القصص الصوتية والكتب مفتوحةً دون اتصال بالفانغ والمييني والنزيبي والبونو والفرنسية."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Support Mvett elder apprenticeships, coastal Libreville choral studios, and youth recording labs.",
+              "es": "Apoyar aprendizaje junto a mayores mvett, coros de Libreville y talleres juveniles de grabación.",
+              "ar": "دعم التلمذة على أيدي شيوخ مفيت واستوديوهات التوثيق الصوتي الشبابية."
+            },
+            "light": "Fairness",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Explicit Oyem and Mbigou lineage naming joined with offline Fang-Nzebi-Punu audio books preserves Gabon's living voice.",
+          "es": "Citar linajes de Oyem y Mbigou junto a libros sonoros en fang, nzebi y punu resguarda la voz viva de Gabón.",
+          "ar": "يحفظ ذكر أصول أويم ومبيغو مع الكتب الصوتية المحلية صوتَ الغابون الثقافي الحي."
+        },
+        "actionCardTitle": {
+          "en": "Credit Mvett bards, Mbigou & Gabonese tongues",
+          "es": "Cita bardos Mvett, Mbigou y lenguas gabonesas",
+          "ar": "انسب ملاحم مفيت وفنون مبيغو ولغات الغابون لأهلها"
+        },
+        "actionCardStep": {
+          "en": "Review provincial and educational summaries at instatgabon.org alongside community health at who.int/countries/gab.",
+          "es": "Revisa contexto provincial y educativo en instatgabon.org junto a comunidad en who.int/countries/gab.",
+          "ar": "راجع بيانات الأقاليم والتعليم في instatgabon.org والتواصل المجتمعي في who.int/countries/gab."
+        },
+        "pledgeLabel": {
+          "en": "I'll credit Mvett bards, Mbigou craft & forest voices",
+          "es": "Citaré bardos Mvett, talla de Mbigou y lenguas locales",
+          "ar": "سأنسب التراث لشعراء مفيت وحرفيي مبيغو وأصوات الغابة"
+        },
+        "transcript": {
+          "en": "Explicit Oyem and Mbigou lineage naming joined with offline Fang-Nzebi-Punu audio books preserves Gabon's living voice.",
+          "es": "Citar linajes de Oyem y Mbigou junto a libros sonoros en fang, nzebi y punu resguarda la voz viva de Gabón.",
+          "ar": "يحفظ ذكر أصول أويم ومبيغو مع الكتب الصوتية المحلية صوتَ الغابون الثقافي الحي."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Oyem-Bitam Mvett elders, Mbigou soapstone sculptors, and multilingual Libreville community historians keep traditions thriving today.",
+          "es": "Maestros mvett de Oyem-Bitam, escultores de Mbigou e historiadores comunitarios mantienen vivo el arte hoy.",
+          "ar": "يواصل شيوخ مفيت في أويم وبيتم ونحاتو مبيغو ومؤرخو اللغات إحياء التراث اليوم."
+        },
+        "observedMetric": null,
+        "source": "INSTAT Gabon Provincial Culture & Schools",
+        "sourceUrl": "https://www.instatgabon.org/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "INSTAT Gabon Provincial Culture & Schools",
+          "url": "https://www.instatgabon.org/",
+          "note": "Documenting all nine Gabonese provinces, towns, and education centers."
+        },
+        {
+          "title": "WHO Gabon Community Outreach",
+          "url": "https://www.who.int/countries/gab",
+          "note": "Engaging diverse forest and coastal communities clearly nationwide."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Gabon civic & scholarly review",
+        "es": "Abierto a revisión cívica en Gabon",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Gabon"
+      },
+      "status": "review_open"
+    },
+    "world": {
+      "id": "gab-world",
+      "door": "world",
+      "icon": "lamp",
+      "doorTitle": {
+        "en": "Public Good",
+        "es": "Bien Público",
+        "ar": "الصالح العام"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Ogooué Forest Parks, Mvett Bards & Ivindo Watersheds",
+        "es": "Parques del Ogooué, bardos Mvett y cuencas de Ivindo",
+        "ar": "محميات غابات أوغووي وشعراء مفيت وأحواض إيفيندو"
+      },
+      "chipTitle": {
+        "en": "Guard Ivindo waterfalls, Pongara dunes & forest corridors",
+        "es": "Cuidar cascadas del Ivindo, dunas Pongara y corredores",
+        "ar": "حماية شلالات إيفيندو وكثبان بونغارا وممرات الغابات"
+      },
+      "title": {
+        "en": "13 Rainforest Parks, Ivindo & Pongara Reefs: green ark",
+        "es": "13 parques de selva, Ivindo y Pongara: arca viva",
+        "ar": "المتنزهات الغابية الثلاثة عشر وبونغارا: ملاذ حي"
+      },
+      "summary": {
+        "en": "Across 88% forest cover, Gabon's thirteen national parks, Pongara leatherback-turtle beaches, and Ivindo watersheds buffer the basin.",
+        "es": "Con un 88 % de selva, sus trece parques, playas de tortugas en Pongara y el río Ivindo resguardan la cuenca.",
+        "ar": "بغطاء غابي يغطي معظم البلاد، تصون المتنزهات الثلاثة عشر وشواطئ سلاحف بونغارا وأحواض إيفيندو توازنَ الحوض."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Community forest stewards guard Lopé savanna mosaics, coastal Pongara mangroves, and safe village springs without heavy roads.",
+        "es": "Custodios comunitarios protegen mosaicos de Lopé, manglares costeros en Pongara y manantiales seguros sin deforestar.",
+        "ar": "يصون الحماة المجتمعيون فسيفساء لوبي ومانغروف بونغارا الساحلي وينابيع القرى دون تجريف."
+      },
+      "shadowTag": "Dependence",
+      "binding": {
+        "primary": "infrastructure",
+        "secondary": "discernment",
+        "dependencyLabel": {
+          "en": "Ivindo-Lopé forest corridors, Pongara mangroves & clean village springs",
+          "es": "Corredores del Ivindo-Lopé, manglares de Pongara y fuentes limpias",
+          "ar": "ممرات غابات إيفيندو ولوبي ومانغروف بونغارا والينابيع النظيفة"
+        },
+        "safeguardChecklistIdx": 1
+      },
+      "atlasRefs": [
+        "SC-14",
+        "SC-18"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto walks along Pongara's moonlit sandspit beside community volunteers marking leatherback sea-turtle nests cleanly inside mangroves.",
+          "es": "Toto camina por la barra arenosa de Pongara junto a voluntarios que protegen nidos de tortuga laúd tras manglares.",
+          "ar": "يمشي توتو على شاطئ بونغارا بجانب متطوعين محليين يحمون أعشاش السلاحف الجلدية البحرية خلف المانغروف."
+        },
+        "totoLine": {
+          "en": "Toto: Community patrols guarded Pongara turtle nests.",
+          "es": "Toto: Patrullas locales cuidaron nidos en Pongara.",
+          "ar": "توتو: حمت الدوريات المجتمعية أعشاش بونغارا بنجاح."
+        },
+        "transcript": {
+          "en": "Toto walks along Pongara's moonlit sandspit beside community volunteers marking leatherback sea-turtle nests cleanly inside mangroves.",
+          "es": "Toto camina por la barra arenosa de Pongara junto a voluntarios que protegen nidos de tortuga laúd tras manglares.",
+          "ar": "يمشي توتو على شاطئ بونغارا بجانب متطوعين محليين يحمون أعشاش السلاحف الجلدية البحرية خلف المانغروف."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Illegal coastal sand dredging and untreated mining runoff threaten estuary fish spawning, Komo mangroves, and rural spring water.",
+          "es": "Dragado ilegal de arena y vertidos mineros sin tratar amenazan criaderos de peces, manglares del Komo y manantiales.",
+          "ar": "يهدد جرف الرمال العشوائي وتصريف التعدين غير المعالج مصايد الأسماك ومانغروف كومو والينابيع."
+        },
+        "transcript": {
+          "en": "Illegal coastal sand dredging and untreated mining runoff threaten estuary fish spawning, Komo mangroves, and rural spring water.",
+          "es": "Dragado ilegal de arena y vertidos mineros sin tratar amenazan criaderos de peces, manglares del Komo y manantiales.",
+          "ar": "يهدد جرف الرمال العشوائي وتصريف التعدين غير المعالج مصايد الأسماك ومانغروف كومو والينابيع."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How can Gabon protect Pongara mangroves and turtle beaches, guard Ivindo-Lopé rainforests, and keep village springs pure?",
+          "es": "¿Cómo protege Gabón manglares y playas de Pongara, selvas de Ivindo-Lopé y manantiales rurales puros?",
+          "ar": "كيف تحمي الغابون مانغروف وشواطئ بونغارا وغابات إيفيندو ولوبي ونقاء الينابيع الريفية؟"
+        },
+        "transcript": {
+          "en": "How can Gabon protect Pongara mangroves and turtle beaches, guard Ivindo-Lopé rainforests, and keep village springs pure?",
+          "es": "¿Cómo protege Gabón manglares y playas de Pongara, selvas de Ivindo-Lopé y manantiales rurales puros?",
+          "ar": "كيف تحمي الغابون مانغروف وشواطئ بونغارا وغابات إيفيندو ولوبي ونقاء الينابيع الريفية؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Expand community park-buffer guards keeping Ivindo-Lopé corridors connected and wildlife safe.",
+              "es": "Ampliar guardas comunitarios en zonas de amortiguación manteniendo conectados corredores de Ivindo y Lopé.",
+              "ar": "توسيع الحراس المجتمعيين لمناطق الحماية لإبقاء ممرات إيفيندو ولوبي متصلةً وآمنة."
+            },
+            "light": "Foresight",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Protect Komo-Libreville estuary mangroves and Pongara leatherback beaches against unmanaged dredging.",
+              "es": "Proteger manglares del estuario Komo-Libreville y playas de tortugas en Pongara frente al dragado.",
+              "ar": "حماية مانغروف مصب كومو-ليبرفيل وشواطئ بونغارا للسلاحف من الجرف غير المنظم."
+            },
+            "light": "Capability",
+            "shadow": "Speed"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Monitor village spring water quality and mining-creek sanitation openly via WHO & provincial clinics.",
+              "es": "Vigilar pureza de manantiales rurales y arroyos mineros abiertamente con clínicas locales y OMS.",
+              "ar": "مراقبة نقاء الينابيع الريفية ومجاري المياه بشفافية عبر العيادات المحلية ومنظمة الصحة."
+            },
+            "light": "Wisdom",
+            "shadow": "Control"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Community forest stewards paired with Pongara mangrove guardians and clean stream checks preserve Gabon's rainforest ark.",
+          "es": "Custodios selváticos junto a guardianes de manglar en Pongara y análisis limpios protegen el arca verde de Gabón.",
+          "ar": "يحفظ اقتران حماة الغابات بحراس مانغروف بونغارا وفحوص المياه نقاءَ ملاذ الغابون المطير."
+        },
+        "actionCardTitle": {
+          "en": "Follow INSTAT forest stats & WHO safe water notes",
+          "es": "Sigue datos forestales INSTAT y agua segura OMS",
+          "ar": "تابع بيانات الغابات لدى INSTAT وإرشادات المياه"
+        },
+        "actionCardStep": {
+          "en": "Check forestry and infrastructure data at instatgabon.org alongside rural safe water on who.int/countries/gab.",
+          "es": "Revisa datos forestales en instatgabon.org junto a agua segura rural en who.int/countries/gab.",
+          "ar": "راجع بيانات الغابات والبنية في instatgabon.org والمياه الآمنة على who.int/countries/gab."
+        },
+        "pledgeLabel": {
+          "en": "I'll back Pongara mangroves & Ivindo forest stewards",
+          "es": "Apoyaré manglares de Pongara y guardas de Ivindo-Lopé",
+          "ar": "سأدعم مانغروف بونغارا وحراس غابات إيفيندو ولوبي"
+        },
+        "transcript": {
+          "en": "Community forest stewards paired with Pongara mangrove guardians and clean stream checks preserve Gabon's rainforest ark.",
+          "es": "Custodios selváticos junto a guardianes de manglar en Pongara y análisis limpios protegen el arca verde de Gabón.",
+          "ar": "يحفظ اقتران حماة الغابات بحراس مانغروف بونغارا وفحوص المياه نقاءَ ملاذ الغابون المطير."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Pongara marine-turtle patrols, Ivindo-Lopé park eco-guards, and Ogooué estuary mangrove associations work actively today.",
+          "es": "Patrullas marinas en Pongara, eco-guardas de Ivindo-Lopé y asociaciones de manglar del Ogooué actúan hoy.",
+          "ar": "تعمل دوريات سلاحف بونغارا وحماة إيفيندو ولوبي وجمعيات مانغروف أوغووي بفاعلية اليوم."
+        },
+        "observedMetric": null,
+        "source": "INSTAT Gabon Forestry & Territory",
+        "sourceUrl": "https://www.instatgabon.org/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "INSTAT Gabon Forestry & Territory",
+          "url": "https://www.instatgabon.org/",
+          "note": "Documenting provincial land cover, forest reserves, and urban coasts."
+        },
+        {
+          "title": "WHO Gabon Rural Water & Hygiene",
+          "url": "https://www.who.int/countries/gab",
+          "note": "Monitoring community drinking-water safety across nine provinces."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Gabon civic & scholarly review",
+        "es": "Abierto a revisión cívica en Gabon",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Gabon"
+      },
+      "status": "review_open"
+    }
+  }
+}

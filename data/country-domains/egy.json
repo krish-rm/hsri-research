@@ -1,0 +1,971 @@
+{
+  "iso": "EGY",
+  "countryName": "Egypt",
+  "countryTradition": {
+    "traditionLabel": {
+      "en": "Nilometer Gauge & Bibliotheca Alexandria",
+      "es": "Nilómetro del Nilo y Biblioteca de Alejandría",
+      "ar": "مقياس النيل ومكتبة الإسكندرية"
+    },
+    "era": "living",
+    "originRegion": {
+      "en": "Egypt",
+      "es": "Egipto",
+      "ar": "مصر"
+    },
+    "originNote": {
+      "en": "Egypt blends five millennia of Nilometer river-level science and Delta irrigation guilds with the Bibliotheca Alexandrina, NWRC water labs, and CAPMAS data.",
+      "es": "Egipto une milenios de medición en nilómetros y riego del Delta con la Biblioteca de Alejandría, laboratorios NWRC y el CAPMAS.",
+      "ar": "تجمع مصر بين آلاف السنين من قياس منسوب النيل وهندسة الري في الدلتا وبين مكتبة الإسكندرية ومركز بحوث المياه والجهاز الإحصائي."
+    },
+    "sources": [
+      {
+        "title": "Bibliotheca Alexandrina",
+        "url": "https://www.bibalex.org/",
+        "note": "Stewarding Arabic-Mediterranean manuscripts, open public science programs, and digital memory."
+      },
+      {
+        "title": "National Water Research Center Egypt (NWRC)",
+        "url": "https://www.nwrc.gov.eg/",
+        "note": "Monitoring Nile canal salinity, irrigation balance, and Delta coastal protection."
+      }
+    ]
+  },
+  "domains": {
+    "mysteries": {
+      "id": "egy-mysteries",
+      "door": "mysteries",
+      "icon": "chalkboard",
+      "doorTitle": {
+        "en": "Open Problems",
+        "es": "Problemas Abiertos",
+        "ar": "مشكلات مفتوحة"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Nilometer Gauge & Bibliotheca Alexandria",
+        "es": "Nilómetro del Nilo y Biblioteca de Alejandría",
+        "ar": "مقياس النيل ومكتبة الإسكندرية"
+      },
+      "chipTitle": {
+        "en": "Verify Nile flows, Delta salinity & records via NWRC & BibAlex",
+        "es": "Validar caudales del Nilo, salinidad y datos en NWRC y BibAlex",
+        "ar": "التحقق من النيل والملوحة والسجلات في بحوث المياه ومكتبة الإسكندرية"
+      },
+      "title": {
+        "en": "Nilometer Legacy: canal truth over rumor",
+        "es": "Legado del nilómetro: agua medida con rigor",
+        "ar": "إرث مقياس النيل: الحقيقة المائية أمام الشائعات"
+      },
+      "summary": {
+        "en": "Nile flow timing, Delta groundwater salinity, and Upper Egypt summer heat spikes test irrigation — viral rumor posts twist canal and salinity figures.",
+        "es": "Caudales del Nilo, salinidad del Delta y olas de calor prueban el riego — rumores virales alteran cifras hidráulicas reales.",
+        "ar": "يختبر توقيت تدفق النيل وملوحة مياه الدلتا وموجات الحر في الصعيد أنظمة الري — وتشوّه الشائعات الأرقام الحقيقية."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Partial Coverage: 2 of 4 baseline pillars are observed in Egypt; comprehensive benchmark readiness scoring awaits full testing.",
+        "es": "Cobertura parcial: 2 de 4 pilares base observados en Egipto; la calificación integral aguarda evaluación completa.",
+        "ar": "تغطية جزئية: رُصد ركيزتان من أربع ركائز أساسية في مصر؛ والتقييم الشامل ينتظر الدراسة الكاملة."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "discernment",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "Physical Nile canal gauges matched with NWRC labs & CAPMAS stats",
+          "es": "Medidores físicos en canales junto a laboratorios NWRC y datos CAPMAS",
+          "ar": "مقاييس الترع الفعلية مقترنة بمختبرات بحوث المياه وإحصاءات التعبئة"
+        },
+        "safeguardChecklistIdx": 2
+      },
+      "atlasRefs": [
+        "SC-06",
+        "SC-14"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto checks an NWRC Delta canal salinity probe beside historical Nile level tablets curated at Bibliotheca Alexandrina.",
+          "es": "Toto compara una sonda de salinidad NWRC en el Delta junto a registros históricos del Nilo en Alejandría.",
+          "ar": "يقارن توتو مقياس ملوحة في قنوات الدلتا مع السجلات التاريخية لمناسيب النيل في مكتبة الإسكندرية."
+        },
+        "totoLine": {
+          "en": "Toto: Canal gauges & Alexandria records matched.",
+          "es": "Toto: Medidores de canal y Alejandría coincidieron.",
+          "ar": "توتو: تطابقت مقاييس القنوات وسجلات الإسكندرية."
+        },
+        "transcript": {
+          "en": "Toto checks an NWRC Delta canal salinity probe beside historical Nile level tablets curated at Bibliotheca Alexandrina.",
+          "es": "Toto compara una sonda de salinidad NWRC en el Delta junto a registros históricos del Nilo en Alejandría.",
+          "ar": "يقارن توتو مقياس ملوحة في قنوات الدلتا مع السجلات التاريخية لمناسيب النيل في مكتبة الإسكندرية."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Doctored river-flood clips and panic grain screenshots rush across chat groups before farmers check official NWRC or CAPMAS numbers.",
+          "es": "Vídeos fluviales manipulados y capturas de pánico corren en chats antes de revisar cifras NWRC y CAPMAS.",
+          "ar": "تنتشر مقاطع مفبركة للأنهار ولقطات مضللة في المجموعات قبل مراجعة أرقام بحوث المياه والإحصاء الرسمية."
+        },
+        "transcript": {
+          "en": "Doctored river-flood clips and panic grain screenshots rush across chat groups before farmers check official NWRC or CAPMAS numbers.",
+          "es": "Vídeos fluviales manipulados y capturas de pánico corren en chats antes de revisar cifras NWRC y CAPMAS.",
+          "ar": "تنتشر مقاطع مفبركة للأنهار ولقطات مضللة في المجموعات قبل مراجعة أرقام بحوث المياه والإحصاء الرسمية."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do Egyptian water engineers, librarians, and delta farmers test fast digital claims against living river evidence?",
+          "es": "¿Cómo contrastan ingenieros hídricos, bibliotecarios y agricultores egipcios noticias rápidas con evidencia fluvial real?",
+          "ar": "كيف يختبر مهندسو المياه وأمناء المكتبات والمزارعون في مصر الأخبار المتداولة أمام أدلة النهر الفعلية؟"
+        },
+        "transcript": {
+          "en": "How do Egyptian water engineers, librarians, and delta farmers test fast digital claims against living river evidence?",
+          "es": "¿Cómo contrastan ingenieros hídricos, bibliotecarios y agricultores egipcios noticias rápidas con evidencia fluvial real?",
+          "ar": "كيف يختبر مهندسو المياه وأمناء المكتبات والمزارعون في مصر الأخبار المتداولة أمام أدلة النهر الفعلية؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Cross-verify Nile flow, canal salinity, and coastal aquifers openly at nwrc.gov.eg.",
+              "es": "Validar caudal del Nilo, salinidad de canales y acuíferos costeros en nwrc.gov.eg.",
+              "ar": "مطابقة تدفق النيل وملوحة القنوات والخزانات الساحلية عبر nwrc.gov.eg."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Anchor population, crop, and utility facts transparently inside capmas.gov.eg.",
+              "es": "Sustentar cifras demográficas, agrícolas y de servicios en datos de capmas.gov.eg.",
+              "ar": "الاستناد في معطيات السكان والزراعة والمرافق إلى بيانات capmas.gov.eg الشفافة."
+            },
+            "light": "Wisdom",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Preserve local canal-gate water users associations inspecting mesqa channels daily.",
+              "es": "Conservar asociaciones locales de regantes inspeccionando canales mesqa cada día.",
+              "ar": "صون روابط مستخدمي المياه المحلية لفحص مساقي الري يومياً على أرض الواقع."
+            },
+            "light": "Foresight",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Pairing NWRC canal labs directly with CAPMAS statistics and Bibliotheca science literacy turns rumor spikes into clear facts.",
+          "es": "Unir laboratorios NWRC con estadísticas CAPMAS y cultura científica alejandrina disipa rumores en hechos claros.",
+          "ar": "يُحوّل الجمع بين مختبرات المياه وإحصاءات التعبئة وثقافة مكتبة الإسكندرية الشائعاتِ إلى حقائق واضحة."
+        },
+        "actionCardTitle": {
+          "en": "Verify Nile hydrology & public statistics",
+          "es": "Consulta hidrología NWRC y cifras oficiales en CAPMAS",
+          "ar": "تحقق من أبحاث النيل والإحصاءات العامة مباشرة"
+        },
+        "actionCardStep": {
+          "en": "Explore Delta-to-Upper-Egypt water studies at nwrc.gov.eg and official national statistics via capmas.gov.eg.",
+          "es": "Explora estudios hídricos en nwrc.gov.eg y estadísticas nacionales verificadas en capmas.gov.eg.",
+          "ar": "استعرض دراسات المياه من الدلتا للصعيد في nwrc.gov.eg والإحصاءات الوطنية في capmas.gov.eg."
+        },
+        "pledgeLabel": {
+          "en": "I'll verify river & national data at NWRC & CAPMAS",
+          "es": "Confirmaré datos hídricos y estadísticos en NWRC y CAPMAS",
+          "ar": "سأتحقق من بيانات المياه والإحصاء في NWRC وCAPMAS"
+        },
+        "transcript": {
+          "en": "Pairing NWRC canal labs directly with CAPMAS statistics and Bibliotheca science literacy turns rumor spikes into clear facts.",
+          "es": "Unir laboratorios NWRC con estadísticas CAPMAS y cultura científica alejandrina disipa rumores en hechos claros.",
+          "ar": "يُحوّل الجمع بين مختبرات المياه وإحصاءات التعبئة وثقافة مكتبة الإسكندرية الشائعاتِ إلى حقائق واضحة."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "National Water Research Center institutes, CAPMAS statistical yearbooks, and Bibliotheca Alexandrina open education serve citizens today.",
+          "es": "El Centro Nacional del Agua NWRC, CAPMAS y la Biblioteca de Alejandría sirven hoy al público con rigor.",
+          "ar": "يخدم المركز القومي لبحوث المياه والجهاز الإحصائي ومكتبة الإسكندرية الجمهور بمعطيات موثوقة اليوم."
+        },
+        "observedMetric": null,
+        "source": "NWRC Nile & Canal Hydrology",
+        "sourceUrl": "https://www.nwrc.gov.eg/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "NWRC Nile & Canal Hydrology",
+          "url": "https://www.nwrc.gov.eg/",
+          "note": "Monitoring irrigation canal salinity, drainage reuse, and Delta protection."
+        },
+        {
+          "title": "CAPMAS Official Egyptian Statistics",
+          "url": "https://www.capmas.gov.eg/",
+          "note": "Publishing verifiable national census, agricultural, and utility series."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Egypt civic & scholarly review",
+        "es": "Abierto a revisión cívica en Egypt",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Egypt"
+      },
+      "status": "review_open"
+    },
+    "gadgets": {
+      "id": "egy-gadgets",
+      "door": "gadgets",
+      "icon": "pocket",
+      "doorTitle": {
+        "en": "Everyday Technologies",
+        "es": "Tecnologías Cotidianas",
+        "ar": "تقنيات يومية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Nilometer Gauge & Bibliotheca Alexandria",
+        "es": "Nilómetro del Nilo y Biblioteca de Alejandría",
+        "ar": "مقياس النيل ومكتبة الإسكندرية"
+      },
+      "chipTitle": {
+        "en": "Keep Cairo Metro cards, ration bread lines, and rural clinics running",
+        "es": "Metro de El Cairo, panaderías y clínicas firmes sin conexión",
+        "ar": "استمرار بطاقة مترو القاهرة والمخابز التموينية والعيادات بلا شبكة"
+      },
+      "title": {
+        "en": "Metro Chips & Tamwin Cards: heat-resilient basics",
+        "es": "Metro y tarjetas básicas: servicio bajo calor",
+        "ar": "تذاكر المترو والتموين: خدمات تصمد وقت الحر"
+      },
+      "summary": {
+        "en": "Cairo and Alexandria transit cards speed millions across dense streets, while peak summer heat tests neighborhood transformers.",
+        "es": "Tarjetas de metro en El Cairo y Alejandría mueven millones — pero picos de calor veraniego exigen redes robustas.",
+        "ar": "تُسرّع بطاقات المترو في القاهرة والإسكندرية تنقل الملايين — لكن ذروة حر الصيف تضغط على المحولات المحلية."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Egyptian infrastructure blends offline Metro smartcards, paper prescriptions, Egyptian pound cash, and village health units cleanly.",
+        "es": "La infraestructura combina tarjetas físicas de metro, recetas en papel, libras egipcias y clínicas rurales operativas.",
+        "ar": "تجمع البنية التحتية المصرية بين بطاقات المترو المادية والوصفات الورقية والجنيه النقدي والوحدات الصحية القروية."
+      },
+      "shadowTag": "Dependence",
+      "binding": {
+        "primary": "t_half",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "Physical Metro cards, cash pounds, and clinic cold-box solar backups",
+          "es": "Tarjetas físicas de metro, efectivo EGP y baterías solares en unidades médicas",
+          "ar": "بطاقات المترو المادية والجنيه النقدي وبطاريات تبريد الوحدات الصحية"
+        },
+        "safeguardChecklistIdx": 0
+      },
+      "atlasRefs": [
+        "SC-19",
+        "SC-20"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto enters Cairo Metro using an offline stored-value card while a Minya rural health unit checks solar fridge temperature steadily.",
+          "es": "Toto pasa en el Metro de El Cairo con tarjeta física mientras una unidad médica en Minia revisa frío solar estable.",
+          "ar": "يدخل توتو مترو القاهرة ببطاقة مخزنة مادية فيما تفحص وحدة صحية في المنيا حرارة ثلاجة اللقاحات الشمسية."
+        },
+        "totoLine": {
+          "en": "Toto: Metro chips & clinic cold boxes stayed steady.",
+          "es": "Toto: Metro físico y frío clínico funcionaron bien.",
+          "ar": "توتو: بطاقات المترو وتبريد العيادات عملا بانتظام."
+        },
+        "transcript": {
+          "en": "Toto enters Cairo Metro using an offline stored-value card while a Minya rural health unit checks solar fridge temperature steadily.",
+          "es": "Toto pasa en el Metro de El Cairo con tarjeta física mientras una unidad médica en Minia revisa frío solar estable.",
+          "ar": "يدخل توتو مترو القاهرة ببطاقة مخزنة مادية فيما تفحص وحدة صحية في المنيا حرارة ثلاجة اللقاحات الشمسية."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Cloud-only transit QR apps and digital bread-ration terminals stall neighborhoods if local telecom repeaters drop during heatwaves.",
+          "es": "Apps QR exclusivas o terminales sin respaldo paralizan barrios cuando el calor extremo corta repetidoras locales.",
+          "ar": "تعطل التطبيقات المعتمدة على الشبكة وحدها الأحياء متى توقفت الأبراج أثناء موجات الحر الشديدة."
+        },
+        "transcript": {
+          "en": "Cloud-only transit QR apps and digital bread-ration terminals stall neighborhoods if local telecom repeaters drop during heatwaves.",
+          "es": "Apps QR exclusivas o terminales sin respaldo paralizan barrios cuando el calor extremo corta repetidoras locales.",
+          "ar": "تعطل التطبيقات المعتمدة على الشبكة وحدها الأحياء متى توقفت الأبراج أثناء موجات الحر الشديدة."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do Cairo, Alexandria, and Upper Egyptian villages keep commuting, bakeries, and clinics running cleanly in extreme heat?",
+          "es": "¿Cómo mantienen El Cairo, Alejandría y aldeas del Alto Egipto metro, panaderías y clínicas estables en calor extremo?",
+          "ar": "كيف تحافظ القاهرة والإسكندرية وقرى الصعيد على المترو والمخابز والعيادات عاملة في الحر الشديد؟"
+        },
+        "transcript": {
+          "en": "How do Cairo, Alexandria, and Upper Egyptian villages keep commuting, bakeries, and clinics running cleanly in extreme heat?",
+          "es": "¿Cómo mantienen El Cairo, Alejandría y aldeas del Alto Egipto metro, panaderías y clínicas estables en calor extremo?",
+          "ar": "كيف تحافظ القاهرة والإسكندرية وقرى الصعيد على المترو والمخابز والعيادات عاملة في الحر الشديد؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Preserve offline stored-value Metro cards and Egyptian pound cash at all stations and shops.",
+              "es": "Mantener tarjetas físicas de metro offline y aceptación amplia de efectivo en libras egipcias.",
+              "ar": "الإبقاء على بطاقات المترو غير المتصلة وقبول الجنيه المصري النقدي في المحطات والمتاجر."
+            },
+            "light": "Fairness",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Equip Upper Egypt and Sinai rural health units with solar vaccine cooling and offline ledgers.",
+              "es": "Dotar unidades de salud en Alto Egipto y Sinaí con frío solar y registros en papel.",
+              "ar": "تزويد الوحدات الصحية في الصعيد وسيناء بتبريد شمسي وسجلات ورقية مساندة."
+            },
+            "light": "Capability",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Preserve shaded street cooling fountains (Sabil) and battery radio bulletins during heatwaves.",
+              "es": "Conservar fuentes de agua fresca vecinales y avisos radiales a pilas en olas de calor.",
+              "ar": "صون سُبل المياه المظللة في الأحياء ونشرات المذياع خلال موجات الحر."
+            },
+            "light": "Foresight",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Shaded neighborhood Sabil drinking hubs, offline Metro cards, and solar village fridges turn brutal summer heat into manageable care.",
+          "es": "Fuentes vecinales con sombra, tarjetas de metro offline y frío solar rural hacen llevadero el calor veraniego.",
+          "ar": "تُخفف سُبل المياه المظللة وبطاقات المترو غير المتصلة وثلاجات العيادات الشمسية وطأة حر الصيف."
+        },
+        "actionCardTitle": {
+          "en": "Keep paper health backups & offline metro cards",
+          "es": "Lleva tarjeta física de metro y copia médica en papel",
+          "ar": "احتفظ ببطاقة المترو المادية والنسخ الطبية الورقية"
+        },
+        "actionCardStep": {
+          "en": "Maintain stored plastic transit balance, small EGP cash, and cool shaded water hydration habits in hot summer months.",
+          "es": "Conserva saldo en tarjeta plástica, efectivo en libras y hábitos de hidratación fresca durante meses cálidos.",
+          "ar": "احرص على شحن بطاقة النقل البلاستيكية وحمل نقد صغير واتباع عادات التبريد في أشهر الصيف الحارة."
+        },
+        "pledgeLabel": {
+          "en": "I'll support offline transit cards & clinic cold chains",
+          "es": "Apoyaré tarjetas físicas y frío solar en clínicas rurales",
+          "ar": "سأدعم بطاقات النقل غير المتصلة وتبريد العيادات الشمسي"
+        },
+        "transcript": {
+          "en": "Shaded neighborhood Sabil drinking hubs, offline Metro cards, and solar village fridges turn brutal summer heat into manageable care.",
+          "es": "Fuentes vecinales con sombra, tarjetas de metro offline y frío solar rural hacen llevadero el calor veraniego.",
+          "ar": "تُخفف سُبل المياه المظللة وبطاقات المترو غير المتصلة وثلاجات العيادات الشمسية وطأة حر الصيف."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Cairo Metro stored-value cards, rural health-unit primary care, and solar energy expansion serve Egyptian families daily today.",
+          "es": "Tarjetas físicas del Metro, unidades médicas rurales y expansión solar sirven hoy diariamente a familias egipcias.",
+          "ar": "تخدم بطاقات المترو المخزنة والوحدات الصحية الريفية وتوسع الطاقة الشمسية الأسر المصرية يومياً."
+        },
+        "observedMetric": null,
+        "source": "CAPMAS Transport & Clinic Access",
+        "sourceUrl": "https://www.capmas.gov.eg/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "CAPMAS Transport & Clinic Access",
+          "url": "https://www.capmas.gov.eg/",
+          "note": "Measuring transit ridership and village health unit reach across governorates."
+        },
+        {
+          "title": "NWRC Water Cooling & Reuse",
+          "url": "https://www.nwrc.gov.eg/",
+          "note": "Supporting safe neighborhood water supply under peak desert temperatures."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Egypt civic & scholarly review",
+        "es": "Abierto a revisión cívica en Egypt",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Egypt"
+      },
+      "status": "review_open"
+    },
+    "epic": {
+      "id": "egy-epic",
+      "door": "epic",
+      "icon": "eye",
+      "doorTitle": {
+        "en": "Transformative Powers",
+        "es": "Poderes Transformadores",
+        "ar": "قدرات تحولية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Nilometer Gauge & Bibliotheca Alexandria",
+        "es": "Nilómetro del Nilo y Biblioteca de Alejandría",
+        "ar": "مقياس النيل ومكتبة الإسكندرية"
+      },
+      "chipTitle": {
+        "en": "Connect engineering youth, Delta farmers, and artisans fairly",
+        "es": "Conectar jóvenes ingenieros, campesinos del Delta y artesanos",
+        "ar": "ربط الشباب الهندسي وفلاحي الدلتا والحرفيين بعدالة"
+      },
+      "title": {
+        "en": "Mesqa & Solar Craft: equitable engineering rise",
+        "es": "Mesqa y energía solar: progreso laboral justo",
+        "ar": "مساقي الري والطاقة الشمسية: ارتقاء مهني عادل"
+      },
+      "summary": {
+        "en": "Young Egyptian solar technicians near Aswan, Cairo delivery riders, and Nile Delta smallholders balance rapid digitization and water scarcity.",
+        "es": "Jóvenes técnicos solares cerca de Asuán, repartidores y agricultores del Delta afrontan digitalización y escasez hídrica.",
+        "ar": "يواجه فنيو الطاقة الشمسية الشباب في أسوان والموصلون وفلاحو الدلتا تسارع الرقمنة وشح المياه."
+      },
+      "honestyLabel": "Possible soon",
+      "honestyNote": {
+        "en": "Partial Coverage (2 of 4 baseline pillars tracked); matching clean solar-water training with plain Arabic appeals empowers workers.",
+        "es": "Cobertura parcial (2 de 4 pilares base); unir formación solar-hídrica con apelaciones claras en árabe fortalece oficios.",
+        "ar": "تغطية جزئية (ركيزتان من أربع)؛ ويعزز الجمع بين التدريب الشمسي-المائي وحق الطعن الواضح بالعربية تمكين العاملين."
+      },
+      "shadowTag": "Control",
+      "binding": {
+        "primary": "p8_post_labor",
+        "secondary": "governance",
+        "dependencyLabel": {
+          "en": "Clear Arabic human recourse in apps plus Benban-to-Delta technical skills",
+          "es": "Revisión humana clara en árabe en plataformas más oficios técnicos en agua y sol",
+          "ar": "مراجعة بشرية واضحة بالعربية في التطبيقات مقترنة بمهارات المياه والطاقة الشمسية"
+        },
+        "safeguardChecklistIdx": 4
+      },
+      "atlasRefs": [
+        "SC-09",
+        "SC-12"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto visits a Fayoum drip-irrigation cooperative and an Aswan solar technician training center using open Arabic manuals.",
+          "es": "Toto visita una cooperativa de riego por goteo en Fayum y un centro solar en Asuán con manuales abiertos en árabe.",
+          "ar": "يزور توتو تعاونية للري بالتنقيط في الفيوم ومركز تدريب على الطاقة الشمسية في أسوان باستخدام أدلة عربية مفتوحة."
+        },
+        "totoLine": {
+          "en": "Toto: Arabic manuals built local irrigation skill.",
+          "es": "Toto: Manuales en árabe formaron riego y sol.",
+          "ar": "توتو: الأدلة العربية طوّرت مهارات الري والطاقة."
+        },
+        "transcript": {
+          "en": "Toto visits a Fayoum drip-irrigation cooperative and an Aswan solar technician training center using open Arabic manuals.",
+          "es": "Toto visita una cooperativa de riego por goteo en Fayum y un centro solar en Asuán con manuales abiertos en árabe.",
+          "ar": "يزور توتو تعاونية للري بالتنقيط في الفيوم ومركز تدريب على الطاقة الشمسية في أسوان باستخدام أدلة عربية مفتوحة."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Automated delivery-app penalties and opaque small-loan scoring leave couriers and Delta farmers without plain Arabic review.",
+          "es": "Penalizaciones automáticas en reparto y filtros opacos de crédito dejan a repartidores y campesinos sin revisión clara en árabe.",
+          "ar": "تترك العقوبات الآلية ومعايير التمويل الغامضة الموصلين والفلاحين دون مراجعة واضحة بالعربية."
+        },
+        "transcript": {
+          "en": "Automated delivery-app penalties and opaque small-loan scoring leave couriers and Delta farmers without plain Arabic review.",
+          "es": "Penalizaciones automáticas en reparto y filtros opacos de crédito dejan a repartidores y campesinos sin revisión clara en árabe.",
+          "ar": "تترك العقوبات الآلية ومعايير التمويل الغامضة الموصلين والفلاحين دون مراجعة واضحة بالعربية."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How can Egypt connect large solar engineering, Nile irrigation guilds, and urban gig work into secure futures?",
+          "es": "¿Cómo une Egipto ingeniería solar, gremios de riego del Nilo y trabajo urbano en empleo seguro?",
+          "ar": "كيف توحّد مصر بين الهندسة الشمسية الكبرى ونقابات الري والعمل الحضري لتحقيق أمان مهني مستدام؟"
+        },
+        "transcript": {
+          "en": "How can Egypt connect large solar engineering, Nile irrigation guilds, and urban gig work into secure futures?",
+          "es": "¿Cómo une Egipto ingeniería solar, gremios de riego del Nilo y trabajo urbano en empleo seguro?",
+          "ar": "كيف توحّد مصر بين الهندسة الشمسية الكبرى ونقابات الري والعمل الحضري لتحقيق أمان مهني مستدام؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Expand plain Arabic workshops on solar pump repair, drip irrigation, and desalination.",
+              "es": "Ampliar talleres abiertos en árabe sobre bombas solares, goteo y desalación.",
+              "ar": "توسيع الورش المفتوحة بالعربية في صيانة المضخات الشمسية والري بالتنقيط والتحلية."
+            },
+            "light": "Capability",
+            "shadow": "Power"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Enforce readable Arabic written human review inside work, courier, and credit platforms.",
+              "es": "Exigir revisión humana escrita en árabe claro en apps de reparto, empleo y crédito.",
+              "ar": "إلزام المراجعة البشرية المكتوبة بالعربية الواضحة في منصات العمل والتوصيل والتمويل."
+            },
+            "light": "Clarity",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Preserve small Nile-mesqa farmer cooperatives governing pump timing jointly.",
+              "es": "Respaldar cooperativas campesinas locales que coordinan juntos turnos de riego mesqa.",
+              "ar": "دعم تعاونيات الفلاحين المحلية لإدارة مواعيد الضخ في المساقي بشكل مشترك."
+            },
+            "light": "Fairness",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Arabic open engineering manuals combined with cooperative mesqa pump schedules and readable appeal rules keep livelihoods broad.",
+          "es": "Manuales abiertos en árabe junto a turnos cooperativos mesqa y reglas de apelación sostienen ingresos amplios.",
+          "ar": "تحافظ الأدلة الهندسية العربية المفتوحة وجداول الري التعاونية وحقوق الطعن الواضحة على اتساع سبل العيش."
+        },
+        "actionCardTitle": {
+          "en": "Explore public science & water engineering tools",
+          "es": "Explora ciencia pública y formación hídrica en NWRC y BibAlex",
+          "ar": "استكشف العلوم العامة وهندسة المياه في NWRC ومكتبة الإسكندرية"
+        },
+        "actionCardStep": {
+          "en": "Follow open youth science workshops at bibalex.org and practical irrigation engineering guides via nwrc.gov.eg.",
+          "es": "Consulta talleres científicos juveniles en bibalex.org y guías prácticas de riego eficiente en nwrc.gov.eg.",
+          "ar": "تابع ورش العلوم للشباب في bibalex.org وأدلة هندسة الري العملية في nwrc.gov.eg."
+        },
+        "pledgeLabel": {
+          "en": "I'll support Arabic tech manuals & farmer co-ops",
+          "es": "Apoyaré manuales en árabe y cooperativas de riego mesqa",
+          "ar": "سأدعم الأدلة التقنية بالعربية وتعاونيات الري القروية"
+        },
+        "transcript": {
+          "en": "Arabic open engineering manuals combined with cooperative mesqa pump schedules and readable appeal rules keep livelihoods broad.",
+          "es": "Manuales abiertos en árabe junto a turnos cooperativos mesqa y reglas de apelación sostienen ingresos amplios.",
+          "ar": "تحافظ الأدلة الهندسية العربية المفتوحة وجداول الري التعاونية وحقوق الطعن الواضحة على اتساع سبل العيش."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Possible soon",
+        "reason": {
+          "en": "Bibliotheca Alexandrina science centers, Benban solar apprentices, and Nile Water Research outreach build technical capacity today.",
+          "es": "Centros científicos alejandrinos, aprendices solares y extensión hídrica NWRC desarrollan hoy destreza técnica real.",
+          "ar": "تبني المراكز العلمية بالإسكندرية وبرامج الطاقة الشمسية وإرشاد بحوث المياه قدرات تقنية حقيقية اليوم."
+        },
+        "observedMetric": null,
+        "source": "Bibliotheca Alexandrina Science Programs",
+        "sourceUrl": "https://www.bibalex.org/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "Bibliotheca Alexandrina Science Programs",
+          "url": "https://www.bibalex.org/",
+          "note": "Delivering open youth science, mathematics, and technical literacy workshops."
+        },
+        {
+          "title": "NWRC Farmer Irrigation Outreach",
+          "url": "https://www.nwrc.gov.eg/",
+          "note": "Transferring water-saving laser leveling and solar pumping into villages."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Egypt civic & scholarly review",
+        "es": "Abierto a revisión cívica en Egypt",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Egypt"
+      },
+      "status": "review_open"
+    },
+    "movie": {
+      "id": "egy-movie",
+      "door": "movie",
+      "icon": "frame",
+      "doorTitle": {
+        "en": "Culture & Creativity",
+        "es": "Cultura y Creatividad",
+        "ar": "الثقافة والإبداع"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Nilometer Gauge & Bibliotheca Alexandria",
+        "es": "Nilómetro del Nilo y Biblioteca de Alejandría",
+        "ar": "مقياس النيل ومكتبة الإسكندرية"
+      },
+      "chipTitle": {
+        "en": "Guard Bibliotheca manuscripts, Nubian-Siwan lore, and oral epik",
+        "es": "Proteger manuscritos alejandrinos, cultura nubia y siwí oral",
+        "ar": "حماية مخطوطات الإسكندرية والتراث النوبي والسيوي والأدب الشفهي"
+      },
+      "title": {
+        "en": "Alexandria Vaults & Al-Sira: living manuscript care",
+        "es": "Biblioteca de Alejandría y al-Sira: voz cuidada",
+        "ar": "خزائن الإسكندرية والسيرة الهلالية: رعاية التراث الحي"
+      },
+      "summary": {
+        "en": "Medieval Arabic-Coptic manuscripts in Alexandria, Nubian and Siwan Amazigh tongues, and Al-Sirah Al-Hilaliyyah epics weave rich memory.",
+        "es": "Manuscritos árabe-coptos en Alejandría, lenguas nubia y siwí y cantos de al-Sira al-Hilaliya tejen memoria milenaria.",
+        "ar": "تنسج المخطوطات العربية والقبطية بالإسكندرية واللغتان النوبية والسيوية وملاحم السيرة الهلالية ذاكرة عريقة."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Partial Coverage (2 of 4 pillars); Bibliotheca Alexandrina open digitization and Upper Egypt poet naming preserve regional heritage.",
+        "es": "Cobertura parcial (2 de 4 pilares); digitalización en Alejandría y crédito a poetas del Alto Egipto protegen la memoria.",
+        "ar": "تغطية جزئية (ركيزتان من أربع)؛ ويحفظ الرقمنة في مكتبة الإسكندرية وإسناد شعراء الصعيد التراث الإقليمي."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "discernment",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "Open Bibliotheca manuscript provenance plus Upper Egypt poet credits",
+          "es": "Procedencia abierta en Alejandría más crédito nominal a poetas populares",
+          "ar": "توثيق مصادر مكتبة الإسكندرية مقترناً بإسناد شعراء التراث وأحيائهم"
+        },
+        "safeguardChecklistIdx": 2
+      },
+      "atlasRefs": [
+        "SC-04",
+        "SC-16"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto visits the Bibliotheca Alexandrina manuscript restoration hall alongside a Qena rebaba poet preserving Hilali verses offline.",
+          "es": "Toto visita restauración de manuscritos en Alejandría junto a un poeta de rebab en Qena grabando versos locales.",
+          "ar": "يزور توتو قاعة ترميم المخطوطات في مكتبة الإسكندرية مع شاعر ربابة من قنا يحفظ أبيات السيرة في تسجيل محلي."
+        },
+        "totoLine": {
+          "en": "Toto: Restoration labs & poets kept regional pride.",
+          "es": "Toto: Restauradores y poetas cuidaron raíces reales.",
+          "ar": "توتو: معامل الترميم والشعراء حفظوا الأصالة المحلية."
+        },
+        "transcript": {
+          "en": "Toto visits the Bibliotheca Alexandrina manuscript restoration hall alongside a Qena rebaba poet preserving Hilali verses offline.",
+          "es": "Toto visita restauración de manuscritos en Alejandría junto a un poeta de rebab en Qena grabando versos locales.",
+          "ar": "يزور توتو قاعة ترميم المخطوطات في مكتبة الإسكندرية مع شاعر ربابة من قنا يحفظ أبيات السيرة في تسجيل محلي."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Commercial audio and textile engines copy Upper Egypt tally embroidery and rebaba folk melodies without citing Nubia, Siwa, or Qena.",
+          "es": "Motores comerciales copian bordados tally y melodías de rebab sin mencionar Nubia, Siwa ni las aldeas de Qena.",
+          "ar": "تقتبس أدوات تجارية تطريز التلّي وألحان الربابة دون الإشارة إلى النوبة أو سيوة أو قرى الصعيد."
+        },
+        "transcript": {
+          "en": "Commercial audio and textile engines copy Upper Egypt tally embroidery and rebaba folk melodies without citing Nubia, Siwa, or Qena.",
+          "es": "Motores comerciales copian bordados tally y melodías de rebab sin mencionar Nubia, Siwa ni las aldeas de Qena.",
+          "ar": "تقتبس أدوات تجارية تطريز التلّي وألحان الربابة دون الإشارة إلى النوبة أو سيوة أو قرى الصعيد."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do Egyptian scholars, artisans, and regional elders protect minority languages and manuscript precision digitally?",
+          "es": "¿Cómo protegen eruditos, artesanos y mayores egipcios lenguas minoritarias y manuscritos en la era digital?",
+          "ar": "كيف يحمي العلماء والحرفيون وكبار الرواة في مصر اللغات المحلية ودقة المخطوطات في العصر الرقمي؟"
+        },
+        "transcript": {
+          "en": "How do Egyptian scholars, artisans, and regional elders protect minority languages and manuscript precision digitally?",
+          "es": "¿Cómo protegen eruditos, artesanos y mayores egipcios lenguas minoritarias y manuscritos en la era digital?",
+          "ar": "كيف يحمي العلماء والحرفيون وكبار الرواة في مصر اللغات المحلية ودقة المخطوطات في العصر الرقمي؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Expand open scholarly manuscript digitization and offline mirror sets via bibalex.org.",
+              "es": "Ampliar digitalización académica abierta y copias espejo offline en bibalex.org.",
+              "ar": "توسيع الرقمنة العلمية المفتوحة والنسخ غير المتصلة عبر bibalex.org."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Require explicit regional community naming and fair royalties on Nubian, Siwan, and tally crafts.",
+              "es": "Exigir mención comunitaria real y pago justo en artesanías nubias, siwíes y tally.",
+              "ar": "اشتراط ذكر المجتمعات المحلية والعائد العادل لحرف النوبة وسيوة والتلي."
+            },
+            "light": "Fairness",
+            "shadow": "Power"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Pair youth digital archiving with living Al-Sirah poets and Sinai Bedouin oral elders.",
+              "es": "Unir archivo juvenil con poetas vivos de al-Sira y narradores del Sinaí y oasis.",
+              "ar": "الربط بين التوثيق الرقمي الشبابي وشعراء السيرة الهلالية ورواة سيناء والواحات."
+            },
+            "light": "Wisdom",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Alexandria's restoration vaults paired with village naming for Nubian, Siwan, and Upper Egypt arts honor five millennia gracefully.",
+          "es": "Bóvedas de Alejandría junto al crédito aldeano para Nubia, Siwa y Alto Egipto honran cinco milenios con dignidad.",
+          "ar": "تُكرّم خزائن الإسكندرية وتوثيق قرى النوبة وسيوة والصعيد خمسة آلاف عام من الإبداع بكرامة."
+        },
+        "actionCardTitle": {
+          "en": "Explore Egypt's open manuscripts & heritage",
+          "es": "Explora manuscritos abiertos y cultura en BibAlex",
+          "ar": "استكشف المخطوطات المفتوحة والتراث في مكتبة الإسكندرية"
+        },
+        "actionCardStep": {
+          "en": "Browse historic Arabic science, Mediterranean manuscripts, and living Egyptian heritage archives openly at bibalex.org.",
+          "es": "Explora ciencia histórica árabe, manuscritos mediterráneos y archivos vivos egipcios abiertamente en bibalex.org.",
+          "ar": "تصفح تاريخ العلوم العربية والمخطوطات المتوسطية وأرشيفات التراث المصري في bibalex.org."
+        },
+        "pledgeLabel": {
+          "en": "I'll verify via BibAlex & credit regional crafts",
+          "es": "Citaré orígenes de Nubia, Siwa, Qena y archivos BibAlex",
+          "ar": "سأوثّق أعمال النوبة وسيوة والصعيد عبر أرشيف الإسكندرية"
+        },
+        "transcript": {
+          "en": "Alexandria's restoration vaults paired with village naming for Nubian, Siwan, and Upper Egypt arts honor five millennia gracefully.",
+          "es": "Bóvedas de Alejandría junto al crédito aldeano para Nubia, Siwa y Alto Egipto honran cinco milenios con dignidad.",
+          "ar": "تُكرّم خزائن الإسكندرية وتوثيق قرى النوبة وسيوة والصعيد خمسة آلاف عام من الإبداع بكرامة."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Bibliotheca Alexandrina open manuscript halls and UNESCO-listed Al-Sirah Al-Hilaliyyah oral traditions stand strong today.",
+          "es": "Salas de manuscritos de Alejandría y la epopeya oral al-Sira al-Hilaliya permanecen vivas y respaldadas hoy.",
+          "ar": "تقف قاعات المخطوطات في مكتبة الإسكندرية وتقاليد السيرة الهلالية شامخة ومحفوظة اليوم."
+        },
+        "observedMetric": null,
+        "source": "Bibliotheca Alexandrina Manuscript Vaults",
+        "sourceUrl": "https://www.bibalex.org/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "Bibliotheca Alexandrina Manuscript Vaults",
+          "url": "https://www.bibalex.org/",
+          "note": "Digitizing Arabic, Coptic, and Mediterranean heritage with scholarly rigor."
+        },
+        {
+          "title": "CAPMAS Cultural Institutions Directory",
+          "url": "https://www.capmas.gov.eg/",
+          "note": "Mapping public libraries and cultural palaces across every governorate."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Egypt civic & scholarly review",
+        "es": "Abierto a revisión cívica en Egypt",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Egypt"
+      },
+      "status": "review_open"
+    },
+    "world": {
+      "id": "egy-world",
+      "door": "world",
+      "icon": "lamp",
+      "doorTitle": {
+        "en": "Public Good",
+        "es": "Bien Público",
+        "ar": "الصالح العام"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Nilometer Gauge & Bibliotheca Alexandria",
+        "es": "Nilómetro del Nilo y Biblioteca de Alejandría",
+        "ar": "مقياس النيل ومكتبة الإسكندرية"
+      },
+      "chipTitle": {
+        "en": "Guard Nile canals, Alexandria shore walls, and oasis springs",
+        "es": "Proteger canales del Nilo, costas de Alejandría y oasis",
+        "ar": "حماية قنوات النيل وسواحل الإسكندرية وينابيع الواحات"
+      },
+      "title": {
+        "en": "Nilometer & Sea-Wall Shield: oasis to Delta shore",
+        "es": "Escudo nilómetro y costa: del oasis al Delta",
+        "ar": "درع النيل والسواحل: من الواحات إلى شاطئ الدلتا"
+      },
+      "summary": {
+        "en": "Rising Mediterranean swells threatening low Delta farms, flash desert wadi torrents, and Nile salinity meet high human density along one green ribbon.",
+        "es": "Oleaje mediterráneo sobre el Delta, torrentes súbitos en wadis y salinidad del Nilo convergen en un corredor denso.",
+        "ar": "تلتقي أمواج المتوسط المهددة لأراضي الدلتا وسيول الأودية الصحراوية وتحدي الملوحة على امتداد وادٍ كثيف السكان."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Partial Coverage (2 of 4 pillars); protecting Delta coastal sand-barriers, lined irrigation canals, and Wadi flood traps safeguards millions.",
+        "es": "Cobertura parcial (2 de 4 pilares); dunas costeras del Delta, canales revestidos y presas en wadis protegen millones.",
+        "ar": "تغطية جزئية (ركيزتان من أربع)؛ وتحمي الكثبان الساحلية للدلتا وتبطين الترع وسدود الأودية ملايين السكان."
+      },
+      "shadowTag": "Speed",
+      "binding": {
+        "primary": "infrastructure",
+        "secondary": "t_half",
+        "dependencyLabel": {
+          "en": "Delta shore protection plus NWRC lined canals and desert wadi dams",
+          "es": "Defensas costeras del Delta más canales NWRC y represas en wadis desérticos",
+          "ar": "حواجز سواحل الدلتا مقترنة بتبطين القنوات وسدود أودية السيول الصحراوية"
+        },
+        "safeguardChecklistIdx": 1
+      },
+      "atlasRefs": [
+        "SC-14",
+        "SC-25"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto checks a Red Sea wadi flood check-dam built to harvest flash desert rain alongside a Rosetta coastal sand barrier.",
+          "es": "Toto revisa una presa de retención en un wadi del mar Rojo junto a una barrera arenosa costera en Rosetta.",
+          "ar": "يفحص توتو سد إعاقة في وادٍ صحراوي لحصاد السيول المفاجئة بجوار حاجز رملي يحمي ساحل رشيد."
+        },
+        "totoLine": {
+          "en": "Toto: Wadi traps & shore walls protected homes.",
+          "es": "Toto: Presas en wadis y dunas cuidaron hogares.",
+          "ar": "توتو: سدود الأودية وحواجز الشواطئ حمت المنازل."
+        },
+        "transcript": {
+          "en": "Toto checks a Red Sea wadi flood check-dam built to harvest flash desert rain alongside a Rosetta coastal sand barrier.",
+          "es": "Toto revisa una presa de retención en un wadi del mar Rojo junto a una barrera arenosa costera en Rosetta.",
+          "ar": "يفحص توتو سد إعاقة في وادٍ صحراوي لحصاد السيول المفاجئة بجوار حاجز رملي يحمي ساحل رشيد."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Building inside dry desert wadi flood channels or flattening northern Delta coastal dunes invites seawater intrusion and sudden flash floods.",
+          "es": "Construir dentro de wadis secos o demoler dunas del Delta atrae intrusión marina e inundaciones repentinas.",
+          "ar": "يستجلب البناء داخل مجاري الأودية الجافة أو تجريف الكثبان الساحلية تداخل مياه البحر والسيول المفاجئة."
+        },
+        "transcript": {
+          "en": "Building inside dry desert wadi flood channels or flattening northern Delta coastal dunes invites seawater intrusion and sudden flash floods.",
+          "es": "Construir dentro de wadis secos o demoler dunas del Delta atrae intrusión marina e inundaciones repentinas.",
+          "ar": "يستجلب البناء داخل مجاري الأودية الجافة أو تجريف الكثبان الساحلية تداخل مياه البحر والسيول المفاجئة."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do Egyptians protect Delta shores, Red Sea desert wadis, and Nile water quality across rapid climate shifts?",
+          "es": "¿Cómo protegen comunidades egipcias costas del Delta, wadis desérticos y calidad del Nilo ante cambios bruscos?",
+          "ar": "كيف يحمي المصريون شواطئ الدلتا وأودية الصحراء والبحر الأحمر وجودة مياه النيل في ظل التغيرات المتسارعة؟"
+        },
+        "transcript": {
+          "en": "How do Egyptians protect Delta shores, Red Sea desert wadis, and Nile water quality across rapid climate shifts?",
+          "es": "¿Cómo protegen comunidades egipcias costas del Delta, wadis desérticos y calidad del Nilo ante cambios bruscos?",
+          "ar": "كيف يحمي المصريون شواطئ الدلتا وأودية الصحراء والبحر الأحمر وجودة مياه النيل في ظل التغيرات المتسارعة؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Maintain intact northern Delta sand dunes and submerged Mediterranean coastal breakwaters.",
+              "es": "Conservar dunas costeras del norte del Delta y rompeolas sumergidos mediterráneos.",
+              "ar": "الحفاظ على الكثبان الساحلية شمال الدلتا وحواجز الأمواج البحرية في المتوسط."
+            },
+            "light": "Foresight",
+            "shadow": "Speed"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Keep desert wadi flood-check dams clear and line mesqa canals to conserve fresh water.",
+              "es": "Despejar presas de control en wadis y revestir canales mesqa ahorrando agua dulce.",
+              "ar": "إبقاء سدود أودية السيول نظيفة وتبطين المساقي لتقليل الفاقد المائي."
+            },
+            "light": "Capability",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Share NWRC salinity and coastal erosion bulletins directly with governorate water councils.",
+              "es": "Compartir boletines de salinidad y erosión NWRC directamente con consejos de agua.",
+              "ar": "مشاركة نشرات الملوحة ونحر الشواطئ مباشرة مع مجالس المياه بالمحافظات."
+            },
+            "light": "Fairness",
+            "shadow": "Control"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Keeping dry Red Sea wadis unobstructed, lining village mesqas, and defending Delta shores protect life from Aswan to Alexandria.",
+          "es": "Mantener wadis despejados, revestir acequias mesqa y defender costas del Delta protege desde Asuán hasta Alejandría.",
+          "ar": "تحمي صيانة أودية السيول وتبطين المساقي والدفاع عن شواطئ الدلتا الحياةَ من أسوان إلى الإسكندرية."
+        },
+        "actionCardTitle": {
+          "en": "Review Egyptian water & shore science",
+          "es": "Consulta ciencia hídrica y costera en NWRC y CAPMAS",
+          "ar": "راجع علوم المياه والشواطئ في بحوث المياه والإحصاء"
+        },
+        "actionCardStep": {
+          "en": "Explore Delta shore protection, canal lining, and arid wadi studies openly at nwrc.gov.eg and bibalex.org.",
+          "es": "Consulta estudios sobre costas del Delta, revestimiento y wadis áridos abiertamente en nwrc.gov.eg y bibalex.org.",
+          "ar": "استعرض دراسات حماية شواطئ الدلتا وتبطين القنوات والسيول في nwrc.gov.eg وbibalex.org."
+        },
+        "pledgeLabel": {
+          "en": "I'll respect desert wadi channels & water reuse",
+          "es": "Respetaré cauces de wadi, dunas y cuidado del agua",
+          "ar": "سأحترم مجاري الأودية الصحراوية وترشيد المياه"
+        },
+        "transcript": {
+          "en": "Keeping dry Red Sea wadis unobstructed, lining village mesqas, and defending Delta shores protect life from Aswan to Alexandria.",
+          "es": "Mantener wadis despejados, revestir acequias mesqa y defender costas del Delta protege desde Asuán hasta Alejandría.",
+          "ar": "تحمي صيانة أودية السيول وتبطين المساقي والدفاع عن شواطئ الدلتا الحياةَ من أسوان إلى الإسكندرية."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "NWRC Delta coastal engineering institutes, Upper Egypt wadi protection barriers, and oasis aquifer stewardship work actively today.",
+          "es": "Institutos costeros NWRC, defensas de wadis en el sur y manejo de oasis operan hoy activamente en Egipto.",
+          "ar": "تعمل معاهد هندسة الشواطئ ومصدات سيول الصعيد ورعاية خزانات الواحات بنشاط في مصر اليوم."
+        },
+        "observedMetric": null,
+        "source": "NWRC Delta Coastal & Wadi Institutes",
+        "sourceUrl": "https://www.nwrc.gov.eg/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "NWRC Delta Coastal & Wadi Institutes",
+          "url": "https://www.nwrc.gov.eg/",
+          "note": "Designing Alexandria wave barriers, wadi flood-harvesters, and Nile canal linings."
+        },
+        {
+          "title": "Bibliotheca Alexandrina Environmental Forum",
+          "url": "https://www.bibalex.org/",
+          "note": "Advancing Mediterranean water resilience dialogue publicly."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Egypt civic & scholarly review",
+        "es": "Abierto a revisión cívica en Egypt",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Egypt"
+      },
+      "status": "review_open"
+    }
+  }
+}

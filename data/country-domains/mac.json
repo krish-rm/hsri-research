@@ -1,0 +1,976 @@
+{
+  "iso": "MAC",
+  "countryName": "Macao SAR",
+  "countryTradition": {
+    "traditionLabel": {
+      "en": "Oyster-Shell Light, Coloane Woods & Typhoon Radar",
+      "es": "Ventanas de nácar, bosques de Coloane y radar tifón",
+      "ar": "نوافذ المحار المضيئة وغابات كولوان ورادار الأعاصير"
+    },
+    "era": "living",
+    "originRegion": {
+      "en": "Macao SAR",
+      "es": "Macao RAE",
+      "ar": "منطقة ماكاو الإدارية الخاصة"
+    },
+    "originNote": {
+      "en": "Macao SAR joins Lingnan translucent oyster-shell shutters built for sea winds, Coloane coastal greens, and SMG alerts with DSEC and Library.",
+      "es": "Macao RAE une celosías de concha de ostra frente a tifones, bosques de Coloane y radar SMG con DSEC y Biblioteca Pública.",
+      "ar": "تجمع ماكاو نوافذ المحار المقاومة للرياح البحرية وغابات كولوان وإنذار الأعاصير مع الإحصاء والمكتبة العامة."
+    },
+    "sources": [
+      {
+        "title": "Statistics and Census Service Macao (DSEC)",
+        "url": "https://www.dsec.gov.mo/",
+        "note": "Publishing compact-city demographic, tourism, water, and utility statistics."
+      },
+      {
+        "title": "Macao Meteorological & Geophysical Bureau (SMG)",
+        "url": "https://www.smg.gov.mo/",
+        "note": "Issuing Tropical Cyclone Signal 8/10, storm-surge flood, and tide warnings."
+      },
+      {
+        "title": "Macao Public Library Network",
+        "url": "https://www.library.gov.mo/",
+        "note": "Stewarding bilingual Chinese-Portuguese civic books and neighborhood branches."
+      }
+    ]
+  },
+  "domains": {
+    "mysteries": {
+      "id": "mac-mysteries",
+      "door": "mysteries",
+      "icon": "chalkboard",
+      "doorTitle": {
+        "en": "Open Problems",
+        "es": "Problemas Abiertos",
+        "ar": "مشكلات مفتوحة"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Oyster-Shell Light, Coloane Woods & Typhoon Radar",
+        "es": "Ventanas de nácar, bosques de Coloane y radar tifón",
+        "ar": "نوافذ المحار المضيئة وغابات كولوان ورادار الأعاصير"
+      },
+      "chipTitle": {
+        "en": "Verify Signal 8/10 typhoons & tides via SMG & DSEC",
+        "es": "Validar señales tifón 8/10 y mareas en SMG y DSEC",
+        "ar": "التحقق من إشارات الأعاصير والمد عبر SMG وDSEC"
+      },
+      "title": {
+        "en": "Pearl Estuary & Typhoon Physics: radar first",
+        "es": "Estuario del Perla y tifones: radar real primero",
+        "ar": "فيزياء مصب اللؤلؤ والأعاصير: الرادار الرسمي أولاً"
+      },
+      "summary": {
+        "en": "Fast South China Sea typhoons stacking high storm tides into low Inner Harbour lanes call for crystal-clear tide and wind notices.",
+        "es": "Tifones del mar de China Meridional junto a mareas altas en Puerto Interior exigen avisos precisos.",
+        "ar": "تتطلب أعاصير بحر الصين الجنوبي وارتفاع المد في المرفأ الداخلي تنبيهاتٍ دقيقةً واضحةً وموثوقة."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Regional Coverage (2 of 4 baseline pillars tracked in Macao SAR); comprehensive empirical readiness scoring awaits testing.",
+        "es": "Cobertura regional (2 de 4 pilares base observados en Macao RAE); la nota empírica integral aguarda evaluación.",
+        "ar": "تغطية إقليمية (ركيزتان من أربع في ماكاو)؛ والتقييم الشامل ينتظر الدراسة الكاملة."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "discernment",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "SMG storm-surge advisories paired with DSEC baselines",
+          "es": "Avisos de marejada SMG junto a series urbanas en dsec.gov.mo",
+          "ar": "تنبيهات العاصفة والمد في smg.gov.mo مقترنةً ببيانات dsec.gov.mo"
+        },
+        "safeguardChecklistIdx": 2
+      },
+      "atlasRefs": [
+        "SC-06",
+        "SC-14"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto checks an Inner Harbour storm-tide alert on smg.gov.mo beside a shopkeeper locking wooden storm-plank barriers calmly.",
+          "es": "Toto consulta la alerta de marea del Puerto Interior en smg.gov.mo junto a un comerciante colocando compuertas.",
+          "ar": "يتحقق توتو من تنبيه مد المرفأ الداخلي في smg.gov.mo بجانب صاحب متجر يثبت الألواح الواقية بهدوء."
+        },
+        "totoLine": {
+          "en": "Toto: SMG tide signal & shop floodgate prep synced.",
+          "es": "Toto: Señal SMG y compuertas locales coincidieron.",
+          "ar": "توتو: تطابقت إشارة المد في الأرصاد مع تجهيز المتجر."
+        },
+        "transcript": {
+          "en": "Toto checks an Inner Harbour storm-tide alert on smg.gov.mo beside a shopkeeper locking wooden storm-plank barriers calmly.",
+          "es": "Toto consulta la alerta de marea del Puerto Interior en smg.gov.mo junto a un comerciante colocando compuertas.",
+          "ar": "يتحقق توتو من تنبيه مد المرفأ الداخلي في smg.gov.mo بجانب صاحب متجر يثبت الألواح الواقية بهدوء."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Old Signal-10 gale footage and false bridge-closure messages jump down phone threads before checking smg.gov.mo.",
+          "es": "Videos viejos de tifón Señal 10 y cierres falsos de puentes circulan antes de abrir smg.gov.mo.",
+          "ar": "تنتشر مقاطع أعاصير قديمة وإشاعات إغلاق الجسور الكاذبة قبل مراجعة موقع smg.gov.mo."
+        },
+        "transcript": {
+          "en": "Old Signal-10 gale footage and false bridge-closure messages jump down phone threads before checking smg.gov.mo.",
+          "es": "Videos viejos de tifón Señal 10 y cierres falsos de puentes circulan antes de abrir smg.gov.mo.",
+          "ar": "تنتشر مقاطع أعاصير قديمة وإشاعات إغلاق الجسور الكاذبة قبل مراجعة موقع smg.gov.mo."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do Macao peninsula shops, ferry crews, and Taipa-Coloane neighbors verify typhoon signals and surge levels soberly?",
+          "es": "¿Cómo verifican comercios, ferris y vecinos de Macao, Taipa y Coloane señales de tifón y mareas?",
+          "ar": "كيف يتحقق أصحاب المتاجر وطواقم العبارات والأهالي في ماكاو من إشارات الأعاصير ومستوى المد؟"
+        },
+        "transcript": {
+          "en": "How do Macao peninsula shops, ferry crews, and Taipa-Coloane neighbors verify typhoon signals and surge levels soberly?",
+          "es": "¿Cómo verifican comercios, ferris y vecinos de Macao, Taipa y Coloane señales de tifón y mareas?",
+          "ar": "كيف يتحقق أصحاب المتاجر وطواقم العبارات والأهالي في ماكاو من إشارات الأعاصير ومستوى المد؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Anchor Tropical Cyclone signals, tide height, and wind gust advisories directly at smg.gov.mo.",
+              "es": "Basar señales de ciclón tropical, nivel de marea y ráfagas directamente en smg.gov.mo.",
+              "ar": "الاستناد في إشارات الإعصار وارتفاع المد وهبات الرياح مباشرةً إلى smg.gov.mo."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Cross-verify urban population, utility, and coastal housing figures openly at dsec.gov.mo.",
+              "es": "Contrastar cifras de población, servicios y distritos costeros abiertamente en dsec.gov.mo.",
+              "ar": "مطابقة بيانات السكان والخدمات والمباني الساحلية بشفافية عبر dsec.gov.mo."
+            },
+            "light": "Wisdom",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Preserve Inner Harbour storm-shutter drills and elevated neighborhood walkway signage.",
+              "es": "Conservar simulacros de compuertas en Puerto Interior y señalización peatonal elevada.",
+              "ar": "صون تدريبات حواجز المتاجر بالمرفأ الداخلي وإرشادات الممرات المرتفعة."
+            },
+            "light": "Foresight",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Checking smg.gov.mo tide alerts alongside DSEC district data and physical harbour floodgates prevents typhoon confusion completely.",
+          "es": "Consultar mareas en smg.gov.mo junto a datos dsec.gov.mo y compuertas físicas evita toda confusión.",
+          "ar": "يمنع الجمع بين تنبيهات smg.gov.mo وبيانات dsec.gov.mo والحواجز الميدانية أي التباسٍ وقت الإعصار."
+        },
+        "actionCardTitle": {
+          "en": "Check Macao SMG signals & DSEC district baselines",
+          "es": "Consulta señales en smg.gov.mo y datos en dsec.gov.mo",
+          "ar": "راجع إشارات الأعاصير في SMG وإحصاءات DSEC"
+        },
+        "actionCardStep": {
+          "en": "Verify official cyclone wind-tide bulletins at smg.gov.mo alongside urban statistics at dsec.gov.mo.",
+          "es": "Verifica boletines oficiales de viento y marea en smg.gov.mo junto a estadísticas en dsec.gov.mo.",
+          "ar": "تحقق من نشرات الرياح والمد في smg.gov.mo إلى جانب الإحصاءات الحضرية في dsec.gov.mo."
+        },
+        "pledgeLabel": {
+          "en": "I'll verify typhoon & tide alerts via SMG first",
+          "es": "Verificaré señales de tifón y marea en smg.gov.mo",
+          "ar": "سأتحقق من تنبيهات الأعاصير والمد في SMG أولاً"
+        },
+        "transcript": {
+          "en": "Checking smg.gov.mo tide alerts alongside DSEC district data and physical harbour floodgates prevents typhoon confusion completely.",
+          "es": "Consultar mareas en smg.gov.mo junto a datos dsec.gov.mo y compuertas físicas evita toda confusión.",
+          "ar": "يمنع الجمع بين تنبيهات smg.gov.mo وبيانات dsec.gov.mo والحواجز الميدانية أي التباسٍ وقت الإعصار."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Continuous SMG coastal tide radar, bilingual public alerts, and DSEC urban baselines guide rapid storm shutdowns today.",
+          "es": "El radar costero SMG, avisos bilingües y estadísticas DSEC guían hoy cierres preventivos seguros.",
+          "ar": "يرشد رادار المد الساحلي في SMG والتنبيهات ثنائية اللغة وإحصاءات DSEC الاستعدادَ السريع اليوم."
+        },
+        "observedMetric": null,
+        "source": "Macao Meteorological Bureau (SMG)",
+        "sourceUrl": "https://www.smg.gov.mo/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "Macao Meteorological Bureau (SMG)",
+          "url": "https://www.smg.gov.mo/",
+          "note": "Issuing real-time Tropical Cyclone signals, tide height, and flood alerts."
+        },
+        {
+          "title": "Statistics and Census Service (DSEC)",
+          "url": "https://www.dsec.gov.mo/",
+          "note": "Publishing compact-city demographic, coastal housing, and utility baselines."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Macao SAR civic & scholarly review",
+        "es": "Abierto a revisión cívica en Macao SAR",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Macao SAR"
+      },
+      "status": "review_open"
+    },
+    "gadgets": {
+      "id": "mac-gadgets",
+      "door": "gadgets",
+      "icon": "pocket",
+      "doorTitle": {
+        "en": "Everyday Technologies",
+        "es": "Tecnologías Cotidianas",
+        "ar": "تقنيات يومية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Oyster-Shell Light, Coloane Woods & Typhoon Radar",
+        "es": "Ventanas de nácar, bosques de Coloane y radar tifón",
+        "ar": "نوافذ المحار المضيئة وغابات كولوان ورادار الأعاصير"
+      },
+      "chipTitle": {
+        "en": "Keep clinic battery packs, Pataca cash & floodgate boards",
+        "es": "Baterías clínicas, efectivo Pataca MOP y compuertas listas",
+        "ar": "استمرار بطاريات العيادات والباتاكا النقدية وألواح الحماية"
+      },
+      "title": {
+        "en": "Inner Harbour Floodgates & Pataca Cash: typhoon poise",
+        "es": "Compuertas del puerto y Patacas MOP: calma ante tifón",
+        "ar": "بوابات المرفأ والباتاكا النقدية: ثبات وقت الإعصار"
+      },
+      "summary": {
+        "en": "Mobile QR taps fill every street shop from Senado Square to Taipa, yet Signal-10 surges test low cellar substations.",
+        "es": "Pagos QR móviles llenan cada tienda, aunque marejadas de tifón Señal 10 exigen subestaciones elevadas.",
+        "ar": "تنتشر المدفوعات الرقمية في المتاجر، غير أن مد الأعاصير الشديد يختبر محطات الكهرباء المنخفضة."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Elevated hospital generators, Macanese Pataca notes, printed pharmacy slips, and grooved shop flood-plank shutters keep districts calm.",
+        "es": "Generadores elevados hospitalarios, billetes Pataca MOP, recetas en papel y compuertas de tienda protegen calles.",
+        "ar": "تحفظ المولدات المرتفعة للمشافي وأوراق الباتاكا النقدية والوصفات الورقية وألواح الحماية بالأزقة الهدوء."
+      },
+      "shadowTag": "Dependence",
+      "binding": {
+        "primary": "t_half",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "Elevated power substations, MOP banknotes, and mechanical floodgates",
+          "es": "Subestaciones elevadas, efectivo MOP y compuertas mecánicas de aluminio",
+          "ar": "محطات طاقة مرتفعة ونقد MOP وبوابات حجز ميكانيكية"
+        },
+        "safeguardChecklistIdx": 0
+      },
+      "atlasRefs": [
+        "SC-19",
+        "SC-20"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto picks up fresh baked egg tarts with crisp Pataca notes while Inner Harbour clinics keep vaccine fridges safe on elevated backup.",
+          "es": "Toto paga tartas con billetes Pataca mientras clínicas del Puerto Interior protegen vacunas con respaldo elevado.",
+          "ar": "يشترى توتو المخبوزات بأوراق الباتاكا بينما تحفظ عيادات المرفأ الداخلي اللقاحات ببطارياتها المرتفعة."
+        },
+        "totoLine": {
+          "en": "Toto: Elevated clinic power & Pataca cash held steady.",
+          "es": "Toto: Respaldo eléctrico elevado y efectivo MOP rindieron.",
+          "ar": "توتو: صمدت الكهرباء المرتفعة والباتاكا النقدية بثبات."
+        },
+        "transcript": {
+          "en": "Toto picks up fresh baked egg tarts with crisp Pataca notes while Inner Harbour clinics keep vaccine fridges safe on elevated backup.",
+          "es": "Toto paga tartas con billetes Pataca mientras clínicas del Puerto Interior protegen vacunas con respaldo elevado.",
+          "ar": "يشترى توتو المخبوزات بأوراق الباتاكا بينما تحفظ عيادات المرفأ الداخلي اللقاحات ببطارياتها المرتفعة."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Pure cloud payment gates stall neighborhood bakeries and clinics whenever Signal-10 storms drop low basement transformers.",
+          "es": "Cajas solo en nube frenan panaderías y farmacias si una inundación afecta transformadores en sótanos.",
+          "ar": "تتعطل أجهزة الدفع السحابية بالمخابز والصيدليات إن أثر ارتفاع المد على محولات الأقبية."
+        },
+        "transcript": {
+          "en": "Pure cloud payment gates stall neighborhood bakeries and clinics whenever Signal-10 storms drop low basement transformers.",
+          "es": "Cajas solo en nube frenan panaderías y farmacias si una inundación afecta transformadores en sótanos.",
+          "ar": "تتعطل أجهزة الدفع السحابية بالمخابز والصيدليات إن أثر ارتفاع المد على محولات الأقبية."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do compact alleys from Barra to Cotai keep elevators, clinics, and grocers working through Signal-10 storm surges?",
+          "es": "¿Cómo mantienen barrios de Barra a Cotai ascensores, clínicas y tiendas activos ante marejadas Señal 10?",
+          "ar": "كيف تحافظ الأحياء من بارا إلى كوتاي على المصاعد والعيادات والمتاجر عاملةً وقت مد الأعاصير؟"
+        },
+        "transcript": {
+          "en": "How do compact alleys from Barra to Cotai keep elevators, clinics, and grocers working through Signal-10 storm surges?",
+          "es": "¿Cómo mantienen barrios de Barra a Cotai ascensores, clínicas y tiendas activos ante marejadas Señal 10?",
+          "ar": "كيف تحافظ الأحياء من بارا إلى كوتاي على المصاعد والعيادات والمتاجر عاملةً وقت مد الأعاصير؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Keep elevated substation transformers, rooftop clinic solar packs, and stair lighting charged.",
+              "es": "Mantener transformadores elevados, baterías solares clínicas en azotea e iluminación de escaleras.",
+              "ar": "الحفاظ على المحولات المرتفعة وبطاريات العيادات بالأسطح وإنارة السلالم مشحونةً."
+            },
+            "light": "Capability",
+            "shadow": "Control"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Keep Macanese Pataca banknotes and paper clinic prescriptions accepted beside mobile QR.",
+              "es": "Conservar billetes Pataca MOP y recetas impresas vigentes junto a billeteras QR.",
+              "ar": "إبقاء أوراق الباتاكا النقدية والوصفات الورقية مقبولةً مع الدفع الهاتفي."
+            },
+            "light": "Fairness",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Pre-fit mechanical flood-plank channels at Inner Harbour shops and storm-shutter latches.",
+              "es": "Mantener guías mecánicas de compuertas listas en Puerto Interior y cierres de contraventana.",
+              "ar": "تجهيز مجاري ألواح الحجز الميكانيكية بمتاجر المرفأ الداخلي ومصاريع النوافذ."
+            },
+            "light": "Foresight",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Elevated clinic battery power joined with Pataca cash reserves and fitted floodgate shutters handles super-typhoons smoothly.",
+          "es": "Batería clínica elevada junto a reservas MOP y compuertas ajustadas supera grandes tifones con calma.",
+          "ar": "يجمع رفع بطاريات العيادات مع احتياطي الباتاكا وألواح الحجز عبوراً آمناً للأعاصير الكبرى."
+        },
+        "actionCardTitle": {
+          "en": "Keep paper medical card, Pataca cash & surge kit",
+          "es": "Guarda receta impresa, Patacas MOP y linterna",
+          "ar": "احتفظ بالوصفة الورقية والباتاكا النقدية وعدة الطوارئ"
+        },
+        "actionCardStep": {
+          "en": "Check cyclone warning rules on smg.gov.mo and neighborhood library hours at library.gov.mo before Signal 8 hoists.",
+          "es": "Consulta reglas de alerta en smg.gov.mo y avisos vecinales en library.gov.mo antes de la Señal 8.",
+          "ar": "راجع قواعد التحذير في smg.gov.mo ومواعيد الفروع في library.gov.mo قبل رفع الإشارة 8."
+        },
+        "pledgeLabel": {
+          "en": "I'll back elevated backup power & Pataca cash access",
+          "es": "Apoyaré energía elevada de respaldo y efectivo Pataca",
+          "ar": "سأدعم الطاقة الاحتياطية المرتفعة واستمرار الباتاكا النقدية"
+        },
+        "transcript": {
+          "en": "Elevated clinic battery power joined with Pataca cash reserves and fitted floodgate shutters handles super-typhoons smoothly.",
+          "es": "Batería clínica elevada junto a reservas MOP y compuertas ajustadas supera grandes tifones con calma.",
+          "ar": "يجمع رفع بطاريات العيادات مع احتياطي الباتاكا وألواح الحجز عبوراً آمناً للأعاصير الكبرى."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Underground storm pumps, elevated substation upgrades, and neighborhood floodgate subsidies actively shield low-lying alleys today.",
+          "es": "Bombas pluviales subterráneas, subestaciones elevadas y compuertas subvencionadas protegen hoy callejones bajos.",
+          "ar": "تحمي مضخات التصريف والمحولات المرتفعة ودعم بوابات الفيضان الأزقةَ المنخفضة اليوم."
+        },
+        "observedMetric": null,
+        "source": "SMG Storm-Surge Tide Bulletins",
+        "sourceUrl": "https://www.smg.gov.mo/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "SMG Storm-Surge Tide Bulletins",
+          "url": "https://www.smg.gov.mo/",
+          "note": "Tracking tidal surge timing and coastal typhoon precautions."
+        },
+        {
+          "title": "Macao DSEC Housing & Utility Data",
+          "url": "https://www.dsec.gov.mo/",
+          "note": "Monitoring compact high-density electricity, water, and transit continuity."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Macao SAR civic & scholarly review",
+        "es": "Abierto a revisión cívica en Macao SAR",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Macao SAR"
+      },
+      "status": "review_open"
+    },
+    "epic": {
+      "id": "mac-epic",
+      "door": "epic",
+      "icon": "eye",
+      "doorTitle": {
+        "en": "Transformative Powers",
+        "es": "Poderes Transformadores",
+        "ar": "قدرات تحولية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Oyster-Shell Light, Coloane Woods & Typhoon Radar",
+        "es": "Ventanas de nácar, bosques de Coloane y radar tifón",
+        "ar": "نوافذ المحار المضيئة وغابات كولوان ورادار الأعاصير"
+      },
+      "chipTitle": {
+        "en": "Pair Macao youth engineers, heritage restorers & bilingual clarity",
+        "es": "Unir ingenieros jóvenes, restauradores y reglas bilingües",
+        "ar": "ربط مهندسي ماكاو الشباب ومرممي التراث بوضوح ثنائي اللغة"
+      },
+      "title": {
+        "en": "Peninsula Tech & Heritage Craft: fair urban work",
+        "es": "Tecnología de Macao y oficios de restauración: empleo digno",
+        "ar": "تقنية ماكاو وحرف الترميم: عمل حضري كريم"
+      },
+      "summary": {
+        "en": "Bilingual Chinese-Portuguese software and robotics graduates share compact districts with lime-plaster restorers and harbor crews.",
+        "es": "Jóvenes bilingües de software y robótica conviven con maestros de estuco a la cal y trabajadores portuarios.",
+        "ar": "يتشارك خريجو البرمجيات والروبوتات ثنائيو اللغة الأحياءَ مع أساتذة الجص الكلسي وطواقم المرافئ."
+      },
+      "honestyLabel": "Possible soon",
+      "honestyNote": {
+        "en": "Regional Coverage (2 of 4 baseline pillars); clear Cantonese-Portuguese human appeals and green heritage crafts elevate careers.",
+        "es": "Cobertura regional (2 de 4 pilares); revisión clara bilingüe y oficios verdes de restauración amplían carreras.",
+        "ar": "تغطية إقليمية (ركيزتان من أربع)؛ وتدعم المراجعة الواضحة بالكانتونية والبرتغالية ومهارات الترميم فرص العمل."
+      },
+      "shadowTag": "Control",
+      "binding": {
+        "primary": "p8_post_labor",
+        "secondary": "governance",
+        "dependencyLabel": {
+          "en": "Clear Chinese-Portuguese appeals paired with heritage & storm-grid crafts",
+          "es": "Apelación clara en chino y portugués más oficios de restauración y redes limpias",
+          "ar": "مراجعة واضحة بالصينية والبرتغالية مع مهارات الترميم والشبكات الآمنة"
+        },
+        "safeguardChecklistIdx": 4
+      },
+      "atlasRefs": [
+        "SC-09",
+        "SC-12"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto watches young technicians inspect breathable oyster-shell lime plaster on historic Mandarin's House timber walls.",
+          "es": "Toto ve a jóvenes revisar estuco transpirable de concha en muros históricos de la Casa del Mandarín.",
+          "ar": "يشاهد توتو فنيين شباباً يفحصون جص المحار الكلسي المسامي على جدران بيت الماندارين التاريخي."
+        },
+        "totoLine": {
+          "en": "Toto: Breathable heritage lime care kept walls dry.",
+          "es": "Toto: Estuco tradicional mantuvo muros sanos y secos.",
+          "ar": "توتو: حافظ الجص الكلسي التقليدي على جفاف الجدران."
+        },
+        "transcript": {
+          "en": "Toto watches young technicians inspect breathable oyster-shell lime plaster on historic Mandarin's House timber walls.",
+          "es": "Toto ve a jóvenes revisar estuco transpirable de concha en muros históricos de la Casa del Mandarín.",
+          "ar": "يشاهد توتو فنيين شباباً يفحصون جص المحار الكلسي المسامي على جدران بيت الماندارين التاريخي."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Automated shift-scheduling algorithms and opaque delivery-app bans squeeze riders and hospitality staff without bilingual appeal.",
+          "es": "Horarios algorítmicos y bloqueos en apps de reparto presionan a repartidores y personal sin apelación bilingüe.",
+          "ar": "تضغط جداول العمل الخوارزمية وحظورات تطبيقات التوصيل على العمال دون تظلم ثنائي اللغة."
+        },
+        "transcript": {
+          "en": "Automated shift-scheduling algorithms and opaque delivery-app bans squeeze riders and hospitality staff without bilingual appeal.",
+          "es": "Horarios algorítmicos y bloqueos en apps de reparto presionan a repartidores y personal sin apelación bilingüe.",
+          "ar": "تضغط جداول العمل الخوارزمية وحظورات تطبيقات التوصيل على العمال دون تظلم ثنائي اللغة."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How can Macao SAR connect bilingual engineering talent with heritage masonry care, typhoon pumping grids, and fair service work?",
+          "es": "¿Cómo conecta Macao su talento bilingüe con restauración tradicional, bombeo pluvial y empleo justo?",
+          "ar": "كيف تصل ماكاو بين الكفاءات ثنائية اللغة وترميم التراث وشبكات تصريف الأعاصير والعمل اللائق؟"
+        },
+        "transcript": {
+          "en": "How can Macao SAR connect bilingual engineering talent with heritage masonry care, typhoon pumping grids, and fair service work?",
+          "es": "¿Cómo conecta Macao su talento bilingüe con restauración tradicional, bombeo pluvial y empleo justo?",
+          "ar": "كيف تصل ماكاو بين الكفاءات ثنائية اللغة وترميم التراث وشبكات تصريف الأعاصير والعمل اللائق؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Expand vocational craft tracks in breathable lime-shell conservation and clean smart microgrids.",
+              "es": "Ampliar formación técnica en estuco de cal-ostra y microrredes limpias resistentes a tifones.",
+              "ar": "توسيع التدريب المهني في ترميم الجص الكلسي بالمحار والشبكات المصغرة النظيفة."
+            },
+            "light": "Capability",
+            "shadow": "Power"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Enforce readable Chinese and Portuguese reasons with quick human review in gig and shift apps.",
+              "es": "Exigir motivos escritos en chino y portugués con revisión humana rápida en apps de reparto y turnos.",
+              "ar": "إلزام تبيان الأسباب بالصينية والبرتغالية مع مراجعة بشرية سريعة في تطبيقات العمل والنوبات."
+            },
+            "light": "Clarity",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Promote local neighborhood heritage tours and family-bakery digital ledgers led by residents.",
+              "es": "Impulsar rutas vecinales culturales y herramientas digitales gestionadas por panaderías y talleres.",
+              "ar": "تشجيع جولات الأحياء التراثية والسجلات الرقمية التي تديرها المخابز والورش المحلية."
+            },
+            "light": "Fairness",
+            "shadow": "Truth"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Bilingual Chinese-Portuguese labor clarity paired with lime-masonry conservation and typhoon-grid trades fosters fair urban work.",
+          "es": "Claridad laboral bilingüe junto a restauración tradicional y redes anti-tifón impulsa empleo urbano digno.",
+          "ar": "يدعم وضوح العمل ثنائي اللغة مع تدريب الترميم الكلسي وشبكات مقاومة الأعاصير عملاً حضرياً عادلاً."
+        },
+        "actionCardTitle": {
+          "en": "Back bilingual work appeals & lime-craft skills",
+          "es": "Apoya claridad laboral bilingüe y oficios patrimoniales",
+          "ar": "ادعم وضوح التظلم ثنائي اللغة ومهارات الترميم"
+        },
+        "actionCardStep": {
+          "en": "Examine workforce and skills statistics at dsec.gov.mo alongside civic workshops on library.gov.mo.",
+          "es": "Consulta cifras laborales en dsec.gov.mo junto a talleres cívicos en library.gov.mo.",
+          "ar": "استعرض إحصاءات القوى العاملة في dsec.gov.mo والورش المدنية في library.gov.mo."
+        },
+        "pledgeLabel": {
+          "en": "I'll back bilingual work clarity & conservation skills",
+          "es": "Apoyaré apelación bilingüe y formación en restauración",
+          "ar": "سأدعم وضوح التظلم ثنائي اللغة ومهارات الحفظ"
+        },
+        "transcript": {
+          "en": "Bilingual Chinese-Portuguese labor clarity paired with lime-masonry conservation and typhoon-grid trades fosters fair urban work.",
+          "es": "Claridad laboral bilingüe junto a restauración tradicional y redes anti-tifón impulsa empleo urbano digno.",
+          "ar": "يدعم وضوح العمل ثنائي اللغة مع تدريب الترميم الكلسي وشبكات مقاومة الأعاصير عملاً حضرياً عادلاً."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Possible soon",
+        "reason": {
+          "en": "Heritage restoration apprenticeships around Historic Centre alleys and technical smart-grid diplomas broaden youth paths today.",
+          "es": "Aprendizajes de restauración en el Centro Histórico y formación en redes inteligentes amplían opciones hoy.",
+          "ar": "تُوسّع برامج تلمذة الترميم بالمركز التاريخي ودبلومات الشبكات الذكية مسارات الشباب اليوم."
+        },
+        "observedMetric": null,
+        "source": "Macao DSEC Labor & Services Data",
+        "sourceUrl": "https://www.dsec.gov.mo/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "Macao DSEC Labor & Services Data",
+          "url": "https://www.dsec.gov.mo/",
+          "note": "Tracking hospitality, skilled trades, and youth engineering employment."
+        },
+        {
+          "title": "Macao Public Library Lifelong Learning",
+          "url": "https://www.library.gov.mo/",
+          "note": "Hosting community reading rooms, bilingual skills, and civic workshops."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Macao SAR civic & scholarly review",
+        "es": "Abierto a revisión cívica en Macao SAR",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Macao SAR"
+      },
+      "status": "review_open"
+    },
+    "movie": {
+      "id": "mac-movie",
+      "door": "movie",
+      "icon": "frame",
+      "doorTitle": {
+        "en": "Culture & Creativity",
+        "es": "Cultura y Creatividad",
+        "ar": "الثقافة والإبداع"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Oyster-Shell Light, Coloane Woods & Typhoon Radar",
+        "es": "Ventanas de nácar, bosques de Coloane y radar tifón",
+        "ar": "نوافذ المحار المضيئة وغابات كولوان ورادار الأعاصير"
+      },
+      "chipTitle": {
+        "en": "Protect Cantonese Opera, Patuá & Public Library books",
+        "es": "Proteger Ópera Cantonesa, patuá y acervos bibliotecarios",
+        "ar": "صون أوبرا الكانتونية ولغة الباتوا وكتب المكتبة العامة"
+      },
+      "title": {
+        "en": "Cantonese Opera, Patuá & Libraries: voiced city",
+        "es": "Ópera cantonesa, lengua patuá y bibliotecas: ciudad viva",
+        "ar": "الأوبرا الكانتونية والباتوا والمكتبات: ذاكرة المدينة"
+      },
+      "summary": {
+        "en": "Macao Public Library branches across peninsula and islands guard Chinese, Portuguese, and UNESCO Patuá theater alongside Naamyam songs.",
+        "es": "Bibliotecas Públicas de Macao resguardan obras en chino, portugués y teatro patuá junto a cantos Naamyam y ópera.",
+        "ar": "تحفظ فروع مكتبة ماكاو العامة الكتب بالصينية والبرتغالية ومسرح الباتوا إلى جانب غناء نام يام والأوبرا."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Neighborhood library.gov.mo catalogs and explicit naming of Naamyam blind-bard masters and Patuá troupes stop cultural erasure.",
+        "es": "Catálogos de library.gov.mo y crédito a cantores Naamyam y grupos de teatro patuá evitan el borrado cultural.",
+        "ar": "تحفظ فهارس library.gov.mo وذكر منشدي النام يام وفرق مسرح الباتوا التراثَ من الطمس الآلي."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "governance",
+        "secondary": "discernment",
+        "dependencyLabel": {
+          "en": "Neighborhood library.gov.mo books plus named Naamyam & Patuá credits",
+          "es": "Fondos locales en library.gov.mo y crédito explícito a Naamyam y patuá",
+          "ar": "مجموعات library.gov.mo المحلية مع نسبة فنون النام يام والباتوا لأهلها"
+        },
+        "safeguardChecklistIdx": 3
+      },
+      "atlasRefs": [
+        "SC-16",
+        "SC-17"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto reads a bilingual Chinese-Portuguese maritime folio at the Ho Tung Library garden beside traditional Naamyam zither strings.",
+          "es": "Toto lee un archivo marítimo chino-portugués en la Biblioteca Sir Robert Ho Tung junto a notas de cítara Naamyam.",
+          "ar": "يقرأ توتو مخطوطةً بحريةً ثنائية اللغة في حديقة مكتبة هو تونغ بجانب أنغام النام يام التقليدية."
+        },
+        "totoLine": {
+          "en": "Toto: Bilingual books, Naamyam & Patuá stayed cited.",
+          "es": "Toto: Textos bilingües, Naamyam y patuá brillaron.",
+          "ar": "توتو: بقيت الكتب ثنائية اللغة والنام يام والباتوا مكرمين."
+        },
+        "transcript": {
+          "en": "Toto reads a bilingual Chinese-Portuguese maritime folio at the Ho Tung Library garden beside traditional Naamyam zither strings.",
+          "es": "Toto lee un archivo marítimo chino-portugués en la Biblioteca Sir Robert Ho Tung junto a notas de cítara Naamyam.",
+          "ar": "يقرأ توتو مخطوطةً بحريةً ثنائية اللغة في حديقة مكتبة هو تونغ بجانب أنغام النام يام التقليدية."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Automated translation and voice engines flatten Cantonese Naamyam phrasing and Patuá Creole plays without naming Macao troupes.",
+          "es": "Traductores y voces automáticas aplanan el Naamyam cantonés y piezas en patuá sin citar compañías de Macao.",
+          "ar": "تُسطّح أدوات الترجمة والصوت أسلوب النام يام الكانتوني ومسرحيات الباتوا دون ذكر فرق ماكاو."
+        },
+        "transcript": {
+          "en": "Automated translation and voice engines flatten Cantonese Naamyam phrasing and Patuá Creole plays without naming Macao troupes.",
+          "es": "Traductores y voces automáticas aplanan el Naamyam cantonés y piezas en patuá sin citar compañías de Macao.",
+          "ar": "تُسطّح أدوات الترجمة والصوت أسلوب النام يام الكانتوني ومسرحيات الباتوا دون ذكر فرق ماكاو."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How does Macao SAR preserve Cantonese Naamyam ballads, Patuá Creole theater, and bilingual archives with authentic credit?",
+          "es": "¿Cómo conserva Macao baladas cantonesas Naamyam, teatro criollo patuá y archivos bilingües con autoría?",
+          "ar": "كيف تصون ماكاو مواويل النام يام الكانتونية ومسرح الباتوا والأرشيف ثنائي اللغة بالإسناد الدقيق؟"
+        },
+        "transcript": {
+          "en": "How does Macao SAR preserve Cantonese Naamyam ballads, Patuá Creole theater, and bilingual archives with authentic credit?",
+          "es": "¿Cómo conserva Macao baladas cantonesas Naamyam, teatro criollo patuá y archivos bilingües con autoría?",
+          "ar": "كيف تصون ماكاو مواويل النام يام الكانتونية ومسرح الباتوا والأرشيف ثنائي اللغة بالإسناد الدقيق؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Maintain open neighborhood reading branches and rare heritage catalogs via library.gov.mo.",
+              "es": "Mantener sucursales abiertas de barrio y catálogos patrimoniales vía library.gov.mo.",
+              "ar": "الإبقاء على فروع القراءة المجتمعية وفهارس التراث متاحةً عبر library.gov.mo."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Credit the exact Patuá playwright, Naamyam singer, Cantonese Opera guild, and parish.",
+              "es": "Citar con exactitud dramaturgo en patuá, cantor Naamyam, compañía de ópera y parroquia.",
+              "ar": "ذكر مؤلف الباتوا ومنشد النام يام وفرقة الأوبرا والحي بدقة في كل عرض."
+            },
+            "light": "Wisdom",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Preserve school Drunken Dragon woodcraft, temple calligraphy, and youth storytelling clubs.",
+              "es": "Cuidar talleres escolares de Danza del Dragón Ebrio, caligrafía y clubes de lectura.",
+              "ar": "صون ورش التنين السكران والخط التقليدي ونوادي القصة والشباب بالمدارس."
+            },
+            "light": "Fairness",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Accessible neighborhood library.gov.mo branches joined with named Patuá and Naamyam troupe credits keep compact urban lore alive.",
+          "es": "Sucursales cercanas de library.gov.mo junto al crédito a elencos patuá y Naamyam mantienen viva la memoria.",
+          "ar": "يحفظ قرب فروع library.gov.mo مع ذكر فرق الباتوا والنام يام حكاياتِ المدينة الحية."
+        },
+        "actionCardTitle": {
+          "en": "Browse library.gov.mo & credit Patuá and Naamyam",
+          "es": "Visita library.gov.mo y cita elencos patuá y Naamyam",
+          "ar": "تصفح library.gov.mo وانسب فنون الباتوا والنام يام لأهلها"
+        },
+        "actionCardStep": {
+          "en": "Discover bilingual books, exhibitions, and parish archives at library.gov.mo alongside civic counts on dsec.gov.mo.",
+          "es": "Descubre libros bilingües y archivos locales en library.gov.mo junto a datos cívicos en dsec.gov.mo.",
+          "ar": "اكتشف الكتب ثنائية اللغة والمعارض في library.gov.mo إلى جانب الإحصاءات في dsec.gov.mo."
+        },
+        "pledgeLabel": {
+          "en": "I'll credit Macao's Patuá & Naamyam storytellers",
+          "es": "Citaré narradores patuá y Naamyam de Macao",
+          "ar": "سأنسب التراث لرواة الباتوا والنام يام في ماكاو"
+        },
+        "transcript": {
+          "en": "Accessible neighborhood library.gov.mo branches joined with named Patuá and Naamyam troupe credits keep compact urban lore alive.",
+          "es": "Sucursales cercanas de library.gov.mo junto al crédito a elencos patuá y Naamyam mantienen viva la memoria.",
+          "ar": "يحفظ قرب فروع library.gov.mo مع ذكر فرق الباتوا والنام يام حكاياتِ المدينة الحية."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Sir Robert Ho Tung Library branches, UNESCO Cantonese Opera, and living Patuá troupes thrive in neighborhood gatherings today.",
+          "es": "Bibliotecas como Ho Tung, ópera cantonesa UNESCO y grupos patuá florecen hoy en encuentros vecinales.",
+          "ar": "تزدهر مكتبة هو تونغ وفن الأوبرا الكانتونية وعروض الباتوا في اللقاءات المجتمعية اليوم."
+        },
+        "observedMetric": null,
+        "source": "Macao Public Library Network",
+        "sourceUrl": "https://www.library.gov.mo/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "Macao Public Library Network",
+          "url": "https://www.library.gov.mo/",
+          "note": "Preserving Chinese, Portuguese, and Patuá collections across 14+ branches."
+        },
+        {
+          "title": "Macao DSEC Cultural & Reading Metrics",
+          "url": "https://www.dsec.gov.mo/",
+          "note": "Tracking annual library visits, community stages, and cultural events."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Macao SAR civic & scholarly review",
+        "es": "Abierto a revisión cívica en Macao SAR",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Macao SAR"
+      },
+      "status": "review_open"
+    },
+    "world": {
+      "id": "mac-world",
+      "door": "world",
+      "icon": "lamp",
+      "doorTitle": {
+        "en": "Public Good",
+        "es": "Bien Público",
+        "ar": "الصالح العام"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Oyster-Shell Light, Coloane Woods & Typhoon Radar",
+        "es": "Ventanas de nácar, bosques de Coloane y radar tifón",
+        "ar": "نوافذ المحار المضيئة وغابات كولوان ورادار الأعاصير"
+      },
+      "chipTitle": {
+        "en": "Guard Coloane pine hills, Cotai wetlands & seawall buffers",
+        "es": "Cuidar pinares de Coloane, humedales Cotai y defensas costeras",
+        "ar": "حماية تلال كولوان الصنوبرية وأهوار كوتاي وحواجز الساحل"
+      },
+      "title": {
+        "en": "Coloane Pine Ridges & Cotai Wetlands: typhoon buffer",
+        "es": "Laderas de Coloane y humedales Cotai: escudo marino",
+        "ar": "تلال كولوان وأهوار كوتاي: درع الأعاصير والمد"
+      },
+      "summary": {
+        "en": "Dense Coloane hill woods, preserved Cotai ecological wetland ponds, and shaded banyan streets cool heat and cushion sea surges.",
+        "es": "Bosques de Coloane, humedales ecológicos de Cotai y calles con banianos refrescan la ciudad y frenan marejadas.",
+        "ar": "تُلطف غابات كولوان وبرك كوتاي البيئية وشوارع التين البنغالي حرارةَ المدينة وتخفف اندفاع أمواج المد."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Restored Cotai wetland bird zones, Coloane trail tree canopies, and permeable hillside drain grates calm cloudburst runoff safely.",
+        "es": "Zonas húmedas restauradas en Cotai, dosel en Coloane y drenajes permeables moderan aguaceros intensos.",
+        "ar": "تُخفف مناطق أهوار كوتاي المرممة وغطاء كولوان الشجري ومصارف التلال النفاذةُ غزارة الأمطار بأمان."
+      },
+      "shadowTag": "Dependence",
+      "binding": {
+        "primary": "infrastructure",
+        "secondary": "discernment",
+        "dependencyLabel": {
+          "en": "Cotai ecological wetland ponds, Coloane hillside trees, and coastal drains",
+          "es": "Humedales ecológicos de Cotai, laderas arboladas de Coloane y drenaje",
+          "ar": "برك كوتاي البيئية وأشجار تلال كولوان ومصارف الساحل"
+        },
+        "safeguardChecklistIdx": 1
+      },
+      "atlasRefs": [
+        "SC-14",
+        "SC-18"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto watches black-faced spoonbills rest quietly across Cotai wetland reed beds absorbing heavy coastal rain and tidal water.",
+          "es": "Toto observa espátulas de cara negra descansar entre carrizos de Cotai que absorben lluvias y agua de marea.",
+          "ar": "يرى توتو طيور أبو ملعقة سوداء الوجه تستريح في قصب أهوار كوتاي الذي يمتص الأمطار ومياه المد."
+        },
+        "totoLine": {
+          "en": "Toto: Cotai wetlands & Coloane trees buffered storms.",
+          "es": "Toto: Humedales de Cotai y Coloane frenaron tormentas.",
+          "ar": "توتو: لطّفت أهوار كوتاي وأشجار كولوان العاصفة."
+        },
+        "transcript": {
+          "en": "Toto watches black-faced spoonbills rest quietly across Cotai wetland reed beds absorbing heavy coastal rain and tidal water.",
+          "es": "Toto observa espátulas de cara negra descansar entre carrizos de Cotai que absorben lluvias y agua de marea.",
+          "ar": "يرى توتو طيور أبو ملعقة سوداء الوجه تستريح في قصب أهوار كوتاي الذي يمتص الأمطار ومياه المد."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Over-paving remaining wetland ponds and hill runoff ditches speeds storm rainwater straight down into crowded low streets.",
+          "es": "Pavimentar por completo humedales y cunetas lanza el agua pluvial directa a calles bajas muy pobladas.",
+          "ar": "يدفع تبليط ما تبقى من الأهوار والمصارف مياهَ الأمطار مباشرةً نحو الشوارع المنخفضة المزدحمة."
+        },
+        "transcript": {
+          "en": "Over-paving remaining wetland ponds and hill runoff ditches speeds storm rainwater straight down into crowded low streets.",
+          "es": "Pavimentar por completo humedales y cunetas lanza el agua pluvial directa a calles bajas muy pobladas.",
+          "ar": "يدفع تبليط ما تبقى من الأهوار والمصارف مياهَ الأمطار مباشرةً نحو الشوارع المنخفضة المزدحمة."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How does compact Macao SAR preserve Coloane greenery, Cotai spoonbill wetlands, and shaded urban sidewalks cleanly?",
+          "es": "¿Cómo preserva el compacto Macao el verde de Coloane, humedales de Cotai y aceras con sombra?",
+          "ar": "كيف تحفظ ماكاو المكتظة خضرة كولوان وأهوار كوتاي وأرصفة الشوارع المظللة بفاعلية؟"
+        },
+        "transcript": {
+          "en": "How does compact Macao SAR preserve Coloane greenery, Cotai spoonbill wetlands, and shaded urban sidewalks cleanly?",
+          "es": "¿Cómo preserva el compacto Macao el verde de Coloane, humedales de Cotai y aceras con sombra?",
+          "ar": "كيف تحفظ ماكاو المكتظة خضرة كولوان وأهوار كوتاي وأرصفة الشوارع المظللة بفاعلية؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Protect Cotai ecological wetland zones and expand porous rain gardens beside avenues.",
+              "es": "Proteger humedales ecológicos de Cotai y ampliar jardines filtrantes porosos en avenidas.",
+              "ar": "حماية مناطق أهوار كوتاي البيئية وتوسيع حدائق الامتصاص المسامية بجانب الجادات."
+            },
+            "light": "Foresight",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Sustain diverse typhoon-resilient native canopy across Coloane ridges and old banyan plazas.",
+              "es": "Mantener dosel nativo variado resistente a tifones en Coloane y plazas con banianos.",
+              "ar": "صون الغطاء الشجري المقاوم للأعاصير في تلال كولوان وساحات أشجار البانيان العريقة."
+            },
+            "light": "Capability",
+            "shadow": "Speed"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Publish tide-flood storm forecasts and water-reserve metrics openly via SMG and DSEC.",
+              "es": "Publicar pronósticos de marea pluvial y reservas hídricas claramente mediante SMG y DSEC.",
+              "ar": "نشر توقعات المد والفيضان ومخزون المياه بشفافية عبر smg.gov.mo وdsec.gov.mo."
+            },
+            "light": "Wisdom",
+            "shadow": "Control"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Living Cotai reed wetlands alongside Coloane typhoon-hardy woods and transparent SMG alerts cushion dense districts cleanly.",
+          "es": "Humedales vivos en Cotai junto a bosques de Coloane y alertas claras de smg.gov.mo resguardan barrios densos.",
+          "ar": "يحمي اقتران أهوار كوتاي الحية بغابات كولوان وتنبيهات smg.gov.mo الواضحة الأحياءَ الكثيفة بسلاسة."
+        },
+        "actionCardTitle": {
+          "en": "Track coastal tides & greenery at SMG & DSEC",
+          "es": "Sigue alertas de marea en smg.gov.mo y datos DSEC",
+          "ar": "تابع المد والأعاصير والبيئة في SMG وDSEC"
+        },
+        "actionCardStep": {
+          "en": "Monitor tide warnings at smg.gov.mo alongside urban forestry and water supply stats at dsec.gov.mo.",
+          "es": "Consulta alertas de marea en smg.gov.mo junto a datos de áreas verdes y agua en dsec.gov.mo.",
+          "ar": "راقب تحذيرات المد في smg.gov.mo مع إحصاءات المساحات الخضراء والمياه في dsec.gov.mo."
+        },
+        "pledgeLabel": {
+          "en": "I'll back Cotai wetlands & Coloane green canopy",
+          "es": "Apoyaré humedales de Cotai y bosques de Coloane",
+          "ar": "سأدعم أهوار كوتاي والغطاء الأخضر في كولوان"
+        },
+        "transcript": {
+          "en": "Living Cotai reed wetlands alongside Coloane typhoon-hardy woods and transparent SMG alerts cushion dense districts cleanly.",
+          "es": "Humedales vivos en Cotai junto a bosques de Coloane y alertas claras de smg.gov.mo resguardan barrios densos.",
+          "ar": "يحمي اقتران أهوار كوتاي الحية بغابات كولوان وتنبيهات smg.gov.mo الواضحة الأحياءَ الكثيفة بسلاسة."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Protected Cotai Ecological Zones housing rare black-faced spoonbills and Coloane hill forest stewardship operate actively today.",
+          "es": "Las Zonas Ecológicas de Cotai con espátulas y la custodia forestal de Coloane funcionan activamente hoy.",
+          "ar": "تعمل محميات كوتاي البيئية التي تأوي طيور أبو ملعقة ورعاية غابات كولوان بنشاط اليوم."
+        },
+        "observedMetric": null,
+        "source": "Macao SMG Climate & Tide Radar",
+        "sourceUrl": "https://www.smg.gov.mo/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "Macao SMG Climate & Tide Radar",
+          "url": "https://www.smg.gov.mo/",
+          "note": "Monitoring rainstorms, typhoons, and coastal sea-level surge."
+        },
+        {
+          "title": "Macao DSEC Urban Environment & Water",
+          "url": "https://www.dsec.gov.mo/",
+          "note": "Reporting urban green spaces, rainfall trends, and water supply."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Macao SAR civic & scholarly review",
+        "es": "Abierto a revisión cívica en Macao SAR",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Macao SAR"
+      },
+      "status": "review_open"
+    }
+  }
+}

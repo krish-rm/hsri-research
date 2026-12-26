@@ -1,0 +1,976 @@
+{
+  "iso": "NPL",
+  "countryName": "Nepal",
+  "countryTradition": {
+    "traditionLabel": {
+      "en": "Dhunge Dhara Spouts, Patan Wood & Village Forests",
+      "es": "Fuentes Dhunge Dhara, talla Patan y bosques comunales",
+      "ar": "نوافير دونغي دارا ونقش باتان والغابات المجتمعية"
+    },
+    "era": "living",
+    "originRegion": {
+      "en": "Nepal",
+      "es": "Nepal",
+      "ar": "نيبال"
+    },
+    "originNote": {
+      "en": "Nepal links centuries-old Dhunge Dhara stone waterspouts, seismic Newa timber joinery, and Community Forestry with Tribhuvan University, WB, and WHO.",
+      "es": "Nepal une fuentes pétreas Dhunge Dhara, carpintería sísmica Newa y bosques comunales con Universidad Tribhuvan y OMS.",
+      "ar": "تجمع نيبال نوافير الحجر دونغي دارا ونجارة الخشب المقاومة للهزات وغابات المجتمع مع جامعة تريبهوفان والصحة."
+    },
+    "sources": [
+      {
+        "title": "Tribhuvan University Nepal",
+        "url": "https://tu.edu.np/",
+        "note": "Advancing Himalayan hydrology, seismology, botany, and public engineering research."
+      },
+      {
+        "title": "World Bank Nepal Overview",
+        "url": "https://www.worldbank.org/en/country/nepal",
+        "note": "Documenting Nepal community forestry, hydropower access, and rural resilience."
+      },
+      {
+        "title": "WHO Nepal Health Overview",
+        "url": "https://www.who.int/countries/npl",
+        "note": "Supporting hillside health posts, monsoon sanitation, and disaster care."
+      }
+    ]
+  },
+  "domains": {
+    "mysteries": {
+      "id": "npl-mysteries",
+      "door": "mysteries",
+      "icon": "chalkboard",
+      "doorTitle": {
+        "en": "Open Problems",
+        "es": "Problemas Abiertos",
+        "ar": "مشكلات مفتوحة"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Dhunge Dhara Spouts, Patan Wood & Village Forests",
+        "es": "Fuentes Dhunge Dhara, talla Patan y bosques comunales",
+        "ar": "نوافير دونغي دارا ونقش باتان والغابات المجتمعية"
+      },
+      "chipTitle": {
+        "en": "Verify glacial bursts, quakes & rain via TU & WHO",
+        "es": "Validar lagos glaciares y lluvias en TU y OMS",
+        "ar": "التحقق من البحيرات الجليدية والأمطار عبر الجامعة وWHO"
+      },
+      "title": {
+        "en": "Himalayan Basin Physics: valley gauges first",
+        "es": "Física del Himalaya: medidores reales primero",
+        "ar": "فيزياء جبال الهيمالايا: القياس الميداني أولاً"
+      },
+      "summary": {
+        "en": "Monsoon cloudbursts from Koshi to Karnali, high-altitude glacial lake melt, and Himalayan fault ridges require trusted warnings.",
+        "es": "Lluvias monzónicas intensas de Koshi a Karnali, deshielo glaciar y laderas sísmicas exigen avisos claros.",
+        "ar": "تتطلب غزارة الأمطار الموسمية من كوشي إلى كارنالي وذوبان البحيرات الجليدية والمنحدرات الزلزالية تقاريرَ موثوقة."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Regional Coverage (1 of 4 baseline pillars tracked in Nepal); comprehensive empirical readiness scoring awaits testing.",
+        "es": "Cobertura regional (1 de 4 pilares base observados en Nepal); la nota empírica integral aguarda evaluación.",
+        "ar": "تغطية إقليمية (ركيزة واحدة من أربع في نيبال)؛ والتقييم الشامل ينتظر الدراسة الكاملة."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "discernment",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "Tribhuvan scientific watches paired with village forest & clinic checks",
+          "es": "Estudios científicos de tu.edu.np junto a vigilantes forestales y postas",
+          "ar": "أرصاد جامعة تريبهوفان مقترنةً بمراقبي الغابات والعيادات القروية"
+        },
+        "safeguardChecklistIdx": 2
+      },
+      "atlasRefs": [
+        "SC-06",
+        "SC-14"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto reads a Himalayan hydrology note via tu.edu.np beside a Pokhara trail keeper watching steady bridge river posts.",
+          "es": "Toto consulta un informe hidrológico de tu.edu.np junto a un vigía de sendero revisando hitos fluviales en Pokhara.",
+          "ar": "يقرأ توتو دراسةً هيدرولوجية في tu.edu.np بجانب مراقب جسر في بوخارا يتفقد علامات المنسوب."
+        },
+        "totoLine": {
+          "en": "Toto: University research & river markers matched.",
+          "es": "Toto: Estudio en tu.edu.np y río coincidieron limpio.",
+          "ar": "توتو: تطابقت أبحاث الجامعة مع علامات النهر بوضوح."
+        },
+        "transcript": {
+          "en": "Toto reads a Himalayan hydrology note via tu.edu.np beside a Pokhara trail keeper watching steady bridge river posts.",
+          "es": "Toto consulta un informe hidrológico de tu.edu.np junto a un vigía de sendero revisando hitos fluviales en Pokhara.",
+          "ar": "يقرأ توتو دراسةً هيدرولوجية في tu.edu.np بجانب مراقب جسر في بوخارا يتفقد علامات المنسوب."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Recycled landslide clips and edited seismic maps race through valley chats before families verify official guidance.",
+          "es": "Clips viejos de deslaves y mapas sísmicos editados corren por chats antes de verificar guías reales.",
+          "ar": "تنتشر مقاطع الانهيارات القديمة وخرائط الزلازل المعدلة قبل التحقق من الإرشادات الرسمية."
+        },
+        "transcript": {
+          "en": "Recycled landslide clips and edited seismic maps race through valley chats before families verify official guidance.",
+          "es": "Clips viejos de deslaves y mapas sísmicos editados corren por chats antes de verificar guías reales.",
+          "ar": "تنتشر مقاطع الانهيارات القديمة وخرائط الزلازل المعدلة قبل التحقق من الإرشادات الرسمية."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do Nepali mountain researchers, community wardens, and village health posts verify monsoon and quake threats soberly?",
+          "es": "¿Cómo verifican investigadores nepalíes, vigías comunales y postas rurales lluvias, glaciares y sismos?",
+          "ar": "كيف يتحقق الباحثون والمراقبون القرويون والعيادات في نيبال من مخاطر الأمطار والزلازل بعقلانية؟"
+        },
+        "transcript": {
+          "en": "How do Nepali mountain researchers, community wardens, and village health posts verify monsoon and quake threats soberly?",
+          "es": "¿Cómo verifican investigadores nepalíes, vigías comunales y postas rurales lluvias, glaciares y sismos?",
+          "ar": "كيف يتحقق الباحثون والمراقبون القرويون والعيادات في نيبال من مخاطر الأمطار والزلازل بعقلانية؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Cross-verify Himalayan basin hydrology and quake findings with researchers at tu.edu.np.",
+              "es": "Contrastar datos de cuencas del Himalaya y sismología con investigadores de tu.edu.np.",
+              "ar": "مقارنة بيانات أحواض الهيمالايا والزلازل بأبحاث جامعة تريبهوفان في tu.edu.np."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Check monsoon health-post continuity and safe rural water advisories via who.int/countries/npl.",
+              "es": "Verificar continuidad de postas en monzón y agua segura mediante who.int/countries/npl.",
+              "ar": "التحقق من استمرارية العيادات ومياه الشرب في الموسم الممطر عبر who.int/countries/npl."
+            },
+            "light": "Wisdom",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Preserve downstream community flood horns and solar siren gauges along Koshi and Narayani valleys.",
+              "es": "Conservar sirenas comunales solares y vigías de río aguas abajo entre Koshi y Narayani.",
+              "ar": "صون صفارات الإنذار الشمسية المجتمعية ومراقبي الأنهار في وديان كوشي وناراياني."
+            },
+            "light": "Foresight",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Pairing Tribhuvan basin science with community river sirens and WHO clinic guidance ends rumor panic before mudslides begin.",
+          "es": "Unir ciencia de tu.edu.np con sirenas comunales de río y guías OMS frena rumores antes de cada crecida.",
+          "ar": "يُنهي ربط علوم جامعة تريبهوفان بصفارات الأنهار المجتمعية ونشرات الصحة ذعرَ الشائعات مبكراً."
+        },
+        "actionCardTitle": {
+          "en": "Verify Nepal hydrology & clinic health guidance",
+          "es": "Consulta investigación en tu.edu.np y salud OMS Nepal",
+          "ar": "راجع أبحاث الهيمالايا في TU وإرشادات الصحة"
+        },
+        "actionCardStep": {
+          "en": "Review Himalayan research releases via tu.edu.np alongside health resilience and forest context at who.int/countries/npl.",
+          "es": "Revisa publicaciones en tu.edu.np junto al respaldo sanitario en who.int/countries/npl.",
+          "ar": "طالع المنشورات العلمية في tu.edu.np مع سياق الجاهزية الصحية في who.int/countries/npl."
+        },
+        "pledgeLabel": {
+          "en": "I'll verify Himalayan floods & quakes at primary sources",
+          "es": "Confirmaré avisos de ríos y sismos en fuentes primarias",
+          "ar": "سأتحقق من أخبار السيول والزلازل من مصادرها الموثوقة"
+        },
+        "transcript": {
+          "en": "Pairing Tribhuvan basin science with community river sirens and WHO clinic guidance ends rumor panic before mudslides begin.",
+          "es": "Unir ciencia de tu.edu.np con sirenas comunales de río y guías OMS frena rumores antes de cada crecida.",
+          "ar": "يُنهي ربط علوم جامعة تريبهوفان بصفارات الأنهار المجتمعية ونشرات الصحة ذعرَ الشائعات مبكراً."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Community early-warning river gauges across Karnali-Koshi and Tribhuvan research initiatives guide rural preparedness today.",
+          "es": "Medidores comunales en Karnali-Koshi y centros de tu.edu.np guían hoy la preparación en laderas.",
+          "ar": "ترشد مقاييس الأنهار المجتمعية وأبحاث جامعة تريبهوفان الاستعدادَ في الجبال والسهول اليوم."
+        },
+        "observedMetric": null,
+        "source": "Tribhuvan University Science & Hydrology",
+        "sourceUrl": "https://tu.edu.np/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "Tribhuvan University Science & Hydrology",
+          "url": "https://tu.edu.np/",
+          "note": "Researching Himalayan glaciers, watershed stability, and earthquakes."
+        },
+        {
+          "title": "WHO Nepal Health Overview",
+          "url": "https://www.who.int/countries/npl",
+          "note": "Supporting monsoon sanitation, hill health posts, and emergency readiness."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Nepal civic & scholarly review",
+        "es": "Abierto a revisión cívica en Nepal",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Nepal"
+      },
+      "status": "review_open"
+    },
+    "gadgets": {
+      "id": "npl-gadgets",
+      "door": "gadgets",
+      "icon": "pocket",
+      "doorTitle": {
+        "en": "Everyday Technologies",
+        "es": "Tecnologías Cotidianas",
+        "ar": "تقنيات يومية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Dhunge Dhara Spouts, Patan Wood & Village Forests",
+        "es": "Fuentes Dhunge Dhara, talla Patan y bosques comunales",
+        "ar": "نوافير دونغي دارا ونقش باتان والغابات المجتمعية"
+      },
+      "chipTitle": {
+        "en": "Keep clinic solar cold-chains, Rupee cash & stone spouts",
+        "es": "Frío solar en postas, efectivo NPR y fuentes Dhunge Dhara",
+        "ar": "بقاء تبريد العيادات والروبية النيبالية النقدية والينابيع"
+      },
+      "title": {
+        "en": "Hill Health Posts & Rupee Cash: trail resilience",
+        "es": "Postas de montaña y rupia NPR: firmeza en senderos",
+        "ar": "العيادات الجبلية والروبية النيبالية: صمود الممرات"
+      },
+      "summary": {
+        "en": "Mobile wallets boom in Kathmandu and Pokhara, while high mountain trails in Solukhumbu and Dolpa rely on steady off-grid backups.",
+        "es": "Billeteras móviles crecen en Katmandú y Pokhara, pero rutas de altura en Solukhumbu y Dolpa exigen respaldo autónomo.",
+        "ar": "تزدهر المحافظ الرقمية في كاتماندو وبوخارا، بينما تعتمد ممرات سولوخومبو ودولبا على طاقة مستقلة."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Hill health-post solar batteries, Nepali Rupee banknotes, printed maternal booklets, and flowing Dhunge Dhara spouts guard steep trails.",
+        "es": "Baterías solares en postas, billetes Rupia NPR, cartillas impresas y caños Dhunge Dhara protegen aldeas altas.",
+        "ar": "تحفظ بطاريات العيادات الشمسية وأوراق الروبية والسجلات المطبوعة ونوافير دونغي دارا صمود القرى الجبلية."
+      },
+      "shadowTag": "Dependence",
+      "binding": {
+        "primary": "t_half",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "Solar-battery trail clinics, NPR cash, and stone Dhunge Dhara recharge",
+          "es": "Baterías solares en postas de altura, efectivo NPR y fuentes pétreas Dhunge Dhara",
+          "ar": "بطاريات شمسية للعيادات الجبلية ونقد NPR ونوافير الحجر"
+        },
+        "safeguardChecklistIdx": 0
+      },
+      "atlasRefs": [
+        "SC-19",
+        "SC-20"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto buys cardamom tea with crisp Rupee notes in Patan while a clear Dhunge Dhara stone spout runs quietly beside battery solar clinics.",
+          "es": "Toto toma té de cardamomo con billetes NPR en Patan junto a un caño pétreo Dhunge Dhara y una posta solar.",
+          "ar": "يشتري توتو شاياً بالهيل بأوراق الروبية في باتان بجانب نافورة دونغي دارا الحجرية وعيادةٍ شمسية."
+        },
+        "totoLine": {
+          "en": "Toto: Stone water spouts & solar posts worked smoothly.",
+          "es": "Toto: Fuentes Dhunge Dhara y postas solares rindieron bien.",
+          "ar": "توتو: النوافير الحجرية والعيادات الشمسية عملا بسلاسة."
+        },
+        "transcript": {
+          "en": "Toto buys cardamom tea with crisp Rupee notes in Patan while a clear Dhunge Dhara stone spout runs quietly beside battery solar clinics.",
+          "es": "Toto toma té de cardamomo con billetes NPR en Patan junto a un caño pétreo Dhunge Dhara y una posta solar.",
+          "ar": "يشتري توتو شاياً بالهيل بأوراق الروبية في باتان بجانب نافورة دونغي دارا الحجرية وعيادةٍ شمسية."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Pure cloud payment locks and online clinic logs leave remote trekkers and elders stuck whenever monsoon slides snap hill cables.",
+          "es": "Cajas solo en la nube y fichas médicas remotas aíslan aldeas si un deslave corta cables en senderos.",
+          "ar": "تعطل أنظمة الدفع السحابية والملفات البعيدة المسافرين وكبار السن متى قطعت الانهيارات أسلاك الجبال."
+        },
+        "transcript": {
+          "en": "Pure cloud payment locks and online clinic logs leave remote trekkers and elders stuck whenever monsoon slides snap hill cables.",
+          "es": "Cajas solo en la nube y fichas médicas remotas aíslan aldeas si un deslave corta cables en senderos.",
+          "ar": "تعطل أنظمة الدفع السحابية والملفات البعيدة المسافرين وكبار السن متى قطعت الانهيارات أسلاك الجبال."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do hill wards from Ilam to Jumla keep vaccines cold, water clean, and village shops open past trail blockages?",
+          "es": "¿Cómo mantienen municipios de Ilam a Jumla vacunas frías, agua limpia y tiendas abiertas si cede una ruta?",
+          "ar": "كيف تحفظ البلدات من إيلام إلى جوملا برودة اللقاحات ونظافة المياه وعمل الأسواق عند انقطاع الطرق؟"
+        },
+        "transcript": {
+          "en": "How do hill wards from Ilam to Jumla keep vaccines cold, water clean, and village shops open past trail blockages?",
+          "es": "¿Cómo mantienen municipios de Ilam a Jumla vacunas frías, agua limpia y tiendas abiertas si cede una ruta?",
+          "ar": "كيف تحفظ البلدات من إيلام إلى جوملا برودة اللقاحات ونظافة المياه وعمل الأسواق عند انقطاع الطرق؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Equip every hillside health post with autonomous solar-battery vaccine storage.",
+              "es": "Dotar cada posta sanitaria serrana con almacenamiento solar autónomo de vacunas.",
+              "ar": "تجهيز كل نقطة صحية جبلية بتخزين لقاحات شمسي وبطاريات مستقلة."
+            },
+            "light": "Capability",
+            "shadow": "Control"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Keep Nepali Rupee banknotes and paper immunization booklets accepted everywhere.",
+              "es": "Conservar billetes Rupia NPR y libretas de vacunas impresas vigentes en todo el país.",
+              "ar": "إبقاء أوراق الروبية النيبالية ودفاتر التطعيم الورقية مقبولةً في كل مكان."
+            },
+            "light": "Fairness",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Restore urban and village Dhunge Dhara recharge ponds feeding historic stone spouts cleanly.",
+              "es": "Restaurar lagunas de recarga que nutren las históricas fuentes pétreas Dhunge Dhara.",
+              "ar": "إحياء برك التغذية الجوفية التي تمد نوافير دونغي دارا الحجرية بمياه نقية."
+            },
+            "light": "Foresight",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Hill health-post solar batteries paired with NPR cash and restored Dhunge Dhara stone spouts give communities calm continuity.",
+          "es": "Baterías solares en postas junto a efectivo NPR y fuentes Dhunge Dhara restauradas brindan continuidad serena.",
+          "ar": "يمنح اقتران بطاريات العيادات الشمسية بالروبية النقدية ونوافير دونغي دارا المجتمعاتِ ثباتاً هادئاً."
+        },
+        "actionCardTitle": {
+          "en": "Keep paper health booklet, Rupee notes & trail water",
+          "es": "Guarda cartilla médica impresa, rupias NPR y filtro",
+          "ar": "احتفظ بالدفتر الطبي الورقي والروبية ومصفاة الماء"
+        },
+        "actionCardStep": {
+          "en": "Check rural clinic preparedness at who.int/countries/npl alongside community water-infrastructure briefs on worldbank.org/en/country/nepal.",
+          "es": "Consulta preparación clínica en who.int/countries/npl junto a servicios locales en worldbank.org/en/country/nepal.",
+          "ar": "راجع جاهزية العيادات في who.int/countries/npl وملفات البنية التحتية في worldbank.org/en/country/nepal."
+        },
+        "pledgeLabel": {
+          "en": "I'll back trail clinic solar & Dhunge Dhara revival",
+          "es": "Apoyaré postas solares serranas y fuentes Dhunge Dhara",
+          "ar": "سأدعم شمسية العيادات الجبلية وإحياء نوافير دونغي دارا"
+        },
+        "transcript": {
+          "en": "Hill health-post solar batteries paired with NPR cash and restored Dhunge Dhara stone spouts give communities calm continuity.",
+          "es": "Baterías solares en postas junto a efectivo NPR y fuentes Dhunge Dhara restauradas brindan continuidad serena.",
+          "ar": "يمنح اقتران بطاريات العيادات الشمسية بالروبية النقدية ونوافير دونغي دارا المجتمعاتِ ثباتاً هادئاً."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Neighborhood hiti-Dhunge Dhara revival drives, rural micro-hydro, and widespread solar clinic backups serve communities actively today.",
+          "es": "Campañas vecinales por fuentes hiti, microhidro rural y postas solares sirven activamente hoy.",
+          "ar": "تخدم مبادرات إحياء نوافير الحجر والطاقة المائية الريفية والعيادات الشمسية الناسَ اليوم."
+        },
+        "observedMetric": null,
+        "source": "WHO Nepal Rural Health Support",
+        "sourceUrl": "https://www.who.int/countries/npl",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "WHO Nepal Rural Health Support",
+          "url": "https://www.who.int/countries/npl",
+          "note": "Supporting hillside outpatient cold chains and sanitation preparedness."
+        },
+        {
+          "title": "World Bank Nepal Rural Resilience",
+          "url": "https://www.worldbank.org/en/country/nepal",
+          "note": "Tracking decentralized rural clean electricity and trail access."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Nepal civic & scholarly review",
+        "es": "Abierto a revisión cívica en Nepal",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Nepal"
+      },
+      "status": "review_open"
+    },
+    "epic": {
+      "id": "npl-epic",
+      "door": "epic",
+      "icon": "eye",
+      "doorTitle": {
+        "en": "Transformative Powers",
+        "es": "Poderes Transformadores",
+        "ar": "قدرات تحولية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Dhunge Dhara Spouts, Patan Wood & Village Forests",
+        "es": "Fuentes Dhunge Dhara, talla Patan y bosques comunales",
+        "ar": "نوافير دونغي دارا ونقش باتان والغابات المجتمعية"
+      },
+      "chipTitle": {
+        "en": "Unite Kathmandu engineers, woodcarvers & trail co-ops",
+        "es": "Unir ingenieros de Katmandú, tallistas y cooperativas rurales",
+        "ar": "ربط مهندسي كاتماندو ونحاتي الخشب وتعاونيات الجبال"
+      },
+      "title": {
+        "en": "Patan Woodwork & Clean Micro-Hydro: shared dignity",
+        "es": "Talla de Patan y microhidro limpia: trabajo digno",
+        "ar": "نحت باتان والطاقة المائية النظيفة: عمل كريم"
+      },
+      "summary": {
+        "en": "Energetic Kathmandu and Pokhara engineering teams coexist alongside master Patan woodcarvers, Sherpa trail guilds, and Terai rice farmers.",
+        "es": "Equipos técnicos de Katmandú y Pokhara conviven con tallistas de Patan, gremios de montaña y arroceros del Terai.",
+        "ar": "يعمل مهندسو كاتماندو وبوخارا جنباً إلى جنب مع نحاتي خشب باتان ونقابات الممرات الجبلية ومزارعي سهول تيراي."
+      },
+      "honestyLabel": "Possible soon",
+      "honestyNote": {
+        "en": "Regional Coverage (1 of 4 baseline pillars); clear Nepali-regional human appeals and clean micro-hydro crafts uplift hills and Terai.",
+        "es": "Cobertura regional (1 de 4 pilares); revisión clara en nepalí-lenguas locales y microhidro elevan sierras y Terai.",
+        "ar": "تغطية إقليمية (ركيزة واحدة من أربع)؛ وتدعم المراجعة الواضحة بالنيبالية ولغات الأقاليم ومهارات الطاقة كل المناطق."
+      },
+      "shadowTag": "Control",
+      "binding": {
+        "primary": "p8_post_labor",
+        "secondary": "governance",
+        "dependencyLabel": {
+          "en": "Readable Nepali-Maithili-Newari appeals plus micro-hydro & seismic woodwork",
+          "es": "Apelación en nepalí y lenguas locales junto a microhidro y carpintería sísmica",
+          "ar": "مراجعة واضحة بالنيبالية واللغات المحلية مع مهارات الميكروهيدرو والنجارة"
+        },
+        "safeguardChecklistIdx": 4
+      },
+      "atlasRefs": [
+        "SC-09",
+        "SC-12"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto watches young engineers wire a clean ropeway and micro-hydro grain mill saving hours of steep carrying in Gorkha hills.",
+          "es": "Toto ve a jóvenes ingenieros instalar un teleférico limpio y molino hidráulico que ahorra cargas en Gorkha.",
+          "ar": "يشاهد توتو مهندسين شباباً يركبون خطاً هوائياً نظيفاً وطاحونة مائية توفر ساعات حمل شاقة في تلال غورخا."
+        },
+        "totoLine": {
+          "en": "Toto: Hill micro-hydro mills lightened valley toil.",
+          "es": "Toto: Molinos microhidro aliviaron cargas en la sierra.",
+          "ar": "توتو: خففت مطاحن الميكروهيدرو مشقةَ النقل الجبلي."
+        },
+        "transcript": {
+          "en": "Toto watches young engineers wire a clean ropeway and micro-hydro grain mill saving hours of steep carrying in Gorkha hills.",
+          "es": "Toto ve a jóvenes ingenieros instalar un teleférico limpio y molino hidráulico que ahorra cargas en Gorkha.",
+          "ar": "يشاهد توتو مهندسين شباباً يركبون خطاً هوائياً نظيفاً وطاحونة مائية توفر ساعات حمل شاقة في تلال غورخا."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Automated delivery-app penalties and rigid loan scoring silently exclude hill artisans and migrant returnees without clear Nepali review.",
+          "es": "Bloqueos automáticos de apps y filtros crediticios excluyen artesanos y retornados sin revisión clara en nepalí.",
+          "ar": "تُقصي غرامات التطبيقات الآلية ومرشحات القروض الحرفيين والعائدين دون مراجعة واضحة بالنيبالية."
+        },
+        "transcript": {
+          "en": "Automated delivery-app penalties and rigid loan scoring silently exclude hill artisans and migrant returnees without clear Nepali review.",
+          "es": "Bloqueos automáticos de apps y filtros crediticios excluyen artesanos y retornados sin revisión clara en nepalí.",
+          "ar": "تُقصي غرامات التطبيقات الآلية ومرشحات القروض الحرفيين والعائدين دون مراجعة واضحة بالنيبالية."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How can Nepal link engineering campuses like TU with rural micro-hydro mills, seismic joinery, and fair hill livelihoods?",
+          "es": "¿Cómo enlaza Nepal universidades como TU con molinos microhidro rurales, carpintería sísmica y empleo justo?",
+          "ar": "كيف تربط نيبال جامعات الهندسة كمطاحن الريف المائية والنجارة المقاومة للهزات بسبل العيش الكريمة؟"
+        },
+        "transcript": {
+          "en": "How can Nepal link engineering campuses like TU with rural micro-hydro mills, seismic joinery, and fair hill livelihoods?",
+          "es": "¿Cómo enlaza Nepal universidades como TU con molinos microhidro rurales, carpintería sísmica y empleo justo?",
+          "ar": "كيف تربط نيبال جامعات الهندسة كمطاحن الريف المائية والنجارة المقاومة للهزات بسبل العيش الكريمة؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Expand vocational craft tracks in micro-hydro upkeep, seismic timber joinery, and solar ropeways.",
+              "es": "Ampliar formación técnica en microhidráulica, ensamble sísmico de madera y teleféricos solares.",
+              "ar": "توسيع التدريب المهني في صيانة الميكروهيدرو والنجارة المقاومة للهزات والخطوط الشمسية."
+            },
+            "light": "Capability",
+            "shadow": "Power"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Mandate readable Nepali, Maithili, Newari, and Tamang appeal paths in gig and loan apps.",
+              "es": "Exigir apelación legible en nepalí y lenguas regionales en apps de trabajo y microcréditos.",
+              "ar": "إلزام مسارات تظلم واضحة بالنيبالية والمايثيلية والنيوارية والتامانغية في التطبيقات والقروض."
+            },
+            "light": "Clarity",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Back village cardamom, orthodox tea, and Lokta paper co-ops with open shared quality logs.",
+              "es": "Respaldar cooperativas de cardamomo, té de montaña y papel Lokta con registros abiertos.",
+              "ar": "دعم تعاونيات الهيل وشاي الجبال وورق اللوكتا بسجلات جودة مفتوحة."
+            },
+            "light": "Fairness",
+            "shadow": "Truth"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Clear appeals across Nepali languages paired with village micro-hydro mills and Lokta-timber guilds keep rural hills vibrant.",
+          "es": "Apelación clara en lenguas locales junto a molinos microhidro y gremios de papel Lokta mantienen vivos los cerros.",
+          "ar": "يُبقي التظلم الواضح باللغات المحلية مع مطاحن القرى المائية ونقابات ورق اللوكتا التلالَ نابضةً بالحياة."
+        },
+        "actionCardTitle": {
+          "en": "Back local-language appeals & village micro-hydro",
+          "es": "Apoya apelación clara local y microhidráulica rural",
+          "ar": "ادعم وضوح التظلم المحلي وطاقة الأنهار المصغرة"
+        },
+        "actionCardStep": {
+          "en": "Explore national engineering and community resilience programs at tu.edu.np alongside rural development notes on worldbank.org/en/country/nepal.",
+          "es": "Consulta programas técnicos en tu.edu.np junto a desarrollo rural en worldbank.org/en/country/nepal.",
+          "ar": "استكشف البرامج الهندسية في tu.edu.np ومذكرات التنمية الريفية في worldbank.org/en/country/nepal."
+        },
+        "pledgeLabel": {
+          "en": "I'll back readable local appeals & micro-hydro trades",
+          "es": "Apoyaré revisión clara local y oficios microhidráulicos",
+          "ar": "سأدعم وضوح الاستئناف المحلي ومهارات المياه الريفية"
+        },
+        "transcript": {
+          "en": "Clear appeals across Nepali languages paired with village micro-hydro mills and Lokta-timber guilds keep rural hills vibrant.",
+          "es": "Apelación clara en lenguas locales junto a molinos microhidro y gremios de papel Lokta mantienen vivos los cerros.",
+          "ar": "يُبقي التظلم الواضح باللغات المحلية مع مطاحن القرى المائية ونقابات ورق اللوكتا التلالَ نابضةً بالحياة."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Possible soon",
+        "reason": {
+          "en": "Community gravity ropeways, rural micro-hydro turbines, and Newa heritage wood-conservation schools train youth steadily today.",
+          "es": "Teleféricos vecinales, microturbinas rurales y escuelas de talla Newa capacitan jóvenes hoy.",
+          "ar": "تُدرّب خطوط النقل الجبلية والعنفات المائية الريفية ومدارس نحت خشب النيوا الشبابَ اليوم."
+        },
+        "observedMetric": null,
+        "source": "Tribhuvan University Engineering & Forestry",
+        "sourceUrl": "https://tu.edu.np/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "Tribhuvan University Engineering & Forestry",
+          "url": "https://tu.edu.np/",
+          "note": "Training civil, micro-hydro, and sustainable forestry engineers nationwide."
+        },
+        {
+          "title": "World Bank Nepal Jobs & Rural Co-ops",
+          "url": "https://www.worldbank.org/en/country/nepal",
+          "note": "Documenting mountain infrastructure and rural smallholder enterprises."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Nepal civic & scholarly review",
+        "es": "Abierto a revisión cívica en Nepal",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Nepal"
+      },
+      "status": "review_open"
+    },
+    "movie": {
+      "id": "npl-movie",
+      "door": "movie",
+      "icon": "frame",
+      "doorTitle": {
+        "en": "Culture & Creativity",
+        "es": "Cultura y Creatividad",
+        "ar": "الثقافة والإبداع"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Dhunge Dhara Spouts, Patan Wood & Village Forests",
+        "es": "Fuentes Dhunge Dhara, talla Patan y bosques comunales",
+        "ar": "نوافير دونغي دارا ونقش باتان والغابات المجتمعية"
+      },
+      "chipTitle": {
+        "en": "Credit Mithila artists, Lokta papermakers & Sarangi bards",
+        "es": "Citar pintoras Mithila, papel Lokta y bardos Sarangi",
+        "ar": "نسبة فنانات الميثيلا وصانعي ورق اللوكتا وعازفي السارانغي"
+      },
+      "title": {
+        "en": "Lokta Paper, Mithila & Sarangi: living memory honored",
+        "es": "Papel Lokta, arte Mithila y sarangi: voz acreditada",
+        "ar": "ورق اللوكتا وفن الميثيلا والسارانغي: أصالة موثقة"
+      },
+      "summary": {
+        "en": "Hand-beaten Himalayan Lokta bark manuscripts meet Terai Mithila women painters and Gandharva Sarangi singing traditions.",
+        "es": "Manuscritos en papel de corteza Lokta se unen a pintoras Mithila del Terai y trovadores Gandharva del sarangi.",
+        "ar": "تلتقي مخطوطات ورق لحاء اللوكتا المصنوع يدوياً بفنانات الميثيلا في سهول تيراي ومنشدي السارانغي."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Explicit naming of Janakpur Mithila women guilds, Baglung Lokta makers, and Nepal's 120+ mother tongues protects living authorship.",
+        "es": "Citar gremios Mithila de Janakpur, artesanos Lokta de Baglung y lenguas locales frena copias anónimas.",
+        "ar": "يمنع ذكر نقابات الميثيلا في جاناكبور وصناع اللوكتا في باغلونغ وتنوع اللغات طمسَ المبدعين الأحياء."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "governance",
+        "secondary": "discernment",
+        "dependencyLabel": {
+          "en": "Offline multilingual Nepal primers plus named artist and valley credits",
+          "es": "Cartillas locales sin conexión y crédito exacto a pintoras, lutieres y valles",
+          "ar": "نصوص متعددة اللغات دون اتصال مع ذكر الفنانين والأودية بوضوح"
+        },
+        "safeguardChecklistIdx": 3
+      },
+      "atlasRefs": [
+        "SC-16",
+        "SC-17"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto admires natural earth-pigment Mithila wall paintings in Janakpur beside durable hand-pounded Lokta scroll notebooks.",
+          "es": "Toto admira murales Mithila de pigmentos naturales en Janakpur junto a cuadernos duraderos de papel Lokta.",
+          "ar": "يتأمل توتو لوحات الميثيلا بالأصباغ الطبيعية في جاناكبور بجانب دفاتر ورق اللوكتا المتينة."
+        },
+        "totoLine": {
+          "en": "Toto: Janakpur painters & Lokta guilds stayed honored.",
+          "es": "Toto: Pintoras de Janakpur y papel Lokta brillaron.",
+          "ar": "توتو: احتفظت فنانات جاناكبور وصناع اللوكتا بالتكريم."
+        },
+        "transcript": {
+          "en": "Toto admires natural earth-pigment Mithila wall paintings in Janakpur beside durable hand-pounded Lokta scroll notebooks.",
+          "es": "Toto admira murales Mithila de pigmentos naturales en Janakpur junto a cuadernos duraderos de papel Lokta.",
+          "ar": "يتأمل توتو لوحات الميثيلا بالأصباغ الطبيعية في جاناكبور بجانب دفاتر ورق اللوكتا المتينة."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Automated art generators reproduce intricate Mithila geometry and Sarangi melodies without naming Janakpur guilds or singers.",
+          "es": "Generadores automáticos imitan geometría Mithila y melodías sarangi sin nombrar a pintoras ni trovadores.",
+          "ar": "تنسخ أدوات الرسم والصوت زخارف الميثيلا وألحان السارانغي دون ذكر فنانات جاناكبور أو المنشدين."
+        },
+        "transcript": {
+          "en": "Automated art generators reproduce intricate Mithila geometry and Sarangi melodies without naming Janakpur guilds or singers.",
+          "es": "Generadores automáticos imitan geometría Mithila y melodías sarangi sin nombrar a pintoras ni trovadores.",
+          "ar": "تنسخ أدوات الرسم والصوت زخارف الميثيلا وألحان السارانغي دون ذكر فنانات جاناكبور أو المنشدين."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How does Nepal protect Newa, Mithila, Tamang, Limbu, Sherpa, and Maithili traditions with clear attribution?",
+          "es": "¿Cómo protege Nepal tradiciones Newa, Mithila, Tamang, Limbu, Sherpa y Maithili con reconocimiento justo?",
+          "ar": "كيف تحفظ نيبال تقاليد النيوا والميثيلا والتامانغ والليمبو والشيربا والمايثيلي مع الإسناد الصريح؟"
+        },
+        "transcript": {
+          "en": "How does Nepal protect Newa, Mithila, Tamang, Limbu, Sherpa, and Maithili traditions with clear attribution?",
+          "es": "¿Cómo protege Nepal tradiciones Newa, Mithila, Tamang, Limbu, Sherpa y Maithili con reconocimiento justo?",
+          "ar": "كيف تحفظ نيبال تقاليد النيوا والميثيلا والتامانغ والليمبو والشيربا والمايثيلي مع الإسناد الصريح؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Credit the exact village collective, Mithila artist guild, Lokta mill, and language group.",
+              "es": "Citar con exactitud colectivo aldeano, gremio Mithila, taller Lokta y grupo lingüístico.",
+              "ar": "ذكر التعاونية القروية ونقابة الميثيلا ومعمل اللوكتا والمجموعة اللغوية بدقة."
+            },
+            "light": "Wisdom",
+            "shadow": "Control"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Keep open offline dictionaries and primers across Nepali, Newari, Maithili, Tamang, and Sherpa.",
+              "es": "Mantener diccionarios y cartillas abiertos sin conexión en nepalí, newari, maithili y lenguas locales.",
+              "ar": "حفظ المعاجم وكتب القراءة مفتوحةً دون اتصال بالنيبالية والنيوارية والمايثيلية ولغات الجبال."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Preserve town Paubha-Thangka painting, Lokta paper beating, and Sarangi schools locally.",
+              "es": "Cuidar talleres locales de pintura Paubha-Thangka, papel Lokta y música sarangi.",
+              "ar": "صون مدارس الرسم التقليدي وطرق ورق اللوكتا وعزف السارانغي محلياً."
+            },
+            "light": "Fairness",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Explicit collective and language naming paired with open multilingual offline primers protects Nepal's rich artistic voices.",
+          "es": "Nombrar colectivos y lenguas junto a cartillas abiertas sin conexión protege las voces artísticas de Nepal.",
+          "ar": "يحفظ نسب التعاونيات واللغات الحية مع الكتب المفتوحة التنوعَ الفني واللغوي في نيبال."
+        },
+        "actionCardTitle": {
+          "en": "Credit Mithila, Lokta, Paubha & Nepal tongues",
+          "es": "Cita gremios Mithila, Lokta, Paubha y lenguas vivas",
+          "ar": "انسب فنون الميثيلا واللوكتا واللغات الحية لأهلها"
+        },
+        "actionCardStep": {
+          "en": "Explore linguistics and Himalayan heritage scholarship at tu.edu.np alongside community wellness at who.int/countries/npl.",
+          "es": "Consulta estudios lingüísticos y culturales en tu.edu.np y vida comunitaria en who.int/countries/npl.",
+          "ar": "استكشف أبحاث اللغات والتراث في tu.edu.np وملفات صحة المجتمعات في who.int/countries/npl."
+        },
+        "pledgeLabel": {
+          "en": "I'll credit Nepali artisan guilds & mother tongues",
+          "es": "Citaré gremios artesanos nepalíes y lenguas maternas",
+          "ar": "سأنسب الحرف النيبالية لنقاباتها ولغاتها الأم"
+        },
+        "transcript": {
+          "en": "Explicit collective and language naming paired with open multilingual offline primers protects Nepal's rich artistic voices.",
+          "es": "Nombrar colectivos y lenguas junto a cartillas abiertas sin conexión protege las voces artísticas de Nepal.",
+          "ar": "يحفظ نسب التعاونيات واللغات الحية مع الكتب المفتوحة التنوعَ الفني واللغوي في نيبال."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Community Lokta paper cooperatives, Janakpur women's Mithila art centers, and Tribhuvan linguistic documentation keep lore living today.",
+          "es": "Cooperativas de papel Lokta, centros Mithila femeninos y archivos en TU mantienen hoy viva esta herencia.",
+          "ar": "تُبقي تعاونيات ورق اللوكتا ومراكز الميثيلا النسائية وتوثيق اللغات الإبداعَ حياً اليوم."
+        },
+        "observedMetric": null,
+        "source": "Tribhuvan University Linguistics & Culture",
+        "sourceUrl": "https://tu.edu.np/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "Tribhuvan University Linguistics & Culture",
+          "url": "https://tu.edu.np/",
+          "note": "Documenting Nepal's multilingual literatures, scripts, and heritage crafts."
+        },
+        {
+          "title": "WHO Nepal Community Health & Social Networks",
+          "url": "https://www.who.int/countries/npl",
+          "note": "Working across diverse mountain, hill, and Terai communities."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Nepal civic & scholarly review",
+        "es": "Abierto a revisión cívica en Nepal",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Nepal"
+      },
+      "status": "review_open"
+    },
+    "world": {
+      "id": "npl-world",
+      "door": "world",
+      "icon": "lamp",
+      "doorTitle": {
+        "en": "Public Good",
+        "es": "Bien Público",
+        "ar": "الصالح العام"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Dhunge Dhara Spouts, Patan Wood & Village Forests",
+        "es": "Fuentes Dhunge Dhara, talla Patan y bosques comunales",
+        "ar": "نوافير دونغي دارا ونقش باتان والغابات المجتمعية"
+      },
+      "chipTitle": {
+        "en": "Defend Community Forests, Himalayan glaciers & Churia hills",
+        "es": "Cuidar bosques comunales, glaciares y colinas Churia",
+        "ar": "حماية الغابات المجتمعية والأنهار الجليدية وتلال تشوريا"
+      },
+      "title": {
+        "en": "Community Forest User Groups: green Himalayan shield",
+        "es": "Bosques Comunales de Nepal: escudo vivo del Himalaya",
+        "ar": "مجموعات الغابات المجتمعية: درع الهيمالايا الأخضر"
+      },
+      "summary": {
+        "en": "Over twenty thousand Nepal Community Forest User Groups regrew bare hillsides into green water-holding forests stopping slides.",
+        "es": "Más de veinte mil grupos comunales forestales reforestaron laderas peladas fijando suelos y manantiales.",
+        "ar": "أعادت أكثر من عشرين ألف مجموعة غابات مجتمعية تشجيرَ السفوح الجرداء لحفظ الينابيع ومنع الانزلاقات."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Village-governed oak-sal-rhododendron groves recharge spring aquifers and shield fragile Siwalik-Churia slopes feeding the Terai.",
+        "es": "Robles, sal y rododendros gestionados por aldeas recargan manantiales y sujetan colinas Churia hacia el Terai.",
+        "ar": "تُغذي غابات البلوط والسّال والرّودودندرون التي ترعاها القرى الينابيعَ وتحمي تلال تشوريا الهشة."
+      },
+      "shadowTag": "Dependence",
+      "binding": {
+        "primary": "infrastructure",
+        "secondary": "discernment",
+        "dependencyLabel": {
+          "en": "Community Forest User Groups, Churia ridge cover, and Terai wetlands",
+          "es": "Grupos forestales comunales, cubierta de Churia y humedales del Terai",
+          "ar": "جمعيات الغابات المجتمعية وغطاء تلال تشوريا وأراضي تيراي الرطبة"
+        },
+        "safeguardChecklistIdx": 1
+      },
+      "atlasRefs": [
+        "SC-14",
+        "SC-18"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto walks along a green community forest trail outside Tansen where springs run year-round beneath village-tended oaks.",
+          "es": "Toto camina por un bosque comunal verde cerca de Tansen donde brotan fuentes todo el año bajo robles cuidados.",
+          "ar": "يمشي توتو في غابة مجتمعية خضراء قرب تانسن تتدفق فيها الينابيع طوال العام تحت رعاية القرويين."
+        },
+        "totoLine": {
+          "en": "Toto: Village forest care restored dry springs clearly.",
+          "es": "Toto: Cuidar el bosque vecinal devolvió fuentes vivas.",
+          "ar": "توتو: أعادت رعاية القرية للغابة جريانَ الينابيع."
+        },
+        "transcript": {
+          "en": "Toto walks along a green community forest trail outside Tansen where springs run year-round beneath village-tended oaks.",
+          "es": "Toto camina por un bosque comunal verde cerca de Tansen donde brotan fuentes todo el año bajo robles cuidados.",
+          "ar": "يمشي توتو في غابة مجتمعية خضراء قرب تانسن تتدفق فيها الينابيع طوال العام تحت رعاية القرويين."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Quarrying gravel along fragile Churia foothills and clearing ridge trees unleashes monsoon sand-floods over Terai farmland.",
+          "es": "Extraer áridos en las colinas frágiles de Churia y talar cumbres lanza arenas torrenciales al Terai.",
+          "ar": "يُطلق جرف الحصى من تلال تشوريا الهشة وقطع أشجار القمم سيولَ الرمال فوق مزارع سهول تيراي."
+        },
+        "transcript": {
+          "en": "Quarrying gravel along fragile Churia foothills and clearing ridge trees unleashes monsoon sand-floods over Terai farmland.",
+          "es": "Extraer áridos en las colinas frágiles de Churia y talar cumbres lanza arenas torrenciales al Terai.",
+          "ar": "يُطلق جرف الحصى من تلال تشوريا الهشة وقطع أشجار القمم سيولَ الرمال فوق مزارع سهول تيراي."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How can Nepal deepen Community Forestry success, guard fragile Churia ridges, and monitor glacier lakes?",
+          "es": "¿Cómo profundiza Nepal sus bosques comunales, resguarda las colinas Churia y vigila lagos glaciares?",
+          "ar": "كيف تعمق نيبال نجاح الغابات المجتمعية وتحمي تلال تشوريا الهشة وتراقب البحيرات الجليدية؟"
+        },
+        "transcript": {
+          "en": "How can Nepal deepen Community Forestry success, guard fragile Churia ridges, and monitor glacier lakes?",
+          "es": "¿Cómo profundiza Nepal sus bosques comunales, resguarda las colinas Churia y vigila lagos glaciares?",
+          "ar": "كيف تعمق نيبال نجاح الغابات المجتمعية وتحمي تلال تشوريا الهشة وتراقب البحيرات الجليدية؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Sustain autonomous Community Forest User Groups harvesting deadwood cleanly and guarding springs.",
+              "es": "Respaldar grupos forestales comunales cuidando manantiales, pasto controlado y rebrotes.",
+              "ar": "دعم جمعيات الغابات المجتمعية المستقلة لحماية الينابيع وتجدد الأشجار."
+            },
+            "light": "Foresight",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Halt destructive gravel-quarrying on fragile Churia hills and restore Terai oxbow wetlands.",
+              "es": "Frenar extracción destructiva en colinas Churia y restaurar meandros y humedales del Terai.",
+              "ar": "وقف الجرف المدمر في تلال تشوريا الهشة واستعادة الأهوار النهرية في تيراي."
+            },
+            "light": "Capability",
+            "shadow": "Speed"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Share watershed and rural clean-water safety findings openly via Tribhuvan and WHO.",
+              "es": "Difundir estudios de cuenca y agua segura abiertamente mediante tu.edu.np y OMS.",
+              "ar": "مشاركة أبحاث الأحواض وفحوص المياه الآمنة بشفافية عبر الجامعة والصحة."
+            },
+            "light": "Wisdom",
+            "shadow": "Control"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Village Community Forestry paired with protected Churia ridges and Terai wetlands forms one of Asia's strongest civic shields.",
+          "es": "Bosques comunales junto a colinas Churia intactas y humedales del Terai crean un sólido escudo cívico.",
+          "ar": "يشكّل اقتران الغابات المجتمعية بحماية تلال تشوريا وأراضي تيراي درعاً مدنياً راسخاً."
+        },
+        "actionCardTitle": {
+          "en": "Explore Nepal community forestry & river health",
+          "es": "Sigue bosques comunales en Banco Mundial, TU y OMS",
+          "ar": "تابع الغابات المجتمعية وصحة الأنهار في نيبال"
+        },
+        "actionCardStep": {
+          "en": "Review forestry and climate resilience insights at worldbank.org/en/country/nepal alongside research at tu.edu.np.",
+          "es": "Consulta bosques y resiliencia climática en worldbank.org/en/country/nepal y estudios en tu.edu.np.",
+          "ar": "راجع تقارير الغابات والصمود المناخي في worldbank.org/en/country/nepal وأبحاث tu.edu.np."
+        },
+        "pledgeLabel": {
+          "en": "I'll back Community Forest groups & Churia hills",
+          "es": "Apoyaré bosques comunales y defensa de las colinas Churia",
+          "ar": "سأدعم جمعيات الغابات المجتمعية وحماية تلال تشوريا"
+        },
+        "transcript": {
+          "en": "Village Community Forestry paired with protected Churia ridges and Terai wetlands forms one of Asia's strongest civic shields.",
+          "es": "Bosques comunales junto a colinas Churia intactas y humedales del Terai crean un sólido escudo cívico.",
+          "ar": "يشكّل اقتران الغابات المجتمعية بحماية تلال تشوريا وأراضي تيراي درعاً مدنياً راسخاً."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Nepal's globally praised Community Forestry model actively regenerates hillside canopy and local drinking-water springs today.",
+          "es": "El reconocido modelo nepalí de bosques comunales regenera hoy copas de ladera y manantiales locales.",
+          "ar": "يُجدد نموذج الغابات المجتمعية الرائد في نيبال غطاءَ السفوح وينابيع القرى بنجاح اليوم."
+        },
+        "observedMetric": null,
+        "source": "World Bank Nepal Community Forestry",
+        "sourceUrl": "https://www.worldbank.org/en/country/nepal",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "World Bank Nepal Community Forestry",
+          "url": "https://www.worldbank.org/en/country/nepal",
+          "note": "Highlighting Nepal's globally recognized community-led forest recovery."
+        },
+        {
+          "title": "Tribhuvan University Himalayan Catchments",
+          "url": "https://tu.edu.np/",
+          "note": "Researching Churia conservation, springs, and glacier lake risk."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Nepal civic & scholarly review",
+        "es": "Abierto a revisión cívica en Nepal",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Nepal"
+      },
+      "status": "review_open"
+    }
+  }
+}

@@ -1,0 +1,971 @@
+{
+  "iso": "THA",
+  "countryName": "Thailand",
+  "countryTradition": {
+    "traditionLabel": {
+      "en": "Sufficiency Balance & Canal Stewardship",
+      "es": "Economía suficiente y canales Chao Phraya",
+      "ar": "الاقتصاد الكافي وحفظ قنوات تشاو فرايا"
+    },
+    "era": "living",
+    "originRegion": {
+      "en": "Thailand",
+      "es": "Tailandia",
+      "ar": "تايلاند"
+    },
+    "originNote": {
+      "en": "Thailand blends Sufficiency Economy moderation and Kaem Ling flood-basin stewardship with TMD meteorological stations, NSO open statistics, and National Library NLT.",
+      "es": "Tailandia une moderación de Economía Suficiente y cuencas Kaem Ling con estaciones TMD, datos NSO y Biblioteca Nacional NLT.",
+      "ar": "تجمع تايلاند بين توازن الاقتصاد الكافي وحفظ قنوات المياه مع محطات الأرصاد وهيئة الإحصاء والمكتبة الوطنية."
+    },
+    "sources": [
+      {
+        "title": "Thai Meteorological Department (TMD)",
+        "url": "https://www.tmd.go.th/",
+        "note": "Operating nationwide monsoon rainfall, coastal Andaman storm, and heatwave alerts."
+      },
+      {
+        "title": "National Statistical Office Thailand (NSO)",
+        "url": "https://www.nso.go.th/",
+        "note": "Publishing transparent national demographic, agricultural, and household indicators."
+      }
+    ]
+  },
+  "domains": {
+    "mysteries": {
+      "id": "tha-mysteries",
+      "door": "mysteries",
+      "icon": "chalkboard",
+      "doorTitle": {
+        "en": "Open Problems",
+        "es": "Problemas Abiertos",
+        "ar": "مشكلات مفتوحة"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Sufficiency Balance & Canal Stewardship",
+        "es": "Economía suficiente y canales Chao Phraya",
+        "ar": "الاقتصاد الكافي وحفظ قنوات تشاو فرايا"
+      },
+      "chipTitle": {
+        "en": "Verify Chao Phraya floodplains and Andaman storms openly with TMD & NSO",
+        "es": "Validar llanuras del Chao Phraya y tormentas con TMD y NSO",
+        "ar": "التحقق المفتوح من فيضانات تشاو فرايا والأعاصير مع الأرصاد والإحصاء"
+      },
+      "title": {
+        "en": "Chao Phraya Basin Science: moderation tested against floods",
+        "es": "Ciencia del Chao Phraya: rigor frente a monzones",
+        "ar": "علوم حوض تشاو فرايا: التحقق العلمي أمام الفيضانات"
+      },
+      "summary": {
+        "en": "Slow-draining Chao Phraya floodplains and sudden mountain flash floods punish simplified runoff apps that omit canal sluice heights.",
+        "es": "Llanuras del Chao Phraya y riadas serranas castigan modelos simples que ignoran cotas reales de canales y esclusas.",
+        "ar": "تعاقب سهول تشاو فرايا البطيئة وسيول الجبال النماذجَ البسيطة التي تهمل ارتفاعات القنوات والبوابات."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Early Coverage Stage: 2 of 4 readiness pillars carry partial international tracking across Thailand; ground canal validation stays primary.",
+        "es": "Etapa inicial: 2 de 4 pilares base tienen seguimiento parcial en Tailandia; la medición directa en canales sigue esencial.",
+        "ar": "مرحلة الرصد المبكر: يحظى ركنان من 4 بمتابعة جزئية في تايلاند، وتبقى قياسات القنوات الميدانية أساسية."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "discernment",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "Physical TMD station logs paired with transparent NSO survey baselines",
+          "es": "Estaciones directas del TMD junto a encuestas transparentes de la NSO",
+          "ar": "سجلات محطات الأرصاد المباشرة مقترنة بمسوحات هيئة الإحصاء الشفافة"
+        },
+        "safeguardChecklistIdx": 2
+      },
+      "atlasRefs": [
+        "SC-06",
+        "SC-14"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto checks an automated Ayutthaya flood-gate prediction against raw upstream TMD rain stations and lock-keeper staff gauges.",
+          "es": "Toto coteja una predicción de esclusa en Ayutthaya con pluviómetros reales TMD río arriba y reglas físicas.",
+          "ar": "يقارن توتو توقع بوابات أيوتايا بمقاييس مطر الأرصاد العليا ومساطر الحراس الفعلية."
+        },
+        "totoLine": {
+          "en": "Toto: Upstream rain gauges exposed timing gaps.",
+          "es": "Toto: Pluviómetros arriba corrigieron demora.",
+          "ar": "توتو: مقاييس المنبع كشفت فوارق التوقيت."
+        },
+        "transcript": {
+          "en": "Toto checks an automated Ayutthaya flood-gate prediction against raw upstream TMD rain stations and lock-keeper staff gauges.",
+          "es": "Toto coteja una predicción de esclusa en Ayutthaya con pluviómetros reales TMD río arriba y reglas físicas.",
+          "ar": "يقارن توتو توقع بوابات أيوتايا بمقاييس مطر الأرصاد العليا ومساطر الحراس الفعلية."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Speculative property-flood maps recycle stale satellite imagery instead of checking live canal pumping curves and seasonal NSO baselines.",
+          "es": "Mapas especulativos reciclan fotos viejas sin revisar bombeo real de canales ni encuestas base de la NSO.",
+          "ar": "تُعيد خرائط عقارية تدوير صور قديمة دون فحص منحنيات ضخ القنوات الفعلية وإحصاءات السكان."
+        },
+        "transcript": {
+          "en": "Speculative property-flood maps recycle stale satellite imagery instead of checking live canal pumping curves and seasonal NSO baselines.",
+          "es": "Mapas especulativos reciclan fotos viejas sin revisar bombeo real de canales ni encuestas base de la NSO.",
+          "ar": "تُعيد خرائط عقارية تدوير صور قديمة دون فحص منحنيات ضخ القنوات الفعلية وإحصاءات السكان."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do Thai water engineers and rice cooperatives keep monsoon and farm forecasts anchored in truth?",
+          "es": "¿Cómo anclan ingenieros hídricos y arroceros tailandeses sus previsiones en mediciones reales?",
+          "ar": "كيف يربط مهندسو المياه وتعاونيات الأرز تنبؤات الرياح الموسمية بالقياس الواقعي؟"
+        },
+        "transcript": {
+          "en": "How do Thai water engineers and rice cooperatives keep monsoon and farm forecasts anchored in truth?",
+          "es": "¿Cómo anclan ingenieros hídricos y arroceros tailandeses sus previsiones en mediciones reales?",
+          "ar": "كيف يربط مهندسو المياه وتعاونيات الأرز تنبؤات الرياح الموسمية بالقياس الواقعي؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Cross-verify heavy monsoon rainfall and cyclone tracks directly on tmd.go.th.",
+              "es": "Contrastar lluvias monzónicas fuertes y ciclones directamente en tmd.go.th.",
+              "ar": "مطابقة الأمطار الموسمية والأعاصير مباشرة عبر موقع tmd.go.th."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Anchor regional water and farm allocation to open data on nso.go.th.",
+              "es": "Basar el reparto regional hídrico y agrario en estadísticas abiertas de nso.go.th.",
+              "ar": "ربط توزيع المياه والزراعة بالبيانات الإحصائية المفتوحة في nso.go.th."
+            },
+            "light": "Wisdom",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Include temple water stewards and klong canal tenders in seasonal gauge checks.",
+              "es": "Incluir custodios de canales y comunidades de ribera en revisiones estacionales.",
+              "ar": "إشراك أمناء القنوات المائية ومجتمعات الضفاف في المراجعات الموسمية."
+            },
+            "light": "Fairness",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Sufficiency balance begins with truth: measuring canals and rain gauges before building rapid prediction shortcuts.",
+          "es": "La economía suficiente empieza por la verdad: medir canales y lluvias antes de fiarse de atajos rápidos.",
+          "ar": "يبدأ التوازن الكافي بالصدق القياسي: رصد القنوات والأمطار قبل الاعتماد على التقديرات السريعة."
+        },
+        "actionCardTitle": {
+          "en": "Check monsoon rain & baseline stats on TMD & NSO",
+          "es": "Consulta lluvias reales y estadísticas abiertas en tmd.go.th y nso.go.th",
+          "ar": "راجع الأمطار والإحصاءات المفتوحة في TMD وNSO"
+        },
+        "actionCardStep": {
+          "en": "Verify severe weather alerts at tmd.go.th and national household statistics directly at nso.go.th.",
+          "es": "Verifica avisos meteorológicos en tmd.go.th y cifras oficiales de hogares en nso.go.th.",
+          "ar": "تحقق من نشرات الطقس على tmd.go.th والبيانات الوطنية على nso.go.th."
+        },
+        "pledgeLabel": {
+          "en": "I'll verify weather & flood facts via TMD & NSO",
+          "es": "Contrastaré lluvias y cifras directo en TMD y NSO",
+          "ar": "سأتحقق من الطقس والفيضانات مباشرة عبر TMD وNSO"
+        },
+        "transcript": {
+          "en": "Sufficiency balance begins with truth: measuring canals and rain gauges before building rapid prediction shortcuts.",
+          "es": "La economía suficiente empieza por la verdad: medir canales y lluvias antes de fiarse de atajos rápidos.",
+          "ar": "يبدأ التوازن الكافي بالصدق القياسي: رصد القنوات والأمطار قبل الاعتماد على التقديرات السريعة."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Thai Meteorological Department and National Statistical Office maintain free citizen access to rain radar and surveys today.",
+          "es": "El Departamento TMD y la Oficina NSO mantienen hoy acceso libre ciudadano a radares de lluvia y encuestas.",
+          "ar": "تُتيح هيئة الأرصاد ومكتب الإحصاء اليوم وصولاً مجانياً لرادارات الأمطار والمسوحات."
+        },
+        "observedMetric": null,
+        "source": "Thai Meteorological Department Live Radar",
+        "sourceUrl": "https://www.tmd.go.th/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "Thai Meteorological Department Live Radar",
+          "url": "https://www.tmd.go.th/",
+          "note": "Publishing daily rain warnings, marine advisories, and tropical storm tracks."
+        },
+        {
+          "title": "National Statistical Office Open Portal",
+          "url": "https://www.nso.go.th/",
+          "note": "Delivering verified provincial demographic, agriculture, and livelihood baselines."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Thailand civic & scholarly review",
+        "es": "Abierto a revisión cívica en Thailand",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Thailand"
+      },
+      "status": "review_open"
+    },
+    "gadgets": {
+      "id": "tha-gadgets",
+      "door": "gadgets",
+      "icon": "pocket",
+      "doorTitle": {
+        "en": "Everyday Technologies",
+        "es": "Tecnologías Cotidianas",
+        "ar": "تقنيات يومية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Sufficiency Balance & Canal Stewardship",
+        "es": "Economía suficiente y canales Chao Phraya",
+        "ar": "الاقتصاد الكافي وحفظ قنوات تشاو فرايا"
+      },
+      "chipTitle": {
+        "en": "Keep community health clinics, markets, and village water stable offline",
+        "es": "Clínicas locales, mercados y agua comunal estables offline",
+        "ar": "استمرار العيادات المحلية والأسواق ومياه القرى دون شبكة"
+      },
+      "title": {
+        "en": "Community Health Volunteers & Solar Docks: analog poise",
+        "es": "Voluntarios sanitarios y mercados: respaldo físico",
+        "ar": "متطوعو الصحة المجتمعية والأسواق: متانة يومية"
+      },
+      "summary": {
+        "en": "Mobile-only QR PromptPay stalls and hospital clouds work smoothly in Bangkok — until monsoon surges knock out provincial substation links.",
+        "es": "Pagos QR móviles y hospitales fluyen en ciudades — hasta que lluvias fuertes cortan enlaces provinciales.",
+        "ar": "تعمل مدفوعات الهاتف وسحابات المستشفيات بسلاسة — حتى تقطع العواصف الموسمية وصلات الأقاليم."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "With 2/4 baseline pillars tracked, Thailand's network of over one million village health volunteers anchors practical human backup.",
+        "es": "Con 2 de 4 pilares seguidos, la red de más de un millón de voluntarios sanitarios sostiene el respaldo físico rural.",
+        "ar": "مع تتبع ركنين من 4، تشكل شبكة متطوعي الصحة القرويين في تايلاند سنداً بشرياً عملياً."
+      },
+      "shadowTag": "Dependence",
+      "binding": {
+        "primary": "t_half",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "Battery clinic cold-packs, paper family health logs, and baht cash cushions",
+          "es": "Baterías médicas rurales, cartillas en papel y respaldo básico en efectivo baht",
+          "ar": "بطاريات التبريد للعيادات وسجلات الأسرة الورقية واحتياطي النقد"
+        },
+        "safeguardChecklistIdx": 0
+      },
+      "atlasRefs": [
+        "SC-19",
+        "SC-20"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto visits an Isan Tambon clinic where Village Health Volunteers (OrSorMor) keep paper chronic lists and solar vaccine coolers ready.",
+          "es": "Toto visita un puesto sanitario en Isan donde voluntarias mantienen fichas médicas en papel y frío solar listo.",
+          "ar": "يزور توتو عيادة محلية في إيسان حيث يحتفظ المتطوعون الصحيون بقوائم ورقية ومبردات شمسية جاهزة."
+        },
+        "totoLine": {
+          "en": "Toto: Health volunteers & paper logs kept steady.",
+          "es": "Toto: Voluntarias y fichas de papel mantuvieron servicio.",
+          "ar": "توتو: المتطوعون والملفات الورقية حفظوا الخدمة."
+        },
+        "transcript": {
+          "en": "Toto visits an Isan Tambon clinic where Village Health Volunteers (OrSorMor) keep paper chronic lists and solar vaccine coolers ready.",
+          "es": "Toto visita un puesto sanitario en Isan donde voluntarias mantienen fichas médicas en papel y frío solar listo.",
+          "ar": "يزور توتو عيادة محلية في إيسان حيث يحتفظ المتطوعون الصحيون بقوائم ورقية ومبردات شمسية جاهزة."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Cashless-only transit gates and pure cloud hospital queues stall elders and rural street vendors during regional power brownouts.",
+          "es": "Tornos solo digitales y colas hospitalarias solo en nube frenan a mayores y mercados en cortes eléctricos.",
+          "ar": "تعوق البوابات الرقمية وحدها وطوابير المستشفيات السحابية كبار السن والباعة عند انقطاع الكهرباء."
+        },
+        "transcript": {
+          "en": "Cashless-only transit gates and pure cloud hospital queues stall elders and rural street vendors during regional power brownouts.",
+          "es": "Tornos solo digitales y colas hospitalarias solo en nube frenan a mayores y mercados en cortes eléctricos.",
+          "ar": "تعوق البوابات الرقمية وحدها وطوابير المستشفيات السحابية كبار السن والباعة عند انقطاع الكهرباء."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How can Thailand pair PromptPay convenience with steady analog backups in markets and Tambon clinics?",
+          "es": "¿Cómo combina Tailandia comodidad digital con respaldos físicos firmes en mercados y clínicas rurales?",
+          "ar": "كيف تجمع تايلاند بين سهولة الدفع الرقمي والبدائل المادية المتينة في الأسواق والعيادات؟"
+        },
+        "transcript": {
+          "en": "How can Thailand pair PromptPay convenience with steady analog backups in markets and Tambon clinics?",
+          "es": "¿Cómo combina Tailandia comodidad digital con respaldos físicos firmes en mercados y clínicas rurales?",
+          "ar": "كيف تجمع تايلاند بين سهولة الدفع الرقمي والبدائل المادية المتينة في الأسواق والعيادات؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Equip Tambon clinics and volunteer kits with solar batteries and waterproof logs.",
+              "es": "Dotar clínicas rurales y brigadas sanitarias con baterías solares y cuadernos.",
+              "ar": "تزويد العيادات المحلية وفرق المتطوعين ببطاريات شمسية وسجلات مقاومة للماء."
+            },
+            "light": "Fairness",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Preserve Thai baht banknotes and offline stored-value cards in transit and markets.",
+              "es": "Conservar billetes físicos y tarjetas de saldo local en trenes y mercados frescos.",
+              "ar": "الحفاظ على الأوراق النقدية وبطاقات الرصيد المحلية في القطارات والأسواق."
+            },
+            "light": "Capability",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Include clear non-smartphone clinic phone booking lines for elderly citizens.",
+              "es": "Mantener reserva telefónica y ventanilla directa en hospitales para personas mayores.",
+              "ar": "الإبقاء على الحجز الهاتفي والشبابيك الحضورية لكبار السن في المستشفيات."
+            },
+            "light": "Clarity",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Thailand's renowned Village Health Volunteers show that neighborly human craft plus solar batteries makes daily tech failure harmless.",
+          "es": "Los voluntarios sanitarios tailandeses prueban que cercanía humana más baterías solares neutraliza cortes técnicos.",
+          "ar": "يُثبت متطوعو الصحة القرويون في تايلاند أن التكاتف البشري مع البطاريات الشمسية يحيّد أعطال التقنية."
+        },
+        "actionCardTitle": {
+          "en": "Keep paper prescriptions, cash & battery torch ready",
+          "es": "Guarda recetas médicas impresas, efectivo y linterna a pilas",
+          "ar": "احتفظ بالوصفات الورقية والنقد ومصباح البطاريات"
+        },
+        "actionCardStep": {
+          "en": "Keep a paper chronic-care card, small Thai baht bills, and drinking water stocked alongside mobile apps.",
+          "es": "Guarda lista médica impresa, billetes pequeños de reserva y agua potable junto a tus pagos móviles.",
+          "ar": "احتفظ ببطاقة صحية ورقية وفئات نقدية صغيرة ومياه شرب بجانب تطبيقات الهاتف."
+        },
+        "pledgeLabel": {
+          "en": "I'll support village health kits & offline market grace",
+          "es": "Apoyaré brigadas rurales y respaldo físico en mercados",
+          "ar": "سأدعم فرق الصحة القروية والبدائل غير المتصلة في الأسواق"
+        },
+        "transcript": {
+          "en": "Thailand's renowned Village Health Volunteers show that neighborly human craft plus solar batteries makes daily tech failure harmless.",
+          "es": "Los voluntarios sanitarios tailandeses prueban que cercanía humana más baterías solares neutraliza cortes técnicos.",
+          "ar": "يُثبت متطوعو الصحة القرويون في تايلاند أن التكاتف البشري مع البطاريات الشمسية يحيّد أعطال التقنية."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "TMD seasonal guides and provincial NSO public indicators track community access across districts today.",
+          "es": "Guías TMD y datos provinciales NSO siguen hoy acceso e infraestructura en distritos de todo el país.",
+          "ar": "ترصد أدلة الأرصاد ومسوحات مكتب الإحصاء اليوم مستويات الوصول المحلي عبر الأقاليم."
+        },
+        "observedMetric": null,
+        "source": "NSO Provincial Access Surveys",
+        "sourceUrl": "https://www.nso.go.th/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "NSO Provincial Access Surveys",
+          "url": "https://www.nso.go.th/",
+          "note": "Tracking household mobile, electricity, and public-service connectivity nationwide."
+        },
+        {
+          "title": "TMD District Rain & Heat Alerts",
+          "url": "https://www.tmd.go.th/",
+          "note": "Helping Tambon clinics prepare backup cold-storage ahead of storms."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Thailand civic & scholarly review",
+        "es": "Abierto a revisión cívica en Thailand",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Thailand"
+      },
+      "status": "review_open"
+    },
+    "epic": {
+      "id": "tha-epic",
+      "door": "epic",
+      "icon": "eye",
+      "doorTitle": {
+        "en": "Transformative Powers",
+        "es": "Poderes Transformadores",
+        "ar": "قدرات تحولية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Sufficiency Balance & Canal Stewardship",
+        "es": "Economía suficiente y canales Chao Phraya",
+        "ar": "الاقتصاد الكافي وحفظ قنوات تشاو فرايا"
+      },
+      "chipTitle": {
+        "en": "Guide hospitality, craft, and rice communities with Sufficiency prudence",
+        "es": "Guiar turismo, oficios y campo con prudencia Suficiente",
+        "ar": "توجيه تحول الضيافة والحرف والأرز بحكمة الاقتصاد الكافي"
+      },
+      "title": {
+        "en": "Sufficiency Economy Shields: steady livelihoods over hype",
+        "es": "Economía Suficiente: sustento estable frente a modas",
+        "ar": "مظلة الاقتصاد الكافي: أمان المعيشة فوق التسرع"
+      },
+      "summary": {
+        "en": "Hospitality booking bots, auto-translation, and factory automation reshape service work fast — squeezing regional SMEs with high debt fragility.",
+        "es": "Plataformas turísticas, traducción y fábricas cambian el empleo rápido — presionando pymes regionales endeudadas.",
+        "ar": "تُبدل منصات السياحة وأتمتة المصانع وظائف الخدمات بسرعة — ما يضغط على المنشآت الصغيرة المثقلة بالديون."
+      },
+      "honestyLabel": "Possible soon",
+      "honestyNote": {
+        "en": "Thailand tracks 2/4 baseline dimensions today; grounding tech policy in Sufficiency Economy moderation protects rural and urban buffer reserves.",
+        "es": "Tailandia sigue 2 de 4 pilares hoy; aplicar Economía Suficiente en normas laborales protege reservas rurales y urbanas.",
+        "ar": "يتتبع التقييم ركنين من 4 اليوم؛ ويرسخ نهج الاقتصاد الكافي احتياطيات الحماية الريفية والحضرية."
+      },
+      "shadowTag": "Control",
+      "binding": {
+        "primary": "p8_post_labor",
+        "secondary": "governance",
+        "dependencyLabel": {
+          "en": "Community cooperative debt buffers plus Thai-language skill clinics",
+          "es": "Colchones cooperativos frente a deuda y clínicas técnicas en tailandés claro",
+          "ar": "صناديق دعم تعاونية وتأهيل تقني بلغة تايلاندية واضحة"
+        },
+        "safeguardChecklistIdx": 4
+      },
+      "atlasRefs": [
+        "SC-09",
+        "SC-12"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto watches a Chiang Mai woodcarving co-op and seaside boat guides set their own transparent booking terms without hidden platform fees.",
+          "es": "Toto ve a artesanos en Chiang Mai y barqueros fijar reglas directas sin comisiones ocultas de algoritmos externos.",
+          "ar": "يشاهد توتو تعاونية نحت في شيانغ ماي ومرشدين بحريين يضعون شروطهم بشفافية دون رسوم منصات خفية."
+        },
+        "totoLine": {
+          "en": "Toto: Co-op terms kept dignity in hospitality work.",
+          "es": "Toto: Cooperativas cuidaron trato justo en servicios.",
+          "ar": "توتو: التعاونيات حفظت كرامة العمل والضيافة."
+        },
+        "transcript": {
+          "en": "Toto watches a Chiang Mai woodcarving co-op and seaside boat guides set their own transparent booking terms without hidden platform fees.",
+          "es": "Toto ve a artesanos en Chiang Mai y barqueros fijar reglas directas sin comisiones ocultas de algoritmos externos.",
+          "ar": "يشاهد توتو تعاونية نحت في شيانغ ماي ومرشدين بحريين يضعون شروطهم بشفافية دون رسوم منصات خفية."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Opaque hospitality rating algorithms and automated credit cuts punish small guesthouses and seasonal workers after slow tourism dips.",
+          "es": "Algoritmos opacos de reseñas y cortes automáticos de crédito golpean a pequeños alojamientos tras bajas estacionales.",
+          "ar": "تُعاقب خوارزميات التقييم والائتمان المغلقة بيوت الضيافة الصغيرة والعاملين الموسميين دون تفسير."
+        },
+        "transcript": {
+          "en": "Opaque hospitality rating algorithms and automated credit cuts punish small guesthouses and seasonal workers after slow tourism dips.",
+          "es": "Algoritmos opacos de reseñas y cortes automáticos de crédito golpean a pequeños alojamientos tras bajas estacionales.",
+          "ar": "تُعاقب خوارزميات التقييم والائتمان المغلقة بيوت الضيافة الصغيرة والعاملين الموسميين دون تفسير."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How can Thailand apply Sufficiency Economy wisdom so hospitality workers and farmers steer technological change?",
+          "es": "¿Cómo aplica Tailandia la Economía Suficiente para que anfitriones y campesinos guíen el cambio técnico?",
+          "ar": "كيف توظف تايلاند حكمة الاقتصاد الكافي ليقود عمال الضيافة والمزارعون التحول التقني؟"
+        },
+        "transcript": {
+          "en": "How can Thailand apply Sufficiency Economy wisdom so hospitality workers and farmers steer technological change?",
+          "es": "¿Cómo aplica Tailandia la Economía Suficiente para que anfitriones y campesinos guíen el cambio técnico?",
+          "ar": "كيف توظف تايلاند حكمة الاقتصاد الكافي ليقود عمال الضيافة والمزارعون التحول التقني؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Foster cooperative local booking & craft marketplaces free from hidden algorithms.",
+              "es": "Fomentar reservas locales cooperativas y ferias artesanas libres de algoritmos opacos.",
+              "ar": "تعزيز منصات الحجز والتسويق التعاونية الخالية من الخوارزميات الغامضة."
+            },
+            "light": "Fairness",
+            "shadow": "Control"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Require clear Thai plain-language disclosure inside credit, loan, and work filters.",
+              "es": "Exigir explicación clara en tailandés en puntuaciones de préstamo y empleo.",
+              "ar": "إلزام الإفصاح بالتايلاندية المبسطة في قرارات القروض والتوظيف."
+            },
+            "light": "Clarity",
+            "shadow": "Power"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Channel debt-free community skill cushions into solar farm pumps and repair trades.",
+              "es": "Orientar ahorro vecinal hacia bombas solares agrarias y oficios locales de reparación.",
+              "ar": "توجيه التمويل المجتمعي الميسر لمضخات الزراعة الشمسية ومهن الصيانة."
+            },
+            "light": "Capability",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Moderation, reasonableness, and self-immunity (the three pillars of Sufficiency) translate cleanly into humane technology guardrails.",
+          "es": "Moderación, sensatez e inmunidad propia (pilares de Economía Suficiente) forman reglas tecnológicas humanas.",
+          "ar": "تترجم ركائز الاقتصاد الكافي — الاعتدال والتعقل والمناعة الذاتية — إلى ضوابط تقنية تحمي الإنسان."
+        },
+        "actionCardTitle": {
+          "en": "Review open livelihood & sector statistics at nso.go.th",
+          "es": "Consulta encuestas abiertas de empleo y campo en nso.go.th",
+          "ar": "راجع بيانات العمل والزراعة المفتوحة في nso.go.th"
+        },
+        "actionCardStep": {
+          "en": "Compare public provincial income, agriculture, and household debt baselines directly at nso.go.th.",
+          "es": "Consulta estadísticas provinciales reales de ingresos, agricultura y hogares en nso.go.th.",
+          "ar": "راجع الإحصاءات الإقليمية للدخل والزراعة والأسر بشفافية في nso.go.th."
+        },
+        "pledgeLabel": {
+          "en": "I'll back Sufficiency buffering & plain Thai appeal rights",
+          "es": "Apoyaré colchones cooperativos y transparencia clara",
+          "ar": "سأدعم وسائد الاقتصاد الكافي وحقوق التفسير الواضحة"
+        },
+        "transcript": {
+          "en": "Moderation, reasonableness, and self-immunity (the three pillars of Sufficiency) translate cleanly into humane technology guardrails.",
+          "es": "Moderación, sensatez e inmunidad propia (pilares de Economía Suficiente) forman reglas tecnológicas humanas.",
+          "ar": "تترجم ركائز الاقتصاد الكافي — الاعتدال والتعقل والمناعة الذاتية — إلى ضوابط تقنية تحمي الإنسان."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Possible soon",
+        "reason": {
+          "en": "National Statistical Office (NSO) surveys document regional household resilience across all Thai provinces today.",
+          "es": "La Oficina NSO documenta hoy condiciones reales de hogares y oficios en todas las provincias tailandesas.",
+          "ar": "يوثق مكتب الإحصاء الوطني اليوم أوضاع الأسر والمهن عبر جميع أقاليم تايلاند."
+        },
+        "observedMetric": null,
+        "source": "NSO Household & Labor Baselines",
+        "sourceUrl": "https://www.nso.go.th/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "NSO Household & Labor Baselines",
+          "url": "https://www.nso.go.th/",
+          "note": "Enabling community leaders to gauge debt, farming, and service-sector buffers."
+        },
+        {
+          "title": "National Library Community Preservation",
+          "url": "https://www.nlt.go.th/",
+          "note": "Supporting public access to lifelong agricultural and artisan manuals."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Thailand civic & scholarly review",
+        "es": "Abierto a revisión cívica en Thailand",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Thailand"
+      },
+      "status": "review_open"
+    },
+    "movie": {
+      "id": "tha-movie",
+      "door": "movie",
+      "icon": "frame",
+      "doorTitle": {
+        "en": "Culture & Creativity",
+        "es": "Cultura y Creatividad",
+        "ar": "الثقافة والإبداع"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Sufficiency Balance & Canal Stewardship",
+        "es": "Economía suficiente y canales Chao Phraya",
+        "ar": "الاقتصاد الكافي وحفظ قنوات تشاو فرايا"
+      },
+      "chipTitle": {
+        "en": "Preserve Lanna, Isan, Southern dialect poetry, and National Library…",
+        "es": "Cuidar literatura Lanna, Isan, sur y fondos NLT",
+        "ar": "صون التراث اللغوي في لانا وإيسان والجنوب ومخطوطات المكتبة الوطنية"
+      },
+      "title": {
+        "en": "National Library (NLT) Commons: palm-leaf & dialect grace",
+        "es": "Biblioteca Nacional NLT: hojas de palma y dialectos vivos",
+        "ar": "المكتبة الوطنية التايلاندية: مخطوطات السعف واللهجات الحية"
+      },
+      "summary": {
+        "en": "Automated Thai spellers and translators force Bangkok standard copy over rich Lanna, Isan, and southern dialects and flatten palm-leaf manuscripts.",
+        "es": "Correctores y traductores imponen el estándar central borrando riqueza Lanna, Isan y del sur y manuscritos de palma.",
+        "ar": "تطغى أدوات المعالجة القياسية على ثراء لهجات لانا وإيسان والجنوب وتُسطّح مخطوطات سعف النخيل."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "The National Library of Thailand (nlt.go.th) curates ancient palm-leaf scriptures, royal chronicles, and provincial oral memory safely.",
+        "es": "La Biblioteca Nacional de Tailandia (nlt.go.th) custodia manuscritos en hoja de palma, crónicas y memoria regional.",
+        "ar": "تصون المكتبة الوطنية التايلاندية (nlt.go.th) مخطوطات سعف النخيل والسجلات التاريخية والذاكرة الإقليمية."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "discernment",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "NLT verified palm-leaf archival citations plus local temple scripture custodians",
+          "es": "Citas verificadas de manuscritos NLT junto a templos y archivos regionales",
+          "ar": "إسناد مخطوطات المكتبة الوطنية الموثقة مقترناً بأمناء المحفوظات الإقليمية"
+        },
+        "safeguardChecklistIdx": 2
+      },
+      "atlasRefs": [
+        "SC-17",
+        "SC-18"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto verifies a Northern Lanna medicinal herb palm-leaf script directly against digitized holdings at National Library Thailand.",
+          "es": "Toto comprueba un tratado medicinal Lanna en hoja de palma directo contra registros digitalizados en nlt.go.th.",
+          "ar": "يتحقق توتو من مخطوطة أعشاب طبية من شمال لانا مباشرة في السجلات الرقمية للمكتبة الوطنية التايلاندية."
+        },
+        "totoLine": {
+          "en": "Toto: Palm-leaf scripture traced straight to NLT.",
+          "es": "Toto: Hoja de palma validada directo en NLT.",
+          "ar": "توتو: مخطوطة السعف موثقة في المكتبة الوطنية."
+        },
+        "transcript": {
+          "en": "Toto verifies a Northern Lanna medicinal herb palm-leaf script directly against digitized holdings at National Library Thailand.",
+          "es": "Toto comprueba un tratado medicinal Lanna en hoja de palma directo contra registros digitalizados en nlt.go.th.",
+          "ar": "يتحقق توتو من مخطوطة أعشاب طبية من شمال لانا مباشرة في السجلات الرقمية للمكتبة الوطنية التايلاندية."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Generic tourism and translation apps invent spurious folk histories for Isan temples and Phuket heritage districts without proof.",
+          "es": "Apps turísticas inventan historias folclóricas falsas para templos en Isan y distritos históricos sin prueba.",
+          "ar": "تختلق تطبيقات سياحية قصصاً تراثية غير موثقة للمعابد والأحياء التاريخية دون سند."
+        },
+        "transcript": {
+          "en": "Generic tourism and translation apps invent spurious folk histories for Isan temples and Phuket heritage districts without proof.",
+          "es": "Apps turísticas inventan historias folclóricas falsas para templos en Isan y distritos históricos sin prueba.",
+          "ar": "تختلق تطبيقات سياحية قصصاً تراثية غير موثقة للمعابد والأحياء التاريخية دون سند."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How can Thailand honor all regional voices — Lanna, Isan, Central, and Southern — inside digital archives?",
+          "es": "¿Cómo honra Tailandia voces de Lanna, Isan, Centro y Sur dentro de archivos digitales modernos?",
+          "ar": "كيف تكرّم تايلاند الأصوات الإقليمية كافةً — من لانا وإيسان إلى الجنوب — داخل الأرشيفات الرقمية؟"
+        },
+        "transcript": {
+          "en": "How can Thailand honor all regional voices — Lanna, Isan, Central, and Southern — inside digital archives?",
+          "es": "¿Cómo honra Tailandia voces de Lanna, Isan, Centro y Sur dentro de archivos digitales modernos?",
+          "ar": "كيف تكرّم تايلاند الأصوات الإقليمية كافةً — من لانا وإيسان إلى الجنوب — داخل الأرشيفات الرقمية؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Anchor historical quotations and manuscript heritage directly to nlt.go.th.",
+              "es": "Anclar citas históricas y manuscritos directamente en fondos verificados de nlt.go.th.",
+              "ar": "ربط الاقتباسات التاريخية والمخطوطات مباشرة بأرصدة المكتبة الوطنية nlt.go.th."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Preserve Lanna Tham script, Isan folklore, and southern shadow puppetry with elders.",
+              "es": "Conservar escritura Tham Lanna, relatos Isan y teatro de sombras junto a mayores.",
+              "ar": "حفظ خط لانا التراثي وحكايات إيسان ومسرح الظل الجنوبي بمشاركة كبار السن."
+            },
+            "light": "Fairness",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Keep regional temple libraries, cotton-paper Samut Khoi, and microfilms offline.",
+              "es": "Mantener bibliotecas locales, libros en papel Samut Khoi y microfilmes fuera de nube.",
+              "ar": "حفظ مكتبات المعابد المحلية ومخطوطات ساموت خوي الورقية دون سحابة مغلقة."
+            },
+            "light": "Wisdom",
+            "shadow": "Dependence"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Linking Thai storytelling directly to National Library archives ensures automated translations never replace living palm-leaf memory.",
+          "es": "Vincular la memoria tailandesa con archivos NLT impide que traducciones rápidas borren manuscritos de palma.",
+          "ar": "يمنع ربط الذاكرة التايلاندية بأرشيفات المكتبة الوطنية أن تمحو الترجمة الآلية تراث المخطوطات."
+        },
+        "actionCardTitle": {
+          "en": "Explore digitized archives & manuscripts at nlt.go.th",
+          "es": "Explora manuscritos y archivos históricos en nlt.go.th",
+          "ar": "استكشف المخطوطات والأرشيف الرقمي في nlt.go.th"
+        },
+        "actionCardStep": {
+          "en": "Discover digitized Thai literature, chronicles, and historical archives directly at the National Library of Thailand (nlt.go.th).",
+          "es": "Descubre literatura tailandesa, crónicas y archivos digitalizados en la Biblioteca Nacional (nlt.go.th).",
+          "ar": "تصفح الأدب والسجلات التاريخية التايلاندية في المكتبة الوطنية التايلاندية nlt.go.th."
+        },
+        "pledgeLabel": {
+          "en": "I'll trace regional Thai heritage to verified NLT holdings",
+          "es": "Rastrearé cultura regional en fondos reales NLT",
+          "ar": "سأتتبع التراث الإقليمي إلى مقتنيات المكتبة الوطنية"
+        },
+        "transcript": {
+          "en": "Linking Thai storytelling directly to National Library archives ensures automated translations never replace living palm-leaf memory.",
+          "es": "Vincular la memoria tailandesa con archivos NLT impide que traducciones rápidas borren manuscritos de palma.",
+          "ar": "يمنع ربط الذاكرة التايلاندية بأرشيفات المكتبة الوطنية أن تمحو الترجمة الآلية تراث المخطوطات."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "National Library of Thailand and provincial universities preserve Samut Khoi manuscripts and multilingual press archives today.",
+          "es": "La Biblioteca Nacional NLT y universidades conservan hoy libros Samut Khoi y prensa multilingüe provincial.",
+          "ar": "تصون المكتبة الوطنية والجامعات اليوم مخطوطات ساموت خوي وأرشيفات الصحافة الإقليمية."
+        },
+        "observedMetric": null,
+        "source": "National Library of Thailand (NLT)",
+        "sourceUrl": "https://www.nlt.go.th/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "National Library of Thailand (NLT)",
+          "url": "https://www.nlt.go.th/",
+          "note": "Custodian of Samut Khoi manuscripts, royal gazettes, and Thai digital memory."
+        },
+        {
+          "title": "NSO Cultural & Regional Indicators",
+          "url": "https://www.nso.go.th/",
+          "note": "Supporting provincial access to public education and cultural literacy."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Thailand civic & scholarly review",
+        "es": "Abierto a revisión cívica en Thailand",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Thailand"
+      },
+      "status": "review_open"
+    },
+    "world": {
+      "id": "tha-world",
+      "door": "world",
+      "icon": "lamp",
+      "doorTitle": {
+        "en": "Public Good",
+        "es": "Bien Público",
+        "ar": "الصالح العام"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Sufficiency Balance & Canal Stewardship",
+        "es": "Economía suficiente y canales Chao Phraya",
+        "ar": "الاقتصاد الكافي وحفظ قنوات تشاو فرايا"
+      },
+      "chipTitle": {
+        "en": "Keep Kaem Ling retention basins, Chao Phraya locks, and Andaman coasts…",
+        "es": "Cuencas Kaem Ling, esclusas Chao Phraya y costa andamana",
+        "ar": "حماية أحواض كايم لينغ وقنوات تشاو فرايا وساحل أندامان"
+      },
+      "title": {
+        "en": "Kaem Ling & Canal Shield: flood retention by design",
+        "es": "Cuencas Kaem Ling: contención fluvial pensada",
+        "ar": "أحواض كايم لينغ والقنوات: احتواء هادئ للفيضانات"
+      },
+      "summary": {
+        "en": "Monsoon water rushing down Ping and Nan rivers into low Bangkok suburbs tests urban pumps, rice-bowl dykes, and coastal warning towers together.",
+        "es": "Avenidas desde Ping y Nan hacia planicies bajas prueban bombeo urbano, diques arroceros y alertas costeras a la vez.",
+        "ar": "تختبر تدفقات المياه الموسمية نحو السهول المنخفضة المضخاتِ الحضرية وسدود الأرز وأبراج الإنذار معاً."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Thailand pairs royal-initiated Kaem Ling retention basins with TMD storm radar while distributed urban sluices need manual readiness.",
+        "es": "Tailandia une cuencas de retención Kaem Ling con radar TMD mientras esclusas urbanas piden mando manual listo.",
+        "ar": "تقرن تايلاند أحواض تخزين المياه بالرادار الجوي بينما تتطلب البوابات الحضرية جاهزية يدوية مستمرة."
+      },
+      "shadowTag": "Power",
+      "binding": {
+        "primary": "governance",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "Kaem Ling buffer ponds paired with manual khlong locks and TMD alerts",
+          "es": "Estanques Kaem Ling unidos a compuertas manuales de canales y avisos TMD",
+          "ar": "أحواض التخزين مقترنة ببوابات قنوات يدوية وإنذارات الأرصاد"
+        },
+        "safeguardChecklistIdx": 3
+      },
+      "atlasRefs": [
+        "SC-19",
+        "SC-21"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto watches canal-lock operators hold excess monsoon water inside community Kaem Ling ponds using visible water boards and manual winches.",
+          "es": "Toto ve a operarios retener exceso de monzón en estanques Kaem Ling usando regletas visuales y tornos manuales.",
+          "ar": "يشاهد توتو مشغلي البوابات يحتجزون فائض المياه الموسمية داخل أحواض التخزين مستعينين بمساطر القياس والروافع اليدوية."
+        },
+        "totoLine": {
+          "en": "Toto: Kaem Ling ponds & manual winches buffered floods.",
+          "es": "Toto: Estanques y tornos manuales contuvieron crecida.",
+          "ar": "توتو: الأحواض والروافع اليدوية خففت الفيضان."
+        },
+        "transcript": {
+          "en": "Toto watches canal-lock operators hold excess monsoon water inside community Kaem Ling ponds using visible water boards and manual winches.",
+          "es": "Toto ve a operarios retener exceso de monzón en estanques Kaem Ling usando regletas visuales y tornos manuales.",
+          "ar": "يشاهد توتو مشغلي البوابات يحتجزون فائض المياه الموسمية داخل أحواض التخزين مستعينين بمساطر القياس والروافع اليدوية."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Remote sluice-gate algorithms delay flood opening between neighboring provinces when uncalibrated water models conflict.",
+          "es": "Algoritmos remotos de compuertas retrasan aperturas entre provincias si modelos hídricos dispares entran en conflicto.",
+          "ar": "تؤخر الخوارزميات البعيدة فتح بوابات الفيضان بين الأقاليم عند تعارض النماذج المائية غير المعايرة."
+        },
+        "transcript": {
+          "en": "Remote sluice-gate algorithms delay flood opening between neighboring provinces when uncalibrated water models conflict.",
+          "es": "Algoritmos remotos de compuertas retrasan aperturas entre provincias si modelos hídricos dispares entran en conflicto.",
+          "ar": "تؤخر الخوارزميات البعيدة فتح بوابات الفيضان بين الأقاليم عند تعارض النماذج المائية غير المعايرة."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do Thai basin stewards harmonize rice paddies, city canals, and Andaman coastlines during peak monsoons?",
+          "es": "¿Cómo armonizan gestores locales arrozales, canales urbanos y costas andamanas en pleno monzón?",
+          "ar": "كيف ينسّق أمناء الأحواض بين حقول الأرز وقنوات المدن وسواحل أندامان في ذروة الموسم؟"
+        },
+        "transcript": {
+          "en": "How do Thai basin stewards harmonize rice paddies, city canals, and Andaman coastlines during peak monsoons?",
+          "es": "¿Cómo armonizan gestores locales arrozales, canales urbanos y costas andamanas en pleno monzón?",
+          "ar": "كيف ينسّق أمناء الأحواض بين حقول الأرز وقنوات المدن وسواحل أندامان في ذروة الموسم؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Expand green Kaem Ling sponge wetlands and keep klong gates manually crankable.",
+              "es": "Ampliar humedales esponja Kaem Ling y mantener manivelas físicas en canales.",
+              "ar": "توسيع أراضي التخزين الإسفنجية وإبقاء بوابات القنوات قابلة للتشغيل اليدوي."
+            },
+            "light": "Foresight",
+            "shadow": "Power"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Maintain solar battery tsunami beacons and coastal evacuation trails in Andaman bays.",
+              "es": "Mantener balizas solares de tsunami y rutas altas claras en bahías del Andamán.",
+              "ar": "صيانة منارات التسونامي الشمسية ومسارات الإخلاء العالية على ساحل أندامان."
+            },
+            "light": "Capability",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Share live upstream dam & river levels plainly in Thai across community radio.",
+              "es": "Difundir niveles de presas y ríos en tailandés claro por radio comunitaria.",
+              "ar": "بث مناسيب السدود والأنهار بوضوح بالتايلاندية عبر الإذاعات المحلية."
+            },
+            "light": "Clarity",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Letting water rest patiently inside Kaem Ling basins with human canal tenders prevents frantic floods downstream.",
+          "es": "Dejar reposar el agua en cuencas Kaem Ling bajo cuidado humano evita desbordes abruptos río abajo.",
+          "ar": "يمنع احتضان المياه في أحواض كايم لينغ بإشراف بشري الفيضانات المفاجئة عند المصب."
+        },
+        "actionCardTitle": {
+          "en": "Follow monsoon & coastal storm alerts on tmd.go.th",
+          "es": "Sigue boletines de lluvia, viento y mar en tmd.go.th",
+          "ar": "تابع تحذيرات الرياح الموسمية والبحر في tmd.go.th"
+        },
+        "actionCardStep": {
+          "en": "Check heavy rainfall, heat stress, and coastal wave advisories directly at Thai Meteorological Department (tmd.go.th).",
+          "es": "Revisa alertas de lluvias intensas, calor y oleaje directamente en tmd.go.th.",
+          "ar": "راجع نشرات الأمطار الغزيرة والحرارة والأمواج مباشرة عبر هيئة الأرصاد tmd.go.th."
+        },
+        "pledgeLabel": {
+          "en": "I'll back Kaem Ling sponges & manual flood readiness",
+          "es": "Apoyaré cuencas Kaem Ling y manejo manual de esclusas",
+          "ar": "سأدعم أحواض الاحتواء وجاهزية البوابات اليدوية"
+        },
+        "transcript": {
+          "en": "Letting water rest patiently inside Kaem Ling basins with human canal tenders prevents frantic floods downstream.",
+          "es": "Dejar reposar el agua en cuencas Kaem Ling bajo cuidado humano evita desbordes abruptos río abajo.",
+          "ar": "يمنع احتضان المياه في أحواض كايم لينغ بإشراف بشري الفيضانات المفاجئة عند المصب."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Thai Meteorological Department broadcasts regional storm and monsoon bulletins assisting dam and municipal stewards today.",
+          "es": "El Departamento Meteorológico difunde hoy boletines de tormenta y monzón apoyando presas y municipios.",
+          "ar": "تبث هيئة الأرصاد اليوم نشرات العواصف والموسم لمساعدة مشغلي السدود والبلديات."
+        },
+        "observedMetric": null,
+        "source": "TMD Monsoon & Marine Warnings",
+        "sourceUrl": "https://www.tmd.go.th/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "TMD Monsoon & Marine Warnings",
+          "url": "https://www.tmd.go.th/",
+          "note": "Supporting Andaman, Gulf of Thailand, and Chao Phraya hydrological readiness."
+        },
+        {
+          "title": "NSO District Population & Infrastructure",
+          "url": "https://www.nso.go.th/",
+          "note": "Mapping vulnerable riverside neighborhoods guiding targeted buffer planning."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Thailand civic & scholarly review",
+        "es": "Abierto a revisión cívica en Thailand",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Thailand"
+      },
+      "status": "review_open"
+    }
+  }
+}

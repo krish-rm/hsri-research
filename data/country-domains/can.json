@@ -1,0 +1,971 @@
+{
+  "iso": "CAN",
+  "countryName": "Canada",
+  "countryTradition": {
+    "traditionLabel": {
+      "en": "Indigenous Guardians & Open Data",
+      "es": "Guardianes indígenas y datos abiertos",
+      "ar": "حراس الأرض والبيانات المفتوحة الكندية"
+    },
+    "era": "living",
+    "originRegion": {
+      "en": "Canada",
+      "es": "Canadá",
+      "ar": "كندا"
+    },
+    "originNote": {
+      "en": "Canada pairs Indigenous Guardians watershed stewardship with high civic media discernment, Statistics Canada transparency, and Open Canada.",
+      "es": "Canadá une la custodia territorial de Guardianes indígenas con alto discernimiento público, Estadísticas y Open Canada.",
+      "ar": "تجمع كندا بين رعاية حراس الأرض الأصليين للأحواض المائية والوعي الإعلامي الرفيع والشفافية الإحصائية وبوابة البيانات المفتوحة."
+    },
+    "sources": [
+      {
+        "title": "Open Government Canada Portal",
+        "url": "https://open.canada.ca/en",
+        "note": "Federal open data, environmental tracking, and algorithmic impact transparency hub."
+      },
+      {
+        "title": "Statistics Canada Public Commons",
+        "url": "https://www.statcan.gc.ca/en/start",
+        "note": "Independent statistical agency upholding national empirical and household economic literacy."
+      }
+    ]
+  },
+  "domains": {
+    "mysteries": {
+      "id": "can-mysteries",
+      "door": "mysteries",
+      "icon": "chalkboard",
+      "doorTitle": {
+        "en": "Open Problems",
+        "es": "Problemas Abiertos",
+        "ar": "مشكلات مفتوحة"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Indigenous Guardians & Open Data",
+        "es": "Guardianes indígenas y datos abiertos",
+        "ar": "حراس الأرض والبيانات المفتوحة الكندية"
+      },
+      "chipTitle": {
+        "en": "Unite Arctic climate models with Indigenous Guardian field testimony",
+        "es": "Unir modelos árticos con testimonio de Guardianes locales",
+        "ar": "دمج نماذج مناخ القطب بشهادة حراس الأرض الميدانيين"
+      },
+      "title": {
+        "en": "Open Canada & ECCC: permafrost science with northern voices",
+        "es": "Open Canada y ECCC: ciencia ártica con voces locales",
+        "ar": "كندا المفتوحة والأرصاد: علوم التربة المتجمدة بمشاركة محلية"
+      },
+      "summary": {
+        "en": "Permafrost thaw and boreal wildfire simulations track vast northern watersheds — until remote models overlook Inuit sea-ice wisdom.",
+        "es": "Modelos del Ártico simulan deshielos e incendios boreales — hasta que cálculos remotos omiten saberes inuit del hielo.",
+        "ar": "ترصد نماذج الذوبان وحرائق الغابات الشمالية أحواضاً شاسعة — حتى تتجاهل النماذج البعيدة خبرة الإنويت بالجليد."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Canada clears 4/5 resilience safeguards with top public discernment (85.6/100) and 240h (10-day) continuity.",
+        "es": "Canadá supera 4 de 5 pilares con altísimo discernimiento (85.6/100) y 240h (10 días) de respaldo autónomo.",
+        "ar": "تجتاز كندا 4 من 5 معايير بفضل وعي نقدي رفيع (85.6/100) و240 ساعة صمود."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "discernment",
+        "secondary": "governance",
+        "dependencyLabel": {
+          "en": "Bilingual scientific verification alongside First Nations, Inuit, and Métis stewardship",
+          "es": "Verificación científica bilingüe junto a saberes indígenas y locales",
+          "ar": "تحقق علمي ثنائي اللغة مقترن برعاية الشعوب الأولى والإقليمية"
+        },
+        "safeguardChecklistIdx": 2
+      },
+      "atlasRefs": [
+        "SC-06",
+        "SC-14"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto compares a Mackenzie River ice-breakup chart against elders' lake-thickness entries gathered across northern settlements.",
+          "es": "Toto coteja un gráfico de deshielo del Mackenzie con mediciones locales de espesor en comunidades del norte.",
+          "ar": "يقارن توتو خريطة ذوبان نهر ماكنزي بقياسات سمك الجليد التي يسجلها شيوخ المجتمعات الشمالية."
+        },
+        "totoLine": {
+          "en": "Toto: Elders' ice thickness confirmed safely.",
+          "es": "Toto: Espesor de hielo confirmado por mayores.",
+          "ar": "توتو: سمك الجليد مؤكد بشهادة الشيوخ."
+        },
+        "transcript": {
+          "en": "Toto compares a Mackenzie River ice-breakup chart against elders' lake-thickness entries gathered across northern settlements.",
+          "es": "Toto coteja un gráfico de deshielo del Mackenzie con mediciones locales de espesor en comunidades del norte.",
+          "ar": "يقارن توتو خريطة ذوبان نهر ماكنزي بقياسات سمك الجليد التي يسجلها شيوخ المجتمعات الشمالية."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Automated climate summaries declare winter ice trails safe based solely on satellite brightness while currents thin the underside.",
+          "es": "Resúmenes satelitales declaran firmes rutas sobre hielo mientras corrientes fluviales adelgazan la capa inferior.",
+          "ar": "تعلن ملخصات الأقمار سلامة الدروب الجليدية استناداً إلى لمعان السطح بينما ترقق التيارات الأسفل."
+        },
+        "transcript": {
+          "en": "Automated climate summaries declare winter ice trails safe based solely on satellite brightness while currents thin the underside.",
+          "es": "Resúmenes satelitales declaran firmes rutas sobre hielo mientras corrientes fluviales adelgazan la capa inferior.",
+          "ar": "تعلن ملخصات الأقمار سلامة الدروب الجليدية استناداً إلى لمعان السطح بينما ترقق التيارات الأسفل."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How does Canadian science combine high public discernment with Indigenous ecological knowledge?",
+          "es": "¿Cómo une la ciencia canadiense alto criterio público con saberes ecológicos indígenas?",
+          "ar": "كيف تزاوج العلوم الكندية بين التمحيص العام الرفيع والمعرفة البيئية للسكان الأصليين؟"
+        },
+        "transcript": {
+          "en": "How does Canadian science combine high public discernment with Indigenous ecological knowledge?",
+          "es": "¿Cómo une la ciencia canadiense alto criterio público con saberes ecológicos indígenas?",
+          "ar": "كيف تزاوج العلوم الكندية بين التمحيص العام الرفيع والمعرفة البيئية للسكان الأصليين؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Co-govern northern climate tools alongside Indigenous Guardians field records.",
+              "es": "Coadministrar herramientas climáticas con registros de Guardianes.",
+              "ar": "إدارة أدوات المناخ الشمالية بالشراكة مع سجلات حراس الأرض."
+            },
+            "light": "Wisdom",
+            "shadow": "Truth"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Keep raw climate logs strictly free on climate.weather.gc.ca.",
+              "es": "Mantener gratis datos climáticos brutos en climate.weather.gc.ca.",
+              "ar": "إبقاء سجلات المناخ الخام مجانية تماماً على البوابة الرسمية."
+            },
+            "light": "Clarity",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Include open Algorithmic Impact Assessments on federal scientific models.",
+              "es": "Publicar Evaluaciones de Impacto Algorítmico en modelos federales.",
+              "ar": "نشر تقييمات الأثر الخوارزمي على النماذج العلمية الفيدرالية."
+            },
+            "light": "Foresight",
+            "shadow": "Power"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "High Canadian discernment (85.6/100) plus Indigenous Guardian stewardship make northern climate tools answer to lived observation.",
+          "es": "Alto discernimiento (85.6/100) y custodia de Guardianes someten los modelos norteños a la observación viva.",
+          "ar": "يُخضع التمحيص العالي ورعاية حراس الأرض أدوات المناخ الشمالي لاختبار المعايشة الواقعية."
+        },
+        "actionCardTitle": {
+          "en": "Inspect official Canadian historical climate logs",
+          "es": "Consulta registros climáticos reales en weather.gc.ca",
+          "ar": "تصفح سجلات المناخ الكندية التاريخية الرسمية"
+        },
+        "actionCardStep": {
+          "en": "Explore climate.weather.gc.ca and statcan.gc.ca to trace empirical river, weather, and wildfire facts.",
+          "es": "Explora climate.weather.gc.ca y statcan.gc.ca para verificar datos reales de clima, ríos e incendios.",
+          "ar": "تصفح بوابة المناخ والإحصاء الكندية لتتبع الحقائق الرصدية المباشرة."
+        },
+        "pledgeLabel": {
+          "en": "I'll pair high-tech climate models with Indigenous stewards",
+          "es": "Uniré modelos climáticos con custodios del territorio",
+          "ar": "سأجمع بين النماذج العلمية وأمناء الأرض المحليين"
+        },
+        "transcript": {
+          "en": "High Canadian discernment (85.6/100) plus Indigenous Guardian stewardship make northern climate tools answer to lived observation.",
+          "es": "Alto discernimiento (85.6/100) y custodia de Guardianes someten los modelos norteños a la observación viva.",
+          "ar": "يُخضع التمحيص العالي ورعاية حراس الأرض أدوات المناخ الشمالي لاختبار المعايشة الواقعية."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Canada's Open Portal and Environment & Climate Change Canada sustain transparent Arctic and boreal archives today.",
+          "es": "Open Canada y Ambiente Canadá mantienen hoy archivos árticos y boreales abiertos en todo el país.",
+          "ar": "تواصل بوابة كندا المفتوحة وهيئة المناخ اليوم إتاحة أرشيفات القطب والغابات بشفافية."
+        },
+        "observedMetric": null,
+        "source": "Environment & Climate Change Historical Weather",
+        "sourceUrl": "https://climate.weather.gc.ca/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "Environment & Climate Change Historical Weather",
+          "url": "https://climate.weather.gc.ca/",
+          "note": "Direct access to century-scale meteorological stations across every Canadian province."
+        },
+        {
+          "title": "Open Canada Algorithmic Impact Standards",
+          "url": "https://open.canada.ca/en",
+          "note": "Federal policy requiring open risk evaluations ahead of government automation."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Canada civic & scholarly review",
+        "es": "Abierto a revisión cívica en Canada",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Canada"
+      },
+      "status": "review_open"
+    },
+    "gadgets": {
+      "id": "can-gadgets",
+      "door": "gadgets",
+      "icon": "pocket",
+      "doorTitle": {
+        "en": "Everyday Technologies",
+        "es": "Tecnologías Cotidianas",
+        "ar": "تقنيات يومية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Indigenous Guardians & Open Data",
+        "es": "Guardianes indígenas y datos abiertos",
+        "ar": "حراس الأرض والبيانات المفتوحة الكندية"
+      },
+      "chipTitle": {
+        "en": "Keep winter corridors, northern diesel-solar clinics, and rails ready…",
+        "es": "Rutas invernales, clínicas norteñas y trenes listos 240h",
+        "ar": "إبقاء الممرات الشتوية وعيادات الشمال والسكك جاهزة 240 ساعة"
+      },
+      "title": {
+        "en": "Northern 240h resilience: hydro, community radio & clinics",
+        "es": "Resiliencia norteña 240h: hidro, radio y clínicas",
+        "ar": "صمود الشمال 240 ساعة: طاقة مائية وراديو وعيادات محلية"
+      },
+      "summary": {
+        "en": "Ice storms across Ontario/Quebec and remote Nunavut fly-in hubs test digital health and banking over wide distances.",
+        "es": "Tormentas de hielo y vuelos remotos hacia el norte prueban salud digital y banca en distancias inmensas.",
+        "ar": "تختبر عواصف الجليد وخطوط الطيران النائية للشمال استمرار الصحة والبنوك الرقمية عبر مسافات شاسعة."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Canada achieves 240h (10-day) standalone readiness and clears infrastructure (71.2/100); remote HF radio and local pharmacy stocks protect northern hamlets.",
+        "es": "Canadá logra 240h (10 días) autónomas y supera infraestructura (71.2/100); radio HF y boticas locales cubren el norte.",
+        "ar": "تحقق كندا 240 ساعة صمود وبنية تحتية قوية (71.2/100)، بينما يؤمّن راديو المدى البعيد والمخزون الطبي القرى الشمالية."
+      },
+      "shadowTag": "Dependence",
+      "binding": {
+        "primary": "infrastructure",
+        "secondary": "t_half",
+        "dependencyLabel": {
+          "en": "Community HF emergency radio, clinic batteries, and paper medicine charts",
+          "es": "Radio comunitaria HF, baterías clínicas y tarjetas médicas impresas",
+          "ar": "راديو طوارئ مجتمعي وبطاريات عيادات وبطاقات دواء ورقية"
+        },
+        "safeguardChecklistIdx": 1
+      },
+      "atlasRefs": [
+        "SC-19",
+        "SC-20"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto checks an Iqaluit and Whitehorse health depot keeping signed offline patient lists and battery-warmed vaccine fridges.",
+          "es": "Toto revisa depósitos médicos en Iqaluit y Whitehorse con listas locales offline y neveras térmicas con batería.",
+          "ar": "يفحص توتو مستودعاً صحياً في الشمال يحتفظ بقوائم مرضى غير متصلة وبرادات لقاحات تعمل بالبطاريات."
+        },
+        "totoLine": {
+          "en": "Toto: Northern depot holds steady 10 days.",
+          "es": "Toto: Depósito norteño firme diez días.",
+          "ar": "توتو: مستودع الشمال صامد عشرة أيام."
+        },
+        "transcript": {
+          "en": "Toto checks an Iqaluit and Whitehorse health depot keeping signed offline patient lists and battery-warmed vaccine fridges.",
+          "es": "Toto revisa depósitos médicos en Iqaluit y Whitehorse con listas locales offline y neveras térmicas con batería.",
+          "ar": "يفحص توتو مستودعاً صحياً في الشمال يحتفظ بقوائم مرضى غير متصلة وبرادات لقاحات تعمل بالبطاريات."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Rural telecom outages cut automated retail payments across Saskatchewan highways when central fiber trunks tear in blizzards.",
+          "es": "Cortes de telecomunicaciones paralizan pagos en carreteras rurales cuando ventiscas cortan cables troncales.",
+          "ar": "تعطل الأعطال الشبكية مدفوعات الطرق الريفية في العواصف الثلجية عند انقطاع الكابلات الرئيسية."
+        },
+        "transcript": {
+          "en": "Rural telecom outages cut automated retail payments across Saskatchewan highways when central fiber trunks tear in blizzards.",
+          "es": "Cortes de telecomunicaciones paralizan pagos en carreteras rurales cuando ventiscas cortan cables troncales.",
+          "ar": "تعطل الأعطال الشبكية مدفوعات الطرق الريفية في العواصف الثلجية عند انقطاع الكابلات الرئيسية."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do Canadian provinces and territories sustain ten-day offline readiness across vast distances?",
+          "es": "¿Cómo sostienen provincias y territorios diez días autónomos en distancias inmensas?",
+          "ar": "كيف تحافظ المقاطعات والأقاليم الكندية على جاهزية لعشرة أيام عبر مساحات شاسعة؟"
+        },
+        "transcript": {
+          "en": "How do Canadian provinces and territories sustain ten-day offline readiness across vast distances?",
+          "es": "¿Cómo sostienen provincias y territorios diez días autónomos en distancias inmensas?",
+          "ar": "كيف تحافظ المقاطعات والأقاليم الكندية على جاهزية لعشرة أيام عبر مساحات شاسعة؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Equip northern hamlets and clinics with redundant solar-battery microgrids.",
+              "es": "Dotar clínicas y aldeas del norte de microrredes solares con batería.",
+              "ar": "تزويد القرى والعيادات الشمالية بشبكات شمسية مزودة ببطاريات."
+            },
+            "light": "Capability",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Keep cash, paper offline triage logs, and CBC/community radio active everywhere.",
+              "es": "Conservar efectivo, registros en papel y radio pública CBC activa.",
+              "ar": "الحفاظ على النقد والفرز الورقي وإذاعات الطوارئ المجتمعية نشطة."
+            },
+            "light": "Fairness",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Require telecom towers along rural corridors to carry 72-hour reserve power.",
+              "es": "Exigir 72 horas de batería de respaldo en torres rurales.",
+              "ar": "إلزام أبراج الاتصالات الريفية باحتياطي طاقة لـ 72 ساعة."
+            },
+            "light": "Foresight",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Ten-day resilience in winter snows turns local CBC community radio and clinic batteries into everyday lifeline infrastructure.",
+          "es": "Diez días autónomos en nieve convierten la radio local y baterías clínicas en infraestructura vital cotidiana.",
+          "ar": "يحوّل رصيد العشرة أيام في الثلوج الإذاعةَ المحلية وبطاريات العيادات إلى شريان حياة يومي."
+        },
+        "actionCardTitle": {
+          "en": "Pack a Canadian 72h–10d storm & medicine emergency kit",
+          "es": "Prepara un kit doméstico de tormenta y medicación sin red",
+          "ar": "جهّز حقيبة العواصف والأدوية المنزلية بعيداً عن الشبكة"
+        },
+        "actionCardStep": {
+          "en": "Store household prescriptions, flashlights, crank radio, water, and printed contacts ready for winter ice outages.",
+          "es": "Guarda recetas clave, linterna, radio a dínamo, agua y teléfonos impresos para cortes invernales por hielo.",
+          "ar": "احتفظ بالوصفات الدوائية ومصباح وراديو يدوي ومياه وأرقام مطبوعة لانقطاعات الجليد."
+        },
+        "pledgeLabel": {
+          "en": "I'll pair digital reach with winter-grade offline tools",
+          "es": "Uniré alcance digital con herramientas listas en invierno",
+          "ar": "سأقرن التغطية الرقمية بأدوات صامدة شتاءً دون اتصال"
+        },
+        "transcript": {
+          "en": "Ten-day resilience in winter snows turns local CBC community radio and clinic batteries into everyday lifeline infrastructure.",
+          "es": "Diez días autónomos en nieve convierten la radio local y baterías clínicas en infraestructura vital cotidiana.",
+          "ar": "يحوّل رصيد العشرة أيام في الثلوج الإذاعةَ المحلية وبطاريات العيادات إلى شريان حياة يومي."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "ISED and provincial emergency portals uphold multi-day cold-weather preparedness standards nationwide today.",
+          "es": "ISED y portales provinciales sostienen hoy estándares nacionales de preparación para climas fríos extremos.",
+          "ar": "تدعم وزارة الابتكار والبوابات الإقليمية اليوم معايير الاستعداد لطقس البرد القارس."
+        },
+        "observedMetric": null,
+        "source": "ISED Resilient Communications & Innovation",
+        "sourceUrl": "https://ised-isde.canada.ca/site/ised/en",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "ISED Resilient Communications & Innovation",
+          "url": "https://ised-isde.canada.ca/site/ised/en",
+          "note": "Federal standards improving rural telecom redundancy and emergency continuity."
+        },
+        {
+          "title": "Environment Canada Weather Preparedness",
+          "url": "https://climate.weather.gc.ca/",
+          "note": "Severe winter storm alerting and historical cold-extremes archive."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Canada civic & scholarly review",
+        "es": "Abierto a revisión cívica en Canada",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Canada"
+      },
+      "status": "review_open"
+    },
+    "epic": {
+      "id": "can-epic",
+      "door": "epic",
+      "icon": "eye",
+      "doorTitle": {
+        "en": "Transformative Powers",
+        "es": "Poderes Transformadores",
+        "ar": "قدرات تحولية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Indigenous Guardians & Open Data",
+        "es": "Guardianes indígenas y datos abiertos",
+        "ar": "حراس الأرض والبيانات المفتوحة الكندية"
+      },
+      "chipTitle": {
+        "en": "Close Canada's sole resilience shortfall: buffering white-collar &…",
+        "es": "Cerrar la única brecha: proteger empleos ante cambios",
+        "ar": "إغلاق الفجوة الوحيدة: تحصين وظائف المكاتب والموارد"
+      },
+      "title": {
+        "en": "P8 transition shield: sharing productivity across Canada",
+        "es": "Escudo P8: repartir productividad en todo Canadá",
+        "ar": "درع التوازن الاقتصادي: تقاسم الإنتاجية عبر كندا"
+      },
+      "summary": {
+        "en": "Canada passes 4/5 indicators effortlessly — yet faces a deep -12 rank drop when office, finance, and government roles automate faster than budgets cushion.",
+        "es": "Canadá supera 4 de 5 pilares con holgura — pero sufre un fuerte salto si empleos de oficina automatizan antes que los presupuestos.",
+        "ar": "تجتاز كندا 4 من 5 معايير بسلاسة — غير أنها تتعرض لضغط حاد إذا تسارعت أتمتة المكاتب والمالية دون وسادة كافية."
+      },
+      "honestyLabel": "Possible soon",
+      "honestyNote": {
+        "en": "Canada clears offline durability (240h), infrastructure (71.2), discernment (85.6), and governance (77.3) — leaving livelihood cushion (18/100) as sole gap.",
+        "es": "Canadá aprueba 240h, infraestructura (71.2), discernimiento (85.6) y gobernanza (77.3): solo resta colchón laboral (18/100).",
+        "ar": "تجتاز كندا الصمود (240 ساعة) والبنية (71.2) والتمحيص (85.6) والحوكمة (77.3)، وتبقى وسادة الأمان (18/100) الفجوة الوحيدة."
+      },
+      "shadowTag": "Control",
+      "binding": {
+        "primary": "p8_post_labor",
+        "secondary": "governance",
+        "dependencyLabel": {
+          "en": "Federal-provincial income stabilization & community retraining across cities & towns",
+          "es": "Estabilización de ingresos y formación federal-provincial en ciudades",
+          "ar": "استقرار الدخل الاتحادي الإقليمي وإعادة التأهيل في المدن والبلدات"
+        },
+        "safeguardChecklistIdx": 4
+      },
+      "atlasRefs": [
+        "SC-09",
+        "SC-12"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto watches a Calgary claims analyst and a Halifax translator step smoothly into clean grid & environmental verification with portable grants.",
+          "es": "Toto ve a una analista en Calgary y un traductor en Halifax pasar a verificación ambiental con becas portables.",
+          "ar": "يشاهد توتو محللة في كالغاري ومترجماً في هاليفاكس ينتقلان بسلاسة إلى التدقيق البيئي عبر منح مرنة."
+        },
+        "totoLine": {
+          "en": "Toto: Portable credits bridged Canada's sole gap.",
+          "es": "Toto: Becas cerraron la única brecha.",
+          "ar": "توتو: المنح المرنة سدت الفجوة الوحيدة."
+        },
+        "transcript": {
+          "en": "Toto watches a Calgary claims analyst and a Halifax translator step smoothly into clean grid & environmental verification with portable grants.",
+          "es": "Toto ve a una analista en Calgary y un traductor en Halifax pasar a verificación ambiental con becas portables.",
+          "ar": "يشاهد توتو محللة في كالغاري ومترجماً في هاليفاكس ينتقلان بسلاسة إلى التدقيق البيئي عبر منح مرنة."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "High urban living costs collide with automated white-collar layoffs before Employment Insurance adapts to continuous transition.",
+          "es": "Altos costes urbanos chocan con despidos en oficinas antes de adaptarse el seguro laboral a transiciones continuas.",
+          "ar": "تصطدم تكاليف المعيشة المرتفعة بتسريح الموظفين قبل تكيف برامج التأمين مع التحولات المهنية."
+        },
+        "transcript": {
+          "en": "High urban living costs collide with automated white-collar layoffs before Employment Insurance adapts to continuous transition.",
+          "es": "Altos costes urbanos chocan con despidos en oficinas antes de adaptarse el seguro laboral a transiciones continuas.",
+          "ar": "تصطدم تكاليف المعيشة المرتفعة بتسريح الموظفين قبل تكيف برامج التأمين مع التحولات المهنية."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How can Canada close its lone economic-cushion shortfall using strong institutions?",
+          "es": "¿Cómo cierra Canadá su única brecha económica usando sus instituciones sólidas?",
+          "ar": "كيف تسد كندا فجوة وسادة المعيشة الوحيدة مستفيدةً من متانة مؤسساتها؟"
+        },
+        "transcript": {
+          "en": "How can Canada close its lone economic-cushion shortfall using strong institutions?",
+          "es": "¿Cómo cierra Canadá su única brecha económica usando sus instituciones sólidas?",
+          "ar": "كيف تسد كندا فجوة وسادة المعيشة الوحيدة مستفيدةً من متانة مؤسساتها؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Modernize Employment Insurance into rapid lifelong transition accounts.",
+              "es": "Convertir el seguro de empleo en cuentas ágiles de transición.",
+              "ar": "تحديث التأمين المهني إلى حسابات انتقال وتعلم سريعة مدى الحياة."
+            },
+            "light": "Fairness",
+            "shadow": "Control"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Apply Open Canada Algorithmic Impact checks on public & private layoffs.",
+              "es": "Exigir Evaluaciones de Impacto Algorítmico en reestructuraciones.",
+              "ar": "تطبيق تقييم الأثر الخوارزمي على إعادة الهيكلة المهنية."
+            },
+            "light": "Clarity",
+            "shadow": "Power"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Invest productivity gains into housing, northern broadband, and clean transit.",
+              "es": "Invertir ganancias productivas en vivienda, fibra norteña y transporte limpio.",
+              "ar": "استثمار عوائد الإنتاجية في الإسكان وربط الشمال والنقل النظيف."
+            },
+            "light": "Wisdom",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "With governance (77.3) and discernment (85.6) already world-class, reforming transition cushions closes Canada's only resilience gap cleanly.",
+          "es": "Con gobernanza (77.3) y discernimiento (85.6) líderes, reformar el colchón laboral cierra la única brecha canadiense.",
+          "ar": "مع ريادة الحوكمة والتمحيص، يغلق تحديث شبكة الأمان الاقتصادي الفجوة الكندية الوحيدة بكفاءة."
+        },
+        "actionCardTitle": {
+          "en": "Review Canadian labor & innovation facts via statcan.gc.ca",
+          "es": "Consulta cifras laborales e innovación en statcan.gc.ca",
+          "ar": "تصفح حقائق العمل والابتكار الكندية في statcan.gc.ca"
+        },
+        "actionCardStep": {
+          "en": "Explore Statistics Canada open briefings on automation, regional wages, and affordable housing trends.",
+          "es": "Explora informes abiertos de statcan.gc.ca sobre automatización, salarios regionales y tendencia habitacional.",
+          "ar": "اطلع على تقارير هيئة الإحصاء الكندية حول الأتمتة والأجور وتكاليف السكن."
+        },
+        "pledgeLabel": {
+          "en": "I'll back proactive transition & housing stability",
+          "es": "Apoyaré transición laboral proactiva y vivienda estable",
+          "ar": "سأدعم التحول المهني المبكر واستقرار السكن"
+        },
+        "transcript": {
+          "en": "With governance (77.3) and discernment (85.6) already world-class, reforming transition cushions closes Canada's only resilience gap cleanly.",
+          "es": "Con gobernanza (77.3) y discernimiento (85.6) líderes, reformar el colchón laboral cierra la única brecha canadiense.",
+          "ar": "مع ريادة الحوكمة والتمحيص، يغلق تحديث شبكة الأمان الاقتصادي الفجوة الكندية الوحيدة بكفاءة."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Possible soon",
+        "reason": {
+          "en": "Statistics Canada and Open Government Directive publish rigorous public evidence guiding workforce adaptation today.",
+          "es": "Statistics Canada y el Portal Abierto publican hoy evidencia rigurosa para guiar la adaptación laboral.",
+          "ar": "تنشر هيئة الإحصاء الكندية وبوابة البيانات المفتوحة بيانات دقيقة توجه سياسات التكيف اليوم."
+        },
+        "observedMetric": null,
+        "source": "Statistics Canada Labor & Innovation Indicators",
+        "sourceUrl": "https://www.statcan.gc.ca/en/start",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "Statistics Canada Labor & Innovation Indicators",
+          "url": "https://www.statcan.gc.ca/en/start",
+          "note": "Independent public data illuminating service automation and household affordability."
+        },
+        {
+          "title": "Open Canada Digital Governance",
+          "url": "https://open.canada.ca/en",
+          "note": "Statutory Directive on Automated Decision-Making protecting fair citizen recourse."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Canada civic & scholarly review",
+        "es": "Abierto a revisión cívica en Canada",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Canada"
+      },
+      "status": "review_open"
+    },
+    "movie": {
+      "id": "can-movie",
+      "door": "movie",
+      "icon": "frame",
+      "doorTitle": {
+        "en": "Culture & Creativity",
+        "es": "Cultura y Creatividad",
+        "ar": "الثقافة والإبداع"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Indigenous Guardians & Open Data",
+        "es": "Guardianes indígenas y datos abiertos",
+        "ar": "حراس الأرض والبيانات المفتوحة الكندية"
+      },
+      "chipTitle": {
+        "en": "Preserve Indigenous languages, French, and English media integrity",
+        "es": "Cuidar lenguas indígenas, francés e inglés con rigor",
+        "ar": "صون اللغات الأصلية والفرنسية والإنجليزية ومصداقية الإعلام"
+      },
+      "title": {
+        "en": "Bilingual & Indigenous storytelling: grounded media truth",
+        "es": "Relato bilingüe e indígena: verdad mediática",
+        "ar": "السرد ثنائي اللغة والأصلي: صدق إعلامي أصيل"
+      },
+      "summary": {
+        "en": "Commercial bots overwrite Inuktitut, Cree, and Québécois expressions while generating synthetic news mimicking Canadian outlets.",
+        "es": "Motores borran inuktitut, cree y giros quebequenses mientras generan noticias sintéticas imitando medios locales.",
+        "ar": "تمسح البرمجيات تعابير الإنكتيتوت والكري والكيبيكية وتولد أخباراً زائفة تحاكي المنصات الكندية."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Canada's top discernment score (85.6/100) empowers libraries and public media to insist on verified bilingual and Indigenous provenance.",
+        "es": "El liderazgo en discernimiento (85.6/100) impulsa a bibliotecas y medios a exigir origen verificado.",
+        "ar": "يمكّن تصدّر كندا في التمحيص العام (85.6/100) المكتبات والإعلام من فرض التوثيق ثنائي اللغة والأصلي."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "discernment",
+        "secondary": "governance",
+        "dependencyLabel": {
+          "en": "Indigenous elder stewardship and bilingual French-English open press provenance",
+          "es": "Custodia de mayores indígenas y procedencia abierta bilingüe",
+          "ar": "رعاية شيوخ السكان الأصليين وتوثيق إعلامي مفتوح ثنائي اللغة"
+        },
+        "safeguardChecklistIdx": 2
+      },
+      "atlasRefs": [
+        "SC-17",
+        "SC-18"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto verifies a Cree oral story and Acadian folk song link directly back to community recordings approved by storytellers.",
+          "es": "Toto enlaza una historia cree y un canto acadiano directamente con grabaciones aprobadas por sus comunidades.",
+          "ar": "يربط توتو حكاية من قبيلة كري وأغنية أكادية مباشرة بتسجيلات مجتمعية معتمدة من رواتها."
+        },
+        "totoLine": {
+          "en": "Toto: Storyteller consent verified cleanly.",
+          "es": "Toto: Consentimiento del narrador verificado.",
+          "ar": "توتو: موافقة الراوي موثقة بوضوح."
+        },
+        "transcript": {
+          "en": "Toto verifies a Cree oral story and Acadian folk song link directly back to community recordings approved by storytellers.",
+          "es": "Toto enlaza una historia cree y un canto acadiano directamente con grabaciones aprobadas por sus comunidades.",
+          "ar": "يربط توتو حكاية من قبيلة كري وأغنية أكادية مباشرة بتسجيلات مجتمعية معتمدة من رواتها."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Cloned news anchors read fabricated breaking stories across regional social feeds minutes before fact-checkers respond.",
+          "es": "Presentadores clonados leen noticias falsas en redes regionales minutos antes de que respondan verificadores.",
+          "ar": "تقرأ وجوه إخبارية مستنسخة أخباراً عاجلة مختلقة في القنوات المحلية قبل رد مدققي الحقائق."
+        },
+        "transcript": {
+          "en": "Cloned news anchors read fabricated breaking stories across regional social feeds minutes before fact-checkers respond.",
+          "es": "Presentadores clonados leen noticias falsas en redes regionales minutos antes de que respondan verificadores.",
+          "ar": "تقرأ وجوه إخبارية مستنسخة أخباراً عاجلة مختلقة في القنوات المحلية قبل رد مدققي الحقائق."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How does Canada's high critical literacy translate into fair protection for diverse voices?",
+          "es": "¿Cómo se traduce la alta lectura crítica canadiense en respeto justo para todas sus voces?",
+          "ar": "كيف يُترجم الوعي النقدي الرفيع في كندا إلى حماية عادلة للأصوات المتنوعة؟"
+        },
+        "transcript": {
+          "en": "How does Canada's high critical literacy translate into fair protection for diverse voices?",
+          "es": "¿Cómo se traduce la alta lectura crítica canadiense en respeto justo para todas sus voces?",
+          "ar": "كيف يُترجم الوعي النقدي الرفيع في كندا إلى حماية عادلة للأصوات المتنوعة؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Follow Indigenous OCAP data stewardship principles inside archival projects.",
+              "es": "Seguir principios indígenas OCAP en proyectos archivísticos.",
+              "ar": "اعتماد مبادئ ملكية وتحكم السكان الأصليين ببياناتهم في الأرشيف."
+            },
+            "light": "Fairness",
+            "shadow": "Control"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Anchor bilingual French-English public search to open verifiable press sources.",
+              "es": "Anclar búsquedas en francés e inglés a fuentes de prensa abiertas.",
+              "ar": "ربط البحث بالفرنسية والإنجليزية بمصادر صحفية مفتوحة وموثوقة."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Preserve local radio, Acadian, Inuit, and rural heritage reels offline.",
+              "es": "Preservar cintas de radio locales, acadias e inuit sin conexión.",
+              "ar": "حفظ أشرطة الإذاعات المحلية والتراث الأكادي والإنويت دون اتصال."
+            },
+            "light": "Wisdom",
+            "shadow": "Dependence"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Respecting Indigenous data sovereignty (OCAP) alongside high public discernment keeps digital preservation honest.",
+          "es": "Respetar la soberanía de datos OCAP junto al criterio público mantiene honesta la memoria digital.",
+          "ar": "يحفظ احترام سيادة بيانات السكان الأصليين بجانب الوعي العام نزاهة الأرشفة الرقمية."
+        },
+        "actionCardTitle": {
+          "en": "Look up open heritage datasets in both official languages",
+          "es": "Explora archivos abiertos en francés e inglés en Canadá",
+          "ar": "استعرض مجموعات التراث المفتوحة باللغتين الرسميتين"
+        },
+        "actionCardStep": {
+          "en": "Browse open.canada.ca cultural releases and check creator provenance before sharing surprising local clips online.",
+          "es": "Consulta lanzamientos culturales en open.canada.ca y verifica autoría antes de reenviar clips en redes.",
+          "ar": "تصفح المنشورات الثقافية في open.canada.ca وتحقق من المصدر قبل مشاركة أي مقطع مثير."
+        },
+        "pledgeLabel": {
+          "en": "I'll honor community data rights and provenance",
+          "es": "Respetaré derechos comunitarios de datos y autoría",
+          "ar": "سأحترم حقوق المجتمعات في بياناتها وتوثيقها"
+        },
+        "transcript": {
+          "en": "Respecting Indigenous data sovereignty (OCAP) alongside high public discernment keeps digital preservation honest.",
+          "es": "Respetar la soberanía de datos OCAP junto al criterio público mantiene honesta la memoria digital.",
+          "ar": "يحفظ احترام سيادة بيانات السكان الأصليين بجانب الوعي العام نزاهة الأرشفة الرقمية."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Open Canada and ISED support Indigenous connectivity, bilingual transparency, and media provenance nationwide today.",
+          "es": "Open Canada e ISED impulsan hoy conectividad indígena, bilingüismo abierto y verificación informativa.",
+          "ar": "تدعم بوابة كندا المفتوحة ووزارة الابتكار اليوم تواصل السكان الأصليين والشفافية الثنائية اللغة."
+        },
+        "observedMetric": null,
+        "source": "Open Canada Cultural & Heritage Releases",
+        "sourceUrl": "https://open.canada.ca/en",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "Open Canada Cultural & Heritage Releases",
+          "url": "https://open.canada.ca/en",
+          "note": "Public open datasets including Indigenous languages and archival preservation."
+        },
+        {
+          "title": "Statistics Canada Bilingual Open Access",
+          "url": "https://www.statcan.gc.ca/en/start",
+          "note": "Upholding accurate French and English civic reporting nationwide."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Canada civic & scholarly review",
+        "es": "Abierto a revisión cívica en Canada",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Canada"
+      },
+      "status": "review_open"
+    },
+    "world": {
+      "id": "can-world",
+      "door": "world",
+      "icon": "lamp",
+      "doorTitle": {
+        "en": "Public Good",
+        "es": "Bien Público",
+        "ar": "الصالح العام"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Indigenous Guardians & Open Data",
+        "es": "Guardianes indígenas y datos abiertos",
+        "ar": "حراس الأرض والبيانات المفتوحة الكندية"
+      },
+      "chipTitle": {
+        "en": "Protect boreal forests, Pacific/Atlantic coasts, and northern grids…",
+        "es": "Proteger bosques boreales, costas y redes en conjunto",
+        "ar": "حماية الغابات الشمالية والسواحل والشبكات معاً"
+      },
+      "title": {
+        "en": "Wildfire & watershed commons: Guardian & ECCC alerts",
+        "es": "Bosques y cuencas: alertas Guardianes y ECCC",
+        "ar": "مشاع الغابات والأحواض: تنبيهات الحراس وهيئة المناخ"
+      },
+      "summary": {
+        "en": "Record boreal wildfire seasons test hydro transmission corridors from British Columbia to Quebec — needing transparent alerts.",
+        "es": "Temporadas récord de incendios boreales ponen a prueba redes desde Columbia Británica a Quebec.",
+        "ar": "تختبر مواسم حرائق الغابات القياسية ممرات نقل الطاقة من الساحل إلى الساحل — ما يتطلب تنبيهاً شفافاً."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Canada combines 240h endurance, 71.2 infrastructure, and 77.3 governance to pioneer joined-up wildfire & hydro stewardship.",
+        "es": "Canadá une 240h autónomas, 71.2 en base técnica y 77.3 en gobernanza para liderar prevención de incendios.",
+        "ar": "تجمع كندا 240 ساعة صمود و71.2 بنية و77.3 حوكمة للريادة في إدارة حرائق الغابات والمياه."
+      },
+      "shadowTag": "Power",
+      "binding": {
+        "primary": "governance",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "Shared federal-provincial wildfire alerts paired with Indigenous Guardians",
+          "es": "Alertas conjuntas federales-provinciales unidas a Guardianes locales",
+          "ar": "تحذيرات حرائق مشتركة مقترنة بمراقبة حراس الأرض المحليين"
+        },
+        "safeguardChecklistIdx": 3
+      },
+      "atlasRefs": [
+        "SC-19",
+        "SC-21"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto watches fire lookouts in Yellowknife and Kelowna hydro engineers adjust power loads safely using the same open ECCC map.",
+          "es": "Toto ve a vigías en Yellowknife e ingenieros en Kelowna ajustar cargas con el mismo mapa abierto ECCC.",
+          "ar": "يرى توتو مراقبي الحرائق في ييلونايف ومهندسي الكهرباء في كيلونا يعدّلون الأحمال عبر خريطة المناخ المفتوحة ذاتها."
+        },
+        "totoLine": {
+          "en": "Toto: North, coast, and fire crews synced.",
+          "es": "Toto: Norte, costa y bomberos sincronizados.",
+          "ar": "توتو: الشمال والساحل وفرق الإطفاء متزامنة."
+        },
+        "transcript": {
+          "en": "Toto watches fire lookouts in Yellowknife and Kelowna hydro engineers adjust power loads safely using the same open ECCC map.",
+          "es": "Toto ve a vigías en Yellowknife e ingenieros en Kelowna ajustar cargas con el mismo mapa abierto ECCC.",
+          "ar": "يرى توتو مراقبي الحرائق في ييلونايف ومهندسي الكهرباء في كيلونا يعدّلون الأحمال عبر خريطة المناخ المفتوحة ذاتها."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Conflicting municipal vs provincial alerts slow evacuation corridors along single two-lane boreal highways.",
+          "es": "Alertas contradictorias entre municipios y provincias ralentizan evacuaciones por carreteras boreales únicas.",
+          "ar": "تبطئ التنبيهات المتضاربة بين البلديات والمقاطعات إخلاء الطرق الجبلية والشمالية ذات المسار الواحد."
+        },
+        "transcript": {
+          "en": "Conflicting municipal vs provincial alerts slow evacuation corridors along single two-lane boreal highways.",
+          "es": "Alertas contradictorias entre municipios y provincias ralentizan evacuaciones por carreteras boreales únicas.",
+          "ar": "تبطئ التنبيهات المتضاربة بين البلديات والمقاطعات إخلاء الطرق الجبلية والشمالية ذات المسار الواحد."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do federal governance and Indigenous fire-stewardship strengthen continental climate safety?",
+          "es": "¿Cómo fortalecen la gobernanza federal y manejo indígena del fuego la seguridad climática?",
+          "ar": "كيف تعزز الحوكمة الاتحادية وإدارة السكان الأصليين للحرائق أمان المناخ؟"
+        },
+        "transcript": {
+          "en": "How do federal governance and Indigenous fire-stewardship strengthen continental climate safety?",
+          "es": "¿Cómo fortalecen la gobernanza federal y manejo indígena del fuego la seguridad climática?",
+          "ar": "كيف تعزز الحوكمة الاتحادية وإدارة السكان الأصليين للحرائق أمان المناخ؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Expand Indigenous Guardian fire-cultural burning and early-detection funding.",
+              "es": "Ampliar apoyo a quemas culturales preventivas de Guardianes.",
+              "ar": "توسيع تمويل الحرق الوقائي التراثي والكشف المبكر مع الحراس."
+            },
+            "light": "Wisdom",
+            "shadow": "Control"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Keep climate.weather.gc.ca smoke and river gauges universally open offline-first.",
+              "es": "Mantener abiertas y ligeras alertas de humo y ríos en weather.gc.ca.",
+              "ar": "إبقاء خرائط الدخان والأنهار خفيفة ومفتوحة للتحميل المسبق."
+            },
+            "light": "Clarity",
+            "shadow": "Power"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Require satellite-radio corridor backups along isolated northern evacuation routes.",
+              "es": "Dotar de respaldo satelital y radio rutas de evacuación norteñas.",
+              "ar": "تزويد طرق الإخلاء الشمالية المعزولة ببدائل راديو وأقمار صناعية."
+            },
+            "light": "Capability",
+            "shadow": "Dependence"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Blending ancient Indigenous cultural-burning wisdom with ECCC weather maps and hydro grids cuts megafire risk cleanly.",
+          "es": "Combinar quemas culturales indígenas con mapas ECCC y redes hidroeléctricas reduce grandes incendios.",
+          "ar": "يخفض المزج بين حكمة الإحراق الثقافي الوقائي وخرائط المناخ والشبكات المائية خطر الحرائق الكبرى."
+        },
+        "actionCardTitle": {
+          "en": "Check open wildfire, smoke & evacuation notices in Canada",
+          "es": "Consulta avisos abiertos de humo, fuego y evacuación",
+          "ar": "اطلع على تنبيهات الحرائق والدخان والإخلاء المفتوحة"
+        },
+        "actionCardStep": {
+          "en": "Check climate.weather.gc.ca air-quality smoke alerts and confirm your local emergency kit covers 10 days cleanly.",
+          "es": "Consulta alertas de humo en climate.weather.gc.ca y verifica que tu kit doméstico cubra varios días.",
+          "ar": "راجع تنبيهات الدخان وجودة الهواء وتأكد من كفاية حقيبة الطوارئ المنزلية لأيام."
+        },
+        "pledgeLabel": {
+          "en": "I'll back Indigenous fire stewardship & open climate data",
+          "es": "Apoyaré manejo indígena del fuego y clima abierto",
+          "ar": "سأدعم رعاية السكان الأصليين للغابات وبيانات المناخ المفتوحة"
+        },
+        "transcript": {
+          "en": "Blending ancient Indigenous cultural-burning wisdom with ECCC weather maps and hydro grids cuts megafire risk cleanly.",
+          "es": "Combinar quemas culturales indígenas con mapas ECCC y redes hidroeléctricas reduce grandes incendios.",
+          "ar": "يخفض المزج بين حكمة الإحراق الثقافي الوقائي وخرائط المناخ والشبكات المائية خطر الحرائق الكبرى."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Environment & Climate Change Canada and Open Canada coordinate real-time national fire-weather transparency today.",
+          "es": "Ambiente Canadá y Open Canada coordinan hoy transparencia nacional en tiempo real ante clima e incendios.",
+          "ar": "تُنسق هيئة المناخ الكندية وبوابة البيانات المفتوحة الشفافية الفورية للطقس والحرائق اليوم."
+        },
+        "observedMetric": null,
+        "source": "Environment & Climate Change Canada",
+        "sourceUrl": "https://climate.weather.gc.ca/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "Environment & Climate Change Canada",
+          "url": "https://climate.weather.gc.ca/",
+          "note": "Continuous open national air-quality, river, and storm public alerts."
+        },
+        {
+          "title": "Open Canada Environmental Commons",
+          "url": "https://open.canada.ca/en",
+          "note": "Coordinating federal-provincial wildfire and infrastructure readiness datasets."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Canada civic & scholarly review",
+        "es": "Abierto a revisión cívica en Canada",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Canada"
+      },
+      "status": "review_open"
+    }
+  }
+}

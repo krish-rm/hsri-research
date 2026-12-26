@@ -1,0 +1,976 @@
+{
+  "iso": "TZA",
+  "countryName": "Tanzania",
+  "countryTradition": {
+    "traditionLabel": {
+      "en": "Chagga Kihamba Groves, Nyerere Literacy & Reef Care",
+      "es": "Huertos Chagga Kihamba, suajili vivo y arrecifes",
+      "ar": "بساتين كيهامبا الجبلية والسواحيلية والشعاب المرجانية"
+    },
+    "era": "living",
+    "originRegion": {
+      "en": "Tanzania",
+      "es": "Tanzania",
+      "ar": "تنزانيا"
+    },
+    "originNote": {
+      "en": "Tanzania unites Kilimanjaro Chagga Kihamba agroforestry and mfongo irrigation channels with Kiswahili literacy, TMA, NBS, and WHO.",
+      "es": "Tanzania une huertos Chagga Kihamba y canales mfongo del Kilimanjaro con alfabetización en suajili, TMA, NBS y OMS.",
+      "ar": "تجمع تنزانيا زراعة كيهامبا متعددة الطبقات وقنوات مفونغو على سفوح كليمنجارو مع السواحيلية والأرصاد والإحصاء والصحة."
+    },
+    "sources": [
+      {
+        "title": "Tanzania Meteorological Authority (TMA)",
+        "url": "https://www.meteo.go.tz/",
+        "note": "Issuing Masika and Vuli rainfall, coastal wind, and flood advisories."
+      },
+      {
+        "title": "National Bureau of Statistics Tanzania (NBS)",
+        "url": "https://www.nbs.go.tz/",
+        "note": "Publishing national census, consumer-price, energy, and agricultural baselines."
+      },
+      {
+        "title": "WHO Tanzania Health Overview",
+        "url": "https://www.who.int/countries/tza",
+        "note": "Supporting rural dispensary solar cold chains and safe community water."
+      }
+    ]
+  },
+  "domains": {
+    "mysteries": {
+      "id": "tza-mysteries",
+      "door": "mysteries",
+      "icon": "chalkboard",
+      "doorTitle": {
+        "en": "Open Problems",
+        "es": "Problemas Abiertos",
+        "ar": "مشكلات مفتوحة"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Chagga Kihamba Groves, Nyerere Literacy & Reef Care",
+        "es": "Huertos Chagga Kihamba, suajili vivo y arrecifes",
+        "ar": "بساتين كيهامبا الجبلية والسواحيلية والشعاب المرجانية"
+      },
+      "chipTitle": {
+        "en": "Verify Masika rains, Rufiji floods & stats via TMA & NBS",
+        "es": "Validar lluvias Masika, crecidas y datos vía TMA y NBS",
+        "ar": "التحقق من أمطار ماسيكا وفيضان روفيجي والإحصاء عبر الأرصاد"
+      },
+      "title": {
+        "en": "Rufiji Delta, Kilimanjaro & Coastal Monsoons: logs first",
+        "es": "Delta del Rufiji, Kilimanjaro y monzones: datos antes",
+        "ar": "دلتا روفيجي وكليمنجارو والرياح الموسمية: البيانات أولاً"
+      },
+      "summary": {
+        "en": "Heavy El Niño Masika rains across Rufiji, Dar es Salaam Msimbazi creeks, and Lake Victoria shores require calm open data.",
+        "es": "Lluvias intensas Masika sobre Rufiji, Msimbazi en Dar es Salaam y lago Victoria exigen datos claros y serenos.",
+        "ar": "تتطلب أمطار ماسيكا الغزيرة على حوض روفيجي وأحياء دار السلام وضفاف فيكتوريا بياناتٍ مفتوحةً وموثوقة."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Regional Coverage (2 of 4 baseline pillars tracked in Tanzania); comprehensive empirical readiness awaits testing.",
+        "es": "Cobertura regional (2 de 4 pilares base observados en Tanzania); la nota integral aguarda evaluación.",
+        "ar": "تغطية إقليمية (ركيزتان من أربع في تنزانيا)؛ والتقييم التجريبي الشامل ينتظر الدراسة الكاملة."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "discernment",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "TMA weather alerts paired with NBS statistics & village gauges",
+          "es": "Alertas de meteo.go.tz junto a cifras NBS y reglas de ríos locales",
+          "ar": "تنبيهات meteo.go.tz مع إحصاءات NBS ومقاييس الأنهار والقرى"
+        },
+        "safeguardChecklistIdx": 2
+      },
+      "atlasRefs": [
+        "SC-06",
+        "SC-14"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto listens near Morogoro as a district radio host matches TMA heavy-rain cautions at meteo.go.tz with NBS ward facts cleanly.",
+          "es": "Toto escucha cerca de Morogoro unir alertas de lluvia de meteo.go.tz con cifras distritales en nbs.go.tz.",
+          "ar": "يستمع توتو قرب موروغورو إلى مذيعةٍ تجمع تحذيرات الأمطار في meteo.go.tz مع جداول مكتب الإحصاء في nbs.go.tz."
+        },
+        "totoLine": {
+          "en": "Toto: TMA Masika alert & NBS fact sheet synced.",
+          "es": "Toto: Alerta Masika TMA y ficha NBS coincidieron.",
+          "ar": "توتو: تطابقت نشرة ماسيكا للأرصاد مع بيانات الإحصاء."
+        },
+        "transcript": {
+          "en": "Toto listens near Morogoro as a district radio host matches TMA heavy-rain cautions at meteo.go.tz with NBS ward facts cleanly.",
+          "es": "Toto escucha cerca de Morogoro unir alertas de lluvia de meteo.go.tz con cifras distritales en nbs.go.tz.",
+          "ar": "يستمع توتو قرب موروغورو إلى مذيعةٍ تجمع تحذيرات الأمطار في meteo.go.tz مع جداول مكتب الإحصاء في nbs.go.tz."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Recycled older Jangwani flood clips race across phone chats before families verify meteo.go.tz district bulletins or nbs.go.tz.",
+          "es": "Clips reciclados de antiguas crecidas en Jangwani corren por chats antes de consultar meteo.go.tz o nbs.go.tz.",
+          "ar": "تنتشر مقاطع قديمة لسيول جانغواني على الهواتف قبل التحقق من meteo.go.tz أو nbs.go.tz."
+        },
+        "transcript": {
+          "en": "Recycled older Jangwani flood clips race across phone chats before families verify meteo.go.tz district bulletins or nbs.go.tz.",
+          "es": "Clips reciclados de antiguas crecidas en Jangwani corren por chats antes de consultar meteo.go.tz o nbs.go.tz.",
+          "ar": "تنتشر مقاطع قديمة لسيول جانغواني على الهواتف قبل التحقق من meteo.go.tz أو nbs.go.tz."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do Rufiji rice farmers, Zanzibar spice islands, and Mwanza lake wards confirm heavy rains and national numbers cleanly?",
+          "es": "¿Cómo confirman arroceros del Rufiji, islas de Zanzíbar y barrios de Mwanza lluvias y datos nacionales sin rumores?",
+          "ar": "كيف يتحقق مزارعو أرز روفيجي وجزر زنجبار وأحياء موانزا من الأمطار والأرقام الرسمية بثقة؟"
+        },
+        "transcript": {
+          "en": "How do Rufiji rice farmers, Zanzibar spice islands, and Mwanza lake wards confirm heavy rains and national numbers cleanly?",
+          "es": "¿Cómo confirman arroceros del Rufiji, islas de Zanzíbar y barrios de Mwanza lluvias y datos nacionales sin rumores?",
+          "ar": "كيف يتحقق مزارعو أرز روفيجي وجزر زنجبار وأحياء موانزا من الأمطار والأرقام الرسمية بثقة؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Anchor Masika/Vuli heavy-rain, coastal marine wind, and drought advisories at meteo.go.tz.",
+              "es": "Basar avisos estacionales Masika/Vuli, viento marino y alertas de sequía directamente en meteo.go.tz.",
+              "ar": "الاعتماد في تنبيهات أمطار ماسيكا وفولي والرياح البحرية والجفاف مباشرةً على meteo.go.tz."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Cross-verify national census, agricultural crop, and utility statistics openly at nbs.go.tz.",
+              "es": "Contrastar datos censales, agrícolas y de servicios básicos abiertamente en nbs.go.tz.",
+              "ar": "مطابقة بيانات التعداد والزراعة والخدمات الأساسية بشفافية عبر موقع nbs.go.tz."
+            },
+            "light": "Wisdom",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Preserve clear Kiswahili radio bulletins alongside ward staff gauges and coastal harbor flags.",
+              "es": "Conservar boletines radiales en suajili claro junto a reglas fluviales locales y banderas portuarias.",
+              "ar": "صون النشرات الإذاعية بالسواحيلية الفصحى بجانب مقاييس الأنهار وإشارات الموانئ."
+            },
+            "light": "Foresight",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "TMA district advisories joined with NBS figures and clear Kiswahili community radio turn seasonal storms into calm action.",
+          "es": "Avisos distritales de meteo.go.tz junto a cifras NBS y radio en suajili transforman tormentas en prevención.",
+          "ar": "تحوّل نشرات meteo.go.tz مع إحصاءات nbs.go.tz وإذاعة السواحيلية العواصفَ إلى وقايةٍ منظمة."
+        },
+        "actionCardTitle": {
+          "en": "Check TMA weather & NBS Tanzania data",
+          "es": "Consulta clima en meteo.go.tz y datos NBS",
+          "ar": "راجع الأرصاد التنزانية meteo.go.tz وإحصاءات NBS"
+        },
+        "actionCardStep": {
+          "en": "Verify seasonal weather outlooks at meteo.go.tz alongside statistics on nbs.go.tz and health notes at who.int/countries/tza.",
+          "es": "Verifica pronósticos en meteo.go.tz junto a cifras en nbs.go.tz y salud en who.int/countries/tza.",
+          "ar": "تحقق من توقعات الطقس في meteo.go.tz والإحصاءات في nbs.go.tz والصحة في who.int/countries/tza."
+        },
+        "pledgeLabel": {
+          "en": "I'll verify storm rains via TMA & NBS Tanzania",
+          "es": "Confirmaré lluvias y cifras vía meteo.go.tz y NBS",
+          "ar": "سأتحقق من الأمطار والبيانات عبر الأرصاد التنزانية والإحصاء"
+        },
+        "transcript": {
+          "en": "TMA district advisories joined with NBS figures and clear Kiswahili community radio turn seasonal storms into calm action.",
+          "es": "Avisos distritales de meteo.go.tz junto a cifras NBS y radio en suajili transforman tormentas en prevención.",
+          "ar": "تحوّل نشرات meteo.go.tz مع إحصاءات nbs.go.tz وإذاعة السواحيلية العواصفَ إلى وقايةٍ منظمة."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "TMA synoptic forecasters, NBS statistical offices, and village Kiswahili *baraza* radio networks inform regions today.",
+          "es": "Equipos sinópticos TMA, oficinas NBS y redes comunitarias en suajili informan con regularidad hoy.",
+          "ar": "تواصل فرق meteo.go.tz ومكاتب nbs.go.tz والشبكات الإذاعية بالسواحيلية خدمة الأقاليم اليوم."
+        },
+        "observedMetric": null,
+        "source": "Tanzania Meteorological Authority (TMA)",
+        "sourceUrl": "https://www.meteo.go.tz/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "Tanzania Meteorological Authority (TMA)",
+          "url": "https://www.meteo.go.tz/",
+          "note": "Issuing severe rainfall, cyclone-wind, and agricultural seasonal alerts."
+        },
+        {
+          "title": "NBS Tanzania Statistics Portal",
+          "url": "https://www.nbs.go.tz/",
+          "note": "Publishing district population, crop, price, and infrastructure data."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Tanzania civic & scholarly review",
+        "es": "Abierto a revisión cívica en Tanzania",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Tanzania"
+      },
+      "status": "review_open"
+    },
+    "gadgets": {
+      "id": "tza-gadgets",
+      "door": "gadgets",
+      "icon": "pocket",
+      "doorTitle": {
+        "en": "Everyday Technologies",
+        "es": "Tecnologías Cotidianas",
+        "ar": "تقنيات يومية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Chagga Kihamba Groves, Nyerere Literacy & Reef Care",
+        "es": "Huertos Chagga Kihamba, suajili vivo y arrecifes",
+        "ar": "بساتين كيهامبا الجبلية والسواحيلية والشعاب المرجانية"
+      },
+      "chipTitle": {
+        "en": "Keep clinic solar, Shilling cash & village mills",
+        "es": "Solar clínico, efectivo Chelín y molinos locales",
+        "ar": "بقاء شمسية العيادات ونقد الشلن والمطاحن الريفية"
+      },
+      "title": {
+        "en": "Dispensary Solar, TZS Notes & M-Pesa Agents: steady",
+        "es": "Solar en dispensarios, Chelines TZS y agentes: calma",
+        "ar": "شمسية المستوصفات والشلن التنزاني: ثبات يومي"
+      },
+      "summary": {
+        "en": "Mobile wallets lead daily payments from Arusha to Kariakoo, yet Rukwa plateaus and Pemba coves depend on off-grid solar backup.",
+        "es": "Billeteras móviles lideran de Arusha a Kariakoo, pero mesetas de Rukwa y calas de Pemba dependen de respaldo solar.",
+        "ar": "تنتشر المحافظ في أروشا وكارياكو، لكن هضاب روكوا وقرى بيمبا تعتمد على الطاقة الشمسية المستقلة."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Autonomous rural dispensary solar cold rooms, Tanzanian Shilling cash, printed clinic cards, and clay cooling jars hold steady.",
+        "es": "Cámaras solares en dispensarios, billetes Chelín TZS, cartillas impresas y vasijas frescas resisten cortes con firmeza.",
+        "ar": "تصمد غرف التبريد الشمسية بالمستوصفات وأوراق الشلن التنزاني TZS وبطاقات التطعيم الورقية وأواني الفخار دائماً."
+      },
+      "shadowTag": "Dependence",
+      "binding": {
+        "primary": "t_half",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "Dispensary solar cold-chains, TZS banknotes & solar grain mills",
+          "es": "Cadena solar en dispensarios, billetes TZS y molinos solares",
+          "ar": "تبريد شمسي بالمستوصفات ونقد TZS ومطاحن حبوب شمسية"
+        },
+        "safeguardChecklistIdx": 0
+      },
+      "atlasRefs": [
+        "SC-19",
+        "SC-20"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto watches a clinic nurse in Singida check crisp solar vaccine gauges while villagers mill sorghum and pay in TZS notes.",
+          "es": "Toto ve en Singida revisar una nevera solar clínica mientras vecinos muelen sorgo y pagan con billetes TZS.",
+          "ar": "يشاهد توتو ممرضةً في سينغيدا تفحص ثلاجةً شمسية فيما يطحن الأهالي الذرة ويسددون بالشلن النقدي."
+        },
+        "totoLine": {
+          "en": "Toto: Solar clinic & village mill ran calmly.",
+          "es": "Toto: Nevera solar y molino rural operaron bien.",
+          "ar": "توتو: العيادة الشمسية ومطحنة القرية عملتا بهدوء."
+        },
+        "transcript": {
+          "en": "Toto watches a clinic nurse in Singida check crisp solar vaccine gauges while villagers mill sorghum and pay in TZS notes.",
+          "es": "Toto ve en Singida revisar una nevera solar clínica mientras vecinos muelen sorgo y pagan con billetes TZS.",
+          "ar": "يشاهد توتو ممرضةً في سينغيدا تفحص ثلاجةً شمسية فيما يطحن الأهالي الذرة ويسددون بالشلن النقدي."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Substation outages and rural tower drops during heavy Masika downpours stall phone payment confirmations across market days.",
+          "es": "Apagones y caídas de antenas en lluvias Masika detienen pagos telefónicos durante días de mercado rural.",
+          "ar": "تعطل انقطاعات الشبكة والأبراج خلال أمطار ماسيكا الغزيرة تأكيداتِ الدفع الهاتفي في أيام الأسواق الريفية."
+        },
+        "transcript": {
+          "en": "Substation outages and rural tower drops during heavy Masika downpours stall phone payment confirmations across market days.",
+          "es": "Apagones y caídas de antenas en lluvias Masika detienen pagos telefónicos durante días de mercado rural.",
+          "ar": "تعطل انقطاعات الشبكة والأبراج خلال أمطار ماسيكا الغزيرة تأكيداتِ الدفع الهاتفي في أيام الأسواق الريفية."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do Mafia Island clinics, Kigoma shore markets, and Kondoa villages keep cooling, milling, and daily trade running?",
+          "es": "¿Cómo sostienen clínicas de isla Mafia, mercados de Kigoma y aldeas de Kondoa frío, molienda y comercio sin red?",
+          "ar": "كيف تحفظ عيادات جزيرة مافيا وأسواق كيغوما وقرى كوندوا التبريد والطحن والتبادل بلا شبكة؟"
+        },
+        "transcript": {
+          "en": "How do Mafia Island clinics, Kigoma shore markets, and Kondoa villages keep cooling, milling, and daily trade running?",
+          "es": "¿Cómo sostienen clínicas de isla Mafia, mercados de Kigoma y aldeas de Kondoa frío, molienda y comercio sin red?",
+          "ar": "كيف تحفظ عيادات جزيرة مافيا وأسواق كيغوما وقرى كوندوا التبريد والطحن والتبادل بلا شبكة؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Equip rural Dispensaries and Health Centres from Dodoma to Pemba with solar-battery cold chains.",
+              "es": "Equipar dispensarios rurales de Dodoma a Pemba con cadena de frío solar y baterías autónomas.",
+              "ar": "تجهيز المستوصفات والمراكز الصحية من دودوما إلى بيمبا بسلاسل تبريد شمسية وبطاريات مستقلة."
+            },
+            "light": "Capability",
+            "shadow": "Control"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Keep Tanzanian Shilling (TZS) cash and printed MCH maternal booklets accepted beside mobile money.",
+              "es": "Mantener billetes de Chelín TZS y cartillas maternas impresas aceptados junto a pagos móviles.",
+              "ar": "إبقاء أوراق الشلن التنزاني TZS ودفاتر الأمومة الورقية مقبولةً مع المحافظ الهاتفية."
+            },
+            "light": "Fairness",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Expand village solar-powered maize-cassava mills, ceramic water filters, and battery community radios.",
+              "es": "Ampliar molinos solares de maíz y yuca, filtros cerámicos de agua y radios comunitarias con pilas.",
+              "ar": "توسيع مطاحن الذرة والكسافا الشمسية ومرشحات المياه الخزفية وأجهزة الراديو بالبطاريات."
+            },
+            "light": "Foresight",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Solar dispensary fridges joined with TZS cash and solar grain mills keep coastal islands and dry central plateaus resilient.",
+          "es": "Frío solar clínico junto a efectivo TZS y molinos solares protegen islas costeras y mesetas centrales.",
+          "ar": "يحفظ التبريد الشمسي بالمستوصفات مع أوراق الشلن ومطاحن الحبوب الشمسية الجزرَ والهضاب الوسطى."
+        },
+        "actionCardTitle": {
+          "en": "Keep MCH booklet, TZS cash & ceramic filter",
+          "es": "Conserva cartilla materna, Chelines TZS y filtro cerámico",
+          "ar": "احتفظ بدفتر الأمومة ونقد الشلن ومرشح الماء الخزفي"
+        },
+        "actionCardStep": {
+          "en": "Check clinic cold-chain coverage at who.int/countries/tza alongside energy statistics on nbs.go.tz.",
+          "es": "Consulta frío sanitario en who.int/countries/tza junto a datos energéticos en nbs.go.tz.",
+          "ar": "راجع دعم التبريد في who.int/countries/tza وإحصاءات الطاقة في nbs.go.tz."
+        },
+        "pledgeLabel": {
+          "en": "I'll back autonomous dispensary solar & solar mills",
+          "es": "Apoyaré solar clínico autónomo y molinos solares",
+          "ar": "سأدعم شمسية المستوصفات والمطاحن الشمسية الريفية"
+        },
+        "transcript": {
+          "en": "Solar dispensary fridges joined with TZS cash and solar grain mills keep coastal islands and dry central plateaus resilient.",
+          "es": "Frío solar clínico junto a efectivo TZS y molinos solares protegen islas costeras y mesetas centrales.",
+          "ar": "يحفظ التبريد الشمسي بالمستوصفات مع أوراق الشلن ومطاحن الحبوب الشمسية الجزرَ والهضاب الوسطى."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Solar-cooled rural dispensaries, village REA-plus-solar mini-grids, and dual cash-plus-mobile stalls serve families daily.",
+          "es": "Dispensarios solares rurales, minirredes solares locales y puestos mixtos con TZS sirven cada día.",
+          "ar": "تعمل المستوصفات الريفية الشمسية والشبكات الشمسية الصغيرة والأسواق المختلطة بالنقد والهاتف يومياً."
+        },
+        "observedMetric": null,
+        "source": "WHO Tanzania Cold Chains & Water",
+        "sourceUrl": "https://www.who.int/countries/tza",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "WHO Tanzania Cold Chains & Water",
+          "url": "https://www.who.int/countries/tza",
+          "note": "Backing off-grid solar vaccine fridges and clean maternal dispensaries."
+        },
+        {
+          "title": "NBS Tanzania Energy & Households",
+          "url": "https://www.nbs.go.tz/",
+          "note": "Tracking electricity access, solar adoption, and household infrastructure."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Tanzania civic & scholarly review",
+        "es": "Abierto a revisión cívica en Tanzania",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Tanzania"
+      },
+      "status": "review_open"
+    },
+    "epic": {
+      "id": "tza-epic",
+      "door": "epic",
+      "icon": "eye",
+      "doorTitle": {
+        "en": "Transformative Powers",
+        "es": "Poderes Transformadores",
+        "ar": "قدرات تحولية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Chagga Kihamba Groves, Nyerere Literacy & Reef Care",
+        "es": "Huertos Chagga Kihamba, suajili vivo y arrecifes",
+        "ar": "بساتين كيهامبا الجبلية والسواحيلية والشعاب المرجانية"
+      },
+      "chipTitle": {
+        "en": "Grow Zanzibar seaweed women co-ops, SIDO & devs",
+        "es": "Unir algas femeninas de Zanzíbar, SIDO y jóvenes tech",
+        "ar": "ربط تعاونيات أعشاب بحر زنجبار ومشاغل سيدو وشباب التقنية"
+      },
+      "title": {
+        "en": "Zanzibar Seaweed, *Kihamba* Coffee & SIDO Youth: lift",
+        "es": "Algas en Zanzíbar, café Kihamba y SIDO: alza justa",
+        "ar": "أعشاب بحر زنجبار وقهوة كليمنجارو وشباب سيدو: نمو عادل"
+      },
+      "summary": {
+        "en": "Zanzibar and Pemba women seaweed-and-clove cooperatives join Kilimanjaro coffee guilds and SIDO-Buni youth tech builders.",
+        "es": "Cooperativas femeninas de algas y clavo en Zanzíbar-Pemba se unen a cafetaleros del Kilimanjaro y jóvenes de SIDO-Buni.",
+        "ar": "تلتقي تعاونيات نساء الأعشاب البحرية والقرنفل في زنجبار وبيمبا بمزارعي قهوة كليمنجارو وشباب سيدو وبوني التقني."
+      },
+      "honestyLabel": "Possible soon",
+      "honestyNote": {
+        "en": "Regional Coverage (2 of 4 baseline pillars); clear Kiswahili credit terms and clean solar processing widen regional incomes.",
+        "es": "Cobertura regional (2 de 4 pilares); reglas claras en suajili y procesado solar amplían ingresos.",
+        "ar": "تغطية إقليمية (ركيزتان من أربع)؛ وتدعم مراجعة القروض بالسواحيلية والتصنيع الشمسي الدخول."
+      },
+      "shadowTag": "Control",
+      "binding": {
+        "primary": "p8_post_labor",
+        "secondary": "governance",
+        "dependencyLabel": {
+          "en": "Clear Kiswahili-English dispute appeals plus SIDO-agro solar craft",
+          "es": "Apelación clara en suajili e inglés más talleres SIDO y secado solar",
+          "ar": "مراجعة واضحة بالسواحيلية والإنجليزية مع مهارات سيدو والتصنيع الشمسي"
+        },
+        "safeguardChecklistIdx": 4
+      },
+      "atlasRefs": [
+        "SC-09",
+        "SC-12"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto watches women farmers in Paje press fragrant seaweed soap with solar warmers and clear Kiswahili co-op dividend books.",
+          "es": "Toto ve en Paje a agricultoras elaborar jabón de algas marinas con energía solar y libros claros de reparto en suajili.",
+          "ar": "يشاهد توتو نساءً في باجي يصنعن صابون الأعشاب البحرية بالتسخين الشمسي ويدوّن الأرباح بدفاتر واضحة بالسواحيلية."
+        },
+        "totoLine": {
+          "en": "Toto: Zanzibar women seaweed soap co-op thrived cleanly.",
+          "es": "Toto: Colectivo de jabón de algas en Zanzíbar prosperó.",
+          "ar": "توتو: نجح مصنع صابون الأعشاب النسائي في باجي."
+        },
+        "transcript": {
+          "en": "Toto watches women farmers in Paje press fragrant seaweed soap with solar warmers and clear Kiswahili co-op dividend books.",
+          "es": "Toto ve en Paje a agricultoras elaborar jabón de algas marinas con energía solar y libros claros de reparto en suajili.",
+          "ar": "يشاهد توتو نساءً في باجي يصنعن صابون الأعشاب البحرية بالتسخين الشمسي ويدوّن الأرباح بدفاتر واضحة بالسواحيلية."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Opaque delivery-app bans and silent automated loan denials cut off Dar bodaboda riders and VICOBA women without clear appeal.",
+          "es": "Bloqueos opacos en apps y rechazos automáticos dejan fuera a motoristas y grupos VICOBA sin apelación comprensible.",
+          "ar": "يُقصي الحظر الغامض ورفض القروض الآلي سائقي الدراجات ومجموعات فيكوبا النسائية دون تفسيرٍ واضح بالسواحيلية."
+        },
+        "transcript": {
+          "en": "Opaque delivery-app bans and silent automated loan denials cut off Dar bodaboda riders and VICOBA women without clear appeal.",
+          "es": "Bloqueos opacos en apps y rechazos automáticos dejan fuera a motoristas y grupos VICOBA sin apelación comprensible.",
+          "ar": "يُقصي الحظر الغامض ورفض القروض الآلي سائقي الدراجات ومجموعات فيكوبا النسائية دون تفسيرٍ واضح بالسواحيلية."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How can Tanzania link Dar-Arusha youth tech builders with Zanzibar seaweed-spice women, Kilimanjaro coffee, and clear VICOBA?",
+          "es": "¿Cómo enlaza Tanzania jóvenes técnicos con mujeres de algas en Zanzíbar, café del Kilimanjaro y crédito VICOBA claro?",
+          "ar": "كيف تصل تنزانيا شباب دار السلام وأروشا التقني بنساء أعشاب زنجبار وقهوة كليمنجارو وصناديق فيكوبا الواضحة؟"
+        },
+        "transcript": {
+          "en": "How can Tanzania link Dar-Arusha youth tech builders with Zanzibar seaweed-spice women, Kilimanjaro coffee, and clear VICOBA?",
+          "es": "¿Cómo enlaza Tanzania jóvenes técnicos con mujeres de algas en Zanzíbar, café del Kilimanjaro y crédito VICOBA claro?",
+          "ar": "كيف تصل تنزانيا شباب دار السلام وأروشا التقني بنساء أعشاب زنجبار وقهوة كليمنجارو وصناديق فيكوبا الواضحة؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Expand vocational craft tracks in SIDO metalworking, solar cold storage, seaweed cosmetics, and coffee curing.",
+              "es": "Ampliar escuelas SIDO en metalistería, frío solar rural, cosmética de algas marinas y curado de café.",
+              "ar": "توسيع التدريب المهني في ورش سيدو والتبريد الشمسي ومستحضرات الأعشاب البحرية وتجفيف القهوة."
+            },
+            "light": "Capability",
+            "shadow": "Power"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Require readable Kiswahili and English explanations in gig-platform appeals, VICOBA tools, and loans.",
+              "es": "Exigir explicaciones legibles en suajili e inglés en plataformas laborales, grupos VICOBA y microcréditos.",
+              "ar": "إلزام شروح مقروءة بالسواحيلية والإنجليزية في تظلمات التطبيقات وأدوات فيكوبا والقروض."
+            },
+            "light": "Clarity",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Back Zanzibar-Pemba seaweed women, Kilimanjaro coffee, and Tabora honey co-ops with open export scales.",
+              "es": "Apoyar cooperativas femeninas de algas en Zanzíbar, café y miel de Tabora con básculas y precios abiertos.",
+              "ar": "دعم تعاونيات نساء الأعشاب البحرية في زنجبار وقهوة كليمنجارو وعسل تابورا بموازين وأسعار شفافة."
+            },
+            "light": "Fairness",
+            "shadow": "Truth"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Plain Kiswahili financial rules combined with SIDO fabrication and women coastal-mountain co-ops grow fair value nationwide.",
+          "es": "Reglas financieras claras en suajili junto a talleres SIDO y cooperativas de costa y montaña reparten progreso.",
+          "ar": "ينمي وضوح القواعد بالسواحيلية مع ورش سيدو وتعاونيات الساحل والجبال قيمةً عادلة للجميع."
+        },
+        "actionCardTitle": {
+          "en": "Back SIDO workshops & Kiswahili-clear appeals",
+          "es": "Apoya talleres SIDO y claridad financiera en suajili",
+          "ar": "ادعم مشاغل سيدو ووضوح المعاملات بالسواحيلية"
+        },
+        "actionCardStep": {
+          "en": "Explore agriculture, SMEs, and regional employment data at nbs.go.tz alongside seasonal advisories on meteo.go.tz.",
+          "es": "Explora empleo, pymes y agricultura en nbs.go.tz junto a avisos estacionales en meteo.go.tz.",
+          "ar": "استكشف بيانات الزراعة والمشاريع الصغيرة والعمل في nbs.go.tz والتقويم الموسمي في meteo.go.tz."
+        },
+        "pledgeLabel": {
+          "en": "I'll back Zanzibar seaweed co-ops & Kiswahili clarity",
+          "es": "Apoyaré cooperativas de algas y claridad en suajili",
+          "ar": "سأدعم تعاونيات أعشاب زنجبار ووضوح السواحيلية"
+        },
+        "transcript": {
+          "en": "Plain Kiswahili financial rules combined with SIDO fabrication and women coastal-mountain co-ops grow fair value nationwide.",
+          "es": "Reglas financieras claras en suajili junto a talleres SIDO y cooperativas de costa y montaña reparten progreso.",
+          "ar": "ينمي وضوح القواعد بالسواحيلية مع ورش سيدو وتعاونيات الساحل والجبال قيمةً عادلة للجميع."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Possible soon",
+        "reason": {
+          "en": "Zanzibar-Pemba seaweed-soap women collectives, Kilimanjaro coffee co-ops, and ubiquitous VICOBA village savings groups thrive today.",
+          "es": "Colectivos femeninos de algas en Zanzíbar, cafetaleras del Kilimanjaro y grupos de ahorro VICOBA florecen hoy.",
+          "ar": "تزدهر تعاونيات صابون الأعشاب البحرية ومزارع قهوة كليمنجارو ومجموعات الادخار القروية فيكوبا اليوم."
+        },
+        "observedMetric": null,
+        "source": "NBS Tanzania Economy & Agriculture",
+        "sourceUrl": "https://www.nbs.go.tz/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "NBS Tanzania Economy & Agriculture",
+          "url": "https://www.nbs.go.tz/",
+          "note": "Tracking smallholder coffee, honey, fisheries, and cooperative incomes."
+        },
+        {
+          "title": "WHO Tanzania Women & Community Health",
+          "url": "https://www.who.int/countries/tza",
+          "note": "Partnering with island and rural women associations nationwide."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Tanzania civic & scholarly review",
+        "es": "Abierto a revisión cívica en Tanzania",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Tanzania"
+      },
+      "status": "review_open"
+    },
+    "movie": {
+      "id": "tza-movie",
+      "door": "movie",
+      "icon": "frame",
+      "doorTitle": {
+        "en": "Culture & Creativity",
+        "es": "Cultura y Creatividad",
+        "ar": "الثقافة والإبداع"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Chagga Kihamba Groves, Nyerere Literacy & Reef Care",
+        "es": "Huertos Chagga Kihamba, suajili vivo y arrecifes",
+        "ar": "بساتين كيهامبا الجبلية والسواحيلية والشعاب المرجانية"
+      },
+      "chipTitle": {
+        "en": "Credit Tingatinga, *Taarab*, *Kanga* proverbs & tongues",
+        "es": "Citar arte Tingatinga, Taarab, telas Kanga y lenguas",
+        "ar": "نسبة فن تينغاتينغا والطرب وملحفة كانغا ولغات تنزانيا لأهلها"
+      },
+      "title": {
+        "en": "Kiswahili Poetry, Tingatinga & *Kanga* Proverbs: kept",
+        "es": "Poesía suajili, Tingatinga y refranes Kanga: autoría",
+        "ar": "شعر السواحيلية وتينغاتينغا وأمثال كانغا: توثيق أصيل"
+      },
+      "summary": {
+        "en": "Vibrant Dar Tingatinga enamel art, Zanzibar *Taarab* ensembles, *Kanga* proverb cloths, and 120+ local tongues weave rich memory.",
+        "es": "La pintura Tingatinga de Dar, música Taarab de Zanzíbar, telas Kanga con proverbios y más de 120 lenguas tejen memoria.",
+        "ar": "تنسج لوحات تينغاتينغا في دار السلام وموسيقى طرب زنجبار وأمثال أقمشة كانغا وأكثر من مئة وعشرين لغةً ذاكرةً غنية."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Explicit naming of Oyster Bay-Morogoro Tingatinga guilds, Zanzibar *Taarab* orchestras, and *kanga* proverb poets preserves origin.",
+        "es": "Citar talleres Tingatinga de Dar-Morogoro, orquestas Taarab de Zanzíbar y poetas kanga resguarda autoría.",
+        "ar": "يمنع ذكر نقابات تينغاتينغا وفرق طرب زنجبار وشاعرات أمثال الكانغا الطمسَ في التوليد الآلي."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "governance",
+        "secondary": "discernment",
+        "dependencyLabel": {
+          "en": "Offline Kiswahili & local-tongue primers plus town guild credits",
+          "es": "Textos libres en suajili y lenguas locales con cita exacta de talleres",
+          "ar": "كتيبات مفتوحة بالسواحيلية واللغات المحلية مع نسبة المدن والنقابات بدقة"
+        },
+        "safeguardChecklistIdx": 3
+      },
+      "atlasRefs": [
+        "SC-16",
+        "SC-17"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto listens in Stone Town as a *Taarab* oud-and-qanun elder tunes beside youth archiving Swahili *kanga* proverbs and guild names.",
+          "es": "Toto escucha en Stone Town afinar laúd y qanun de Taarab junto a jóvenes que archivan proverbios kanga y autores.",
+          "ar": "يستمع توتو في ستون تاون إلى عازف عود وقانون من طرب زنجبار فيما يدون الشباب أمثال الكانغا وأسماء أصحابها."
+        },
+        "totoLine": {
+          "en": "Toto: Stone Town Taarab & Tingatinga kept credit.",
+          "es": "Toto: Taarab de Zanzíbar y Tingatinga conservaron cita.",
+          "ar": "توتو: احتفظت فرق طرب زنجبار وفن تينغاتينغا بالتوثيق."
+        },
+        "transcript": {
+          "en": "Toto listens in Stone Town as a *Taarab* oud-and-qanun elder tunes beside youth archiving Swahili *kanga* proverbs and guild names.",
+          "es": "Toto escucha en Stone Town afinar laúd y qanun de Taarab junto a jóvenes que archivan proverbios kanga y autores.",
+          "ar": "يستمع توتو في ستون تاون إلى عازف عود وقانون من طرب زنجبار فيما يدون الشباب أمثال الكانغا وأسماء أصحابها."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Automated art and fabric tools lift vivid Tingatinga leopard motifs and *kanga* borders without crediting Tanzanian painters or poets.",
+          "es": "Herramientas copian leopardos Tingatinga y cenefas kanga sin citar pintores tanzanos ni poetas del suajili.",
+          "ar": "تنسخ الأدوات نقوش تينغاتينغا وحواف الكانغا في تصاميم عامة دون ذكر الرسامين التنزانيين أو شاعرات السواحيلية."
+        },
+        "transcript": {
+          "en": "Automated art and fabric tools lift vivid Tingatinga leopard motifs and *kanga* borders without crediting Tanzanian painters or poets.",
+          "es": "Herramientas copian leopardos Tingatinga y cenefas kanga sin citar pintores tanzanos ni poetas del suajili.",
+          "ar": "تنسخ الأدوات نقوش تينغاتينغا وحواف الكانغا في تصاميم عامة دون ذكر الرسامين التنزانيين أو شاعرات السواحيلية."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How does Tanzania honor Tingatinga painters, Zanzibar *Taarab* and coastal stone carvers, *kanga* proverbs, and 120+ languages?",
+          "es": "¿Cómo honra Tanzania pintores Tingatinga, Taarab y talla de Zanzíbar, proverbios kanga y más de 120 lenguas?",
+          "ar": "كيف تصون تنزانيا فناني تينغاتينغا وطرب زنجبار وأمثال الكانغا وأكثر من ١٢٠ لغةً محلية مع الإسناد؟"
+        },
+        "transcript": {
+          "en": "How does Tanzania honor Tingatinga painters, Zanzibar *Taarab* and coastal stone carvers, *kanga* proverbs, and 120+ languages?",
+          "es": "¿Cómo honra Tanzania pintores Tingatinga, Taarab y talla de Zanzíbar, proverbios kanga y más de 120 lenguas?",
+          "ar": "كيف تصون تنزانيا فناني تينغاتينغا وطرب زنجبار وأمثال الكانغا وأكثر من ١٢٠ لغةً محلية مع الإسناد؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Credit exact traditions and places—Dar Tingatinga co-op, Zanzibar Taarab & doors, Makonde carvers, Dodoma-Arusha.",
+              "es": "Citar con exactitud tradiciones —cooperativa Tingatinga de Dar, Taarab y puertas de Zanzíbar, talla makonde—.",
+              "ar": "ذكر التقاليد والمدن بدقة — تعاونية تينغاتينغا بدار السلام، طرب وأبواب زنجبار، ونحاتو الماكوندي."
+            },
+            "light": "Wisdom",
+            "shadow": "Control"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Keep offline primers and folk books open in Kiswahili, Sukuma, Chagga, Haya, Gogo, Maasai, and English.",
+              "es": "Mantener cartillas y libros populares en suajili, sukuma, chagga, haya, gogo, masái e inglés.",
+              "ar": "حفظ القواميس والحكايات الشعبية دون اتصال بالسواحيلية والسكوما والتشاغا والهايا والغوغو والماساي والإنجليزية."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Support BAKITA Kiswahili archives, Stone Town door conservation, and youth *ngoma*-and-carving guilds.",
+              "es": "Respaldar archivos suajili, conservación artesanal en Stone Town y escuelas juveniles de talla y música.",
+              "ar": "دعم أرشيفات اللغة السواحيلية وترميم أبواب ستون تاون ونقابات النحت والموسيقى الشبابية."
+            },
+            "light": "Fairness",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Exact attribution to Dar-Zanzibar-Makonde guilds joined with open Kiswahili literature preserves a beloved regional voice.",
+          "es": "Cita exacta de gremios de Dar, Zanzíbar y Makonde junto a literatura en suajili protege una voz regional querida.",
+          "ar": "يحفظ التوثيق الدقيق لنقابات دار السلام وزنجبار والماكوندي مع الأدب السواحيلي صوتاً إقليمياً عزيزاً."
+        },
+        "actionCardTitle": {
+          "en": "Credit Tingatinga, Taarab & Kiswahili elders",
+          "es": "Cita Tingatinga, Taarab y autores en suajili",
+          "ar": "انسب تينغاتينغا والطرب وأمثال السواحيلية لأهلها"
+        },
+        "actionCardStep": {
+          "en": "Explore regional demographics and schooling data at nbs.go.tz alongside community health outreach on who.int/countries/tza.",
+          "es": "Consulta datos regionales y escolares en nbs.go.tz junto a difusión comunitaria en who.int/countries/tza.",
+          "ar": "استكشف بيانات الأقاليم والتعليم في nbs.go.tz والتواصل الصحي المجتمعي في who.int/countries/tza."
+        },
+        "pledgeLabel": {
+          "en": "I'll credit Tingatinga guilds, Taarab & kanga poets",
+          "es": "Citaré gremios Tingatinga, Taarab y poetas kanga",
+          "ar": "سأنسب التراث لنقابات تينغاتينغا والطرب وشاعرات الكانغا"
+        },
+        "transcript": {
+          "en": "Exact attribution to Dar-Zanzibar-Makonde guilds joined with open Kiswahili literature preserves a beloved regional voice.",
+          "es": "Cita exacta de gremios de Dar, Zanzíbar y Makonde junto a literatura en suajili protege una voz regional querida.",
+          "ar": "يحفظ التوثيق الدقيق لنقابات دار السلام وزنجبار والماكوندي مع الأدب السواحيلي صوتاً إقليمياً عزيزاً."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Dar Tingatinga Painting Cooperative, Zanzibar *Taarab* Heritage Academy, Makonde sculptors, and Kiswahili writers create today.",
+          "es": "Cooperativa Tingatinga en Dar, Academia Taarab de Zanzíbar, escultores makonde y autores en suajili crean hoy.",
+          "ar": "تواصل تعاونية تينغاتينغا وأكاديمية طرب زنجبار ونحاتو الماكوندي وكتّاب السواحيلية الإبداعَ اليوم."
+        },
+        "observedMetric": null,
+        "source": "NBS Tanzania Regions & Literacy",
+        "sourceUrl": "https://www.nbs.go.tz/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "NBS Tanzania Regions & Literacy",
+          "url": "https://www.nbs.go.tz/",
+          "note": "Documenting Mainland and Zanzibar literacy, schools, and community diversity."
+        },
+        {
+          "title": "WHO Tanzania Kiswahili Health Campaigns",
+          "url": "https://www.who.int/countries/tza",
+          "note": "Delivering clear national guidance across regions in Kiswahili."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Tanzania civic & scholarly review",
+        "es": "Abierto a revisión cívica en Tanzania",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Tanzania"
+      },
+      "status": "review_open"
+    },
+    "world": {
+      "id": "tza-world",
+      "door": "world",
+      "icon": "lamp",
+      "doorTitle": {
+        "en": "Public Good",
+        "es": "Bien Público",
+        "ar": "الصالح العام"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Chagga Kihamba Groves, Nyerere Literacy & Reef Care",
+        "es": "Huertos Chagga Kihamba, suajili vivo y arrecifes",
+        "ar": "بساتين كيهامبا الجبلية والسواحيلية والشعاب المرجانية"
+      },
+      "chipTitle": {
+        "en": "Guard Chagga *Kihamba* forests, Rufiji & coral reefs",
+        "es": "Cuidar huertos Kihamba, manglares Rufiji y arrecifes",
+        "ar": "حماية بساتين كيهامبا الجبلية ومانغروف روفيجي والشعاب"
+      },
+      "title": {
+        "en": "Chagga *Kihamba*, Rufiji Mangroves & Serengeti: ark",
+        "es": "Kihamba, manglares del Rufiji y Serengeti: arca viva",
+        "ar": "بساتين كيهامبا ومانغروف روفيجي وسيرينغيتي: ملاذ حي"
+      },
+      "summary": {
+        "en": "Kilimanjaro's ancient four-story *Kihamba* homegardens fed by gravity *mfongo* canals join Rufiji mangroves and Pemba coral.",
+        "es": "Huertos Kihamba de cuatro pisos en el Kilimanjaro con acequias mfongo se unen a manglares del Rufiji y corales de Pemba.",
+        "ar": "تتصل بساتين كيهامبا متعددة الطبقات المروية بقنوات مفونغو على سفوح كليمنجارو بمانغروف دلتا روفيجي وشعاب بيمبا."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Traditional *Kihamba* coffee-banana canopy shades mountain soil cleanly while Rufiji mangrove associations shield coast nurseries.",
+        "es": "El dosel tradicional Kihamba de café y banano protege suelos de montaña mientras asociaciones del Rufiji cuidan manglares.",
+        "ar": "يحمي غطاء كيهامبا التقليدي من البن والموز تربةَ الجبل فيما تصون جمعيات روفيجي مانغروف الساحل."
+      },
+      "shadowTag": "Dependence",
+      "binding": {
+        "primary": "infrastructure",
+        "secondary": "discernment",
+        "dependencyLabel": {
+          "en": "Chagga Kihamba agroforestry, Rufiji mangroves & WMA wildlife corridors",
+          "es": "Agroforestería Kihamba, manglares del Rufiji y corredores WMA",
+          "ar": "حراجة كيهامبا الزراعية ومانغروف روفيجي وممرات المحميات المجتمعية"
+        },
+        "safeguardChecklistIdx": 1
+      },
+      "atlasRefs": [
+        "SC-14",
+        "SC-18"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto walks along a green Kilimanjaro stone-lined *mfongo* brook trickling under bananas, taro, coffee, and tall albizia trees cleanly.",
+          "es": "Toto camina junto a un canal serrano mfongo bajo plátanos, café y altos árboles de sombra albizia en el Kilimanjaro.",
+          "ar": "يمشي توتو بجانب قناة مفونغو مائية على سفح كليمنجارو تنساب بهدوء تحت أشجار الموز والبن والألبيزيا المظللة."
+        },
+        "totoLine": {
+          "en": "Toto: Kihamba forest garden & mfongo canal stayed lush.",
+          "es": "Toto: Huerto Kihamba y canal mfongo conservaron frescor.",
+          "ar": "توتو: حفظ بستان كيهامبا وقناة مفونغو خصوبةَ الأرض."
+        },
+        "transcript": {
+          "en": "Toto walks along a green Kilimanjaro stone-lined *mfongo* brook trickling under bananas, taro, coffee, and tall albizia trees cleanly.",
+          "es": "Toto camina junto a un canal serrano mfongo bajo plátanos, café y altos árboles de sombra albizia en el Kilimanjaro.",
+          "ar": "يمشي توتو بجانب قناة مفونغو مائية على سفح كليمنجارو تنساب بهدوء تحت أشجار الموز والبن والألبيزيا المظللة."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Replacing multi-story mountain tree gardens with bare fields or clearing Rufiji delta mangroves triggers erosion and salt intrusion.",
+          "es": "Sustituir huertos arbóreos serranos por suelo desnudo o talar manglares en el Rufiji acelera erosión y salinidad.",
+          "ar": "يُسرّع استبدال بساتين الأشجار متعددة الطبقات أو قطع مانغروف روفيجي التعريةَ وتملح المياه."
+        },
+        "transcript": {
+          "en": "Replacing multi-story mountain tree gardens with bare fields or clearing Rufiji delta mangroves triggers erosion and salt intrusion.",
+          "es": "Sustituir huertos arbóreos serranos por suelo desnudo o talar manglares en el Rufiji acelera erosión y salinidad.",
+          "ar": "يُسرّع استبدال بساتين الأشجار متعددة الطبقات أو قطع مانغروف روفيجي التعريةَ وتملح المياه."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How can Tanzania sustain Chagga *Kihamba* mountain canopies, Rufiji mangroves, and community WMA wildlife corridors together?",
+          "es": "¿Cómo mantiene Tanzania huertos serranos Kihamba, manglares del Rufiji y corredores comunales WMA en armonía?",
+          "ar": "كيف تصون تنزانيا مظلات بساتين كيهامبا ومانغروف روفيجي وممرات المحميات المجتمعية WMA معاً؟"
+        },
+        "transcript": {
+          "en": "How can Tanzania sustain Chagga *Kihamba* mountain canopies, Rufiji mangroves, and community WMA wildlife corridors together?",
+          "es": "¿Cómo mantiene Tanzania huertos serranos Kihamba, manglares del Rufiji y corredores comunales WMA en armonía?",
+          "ar": "كيف تصون تنزانيا مظلات بساتين كيهامبا ومانغروف روفيجي وممرات المحميات المجتمعية WMA معاً؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Support traditional *Kihamba* multi-story agroforestry and repair stone-and-earth *mfongo* mountain irrigation.",
+              "es": "Apoyar agroforestería tradicional Kihamba en estratos y conservar acequias serranas tradicionales mfongo.",
+              "ar": "دعم حراجة كيهامبا متعددة الطبقات وصيانة قنوات الري الجبلية مفونغو بانتظام."
+            },
+            "light": "Capability",
+            "shadow": "Speed"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Expand community Rufiji-Mafia-Pemba mangrove nurseries, reef patrols, and village WMA wildlife corridors.",
+              "es": "Ampliar viveros comunales de manglar en Rufiji-Mafia-Pemba, patrullas de arrecife y corredores WMA.",
+              "ar": "توسيع مشاتل مانغروف روفيجي ومافيا وبيمبا ودوريات الشعاب وممرات المحميات المجتمعية WMA."
+            },
+            "light": "Foresight",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Pair seasonal TMA drought-and-flood outlooks at meteo.go.tz with NBS land data and WHO safe wells.",
+              "es": "Unir pronósticos de sequía y crecida en meteo.go.tz con cifras NBS y pozos seguros OMS.",
+              "ar": "ربط توقعات الأرصاد في meteo.go.tz ببيانات الإحصاء في nbs.go.tz وفحوص الآبار لدى الصحة."
+            },
+            "light": "Wisdom",
+            "shadow": "Control"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Multi-story Chagga *Kihamba* shade gardens joined with Rufiji mangroves and WMA corridors safeguard mountain glaciers to coral.",
+          "es": "Huertos Kihamba en estratos junto a manglares del Rufiji y corredores WMA protegen de cumbres a arrecifes.",
+          "ar": "تصون بساتين كيهامبا متعددة الطبقات مع مانغروف روفيجي وممرات المحميات البلادَ من القمم إلى الشعاب."
+        },
+        "actionCardTitle": {
+          "en": "Follow TMA climate & NBS environment data",
+          "es": "Sigue clima meteo.go.tz y ambiente nbs.go.tz",
+          "ar": "تابع الأرصاد في meteo.go.tz والبيئة في nbs.go.tz"
+        },
+        "actionCardStep": {
+          "en": "Monitor seasonal rains at meteo.go.tz alongside water and forest metrics on nbs.go.tz and who.int/countries/tza.",
+          "es": "Consulta lluvias en meteo.go.tz junto a bosques y agua en nbs.go.tz y who.int/countries/tza.",
+          "ar": "راقب الأمطار في meteo.go.tz ومؤشرات الغابات والمياه في nbs.go.tz والصحة في who.int/countries/tza."
+        },
+        "pledgeLabel": {
+          "en": "I'll back Chagga Kihamba groves & Rufiji mangroves",
+          "es": "Apoyaré huertos Kihamba y manglares del Rufiji",
+          "ar": "سأدعم بساتين كيهامبا ومانغروف دلتا روفيجي"
+        },
+        "transcript": {
+          "en": "Multi-story Chagga *Kihamba* shade gardens joined with Rufiji mangroves and WMA corridors safeguard mountain glaciers to coral.",
+          "es": "Huertos Kihamba en estratos junto a manglares del Rufiji y corredores WMA protegen de cumbres a arrecifes.",
+          "ar": "تصون بساتين كيهامبا متعددة الطبقات مع مانغروف روفيجي وممرات المحميات البلادَ من القمم إلى الشعاب."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Kilimanjaro *Kihamba* farming families, Rufiji mangrove conservation groups, and community WMA wildlife boards act today.",
+          "es": "Familias hortícolas Kihamba en el Kilimanjaro, grupos de manglar del Rufiji y juntas comunales WMA actúan hoy.",
+          "ar": "تعمل أسر بساتين كيهامبا ومجموعات مانغروف روفيجي ومجالس المحميات المجتمعية بفاعلية اليوم."
+        },
+        "observedMetric": null,
+        "source": "TMA Tanzania Seasonal Climate",
+        "sourceUrl": "https://www.meteo.go.tz/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "TMA Tanzania Seasonal Climate",
+          "url": "https://www.meteo.go.tz/",
+          "note": "Tracking Masika-Vuli rains across mountain, lake, and coastal catchments."
+        },
+        {
+          "title": "NBS Tanzania Environment & Water",
+          "url": "https://www.nbs.go.tz/",
+          "note": "Publishing forest cover, safe water, and regional land-use statistics."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Tanzania civic & scholarly review",
+        "es": "Abierto a revisión cívica en Tanzania",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Tanzania"
+      },
+      "status": "review_open"
+    }
+  }
+}

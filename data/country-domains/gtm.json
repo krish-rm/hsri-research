@@ -1,0 +1,971 @@
+{
+  "iso": "GTM",
+  "countryName": "Guatemala",
+  "countryTradition": {
+    "traditionLabel": {
+      "en": "Maya Terrace Commons & INSIVUMEH Watch",
+      "es": "Saberes mayas, volcanes e INSIVUMEH",
+      "ar": "مراقبة البراكين وتضامن المرتفعات الغواتيمالية"
+    },
+    "era": "living",
+    "originRegion": {
+      "en": "Guatemala",
+      "es": "Guatemala",
+      "ar": "غواتيمالا"
+    },
+    "originNote": {
+      "en": "Guatemala unites Maya highland soil stewardship, community forests, and master weaving guilds with INSIVUMEH volcano/quake sensors and INE statistics.",
+      "es": "Guatemala une cuidado forestal comunitario maya y tejidos con sensores volcánico-sísmicos INSIVUMEH y datos del INE.",
+      "ar": "تجمع غواتيمالا بين رعاية غابات المرتفعات الماياوية ونقابات النسيج مع رصد البراكين والزلازل وهيئة الإحصاء."
+    },
+    "sources": [
+      {
+        "title": "INSIVUMEH National Seismology, Volcanology & Hydrology",
+        "url": "https://www.insivumeh.gob.gt/",
+        "note": "Operating Pacaya, Fuego, Santiaguito volcano watches, seismic alerts, and river gauges."
+      },
+      {
+        "title": "INE Instituto Nacional de Estadística Guatemala",
+        "url": "https://www.ine.gob.gt/",
+        "note": "Publishing open demographic, household utility, and regional census baselines."
+      }
+    ]
+  },
+  "domains": {
+    "mysteries": {
+      "id": "gtm-mysteries",
+      "door": "mysteries",
+      "icon": "chalkboard",
+      "doorTitle": {
+        "en": "Open Problems",
+        "es": "Problemas Abiertos",
+        "ar": "مشكلات مفتوحة"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Maya Terrace Commons & INSIVUMEH Watch",
+        "es": "Saberes mayas, volcanes e INSIVUMEH",
+        "ar": "مراقبة البراكين وتضامن المرتفعات الغواتيمالية"
+      },
+      "chipTitle": {
+        "en": "Verify Fuego volcano lahars, quakes, and highland weather at INSIVUMEH",
+        "es": "Validar lahares volcánicos, sismos y lluvias en INSIVUMEH",
+        "ar": "التحقق المفتوح من تدفقات البراكين والزلازل والأمطار في غواتيمالا"
+      },
+      "title": {
+        "en": "Fuego & Highland Science: volcano & weather proof live",
+        "es": "Fuego y altiplano: volcanes y clima en vivo",
+        "ar": "علوم البراكين والمرتفعات: رصد حي وميداني مباشر"
+      },
+      "summary": {
+        "en": "Active Fuego, Pacaya, and Santiaguito volcanic cones send fast tropical lahar mudflows down valleys — unverified rumors lag behind real rain-slope instruments.",
+        "es": "Volcanes Fuego, Pacaya y Santiaguito desatan lahares velozmente — rumores sin base omiten lecturas reales de ladera.",
+        "ar": "تُطلق براكين فويغو وباكايا وسانتياغيتو تدفقات طينية سريعة — وتتجاهل الشائعات قراءات السفوح الفعلية."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Context-Only Coverage: 4 of 9 readiness flags are tracked across Guatemala; composite numerical readiness awaits standardized benchmarks.",
+        "es": "Cobertura contextual: 4 de 9 señales observadas en Guatemala; la calificación numérica integral aguarda medición completa.",
+        "ar": "تغطية سياقية: رُصدت 4 من 9 إشارات جاهزية في غواتيمالا، وتنتظر الدرجة الرقمية الكاملة المعايرة الشاملة."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "discernment",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "Open INSIVUMEH seismic-volcano sensors paired with CONRED & INE baselines",
+          "es": "Sensores sísmico-volcánicos abiertos INSIVUMEH junto a censos base del INE",
+          "ar": "مستشعرات الزلازل والبراكين المفتوحة مقترنة ببيانات التعداد الوطني"
+        },
+        "safeguardChecklistIdx": 2
+      },
+      "atlasRefs": [
+        "SC-06",
+        "SC-14"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto matches a Sacatepéquez volcanic lahar alert directly beside INSIVUMEH seismographs and downstream ravine community observers.",
+          "es": "Toto coteja un aviso de lahar en Sacatepéquez directo con sismógrafos INSIVUMEH y observadores locales de barranca.",
+          "ar": "يقارن توتو تحذير انهيار بركاني في ساكاتيبيكيز مباشرة بسجلات الزلازل ومراقبي الوديان الميدانيين."
+        },
+        "totoLine": {
+          "en": "Toto: Ravine gauges checked lahar speed cleanly.",
+          "es": "Toto: Sismógrafos y vigías validaron el flujo.",
+          "ar": "توتو: مقاييس الوادي والمراقبون فحصوا التدفق."
+        },
+        "transcript": {
+          "en": "Toto matches a Sacatepéquez volcanic lahar alert directly beside INSIVUMEH seismographs and downstream ravine community observers.",
+          "es": "Toto coteja un aviso de lahar en Sacatepéquez directo con sismógrafos INSIVUMEH y observadores locales de barranca.",
+          "ar": "يقارن توتو تحذير انهيار بركاني في ساكاتيبيكيز مباشرة بسجلات الزلازل ومراقبي الوديان الميدانيين."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Commercial weather apps fail steep Sierra Madre valleys cleanly and viral clips confuse routine steam vents with major dome collapses.",
+          "es": "Apps generales fallan en valles de la Sierra Madre y clips virales confunden fumarolas comunes con erupciones mayores.",
+          "ar": "تُخطئ تطبيقات الطقس العامة في وديان سييرا مادري وتُبالغ المقاطع المتداولة في تفسير الأدخنة الاعتيادية."
+        },
+        "transcript": {
+          "en": "Commercial weather apps fail steep Sierra Madre valleys cleanly and viral clips confuse routine steam vents with major dome collapses.",
+          "es": "Apps generales fallan en valles de la Sierra Madre y clips virales confunden fumarolas comunes con erupciones mayores.",
+          "ar": "تُخطئ تطبيقات الطقس العامة في وديان سييرا مادري وتُبالغ المقاطع المتداولة في تفسير الأدخنة الاعتيادية."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do Guatemalan volcanologists and village observers turn mountain hazard data into trustworthy community alerts?",
+          "es": "¿Cómo convierten vulcanólogos guatemaltecos y observadores locales lecturas físicas en alertas fiables?",
+          "ar": "كيف يحوّل علماء البراكين والمراقبون القرويون قراءات الجبال إلى تنبيهات مجتمعية موثوقة؟"
+        },
+        "transcript": {
+          "en": "How do Guatemalan volcanologists and village observers turn mountain hazard data into trustworthy community alerts?",
+          "es": "¿Cómo convierten vulcanólogos guatemaltecos y observadores locales lecturas físicas en alertas fiables?",
+          "ar": "كيف يحوّل علماء البراكين والمراقبون القرويون قراءات الجبال إلى تنبيهات مجتمعية موثوقة؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Cross-verify volcano bulletin numbers, rain, and quakes at insivumeh.gob.gt.",
+              "es": "Contrastar boletines volcánicos, lluvia y sismos directo en insivumeh.gob.gt.",
+              "ar": "مطابقة نشرات البراكين والأمطار والزلازل مباشرة عبر insivumeh.gob.gt."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Anchor settlement exposure plans to census populations cleanly at ine.gob.gt.",
+              "es": "Basar mapas locales de población expuesta en cifras reales del INE en ine.gob.gt.",
+              "ar": "ربط خطط الحماية بإحصاءات السكان الفعلية المنشورة في ine.gob.gt."
+            },
+            "light": "Wisdom",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Preserve local community COLRED observers watching ravines with two-way radio.",
+              "es": "Sostener observadores comunitarios COLRED con radio directa vigilando barrancas.",
+              "ar": "إبقاء مراقبي اللجان القروية المحلية بوسائل اللاسلكي لمراقبة الأودية."
+            },
+            "light": "Fairness",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Combining INSIVUMEH volcano seismographs with elected village COLRED radio guards saves mountain slopes through calm accuracy.",
+          "es": "Unir sismógrafos INSIVUMEH con observadores vecinales COLRED protege laderas con precisión serena.",
+          "ar": "يحمي اقتران مقاييس البراكين بمراقبي اللجان القروية السفوحَ الجبلية بدقة هادئة."
+        },
+        "actionCardTitle": {
+          "en": "Verify volcano, quake & census facts directly",
+          "es": "Consulta boletines volcánicos INSIVUMEH y censos en INE",
+          "ar": "تحقق من البراكين والزلازل والإحصاءات مباشرة"
+        },
+        "actionCardStep": {
+          "en": "Check active volcano, rainfall, and earthquake notices directly at insivumeh.gob.gt and census baselines at ine.gob.gt.",
+          "es": "Revisa reportes volcánicos, lluvias y sismos en insivumeh.gob.gt y censos municipales en ine.gob.gt.",
+          "ar": "راجع تقارير البراكين والأمطار والزلازل في insivumeh.gob.gt والبيانات السكانية في ine.gob.gt."
+        },
+        "pledgeLabel": {
+          "en": "I'll verify volcano & flood bulletins on INSIVUMEH",
+          "es": "Verificaré boletines de volcanes y lluvias en INSIVUMEH",
+          "ar": "سأتحقق من البراكين والفيضانات مباشرة عبر INSIVUMEH"
+        },
+        "transcript": {
+          "en": "Combining INSIVUMEH volcano seismographs with elected village COLRED radio guards saves mountain slopes through calm accuracy.",
+          "es": "Unir sismógrafos INSIVUMEH con observadores vecinales COLRED protege laderas con precisión serena.",
+          "ar": "يحمي اقتران مقاييس البراكين بمراقبي اللجان القروية السفوحَ الجبلية بدقة هادئة."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "INSIVUMEH geophysical watches and INE national statistics operate open public advisories from coast to Petén today.",
+          "es": "Vigilancia geofísica INSIVUMEH y estadísticas INE operan hoy avisos públicos desde el Pacífico hasta Petén.",
+          "ar": "تُدير هيئتا الأرصاد الجيوفيزيائية والإحصاء اليوم خدمات عامة من المحيط حتى بيتين."
+        },
+        "observedMetric": null,
+        "source": "INSIVUMEH Volcano & Seismic Watches",
+        "sourceUrl": "https://www.insivumeh.gob.gt/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "INSIVUMEH Volcano & Seismic Watches",
+          "url": "https://www.insivumeh.gob.gt/",
+          "note": "Publishing daily geophysical bulletins covering Fuego, Pacaya, and Santiaguito."
+        },
+        {
+          "title": "INE Municipal Census & Housing Baselines",
+          "url": "https://www.ine.gob.gt/",
+          "note": "Mapping highland and coastal village demographics supporting readiness planning."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Guatemala civic & scholarly review",
+        "es": "Abierto a revisión cívica en Guatemala",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Guatemala"
+      },
+      "status": "review_open"
+    },
+    "gadgets": {
+      "id": "gtm-gadgets",
+      "door": "gadgets",
+      "icon": "pocket",
+      "doorTitle": {
+        "en": "Everyday Technologies",
+        "es": "Tecnologías Cotidianas",
+        "ar": "تقنيات يومية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Maya Terrace Commons & INSIVUMEH Watch",
+        "es": "Saberes mayas, volcanes e INSIVUMEH",
+        "ar": "مراقبة البراكين وتضامن المرتفعات الغواتيمالية"
+      },
+      "chipTitle": {
+        "en": "Keep community health posts, highland solar, and buses running offline",
+        "es": "Puestos de salud, energía solar rural y buses firmes offline",
+        "ar": "استمرار المراكز الصحية والطاقة الشمسية والحافلات دون شبكة"
+      },
+      "title": {
+        "en": "Solar Highlands & Two-Way Radio: steep terrain care",
+        "es": "Solar serrano y radio comunitaria: solidez en altura",
+        "ar": "الطاقة الشمسية والراديو المجتمعي: ثبات في المرتفعات"
+      },
+      "summary": {
+        "en": "Highland mudslides sever mountain roads and mobile towers across Huehuetenango and Alta Verapaz while rural clinics need zero-gap power.",
+        "es": "Deslaves cortan caminos serranos y antenas en Huehuetenango y Alta Verapaz mientras clínicas rurales exigen luz estable.",
+        "ar": "تقطع الانهيارات الطرق الجبلية وأبراج الاتصال في المرتفعات بينما تحتاج العيادات إلى طاقة لا تنقطع."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Enabling Infrastructure is tracked among Guatemala's 4/9 context flags; solar battery packs and VHF radio hold remote valleys connected.",
+        "es": "Infraestructura integra 4/9 señales en Guatemala; baterías solares y radio VHF sostienen valles aislados.",
+        "ar": "تندرج البنية التحتية ضمن الإشارات الأربع؛ وتحفظ البطاريات الشمسية ولاسلكي VHF اتصال الأودية البعيدة."
+      },
+      "shadowTag": "Dependence",
+      "binding": {
+        "primary": "t_half",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "Rural clinic solar cold-packs, COLRED VHF community radios, and quetzal cash",
+          "es": "Baterías solares en clínicas, radios VHF comunitarias COLRED y efectivo en quetzales",
+          "ar": "بطاريات شمسية للعيادات ولاسلكي مجتمعي VHF ونقد بالكيتزال"
+        },
+        "safeguardChecklistIdx": 0
+      },
+      "atlasRefs": [
+        "SC-19",
+        "SC-20"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto tests a Cobán highland clinic running cold vaccine refrigerators on solar power while COLRED radio teams relay weather updates cleanly.",
+          "es": "Toto prueba una clínica rural en Cobán manteniendo vacunas frías con energía solar mientras radios COLRED informan clima.",
+          "ar": "يتفحص توتو عيادةً ريفية في كوبان تحفظ برودة اللقاحات بالطاقة الشمسية بينما تنقل أجهزة الراديو المحلية نشرات الطقس."
+        },
+        "totoLine": {
+          "en": "Toto: Solar clinic coolers & COLRED VHF worked steady.",
+          "es": "Toto: Frío solar y radios locales operaron firmes.",
+          "ar": "توتو: التبريد الشمسي وأجهزة الراديو صمدت."
+        },
+        "transcript": {
+          "en": "Toto tests a Cobán highland clinic running cold vaccine refrigerators on solar power while COLRED radio teams relay weather updates cleanly.",
+          "es": "Toto prueba una clínica rural en Cobán manteniendo vacunas frías con energía solar mientras radios COLRED informan clima.",
+          "ar": "يتفحص توتو عيادةً ريفية في كوبان تحفظ برودة اللقاحات بالطاقة الشمسية بينما تنقل أجهزة الراديو المحلية نشرات الطقس."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "App-locked bank kiosks and mobile-only clinic forms stall highland markets whenever landslide cuts isolate regional fiber trunks.",
+          "es": "Portales bancarios o médicos únicamente web bloquean mercados serranos cuando derrumbes cortan fibra regional.",
+          "ar": "تُعطل الخدمات المصرفية والصحية المعتمدة على الشبكة وحدها الأسواقَ الجبلية عند انقطاع الألياف بالانهيارات."
+        },
+        "transcript": {
+          "en": "App-locked bank kiosks and mobile-only clinic forms stall highland markets whenever landslide cuts isolate regional fiber trunks.",
+          "es": "Portales bancarios o médicos únicamente web bloquean mercados serranos cuando derrumbes cortan fibra regional.",
+          "ar": "تُعطل الخدمات المصرفية والصحية المعتمدة على الشبكة وحدها الأسواقَ الجبلية عند انقطاع الألياف بالانهيارات."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do Guatemalan aldeas keep maternal clinics, highland markets, and flood warnings active off-grid?",
+          "es": "¿Cómo mantienen aldeas guatemaltecas clínicas maternas, mercados y avisos activos sin internet?",
+          "ar": "كيف تحافظ القرى الغواتيمالية على عيادات الأمومة والأسواق والإنذارات عاملةً دون إنترنت؟"
+        },
+        "transcript": {
+          "en": "How do Guatemalan aldeas keep maternal clinics, highland markets, and flood warnings active off-grid?",
+          "es": "¿Cómo mantienen aldeas guatemaltecas clínicas maternas, mercados y avisos activos sin internet?",
+          "ar": "كيف تحافظ القرى الغواتيمالية على عيادات الأمومة والأسواق والإنذارات عاملةً دون إنترنت؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Equip rural puestos de salud with solar batteries and paper medical books.",
+              "es": "Dotar puestos rurales de salud con baterías solares e historiales en papel.",
+              "ar": "تجهيز النقاط الصحية الريفية ببطاريات شمسية ودفاتر طبية ورقية."
+            },
+            "light": "Fairness",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Maintain local COLRED community VHF radio repeaters independent of cell towers.",
+              "es": "Mantener repetidoras locales de radio VHF COLRED libres de antenas comerciales.",
+              "ar": "صيانة مكررات الراديو المجتمعية المستقلة عن أبراج الهاتف التجارية."
+            },
+            "light": "Capability",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Preserve physical Guatemalan quetzal cash and non-app pharmacy access across towns.",
+              "es": "Conservar billetes físicos en quetzales y atención directa sin app en farmacias.",
+              "ar": "الإبقاء على الأوراق النقدية والوصول الحضوري المباشر في الصيدليات."
+            },
+            "light": "Clarity",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Strengthening community radio repeaters and solar clinic batteries across highlands makes isolation safe through rainy months.",
+          "es": "Fortalecer repetidoras comunitarias y baterías solares rurales vuelve seguras las sierras en meses lluviosos.",
+          "ar": "يجعل تقوية مكررات الإذاعة المجتمعية وبطاريات العيادات الشمسية الجبالَ آمنةً في موسم الأمطار."
+        },
+        "actionCardTitle": {
+          "en": "Keep family health card, small quetzales & radio dry",
+          "es": "Guarda libreta médica, quetzales menores y radio FM secos",
+          "ar": "احتفظ بالبطاقة الصحية والكيتزالات الصغيرة والراديو جافاً"
+        },
+        "actionCardStep": {
+          "en": "Keep printed family immunization cards, small cash bills, drinking water, and a battery FM radio inside a waterproof pouch.",
+          "es": "Guarda cartillas médicas impresas, billetes pequeños, agua y radio FM a pilas en bolsa impermeable.",
+          "ar": "احفظ بطاقات التطعيم الورقية والفئات النقدية الصغيرة والمياه وراديو FM في كيس مقاوم للماء."
+        },
+        "pledgeLabel": {
+          "en": "I'll back rural solar clinics & community VHF radio",
+          "es": "Apoyaré clínicas solares rurales y radio VHF comunitaria",
+          "ar": "سأدعم العيادات الشمسية الريفية ولاسلكي المجتمعات VHF"
+        },
+        "transcript": {
+          "en": "Strengthening community radio repeaters and solar clinic batteries across highlands makes isolation safe through rainy months.",
+          "es": "Fortalecer repetidoras comunitarias y baterías solares rurales vuelve seguras las sierras en meses lluviosos.",
+          "ar": "يجعل تقوية مكررات الإذاعة المجتمعية وبطاريات العيادات الشمسية الجبالَ آمنةً في موسم الأمطار."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "INSIVUMEH rain advisories and INE municipal infrastructure mapping highlight off-grid community preparedness hubs nationwide today.",
+          "es": "Avisos INSIVUMEH y mapas INE señalan hoy dónde fortalecer centros rurales sin conexión continua.",
+          "ar": "تُحدد نشرات الأرصاد وخرائط البنية التحتية اليوم مواضعَ تعزيز الصمود الريفي غير المتصل."
+        },
+        "observedMetric": null,
+        "source": "INSIVUMEH Community Mountain Warnings",
+        "sourceUrl": "https://www.insivumeh.gob.gt/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "INSIVUMEH Community Mountain Warnings",
+          "url": "https://www.insivumeh.gob.gt/",
+          "note": "Helping alpine villages prepare battery kits ahead of tropical moisture."
+        },
+        {
+          "title": "INE Rural Utility & Community Access",
+          "url": "https://www.ine.gob.gt/",
+          "note": "Documenting municipal electricity and clinic access gaps across departments."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Guatemala civic & scholarly review",
+        "es": "Abierto a revisión cívica en Guatemala",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Guatemala"
+      },
+      "status": "review_open"
+    },
+    "epic": {
+      "id": "gtm-epic",
+      "door": "epic",
+      "icon": "eye",
+      "doorTitle": {
+        "en": "Transformative Powers",
+        "es": "Poderes Transformadores",
+        "ar": "قدرات تحولية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Maya Terrace Commons & INSIVUMEH Watch",
+        "es": "Saberes mayas, volcanes e INSIVUMEH",
+        "ar": "مراقبة البراكين وتضامن المرتفعات الغواتيمالية"
+      },
+      "chipTitle": {
+        "en": "Uplift coffee cooperatives, Maya women weavers, and youth calmly",
+        "es": "Impulsar cooperativas cafeteras, tejedoras mayas y jóvenes",
+        "ar": "تمكين تعاونيات البن والنساجات المايا والشباب بكرامة"
+      },
+      "title": {
+        "en": "Co-op & Weaver Guilds: dignified trade in every tongue",
+        "es": "Cooperativas y tejedoras: comercio digno plural",
+        "ar": "تعاونيات البن والنساجات: تجارة عادلة بكل لغة"
+      },
+      "summary": {
+        "en": "Coffee commodity brokers, automated credit portals, and tourist platforms shift rapidly across highlands without Maya or plain-Spanish transparency.",
+        "es": "Corredores de café, portales de crédito y plataformas turísticas cambian rápido sin claridad en idiomas mayas ni español sencillo.",
+        "ar": "تتبدل منصات البن والائتمان والسياحة سريعاً دون شفافية واضحة بلغات المايا أو بالإسبانية المبسطة."
+      },
+      "honestyLabel": "Possible soon",
+      "honestyNote": {
+        "en": "Guatemala shows 4/9 flags including Decision Agency; connecting agricultural co-ops and weavers directly with open tools protects fair livelihoods.",
+        "es": "Guatemala muestra 4 de 9 señales incluida Agencia; unir cooperativas agrarias y tejedoras con herramientas claras cuida el sustento.",
+        "ar": "ترصد غواتيمالا 4 من 9 إشارات تشمل وكالة القرار؛ ويصون ربط التعاونيات والنساجات بالأدوات الشفافة سبل العيش."
+      },
+      "shadowTag": "Control",
+      "binding": {
+        "primary": "p8_post_labor",
+        "secondary": "governance",
+        "dependencyLabel": {
+          "en": "Weaver & coffee cooperative sales tools plus plain Spanish/Maya recourse",
+          "es": "Herramientas cooperativas de venta más derecho claro de revisión en español e idiomas mayas",
+          "ar": "أدوات تسويق تعاونية مقترنة بحق مراجعة واضح بالإسبانية ولغات المايا"
+        },
+        "safeguardChecklistIdx": 4
+      },
+      "atlasRefs": [
+        "SC-09",
+        "SC-12"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto watches a Lake Atitlán Tz'utujil weaving guild and Huehuetenango coffee co-op audit fair export invoices directly in their own books.",
+          "es": "Toto ve a un gremio textil en Atitlán y una cooperativa en Huehuetenango verificar facturas claras en sus propios libros.",
+          "ar": "يشاهد توتو رابطة نسيج في أتيتلان وتعاونية بن في هويهويتينانغو تراجعان فواتير التصدير العادلة في دفاترهما مباشرة."
+        },
+        "totoLine": {
+          "en": "Toto: Direct co-op accounting kept fair margins home.",
+          "es": "Toto: Cuentas directas cuidaron márgenes locales.",
+          "ar": "توتو: المحاسبة المباشرة حفظت العوائد بالقرية."
+        },
+        "transcript": {
+          "en": "Toto watches a Lake Atitlán Tz'utujil weaving guild and Huehuetenango coffee co-op audit fair export invoices directly in their own books.",
+          "es": "Toto ve a un gremio textil en Atitlán y una cooperativa en Huehuetenango verificar facturas claras en sus propios libros.",
+          "ar": "يشاهد توتو رابطة نسيج في أتيتلان وتعاونية بن في هويهويتينانغو تراجعان فواتير التصدير العادلة في دفاترهما مباشرة."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Opaque intermediary broker pricing and Spanish-legalese loan apps leave smallholder coffee families guessing how prices dropped.",
+          "es": "Precios opacos de intermediarios y contratos bancarios complejos dejan a familias cafetaleras sin saber cómo bajó su pago.",
+          "ar": "تترك أسعار الوسطاء المبهمة وعقود القروض المعقدة أسرَ مزارعي البن دون معرفة سبب تراجع دخلهم."
+        },
+        "transcript": {
+          "en": "Opaque intermediary broker pricing and Spanish-legalese loan apps leave smallholder coffee families guessing how prices dropped.",
+          "es": "Precios opacos de intermediarios y contratos bancarios complejos dejan a familias cafetaleras sin saber cómo bajó su pago.",
+          "ar": "تترك أسعار الوسطاء المبهمة وعقود القروض المعقدة أسرَ مزارعي البن دون معرفة سبب تراجع دخلهم."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How can Maya weavers, small coffee farms, and urban youth steer technology instead of losing margin to middlemen?",
+          "es": "¿Cómo guían tejedoras mayas, cafetaleros y jóvenes la tecnología sin perder margen ante intermediarios?",
+          "ar": "كيف توجّه النساجات المايا ومزارعو البن والشباب التقنية بدلاً من خسارة العائد لصالح الوسطاء؟"
+        },
+        "transcript": {
+          "en": "How can Maya weavers, small coffee farms, and urban youth steer technology instead of losing margin to middlemen?",
+          "es": "¿Cómo guían tejedoras mayas, cafetaleros y jóvenes la tecnología sin perder margen ante intermediarios?",
+          "ar": "كيف توجّه النساجات المايا ومزارعو البن والشباب التقنية بدلاً من خسارة العائد لصالح الوسطاء؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Back direct weaver & coffee cooperative digital marketplaces controlled locally.",
+              "es": "Apoyar mercados digitales directos de tejedoras y café bajo control local.",
+              "ar": "دعم أسواق رقمية مباشرة لتعاونيات النسيج والبن تُدار محلياً."
+            },
+            "light": "Fairness",
+            "shadow": "Power"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Enforce plain explanation in Spanish and Maya tongues across loan & export platforms.",
+              "es": "Exigir explicación sencilla en español y lenguas mayas en crédito y exportación.",
+              "ar": "إلزام التفسير المبسط بالإسبانية ولغات المايا في التمويل ومنصات التصدير."
+            },
+            "light": "Clarity",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Expand rural solar micro-hydro and soil-diagnostics training in departmental schools.",
+              "es": "Ampliar formación técnica rural en energía solar, microhidráulica y suelos limpios.",
+              "ar": "توسيع التدريب الريفي في الطاقة الشمسية والمياه المصغرة وتشخيص التربة."
+            },
+            "light": "Capability",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Keeping tools transparent in Maya languages and putting accounting cleanly inside cooperatives keeps highland value with makers.",
+          "es": "Ofrecer herramientas claras en lenguas mayas y contabilidad directa en cooperativas conserva valor en el altiplano.",
+          "ar": "يُبقي توفير الأدوات الشفافة بلغات المايا والمحاسبة بيد التعاونيات القيمةَ داخل المرتفعات."
+        },
+        "actionCardTitle": {
+          "en": "Inspect open municipal farm & trade statistics at INE",
+          "es": "Consulta estadísticas agrarias y municipales abiertas en ine.gob.gt",
+          "ar": "اطلع على إحصاءات الزراعة والبلديات المفتوحة في INE"
+        },
+        "actionCardStep": {
+          "en": "Verify provincial demographic, livelihood, and agricultural baselines directly at Instituto Nacional de Estadística (ine.gob.gt).",
+          "es": "Verifica estadísticas provinciales de población, empleo y campo directamente en ine.gob.gt.",
+          "ar": "راجع الإحصاءات الإقليمية للسكان والعمل والزراعة مباشرة عبر المعهد الوطني للإحصاء ine.gob.gt."
+        },
+        "pledgeLabel": {
+          "en": "I'll back weaver & coffee co-ops with direct accounting",
+          "es": "Apoyaré cooperativas textiles y de café con cuentas claras",
+          "ar": "سأدعم تعاونيات النسيج والبن بالمحاسبة الشفافة"
+        },
+        "transcript": {
+          "en": "Keeping tools transparent in Maya languages and putting accounting cleanly inside cooperatives keeps highland value with makers.",
+          "es": "Ofrecer herramientas claras en lenguas mayas y contabilidad directa en cooperativas conserva valor en el altiplano.",
+          "ar": "يُبقي توفير الأدوات الشفافة بلغات المايا والمحاسبة بيد التعاونيات القيمةَ داخل المرتفعات."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Possible soon",
+        "reason": {
+          "en": "INE national census series and INSIVUMEH highland climate forecasts assist coffee co-ops across all twenty-two departments today.",
+          "es": "Series INE y previsiones climáticas INSIVUMEH ayudan hoy a cooperativas en los veintidós departamentos.",
+          "ar": "تدعم سلاسل الإحصاء وتوقعات الأرصاد اليوم تعاونيات المزارعين والحرفيين في جميع المقاطعات."
+        },
+        "observedMetric": null,
+        "source": "INE Agricultural & Household Census Data",
+        "sourceUrl": "https://www.ine.gob.gt/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "INE Agricultural & Household Census Data",
+          "url": "https://www.ine.gob.gt/",
+          "note": "Providing transparent municipal baselines empowering cooperative negotiation."
+        },
+        {
+          "title": "INSIVUMEH Highland Coffee & Frost Outlooks",
+          "url": "https://www.insivumeh.gob.gt/",
+          "note": "Equipping coffee cooperatives with timely rainfall and cold-front advisories."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Guatemala civic & scholarly review",
+        "es": "Abierto a revisión cívica en Guatemala",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Guatemala"
+      },
+      "status": "review_open"
+    },
+    "movie": {
+      "id": "gtm-movie",
+      "door": "movie",
+      "icon": "frame",
+      "doorTitle": {
+        "en": "Culture & Creativity",
+        "es": "Cultura y Creatividad",
+        "ar": "الثقافة والإبداع"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Maya Terrace Commons & INSIVUMEH Watch",
+        "es": "Saberes mayas, volcanes e INSIVUMEH",
+        "ar": "مراقبة البراكين وتضامن المرتفعات الغواتيمالية"
+      },
+      "chipTitle": {
+        "en": "Safeguard 22 Maya languages, Xinca, Garífuna & textile Huipil weavers",
+        "es": "Cuidar 22 lenguas mayas, xinca, garífuna y huipiles",
+        "ar": "حفظ لغات المايا الاثنتين والعشرين والغاريفونا ونسج الهويبيل"
+      },
+      "title": {
+        "en": "Twenty-Two Maya Tongues & Huipil Codex: named art",
+        "es": "Veintidós lenguas mayas y huipiles: arte con autoría",
+        "ar": "اثنتان وعشرون لغة ماياوية وهويبيل: فن مسند لأهله"
+      },
+      "summary": {
+        "en": "Generic generators overwrite K'iche', Kaqchikel, Q'eqchi', Mam, Xinca, and Garífuna heritage while copying sacred highland Huipil weaves uncredited.",
+        "es": "Generadores borran k'iche', kaqchikel, q'eqchi', mam, xinca y garífuna y copian huipiles sagrados sin crédito.",
+        "ar": "تُهمّش الأدوات العامة لغات الكيشي والكاكشيكيل والمام والغاريفونا وتنسخ منسوجات الهويبيل المقدسة دون إسناد."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Master Maya women weavers across Guatemala encode living municipal astronomy, cosmology, and community history right inside woven Huipiles.",
+        "es": "Maestras tejedoras mayas codifican historia comunitaria, astronomía y legado vivo dentro de cada huipil tejido a mano.",
+        "ar": "تُدوّن نسّاجات المايا في غواتيمالا تاريخ المجتمعات والفلك والتراث الحي داخل كل ثوب هويبيل منسوج يدوياً."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "discernment",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "Collective municipal weaver attribution anchored in official INE linguistic census",
+          "es": "Atribución textil colectiva municipal anclada en censos lingüísticos del INE",
+          "ar": "إسناد جماعي لروابط النسّاجات بالقرى مرتكز على إحصاءات اللغات الرسمية"
+        },
+        "safeguardChecklistIdx": 2
+      },
+      "atlasRefs": [
+        "SC-17",
+        "SC-18"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto listens as a Chichicastenango Kaqchikel elder explains geometric mountain symbols on a woven blouse credited strictly to her town's guild.",
+          "es": "Toto escucha a una tejedora kaqchikel explicar símbolos en su huipil con atribución estricta al gremio de su municipio.",
+          "ar": "يستمع توتو إلى نساجة كاكشيكيلية تشرح الرموز الهندسية الجبلية في ثوبها الموثق باسم رابطة بلدتها."
+        },
+        "totoLine": {
+          "en": "Toto: Maya weaving guilds & tongues credited strictly.",
+          "es": "Toto: Gremios textiles y lenguas mayas acreditados.",
+          "ar": "توتو: روابط النسج واللغات الماياوية موثقة بأمانة."
+        },
+        "transcript": {
+          "en": "Toto listens as a Chichicastenango Kaqchikel elder explains geometric mountain symbols on a woven blouse credited strictly to her town's guild.",
+          "es": "Toto escucha a una tejedora kaqchikel explicar símbolos en su huipil con atribución estricta al gremio de su municipio.",
+          "ar": "يستمع توتو إلى نساجة كاكشيكيلية تشرح الرموز الهندسية الجبلية في ثوبها الموثق باسم رابطة بلدتها."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Automated fast-fashion sites scrape photographs of ceremonial Nebaj and Comalapa Huipiles cleanly stripped of community permission.",
+          "es": "Sitios rápidos de moda copian huipiles ceremoniales de Nebaj o Comalapa sin permiso ni mención de sus autoras.",
+          "ar": "تستغل مواقع أزياء سريعة صور منسوجات نيباه وكومالابا الاحتفالية دون إذن صانعاتها أو ذكر أسمائهن."
+        },
+        "transcript": {
+          "en": "Automated fast-fashion sites scrape photographs of ceremonial Nebaj and Comalapa Huipiles cleanly stripped of community permission.",
+          "es": "Sitios rápidos de moda copian huipiles ceremoniales de Nebaj o Comalapa sin permiso ni mención de sus autoras.",
+          "ar": "تستغل مواقع أزياء سريعة صور منسوجات نيباه وكومالابا الاحتفالية دون إذن صانعاتها أو ذكر أسمائهن."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How can Guatemala protect twenty-two Maya languages, Garífuna drums, and ceremonial Huipil weavers collectively?",
+          "es": "¿Cómo protege Guatemala veintidós lenguas mayas, tambores garífunas y tejedoras de huipiles colectivamente?",
+          "ar": "كيف تحمي غواتيمالا اللغات الماياوية الاثنتين والعشرين وإيقاعات الغاريفونا ونسّاجات الهويبيل جماعياً؟"
+        },
+        "transcript": {
+          "en": "How can Guatemala protect twenty-two Maya languages, Garífuna drums, and ceremonial Huipil weavers collectively?",
+          "es": "¿Cómo protege Guatemala veintidós lenguas mayas, tambores garífunas y tejedoras de huipiles colectivamente?",
+          "ar": "كيف تحمي غواتيمالا اللغات الماياوية الاثنتين والعشرين وإيقاعات الغاريفونا ونسّاجات الهويبيل جماعياً؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Enforce collective attribution and prior village consent on ceremonial textiles.",
+              "es": "Exigir atribución colectiva y consentimiento previo aldeano en textiles ceremoniales.",
+              "ar": "إلزام الإسناد الجماعي والموافقة القروية المسبقة في المنسوجات الاحتفالية."
+            },
+            "light": "Fairness",
+            "shadow": "Control"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Anchor bilingual mother-tongue planning in open municipal counts at ine.gob.gt.",
+              "es": "Basar educación bilingüe y cultural en cifras lingüísticas abiertas de ine.gob.gt.",
+              "ar": "ترسيخ التخطيط التعليمي ثنائي اللغة في بيانات ine.gob.gt المفتوحة."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Preserve local municipal textile museums, wooden marimba scores, and oral tapes offline.",
+              "es": "Conservar museos textiles locales, partituras de marimba y grabaciones fuera de nube.",
+              "ar": "حفظ متاحف النسيج البلدية ونوتات الماريمبا والتسجيلات محلياً."
+            },
+            "light": "Wisdom",
+            "shadow": "Dependence"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Recognizing ceremonial Maya Huipiles as collective intellectual heritage keeps culture anchored in real weaver families.",
+          "es": "Reconocer los huipiles ceremoniales mayas como patrimonio intelectual colectivo mantiene vivo el legado en familias tejedoras.",
+          "ar": "يُبقي الاعتراف بأثواب الهويبيل كتراث فكري جماعي الثقافةَ راسخةً في أسر النسّاجات."
+        },
+        "actionCardTitle": {
+          "en": "Check open Maya, Garífuna & Xinca counts at INE",
+          "es": "Consulta censos de lenguas mayas, xinca y garífuna en INE",
+          "ar": "اطلع على إحصاءات لغات المايا والغاريفونا والزينكا في INE"
+        },
+        "actionCardStep": {
+          "en": "Explore official municipal linguistic and cultural demographics transparently at Instituto Nacional de Estadística (ine.gob.gt).",
+          "es": "Explora estadísticas oficiales de comunidades lingüísticas en los veintidós departamentos en ine.gob.gt.",
+          "ar": "تصفح الإحصاءات الرسمية للمجتمعات اللغوية عبر المقاطعات في ine.gob.gt."
+        },
+        "pledgeLabel": {
+          "en": "I'll uphold collective weaver rights & Maya tongues",
+          "es": "Defenderé derechos colectivos de tejedoras y lenguas mayas",
+          "ar": "سأصون الحقوق الجماعية للنسّاجات واللغات الماياوية"
+        },
+        "transcript": {
+          "en": "Recognizing ceremonial Maya Huipiles as collective intellectual heritage keeps culture anchored in real weaver families.",
+          "es": "Reconocer los huipiles ceremoniales mayas como patrimonio intelectual colectivo mantiene vivo el legado en familias tejedoras.",
+          "ar": "يُبقي الاعتراف بأثواب الهويبيل كتراث فكري جماعي الثقافةَ راسخةً في أسر النسّاجات."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "INE publishes disaggregated departmental counts supporting Maya, Xinca, and Garífuna bilingual cultural rights across Guatemala today.",
+          "es": "El INE publica hoy censos desagregados que respaldan derechos culturales bilingües maya, xinca y garífuna.",
+          "ar": "ينشر المعهد الوطني للإحصاء اليوم إحصاءات مفصلة تدعم الحقوق الثقافية واللغوية للجميع."
+        },
+        "observedMetric": null,
+        "source": "INE Linguistic & Cultural Demographics",
+        "sourceUrl": "https://www.ine.gob.gt/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "INE Linguistic & Cultural Demographics",
+          "url": "https://www.ine.gob.gt/",
+          "note": "Sustaining transparent departmental counts across 22 Maya linguistic communities."
+        },
+        {
+          "title": "INSIVUMEH Historic Place & Volcano Names",
+          "url": "https://www.insivumeh.gob.gt/",
+          "note": "Honoring indigenous geographical names across highlands and Pacific slopes."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Guatemala civic & scholarly review",
+        "es": "Abierto a revisión cívica en Guatemala",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Guatemala"
+      },
+      "status": "review_open"
+    },
+    "world": {
+      "id": "gtm-world",
+      "door": "world",
+      "icon": "lamp",
+      "doorTitle": {
+        "en": "Public Good",
+        "es": "Bien Público",
+        "ar": "الصالح العام"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Maya Terrace Commons & INSIVUMEH Watch",
+        "es": "Saberes mayas, volcanes e INSIVUMEH",
+        "ar": "مراقبة البراكين وتضامن المرتفعات الغواتيمالية"
+      },
+      "chipTitle": {
+        "en": "Protect community pine forests, active volcanoes, and rain ravines",
+        "es": "Bosques comunitarios, volcanes activos y barrancas seguras",
+        "ar": "حماية غابات المجتمع والبراكين النشطة وأودية السيول باستعداد"
+      },
+      "title": {
+        "en": "Volcano, Community Forest & Ravine Shield: steady slopes",
+        "es": "Volcanes y bosques comunales: laderas firmes",
+        "ar": "درع البراكين والغابات المجتمعية: ثبات السفوح الجبلية"
+      },
+      "summary": {
+        "en": "Tropical hurricanes soak ash-laden slopes on Volcán de Fuego and Santiaguito, unleashing fast river lahars toward lowland towns.",
+        "es": "Huracanes saturan laderas con ceniza en Fuego y Santiaguito desatando lahares veloces hacia pueblos bajos.",
+        "ar": "تُشبع الأعاصير السفوح المغطاة بالرماد في البراكين، فتطلق تدفقات طينية سريعة نحو بلدات السهول."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Highland Indigenous communal forests like Totonicapán act as proven living water towers while COLRED & INSIVUMEH track lahars.",
+        "es": "Bosques comunales como los de Totonicapán actúan como torres vivas de agua mientras COLRED e INSIVUMEH vigilan lahares.",
+        "ar": "تعمل غابات المرتفعات المجتمعية مثل توتونيكابان كأبراج مياه حية بينما يراقب الخبراء والأهالي التدفقات."
+      },
+      "shadowTag": "Power",
+      "binding": {
+        "primary": "governance",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "Protected communal highland pine-oak forests paired with COLRED lahar bells",
+          "es": "Bosques comunales protegidos junto a campanas, radios COLRED y sensores INSIVUMEH",
+          "ar": "غابات جماعية محمية مقترنة بأجراس الإنذار واللاسلكي ومجسات الأرصاد"
+        },
+        "safeguardChecklistIdx": 3
+      },
+      "atlasRefs": [
+        "SC-19",
+        "SC-21"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto watches Totonicapán communal forest guardians walk watershed springs calmly alongside INSIVUMEH ravine storm sirens.",
+          "es": "Toto ve a guardabosques comunales en Totonicapán vigilar manantiales en calma junto a sirenas pluviales INSIVUMEH.",
+          "ar": "يشاهد توتو حراس الغابات المجتمعية في توتونيكابان يتفقدون ينابيع المياه بهدوء بجانب صفارات التحذير من السيول."
+        },
+        "totoLine": {
+          "en": "Toto: Communal forests & ravine bells held slopes.",
+          "es": "Toto: Bosques comunales y sirenas cuidaron laderas.",
+          "ar": "توتو: الغابات المجتمعية والصفارات حفظت السفوح."
+        },
+        "transcript": {
+          "en": "Toto watches Totonicapán communal forest guardians walk watershed springs calmly alongside INSIVUMEH ravine storm sirens.",
+          "es": "Toto ve a guardabosques comunales en Totonicapán vigilar manantiales en calma junto a sirenas pluviales INSIVUMEH.",
+          "ar": "يشاهد توتو حراس الغابات المجتمعية في توتونيكابان يتفقدون ينابيع المياه بهدوء بجانب صفارات التحذير من السيول."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Unchecked logging above steep urban ravines and blocked lahar alerts choke drainage pipes beneath bridges within minutes.",
+          "es": "Tala en cabeceras de barrancas y alertas bloqueadas saturan puentes y desagües urbanos en cuestión de minutos.",
+          "ar": "يُغرق القطع الجائر عند أعالي الأودية وانسداد الإنذارات المصارفَ تحت الجسور خلال دقائق."
+        },
+        "transcript": {
+          "en": "Unchecked logging above steep urban ravines and blocked lahar alerts choke drainage pipes beneath bridges within minutes.",
+          "es": "Tala en cabeceras de barrancas y alertas bloqueadas saturan puentes y desagües urbanos en cuestión de minutos.",
+          "ar": "يُغرق القطع الجائر عند أعالي الأودية وانسداد الإنذارات المصارفَ تحت الجسور خلال دقائق."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do Guatemala's highland communal forests and COLRED ravine teams defend downstream cities together?",
+          "es": "¿Cómo defienden bosques comunales altos y equipos COLRED en barrancas las ciudades río abajo?",
+          "ar": "كيف تدافع الغابات المجتمعية وفرق الأودية عن المدن الواقعة عند مصب الأنهار معاً؟"
+        },
+        "transcript": {
+          "en": "How do Guatemala's highland communal forests and COLRED ravine teams defend downstream cities together?",
+          "es": "¿Cómo defienden bosques comunales altos y equipos COLRED en barrancas las ciudades río abajo?",
+          "ar": "كيف تدافع الغابات المجتمعية وفرق الأودية عن المدن الواقعة عند مصب الأنهار معاً؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Recognize and strengthen highland communal pine-oak forest guardians protecting water.",
+              "es": "Reconocer y apoyar bosques comunales altos que retienen lluvias y manantiales.",
+              "ar": "دعم حراس الغابات الصنوبرية المجتمعية في المرتفعات الحافظة للأمطار والينابيع."
+            },
+            "light": "Foresight",
+            "shadow": "Power"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Keep ravine lahar sirens, bridges, and radio beacons solar-battery backed.",
+              "es": "Equipar sirenas de lahar, puentes y radios de barranca con batería solar propia.",
+              "ar": "تزويد صفارات الانهيارات والجسور ومكررات الراديو ببطاريات شمسية مستقلة."
+            },
+            "light": "Capability",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Deliver INSIVUMEH storm and eruption alerts promptly in Maya languages and Spanish.",
+              "es": "Difundir alertas INSIVUMEH con prontitud en idiomas mayas y español por radio.",
+              "ar": "بث تحذيرات الأرصاد والبراكين فوراً عبر الإذاعة بلغات المايا والإسبانية."
+            },
+            "light": "Clarity",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Respecting Totonicapán-style communal watershed care alongside solar lahar sirens stabilizes mountains from peaks to Pacific ports.",
+          "es": "Respetar el cuidado comunal de cuencas junto a sirenas solares estabiliza montañas desde cumbres hasta costas.",
+          "ar": "يُثبت احترام الرعاية المجتمعية للأحواض بجانب الصفارات الشمسية استقرارَ الجبال من القمم إلى السواحل."
+        },
+        "actionCardTitle": {
+          "en": "Follow active volcano & rain bulletins on INSIVUMEH",
+          "es": "Consulta volcanes, lahares y sismos reales en insivumeh.gob.gt",
+          "ar": "تابع نشرات البراكين والأمطار والزلازل في INSIVUMEH"
+        },
+        "actionCardStep": {
+          "en": "Check daily seismic, volcanic, and tropical storm watches directly at insivumeh.gob.gt during wet seasons.",
+          "es": "Revisa avisos diarios sísmicos, volcánicos y de tormenta tropical directamente en insivumeh.gob.gt.",
+          "ar": "راجع النشرات اليومية للزلازل والبراكين والعواصف الاستوائية مباشرة في insivumeh.gob.gt."
+        },
+        "pledgeLabel": {
+          "en": "I'll back communal watershed forests & solar sirens",
+          "es": "Apoyaré bosques comunales de agua y sirenas solares",
+          "ar": "سأدعم غابات الأحواض المجتمعية والصفارات الشمسية"
+        },
+        "transcript": {
+          "en": "Respecting Totonicapán-style communal watershed care alongside solar lahar sirens stabilizes mountains from peaks to Pacific ports.",
+          "es": "Respetar el cuidado comunal de cuencas junto a sirenas solares estabiliza montañas desde cumbres hasta costas.",
+          "ar": "يُثبت احترام الرعاية المجتمعية للأحواض بجانب الصفارات الشمسية استقرارَ الجبال من القمم إلى السواحل."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "INSIVUMEH maintains public volcanic, meteorological, and hydrological alerts supporting municipal civil-defense desks today.",
+          "es": "El INSIVUMEH mantiene hoy alertas volcánicas, climáticas e hidrológicas públicas apoyando municipios.",
+          "ar": "تواصل هيئة الأرصاد الجيوفيزيائية اليوم بث تحذيرات البراكين والطقس والمياه دعماً للبلديات."
+        },
+        "observedMetric": null,
+        "source": "INSIVUMEH Lahar & Basin Hydrology Bulletins",
+        "sourceUrl": "https://www.insivumeh.gob.gt/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "INSIVUMEH Lahar & Basin Hydrology Bulletins",
+          "url": "https://www.insivumeh.gob.gt/",
+          "note": "Guarding mountain valleys against volcanic mudflows and hurricane saturation."
+        },
+        {
+          "title": "INE Highland Watershed & Municipal Profiles",
+          "url": "https://www.ine.gob.gt/",
+          "note": "Tracking communal water stewardship infrastructure across highland towns."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Guatemala civic & scholarly review",
+        "es": "Abierto a revisión cívica en Guatemala",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Guatemala"
+      },
+      "status": "review_open"
+    }
+  }
+}
