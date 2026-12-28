@@ -1,64 +1,64 @@
 {
   "classification": "CLASS: SYNTHETIC_EXPERIMENT_SIMULATION",
-  "archetype_key": "archetype_c",
+  "archetype_key": "archetype_b",
   "llm_calls_used": 0,
   "cliff_airgap_hour": 120,
-  "best_t_half_hours": 336,
-  "worst_t_half_hours": 336,
+  "best_t_half_hours": 27,
+  "worst_t_half_hours": 25,
   "sweep": [
     {
       "airgap_hour": 2,
-      "t_half_crossing_hours": 336,
-      "t_critical_crossing_hours": 336,
-      "day_14_residual": 0.6719
+      "t_half_crossing_hours": 27,
+      "t_critical_crossing_hours": 61,
+      "day_14_residual": 0.0277
     },
     {
       "airgap_hour": 6,
-      "t_half_crossing_hours": 336,
-      "t_critical_crossing_hours": 336,
-      "day_14_residual": 0.6719
+      "t_half_crossing_hours": 27,
+      "t_critical_crossing_hours": 61,
+      "day_14_residual": 0.0277
     },
     {
       "airgap_hour": 12,
-      "t_half_crossing_hours": 336,
-      "t_critical_crossing_hours": 336,
-      "day_14_residual": 0.6719
+      "t_half_crossing_hours": 27,
+      "t_critical_crossing_hours": 61,
+      "day_14_residual": 0.0277
     },
     {
       "airgap_hour": 18,
-      "t_half_crossing_hours": 336,
-      "t_critical_crossing_hours": 336,
-      "day_14_residual": 0.6719
+      "t_half_crossing_hours": 27,
+      "t_critical_crossing_hours": 61,
+      "day_14_residual": 0.0277
     },
     {
       "airgap_hour": 24,
-      "t_half_crossing_hours": 336,
-      "t_critical_crossing_hours": 336,
-      "day_14_residual": 0.6719
+      "t_half_crossing_hours": 27,
+      "t_critical_crossing_hours": 61,
+      "day_14_residual": 0.0277
     },
     {
       "airgap_hour": 36,
-      "t_half_crossing_hours": 336,
-      "t_critical_crossing_hours": 336,
-      "day_14_residual": 0.6719
+      "t_half_crossing_hours": 25,
+      "t_critical_crossing_hours": 61,
+      "day_14_residual": 0.0277
     },
     {
       "airgap_hour": 48,
-      "t_half_crossing_hours": 336,
-      "t_critical_crossing_hours": 336,
-      "day_14_residual": 0.6719
+      "t_half_crossing_hours": 25,
+      "t_critical_crossing_hours": 61,
+      "day_14_residual": 0.0277
     },
     {
       "airgap_hour": 72,
-      "t_half_crossing_hours": 336,
-      "t_critical_crossing_hours": 336,
-      "day_14_residual": 0.6719
+      "t_half_crossing_hours": 25,
+      "t_critical_crossing_hours": 57,
+      "day_14_residual": 0.0277
     },
     {
       "airgap_hour": 120,
-      "t_half_crossing_hours": 336,
-      "t_critical_crossing_hours": 336,
-      "day_14_residual": 0.6719
+      "t_half_crossing_hours": 25,
+      "t_critical_crossing_hours": 57,
+      "day_14_residual": 0.0277
     }
   ]
 }
