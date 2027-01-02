@@ -1,0 +1,971 @@
+{
+  "iso": "MWI",
+  "countryName": "Malawi",
+  "countryTradition": {
+    "traditionLabel": {
+      "en": "Mulanje Cedars, Lake Bwato Sanctuaries & Dedza Clay",
+      "es": "Cedros de Mulanje, canoas bwato y alfarería de Dedza",
+      "ar": "أرز مولانجي وقوارب بواتو وفخار ديدزا"
+    },
+    "era": "living",
+    "originRegion": {
+      "en": "Malawi",
+      "es": "Malaui",
+      "ar": "مالاوي"
+    },
+    "originNote": {
+      "en": "Malawi connects Lake Malawi bwato dugout fisheries, Mount Mulanje cypress watersheds, and Dedza clay-brick guilds with NSO Malawi and WHO.",
+      "es": "Malaui une canoas pesqueras bwato en el lago Malaui, bosques de cedro en Mulanje y alfarería de Dedza con NSO y OMS.",
+      "ar": "تجمع مالاوي قوارب صيد بواتو في بحيرة مالاوي وغابات أرز جبل مولانجي وفخار ديدزا مع مكتب الإحصاء الوطني والصحة."
+    },
+    "sources": [
+      {
+        "title": "National Statistical Office of Malawi (NSO)",
+        "url": "https://www.nsomalawi.mw/",
+        "note": "Publishing national census, food prices, agriculture, and district household surveys."
+      },
+      {
+        "title": "WHO Malawi Health Overview",
+        "url": "https://www.who.int/countries/mwi",
+        "note": "Supporting rural health center cold chains, cyclone clinic recovery, and safe water."
+      }
+    ]
+  },
+  "domains": {
+    "mysteries": {
+      "id": "mwi-mysteries",
+      "door": "mysteries",
+      "icon": "chalkboard",
+      "doorTitle": {
+        "en": "Open Problems",
+        "es": "Problemas Abiertos",
+        "ar": "مشكلات مفتوحة"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Mulanje Cedars, Lake Bwato Sanctuaries & Dedza Clay",
+        "es": "Cedros de Mulanje, canoas bwato y alfarería de Dedza",
+        "ar": "أرز مولانجي وقوارب بواتو وفخار ديدزا"
+      },
+      "chipTitle": {
+        "en": "Verify Shire floods, cyclones & stats via NSO Malawi",
+        "es": "Validar crecidas del Shire, ciclones y datos vía NSO",
+        "ar": "التحقق من فيضان شاير والأعاصير والإحصاء عبر NSO"
+      },
+      "title": {
+        "en": "Lower Shire Floods & Lake Malawi: gauges first",
+        "es": "Crecidas del bajo Shire y lago Malaui: medición directa",
+        "ar": "فيضان نهر شاير وبحيرة مالاوي: القياس أولاً"
+      },
+      "summary": {
+        "en": "Intense tropical cyclones crossing Blantyre-Mulanje hills into the Lower Shire valley demand clear, fast verified information.",
+        "es": "Ciclones intensos sobre montes de Blantyre y Mulanje hacia el valle del bajo Shire exigen información clara y fiable.",
+        "ar": "تتطلب الأعاصير المدارية العابرة لتلال بلانتاير ومولانجي نحو وادي شاير السفلي بياناتٍ وإحصاءاتٍ واضحة وموثوقة."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Regional Coverage (1 of 4 baseline pillars tracked in Malawi); comprehensive empirical readiness awaits testing.",
+        "es": "Cobertura regional (1 de 4 pilares base observados en Malaui); la evaluación integral aguarda pruebas.",
+        "ar": "تغطية إقليمية (ركيزة واحدة من أربع في مالاوي)؛ والتقييم التجريبي الشامل ينتظر الدراسة الكاملة."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "discernment",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "NSO official baselines paired with WHO alerts & valley gauges",
+          "es": "Tablas oficiales nsomalawi.mw junto a avisos OMS y reglas del Shire",
+          "ar": "بيانات nsomalawi.mw الرسمية مع تنبيهات الصحة ومقاييس وادي شاير"
+        },
+        "safeguardChecklistIdx": 2
+      },
+      "atlasRefs": [
+        "SC-06",
+        "SC-14"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto listens near Chikwawa as a village monitor pairs NSO district facts on nsomalawi.mw with painted Shire bridge markers cleanly.",
+          "es": "Toto escucha cerca de Chikwawa unir cifras en nsomalawi.mw con marcas pintadas en puentes del Shire sin confusión.",
+          "ar": "يستمع توتو قرب تشيكواوا إلى مراقبٍ يطابق جداول nsomalawi.mw مع علامات جسر نهر شاير ونشرة التشيتشيوا."
+        },
+        "totoLine": {
+          "en": "Toto: Shire gauge & Chichewa radio alert matched.",
+          "es": "Toto: Regla del Shire y radio chichewa coincidieron.",
+          "ar": "توتو: تطابق مقياس نهر شاير مع إذاعة التشيتشيوا بوضوح."
+        },
+        "transcript": {
+          "en": "Toto listens near Chikwawa as a village monitor pairs NSO district facts on nsomalawi.mw with painted Shire bridge markers cleanly.",
+          "es": "Toto escucha cerca de Chikwawa unir cifras en nsomalawi.mw con marcas pintadas en puentes del Shire sin confusión.",
+          "ar": "يستمع توتو قرب تشيكواوا إلى مراقبٍ يطابق جداول nsomalawi.mw مع علامات جسر نهر شاير ونشرة التشيتشيوا."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Recycled cyclone mudslide footage jumps across phone groups before households check Chikwawa bridge markers or nsomalawi.mw.",
+          "es": "Videos viejos de deslizamientos saltan por grupos móviles antes de revisar puentes de Chikwawa o nsomalawi.mw.",
+          "ar": "تنتشر مقاطع قديمة لانزلاقات الأعاصير عبر الهواتف قبل مراجعة قياسات الجسور أو nsomalawi.mw."
+        },
+        "transcript": {
+          "en": "Recycled cyclone mudslide footage jumps across phone groups before households check Chikwawa bridge markers or nsomalawi.mw.",
+          "es": "Videos viejos de deslizamientos saltan por grupos móviles antes de revisar puentes de Chikwawa o nsomalawi.mw.",
+          "ar": "تنتشر مقاطع قديمة لانزلاقات الأعاصير عبر الهواتف قبل مراجعة قياسات الجسور أو nsomalawi.mw."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do Lower Shire maize growers, Monkey Bay lake boats, and Karonga clinics confirm storm winds and facts calmly?",
+          "es": "¿Cómo comprueban maiceros del bajo Shire, barqueros de Monkey Bay y clínicas de Karonga lluvias y cifras reales?",
+          "ar": "كيف يتحقق مزارعو شاير وقوارب مونكي باي وعيادات كارونغا من العواصف والأرقام الرسمية بهدوء؟"
+        },
+        "transcript": {
+          "en": "How do Lower Shire maize growers, Monkey Bay lake boats, and Karonga clinics confirm storm winds and facts calmly?",
+          "es": "¿Cómo comprueban maiceros del bajo Shire, barqueros de Monkey Bay y clínicas de Karonga lluvias y cifras reales?",
+          "ar": "كيف يتحقق مزارعو شاير وقوارب مونكي باي وعيادات كارونغا من العواصف والأرقام الرسمية بهدوء؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Anchor national census, food-price, crop, and district household statistics openly at nsomalawi.mw.",
+              "es": "Basar estadísticas oficiales de censos, precios alimentarios, cultivos y distritos en nsomalawi.mw.",
+              "ar": "الاعتماد في بيانات التعداد وأسعار الغذاء والمحاصيل والأسر على المنصة المفتوحة nsomalawi.mw."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Cross-verify flood-zone clinic cold chains, sanitation, and safe drinking water at who.int/countries/mwi.",
+              "es": "Contrastar frío clínico tras crecidas, saneamiento y agua segura directamente en who.int/countries/mwi.",
+              "ar": "مطابقة جاهزية العيادات بعد السيول والصرف وسلامة مياه الشرب عبر who.int/countries/mwi."
+            },
+            "light": "Wisdom",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Preserve town radio bulletins in Chichewa, Chitumbuka, Chiyao, and English beside river gauge posts.",
+              "es": "Conservar avisos radiales en chichewa, chitumbuka, chiyao e inglés junto a reglas pintadas en puentes.",
+              "ar": "صون النشرات الإذاعية بالتشيتشيوا والتشيتومبوكا والتشياو والإنجليزية مع مقاييس الجسور."
+            },
+            "light": "Foresight",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "NSO data paired with Chichewa-Chitumbuka community radio and Shire bridge posts turns storm alarms into rapid collective safety.",
+          "es": "Datos NSO junto a radio en chichewa y chitumbuka más reglas del Shire transforman alertas en cuidado vecinal.",
+          "ar": "يحوّل اقتران بيانات nsomalawi.mw بالإذاعات المحلية ومقاييس شاير الإنذاراتِ إلى سلامة جماعية."
+        },
+        "actionCardTitle": {
+          "en": "Check NSO Malawi & WHO health advisories",
+          "es": "Consulta cifras en nsomalawi.mw y avisos OMS",
+          "ar": "راجع جداول NSO مالاوي وتنبيهات الصحة"
+        },
+        "actionCardStep": {
+          "en": "Verify district household and price indicators at nsomalawi.mw alongside clinic readiness on who.int/countries/mwi.",
+          "es": "Verifica cifras distritales y precios en nsomalawi.mw junto a salud en who.int/countries/mwi.",
+          "ar": "تحقق من مؤشرات المناطق والأسعار في nsomalawi.mw وجاهزية العيادات في who.int/countries/mwi."
+        },
+        "pledgeLabel": {
+          "en": "I'll verify floods & prices via NSO & bridge gauges",
+          "es": "Confirmaré crecidas y precios vía NSO y puentes",
+          "ar": "سأتحقق من الفيضان والأسعار عبر NSO والمقاييس"
+        },
+        "transcript": {
+          "en": "NSO data paired with Chichewa-Chitumbuka community radio and Shire bridge posts turns storm alarms into rapid collective safety.",
+          "es": "Datos NSO junto a radio en chichewa y chitumbuka más reglas del Shire transforman alertas en cuidado vecinal.",
+          "ar": "يحوّل اقتران بيانات nsomalawi.mw بالإذاعات المحلية ومقاييس شاير الإنذاراتِ إلى سلامة جماعية."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "NSO Malawi provincial survey teams, Shire civil-protection monitors, and Chichewa-Tumbuka community broadcasters inform towns today.",
+          "es": "Equipos del NSO Malaui, comités del Shire y radios en chichewa y tumbuka informan con puntualidad hoy.",
+          "ar": "تعمل فرق مسح NSO مالاوي ولجان وادي شاير والإذاعات المجتمعية على البث الدقيق اليوم."
+        },
+        "observedMetric": null,
+        "source": "NSO Malawi National Statistics",
+        "sourceUrl": "https://www.nsomalawi.mw/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "NSO Malawi National Statistics",
+          "url": "https://www.nsomalawi.mw/",
+          "note": "Publishing district agricultural yields, inflation, and demographic surveys."
+        },
+        {
+          "title": "WHO Malawi Cyclone & Water Alerts",
+          "url": "https://www.who.int/countries/mwi",
+          "note": "Supporting flood-safe boreholes, clinic readiness, and cholera response."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Malawi civic & scholarly review",
+        "es": "Abierto a revisión cívica en Malawi",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Malawi"
+      },
+      "status": "review_open"
+    },
+    "gadgets": {
+      "id": "mwi-gadgets",
+      "door": "gadgets",
+      "icon": "pocket",
+      "doorTitle": {
+        "en": "Everyday Technologies",
+        "es": "Tecnologías Cotidianas",
+        "ar": "تقنيات يومية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Mulanje Cedars, Lake Bwato Sanctuaries & Dedza Clay",
+        "es": "Cedros de Mulanje, canoas bwato y alfarería de Dedza",
+        "ar": "أرز مولانجي وقوارب بواتو وفخار ديدزا"
+      },
+      "chipTitle": {
+        "en": "Keep clinic solar, Kwacha cash & solar cook-kits",
+        "es": "Solar clínico, efectivo Kwacha y estufas eficientes",
+        "ar": "بقاء شمسية العيادات ونقد الكواشا والمواقد الموفرة للطاقة"
+      },
+      "title": {
+        "en": "Health Centre Solar, MWK Cash & Chitetezo Stoves: calm",
+        "es": "Solar en centros, Kwacha MWK y cocinas Chitetezo: calma",
+        "ar": "شمسية المراكز ونقد MWK ومواقد تشيتيتيزو: ثبات"
+      },
+      "summary": {
+        "en": "Mobile wallets link Lilongwe and Blantyre briskly, yet Likoma Island and remote Health Centres rely on off-grid solar gear.",
+        "es": "Pagos móviles enlazan Lilongwe y Blantyre, pero isla Likoma y postas rurales confían en frío solar autónomo.",
+        "ar": "تربط المحافظ ليلونغوي وبلانتاير، لكن جزيرة ليكوما والمراكز الريفية تعتمد على الطاقة الشمسية المستقلة."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Solar-battery rural clinic vaccine chillers, Malawian Kwacha notes, printed health passports, and clay *Chitetezo Mbaula* stoves hold firm.",
+        "es": "Neveras solares médicas, billetes Kwacha MWK, pasaportes sanitarios impresos y cocinas de barro Chitetezo resisten cortes.",
+        "ar": "تصمد الثلاجات الشمسية بالعيادات وأوراق الكواشا المالاوية ودفاتر الصحة الورقية ومواقد الطين الموفرة تشيتيتيزو دائماً."
+      },
+      "shadowTag": "Dependence",
+      "binding": {
+        "primary": "t_half",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "Rural clinic solar cold rooms, MWK cash & clay Chitetezo stoves",
+          "es": "Cámaras solares clínicas, efectivo MWK y cocinas de barro Chitetezo",
+          "ar": "غرف تبريد شمسية بالعيادات ونقد MWK ومواقد تشيتيتيزو الطينية"
+        },
+        "safeguardChecklistIdx": 0
+      },
+      "atlasRefs": [
+        "SC-19",
+        "SC-20"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto watches a clinic nurse near Likoma Island inspect crisp solar vaccine dials beside a woman cooking nsima cleanly on clay *Chitetezo*.",
+          "es": "Toto ve en la isla Likoma revisar la nevera solar clínica junto a una cocina limpia de barro Chitetezo Mbaula.",
+          "ar": "يشاهد توتو ممرضةً في جزيرة ليكوما تتفقد ثلاجةً شمسية بجوار أمٍ تطهو على موقد طينٍ موفر ونظيف."
+        },
+        "totoLine": {
+          "en": "Toto: Likoma solar fridge & clay stove held steady.",
+          "es": "Toto: Nevera solar en Likoma y cocina de barro rindieron.",
+          "ar": "توتو: ثلاجة ليكوما الشمسية وموقد الطين الموفر عملا بثبات."
+        },
+        "transcript": {
+          "en": "Toto watches a clinic nurse near Likoma Island inspect crisp solar vaccine dials beside a woman cooking nsima cleanly on clay *Chitetezo*.",
+          "es": "Toto ve en la isla Likoma revisar la nevera solar clínica junto a una cocina limpia de barro Chitetezo Mbaula.",
+          "ar": "يشاهد توتو ممرضةً في جزيرة ليكوما تتفقد ثلاجةً شمسية بجوار أمٍ تطهو على موقد طينٍ موفر ونظيف."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Cyclone-damaged power lines and sparse rural towers stall phone payments while open cooking smoke strains lungs and forests.",
+          "es": "Ciclones dañan líneas y antenas móviles mientras fogones abiertos consumen leña y dañan pulmones familiares.",
+          "ar": "تعطل الأعاصير الخطوط والأبراج الهاتفية فيما يستهلك الحطب المكشوف الغابات ويؤذي التنفس."
+        },
+        "transcript": {
+          "en": "Cyclone-damaged power lines and sparse rural towers stall phone payments while open cooking smoke strains lungs and forests.",
+          "es": "Ciclones dañan líneas y antenas móviles mientras fogones abiertos consumen leña y dañan pulmones familiares.",
+          "ar": "تعطل الأعاصير الخطوط والأبراج الهاتفية فيما يستهلك الحطب المكشوف الغابات ويؤذي التنفس."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do Likoma Island clinics, Phalombe valleys, and Chitipa ridges stay supplied, powered, and trading off-grid?",
+          "es": "¿Cómo sostienen clínicas de Likoma, valles de Phalombe y lomas de Chitipa salud, energía y pagos sin red?",
+          "ar": "كيف تحافظ عيادات جزيرة ليكوما وأودية فالومبي وتلال تشيتيبا على الرعاية والطاقة والتبادل بلا شبكة؟"
+        },
+        "transcript": {
+          "en": "How do Likoma Island clinics, Phalombe valleys, and Chitipa ridges stay supplied, powered, and trading off-grid?",
+          "es": "¿Cómo sostienen clínicas de Likoma, valles de Phalombe y lomas de Chitipa salud, energía y pagos sin red?",
+          "ar": "كيف تحافظ عيادات جزيرة ليكوما وأودية فالومبي وتلال تشيتيبا على الرعاية والطاقة والتبادل بلا شبكة؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Equip rural Health Centres and island clinics across all 28 districts with storm-resilient solar fridges.",
+              "es": "Equipar centros de salud e islas de los 28 distritos con neveras solares de vacunas resistentes a ciclones.",
+              "ar": "تجهيز المراكز الصحية والجزر في المقاطعات الـ ٢٨ بثلاجات لقاحات شمسية مقاومة للأعاصير."
+            },
+            "light": "Capability",
+            "shadow": "Control"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Keep Malawian Kwacha (MWK) notes and printed patient Health Passports accepted beside mobile money.",
+              "es": "Mantener billetes Kwacha MWK y pasaportes sanitarios impresos aceptados junto a billeteras móviles.",
+              "ar": "إبقاء أوراق الكواشا المالاوية MWK وجوازات الصحة الورقية مقبولةً بجانب المحافظ الهاتفية."
+            },
+            "light": "Fairness",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Promote local women-built clay *Chitetezo Mbaula* clean stoves, solar lanterns, and borehole hand-pumps.",
+              "es": "Fomentar cocinas limpias de barro Chitetezo hechas por mujeres, linternas solares y bombas manuales de pozo.",
+              "ar": "تعزيز مواقد الطين النظيفة تشيتيتيزو التي تصنعها النساء والمصابيح الشمسية ومضخات الآبار."
+            },
+            "light": "Foresight",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Autonomous solar cold storage paired with MWK cash, printed health passports, and clay *Chitetezo* stoves guard families in storms.",
+          "es": "Frío solar autónomo junto a efectivo MWK, pasaportes impresos y cocinas Chitetezo protegen hogares en ciclones.",
+          "ar": "يصون التبريد الشمسي المستقل مع أوراق MWK وجوازات الصحة الورقية ومواقد تشيتيتيزو الأسرَ وقت الأعاصير."
+        },
+        "actionCardTitle": {
+          "en": "Keep Health Passport, MWK cash & clay stove",
+          "es": "Conserva pasaporte médico, efectivo MWK y cocina Chitetezo",
+          "ar": "احتفظ بجواز الصحة ونقد الكواشا وموقد الطين الموفر"
+        },
+        "actionCardStep": {
+          "en": "Check immunization cold-chain notes at who.int/countries/mwi alongside energy data on nsomalawi.mw.",
+          "es": "Revisa frío clínico en who.int/countries/mwi junto a estadísticas energéticas en nsomalawi.mw.",
+          "ar": "راجع دعم التبريد العيادي في who.int/countries/mwi وإحصاءات الطاقة في nsomalawi.mw."
+        },
+        "pledgeLabel": {
+          "en": "I'll back island clinic solar & women clay stoves",
+          "es": "Apoyaré solar clínico isleño y cocinas de barro Chitetezo",
+          "ar": "سأدعم شمسية عيادات الجزر ومواقد الطين النسائية"
+        },
+        "transcript": {
+          "en": "Autonomous solar cold storage paired with MWK cash, printed health passports, and clay *Chitetezo* stoves guard families in storms.",
+          "es": "Frío solar autónomo junto a efectivo MWK, pasaportes impresos y cocinas Chitetezo protegen hogares en ciclones.",
+          "ar": "يصون التبريد الشمسي المستقل مع أوراق MWK وجوازات الصحة الورقية ومواقد تشيتيتيزو الأسرَ وقت الأعاصير."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Women-made *Chitetezo Mbaula* stove guilds across Machinga-Dedza, WHO solar clinic fridges, and Malawi Health Passports serve daily.",
+          "es": "Gremios femeninos de cocinas Chitetezo, neveras solares OMS y pasaportes de salud sirven diariamente.",
+          "ar": "تعمل تعاونيات نساء مواقد تشيتيتيزو وثلاجات العيادات الشمسية وجوازات الصحة يومياً."
+        },
+        "observedMetric": null,
+        "source": "WHO Malawi Clinic Cold Chains",
+        "sourceUrl": "https://www.who.int/countries/mwi",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "WHO Malawi Clinic Cold Chains",
+          "url": "https://www.who.int/countries/mwi",
+          "note": "Supporting storm-resilient solar vaccine storage and safe health posts."
+        },
+        {
+          "title": "NSO Malawi Energy & Households",
+          "url": "https://www.nsomalawi.mw/",
+          "note": "Tracking rural electrification, clean-cooking stoves, and living standards."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Malawi civic & scholarly review",
+        "es": "Abierto a revisión cívica en Malawi",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Malawi"
+      },
+      "status": "review_open"
+    },
+    "epic": {
+      "id": "mwi-epic",
+      "door": "epic",
+      "icon": "eye",
+      "doorTitle": {
+        "en": "Transformative Powers",
+        "es": "Poderes Transformadores",
+        "ar": "قدرات تحولية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Mulanje Cedars, Lake Bwato Sanctuaries & Dedza Clay",
+        "es": "Cedros de Mulanje, canoas bwato y alfarería de Dedza",
+        "ar": "أرز مولانجي وقوارب بواتو وفخار ديدزا"
+      },
+      "chipTitle": {
+        "en": "Link Dedza pottery, groundnut co-ops & youth tech",
+        "es": "Unir alfarería de Dedza, maní-soja y jóvenes tech",
+        "ar": "ربط فخار ديدزا وتعاونيات الفول السوداني وشباب التقنية"
+      },
+      "title": {
+        "en": "Soil-Tree Co-ops, Dedza Clay & Lilongwe Youth: lift",
+        "es": "Agroforestería, barro de Dedza y jóvenes: alza justa",
+        "ar": "حراجة التربة وفخار ديدزا وشباب ليلونغوي: نمو عادل"
+      },
+      "summary": {
+        "en": "Kasungu-Lilongwe smallholder legumes-and-*gliricidia* farmers unite alongside Dedza clay guilds and Blantyre-Lilongwe tech youth.",
+        "es": "Agricultores de legumbres y gliricidia en Kasungu-Lilongwe se unen a alfareras de Dedza y jóvenes técnicos.",
+        "ar": "يتعاون مزارعو البقوليات وأشجار التسميد في كاسونغو وليلونغوي مع خزافات ديدزا وشباب التقنية في بلانتاير."
+      },
+      "honestyLabel": "Possible soon",
+      "honestyNote": {
+        "en": "Regional Coverage (1 of 4 baseline pillars); clear Chichewa-Chitumbuka appeals and solar crop drying expand fair family income.",
+        "es": "Cobertura regional (1 de 4 pilares); apelación clara en chichewa y chitumbuka más secado solar elevan ingresos.",
+        "ar": "تغطية إقليمية (ركيزة واحدة من أربع)؛ وتدعم مراجعة التظلم المحلية والتجفيف الشمسي دخلَ الأسر."
+      },
+      "shadowTag": "Control",
+      "binding": {
+        "primary": "p8_post_labor",
+        "secondary": "governance",
+        "dependencyLabel": {
+          "en": "Clear Chichewa-Chitumbuka-Chiyao appeals plus agro-solar craft",
+          "es": "Apelación clara en chichewa, chitumbuka y chiyao más agro-solar",
+          "ar": "مراجعة واضحة بالتشيتشيوا والتشيتومبوكا والتشياو مع مهارات الزراعة الشمسية"
+        },
+        "safeguardChecklistIdx": 4
+      },
+      "atlasRefs": [
+        "SC-09",
+        "SC-12"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto watches a Mchinji women's collective shell sweet groundnuts off solar power using clear Chichewa digital co-op scale slips.",
+          "es": "Toto ve en Mchinji a un colectivo femenino pelar maní dulce con energía solar y boletas claras en chichewa.",
+          "ar": "يشاهد توتو تعاونيةً نسائية في متشينجي يقشرن الفول السوداني بالطاقة الشمسية مع وصولات وزنٍ واضحة بالتشيتشيوا."
+        },
+        "totoLine": {
+          "en": "Toto: Solar sheller & clear Chichewa slips lifted pay.",
+          "es": "Toto: Peladora solar y boletas en chichewa alzaron ingresos.",
+          "ar": "توتو: رفعت القشارة الشمسية والوصولات الواضحة الدخل."
+        },
+        "transcript": {
+          "en": "Toto watches a Mchinji women's collective shell sweet groundnuts off solar power using clear Chichewa digital co-op scale slips.",
+          "es": "Toto ve en Mchinji a un colectivo femenino pelar maní dulce con energía solar y boletas claras en chichewa.",
+          "ar": "يشاهد توتو تعاونيةً نسائية في متشينجي يقشرن الفول السوداني بالطاقة الشمسية مع وصولات وزنٍ واضحة بالتشيتشيوا."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Opaque mobile-loan blacklists and rigid broker grading cut off smallholder groundnut-tea growers without readable explanation.",
+          "es": "Listas negras automáticas en préstamos y calificaciones opacas excluyen productores de maní y té sin explicación.",
+          "ar": "تُقصي قوائم الحظر الائتمانية الآلية والتصنيف الغامض صغار المزارعين دون تفسير مقروء بالتشيتشيوا."
+        },
+        "transcript": {
+          "en": "Opaque mobile-loan blacklists and rigid broker grading cut off smallholder groundnut-tea growers without readable explanation.",
+          "es": "Listas negras automáticas en préstamos y calificaciones opacas excluyen productores de maní y té sin explicación.",
+          "ar": "تُقصي قوائم الحظر الائتمانية الآلية والتصنيف الغامض صغار المزارعين دون تفسير مقروء بالتشيتشيوا."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How can Malawi join Lilongwe-Blantyre engineers with Mchinji women groundnut guilds, Dedza clay makers, and fair credit?",
+          "es": "¿Cómo enlaza Malaui ingenieros de Lilongwe-Blantyre con cooperativas de maní en Mchinji, Dedza y crédito justo?",
+          "ar": "كيف تصل مالاوي مهندسي ليلونغوي وبلانتاير بتعاونيات فول متشينجي وصانعات فخار ديدزا وقروضٍ عادلة؟"
+        },
+        "transcript": {
+          "en": "How can Malawi join Lilongwe-Blantyre engineers with Mchinji women groundnut guilds, Dedza clay makers, and fair credit?",
+          "es": "¿Cómo enlaza Malaui ingenieros de Lilongwe-Blantyre con cooperativas de maní en Mchinji, Dedza y crédito justo?",
+          "ar": "كيف تصل مالاوي مهندسي ليلونغوي وبلانتاير بتعاونيات فول متشينجي وصانعات فخار ديدزا وقروضٍ عادلة؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Expand vocational craft tracks in solar agro-processing, water-pump mechanics, and clean ceramic kiln design.",
+              "es": "Ampliar escuelas técnicas en agroproceso solar, bombas de agua y hornos cerámicos limpios de bajo consumo.",
+              "ar": "توسيع التدريب المهني في التصنيع الزراعي الشمسي وصيانة المضخات وأفران الفخار الموفرة للوقود."
+            },
+            "light": "Capability",
+            "shadow": "Power"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Require readable Chichewa, Chitumbuka, Chiyao, and English appeals in mobile loans and agricultural markets.",
+              "es": "Exigir apelación legible en chichewa, chitumbuka, chiyao e inglés dentro de préstamos móviles y mercados.",
+              "ar": "إلزام مسارات تظلم مقروءة بالتشيتشيوا والتشيتومبوكا والتشياو والإنجليزية في القروض الهاتفية والأسواق."
+            },
+            "light": "Clarity",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Back women *mchinji* groundnut, Mulanje-Thyolo smallholder tea, and Dedza clay collectives with open scales.",
+              "es": "Respaldar cooperativas femeninas de maní en Mchinji, té en Mulanje-Thyolo y barro de Dedza con básculas claras.",
+              "ar": "دعم تعاونيات النساء في فول متشينجي وشاي مولانجي-ثيولو وفخار ديدزا بموازين وأسعار شفافة."
+            },
+            "light": "Fairness",
+            "shadow": "Truth"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Readable Chichewa-Chitumbuka credit terms paired with solar crop processing and clay-stove guilds grow dignified local enterprise.",
+          "es": "Condiciones claras en chichewa y chitumbuka junto a proceso solar y cerámica impulsan ingresos dignos.",
+          "ar": "ينمي اقتران وضوح القروض باللغات المحلية بالتصنيع الزراعي الشمسي ومشاغل الفخار مشاريعَ محلية كريمة."
+        },
+        "actionCardTitle": {
+          "en": "Back local-language appeals & women groundnut co-ops",
+          "es": "Apoya apelación local y cooperativas de maní y té",
+          "ar": "ادعم وضوح التظلم المحلي وتعاونيات الفول والشاي"
+        },
+        "actionCardStep": {
+          "en": "Explore national crop production, rural trade, and workforce figures at nsomalawi.mw alongside who.int/countries/mwi.",
+          "es": "Explora cosechas, comercio rural y empleo en nsomalawi.mw junto a comunidad en who.int/countries/mwi.",
+          "ar": "استكشف بيانات المحاصيل والتجارة والعمل في nsomalawi.mw والشبكات الصحية في who.int/countries/mwi."
+        },
+        "pledgeLabel": {
+          "en": "I'll back readable Chichewa credit & solar co-ops",
+          "es": "Apoyaré crédito claro en chichewa y cooperativas solares",
+          "ar": "سأدعم وضوح القروض بالتشيتشيوا والتعاونيات الشمسية"
+        },
+        "transcript": {
+          "en": "Readable Chichewa-Chitumbuka credit terms paired with solar crop processing and clay-stove guilds grow dignified local enterprise.",
+          "es": "Condiciones claras en chichewa y chitumbuka junto a proceso solar y cerámica impulsan ingresos dignos.",
+          "ar": "ينمي اقتران وضوح القروض باللغات المحلية بالتصنيع الزراعي الشمسي ومشاغل الفخار مشاريعَ محلية كريمة."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Possible soon",
+        "reason": {
+          "en": "Mchinji-Lilongwe women groundnut associations, Dedza ceramic workshops, and Blantyre tech spaces operate actively today.",
+          "es": "Asociaciones femeninas de maní en Mchinji, talleres cerámicos de Dedza y espacios técnicos operan hoy.",
+          "ar": "تعمل جمعيات نساء الفول السوداني في متشينجي ومشاغل فخار ديدزا ومساحات التقنية في بلانتاير بنشاط اليوم."
+        },
+        "observedMetric": null,
+        "source": "NSO Malawi Agriculture & Trade",
+        "sourceUrl": "https://www.nsomalawi.mw/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "NSO Malawi Agriculture & Trade",
+          "url": "https://www.nsomalawi.mw/",
+          "note": "Documenting groundnut, legume, tea yields, and small enterprise employment."
+        },
+        {
+          "title": "WHO Malawi Women & Community",
+          "url": "https://www.who.int/countries/mwi",
+          "note": "Partnering with rural women clubs and community health workers."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Malawi civic & scholarly review",
+        "es": "Abierto a revisión cívica en Malawi",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Malawi"
+      },
+      "status": "review_open"
+    },
+    "movie": {
+      "id": "mwi-movie",
+      "door": "movie",
+      "icon": "frame",
+      "doorTitle": {
+        "en": "Culture & Creativity",
+        "es": "Cultura y Creatividad",
+        "ar": "الثقافة والإبداع"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Mulanje Cedars, Lake Bwato Sanctuaries & Dedza Clay",
+        "es": "Cedros de Mulanje, canoas bwato y alfarería de Dedza",
+        "ar": "أرز مولانجي وقوارب بواتو وفخار ديدزا"
+      },
+      "chipTitle": {
+        "en": "Credit *Vimbuza*, *Gule Wamkulu* & Malawian tongues",
+        "es": "Citar música Vimbuza, Gule Wamkulu y lenguas vivas",
+        "ar": "نسبة موسيقى فيمبوزا وغولي وامكولو ولغات مالاوي لأهلها"
+      },
+      "title": {
+        "en": "*Vimbuza*, Lake *Bwato* Songs & Poetry: honored",
+        "es": "Cantos Vimbuza, lago Bwato y poesía local: autoría",
+        "ar": "موسيقى فيمبوزا وأغاني بحيرة بواتو والشعر: توثيق"
+      },
+      "summary": {
+        "en": "UNESCO-honored northern *Vimbuza* healing drum circles, *Gule Wamkulu* traditions, and Chichewa-Chitumbuka poetry live richly.",
+        "es": "Círculos musicales Vimbuza del norte, tradiciones Gule Wamkulu y poesía en chichewa y chitumbuka viven con fuerza.",
+        "ar": "تزدهر حلقات طبول فيمبوزا التراثية شمالاً وتقاليد غولي وامكولو والشعر بالتشيتشيوا والتشيتومبوكا."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Explicit naming of Mzimba-Karonga *Vimbuza* elders, Dedza clay-and-carving guilds, and Malawian poets blocks flat copying.",
+        "es": "Citar mayores vimbuza de Mzimba-Karonga, gremios de Dedza y poetas malauíes evita copias sin origen.",
+        "ar": "يمنع ذكر رواد فيمبوزا في مزيمبا وكارونغا ونقابات ديدزا وشعراء مالاوي النسخَ السطحي."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "governance",
+        "secondary": "discernment",
+        "dependencyLabel": {
+          "en": "Offline Chichewa-Chitumbuka-Chiyao books plus district guild credits",
+          "es": "Textos libres en chichewa, chitumbuka y chiyao con cita de distritos",
+          "ar": "كتيبات مفتوحة بالتشيتشيوا والتشيتومبوكا والتشياو مع نسبة الأقاليم بدقة"
+        },
+        "safeguardChecklistIdx": 3
+      },
+      "atlasRefs": [
+        "SC-16",
+        "SC-17"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto listens near Mzimba as elders play crisp *mbira*-and-drum rhythms while youths transcribe Tumbuka songs with credits.",
+          "es": "Toto escucha cerca de Mzimba tocar ritmos de tambor mientras jóvenes transcriben cantos en chitumbuka citando autores.",
+          "ar": "يستمع توتو قرب مزيمبا إلى إيقاعات الطبول التراثية فيما يدون الشباب أغاني التومبوكا مع توثيق الشيوخ والبلدة."
+        },
+        "totoLine": {
+          "en": "Toto: Mzimba Vimbuza elders & poets stayed cited.",
+          "es": "Toto: Mayores Vimbuza de Mzimba y poetas citados.",
+          "ar": "توتو: حُفظ توثيق شيوخ فيمبوزا مزيمبا والشعراء."
+        },
+        "transcript": {
+          "en": "Toto listens near Mzimba as elders play crisp *mbira*-and-drum rhythms while youths transcribe Tumbuka songs with credits.",
+          "es": "Toto escucha cerca de Mzimba tocar ritmos de tambor mientras jóvenes transcriben cantos en chitumbuka citando autores.",
+          "ar": "يستمع توتو قرب مزيمبا إلى إيقاعات الطبول التراثية فيما يدون الشباب أغاني التومبوكا مع توثيق الشيوخ والبلدة."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Automated music and fabric apps sample *Kalindula*-to-*Vimbuza* rhythms and *chitenje* cloth designs while omitting Malawi completely.",
+          "es": "Aplicaciones copian ritmos Vimbuza y telas chitenje omitiendo totalmente pueblos, artistas y lenguas de Malaui.",
+          "ar": "تقتطع الأدوات إيقاعات فيمبوزا ونقوش أقمشة تشيتينجي دون ذكر قرى مالاوي أو فنانيها أو لغاتها."
+        },
+        "transcript": {
+          "en": "Automated music and fabric apps sample *Kalindula*-to-*Vimbuza* rhythms and *chitenje* cloth designs while omitting Malawi completely.",
+          "es": "Aplicaciones copian ritmos Vimbuza y telas chitenje omitiendo totalmente pueblos, artistas y lenguas de Malaui.",
+          "ar": "تقتطع الأدوات إيقاعات فيمبوزا ونقوش أقمشة تشيتينجي دون ذكر قرى مالاوي أو فنانيها أو لغاتها."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How does Malawi celebrate Mzimba *Vimbuza* traditions, *Gule Wamkulu*, Dedza pottery, and Chichewa-Chitumbuka-Chiyao books?",
+          "es": "¿Cómo celebra Malaui tradiciones Vimbuza de Mzimba, Gule Wamkulu, alfarería de Dedza y libros en lenguas locales?",
+          "ar": "كيف تصون مالاوي تقاليد فيمبوزا في مزيمبا وغولي وامكولو وفخار ديدزا وكتب اللغات الوطنية مع الإسناد؟"
+        },
+        "transcript": {
+          "en": "How does Malawi celebrate Mzimba *Vimbuza* traditions, *Gule Wamkulu*, Dedza pottery, and Chichewa-Chitumbuka-Chiyao books?",
+          "es": "¿Cómo celebra Malaui tradiciones Vimbuza de Mzimba, Gule Wamkulu, alfarería de Dedza y libros en lenguas locales?",
+          "ar": "كيف تصون مالاوي تقاليد فيمبوزا في مزيمبا وغولي وامكولو وفخار ديدزا وكتب اللغات الوطنية مع الإسناد؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Credit exact traditions and towns—Mzimba-Rumphi Vimbuza, Dedza clay guilds, Nkhata Bay bwato, Mangochi Chiyao.",
+              "es": "Citar tradiciones y pueblos exactos —Vimbuza Mzimba-Rumphi, barro Dedza, lago Nkhata Bay, Mangochi—.",
+              "ar": "ذكر التقاليد والبلدات بدقة — فيمبوزا مزيمبا ورومفي، فخار ديدزا، خليج نكاتا، ومانغوتشي."
+            },
+            "light": "Wisdom",
+            "shadow": "Control"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Keep offline primers and storybooks open in Chichewa, Chitumbuka, Chiyao, Chilomwe, Chisena, and English.",
+              "es": "Mantener cartillas y libros de cuentos abiertos en chichewa, chitumbuka, chiyao, chilomwe, chisena e inglés.",
+              "ar": "حفظ القواميس وكتب القصص دون اتصال بالتشيتشيوا والتشيتومبوكا والتشياو والتشيلوموي والتشيسينا والإنجليزية."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Preserve village reading centers, school choral storytelling, and Dedza-Lilongwe ceramic heritage craft.",
+              "es": "Apoyar bibliotecas rurales lectoras, coros escolares y cerámica patrimonial entre Dedza y Lilongwe.",
+              "ar": "دعم مراكز القراءة القروية والغناء المدرسي وحرفة الفخار التراثية بين ديدزا وليلونغوي."
+            },
+            "light": "Fairness",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Explicit Mzimba-and-Dedza community attribution paired with offline Malawian books protects living music, poetry, and clay craft.",
+          "es": "Cita exacta de Mzimba y Dedza junto a libros en lenguas locales protege música, poesía y alfarería vivas.",
+          "ar": "يصون التوثيق الدقيق لمزيمبا وديدزا مع الكتب المحلية غير المتصلة الموسيقى والشعر والفخار."
+        },
+        "actionCardTitle": {
+          "en": "Credit Vimbuza, Dedza clay & Malawian tongues",
+          "es": "Cita Vimbuza, cerámica de Dedza y lenguas locales",
+          "ar": "انسب فيمبوزا وفخار ديدزا ولغات مالاوي لأهلها"
+        },
+        "actionCardStep": {
+          "en": "Explore regional literacy and school figures at nsomalawi.mw alongside community outreach on who.int/countries/mwi.",
+          "es": "Consulta alfabetización y datos regionales en nsomalawi.mw junto a difusión en who.int/countries/mwi.",
+          "ar": "استكشف إحصاءات التعليم والأقاليم في nsomalawi.mw والتواصل المجتمعي في who.int/countries/mwi."
+        },
+        "pledgeLabel": {
+          "en": "I'll credit Mzimba traditions, Dedza clay & poets",
+          "es": "Citaré tradiciones de Mzimba, cerámica de Dedza y poetas",
+          "ar": "سأنسب التراث لتقاليد مزيمبا وفخار ديدزا والشعراء"
+        },
+        "transcript": {
+          "en": "Explicit Mzimba-and-Dedza community attribution paired with offline Malawian books protects living music, poetry, and clay craft.",
+          "es": "Cita exacta de Mzimba y Dedza junto a libros en lenguas locales protege música, poesía y alfarería vivas.",
+          "ar": "يصون التوثيق الدقيق لمزيمبا وديدزا مع الكتب المحلية غير المتصلة الموسيقى والشعر والفخار."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Mzimba-Rumphi cultural groups, Dedza women pottery cooperatives, and multilingual Malawian writers thrive today.",
+          "es": "Grupos culturales de Mzimba-Rumphi, alfareras de Dedza y escritores multilingües de Malaui florecen hoy.",
+          "ar": "تواصل فرق مزيمبا ورومفي وتعاونيات فخار ديدزا وكتّاب اللغات المالاوية الإبداع اليوم."
+        },
+        "observedMetric": null,
+        "source": "NSO Malawi Education & Culture",
+        "sourceUrl": "https://www.nsomalawi.mw/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "NSO Malawi Education & Culture",
+          "url": "https://www.nsomalawi.mw/",
+          "note": "Documenting regional languages, schooling, and literacy nationwide."
+        },
+        {
+          "title": "WHO Malawi Community Voices",
+          "url": "https://www.who.int/countries/mwi",
+          "note": "Delivering clear guidance across Chichewa, Chitumbuka, and Chiyao towns."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Malawi civic & scholarly review",
+        "es": "Abierto a revisión cívica en Malawi",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Malawi"
+      },
+      "status": "review_open"
+    },
+    "world": {
+      "id": "mwi-world",
+      "door": "world",
+      "icon": "lamp",
+      "doorTitle": {
+        "en": "Public Good",
+        "es": "Bien Público",
+        "ar": "الصالح العام"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Mulanje Cedars, Lake Bwato Sanctuaries & Dedza Clay",
+        "es": "Cedros de Mulanje, canoas bwato y alfarería de Dedza",
+        "ar": "أرز مولانجي وقوارب بواتو وفخار ديدزا"
+      },
+      "chipTitle": {
+        "en": "Guard Mulanje cedar forests, Lake Malawi & Shire",
+        "es": "Cuidar cedros de Mulanje, lago Malaui y río Shire",
+        "ar": "حماية أرز مولانجي وبحيرة مالاوي ونهر شاير"
+      },
+      "title": {
+        "en": "Mulanje Cedars, Lake Malawi Fish & Soil Trees: shield",
+        "es": "Cedros de Mulanje, lago Malaui y árboles fértiles: escudo",
+        "ar": "أرز مولانجي وأسماك البحيرة وأشجار التربة: درع الطبيعة"
+      },
+      "summary": {
+        "en": "Mount Mulanje's endangered native cypress forests feed Shire valley farms beside Lake Malawi's extraordinary endemic cichlid reefs.",
+        "es": "Los cedros nativos del monte Mulanje alimentan fincas del Shire junto a arrecifes únicos de cíclidos del lago Malaui.",
+        "ar": "تغذي غابات سرو مولانجي الفريدة مزارع وادي شاير بجانب شعاب أسماك بحيرة مالاوي المتفردة."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Community *msangu*-and-*gliricidia* fertilizer trees restore exhausted soils naturally while Beach Village Committees guard spawning bays.",
+        "es": "Árboles fertilizantes msangu y gliricidia regeneran suelos mientras comités costeros cuidan bahías de desove.",
+        "ar": "تجدد أشجار التسميد الطبيعية (*مسانغو* و*غليريسيديا*) التربةَ فيما تحمي لجان الشواطئ خُلجان تفريخ الأسماك."
+      },
+      "shadowTag": "Dependence",
+      "binding": {
+        "primary": "infrastructure",
+        "secondary": "discernment",
+        "dependencyLabel": {
+          "en": "Mulanje cedar nurseries, Lake Malawi BVCs & soil-feeding trees",
+          "es": "Viveros de cedro Mulanje, comités lacustres BVC y árboles fértiles",
+          "ar": "مشاتل أرز مولانجي ولجان شواطئ البحيرة وأشجار التربة الخصبة"
+        },
+        "safeguardChecklistIdx": 1
+      },
+      "atlasRefs": [
+        "SC-14",
+        "SC-18"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto walks along a green Likhubula nursery on Mount Mulanje brimming with silver-blue cypress seedlings ready for ridge planting.",
+          "es": "Toto camina por el vivero Likhubula en el monte Mulanje repleto de plántulas sanas de cedro nativo listas para plantar.",
+          "ar": "يمشي توتو في مشتل ليخوبولا بجبل مولانجي المليء بشتلات الأرز المحلي اليافعة الجاهزة للغرس على القمم."
+        },
+        "totoLine": {
+          "en": "Toto: Mulanje nursery seedlings grew strong for ridges.",
+          "es": "Toto: Vivero en Mulanje fortaleció brotes de cedro.",
+          "ar": "توتو: أنبت مشتل مولانجي شتلاتِ أرزٍ قوية للقمم."
+        },
+        "transcript": {
+          "en": "Toto walks along a green Likhubula nursery on Mount Mulanje brimming with silver-blue cypress seedlings ready for ridge planting.",
+          "es": "Toto camina por el vivero Likhubula en el monte Mulanje repleto de plántulas sanas de cedro nativo listas para plantar.",
+          "ar": "يمشي توتو في مشتل ليخوبولا بجبل مولانجي المليء بشتلات الأرز المحلي اليافعة الجاهزة للغرس على القمم."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Hillside charcoal cutting and fine-mesh shoreline fishing strip mountain watersheds and catch juvenile *chambo* before breeding.",
+          "es": "Tala en laderas para carbón y redes finas en orillas secan cuencas serranas y atrapan alevines de pez chambo.",
+          "ar": "يُجفف قطع أشجار المنحدرات والصيد بالشباك الضيقة أحواض الجبال ويصطاد صغار سمك التشامبو قبل تكاثرها."
+        },
+        "transcript": {
+          "en": "Hillside charcoal cutting and fine-mesh shoreline fishing strip mountain watersheds and catch juvenile *chambo* before breeding.",
+          "es": "Tala en laderas para carbón y redes finas en orillas secan cuencas serranas y atrapan alevines de pez chambo.",
+          "ar": "يُجفف قطع أشجار المنحدرات والصيد بالشباك الضيقة أحواض الجبال ويصطاد صغار سمك التشامبو قبل تكاثرها."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How can Malawi scale Mount Mulanje cedar nurseries, Beach Village Committee fish sanctuaries, and *gliricidia* soil-tree farms?",
+          "es": "¿Cómo escala Malaui viveros de cedro en Mulanje, reservas pesqueras comunales y cultivos con árboles gliricidia?",
+          "ar": "كيف توسع مالاوي مشاتل أرز مولانجي ومحميات الصيد الشاطئية ومزارع أشجار تسميد التربة؟"
+        },
+        "transcript": {
+          "en": "How can Malawi scale Mount Mulanje cedar nurseries, Beach Village Committee fish sanctuaries, and *gliricidia* soil-tree farms?",
+          "es": "¿Cómo escala Malaui viveros de cedro en Mulanje, reservas pesqueras comunales y cultivos con árboles gliricidia?",
+          "ar": "كيف توسع مالاوي مشاتل أرز مولانجي ومحميات الصيد الشاطئية ومزارع أشجار تسميد التربة؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Back community *gliricidia*, *msangu*, and *tephrosia* fertilizer-tree intercropping and hillside vetiver bunds.",
+              "es": "Apoyar cultivos mixtos con árboles fertilizantes gliricidia, msangu y tefrosia junto a barreras vetiver.",
+              "ar": "دعم الزراعة المختلطة بأشجار التسميد الطبيعية وحواجز نجيل الفتيفر الكنتورية على المنحدرات."
+            },
+            "light": "Capability",
+            "shadow": "Speed"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Expand Mount Mulanje cedar-and-firebreak nurseries plus Beach Village Committee *chambo* breeding sanctuaries.",
+              "es": "Ampliar viveros de cedro y cortafuegos en Mulanje más reservas costeras comunales de pez chambo.",
+              "ar": "توسيع مشاتل أرز مولانجي وصدود الحرائق مع محميات تكاثر سمك التشامبو بإدارة لجان الشواطئ."
+            },
+            "light": "Foresight",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Monitor borehole sanitation and Shire flood resilience openly via NSO & WHO district teams.",
+              "es": "Vigilar higiene de pozos y crecidas del Shire abiertamente junto a equipos del NSO y OMS.",
+              "ar": "مراقبة سلامة الآبار وصمود فيضانات شاير بشفافية عبر مكتب الإحصاء ومنظمة الصحة."
+            },
+            "light": "Wisdom",
+            "shadow": "Control"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Farmer fertilizer-trees joined with Mulanje cedar nurseries and Beach Village Committees replenish soils, rivers, and *chambo*.",
+          "es": "Árboles fertilizantes junto a viveros de cedro en Mulanje y comités costeros regeneran suelos, ríos y peces.",
+          "ar": "يعيد اقتران أشجار تسميد التربة بمشاتل أرز مولانجي ولجان الشواطئ خصوبةَ الأرض والأنهار والثروة السمكية."
+        },
+        "actionCardTitle": {
+          "en": "Follow NSO rural ecology & WHO safe-water briefs",
+          "es": "Sigue datos rurales NSO y agua segura OMS",
+          "ar": "تابع بيانات البيئة لدى NSO وإرشادات المياه الآمنة"
+        },
+        "actionCardStep": {
+          "en": "Track land, water, and agricultural surveys at nsomalawi.mw alongside borehole hygiene on who.int/countries/mwi.",
+          "es": "Consulta encuestas rurales en nsomalawi.mw junto a higiene de pozos en who.int/countries/mwi.",
+          "ar": "راقب مسوح الأرض والمياه والزراعة في nsomalawi.mw وسلامة الآبار في who.int/countries/mwi."
+        },
+        "pledgeLabel": {
+          "en": "I'll back Mulanje cedars, soil trees & chambo bays",
+          "es": "Apoyaré cedros de Mulanje, árboles fértiles y bahías",
+          "ar": "سأدعم أرز مولانجي وأشجار التربة وخلجان التشامبو"
+        },
+        "transcript": {
+          "en": "Farmer fertilizer-trees joined with Mulanje cedar nurseries and Beach Village Committees replenish soils, rivers, and *chambo*.",
+          "es": "Árboles fertilizantes junto a viveros de cedro en Mulanje y comités costeros regeneran suelos, ríos y peces.",
+          "ar": "يعيد اقتران أشجار تسميد التربة بمشاتل أرز مولانجي ولجان الشواطئ خصوبةَ الأرض والأنهار والثروة السمكية."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Mount Mulanje community nursery crews, Nkhata Bay-Mangochi Beach Village Committees, and conservation farmers work today.",
+          "es": "Viveros comunales de Mulanje, comités costeros en Nkhata Bay-Mangochi y agricultores conservadores actúan hoy.",
+          "ar": "تعمل فرق مشاتل مولانجي ولجان شواطئ خليج نكاتا ومانغوتشي ومزارعو الزراعة الحافظة بنشاط اليوم."
+        },
+        "observedMetric": null,
+        "source": "NSO Malawi Environment & Agriculture",
+        "sourceUrl": "https://www.nsomalawi.mw/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "NSO Malawi Environment & Agriculture",
+          "url": "https://www.nsomalawi.mw/",
+          "note": "Reporting smallholder crops, forests, and household clean water access."
+        },
+        {
+          "title": "WHO Malawi Safe Water & Floods",
+          "url": "https://www.who.int/countries/mwi",
+          "note": "Monitoring safe boreholes across Shire, central, and lakeshore districts."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Malawi civic & scholarly review",
+        "es": "Abierto a revisión cívica en Malawi",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Malawi"
+      },
+      "status": "review_open"
+    }
+  }
+}

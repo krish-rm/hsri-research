@@ -1,0 +1,971 @@
+{
+  "iso": "JPN",
+  "countryName": "Japan",
+  "countryTradition": {
+    "traditionLabel": {
+      "en": "Bousai Readiness & Monozukuri",
+      "es": "Cultura Bousai y Monozukuri",
+      "ar": "ثقافة بوساي والحرفية المتقنة"
+    },
+    "era": "living",
+    "originRegion": {
+      "en": "Japan",
+      "es": "Japón",
+      "ar": "اليابان"
+    },
+    "originNote": {
+      "en": "Japan pairs neighborhood Bousai disaster drills and Monozukuri precision craft with RIKEN basic science, JMA alerts, and NDL archives.",
+      "es": "Japón une simulacros vecinales Bousai y oficio Monozukuri con ciencia RIKEN, alertas JMA y archivos NDL.",
+      "ar": "تجمع اليابان بين تدريبات بوساي المحلية وإتقان التصنيع مع أبحاث معهد ريكن وإنذار الأرصاد وأرشيف المكتبة البرلمانية."
+    },
+    "sources": [
+      {
+        "title": "Cabinet Office Bousai Disaster Management",
+        "url": "https://www.bousai.go.jp/index-e.html",
+        "note": "National-to-neighborhood disaster readiness pairing public alerts with household kits."
+      },
+      {
+        "title": "RIKEN National Scientific Research Institute",
+        "url": "https://www.riken.jp/en/",
+        "note": "Premier Japanese scientific hub advancing supercomputing, physics, and verified discovery."
+      }
+    ]
+  },
+  "domains": {
+    "mysteries": {
+      "id": "jpn-mysteries",
+      "door": "mysteries",
+      "icon": "chalkboard",
+      "doorTitle": {
+        "en": "Open Problems",
+        "es": "Problemas Abiertos",
+        "ar": "مشكلات مفتوحة"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Bousai Readiness & Monozukuri",
+        "es": "Cultura Bousai y Monozukuri",
+        "ar": "ثقافة بوساي والحرفية المتقنة"
+      },
+      "chipTitle": {
+        "en": "Validate supercomputing and quake models openly at RIKEN and JMA",
+        "es": "Validar modelos sísmicos y de cómputo en RIKEN y JMA",
+        "ar": "التحقق المفتوح من نماذج الزلازل والحوسبة في ريكن والأرصاد"
+      },
+      "title": {
+        "en": "RIKEN & JMA science: testing complex models against nature",
+        "es": "RIKEN y JMA: validar cálculo ante la naturaleza",
+        "ar": "ريكن والأرصاد: اختبار النماذج المعقدة أمام الطبيعة"
+      },
+      "summary": {
+        "en": "Fugaku supercomputing simulations model Nankai tsunami waves and catalysts — until black-box surrogates skip physical checks.",
+        "es": "Supercomputadoras modelan olas del Nankai y catalizadores — hasta que modelos abreviados omiten comprobación física.",
+        "ar": "تحاكي الحواسيب الفائقة أمواج تسونامي نانكاي والمحفزات — حتى تقفز النماذج المختصرة فوق الفحص الفيزيائي."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Japan passes offline endurance (240h), infrastructure (78.8), and discernment (73.7) cleanly, anchoring science in empirical testing.",
+        "es": "Japón supera holgadamente 240h autónomas, base (78.8) y discernimiento (73.7), anclando ciencia en prueba real.",
+        "ar": "تجتاز اليابان الصمود (240 ساعة) والبنية (78.8) والتمحيص (73.7)، وترسخ العلم في الاختبار التجريبي."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "discernment",
+        "secondary": "governance",
+        "dependencyLabel": {
+          "en": "Fugaku physical benchmark checks beside JMA seismograph truth logs",
+          "es": "Pruebas físicas Fugaku junto a sismógrafos directos de la JMA",
+          "ar": "اختبارات فيزيائية في معاهد البحث مع سجلات الزلازل المباشرة"
+        },
+        "safeguardChecklistIdx": 2
+      },
+      "atlasRefs": [
+        "SC-06",
+        "SC-14"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto tests a synthetic seismic-wave predictor at a university bench where raw JMA station traces expose subtle arrival lag errors.",
+          "es": "Toto prueba un predictor sísmico junto a trazas reales de la JMA que revelan desfases sutiles en la llegada de ondas.",
+          "ar": "يختبر توتو متنبئاً للموجات الزلزالية أمام قراءات محطات الأرصاد المباشرة التي تكشف فوارق التوقيت الدقيقة."
+        },
+        "totoLine": {
+          "en": "Toto: Raw seismographs checked synthetic lag.",
+          "es": "Toto: Sismógrafos reales corrigieron el retraso.",
+          "ar": "توتو: مقاييس الزلازل صححت فارق التوقيت."
+        },
+        "transcript": {
+          "en": "Toto tests a synthetic seismic-wave predictor at a university bench where raw JMA station traces expose subtle arrival lag errors.",
+          "es": "Toto prueba un predictor sísmico junto a trazas reales de la JMA que revelan desfases sutiles en la llegada de ondas.",
+          "ar": "يختبر توتو متنبئاً للموجات الزلزالية أمام قراءات محطات الأرصاد المباشرة التي تكشف فوارق التوقيت الدقيقة."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Black-box surrogate physics models drop rare non-linear resonances, making sea-wall height charts deceptively neat.",
+          "es": "Modelos simplificados descartan resonancias raras no lineales y muestran mapas de diques demasiado optimistas.",
+          "ar": "تهمل النماذج المختصرة الترددات النادرة غير الخطية فتبدو خرائط الجدران البحرية مطمئنة أكثر مما ينبغي."
+        },
+        "transcript": {
+          "en": "Black-box surrogate physics models drop rare non-linear resonances, making sea-wall height charts deceptively neat.",
+          "es": "Modelos simplificados descartan resonancias raras no lineales y muestran mapas de diques demasiado optimistas.",
+          "ar": "تهمل النماذج المختصرة الترددات النادرة غير الخطية فتبدو خرائط الجدران البحرية مطمئنة أكثر مما ينبغي."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How does Japanese basic science keep supercomputer speed faithful to earthquakes, fluids, and biology?",
+          "es": "¿Cómo mantiene la ciencia japonesa fiel el supercómputo ante sismos y fluidos?",
+          "ar": "كيف تحافظ العلوم اليابانية على أمانة الحوسبة الفائقة أمام الزلازل والسوائل والأحياء؟"
+        },
+        "transcript": {
+          "en": "How does Japanese basic science keep supercomputer speed faithful to earthquakes, fluids, and biology?",
+          "es": "¿Cómo mantiene la ciencia japonesa fiel el supercómputo ante sismos y fluidos?",
+          "ar": "كيف تحافظ العلوم اليابانية على أمانة الحوسبة الفائقة أمام الزلازل والسوائل والأحياء؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Validate RIKEN fast models openly against full physical PDE and tank trials.",
+              "es": "Contrastar modelos rápidos RIKEN con física completa y tanques de ensayo.",
+              "ar": "مقارنة النماذج السريعة علناً بالفيزياء الكاملة وأحواض التجربة."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Keep jma.go.jp real-time seismic and volcano observations free and unedited.",
+              "es": "Mantener gratuitas y sin editar las lecturas JMA en jma.go.jp.",
+              "ar": "إبقاء قراءات الزلازل والبراكين الفورية مجانية وغير محررة."
+            },
+            "light": "Wisdom",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Include coastal harbor engineers in vetting seasonal tsunami simulation updates.",
+              "es": "Incluir ingenieros portuarios locales al validar modelos costeros.",
+              "ar": "إشراك مهندسي الموانئ الساحلية في مراجعة تحديثات محاكاة التسونامي."
+            },
+            "light": "Foresight",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Never trusting surrogate models without physical experiment keeps Monozukuri precision alive inside computational science.",
+          "es": "No fiarse de modelos abreviados sin experimento físico mantiene vivo el espíritu Monozukuri en la ciencia.",
+          "ar": "يحفظ رفض التسليم للنماذج المختصرة دون تجربة مادية دقة الصنعة اليابانية في العلوم."
+        },
+        "actionCardTitle": {
+          "en": "Verify hazard warnings directly at jma.go.jp",
+          "es": "Verifica avisos meteorológicos y sísmicos en jma.go.jp",
+          "ar": "تحقق من تحذيرات الطقس والزلازل مباشرة في jma.go.jp"
+        },
+        "actionCardStep": {
+          "en": "Check official JMA advisories at jma.go.jp/jma/indexe.html and RIKEN research summaries at riken.jp before sharing.",
+          "es": "Consulta avisos oficiales en jma.go.jp y notas de investigación en riken.jp antes de reenviar mensajes.",
+          "ar": "راجع بيانات وكالة الأرصاد اليابانية وملخصات ريكن قبل نشر التحذيرات."
+        },
+        "pledgeLabel": {
+          "en": "I'll verify computational claims against real probes",
+          "es": "Contrastaré cálculos rápidos con medición física",
+          "ar": "سأقارن التوقعات الحاسوبية بالقياسات المادية"
+        },
+        "transcript": {
+          "en": "Never trusting surrogate models without physical experiment keeps Monozukuri precision alive inside computational science.",
+          "es": "No fiarse de modelos abreviados sin experimento físico mantiene vivo el espíritu Monozukuri en la ciencia.",
+          "ar": "يحفظ رفض التسليم للنماذج المختصرة دون تجربة مادية دقة الصنعة اليابانية في العلوم."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "RIKEN supercomputing teams and the Japan Meteorological Agency maintain rigorous open scientific observation today.",
+          "es": "Equipos RIKEN y la Agencia JMA mantienen hoy observación científica rigurosa y abierta en Japón.",
+          "ar": "تواصل فرق ريكن ووكالة الأرصاد اليابانية اليوم الرصد والتحقق العلمي المفتوح."
+        },
+        "observedMetric": null,
+        "source": "RIKEN Open Scientific Computing",
+        "sourceUrl": "https://www.riken.jp/en/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "RIKEN Open Scientific Computing",
+          "url": "https://www.riken.jp/en/",
+          "note": "Advancing verifiable physics, genomics, and tsunami modeling."
+        },
+        {
+          "title": "Japan Meteorological Agency (JMA)",
+          "url": "https://www.jma.go.jp/jma/indexe.html",
+          "note": "Public real-time observation of earthquakes, typhoons, and volcanic hazards."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Japan civic & scholarly review",
+        "es": "Abierto a revisión cívica en Japan",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Japan"
+      },
+      "status": "review_open"
+    },
+    "gadgets": {
+      "id": "jpn-gadgets",
+      "door": "gadgets",
+      "icon": "pocket",
+      "doorTitle": {
+        "en": "Everyday Technologies",
+        "es": "Tecnologías Cotidianas",
+        "ar": "تقنيات يومية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Bousai Readiness & Monozukuri",
+        "es": "Cultura Bousai y Monozukuri",
+        "ar": "ثقافة بوساي والحرفية المتقنة"
+      },
+      "chipTitle": {
+        "en": "Keep Shinkansen switches, clinic kits, and Bousai radios fluent over…",
+        "es": "Trenes Shinkansen, clínicas y radios activos 240h",
+        "ar": "إبقاء سكك شينكانسن والعيادات وأجهزة الطوارئ عاملة 240 ساعة"
+      },
+      "title": {
+        "en": "Monozukuri & Shinkansen safety: 240h offline local hardware",
+        "es": "Monozukuri y Shinkansen: 240h seguras offline",
+        "ar": "إتقان الصنعة وشينكانسن: 240 ساعة عتاد محلي دون اتصال"
+      },
+      "summary": {
+        "en": "Automated Shinkansen quake brakes (UrEDAS) and convenience logistics work cleanly — until cloud logins freeze clinics during blackouts.",
+        "es": "Frenos sísmicos Shinkansen y tiendas operan con precisión — hasta que accesos en nube frenan clínicas tras apagones.",
+        "ar": "تعمل مكابح شينكانسن الزلزالية ولوجستيات المتاجر بدقة — حتى تعطل تسجيلات السحابة العيادات بعد انقطاع الكهرباء."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Japan clears both infrastructure (78.8/100) and offline continuity (240h / 10 days); local battery radio and paper medication notebooks fortify towns.",
+        "es": "Japón supera infraestructura (78.8/100) y autonomía de 240h; radio local y libretas médicas refuerzan barrios.",
+        "ar": "تجتاز اليابان البنية التحتية (78.8/100) والصمود (240 ساعة)، وتدعم أجهزة الراديو ودفاتر الدواء الورقية الأحياء."
+      },
+      "shadowTag": "Dependence",
+      "binding": {
+        "primary": "infrastructure",
+        "secondary": "t_half",
+        "dependencyLabel": {
+          "en": "Autonomous UrEDAS rail brakes, paper Okusuri-techo books & Bousai crank radios",
+          "es": "Frenos autónomos ferroviarios, libreta médica y radio Bousai",
+          "ar": "مكابح سكك مستقلة ودفاتر الدواء الورقية وراديو الطوارئ اليدوي"
+        },
+        "safeguardChecklistIdx": 1
+      },
+      "atlasRefs": [
+        "SC-19",
+        "SC-20"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto checks a Sendai neighborhood pharmacy checking paper Okusuri-techo medication notebooks effortlessly during blackout drills.",
+          "es": "Toto ve una farmacia en Sendai confirmar recetas en libretas de papel Okusuri-techo durante un simulacro sin luz.",
+          "ar": "يشاهد توتو صيدلية في سنداي تتحقق من دفاتر الأدوية الورقية بسهولة تامة خلال تدريب انقطاع الكهرباء."
+        },
+        "totoLine": {
+          "en": "Toto: Paper med notebook worked cleanly.",
+          "es": "Toto: Libreta médica funcionó sin red.",
+          "ar": "توتو: دفتر الدواء الورقي عمل بسلاسة."
+        },
+        "transcript": {
+          "en": "Toto checks a Sendai neighborhood pharmacy checking paper Okusuri-techo medication notebooks effortlessly during blackout drills.",
+          "es": "Toto ve una farmacia en Sendai confirmar recetas en libretas de papel Okusuri-techo durante un simulacro sin luz.",
+          "ar": "يشاهد توتو صيدلية في سنداي تتحقق من دفاتر الأدوية الورقية بسهولة تامة خلال تدريب انقطاع الكهرباء."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "App-only transit passes and clinic check-in tablets lock elders out whenever strong typhoons knock out regional power.",
+          "es": "Pases móviles únicos y tabletas bloquean a mayores cuando tifones fuertes cortan torres de telefonía regional.",
+          "ar": "تُقصي البطاقات المعتمدة على التطبيقات وحدها كبار السن عند انقطاع أبراج الاتصال في الأعاصير."
+        },
+        "transcript": {
+          "en": "App-only transit passes and clinic check-in tablets lock elders out whenever strong typhoons knock out regional power.",
+          "es": "Pases móviles únicos y tabletas bloquean a mayores cuando tifones fuertes cortan torres de telefonía regional.",
+          "ar": "تُقصي البطاقات المعتمدة على التطبيقات وحدها كبار السن عند انقطاع أبراج الاتصال في الأعاصير."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "Why do Japan's classic Okusuri-techo notebooks and local rail relays remain vital in smart cities?",
+          "es": "¿Por qué siguen siendo vitales en ciudades inteligentes la libreta médica y relés locales?",
+          "ar": "لماذا تظل دفاتر الأدوية الورقية ومرحلات السكك المحلية حيوية في المدن الذكية؟"
+        },
+        "transcript": {
+          "en": "Why do Japan's classic Okusuri-techo notebooks and local rail relays remain vital in smart cities?",
+          "es": "¿Por qué siguen siendo vitales en ciudades inteligentes la libreta médica y relés locales?",
+          "ar": "لماذا تظل دفاتر الأدوية الورقية ومرحلات السكك المحلية حيوية في المدن الذكية؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Keep paper Okusuri-techo booklets and local IC-card value independent of cloud.",
+              "es": "Mantener libreta médica en papel y tarjetas locales sin nube.",
+              "ar": "الإبقاء على دفتر الدواء الورقي والبطاقات المحلية مستقلة عن السحابة."
+            },
+            "light": "Wisdom",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Preserve hardware seismic shutoff relays inside Shinkansen, gas, and water pipes.",
+              "es": "Conservar cortes sísmicos autónomos por hardware en tren, gas y agua.",
+              "ar": "حفظ مفاتيح الإغلاق الزلزالية المادية في القطارات والغاز والمياه."
+            },
+            "light": "Capability",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Equip every school gym Bousai shelter with solar batteries and local radio.",
+              "es": "Dotar cada escuela refugio Bousai de baterías solares y radio local.",
+              "ar": "تجهيز كل صالة مدرسة ملاذ طوارئ ببطاريات شمسية وراديو محلي."
+            },
+            "light": "Fairness",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Every Japanese Okusuri-techo notebook and local seismic brake teaches one truth: smart gadgets work best paired with zero-cloud backups.",
+          "es": "Cada libreta médica Okusuri-techo y freno sísmico enseña que lo digital brilla más unido al respaldo local.",
+          "ar": "يعلم كل دفتر دواء ورقي ومكبح زلزالي حقيقة واحدة: التقنية الذكية تتألق حين تُسند ببديل محلي بلا سحابة."
+        },
+        "actionCardTitle": {
+          "en": "Carry a paper medication note & check a Bousai crank radio",
+          "es": "Lleva lista médica en papel y revisa tu radio manual",
+          "ar": "احمل مذكرة دوائك ورقياً وتفقد راديو الطوارئ اليدوي"
+        },
+        "actionCardStep": {
+          "en": "Confirm household emergency bag batteries, drinking water, cash, and paper contact cards per Cabinet Office Bousai checklists.",
+          "es": "Revisa pilas, agua potable, efectivo y contactos familiares impresos siguiendo listas oficiales Bousai.",
+          "ar": "راجع بطاريات حقيبة الطوارئ ومياه الشرب والنقد وبطاقات الاتصال الورقية."
+        },
+        "pledgeLabel": {
+          "en": "I'll pair smart tools with paper & battery backups",
+          "es": "Uniré herramientas modernas con papel y batería",
+          "ar": "سأقرن الأدوات الذكية بالنسخ الورقي والبطاريات"
+        },
+        "transcript": {
+          "en": "Every Japanese Okusuri-techo notebook and local seismic brake teaches one truth: smart gadgets work best paired with zero-cloud backups.",
+          "es": "Cada libreta médica Okusuri-techo y freno sísmico enseña que lo digital brilla más unido al respaldo local.",
+          "ar": "يعلم كل دفتر دواء ورقي ومكبح زلزالي حقيقة واحدة: التقنية الذكية تتألق حين تُسند ببديل محلي بلا سحابة."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Japan's Cabinet Office Bousai program promotes standardized household emergency kits and Okusuri-techo preparedness today.",
+          "es": "El programa oficial Bousai promueve hoy kits familiares estandarizados y preparación cotidiana sin red en Japón.",
+          "ar": "يعزز برنامج بوساي الرسمي اليوم حقائب الطوارئ القياسية والاستعداد المنزلي دون اتصال."
+        },
+        "observedMetric": null,
+        "source": "Cabinet Office Bousai Household Readiness",
+        "sourceUrl": "https://www.bousai.go.jp/index-e.html",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "Cabinet Office Bousai Household Readiness",
+          "url": "https://www.bousai.go.jp/index-e.html",
+          "note": "Official Japanese citizen checklists for earthquakes, typhoons, and power outages."
+        },
+        {
+          "title": "JMA Autonomous Emergency Alerts",
+          "url": "https://www.jma.go.jp/jma/indexe.html",
+          "note": "Ultra-fast local seismic P-wave shutdowns functioning before cloud links."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Japan civic & scholarly review",
+        "es": "Abierto a revisión cívica en Japan",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Japan"
+      },
+      "status": "review_open"
+    },
+    "epic": {
+      "id": "jpn-epic",
+      "door": "epic",
+      "icon": "eye",
+      "doorTitle": {
+        "en": "Transformative Powers",
+        "es": "Poderes Transformadores",
+        "ar": "قدرات تحولية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Bousai Readiness & Monozukuri",
+        "es": "Cultura Bousai y Monozukuri",
+        "ar": "ثقافة بوساي والحرفية المتقنة"
+      },
+      "chipTitle": {
+        "en": "Support mid-career clerical & elder-care ecosystems as Japan automates",
+        "es": "Apoyar empleados medios y cuidados ante el cambio técnico",
+        "ar": "دعم موظفي المكاتب ومنظومة رعاية الكبار مع تسارع الأتمتة"
+      },
+      "title": {
+        "en": "Society 5.0 with human care: closing Japan's governance & P8 gaps",
+        "es": "Sociedad 5.0 con cuidado: cerrar brecha P8",
+        "ar": "مجتمع متوازن برعاية بشرية: سد فجوة المعيشة والحوكمة"
+      },
+      "summary": {
+        "en": "Demographic shifts spur hospital robotics and clerical automation across Japan — while governance (67.0) and economic cushioning (20/100) trail.",
+        "es": "El reto demográfico impulsa robótica sanitaria y oficina — mientras gobernanza (67.0) y colchón económico (20/100) quedan atrás.",
+        "ar": "يدفع التحول الديموغرافي روبوتات الرعاية وأتمتة المكاتب — بينما تتأخر الحوكمة (67.0) ووسادة الأمان (20/100)."
+      },
+      "honestyLabel": "Possible soon",
+      "honestyNote": {
+        "en": "Japan clears offline, infrastructure, and discernment bars (3/5) cleanly — leaving governance (67.0, near 70 cutoff) and economic shock cushion (20/100).",
+        "es": "Japón supera 3 de 5 pilares: gobernanza (67.0, cerca de 70) y colchón económico (20/100) son las brechas clave.",
+        "ar": "تجتاز اليابان 3 من 5 معايير، وتبقى الحوكمة (67.0 قرب 70) ووسادة الأمان الاقتصادي (20/100) التحديين الأساسيين."
+      },
+      "shadowTag": "Control",
+      "binding": {
+        "primary": "p8_post_labor",
+        "secondary": "governance",
+        "dependencyLabel": {
+          "en": "Transparent public AI governance rules and dignified reskilling beyond seniority",
+          "es": "Reglas claras de gobierno público y recualificación digna continua",
+          "ar": "قواعد حوكمة عامة واضحة وإعادة تأهيل كريمة تتجاوز قيود الأقدمية"
+        },
+        "safeguardChecklistIdx": 4
+      },
+      "atlasRefs": [
+        "SC-09",
+        "SC-12"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto watches a Yokohama administrative clerk use mid-career reskilling grants to coordinate neighborhood elder-care robotics safely.",
+          "es": "Toto sigue a un empleado en Yokohama usar becas de reciclaje para coordinar con seguridad robótica vecinal de cuidados.",
+          "ar": "يشاهد توتو موظفاً إدارياً في يوكوهاما يستفيد من منحة إعادة تأهيل لإدارة تقنيات رعاية المسنين في الحي بأمان."
+        },
+        "totoLine": {
+          "en": "Toto: Clerical skill shifted to community care.",
+          "es": "Toto: Oficio pasó a cuidado vecinal.",
+          "ar": "توتو: المهارة الإدارية انتقلت لرعاية الحي."
+        },
+        "transcript": {
+          "en": "Toto watches a Yokohama administrative clerk use mid-career reskilling grants to coordinate neighborhood elder-care robotics safely.",
+          "es": "Toto sigue a un empleado en Yokohama usar becas de reciclaje para coordinar con seguridad robótica vecinal de cuidados.",
+          "ar": "يشاهد توتو موظفاً إدارياً في يوكوهاما يستفيد من منحة إعادة تأهيل لإدارة تقنيات رعاية المسنين في الحي بأمان."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Lifetime single-firm promotion rules leave displaced 45-year-old staff stranded when digital workflows restructure firms.",
+          "es": "Reglas rígidas de permanencia dejan sin puente a empleados medios de 45 años cuando reestructuras digitales cierran puestos.",
+          "ar": "تترك أنظمة الترقية الأحادية التقليدية الموظفين في منتصف العمر بلا جسر مرن عند إعادة الهيكلة الرقمية."
+        },
+        "transcript": {
+          "en": "Lifetime single-firm promotion rules leave displaced 45-year-old staff stranded when digital workflows restructure firms.",
+          "es": "Reglas rígidas de permanencia dejan sin puente a empleados medios de 45 años cuando reestructuras digitales cierran puestos.",
+          "ar": "تترك أنظمة الترقية الأحادية التقليدية الموظفين في منتصف العمر بلا جسر مرن عند إعادة الهيكلة الرقمية."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How can Japan turn technology for aging communities into stable dignity for every worker generation?",
+          "es": "¿Cómo convierte Japón la tecnología asistencial en estabilidad digna para cada generación?",
+          "ar": "كيف تحوّل اليابان تقنيات رعاية المجتمع المسن إلى استقرار كريم لكل أجيال العاملين؟"
+        },
+        "transcript": {
+          "en": "How can Japan turn technology for aging communities into stable dignity for every worker generation?",
+          "es": "¿Cómo convierte Japón la tecnología asistencial en estabilidad digna para cada generación?",
+          "ar": "كيف تحوّل اليابان تقنيات رعاية المجتمع المسن إلى استقرار كريم لكل أجيال العاملين؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Open portable lifelong training allowances independent of one single employer.",
+              "es": "Crear becas portables de formación fuera del vínculo con una sola firma.",
+              "ar": "فتح منح تدريب مستمرة متنقلة لا ترتبط بصاحب عمل واحد."
+            },
+            "light": "Fairness",
+            "shadow": "Control"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Enforce transparent public algorithmic review clearing the 70-point governance mark.",
+              "es": "Establecer auditoría pública transparente de sistemas críticos.",
+              "ar": "اعتماد مراجعة خوارزمية عامة شفافة تجتاز عتبة الحوكمة."
+            },
+            "light": "Clarity",
+            "shadow": "Power"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Pair hospital and municipal robots strictly with human care workers never replacing empathy.",
+              "es": "Unir robótica sanitaria a cuidadores humanos sin sustituir el trato.",
+              "ar": "ربط روبوتات الرعاية دائماً بمقدمي الرعاية البشر دون استبدال التعاطف."
+            },
+            "light": "Wisdom",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Portable adult retraining plus human-led elder care builds trust across young software engineers and retiring craftsmen alike.",
+          "es": "Formación adulta portable y cuidados guiados por humanos unen en confianza a jóvenes ingenieros y artesanos.",
+          "ar": "يبني التأهيل المهني المتنقل مع رعاية الكبار بقيادة بشرية ثقة متبادلة عبر الأجيال."
+        },
+        "actionCardTitle": {
+          "en": "Explore community mentoring across generations locally",
+          "es": "Fomenta mentoría práctica entre generaciones en tu barrio",
+          "ar": "تعرّف على مبادرات الإرشاد المتبادل بين الأجيال محلياً"
+        },
+        "actionCardStep": {
+          "en": "Join neighborhood libraries, community centers, or regional reskilling hubs connecting young digital fluency with elder wisdom.",
+          "es": "Participa en bibliotecas, centros cívicos o cursos locales que unan fluidez digital joven con experiencia mayor.",
+          "ar": "شارك في المكتبات والمراكز المجتمعية التي تجمع مهارات الشباب الرقمية بحكمة الكبار."
+        },
+        "pledgeLabel": {
+          "en": "I'll support portable lifelong skills & human care",
+          "es": "Apoyaré formación portable continua y trato humano",
+          "ar": "سأدعم مهارات متواصلة متنقلة ورعاية بشرية"
+        },
+        "transcript": {
+          "en": "Portable adult retraining plus human-led elder care builds trust across young software engineers and retiring craftsmen alike.",
+          "es": "Formación adulta portable y cuidados guiados por humanos unen en confianza a jóvenes ingenieros y artesanos.",
+          "ar": "يبني التأهيل المهني المتنقل مع رعاية الكبار بقيادة بشرية ثقة متبادلة عبر الأجيال."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Possible soon",
+        "reason": {
+          "en": "RIKEN science-and-society labs and Agency for Cultural Affairs initiatives bridge technological rigor with human craft today.",
+          "es": "Laboratorios sociales RIKEN e iniciativas culturales unen rigor tecnológico con cuidado humano hoy.",
+          "ar": "تربط مختبرات ريكن والمبادرات الثقافية اليوم الصرامة التقنية بالرعاية البشرية."
+        },
+        "observedMetric": null,
+        "source": "RIKEN Science & Society Collaboration",
+        "sourceUrl": "https://www.riken.jp/en/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "RIKEN Science & Society Collaboration",
+          "url": "https://www.riken.jp/en/",
+          "note": "Addressing ethical human-robot collaboration and demographic adaptation."
+        },
+        {
+          "title": "Agency for Cultural Affairs Living Craft",
+          "url": "https://www.bunka.go.jp/english/index.html",
+          "note": "Supporting intergenerational craft transmission and local workshop vitality."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Japan civic & scholarly review",
+        "es": "Abierto a revisión cívica en Japan",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Japan"
+      },
+      "status": "review_open"
+    },
+    "movie": {
+      "id": "jpn-movie",
+      "door": "movie",
+      "icon": "frame",
+      "doorTitle": {
+        "en": "Culture & Creativity",
+        "es": "Cultura y Creatividad",
+        "ar": "الثقافة والإبداع"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Bousai Readiness & Monozukuri",
+        "es": "Cultura Bousai y Monozukuri",
+        "ar": "ثقافة بوساي والحرفية المتقنة"
+      },
+      "chipTitle": {
+        "en": "Safeguard NDL archives, regional crafts, and Living National Treasures",
+        "es": "Cuidar archivos NDL, oficios y Tesoros Vivos",
+        "ar": "حفظ أرشيف المكتبة البرلمانية والحرف الوطنية والكنوز البشرية الحية"
+      },
+      "title": {
+        "en": "NDL & Bunka heritage: protecting craft & authentic voice",
+        "es": "NDL y Cultura: proteger oficio y voz auténtica",
+        "ar": "المكتبة الوطنية والثقافة: حماية الحرفة والصوت الأصيل"
+      },
+      "summary": {
+        "en": "Generative style engines mimic Japanese anime, ukiyo-e woodblock masters, and regional dialects without crediting creators.",
+        "es": "Motores generativos imitan animación, grabados y dialectos regionales de Japón sin consentimiento ni crédito a autores.",
+        "ar": "تحاكي المحركات الرسوم اليابانية الكلاسيكية وفنون الخشب واللهجات الإقليمية دون إذن المبدعين أو إسنادهم."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "National Diet Library (ndl.go.jp) and the Agency for Cultural Affairs (bunka.go.jp) preserve verified texts and intangible Living Treasures.",
+        "es": "La Biblioteca Nacional de la Dieta (ndl.go.jp) y Cultura (bunka.go.jp) custodian textos verificados y oficios vivos.",
+        "ar": "تصون المكتبة البرلمانية الوطنية ووكالة الشؤون الثقافية النصوص الموثقة والحرف الحية اليوم."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "discernment",
+        "secondary": "governance",
+        "dependencyLabel": {
+          "en": "Verified NDL catalog attribution plus Agency for Cultural Affairs creator standards",
+          "es": "Atribución NDL verificada junto a normas culturales de protección autoral",
+          "ar": "توثيق فهرس المكتبة البرلمانية مع معايير حماية المبدعين"
+        },
+        "safeguardChecklistIdx": 2
+      },
+      "atlasRefs": [
+        "SC-17",
+        "SC-18"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto traces an Edo print reproduction and Tohoku folktale directly back to the National Diet Library digital shelf.",
+          "es": "Toto rastrea una estampa Edo y cuento de Tohoku directamente hasta el catálogo digital oficial de la NDL.",
+          "ar": "يتتبع توتو لوحة من عصر إيدو وحكاية من توهوكو مباشرة إلى الرف الرقمي للمكتبة البرلمانية الوطنية."
+        },
+        "totoLine": {
+          "en": "Toto: Original Edo print verified at NDL.",
+          "es": "Toto: Estampa Edo verificada en NDL.",
+          "ar": "توتو: الطبعة الأصلية موثقة في المكتبة."
+        },
+        "transcript": {
+          "en": "Toto traces an Edo print reproduction and Tohoku folktale directly back to the National Diet Library digital shelf.",
+          "es": "Toto rastrea una estampa Edo y cuento de Tohoku directamente hasta el catálogo digital oficial de la NDL.",
+          "ar": "يتتبع توتو لوحة من عصر إيدو وحكاية من توهوكو مباشرة إلى الرف الرقمي للمكتبة البرلمانية الوطنية."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Automated bots flood book stores with counterfeit 'local craft guides' distorting centuries-old Wajima lacquer and pottery methods.",
+          "es": "Bots saturan librerías con guías falsas que distorsionan técnicas seculares de laca Wajima y cerámica.",
+          "ar": "تغرق الروبوتات المتاجر بأدلة مصطنعة تشوه تقنيات الورنيش والفخار التراثية الأصيلة."
+        },
+        "transcript": {
+          "en": "Automated bots flood book stores with counterfeit 'local craft guides' distorting centuries-old Wajima lacquer and pottery methods.",
+          "es": "Bots saturan librerías con guías falsas que distorsionan técnicas seculares de laca Wajima y cerámica.",
+          "ar": "تغرق الروبوتات المتاجر بأدلة مصطنعة تشوه تقنيات الورنيش والفخار التراثية الأصيلة."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do Japanese archives and Living National Treasures preserve authentic craft in the age of style mimicry?",
+          "es": "¿Cómo preservan archivos y Tesoros Vivos japoneses el oficio auténtico frente a la imitación?",
+          "ar": "كيف تحفظ الأرشيفات اليابانية والكنوز الحية الحرف الأصيلة في زمن المحاكاة الآلية؟"
+        },
+        "transcript": {
+          "en": "How do Japanese archives and Living National Treasures preserve authentic craft in the age of style mimicry?",
+          "es": "¿Cómo preservan archivos y Tesoros Vivos japoneses el oficio auténtico frente a la imitación?",
+          "ar": "كيف تحفظ الأرشيفات اليابانية والكنوز الحية الحرف الأصيلة في زمن المحاكاة الآلية؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Link historical & literary references openly to ndl.go.jp persistent shelf IDs.",
+              "es": "Enlazar citas históricas y literarias a signaturas reales de ndl.go.jp.",
+              "ar": "ربط المراجع التاريخية والأدبية برقم الرف الثابت في المكتبة البرلمانية."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Honor creator consent and clear attribution for anime, voice, and craft works.",
+              "es": "Exigir consentimiento autoral y crédito claro en voz, anime y arte.",
+              "ar": "اشتراط موافقة المبدعين وتوثيقهم في الأنيمي والأصوات والحرف."
+            },
+            "light": "Fairness",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Preserve Ryukyuan, Ainu, and Tohoku local oral archives offline with community elders.",
+              "es": "Respaldar archivos orales de Okinawa, Ainu y Tohoku con mayores locales.",
+              "ar": "حفظ أرشيفات أوكيناوا والآينو وتوهوكو الشفهية دون اتصال بمشاركة الشيوخ."
+            },
+            "light": "Wisdom",
+            "shadow": "Dependence"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Linking search back to ndl.go.jp and Bunka Living Treasures preserves both living artisans and authentic Japanese voices.",
+          "es": "Enlazar con ndl.go.jp y Tesoros Vivos de Bunka protege tanto a artesanos reales como voces locales.",
+          "ar": "يصون الربط بفهارس المكتبة والكنوز الحية الحرفيين المعاصرين والأصوات الإقليمية الأصيلة."
+        },
+        "actionCardTitle": {
+          "en": "Inspect authentic prints & manuscripts on ndl.go.jp",
+          "es": "Explora estampas y manuscritos reales en ndl.go.jp",
+          "ar": "تصفح المطبوعات والمخطوطات الأصيلة في ndl.go.jp"
+        },
+        "actionCardStep": {
+          "en": "Visit National Diet Library Digital Collections at ndl.go.jp/en/index.html to explore verifiable books and woodblocks.",
+          "es": "Entra en ndl.go.jp/en/index.html para explorar grabados, libros y registros auténticos directamente.",
+          "ar": "زر المجموعات الرقمية للمكتبة البرلمانية للاطلاع على الكتب واللوحات الأصلية."
+        },
+        "pledgeLabel": {
+          "en": "I'll credit living artists & verify archival editions",
+          "es": "Acreditaré artistas vivos y verificaré ediciones reales",
+          "ar": "سأوثّق الفنانين الأحياء وأتحقق من الطبعات الأصلية"
+        },
+        "transcript": {
+          "en": "Linking search back to ndl.go.jp and Bunka Living Treasures preserves both living artisans and authentic Japanese voices.",
+          "es": "Enlazar con ndl.go.jp y Tesoros Vivos de Bunka protege tanto a artesanos reales como voces locales.",
+          "ar": "يصون الربط بفهارس المكتبة والكنوز الحية الحرفيين المعاصرين والأصوات الإقليمية الأصيلة."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "National Diet Library (NDL) and Agency for Cultural Affairs safeguard Japan's tangible and living craft heritage today.",
+          "es": "La NDL y la Agencia de Asuntos Culturales custodian hoy el patrimonio tangible y vivo de Japón.",
+          "ar": "تحرس المكتبة البرلمانية الوطنية ووكالة الشؤون الثقافية التراث المادي والحرفي الحي اليوم."
+        },
+        "observedMetric": null,
+        "source": "National Diet Library Digital Collections",
+        "sourceUrl": "https://www.ndl.go.jp/en/index.html",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "National Diet Library Digital Collections",
+          "url": "https://www.ndl.go.jp/en/index.html",
+          "note": "Open public digital archive anchoring authentic books, woodblocks, and history."
+        },
+        {
+          "title": "Agency for Cultural Affairs Heritage",
+          "url": "https://www.bunka.go.jp/english/index.html",
+          "note": "Protecting intangible artisan knowledge, regional tongues, and copyright clarity."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Japan civic & scholarly review",
+        "es": "Abierto a revisión cívica en Japan",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Japan"
+      },
+      "status": "review_open"
+    },
+    "world": {
+      "id": "jpn-world",
+      "door": "world",
+      "icon": "lamp",
+      "doorTitle": {
+        "en": "Public Good",
+        "es": "Bien Público",
+        "ar": "الصالح العام"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Bousai Readiness & Monozukuri",
+        "es": "Cultura Bousai y Monozukuri",
+        "ar": "ثقافة بوساي والحرفية المتقنة"
+      },
+      "chipTitle": {
+        "en": "Keep tsunami warnings, Shinkansen lifelines, and community mutual aid…",
+        "es": "Alertas de tsunami, trenes y ayuda mutua siempre ágiles",
+        "ar": "حفظ سرعة إنذار التسونامي وشبكات القطارات والتكافل المجتمعي"
+      },
+      "title": {
+        "en": "Bousai community shields: JMA alerts & municipal preparedness",
+        "es": "Escudo vecinal Bousai: alertas JMA y barrios listos",
+        "ar": "دروع بوساي المجتمعية: إنذار الأرصاد واستعداد البلديات"
+      },
+      "summary": {
+        "en": "Super-typhoons and megathrust quakes across steep islands demand second-by-second coordination across rail, rivers, and wards.",
+        "es": "Supertifones y sismos en islas escarpadas exigen coordinación segundo a segundo entre trenes, ríos y barrios.",
+        "ar": "تتطلب الأعاصير الشديدة والزلازل في الجزر الجبلية تنسيقاً لحظياً بين القطارات والأنهار والأحياء."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Japan blends world-class JMA/Bousai early warnings and 240h physical endurance with high public discernment (73.7/100).",
+        "es": "Japón combina alertas JMA/Bousai de referencia y 240h físicas con sólido discernimiento público (73.7/100).",
+        "ar": "تجمع اليابان بين ريادة إنذار الأرصاد وبوساي وصمود 240 ساعة مع تمحيص عام مرتفع (73.7/100)."
+      },
+      "shadowTag": "Power",
+      "binding": {
+        "primary": "governance",
+        "secondary": "t_half",
+        "dependencyLabel": {
+          "en": "Neighborhood chonaikai emergency rosters linked directly to JMA public alerts",
+          "es": "Listas vecinales chonaikai enlazadas directo a alertas públicas JMA",
+          "ar": "قوائم أحياء التضامن المحلية المرتبطة مباشرة بإنذارات الأرصاد العامة"
+        },
+        "safeguardChecklistIdx": 3
+      },
+      "atlasRefs": [
+        "SC-19",
+        "SC-21"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto watches a coastal Kochi town fire brigade confirm elders walked uphill cleanly during a 3-minute tsunami drill.",
+          "es": "Toto ve a bomberos voluntarios en Kochi comprobar que mayores subieron a terreno alto durante un simulacro de tres minutos.",
+          "ar": "يشاهد توتو فرقة إطفاء متطوعة في كوتشي تتأكد من صعود كبار السن للمرتفع بسلاسة خلال تمرين مدته ثلاث دقائق."
+        },
+        "totoLine": {
+          "en": "Toto: Tsunami uphill drill completed fast.",
+          "es": "Toto: Simulacro hacia alturas completado ágil.",
+          "ar": "توتو: تمرين الصعود للمرتفعات اكتمل بسرعة."
+        },
+        "transcript": {
+          "en": "Toto watches a coastal Kochi town fire brigade confirm elders walked uphill cleanly during a 3-minute tsunami drill.",
+          "es": "Toto ve a bomberos voluntarios en Kochi comprobar que mayores subieron a terreno alto durante un simulacro de tres minutos.",
+          "ar": "يشاهد توتو فرقة إطفاء متطوعة في كوتشي تتأكد من صعود كبار السن للمرتفع بسلاسة خلال تمرين مدته ثلاث دقائق."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Commercial alert aggregators lag behind public J-Alert broadcasts or push unverified panic messages during major tremors.",
+          "es": "Agregadores privados llegan tarde respecto a alertas J-Alert o difunden rumores durante sismos fuertes.",
+          "ar": "تتأخر تطبيقات تجارية عن البث الرسمي أو تنشر شائعات مربكة أثناء الهزات الأرضية القوية."
+        },
+        "transcript": {
+          "en": "Commercial alert aggregators lag behind public J-Alert broadcasts or push unverified panic messages during major tremors.",
+          "es": "Agregadores privados llegan tarde respecto a alertas J-Alert o difunden rumores durante sismos fuertes.",
+          "ar": "تتأخر تطبيقات تجارية عن البث الرسمي أو تنشر شائعات مربكة أثناء الهزات الأرضية القوية."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "What makes Japan's Bousai system such a powerful teacher for technology serving public survival?",
+          "es": "¿Qué hace del sistema Bousai japonés un gran maestro para poner la técnica al servicio de la vida?",
+          "ar": "ما الذي يجعل منظومة بوساي اليابانية معلماً بارزاً في تسخير التقنية لإنقاذ الأرواح؟"
+        },
+        "transcript": {
+          "en": "What makes Japan's Bousai system such a powerful teacher for technology serving public survival?",
+          "es": "¿Qué hace del sistema Bousai japonés un gran maestro para poner la técnica al servicio de la vida?",
+          "ar": "ما الذي يجعل منظومة بوساي اليابانية معلماً بارزاً في تسخير التقنية لإنقاذ الأرواح؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Keep JMA earthquake, volcano, and tsunami sirens strictly free, fast, and universal.",
+              "es": "Mantener alertas sísmicas y de tsunami JMA libres, ágiles y universales.",
+              "ar": "إبقاء إنذارات الزلازل والبراكين والتسونامي مجانية وسريعة للجميع."
+            },
+            "light": "Clarity",
+            "shadow": "Power"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Pair automated rail/gas shutoffs cleanly with human neighborhood chonaikai check-ins.",
+              "es": "Unir cortes automáticos de tren y gas con ayuda vecinal chonaikai.",
+              "ar": "دمج الإغلاق الآلي للقطارات والغاز مع تفقد الجيران لبعضهم."
+            },
+            "light": "Fairness",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Preserve multilingual visual hazard signage from coast stations to mountain towns.",
+              "es": "Conservar señalética visual clara multilingüe en costas y pueblos.",
+              "ar": "الحفاظ على لافتات الخطر البصرية الواضحة بلغات متعددة."
+            },
+            "light": "Capability",
+            "shadow": "Dependence"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Seconds matter in tsunami response — pairing instant physical JMA cutoffs with practiced neighborhood check-ins saves lives cleanly.",
+          "es": "En tsunamis cuentan los segundos: unir cortes físicos instantáneos con redes vecinales salva vidas.",
+          "ar": "الثواني حاسمة في التسونامي: فاقتران التوقف الفوري مع تفقد الجيران ينقذ الأرواح."
+        },
+        "actionCardTitle": {
+          "en": "Practice local earthquake-tsunami readiness & check routes",
+          "es": "Repasa rutas locales de evacuación sísmica y tsunami",
+          "ar": "تدرّب على مسارات النجاة المحلية من الزلازل والتسونامي"
+        },
+        "actionCardStep": {
+          "en": "Confirm your household's local school shelter and uphill evacuation route using official bousai.go.jp and municipal hazard maps.",
+          "es": "Confirma el colegio refugio y ruta alta oficial de tu barrio en mapas municipales y bousai.go.jp.",
+          "ar": "تحقق من أقرب مدرسة إيواء ومسار الصعود الآمن وفق خرائط بلديتك وبوابة بوساي."
+        },
+        "pledgeLabel": {
+          "en": "I'll combine public early warnings with neighbor drills",
+          "es": "Uniré alertas tempranas con simulacros vecinales",
+          "ar": "سأجمع بين الإنذار المبكر وتدريبات الجوار"
+        },
+        "transcript": {
+          "en": "Seconds matter in tsunami response — pairing instant physical JMA cutoffs with practiced neighborhood check-ins saves lives cleanly.",
+          "es": "En tsunamis cuentan los segundos: unir cortes físicos instantáneos con redes vecinales salva vidas.",
+          "ar": "الثواني حاسمة في التسونامي: فاقتران التوقف الفوري مع تفقد الجيران ينقذ الأرواح."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Japan's Cabinet Office Bousai system and JMA maintain continuous multi-hazard early warning standards nationwide today.",
+          "es": "La oficina Bousai y la JMA sostienen hoy estándares continuos de alerta temprana multirriesgo en todo Japón.",
+          "ar": "يدعم مكتب بوساي ووكالة الأرصاد اليابانية اليوم منظومة إنذار مبكر متواصلة لمختلف المخاطر."
+        },
+        "observedMetric": null,
+        "source": "Cabinet Office Bousai Evacuation Guides",
+        "sourceUrl": "https://www.bousai.go.jp/index-e.html",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "Cabinet Office Bousai Evacuation Guides",
+          "url": "https://www.bousai.go.jp/index-e.html",
+          "note": "Neighborhood shelter coordination and public disaster resilience policy."
+        },
+        {
+          "title": "JMA Real-Time Earthquake & Tsunami Service",
+          "url": "https://www.jma.go.jp/jma/indexe.html",
+          "note": "Public multi-channel hazard alerting protecting rail, ports, and coastal wards."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Japan civic & scholarly review",
+        "es": "Abierto a revisión cívica en Japan",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Japan"
+      },
+      "status": "review_open"
+    }
+  }
+}

@@ -1,0 +1,971 @@
+{
+  "iso": "NER",
+  "countryName": "Niger",
+  "countryTradition": {
+    "traditionLabel": {
+      "en": "Maradi Tree Regreening, Zai Pits & Agadez Mud Guilds",
+      "es": "Reforestación de Maradi, hoyos zai y barro de Agadez",
+      "ar": "تحريج مارادي وحفر الزاي وحرف طين أغاديز"
+    },
+    "era": "living",
+    "originRegion": {
+      "en": "Niger",
+      "es": "Níger",
+      "ar": "النيجر"
+    },
+    "originNote": {
+      "en": "Niger pairs Maradi-Zinder farmer tree regreening, half-moon water bunds, and Agadez adobe masonry with World Bank and WHO.",
+      "es": "Níger une la regeneración arbórea campesina de Maradi-Zinder, zanjas hídricas y barro de Agadez con Banco Mundial y OMS.",
+      "ar": "تجمع النيجر تحريج المزارعين في مارادي وزيندر وحفر الزاي وعمارة طين أغاديز مع البنك الدولي ومنظمة الصحة."
+    },
+    "sources": [
+      {
+        "title": "World Bank Niger Overview",
+        "url": "https://www.worldbank.org/en/country/niger",
+        "note": "Supporting Sahel regreening, solar irrigation, rural water points, and flood readiness."
+      },
+      {
+        "title": "WHO Niger Health Overview",
+        "url": "https://www.who.int/countries/ner",
+        "note": "Backing rural clinic solar cold chains, meningitis-heat alerts, and clean boreholes."
+      }
+    ]
+  },
+  "domains": {
+    "mysteries": {
+      "id": "ner-mysteries",
+      "door": "mysteries",
+      "icon": "chalkboard",
+      "doorTitle": {
+        "en": "Open Problems",
+        "es": "Problemas Abiertos",
+        "ar": "مشكلات مفتوحة"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Maradi Tree Regreening, Zai Pits & Agadez Mud Guilds",
+        "es": "Reforestación de Maradi, hoyos zai y barro de Agadez",
+        "ar": "تحريج مارادي وحفر الزاي وحرف طين أغاديز"
+      },
+      "chipTitle": {
+        "en": "Verify Niger River floods & Sahel alerts via WHO",
+        "es": "Validar crecidas del Níger y alertas del Sahel vía OMS",
+        "ar": "التحقق من فيضان النيجر وتنبيهات الساحل عبر الصحة"
+      },
+      "title": {
+        "en": "Niger River Floods & Sahel Heat: gauges first",
+        "es": "Crecidas del Níger y calor del Sahel: medidores primero",
+        "ar": "فيضان نهر النيجر وحر الساحل: القياس الميداني أولاً"
+      },
+      "summary": {
+        "en": "Both the Niamey Niger River flood crests arriving from upstream rains and intense Harmattan dust waves demand clear facts.",
+        "es": "Las crecidas del río Níger en Niamey y oleadas de polvo Harmattan exigen datos fiables y serenos.",
+        "ar": "تتطلب ذرى فيضان نهر النيجر في نيامي وموجات غبار الهرمتان بياناتٍ موثوقة ومباشرة."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Regional Coverage (1 of 4 baseline pillars tracked in Niger); comprehensive empirical readiness awaits testing.",
+        "es": "Cobertura regional (1 de 4 pilares base observados en Níger); la nota empírica integral aguarda pruebas.",
+        "ar": "تغطية إقليمية (ركيزة واحدة من أربع في النيجر)؛ والتقييم التجريبي الشامل ينتظر الدراسة الكاملة."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "discernment",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "WHO & World Bank Niger briefs paired with Niamey river staff & Hausa radio",
+          "es": "Fichas OMS y Banco Mundial junto a escalas del Níger y radio en hausa",
+          "ar": "تقارير الصحة والبنك الدولي مع مقاييس النهر وإذاعة الهوسا"
+        },
+        "safeguardChecklistIdx": 2
+      },
+      "atlasRefs": [
+        "SC-06",
+        "SC-14"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto reads a Niamey riverbank staff marker beside a village radio announcer translating WHO heat-hydration notes into Hausa and Zarma.",
+          "es": "Toto ve en Niamey medir la crecida del río junto a una radio comunitaria leyendo consejos de hidratación en hausa y zarma.",
+          "ar": "يقرأ توتو مقياس نهر النيجر في نيامي بجانب مذيعةٍ تشرح إرشادات الحر والماء بالهوسا والزارما."
+        },
+        "totoLine": {
+          "en": "Toto: Niamey river gauge & Hausa radio matched.",
+          "es": "Toto: Regla del Níger y radio en hausa coincidieron.",
+          "ar": "توتو: تطابق مقياس نهر النيجر وإذاعة الهوسا بوضوح."
+        },
+        "transcript": {
+          "en": "Toto reads a Niamey riverbank staff marker beside a village radio announcer translating WHO heat-hydration notes into Hausa and Zarma.",
+          "es": "Toto ve en Niamey medir la crecida del río junto a una radio comunitaria leyendo consejos de hidratación en hausa y zarma.",
+          "ar": "يقرأ توتو مقياس نهر النيجر في نيامي بجانب مذيعةٍ تشرح إرشادات الحر والماء بالهوسا والزارما."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Doctored river-breach photos and false heat alerts circulate down phone chats before families verify Niamey river staffs or WHO notes.",
+          "es": "Fotos alteradas de diques rotos corren por móviles antes de comprobar escalas reales en Niamey o boletines de la OMS.",
+          "ar": "تنتشر صور سدود مكسورة معدلة على الهواتف قبل التحقق من مقاييس نيامي أو نشرات الصحة العالمية."
+        },
+        "transcript": {
+          "en": "Doctored river-breach photos and false heat alerts circulate down phone chats before families verify Niamey river staffs or WHO notes.",
+          "es": "Fotos alteradas de diques rotos corren por móviles antes de comprobar escalas reales en Niamey o boletines de la OMS.",
+          "ar": "تنتشر صور سدود مكسورة معدلة على الهواتف قبل التحقق من مقاييس نيامي أو نشرات الصحة العالمية."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do Tillabéri rice growers, Maradi herders, and Niamey clinics check floods, heat waves, and facts cleanly?",
+          "es": "¿Cómo verifican arroceros de Tillabéri, pastores de Maradi y clínicas de Niamey crecidas, calor y alertas sin rumores?",
+          "ar": "كيف يتحقق مزارعو أرز تيلابيري ورعاة مارادي وعيادات نيامي من الفيضان وموجات الحر دون شائعات؟"
+        },
+        "transcript": {
+          "en": "How do Tillabéri rice growers, Maradi herders, and Niamey clinics check floods, heat waves, and facts cleanly?",
+          "es": "¿Cómo verifican arroceros de Tillabéri, pastores de Maradi y clínicas de Niamey crecidas, calor y alertas sin rumores?",
+          "ar": "كيف يتحقق مزارعو أرز تيلابيري ورعاة مارادي وعيادات نيامي من الفيضان وموجات الحر دون شائعات؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Anchor heat-stress, clean borehole water, and meningitis seasonal alerts at who.int/countries/ner.",
+              "es": "Basar alertas de calor extremo, agua segura y salud estacional directamente en who.int/countries/ner.",
+              "ar": "الاستناد في تنبيهات الحر والمياه الآمنة والوقاية الموسمية إلى who.int/countries/ner."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Cross-verify river-basin flood defenses, Sahel regreening, and solar pump projects at worldbank.org/en/country/niger.",
+              "es": "Contrastar defensas fluviales, reforestación y bombas solares en worldbank.org/en/country/niger.",
+              "ar": "مراجعة مشروعات حماية ضفاف النهر والتحريج والطاقة الشمسية في صفحة البنك الدولي للنيجر."
+            },
+            "light": "Wisdom",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Preserve local community radio reports in Hausa, Zarma-Songhay, Tamasheq, and Fulfulde beside river posts.",
+              "es": "Conservar boletines radiales en hausa, zarma, tamasheq y fulfulde junto a reglas pintadas en el río.",
+              "ar": "صون البث الإذاعي المحلي بالهوسا والزارما والتماشق والفولفولدي مع مقاييس النهر."
+            },
+            "light": "Foresight",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Official health-and-basin updates paired with Hausa-Zarma-Tamasheq community radio keep Sahel towns well prepared cleanly.",
+          "es": "Boletines oficiales de salud y cuenca junto a radio en hausa, zarma y tamasheq mantienen alerta al Sahel.",
+          "ar": "تُبقي النشرات الرسمية مع الإذاعات المحلية بالهوسا والزارما والتماشق مدنَ الساحل على استعدادٍ هادئ."
+        },
+        "actionCardTitle": {
+          "en": "Check WHO Niger alerts & World Bank briefs",
+          "es": "Consulta alertas en who.int/countries/ner y Banco Mundial",
+          "ar": "راجع تنبيهات الصحة العالمية وموجز البنك الدولي"
+        },
+        "actionCardStep": {
+          "en": "Verify clinic heat-and-water bulletins at who.int/countries/ner alongside flood-bund updates on worldbank.org/en/country/niger.",
+          "es": "Verifica boletines sanitarios en who.int/countries/ner junto a defensas fluviales en worldbank.org/en/country/niger.",
+          "ar": "تحقق من نشرات الحرارة والمياه في who.int/countries/ner ومشاريع الصمود لدى البنك الدولي."
+        },
+        "pledgeLabel": {
+          "en": "I'll verify Niamey floods & heat alerts via WHO & radio",
+          "es": "Confirmaré crecidas y calor vía OMS y radio local",
+          "ar": "سأتحقق من الفيضان والحر عبر الصحة والإذاعة المحلية"
+        },
+        "transcript": {
+          "en": "Official health-and-basin updates paired with Hausa-Zarma-Tamasheq community radio keep Sahel towns well prepared cleanly.",
+          "es": "Boletines oficiales de salud y cuenca junto a radio en hausa, zarma y tamasheq mantienen alerta al Sahel.",
+          "ar": "تُبقي النشرات الرسمية مع الإذاعات المحلية بالهوسا والزارما والتماشق مدنَ الساحل على استعدادٍ هادئ."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "WHO clinic heat alerts, Niamey river monitoring posts, and local Hausa-Zarma-Tamasheq radios deliver steady guidance today.",
+          "es": "Alertas térmicas OMS, puestos de aforo en Niamey y radios en hausa, zarma y tamasheq orientan hoy a las familias.",
+          "ar": "توفر تنبيهات الحرارة ومراصد نهر النيجر وإذاعات الهوسا والزارما والتماشق إرشاداً موثوقاً اليوم."
+        },
+        "observedMetric": null,
+        "source": "WHO Niger Heat & Clinic Alerts",
+        "sourceUrl": "https://www.who.int/countries/ner",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "WHO Niger Heat & Clinic Alerts",
+          "url": "https://www.who.int/countries/ner",
+          "note": "Supporting community health posts, seasonal disease alerts, and water safety."
+        },
+        {
+          "title": "World Bank Niger Basin & Resilience",
+          "url": "https://www.worldbank.org/en/country/niger",
+          "note": "Backing Niamey flood protections and Sahel climate adaptation baselines."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Niger civic & scholarly review",
+        "es": "Abierto a revisión cívica en Niger",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Niger"
+      },
+      "status": "review_open"
+    },
+    "gadgets": {
+      "id": "ner-gadgets",
+      "door": "gadgets",
+      "icon": "pocket",
+      "doorTitle": {
+        "en": "Everyday Technologies",
+        "es": "Tecnologías Cotidianas",
+        "ar": "تقنيات يومية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Maradi Tree Regreening, Zai Pits & Agadez Mud Guilds",
+        "es": "Reforestación de Maradi, hoyos zai y barro de Agadez",
+        "ar": "تحريج مارادي وحفر الزاي وحرف طين أغاديز"
+      },
+      "chipTitle": {
+        "en": "Keep clinic solar, CFA cash & clay zeer pots",
+        "es": "Solar clínico, efectivo CFA y vasijas refrescantes zeer",
+        "ar": "بقاء شمسية العيادات ونقد CFA وأواني الزير الفخارية"
+      },
+      "title": {
+        "en": "CSI Solar, Solar Pumps & Zeer Pots: Sahel off-grid care",
+        "es": "Solar CSI, bombas solares y vasijas zeer: calma rural",
+        "ar": "شمسية العيادات والمضخات والزير الفخاري: صمود الساحل"
+      },
+      "summary": {
+        "en": "Across Maradi, Tahoua, and Agadez oasis towns, rural health posts and village wells depend on solar chillers and evaporative cooling.",
+        "es": "Entre Maradi, Tahoua y oasis de Agadez, postas médicas y pozos rurales confían en frío solar y vasijas frescas.",
+        "ar": "بين مارادي وتاهوا وواحات أغاديز، تعتمد المراكز الصحية والآبار على التبريد الشمسي وأواني الزير الفخارية."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Solar-powered CSI clinic vaccine fridges, CFA notes, printed health booklets, and pot-in-pot *zeer* coolers preserve vaccines and produce.",
+        "es": "Neveras solares en centros CSI, billetes CFA, cartillas impresas y vasijas dobles zeer protegen vacunas y fruta.",
+        "ar": "تحفظ ثلاجات اللقاحات الشمسية بعيادات CSI وأوراق CFA والسجلات الورقية وأواني الزير الدواءَ والمحاصيل."
+      },
+      "shadowTag": "Dependence",
+      "binding": {
+        "primary": "t_half",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "CSI clinic solar chillers, solar water pumps & pot-in-pot zeer cooling",
+          "es": "Frío solar en centros CSI, bombas solares de agua y vasijas zeer",
+          "ar": "تبريد شمسي بعيادات CSI ومضخات شمسية وأواني زير فخارية"
+        },
+        "safeguardChecklistIdx": 0
+      },
+      "atlasRefs": [
+        "SC-19",
+        "SC-20"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto checks cool crisp tomatoes resting inside a wet-sand clay pot-in-pot zeer cooler beside a solar borehole tap in Zinder.",
+          "es": "Toto prueba tomates frescos guardados en doble vasija húmeda zeer junto a una bomba de agua solar en Zinder.",
+          "ar": "يتفقد توتو خضاراً طازجاً محفوظاً داخل وعاء زير فخاري رطب بجوار مضخة مياهٍ شمسية في زيندر."
+        },
+        "totoLine": {
+          "en": "Toto: Solar well pump & clay zeer cooled all noon.",
+          "es": "Toto: Bomba solar y vasija zeer enfriaron al mediodía.",
+          "ar": "توتو: مضخة البئر الشمسية ووعاء الزير بردا طوال الظهيرة."
+        },
+        "transcript": {
+          "en": "Toto checks cool crisp tomatoes resting inside a wet-sand clay pot-in-pot zeer cooler beside a solar borehole tap in Zinder.",
+          "es": "Toto prueba tomates frescos guardados en doble vasija húmeda zeer junto a una bomba de agua solar en Zinder.",
+          "ar": "يتفقد توتو خضاراً طازجاً محفوظاً داخل وعاء زير فخاري رطب بجوار مضخة مياهٍ شمسية في زيندر."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Sandstorm static or desert tower blackouts stall mobile money apps while afternoon heat spikes spoil uncooled produce quickly.",
+          "es": "Cortes de antenas en tormentas de arena bloquean pagos móviles mientras el calor intenso estropea cosechas sin frío.",
+          "ar": "تعطل انقطاعات الأبراج وقت العواصف الرملية الدفعَ الهاتفي فيما يفسد الحرُ المحاصيل دون تبريد."
+        },
+        "transcript": {
+          "en": "Sandstorm static or desert tower blackouts stall mobile money apps while afternoon heat spikes spoil uncooled produce quickly.",
+          "es": "Cortes de antenas en tormentas de arena bloquean pagos móviles mientras el calor intenso estropea cosechas sin frío.",
+          "ar": "تعطل انقطاعات الأبراج وقت العواصف الرملية الدفعَ الهاتفي فيما يفسد الحرُ المحاصيل دون تبريد."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do Diffa pastoral clinics, Zinder markets, and Agadez desert oases keep cold chains, water, and trade steady?",
+          "es": "¿Cómo sostienen clínicas de Diffa, mercados de Zinder y oasis de Agadez frío, agua y pagos bajo calor extremo?",
+          "ar": "كيف تحفظ عيادات ديفا وأسواق زيندر وواحات أغاديز التبريد والمياه والتجارة تحت الحر الشديد؟"
+        },
+        "transcript": {
+          "en": "How do Diffa pastoral clinics, Zinder markets, and Agadez desert oases keep cold chains, water, and trade steady?",
+          "es": "¿Cómo sostienen clínicas de Diffa, mercados de Zinder y oasis de Agadez frío, agua y pagos bajo calor extremo?",
+          "ar": "كيف تحفظ عيادات ديفا وأسواق زيندر وواحات أغاديز التبريد والمياه والتجارة تحت الحر الشديد؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Equip rural CSI health centers and pastoral boreholes with solar-battery vaccine fridges and solar pumps.",
+              "es": "Dotar centros CSI y pozos pastorales con neveras solares de vacunas y bombas solares autónomas.",
+              "ar": "تجهيز المراكز الصحية الريفية وآبار الرعاة بثلاجات لقاحاتٍ ومضخات مياهٍ شمسية مستقلة."
+            },
+            "light": "Capability",
+            "shadow": "Control"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Keep CFA Franc banknotes and printed health booklets accepted alongside mobile wallets.",
+              "es": "Mantener billetes CFA y cartillas sanitarias impresas aceptados junto a billeteras telefónicas.",
+              "ar": "إبقاء أوراق الفرنك CFA وبطاقات الصحة الورقية مقبولةً مع المحافظ الهاتفية."
+            },
+            "light": "Fairness",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Promote local pot-in-pot zeer evaporative clay coolers, solar lanterns, and battery radios.",
+              "es": "Fomentar enfriadores evaporativos de barro doble zeer, linternas solares y radios con pilas.",
+              "ar": "تعزيز مبردات الزير الفخارية المزدوجة والمصابيح الشمسية وأجهزة الراديو بالبطاريات."
+            },
+            "light": "Foresight",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Solar clinic fridges paired with CFA notes and clay zeer evaporative pots keep oasis families cool, watered, and paid without grid stress.",
+          "es": "Frío solar clínico junto a efectivo CFA y vasijas zeer mantiene agua fresca, salud y comercio sin estrés eléctrico.",
+          "ar": "يحفظ التبريد الشمسي للعيادات مع أوراق CFA وأواني الزير الفخارية الأسرَ منتعشة ومستقرة دون ضغط على الشبكة."
+        },
+        "actionCardTitle": {
+          "en": "Keep paper card, CFA cash & wet-sand zeer cooler",
+          "es": "Conserva cartilla impresa, efectivo CFA y vasija zeer",
+          "ar": "احتفظ بالبطاقة الورقية ونقد CFA ومبرد الزير الفخاري"
+        },
+        "actionCardStep": {
+          "en": "Check clinic cold-chain coverage at who.int/countries/ner alongside solar water-pump investments on worldbank.org/en/country/niger.",
+          "es": "Revisa frío clínico en who.int/countries/ner junto a pozos solares en worldbank.org/en/country/niger.",
+          "ar": "راجع جاهزية تبريد العيادات في who.int/countries/ner ومشاريع المضخات الشمسية لدى البنك الدولي."
+        },
+        "pledgeLabel": {
+          "en": "I'll back autonomous CSI solar & clay zeer coolers",
+          "es": "Apoyaré solar clínico CSI y enfriadores cerámicos zeer",
+          "ar": "سأدعم شمسية عيادات CSI ومبردات الزير الفخارية"
+        },
+        "transcript": {
+          "en": "Solar clinic fridges paired with CFA notes and clay zeer evaporative pots keep oasis families cool, watered, and paid without grid stress.",
+          "es": "Frío solar clínico junto a efectivo CFA y vasijas zeer mantiene agua fresca, salud y comercio sin estrés eléctrico.",
+          "ar": "يحفظ التبريد الشمسي للعيادات مع أوراق CFA وأواني الزير الفخارية الأسرَ منتعشة ومستقرة دون ضغط على الشبكة."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "WHO-equipped rural solar clinic fridges, pastoral solar water wells, and pot-in-pot clay coolers operate across Sahel communes today.",
+          "es": "Neveras solares en postas CSI, pozos solares pastorales y enfriadores zeer sirven hoy en comunidades del Sahel.",
+          "ar": "تعمل الثلاجات الشمسية بعيادات CSI والآبار الشمسية ومبردات الزير الفخارية عبر بلديات النيجر اليوم."
+        },
+        "observedMetric": null,
+        "source": "WHO Niger Cold-Chain Readiness",
+        "sourceUrl": "https://www.who.int/countries/ner",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "WHO Niger Cold-Chain Readiness",
+          "url": "https://www.who.int/countries/ner",
+          "note": "Supporting autonomous solar vaccine storage across arid rural zones."
+        },
+        {
+          "title": "World Bank Niger Solar Water & Energy",
+          "url": "https://www.worldbank.org/en/country/niger",
+          "note": "Backing off-grid solar mini-grids and pastoral water pumping stations."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Niger civic & scholarly review",
+        "es": "Abierto a revisión cívica en Niger",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Niger"
+      },
+      "status": "review_open"
+    },
+    "epic": {
+      "id": "ner-epic",
+      "door": "epic",
+      "icon": "eye",
+      "doorTitle": {
+        "en": "Transformative Powers",
+        "es": "Poderes Transformadores",
+        "ar": "قدرات تحولية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Maradi Tree Regreening, Zai Pits & Agadez Mud Guilds",
+        "es": "Reforestación de Maradi, hoyos zai y barro de Agadez",
+        "ar": "تحريج مارادي وحفر الزاي وحرف طين أغاديز"
+      },
+      "chipTitle": {
+        "en": "Scale Maradi farmer regreening, Agadez artisans & youth",
+        "es": "Escalar reforestación de Maradi, artesanos y jóvenes",
+        "ar": "توسيع تحريج مزارعي مارادي وحرفيي أغاديز والشباب"
+      },
+      "title": {
+        "en": "Maradi-Zinder Regreening & Oasis Guilds: fair lift",
+        "es": "Reforestación de Maradi y gremios oasis: alza justa",
+        "ar": "تحريج مارادي وحرف الواحات: نمو عادل ومستدام"
+      },
+      "summary": {
+        "en": "Millions of *gao* trees tended by Maradi-Zinder farmers stand beside Agadez silversmiths, Dosso growers, and Niamey tech builders.",
+        "es": "Millones de árboles gao cuidados en Maradi-Zinder conviven con plateros de Agadez, agricultores de Dosso y técnicos de Niamey.",
+        "ar": "تجاور ملايين أشجار الغاو التي يرعاها مزارعو مارادي وزيندر صياغَ أغاديز وفلاحي دوسو وشباب التقنية في نيامي."
+      },
+      "honestyLabel": "Possible soon",
+      "honestyNote": {
+        "en": "Regional Coverage (1 of 4 baseline pillars); clear Hausa-Zarma-Tamasheq credit reviews and solar drip farms spread dignified jobs.",
+        "es": "Cobertura regional (1 de 4 pilares); revisión clara en hausa, zarma y tamasheq más riego solar amplían empleo.",
+        "ar": "تغطية إقليمية (ركيزة واحدة من أربع)؛ وتوسّع مراجعة القروض باللغات المحلية والري الشمسي سبل العيش."
+      },
+      "shadowTag": "Control",
+      "binding": {
+        "primary": "p8_post_labor",
+        "secondary": "governance",
+        "dependencyLabel": {
+          "en": "Clear Hausa-Zarma-Tamasheq appeals plus solar drip & FMNR skills",
+          "es": "Apelación clara en hausa, zarma y tamasheq más riego solar y manejo arbóreo",
+          "ar": "مراجعة واضحة بالهوسا والزارما والتماشق مع الري الشمسي ومهارات التحريج"
+        },
+        "safeguardChecklistIdx": 4
+      },
+      "atlasRefs": [
+        "SC-09",
+        "SC-12"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto watches a young women's group in Tahoua harvest plump moringa and millet shaded by thriving farmer-protected *gao* trees.",
+          "es": "Toto ve en Tahoua a un grupo de agricultoras cosechar moringa y mijo bajo la sombra fértil de árboles gao protegidos.",
+          "ar": "يشاهد توتو مجموعةَ نساءٍ في تاهوا يحصدن المورينغا والدخن تحت ظلال أشجار الغاو الخصبة."
+        },
+        "totoLine": {
+          "en": "Toto: Gao tree shade doubled Tahoua grain health.",
+          "es": "Toto: Sombra de árboles gao revitalizó mijo en Tahoua.",
+          "ar": "توتو: ضاعف ظل أشجار الغاو حيويةَ محاصيل تاهوا."
+        },
+        "transcript": {
+          "en": "Toto watches a young women's group in Tahoua harvest plump moringa and millet shaded by thriving farmer-protected *gao* trees.",
+          "es": "Toto ve en Tahoua a un grupo de agricultoras cosechar moringa y mijo bajo la sombra fértil de árboles gao protegidos.",
+          "ar": "يشاهد توتو مجموعةَ نساءٍ في تاهوا يحصدن المورينغا والدخن تحت ظلال أشجار الغاو الخصبة."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Rigid digital loan rejections and opaque transfer blocks leave rural onion co-ops and desert herders stranded without clear appeal.",
+          "es": "Rechazos automáticos de crédito y bloqueos opacos dejan sin salida a cooperativas cebolleras y pastores sin apelación clara.",
+          "ar": "يترك الرفض الآلي للقروض والحظر الغامض تعاونيات البصل والرعاة دون تظلم مفهوم بلغتهم."
+        },
+        "transcript": {
+          "en": "Rigid digital loan rejections and opaque transfer blocks leave rural onion co-ops and desert herders stranded without clear appeal.",
+          "es": "Rechazos automáticos de crédito y bloqueos opacos dejan sin salida a cooperativas cebolleras y pastores sin apelación clara.",
+          "ar": "يترك الرفض الآلي للقروض والحظر الغامض تعاونيات البصل والرعاة دون تظلم مفهوم بلغتهم."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How can Niger link Niamey software engineers with Maradi regreening mentors, solar oasis irrigation, and women millet guilds?",
+          "es": "¿Cómo enlaza Níger técnicos de Niamey con reforestación de Maradi, riego solar de oasis y gremios femeninos de mijo?",
+          "ar": "كيف تصل النيجر مهندسي نيامي بمزارعي تحريج مارادي والري الشمسي للواحات وتعاونيات نساء الدخن؟"
+        },
+        "transcript": {
+          "en": "How can Niger link Niamey software engineers with Maradi regreening mentors, solar oasis irrigation, and women millet guilds?",
+          "es": "¿Cómo enlaza Níger técnicos de Niamey con reforestación de Maradi, riego solar de oasis y gremios femeninos de mijo?",
+          "ar": "كيف تصل النيجر مهندسي نيامي بمزارعي تحريج مارادي والري الشمسي للواحات وتعاونيات نساء الدخن؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Expand vocational fellowships in solar-pump maintenance, drip garden irrigation, and FMNR tree-pruning.",
+              "es": "Ampliar becas técnicas en mantenimiento de bombas solares, riego por goteo y poda regenerativa FMNR.",
+              "ar": "توسيع الزمالات المهنية في صيانة المضخات الشمسية والري بالتنقيط وتقليم أشجار التحريج."
+            },
+            "light": "Capability",
+            "shadow": "Power"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Require readable Hausa, Zarma, Tamasheq, and French appeals in mobile wallets and agro-credit.",
+              "es": "Exigir apelación legible en hausa, zarma, tamasheq y francés dentro de billeteras y crédito agrario.",
+              "ar": "إلزام مسارات تظلم مقروءة بالهوسا والزارما والتماشق والفرنسية في المحافظ والقروض."
+            },
+            "light": "Clarity",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Promote Tahoua moringa-onion, Maradi sesame, and Agadez women leather-craft guilds with clear pricing.",
+              "es": "Apoyar cooperativas femeninas de cebolla en Tahoua, sésamo en Maradi y marroquinería en Agadez.",
+              "ar": "دعم تعاونيات النساء في بصل تاهوا وسمسم مارادي وجلديات أغاديز بتسعيرٍ شفاف."
+            },
+            "light": "Fairness",
+            "shadow": "Truth"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Readable Hausa-Zarma-Tamasheq credit rules paired with solar irrigation and tree-pruning guilds strengthen rural Sahel incomes fairly.",
+          "es": "Crédito claro en hausa, zarma y tamasheq junto a riego solar y podas regenerativas fortalece ingresos rurales.",
+          "ar": "يقوّي اقتران وضوح القروض بالهوسا والزارما والتماشق بالري الشمسي ومهارات التحريج مداخيلَ الريف بعدل."
+        },
+        "actionCardTitle": {
+          "en": "Back local-language appeals & FMNR youth guilds",
+          "es": "Apoya apelación en lenguas locales y brigadas FMNR",
+          "ar": "ادعم وضوح التظلم المحلي وفرق التحريج الشبابية"
+        },
+        "actionCardStep": {
+          "en": "Explore agro-adaptation and youth livelihoods at worldbank.org/en/country/niger alongside community health on who.int/countries/ner.",
+          "es": "Explora adaptación rural y empleo en worldbank.org/en/country/niger junto a salud comunitaria en who.int/countries/ner.",
+          "ar": "استكشف برامج التكيف الريفي والعمل لدى البنك الدولي للنيجر وصحة المجتمعات على who.int/countries/ner."
+        },
+        "pledgeLabel": {
+          "en": "I'll back farmer regreening & clear Hausa-Zarma appeals",
+          "es": "Apoyaré reforestación campesina y apelación clara local",
+          "ar": "سأدعم تحريج المزارعين ووضوح التظلم المحلي"
+        },
+        "transcript": {
+          "en": "Readable Hausa-Zarma-Tamasheq credit rules paired with solar irrigation and tree-pruning guilds strengthen rural Sahel incomes fairly.",
+          "es": "Crédito claro en hausa, zarma y tamasheq junto a riego solar y podas regenerativas fortalece ingresos rurales.",
+          "ar": "يقوّي اقتران وضوح القروض بالهوسا والزارما والتماشق بالري الشمسي ومهارات التحريج مداخيلَ الريف بعدل."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Possible soon",
+        "reason": {
+          "en": "Maradi-Zinder farmer tree-tending networks, Tahoua-Aïr oasis onion cooperatives, and Agadez artisan workshops create livelihoods today.",
+          "es": "Redes campesinas de árboles en Maradi-Zinder, cebolleras de Tahoua y talleres de Agadez generan sustento hoy.",
+          "ar": "تُنتج شبكات تحريج مارادي وزيندر وتعاونيات تاهوا ومشاغل أغاديز الحرفية سبلَ عيشٍ نشطة اليوم."
+        },
+        "observedMetric": null,
+        "source": "World Bank Niger Regreening & Livelihoods",
+        "sourceUrl": "https://www.worldbank.org/en/country/niger",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "World Bank Niger Regreening & Livelihoods",
+          "url": "https://www.worldbank.org/en/country/niger",
+          "note": "Supporting community agro-pastoral resilience and rural solar irrigation."
+        },
+        {
+          "title": "WHO Niger Women & Village Health",
+          "url": "https://www.who.int/countries/ner",
+          "note": "Working alongside rural village groups and community health workers."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Niger civic & scholarly review",
+        "es": "Abierto a revisión cívica en Niger",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Niger"
+      },
+      "status": "review_open"
+    },
+    "movie": {
+      "id": "ner-movie",
+      "door": "movie",
+      "icon": "frame",
+      "doorTitle": {
+        "en": "Culture & Creativity",
+        "es": "Cultura y Creatividad",
+        "ar": "الثقافة والإبداع"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Maradi Tree Regreening, Zai Pits & Agadez Mud Guilds",
+        "es": "Reforestación de Maradi, hoyos zai y barro de Agadez",
+        "ar": "تحريج مارادي وحفر الزاي وحرف طين أغاديز"
+      },
+      "chipTitle": {
+        "en": "Credit Agadez mud masons, Tifinagh smiths & griots",
+        "es": "Citar albañiles de Agadez, orfebres tifinagh y narradores",
+        "ar": "نسبة بنائي طين أغاديز وصاغة تيفيناغ والرواة لأهلهم"
+      },
+      "title": {
+        "en": "Agadez Mud Mosque, Tifinagh Silver & Epics: honored",
+        "es": "Barro de Agadez, plata tifinagh y épica: autoría viva",
+        "ar": "عمارة طين أغاديز وفضة تيفيناغ والملاحم: أصالة موثقة"
+      },
+      "summary": {
+        "en": "Agadez's earthen minaret mason guilds, Tuareg *Tifinagh* silver cross craft, Zarma *jasare* oral epics, and Hausa verses endure richly.",
+        "es": "Gremios de albañiles en adobe de Agadez, plata tifinagh tuareg, épicas jasare zarma y versos hausa perduran.",
+        "ar": "تتوارث أجيالُ النيجر نقابات بناء طين أغاديز وصياغة الفضة بنقوش تيفيناغ وملاحم جاساري الزارما وشعر الهوسا."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Explicit naming of Agadez adobe builders, In-Gall smiths, and Niger's languages stops anonymous visual or vocal copying.",
+        "es": "Citar con precisión albañiles de Agadez, plateros de In-Gall y lenguas del Níger evita copias anónimas.",
+        "ar": "يمنع ذكر بنائي أغاديز وصاغة إن-غال وتنوّع لغات النيجر الاستنساخَ الرقمي المجهول."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "governance",
+        "secondary": "discernment",
+        "dependencyLabel": {
+          "en": "Offline Hausa-Zarma-Tamasheq-Fulfulde books plus exact town credits",
+          "es": "Textos libres en hausa, zarma, tamasheq y fulfulde con mención de gremio",
+          "ar": "كتب مفتوحة بالهوسا والزارما والتماشق والفولفولدي مع نسبة النقابة والبلدة"
+        },
+        "safeguardChecklistIdx": 3
+      },
+      "atlasRefs": [
+        "SC-16",
+        "SC-17"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto watches a master Agadez earth-plasterer smooth protruding toron timber beams while naming the centuries-old family guild.",
+          "es": "Toto observa en Agadez a un maestro albañil alisar vigas toron de barro mientras cita su gremio familiar centenario.",
+          "ar": "يشاهد توتو معلماً في أغاديز يصقل جدران الطين وعوارض التورون الخشبية موثقاً اسم النقابة العريقة."
+        },
+        "totoLine": {
+          "en": "Toto: Agadez guild & Tifinagh smiths stayed cited.",
+          "es": "Toto: Gremio de Agadez y orfebres mantuvieron crédito.",
+          "ar": "توتو: حُفظت حقوق نقابة أغاديز وصاغة تيفيناغ."
+        },
+        "transcript": {
+          "en": "Toto watches a master Agadez earth-plasterer smooth protruding toron timber beams while naming the centuries-old family guild.",
+          "es": "Toto observa en Agadez a un maestro albañil alisar vigas toron de barro mientras cita su gremio familiar centenario.",
+          "ar": "يشاهد توتو معلماً في أغاديز يصقل جدران الطين وعوارض التورون الخشبية موثقاً اسم النقابة العريقة."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Image and voice models replicate Agadez mud towers and In-Gall geometric silverwork without naming towns, clans, or Tifinagh script.",
+          "es": "Modelos imitan torres de barro de Agadez y platería geométrica sin citar pueblos, linajes ni escritura tifinagh.",
+          "ar": "تنسخ الأدوات مآذن أغاديز الطينية وفضة إن-غال دون ذكر البلدات أو العشائر أو خط تيفيناغ."
+        },
+        "transcript": {
+          "en": "Image and voice models replicate Agadez mud towers and In-Gall geometric silverwork without naming towns, clans, or Tifinagh script.",
+          "es": "Modelos imitan torres de barro de Agadez y platería geométrica sin citar pueblos, linajes ni escritura tifinagh.",
+          "ar": "تنسخ الأدوات مآذن أغاديز الطينية وفضة إن-غال دون ذكر البلدات أو العشائر أو خط تيفيناغ."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How does Niger protect Agadez earthen masonry, Tuareg Tifinagh craft, Wodaabe festivals, and Hausa-Zarma oral archives?",
+          "es": "¿Cómo protege Níger albañilería de barro de Agadez, plata tifinagh, cantos wodaabe y archivos hausa-zarma?",
+          "ar": "كيف تصون النيجر عمارة طين أغاديز وحرفة تيفيناغ وتراث وودابي وأرشيف الهوسا والزارما الشفوي؟"
+        },
+        "transcript": {
+          "en": "How does Niger protect Agadez earthen masonry, Tuareg Tifinagh craft, Wodaabe festivals, and Hausa-Zarma oral archives?",
+          "es": "¿Cómo protege Níger albañilería de barro de Agadez, plata tifinagh, cantos wodaabe y archivos hausa-zarma?",
+          "ar": "كيف تصون النيجر عمارة طين أغاديز وحرفة تيفيناغ وتراث وودابي وأرشيف الهوسا والزارما الشفوي؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Credit exact towns and guilds—Agadez mud masons, In-Gall & Tahoua smiths, Niamey-Dosso jasare bards.",
+              "es": "Citar pueblos y gremios —albañiles de Agadez, orfebres de In-Gall y Tahoua, narradores de Dosso—.",
+              "ar": "ذكر البلدات والنقابات بدقة — بناؤو أغاديز، صاغة إن-غال وتاهوا، ورواة دوسو ونيامي."
+            },
+            "light": "Wisdom",
+            "shadow": "Control"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Keep offline primers and audio tales accessible in Hausa, Zarma, Tamasheq (Tifinagh), Fulfulde, and French.",
+              "es": "Mantener cartillas y audio sin conexión en hausa, zarma, tamasheq (tifinagh), fulfulde y francés.",
+              "ar": "حفظ القواميس والحكايات دون اتصال بالهوسا والزارما والتماشق (تيفيناغ) والفولفولدي والفرنسية."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Support seasonal Agadez adobe replastering days and community griot fellowships across regions.",
+              "es": "Respaldar jornadas estacionales de revoque en Agadez y becas para narradores orales regionales.",
+              "ar": "دعم مواسم ترميم الطين المجتمعية في أغاديز وزمالات الرواة والمبدعين في الأقاليم."
+            },
+            "light": "Fairness",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Exact Agadez-In-Gall lineage naming paired with offline Hausa-Zarma-Tifinagh primers protects Sahelian living heritage.",
+          "es": "Citar linajes de Agadez e In-Gall junto a libros en hausa, zarma y tifinagh protege el patrimonio vivo del Sahel.",
+          "ar": "يحفظ ذكر أصول أغاديز وإن-غال مع كتب الهوسا والزارما وتيفيناغ التراثَ الساحلي الحي."
+        },
+        "actionCardTitle": {
+          "en": "Credit Agadez masons, Tifinagh & Niger tongues",
+          "es": "Cita albañiles de Agadez, tifinagh y lenguas del Níger",
+          "ar": "انسب فنون أغاديز وتيفيناغ ولغات النيجر لأهلها"
+        },
+        "actionCardStep": {
+          "en": "Review regional cultural-community programs at worldbank.org/en/country/niger alongside outreach on who.int/countries/ner.",
+          "es": "Consulta programas comunitarios en worldbank.org/en/country/niger junto a difusión en who.int/countries/ner.",
+          "ar": "راجع البرامج المجتمعية لدى البنك الدولي للنيجر وأنشطة التواصل على who.int/countries/ner."
+        },
+        "pledgeLabel": {
+          "en": "I'll credit Agadez builders, Tifinagh & jasare bards",
+          "es": "Citaré albañiles de Agadez, tifinagh y narradores locales",
+          "ar": "سأنسب التراث لبنائي أغاديز وتيفيناغ ورواة النيجر"
+        },
+        "transcript": {
+          "en": "Exact Agadez-In-Gall lineage naming paired with offline Hausa-Zarma-Tifinagh primers protects Sahelian living heritage.",
+          "es": "Citar linajes de Agadez e In-Gall junto a libros en hausa, zarma y tifinagh protege el patrimonio vivo del Sahel.",
+          "ar": "يحفظ ذكر أصول أغاديز وإن-غال مع كتب الهوسا والزارما وتيفيناغ التراثَ الساحلي الحي."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Agadez mud-mason guilds, In-Gall silversmith cooperatives, Dosso griot historians, and Hausa-Zarma radios pass skills on today.",
+          "es": "Gremios de adobe en Agadez, plateros de In-Gall, historiadores de Dosso y radios locales enseñan hoy.",
+          "ar": "تُورّث نقابات طين أغاديز وصاغة إن-غال ورواة دوسو وإذاعات الهوسا والزارما المهارات اليوم."
+        },
+        "observedMetric": null,
+        "source": "World Bank Niger Community & Heritage",
+        "sourceUrl": "https://www.worldbank.org/en/country/niger",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "World Bank Niger Community & Heritage",
+          "url": "https://www.worldbank.org/en/country/niger",
+          "note": "Working across Sahel oasis, pastoral, and riverine communities."
+        },
+        {
+          "title": "WHO Niger Multilingual Outreach",
+          "url": "https://www.who.int/countries/ner",
+          "note": "Communicating health guidance in Hausa, Zarma, Tamasheq, Kanuri, and Fulfulde."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Niger civic & scholarly review",
+        "es": "Abierto a revisión cívica en Niger",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Niger"
+      },
+      "status": "review_open"
+    },
+    "world": {
+      "id": "ner-world",
+      "door": "world",
+      "icon": "lamp",
+      "doorTitle": {
+        "en": "Public Good",
+        "es": "Bien Público",
+        "ar": "الصالح العام"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Maradi Tree Regreening, Zai Pits & Agadez Mud Guilds",
+        "es": "Reforestación de Maradi, hoyos zai y barro de Agadez",
+        "ar": "تحريج مارادي وحفر الزاي وحرف طين أغاديز"
+      },
+      "chipTitle": {
+        "en": "Scale half-moon bunds, zai pits & Maradi trees",
+        "es": "Ampliar medias lunas, hoyos zai y bosques de Maradi",
+        "ar": "توسيع أنصاف الأقمار المائية وحفر الزاي وأشجار مارادي"
+      },
+      "title": {
+        "en": "FMNR Gao Forests, Half-Moons & Zai Pits: Sahel green belt",
+        "es": "Bosques FMNR gao, medias lunas y hoyos zai: escudo verde",
+        "ar": "غابات الغاو وأنصاف الأقمار وحفر الزاي: درع الساحل"
+      },
+      "summary": {
+        "en": "Farmer-protected *gao* trees across 5 million hectares alongside *demi-lune* half-moon bunds and *zai* pits turn crust back to soil.",
+        "es": "Árboles gao cuidados por campesinos junto a zanjas media luna y hoyos zai devuelven fertilidad al Sahel.",
+        "ar": "تُعيد أشجار الغاو برعاية المزارعين مع حواجز أنصاف الأقمار وحفر الزاي الخصوبةَ والمياه لتربة الساحل."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Half-moon stone-earth bunds trap monsoon runoff so dormant tree roots and millet thrive where hardpan once baked dry.",
+        "es": "Zanjas en media luna retienen agua de lluvia para que brotes dormidos y mijo crezcan donde antes había costra seca.",
+        "ar": "تحجز حواجز أنصاف الأقمار مياهَ المطر فتروي جذور الأشجار ومحاصيل الدخن حيث كانت الأرض قاحلة."
+      },
+      "shadowTag": "Dependence",
+      "binding": {
+        "primary": "infrastructure",
+        "secondary": "discernment",
+        "dependencyLabel": {
+          "en": "Maradi-Zinder FMNR trees, half-moon water catchments & solar wells",
+          "es": "Regeneración arbórea en Maradi-Zinder, medias lunas y pozos solares",
+          "ar": "تجدد أشجار مارادي وزيندر وحفر أنصاف الأقمار والآبار الشمسية"
+        },
+        "safeguardChecklistIdx": 1
+      },
+      "atlasRefs": [
+        "SC-14",
+        "SC-18"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto crouches beside a stone-rimmed half-moon crescent in Tahoua brimming with cool rainwater sprouting young acacia roots.",
+          "es": "Toto observa en Tahoua una zanja en media luna llena de lluvia fresca haciendo brotar raíces de acacia joven.",
+          "ar": "يقف توتو بجانب حفرة نصف قمر حجرية في تاهوا تحتضن ماء المطر وتُنبت جذورَ السنط الخصبة."
+        },
+        "totoLine": {
+          "en": "Toto: Half-moon bunds soaked storm runoff deep.",
+          "es": "Toto: Medias lunas infiltraron lluvia en suelo profundo.",
+          "ar": "توتو: روت حفر أنصاف الأقمار أعماق التربة."
+        },
+        "transcript": {
+          "en": "Toto crouches beside a stone-rimmed half-moon crescent in Tahoua brimming with cool rainwater sprouting young acacia roots.",
+          "es": "Toto observa en Tahoua una zanja en media luna llena de lluvia fresca haciendo brotar raíces de acacia joven.",
+          "ar": "يقف توتو بجانب حفرة نصف قمر حجرية في تاهوا تحتضن ماء المطر وتُنبت جذورَ السنط الخصبة."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Clearing *gao* shade trees for quick charcoal or failing to repair monsoon earth bunds strips topsoil and shrinks village water tables.",
+          "es": "Talar árboles gao para carbón rápido o descuidar zanjas de tierra barre el suelo fértil y baja los pozos.",
+          "ar": "يفقد قطع أشجار الغاو وإهمال صيانة حواجز المياه التربةَ الخصبة ويخفض منسوب آبار القرى."
+        },
+        "transcript": {
+          "en": "Clearing *gao* shade trees for quick charcoal or failing to repair monsoon earth bunds strips topsoil and shrinks village water tables.",
+          "es": "Talar árboles gao para carbón rápido o descuidar zanjas de tierra barre el suelo fértil y baja los pozos.",
+          "ar": "يفقد قطع أشجار الغاو وإهمال صيانة حواجز المياه التربةَ الخصبة ويخفض منسوب آبار القرى."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How can Niger expand farmer-managed tree regreening, half-moon water traps, and Lake Chad-Niger River buffers?",
+          "es": "¿Cómo amplía Níger la regeneración campesina de árboles, zanjas media luna y riberas del Níger y Chad?",
+          "ar": "كيف توسع النيجر تحريج المزارعين وحواجز أنصاف الأقمار وحماية ضفاف النيجر وبحيرة تشاد؟"
+        },
+        "transcript": {
+          "en": "How can Niger expand farmer-managed tree regreening, half-moon water traps, and Lake Chad-Niger River buffers?",
+          "es": "¿Cómo amplía Níger la regeneración campesina de árboles, zanjas media luna y riberas del Níger y Chad?",
+          "ar": "كيف توسع النيجر تحريج المزارعين وحواجز أنصاف الأقمار وحماية ضفاف النيجر وبحيرة تشاد؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Expand community *demi-lune* half-moon bunds and *zai* planting pits across Tahoua, Maradi, Zinder, and Tillabéri.",
+              "es": "Ampliar zanjas media luna y hoyos zai comunitarios entre Tahoua, Maradi, Zinder y Tillabéri.",
+              "ar": "توسيع حواجز أنصاف الأقمار وحفر الزاي المجتمعية في تاهوا ومارادي وزيندر وتيلابيري."
+            },
+            "light": "Capability",
+            "shadow": "Speed"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Protect natural *Faidherbia albida* (gao) regeneration inside millet fields and Niger River vetiver banks.",
+              "es": "Proteger regeneración natural de árboles gao en campos de mijo y riberas estabilizadas del Níger.",
+              "ar": "حماية التجدد الطبيعي لأشجار الغاو داخل حقول الدخن وتثبيت ضفاف نهر النيجر بالنباتات."
+            },
+            "light": "Foresight",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Monitor rural water-table levels and borehole cleanliness transparently with WHO and local councils.",
+              "es": "Vigilar niveles de pozos rurales e higiene del agua con transparencia junto a OMS y consejos locales.",
+              "ar": "مراقبة منسوب الآبار الريفية ونظافة المياه بشفافية بالتعاون مع المجالس المحلية ومنظمة الصحة."
+            },
+            "light": "Wisdom",
+            "shadow": "Control"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Half-moon catchments joined with farmer-protected gao canopies restore Sahel aquifers and grain yields steadily across decades.",
+          "es": "Zanjas media luna junto a copas protectoras de gao recuperan acuíferos y cosechas del Sahel por décadas.",
+          "ar": "تستعيد حواجز أنصاف الأقمار مع ظلال أشجار الغاو خزاناتِ المياه الجوفية والمحاصيل في الساحل لعقود."
+        },
+        "actionCardTitle": {
+          "en": "Follow World Bank Sahel greening & WHO water alerts",
+          "es": "Sigue reforestación Banco Mundial y agua segura OMS",
+          "ar": "تابع برامج التخضير لدى البنك الدولي وإرشادات المياه"
+        },
+        "actionCardStep": {
+          "en": "Track Sahel water-harvesting and climate updates at worldbank.org/en/country/niger alongside safe water on who.int/countries/ner.",
+          "es": "Consulta cosecha de agua y clima en worldbank.org/en/country/niger junto a agua segura en who.int/countries/ner.",
+          "ar": "راقب مشاريع حصاد المياه والمناخ لدى البنك الدولي للنيجر والمياه الآمنة على who.int/countries/ner."
+        },
+        "pledgeLabel": {
+          "en": "I'll back Maradi tree regreening & half-moon bunds",
+          "es": "Apoyaré árboles de Maradi y zanjas de lluvia media luna",
+          "ar": "سأدعم تحريج مارادي وحواجز أنصاف الأقمار المائية"
+        },
+        "transcript": {
+          "en": "Half-moon catchments joined with farmer-protected gao canopies restore Sahel aquifers and grain yields steadily across decades.",
+          "es": "Zanjas media luna junto a copas protectoras de gao recuperan acuíferos y cosechas del Sahel por décadas.",
+          "ar": "تستعيد حواجز أنصاف الأقمار مع ظلال أشجار الغاو خزاناتِ المياه الجوفية والمحاصيل في الساحل لعقود."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Five-million-hectare farmer regreening belts across Maradi-Zinder, Tahoua half-moon catchments, and Dallol oasis nurseries flourish today.",
+          "es": "Cinturones campesinos de cinco millones de hectáreas, zanjas en Tahoua y oasis florecen hoy.",
+          "ar": "تثمر أحزمة تحريج المزارعين عبر خمسة ملايين هكتار في مارادي وزيندر وحفر تاهوا بفاعلية اليوم."
+        },
+        "observedMetric": null,
+        "source": "World Bank Niger Land Restoration",
+        "sourceUrl": "https://www.worldbank.org/en/country/niger",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "World Bank Niger Land Restoration",
+          "url": "https://www.worldbank.org/en/country/niger",
+          "note": "Backing community-led FMNR regreening, half-moon trenches, and Niger basin resilience."
+        },
+        {
+          "title": "WHO Niger Borehole & Heat Safety",
+          "url": "https://www.who.int/countries/ner",
+          "note": "Supporting village safe water monitoring across pastoral and farming belts."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Niger civic & scholarly review",
+        "es": "Abierto a revisión cívica en Niger",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Niger"
+      },
+      "status": "review_open"
+    }
+  }
+}

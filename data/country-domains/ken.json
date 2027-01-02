@@ -1,0 +1,971 @@
+{
+  "iso": "KEN",
+  "countryName": "Kenya",
+  "countryTradition": {
+    "traditionLabel": {
+      "en": "Harambee Commons & Shamba Weather Watch",
+      "es": "Harambee comunitario y vigilancia agrícola",
+      "ar": "تعاونيات الهارامبي والرصد الزراعي الكيني"
+    },
+    "era": "living",
+    "originRegion": {
+      "en": "Kenya",
+      "es": "Kenia",
+      "ar": "كينيا"
+    },
+    "originNote": {
+      "en": "Kenya connects Harambee civic self-help and Chama mutual savings groups with county Kenya Met weather advisories and KALRO dryland agronomy.",
+      "es": "Kenia enlaza el espíritu harambee y fondos chama con avisos del servicio Kenya Met y agronomía abierta del KALRO.",
+      "ar": "تربط كينيا روح التضامن الأهلي هارامبي وصناديق تشاما بإرشادات الأرصاد الإقليمية وأبحاث الزراعة المقاومة للجفاف."
+    },
+    "sources": [
+      {
+        "title": "Kenya Meteorological Department (KMD)",
+        "url": "https://meteo.go.ke/",
+        "note": "Delivering county seasonal rainfall advisories and farm weather co-production."
+      },
+      {
+        "title": "KALRO Agricultural Research Kenya",
+        "url": "https://www.kalro.org/",
+        "note": "Advancing drought-tolerant sorghum, cassava, soil terracing, and seed banks."
+      }
+    ]
+  },
+  "domains": {
+    "mysteries": {
+      "id": "ken-mysteries",
+      "door": "mysteries",
+      "icon": "chalkboard",
+      "doorTitle": {
+        "en": "Open Problems",
+        "es": "Problemas Abiertos",
+        "ar": "مشكلات مفتوحة"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Harambee Commons & Shamba Weather Watch",
+        "es": "Harambee comunitario y vigilancia agrícola",
+        "ar": "تعاونيات الهارامبي والرصد الزراعي الكيني"
+      },
+      "chipTitle": {
+        "en": "Verify Rift Valley rains, drought & farm advice at Met & KALRO",
+        "es": "Validar lluvias del Rift, sequías y siembra en Kenya Met y KALRO",
+        "ar": "التحقق من أمطار الوادي المتصدع والجفاف والزراعة في الأرصاد وكالرو"
+      },
+      "title": {
+        "en": "Rift & Highland Weather: rain checked in soil",
+        "es": "Clima del Rift y tierras altas: prueba en suelo",
+        "ar": "طقس الوادي المتصدع والمرتفعات: اختبار التربة والمطر"
+      },
+      "summary": {
+        "en": "Long-and-short East African rains vary ridge by ridge from Eldoret to Turkana — sloppy global phone weather apps miss Rift Valley rain shadows.",
+        "es": "Lluvias cortas y largas cambian colina a colina de Eldoret a Turkana — apps genéricas omiten sombras del Rift.",
+        "ar": "تتفاوت مواسم الأمطار شرق الأفريقية بين تلة وأخرى — بينما تغفل التطبيقات العامة ظلال المطر في الوادي المتصدع."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Regional Coverage (Africa: 2 of 4 baseline pillars observed in Kenya); empirical overall benchmark scoring awaits comprehensive testing.",
+        "es": "Cobertura regional (África: 2 de 4 pilares base observados en Kenia); la nota integral aguarda evaluación completa.",
+        "ar": "تغطية إقليمية (أفريقيا: رُصد ركيزتان من أربع في كينيا)؛ والتقييم الشامل ينتظر الدراسة الكاملة."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "discernment",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "County Kenya Met gauges paired with KALRO seed & soil field trials",
+          "es": "Pluviómetros condales Kenya Met junto a parcelas de semillas KALRO",
+          "ar": "مقاييس الأمطار المحلية مقترنة بحقول التجارب الزراعية الوطنية"
+        },
+        "safeguardChecklistIdx": 2
+      },
+      "atlasRefs": [
+        "SC-06",
+        "SC-14"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto checks a County Met seasonal planting forecast on meteo.go.ke beside a Machakos farmer reading a tin rain-gauge cylinder.",
+          "es": "Toto coteja el parte estacional condal en meteo.go.ke junto a un agricultor en Machakos midiendo un pluviómetro metálico.",
+          "ar": "يقارن توتو توقع الزراعة الفصلي للأرصاد المحلية مع مزارع في ماشاكوس يقرأ مقياس المطر المعدني البسيط."
+        },
+        "totoLine": {
+          "en": "Toto: Tin gauges & county Met synced nicely.",
+          "es": "Toto: Pluviómetro local y Met condal coincidieron.",
+          "ar": "توتو: تطابقت قراءة المقياس المحلي مع توقع المقاطعة."
+        },
+        "transcript": {
+          "en": "Toto checks a County Met seasonal planting forecast on meteo.go.ke beside a Machakos farmer reading a tin rain-gauge cylinder.",
+          "es": "Toto coteja el parte estacional condal en meteo.go.ke junto a un agricultor en Machakos midiendo un pluviómetro metálico.",
+          "ar": "يقارن توتو توقع الزراعة الفصلي للأرصاد المحلية مع مزارع في ماشاكوس يقرأ مقياس المطر المعدني البسيط."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Viral fake-seed ads and forwarded past-season locust or flood clips circulate in rural WhatsApp chats before farmers verify county advisories.",
+          "es": "Anuncios de semillas falsas y vídeos antiguos circulan en grupos rurales antes de revisar partes condales reales.",
+          "ar": "تنتشر إعلانات بذور زائفة ومقاطع جراد وفيضانات قديمة قبل مراجعة النشرات الزراعية الحقيقية."
+        },
+        "transcript": {
+          "en": "Viral fake-seed ads and forwarded past-season locust or flood clips circulate in rural WhatsApp chats before farmers verify county advisories.",
+          "es": "Anuncios de semillas falsas y vídeos antiguos circulan en grupos rurales antes de revisar partes condales reales.",
+          "ar": "تنتشر إعلانات بذور زائفة ومقاطع جراد وفيضانات قديمة قبل مراجعة النشرات الزراعية الحقيقية."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do Kenyan farmers, county meteorologists, and pastoralists pair seasonal forecasts with real local soil checks?",
+          "es": "¿Cómo combinan agricultores kenianos, meteorólogos y pastores pronósticos estacionales con pruebas reales del suelo?",
+          "ar": "كيف يجمع المزارعون والرعاة وخبراء الأرصاد في كينيا بين التوقعات الموسمية وفحوص التربة الفعلية؟"
+        },
+        "transcript": {
+          "en": "How do Kenyan farmers, county meteorologists, and pastoralists pair seasonal forecasts with real local soil checks?",
+          "es": "¿Cómo combinan agricultores kenianos, meteorólogos y pastores pronósticos estacionales con pruebas reales del suelo?",
+          "ar": "كيف يجمع المزارعون والرعاة وخبراء الأرصاد في كينيا بين التوقعات الموسمية وفحوص التربة الفعلية؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Cross-verify county rain onset and dry-spell warnings directly at meteo.go.ke.",
+              "es": "Contrastar inicio de lluvias y sequías por condado directamente en meteo.go.ke.",
+              "ar": "مطابقة مواعيد بدء الأمطار وتحذيرات الجفاف لكل مقاطعة عبر meteo.go.ke."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Choose verified drought-tolerant seeds and soil moisture practices at kalro.org.",
+              "es": "Elegir semillas tolerantes a sequía y manejo de suelos verificados en kalro.org.",
+              "ar": "اختيار البذور المتحملة للجفاف وممارسات رطوبة التربة الموثوقة في kalro.org."
+            },
+            "light": "Wisdom",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Pair SMS radio county farm briefings with neighborhood baraza chief checks.",
+              "es": "Unir avisos locales por radio y SMS con verificación en reuniones comunitarias baraza.",
+              "ar": "الجمع بين نشرات الإذاعة المحلية والاجتماعات الأهلية للتحقق الميداني."
+            },
+            "light": "Foresight",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Co-producing County Met advisories directly with KALRO field trials and baraza rain-gauge checks keeps planting wise.",
+          "es": "Unir partes condales de Kenya Met con pruebas KALRO y barazas comunitarias vuelve certera cada siembra.",
+          "ar": "يجعل إشراك أبحاث البذور والمجالس الأهلية مع نشرات الأرصاد المحلية موسمَ الزراعة أكثر أماناً."
+        },
+        "actionCardTitle": {
+          "en": "Verify County Met rain & KALRO farm guides",
+          "es": "Verifica clima por condado en Met y guías KALRO",
+          "ar": "راجع نشرات الأمطار المحلية وأدلة الزراعة في كالرو"
+        },
+        "actionCardStep": {
+          "en": "Check weekly county rainfall advisories at meteo.go.ke alongside drought-resilient planting guides at kalro.org.",
+          "es": "Consulta partes semanales por condado en meteo.go.ke y guías resistentes a sequía en kalro.org.",
+          "ar": "راجع النشرات الأسبوعية للمقاطعات في meteo.go.ke وأدلة الزراعة المقاومة للجفاف في kalro.org."
+        },
+        "pledgeLabel": {
+          "en": "I'll verify county rains & seed sources before planting",
+          "es": "Verificaré partes condales y semillas reales primero",
+          "ar": "سأتحقق من أمطار المقاطعة ومصادر البذور أولاً"
+        },
+        "transcript": {
+          "en": "Co-producing County Met advisories directly with KALRO field trials and baraza rain-gauge checks keeps planting wise.",
+          "es": "Unir partes condales de Kenya Met con pruebas KALRO y barazas comunitarias vuelve certera cada siembra.",
+          "ar": "يجعل إشراك أبحاث البذور والمجالس الأهلية مع نشرات الأرصاد المحلية موسمَ الزراعة أكثر أماناً."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "County Climate Information Services through Kenya Met and KALRO farmer seed centers serve rural counties nationwide today.",
+          "es": "Servicios climáticos por condado del Kenya Met y centros agrícolas KALRO sirven hoy en todo el país.",
+          "ar": "تخدم نشرات المناخ الإقليمية ومراكز الأبحاث الزراعية المزارعين في جميع المقاطعات اليوم."
+        },
+        "observedMetric": null,
+        "source": "Kenya Met County Forecasts",
+        "sourceUrl": "https://meteo.go.ke/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "Kenya Met County Forecasts",
+          "url": "https://meteo.go.ke/",
+          "note": "Co-producing localized planting and pastoral advisories across 47 counties."
+        },
+        {
+          "title": "KALRO Arid & Semi-Arid Crops",
+          "url": "https://www.kalro.org/",
+          "note": "Sharing verified sorghum, millet, cassava, and water-harvesting techniques."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Kenya civic & scholarly review",
+        "es": "Abierto a revisión cívica en Kenya",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Kenya"
+      },
+      "status": "review_open"
+    },
+    "gadgets": {
+      "id": "ken-gadgets",
+      "door": "gadgets",
+      "icon": "pocket",
+      "doorTitle": {
+        "en": "Everyday Technologies",
+        "es": "Tecnologías Cotidianas",
+        "ar": "تقنيات يومية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Harambee Commons & Shamba Weather Watch",
+        "es": "Harambee comunitario y vigilancia agrícola",
+        "ar": "تعاونيات الهارامبي والرصد الزراعي الكيني"
+      },
+      "chipTitle": {
+        "en": "Keep M-Pesa USSD, solar microgrids, and clinics steady offline",
+        "es": "Redes M-Pesa USSD, microrredes solares y clínicas firmes sin red",
+        "ar": "استمرار الدفع غير المتصل والشبكات الشمسية والعيادات دون إنترنت"
+      },
+      "title": {
+        "en": "Solar PayGo & USSD: rural Kenya backup",
+        "es": "Energía solar y USSD: respaldo rural constante",
+        "ar": "الطاقة الشمسية وخدمة USSD: سند القرى المستمر"
+      },
+      "summary": {
+        "en": "Mobile money runs Kenyan streets briskly, yet heavy El Nino rains or remote pastoral distances test cloud apps and smartphone batteries.",
+        "es": "El dinero móvil agiliza Kenia — pero lluvias El Niño y distancias rurales prueban baterías móviles y datos en nube.",
+        "ar": "تُسرّع المدفوعات الهاتفية الحياة في كينيا — لكن أمطار النينيو والمسافات الشاسعة تختبر السحابة والبطاريات."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Kenya pairs feature-phone USSD resilience with household solar lamps, cash shillings, and county solar vaccine fridges.",
+        "es": "Kenia combina resistencia USSD en teléfonos básicos con lámparas solares domésticas, chelines y frío médico solar.",
+        "ar": "تجمع كينيا بين مرونة خدمات USSD والإنارة الشمسية المنزلية والشلن النقدي وثلاجات العيادات الشمسية."
+      },
+      "shadowTag": "Dependence",
+      "binding": {
+        "primary": "t_half",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "Feature-phone USSD channels, KES shillings, and county clinic solar",
+          "es": "Canales USSD sin datos, chelines KES en efectivo y frío médico solar rural",
+          "ar": "قنوات الدفع غير المعتمدة على الإنترنت والشلن النقدي وتبريد العيادات الشمسي"
+        },
+        "safeguardChecklistIdx": 0
+      },
+      "atlasRefs": [
+        "SC-19",
+        "SC-20"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto checks an offline community USSD veterinary tip on a button phone while a Turkana clinic cools vaccines on solar panels.",
+          "es": "Toto consulta un aviso veterinario por USSD sin datos en un teléfono básico mientras en Turkana enfrían vacunas con sol.",
+          "ar": "يتحقق توتو من نصيحة بيطرية عبر خدمة USSD على هاتف بسيط فيما تبرد عيادة في توركانا اللقاحات بالطاقة الشمسية."
+        },
+        "totoLine": {
+          "en": "Toto: Button-phone USSD & clinic solar held firm.",
+          "es": "Toto: Red USSD básica y frío solar respondieron.",
+          "ar": "توتو: خدمة USSD البسيطة والطاقة الشمسية صمدتا."
+        },
+        "transcript": {
+          "en": "Toto checks an offline community USSD veterinary tip on a button phone while a Turkana clinic cools vaccines on solar panels.",
+          "es": "Toto consulta un aviso veterinario por USSD sin datos en un teléfono básico mientras en Turkana enfrían vacunas con sol.",
+          "ar": "يتحقق توتو من نصيحة بيطرية عبر خدمة USSD على هاتف بسيط فيما تبرد عيادة في توركانا اللقاحات بالطاقة الشمسية."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Pure smartphone-app loan locks and internet-only clinic registration exclude rural mamas whenever towers lose generator fuel.",
+          "es": "Préstamos solo por app inteligente y registros clínicos en línea excluyen a aldeas si torres quedan sin energía.",
+          "ar": "تُقصي القروض والتسجيلات الطبية المعتمدة على التطبيقات الذكية وحدها الأمهاتِ في القرى عند انقطاع الأبراج."
+        },
+        "transcript": {
+          "en": "Pure smartphone-app loan locks and internet-only clinic registration exclude rural mamas whenever towers lose generator fuel.",
+          "es": "Préstamos solo por app inteligente y registros clínicos en línea excluyen a aldeas si torres quedan sin energía.",
+          "ar": "تُقصي القروض والتسجيلات الطبية المعتمدة على التطبيقات الذكية وحدها الأمهاتِ في القرى عند انقطاع الأبراج."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do Nairobi estates and northern arid counties keep commerce, transport, and maternal clinics going without broadband?",
+          "es": "¿Cómo mantienen barrios urbanos y condados áridos comercio, transporte y clínicas maternas sin banda ancha?",
+          "ar": "كيف تحافظ الأحياء الحضرية والمقاطعات الجافة على التجارة والنقل ورعاية الأمومة دون إنترنت عريض؟"
+        },
+        "transcript": {
+          "en": "How do Nairobi estates and northern arid counties keep commerce, transport, and maternal clinics going without broadband?",
+          "es": "¿Cómo mantienen barrios urbanos y condados áridos comercio, transporte y clínicas maternas sin banda ancha?",
+          "ar": "كيف تحافظ الأحياء الحضرية والمقاطعات الجافة على التجارة والنقل ورعاية الأمومة دون إنترنت عريض؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Preserve feature-phone USSD menus and Kenyan shilling cash alongside smartphone apps.",
+              "es": "Mantener menús USSD en teléfonos básicos junto a efectivo KES y aplicaciones inteligentes.",
+              "ar": "الإبقاء على قوائم USSD للهواتف البسيطة والنقد بالشلن الكيني إلى جانب التطبيقات."
+            },
+            "light": "Fairness",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Equip rural dispensaries from Lamu to Turkana with off-grid solar storage and VHF.",
+              "es": "Dotar dispensarios rurales de Lamu a Turkana con baterías solares autónomas y VHF.",
+              "ar": "تزويد المستوصفات الريفية من لامو إلى توركانا ببطاريات شمسية مستقلة واتصالات VHF."
+            },
+            "light": "Capability",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Promote local Chama solar-lantern toolkits, water filters, and battery FM radios.",
+              "es": "Promover lámparas solares en grupos chama, filtros domésticos y radios FM a pilas.",
+              "ar": "تعزيز المصابيح الشمسية ومرشحات المياه وأجهزة الراديو في مجموعات التشاما."
+            },
+            "light": "Foresight",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Supporting feature-phone USSD and shilling cash alongside county solar dispensaries keeps all 47 counties connected.",
+          "es": "Sostener redes USSD básicas y efectivo junto a dispensarios solares conecta con justicia los 47 condados.",
+          "ar": "يُبقي دعم خدمات الهواتف البسيطة والنقد مع المستوصفات الشمسية جميع المقاطعات السبع والأربعين متصلة بعدالة."
+        },
+        "actionCardTitle": {
+          "en": "Keep USSD codes, cash & clinic solar habits",
+          "es": "Guarda códigos USSD, chelines y linterna solar lista",
+          "ar": "احتفظ برموز USSD والنقد والمصباح الشمسي جاهزة"
+        },
+        "actionCardStep": {
+          "en": "Keep printed clinic immunization cards, emergency county USSD menu numbers, and battery radio frequencies within easy reach.",
+          "es": "Ten impresas cartillas médicas, menús USSD esenciales y frecuencias de radio comunitaria locales a mano.",
+          "ar": "احتفظ ببطاقات التطعيم الورقية وأرقام قوائم USSD الطارئة وترددات الإذاعة المجتمعية في متناول اليد."
+        },
+        "pledgeLabel": {
+          "en": "I'll back USSD fallback & solar rural clinics",
+          "es": "Apoyaré acceso USSD básico y dispensarios solares",
+          "ar": "سأدعم بدائل الهواتف البسيطة والمستوصفات الشمسية"
+        },
+        "transcript": {
+          "en": "Supporting feature-phone USSD and shilling cash alongside county solar dispensaries keeps all 47 counties connected.",
+          "es": "Sostener redes USSD básicas y efectivo junto a dispensarios solares conecta con justicia los 47 condados.",
+          "ar": "يُبقي دعم خدمات الهواتف البسيطة والنقد مع المستوصفات الشمسية جميع المقاطعات السبع والأربعين متصلة بعدالة."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Kenyan rural off-grid solar mini-grids, Chama savings networks, and rugged USSD services carry wide daily participation today.",
+          "es": "Microrredes solares rurales, redes chama y servicios USSD robustos sostienen hoy amplia participación diaria.",
+          "ar": "تحمل الشبكات الشمسية المصغرة ومجموعات التشاما وخدمات الهواتف البسيطة مشاركة يومية واسعة اليوم."
+        },
+        "observedMetric": null,
+        "source": "Kenya Met Rural Radio Networks",
+        "sourceUrl": "https://meteo.go.ke/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "Kenya Met Rural Radio Networks",
+          "url": "https://meteo.go.ke/",
+          "note": "Delivering plain Swahili and vernacular forecasts over local FM stations."
+        },
+        {
+          "title": "KALRO Community Solar Drying",
+          "url": "https://www.kalro.org/",
+          "note": "Scaling off-grid solar grain storage and livestock water pumps."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Kenya civic & scholarly review",
+        "es": "Abierto a revisión cívica en Kenya",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Kenya"
+      },
+      "status": "review_open"
+    },
+    "epic": {
+      "id": "ken-epic",
+      "door": "epic",
+      "icon": "eye",
+      "doorTitle": {
+        "en": "Transformative Powers",
+        "es": "Poderes Transformadores",
+        "ar": "قدرات تحولية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Harambee Commons & Shamba Weather Watch",
+        "es": "Harambee comunitario y vigilancia agrícola",
+        "ar": "تعاونيات الهارامبي والرصد الزراعي الكيني"
+      },
+      "chipTitle": {
+        "en": "Connect Chama co-ops, boda-boda riders, and agri-engineers fairly",
+        "es": "Unir fondos chama, repartidores boda-boda y agrónomos locales",
+        "ar": "ربط تعاونيات تشاما وسائقي الدراجات ومهندسي الزراعة بعدالة"
+      },
+      "title": {
+        "en": "Chama & Harambee Tech: shared rural-urban wealth",
+        "es": "Chama y harambee: progreso compartido justo",
+        "ar": "صناديق تشاما والهارامبي: ثروة مشتركة للريف والمدينة"
+      },
+      "summary": {
+        "en": "Youth software builders in Nairobi, boda-boda riders across towns, and Rift Valley dairy farmers face predatory digital loan apps and weather swings.",
+        "es": "Jóvenes programadores, mototaxistas boda-boda y lecheros del Rift enfrentan apps crediticias agresivas y clima cambiante.",
+        "ar": "يواجه المبرمجون الشباب وسائقو الدراجات ومربو الأبقار تطبيقات إقراض قاسية وتقلبات المناخ."
+      },
+      "honestyLabel": "Possible soon",
+      "honestyNote": {
+        "en": "Regional Coverage (2 of 4 baseline pillars); plain Swahili-English credit appeals and KALRO solar agronomy widen dignified work.",
+        "es": "Cobertura regional (2 de 4 pilares base); apelación clara en suajili e inglés junto a agronomía solar fortalecen ingresos.",
+        "ar": "تغطية إقليمية (ركيزتان من أربع)؛ ويعزز حق الطعن الواضح بالسواحيلية والإنجليزية والزراعة الشمسية كرامة العمل."
+      },
+      "shadowTag": "Control",
+      "binding": {
+        "primary": "p8_post_labor",
+        "secondary": "governance",
+        "dependencyLabel": {
+          "en": "Swahili-English written loan & app review plus KALRO farm extension",
+          "es": "Revisión clara en suajili e inglés en apps más extensión agraria KALRO",
+          "ar": "مراجعة واضحة بالسواحيلية والإنجليزية في التطبيقات مقترنة بالإرشاد الزراعي"
+        },
+        "safeguardChecklistIdx": 4
+      },
+      "atlasRefs": [
+        "SC-09",
+        "SC-12"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto watches a Nakuru dairy Chama inspect solar milk chillers beside young technicians testing open soil sensors transparently.",
+          "es": "Toto ve a un grupo chama lechero en Nakuru probar enfriadores solares junto a jóvenes técnicos con sensores abiertos.",
+          "ar": "يشاهد توتو مجموعة ألبان في ناكورو تفحص مبردات حليب شمسية مع شباب تقنيين يختبرون مجسات تربة مفتوحة."
+        },
+        "totoLine": {
+          "en": "Toto: Chama co-ops & chillers lifted dairy pay.",
+          "es": "Toto: Enfriadores solares y chamas alzaron ingresos.",
+          "ar": "توتو: المبردات الشمسية ومجموعات تشاما رفعت الدخل."
+        },
+        "transcript": {
+          "en": "Toto watches a Nakuru dairy Chama inspect solar milk chillers beside young technicians testing open soil sensors transparently.",
+          "es": "Toto ve a un grupo chama lechero en Nakuru probar enfriadores solares junto a jóvenes técnicos con sensores abiertos.",
+          "ar": "يشاهد توتو مجموعة ألبان في ناكورو تفحص مبردات حليب شمسية مع شباب تقنيين يختبرون مجسات تربة مفتوحة."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Opaque mobile credit-scoring bots blacklist boda riders and market mama-mboga traders over trivial delays without clear appeal.",
+          "es": "Motores crediticios móviles opacos bloquean a mototaxistas y vendedoras mama-mboga sin explicación ni apelación justa.",
+          "ar": "تضع أنظمة الائتمان الهاتفية الغامضة السائقين والبائعات في قوائم سوداء بسبب تأخير طفيف دون مراجعة عادلة."
+        },
+        "transcript": {
+          "en": "Opaque mobile credit-scoring bots blacklist boda riders and market mama-mboga traders over trivial delays without clear appeal.",
+          "es": "Motores crediticios móviles opacos bloquean a mototaxistas y vendedoras mama-mboga sin explicación ni apelación justa.",
+          "ar": "تضع أنظمة الائتمان الهاتفية الغامضة السائقين والبائعات في قوائم سوداء بسبب تأخير طفيف دون مراجعة عادلة."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How can Kenya channel Chama solidarity, Nairobi tech ingenuity, and KALRO farm science into shared security?",
+          "es": "¿Cómo canaliza Kenia solidaridad chama, ingenio tecnológico e investigación KALRO en seguridad compartida?",
+          "ar": "كيف توظف كينيا تضامن تشاما والإبداع التقني وعلم الزراعة في بناء أمان مشترك للجميع؟"
+        },
+        "transcript": {
+          "en": "How can Kenya channel Chama solidarity, Nairobi tech ingenuity, and KALRO farm science into shared security?",
+          "es": "¿Cómo canaliza Kenia solidaridad chama, ingenio tecnológico e investigación KALRO en seguridad compartida?",
+          "ar": "كيف توظف كينيا تضامن تشاما والإبداع التقني وعلم الزراعة في بناء أمان مشترك للجميع؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Enforce transparent Swahili & English appeal terms inside mobile lending and rider apps.",
+              "es": "Exigir apelación clara en suajili e inglés dentro de apps de microcrédito y transporte.",
+              "ar": "إلزام شروط طعن واضحة بالسواحيلية والإنجليزية داخل تطبيقات الإقراض والتنقل."
+            },
+            "light": "Clarity",
+            "shadow": "Control"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Expand county workshops in solar milk-cooling, drip farming, and battery repair.",
+              "es": "Ampliar talleres condales de enfriamiento solar lácteo, riego y arreglo de baterías.",
+              "ar": "توسيع ورش المقاطعات في تبريد الحليب الشمسي والري وصيانة البطاريات."
+            },
+            "light": "Capability",
+            "shadow": "Power"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Back women's Chama and youth Harambee cooperatives owning local cold storage jointly.",
+              "es": "Respaldar cooperativas chama de mujeres y jóvenes dueñas locales de almacenamiento frío.",
+              "ar": "دعم تعاونيات النساء والشباب لامتلاك وحدات التبريد التخزينية محلياً."
+            },
+            "light": "Fairness",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Chama co-op ownership of solar chillers backed by plain Swahili mobile-credit fairness lifts boda riders and rural farmers alike.",
+          "es": "Propiedad chama en enfriadores solares junto a crédito móvil claro y justo eleva tanto a motoristas como granjas.",
+          "ar": "يرفع امتلاك التعاونيات للمبردات الشمسية مع عدالة الائتمان الهاتفي السائقين والمزارعين معاً."
+        },
+        "actionCardTitle": {
+          "en": "Explore KALRO agri-tech & Kenya Met farmer tools",
+          "es": "Explora agrotecnología KALRO y herramientas Kenya Met",
+          "ar": "استكشف التقنيات الزراعية في كالرو وأدوات الأرصاد"
+        },
+        "actionCardStep": {
+          "en": "Browse climate-smart dairy, seed, and farmer innovation hubs openly at kalro.org and meteo.go.ke.",
+          "es": "Consulta centros de lechería climática, semillas e innovación rural en kalro.org y meteo.go.ke.",
+          "ar": "استعرض مراكز الألبان والبذور المقاومة والابتكار الريفي عبر kalro.org وmeteo.go.ke."
+        },
+        "pledgeLabel": {
+          "en": "I'll back Chama co-ops & plain credit appeals",
+          "es": "Apoyaré cooperativas chama y crédito transparente",
+          "ar": "سأدعم تعاونيات تشاما والشفافية في الائتمان الهاتفي"
+        },
+        "transcript": {
+          "en": "Chama co-op ownership of solar chillers backed by plain Swahili mobile-credit fairness lifts boda riders and rural farmers alike.",
+          "es": "Propiedad chama en enfriadores solares junto a crédito móvil claro y justo eleva tanto a motoristas como granjas.",
+          "ar": "يرفع امتلاك التعاونيات للمبردات الشمسية مع عدالة الائتمان الهاتفي السائقين والمزارعين معاً."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Possible soon",
+        "reason": {
+          "en": "Community Chama funds, county polytechnics, and KALRO farmer innovation hubs actively grow rural-urban collaboration today.",
+          "es": "Fondos vecinales chama, escuelas locales y centros KALRO impulsan hoy colaboración activa entre ciudad y campo.",
+          "ar": "تنمو اليوم صناديق تشاما والمعاهد المحلية ومراكز الابتكار الزراعي التعاون بين المدينة والريف بنشاط."
+        },
+        "observedMetric": null,
+        "source": "KALRO Farmer Innovation Hubs",
+        "sourceUrl": "https://www.kalro.org/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "KALRO Farmer Innovation Hubs",
+          "url": "https://www.kalro.org/",
+          "note": "Linking digital SMS farm advice with physical cooperative testing plots."
+        },
+        {
+          "title": "Kenya Met Farmer Participatory Forums",
+          "url": "https://meteo.go.ke/",
+          "note": "Training farmers and pastoralists directly in county rain interpretation."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Kenya civic & scholarly review",
+        "es": "Abierto a revisión cívica en Kenya",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Kenya"
+      },
+      "status": "review_open"
+    },
+    "movie": {
+      "id": "ken-movie",
+      "door": "movie",
+      "icon": "frame",
+      "doorTitle": {
+        "en": "Culture & Creativity",
+        "es": "Cultura y Creatividad",
+        "ar": "الثقافة والإبداع"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Harambee Commons & Shamba Weather Watch",
+        "es": "Harambee comunitario y vigilancia agrícola",
+        "ar": "تعاونيات الهارامبي والرصد الزراعي الكيني"
+      },
+      "chipTitle": {
+        "en": "Guard Swahili, Kikuyu, Luo, Maasai, and Coastal oral heritage",
+        "es": "Proteger herencia oral suajili, kikuyu, luo, masái y costera",
+        "ar": "حماية التراث الشفهي السواحيلي والكيكويو واللو والماساي والساحلي"
+      },
+      "title": {
+        "en": "Baraza Lore & Swahili Press: living clan credit",
+        "es": "Relatos baraza y prensa suajili: autoría viva",
+        "ar": "حكايات البرازا والصحافة السواحيلية: إسناد حي أصيل"
+      },
+      "summary": {
+        "en": "Swahili poetic tenzi along Lamu coast alongside Kikuyu, Luo, Kalenjin, Maasai, Kamba, and Cushitic oral histories encode centuries of ecological wisdom.",
+        "es": "Poesía tenzi de Lamu junto a historias orales kikuyu, luo, kalenjin, masái y kamba guardan siglos de ecología viva.",
+        "ar": "يحفظ شعر التينزي في لامو والتاريخ الشفهي للقبائل الكينية قروناً من الحكمة البيئية والثقافية."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Regional Coverage (2 of 4 baseline pillars); local vernacular radio recordings and Maasai-Kikuyu-Swahili naming stop silent appropriation.",
+        "es": "Cobertura regional (2 de 4 pilares base); radios vernáculas y mención comunitaria real evitan apropiación anónima.",
+        "ar": "تغطية إقليمية (ركيزتان من أربع)؛ وتمنع تسجيلات الإذاعات المحلية وتوثيق أسماء المجتمعات الاستحواذ الصامت."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "discernment",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "Community storyteller naming plus offline FM vernacular voice vaults",
+          "es": "Autoría comunitaria nombrada más archivos de radio local sin nube",
+          "ar": "توثيق أسماء الرواة المحليين مقترناً بأرشيفات الإذاعة باللغات الوطنية"
+        },
+        "safeguardChecklistIdx": 2
+      },
+      "atlasRefs": [
+        "SC-04",
+        "SC-16"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto listens to a Lamu Swahili archivist and a Kajiado Maasai elder archive drought proverbs onto offline community radio drives.",
+          "es": "Toto escucha a un archivista de Lamu y un mayor masái en Kajiado guardar proverbios de sequía en discos radiales offline.",
+          "ar": "يستمع توتو إلى أمين أرشيف في لامو وشيخ من الماساي يحفظان أمثال التكيف مع الجفاف في أرشيف إذاعي محلي."
+        },
+        "totoLine": {
+          "en": "Toto: Radio elders kept real tongue & clan names.",
+          "es": "Toto: Radios locales cuidaron lengua y clan reales.",
+          "ar": "توتو: حفظت الإذاعات المحلية اللغات والقبائل بأمانة."
+        },
+        "transcript": {
+          "en": "Toto listens to a Lamu Swahili archivist and a Kajiado Maasai elder archive drought proverbs onto offline community radio drives.",
+          "es": "Toto escucha a un archivista de Lamu y un mayor masái en Kajiado guardar proverbios de sequía en discos radiales offline.",
+          "ar": "يستمع توتو إلى أمين أرشيف في لامو وشيخ من الماساي يحفظان أمثال التكيف مع الجفاف في أرشيف إذاعي محلي."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "External image and audio tools imitate Maasai beadwork patterns and Lamu carvings onto merchandise without naming or paying artisans.",
+          "es": "Herramientas externas imitan abalorios masái y tallas de Lamu en mercancía comercial sin citar ni pagar a artesanos.",
+          "ar": "تقتبس أدوات خارجية أنماط خرز الماساي ومنحوتات لامو لمنتجات تجارية دون إسناد أو مقابل للحرفيين."
+        },
+        "transcript": {
+          "en": "External image and audio tools imitate Maasai beadwork patterns and Lamu carvings onto merchandise without naming or paying artisans.",
+          "es": "Herramientas externas imitan abalorios masái y tallas de Lamu en mercancía comercial sin citar ni pagar a artesanos.",
+          "ar": "تقتبس أدوات خارجية أنماط خرز الماساي ومنحوتات لامو لمنتجات تجارية دون إسناد أو مقابل للحرفيين."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do Kenyan coastal writers, upcountry radio stations, and beadwork women's co-ops preserve 40+ languages fairly?",
+          "es": "¿Cómo preservan escritores costeros, radios locales y cooperativas de abalorios más de cuarenta lenguas justamente?",
+          "ar": "كيف يحافظ الأدباء الساحليون والإذاعات المحلية وتعاونيات الحرفيات على أكثر من أربعين لغة بإنصاف؟"
+        },
+        "transcript": {
+          "en": "How do Kenyan coastal writers, upcountry radio stations, and beadwork women's co-ops preserve 40+ languages fairly?",
+          "es": "¿Cómo preservan escritores costeros, radios locales y cooperativas de abalorios más de cuarenta lenguas justamente?",
+          "ar": "كيف يحافظ الأدباء الساحليون والإذاعات المحلية وتعاونيات الحرفيات على أكثر من أربعين لغة بإنصاف؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Store local-language FM proverbs, Lamu chronicles, and songs offline in county libraries.",
+              "es": "Conservar proverbios de radios locales, crónicas de Lamu y cantos offline en bibliotecas.",
+              "ar": "حفظ أمثال الإذاعات المحلية وسجلات لامو والأناشيد في مكتبات المقاطعات دون سحابة."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Require Maasai, Kisii, and coastal guild attribution and royalties on commercial craft prints.",
+              "es": "Exigir crédito gremial y pago justo a artesanas masái, kisii y costeras en impresiones comerciales.",
+              "ar": "اشتراط نسبة النقوش إلى نساء الماساي وكيسي والسواحل ومنحهن عوائد عادلة."
+            },
+            "light": "Fairness",
+            "shadow": "Power"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Connect primary schools with grandmothers teaching indigenous seed names and ecology lore.",
+              "es": "Vincular escuelas con abuelas que enseñan nombres nativos de semillas y ecología local.",
+              "ar": "ربط المدارس بالجدات لتعليم أسماء البذور المحلية وحكمة البيئة المتوارثة."
+            },
+            "light": "Wisdom",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Vernacular county library shelves paired with women's beadwork cooperatives ensure all Kenyan communities own their voice.",
+          "es": "Bibliotecas condales en lenguas propias junto a cooperativas de abalorios aseguran voz propia a cada comunidad.",
+          "ar": "تضمن المكتبات الإقليمية باللغات المحلية وتعاونيات الحرفيات احتفاظ كل مجتمع كيني بصوته المستقل."
+        },
+        "actionCardTitle": {
+          "en": "Credit local Kenyan languages & radio hubs",
+          "es": "Valora y cita lenguas locales y archivos comunitarios",
+          "ar": "انسب الأعمال للغات الكينية والإذاعات المجتمعية"
+        },
+        "actionCardStep": {
+          "en": "Cite specific counties, craft co-ops, and language elders whenever sharing Kenyan plant lore or art, and follow county resources at kalro.org.",
+          "es": "Cita condados, cooperativas y mayores al difundir saberes locales y consulta recursos agrarios en kalro.org.",
+          "ar": "اذكر المقاطعات والتعاونيات والشيوخ بدقة عند نشر المعارف التراثية، وتابع موارد الزراعة في kalro.org."
+        },
+        "pledgeLabel": {
+          "en": "I'll credit Kenyan tongues, counties & co-ops",
+          "es": "Citaré condados, lenguas y cooperativas reales",
+          "ar": "سأوثّق أسماء اللغات والمقاطعات والتعاونيات الكينية"
+        },
+        "transcript": {
+          "en": "Vernacular county library shelves paired with women's beadwork cooperatives ensure all Kenyan communities own their voice.",
+          "es": "Bibliotecas condales en lenguas propias junto a cooperativas de abalorios aseguran voz propia a cada comunidad.",
+          "ar": "تضمن المكتبات الإقليمية باللغات المحلية وتعاونيات الحرفيات احتفاظ كل مجتمع كيني بصوته المستقل."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Vibrant vernacular FM stations, UNESCO-recognized Lamu and Kayas traditions, and women's craft groups keep voices strong today.",
+          "es": "Emisoras locales vivas, tradiciones reconocidas de Lamu y bosques Kayas sostienen hoy voces comunitarias firmes.",
+          "ar": "تصون الإذاعات المحلية الحيّة وتراث لامو وغابات الكايا المقدسة وتعاونيات النساء قوة الهوية الثقافية اليوم."
+        },
+        "observedMetric": null,
+        "source": "KALRO Indigenous Seed & Crop Knowledge",
+        "sourceUrl": "https://www.kalro.org/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "KALRO Indigenous Seed & Crop Knowledge",
+          "url": "https://www.kalro.org/",
+          "note": "Documenting vernacular names of drought crops and pastoral grazing cycles."
+        },
+        {
+          "title": "Kenya Met Multilingual Radio Outreach",
+          "url": "https://meteo.go.ke/",
+          "note": "Broadcasting climate bulletins in Swahili, Kikuyu, Luo, Kalenjin, and Somali."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Kenya civic & scholarly review",
+        "es": "Abierto a revisión cívica en Kenya",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Kenya"
+      },
+      "status": "review_open"
+    },
+    "world": {
+      "id": "ken-world",
+      "door": "world",
+      "icon": "lamp",
+      "doorTitle": {
+        "en": "Public Good",
+        "es": "Bien Público",
+        "ar": "الصالح العام"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Harambee Commons & Shamba Weather Watch",
+        "es": "Harambee comunitario y vigilancia agrícola",
+        "ar": "تعاونيات الهارامبي والرصد الزراعي الكيني"
+      },
+      "chipTitle": {
+        "en": "Protect Mau-Mount Kenya water towers, mangroves, and pastoral wells",
+        "es": "Proteger torres hídricas Mau-Mt. Kenia, manglares y pozos",
+        "ar": "حماية أبراج المياه في ماو وجبل كينيا والمنغروف وآبار الرعاة"
+      },
+      "title": {
+        "en": "Water Tower & Mangrove Shield: ridge to Lamu sea",
+        "es": "Escudo montaña y manglar: sierra al océano",
+        "ar": "درع الجبال والمنغروف: من أبراج المياه إلى بحر لامو"
+      },
+      "summary": {
+        "en": "Rift lake swells, Tana River flood pulses, and northern pastoral droughts test water towers from Mount Kenya down to Lamu coral shores.",
+        "es": "Crecidas de lagos del Rift, pulsos del río Tana y sequías del norte ponen a prueba desde el monte Kenia hasta Lamu.",
+        "ar": "تختبر فيضانات بحيرات الوادي المتصدع ونهر تانا وموجات الجفاف في الشمال أبراجَ المياه من جبل كينيا حتى ساحل لامو."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Regional Coverage (2 of 4 pillars); protecting forest water towers, sand-dams in Machakos-Kitui, and coastal mangroves defends counties.",
+        "es": "Cobertura regional (2 de 4 pilares); cuidar bosques altos, represas de arena en Kitui y manglares protege condados.",
+        "ar": "تغطية إقليمية (ركيزتان من أربع)؛ وتصون غابات المرتفعات والسدود الرملية في كيتوي والمنغروف المقاطعات."
+      },
+      "shadowTag": "Speed",
+      "binding": {
+        "primary": "infrastructure",
+        "secondary": "t_half",
+        "dependencyLabel": {
+          "en": "Kitui-Machakos sand-dams plus Mau mountain forests and mangroves",
+          "es": "Represas de arena en Kitui-Machakos más bosques altos Mau y manglares",
+          "ar": "السدود الرملية في كيتوي وماشاكوس مقترنة بغابات ماو والمنغروف الساحلي"
+        },
+        "safeguardChecklistIdx": 1
+      },
+      "atlasRefs": [
+        "SC-14",
+        "SC-25"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto inspects a dry riverbed sand-dam storing monsoon water cleanly underground beside a Lamu mangrove nursery protecting harbors.",
+          "es": "Toto revisa una represa de arena que guarda agua limpia bajo el cauce seco junto a un vivero de manglar en Lamu.",
+          "ar": "يتفقد توتو سداً رملياً في مجرى جاف يخزن المياه العذبة تحت الرمال بجوار مشتل منغروف يحمي ميناء لامو."
+        },
+        "totoLine": {
+          "en": "Toto: Sand-dams & mangroves held dry-season water.",
+          "es": "Toto: Represas de arena y manglares guardaron agua.",
+          "ar": "توتو: السدود الرملية والمنغروف حفظت مياه موسم الجفاف."
+        },
+        "transcript": {
+          "en": "Toto inspects a dry riverbed sand-dam storing monsoon water cleanly underground beside a Lamu mangrove nursery protecting harbors.",
+          "es": "Toto revisa una represa de arena que guarda agua limpia bajo el cauce seco junto a un vivero de manglar en Lamu.",
+          "ar": "يتفقد توتو سداً رملياً في مجرى جاف يخزن المياه العذبة تحت الرمال بجوار مشتل منغروف يحمي ميناء لامو."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Clearing Mau forest canopies or draining riparian marshland leaves downstream towns flooded in April and dry by August.",
+          "es": "Talar copas del bosque Mau o desecar pantanos deja ciudades inundadas en abril y secas en agosto.",
+          "ar": "يؤدي قطع أشجار غابة ماو أو تجفيف المستنقعات النهرية إلى غمر المدن في أبريل وجفافها في أغسطس."
+        },
+        "transcript": {
+          "en": "Clearing Mau forest canopies or draining riparian marshland leaves downstream towns flooded in April and dry by August.",
+          "es": "Talar copas del bosque Mau o desecar pantanos deja ciudades inundadas en abril y secas en agosto.",
+          "ar": "يؤدي قطع أشجار غابة ماو أو تجفيف المستنقعات النهرية إلى غمر المدن في أبريل وجفافها في أغسطس."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do Kenyan communities store El Nino rainwater underground while protecting highland forests and coastal bays?",
+          "es": "¿Cómo almacenan comunidades kenianas lluvia de El Niño bajo tierra cuidando bosques de montaña y bahías costeras?",
+          "ar": "كيف يخزن الكينيون مياه أمطار النينيو تحت الأرض مع حماية الغابات الجبلية والخلجان الساحلية؟"
+        },
+        "transcript": {
+          "en": "How do Kenyan communities store El Nino rainwater underground while protecting highland forests and coastal bays?",
+          "es": "¿Cómo almacenan comunidades kenianas lluvia de El Niño bajo tierra cuidando bosques de montaña y bahías costeras?",
+          "ar": "كيف يخزن الكينيون مياه أمطار النينيو تحت الأرض مع حماية الغابات الجبلية والخلجان الساحلية؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Build Harambee riverbed sand-dams storing clean seasonal floods safe from evaporation.",
+              "es": "Construir represas vecinales de arena harambee guardando lluvia estacional limpia bajo tierra.",
+              "ar": "بناء سدود رملية مجتمعية لتخزين مياه السيول النظيفة تحت الرمال بعيداً عن التبخر."
+            },
+            "light": "Capability",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Defend Mau, Aberdare, and Mount Kenya forest towers regulating rivers naturally.",
+              "es": "Proteger bosques torre en Mau, Aberdare y monte Kenia regulando ríos naturalmente.",
+              "ar": "حماية غابات أبراج المياه في ماو وأبيردير وجبل كينيا لتنظيم الأنهار طبيعياً."
+            },
+            "light": "Foresight",
+            "shadow": "Speed"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Pair Lamu-Kwale mangrove replanting with County Met seasonal flood alerts.",
+              "es": "Unir reforestación de manglares costeros con alertas estacionales de meteo.go.ke.",
+              "ar": "الجمع بين غرس منغروف السواحل وتنبيهات الفيضانات الموسمية في meteo.go.ke."
+            },
+            "light": "Fairness",
+            "shadow": "Control"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Subsurface Kitui sand-dams coupled with green Mau water towers and Lamu mangroves bridge fierce drought and intense El Nino rain.",
+          "es": "Represas subterráneas de arena en Kitui junto al bosque Mau y manglares de Lamu conectan sequía y lluvia extrema.",
+          "ar": "تربط السدود الرملية الجوفية مع غابات ماو الخضراء ومنغروف لامو الصمودَ بين الجفاف القاسي وأمطار النينيو."
+        },
+        "actionCardTitle": {
+          "en": "Follow County Met outlooks & sand-dam water care",
+          "es": "Sigue pronósticos condales Met y cuidado local del agua",
+          "ar": "تابع توقعات الأرصاد الإقليمية ورعاية المياه المحلية"
+        },
+        "actionCardStep": {
+          "en": "Review county seasonal flood-drought advisories at meteo.go.ke and community water-harvesting tools at kalro.org.",
+          "es": "Revisa avisos estacionales por condado en meteo.go.ke y cosecha de lluvia en kalro.org.",
+          "ar": "راجع التنبيهات الموسمية للمقاطعات في meteo.go.ke وأدوات حصاد الأمطار في kalro.org."
+        },
+        "pledgeLabel": {
+          "en": "I'll support highland water towers & sand-dams",
+          "es": "Apoyaré bosques altos, manglares y represas de arena",
+          "ar": "سأدعم أبراج المياه الجبلية والسدود الرملية والمنغروف"
+        },
+        "transcript": {
+          "en": "Subsurface Kitui sand-dams coupled with green Mau water towers and Lamu mangroves bridge fierce drought and intense El Nino rain.",
+          "es": "Represas subterráneas de arena en Kitui junto al bosque Mau y manglares de Lamu conectan sequía y lluvia extrema.",
+          "ar": "تربط السدود الرملية الجوفية مع غابات ماو الخضراء ومنغروف لامو الصمودَ بين الجفاف القاسي وأمطار النينيو."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Community Harambee sand-dam builders, Kenya's sacred Kaya coastal mangrove guardians, and KALRO extension teams flourish today.",
+          "es": "Constructores harambee de represas de arena, guardianes costeros de manglares y equipos KALRO operan hoy con fuerza.",
+          "ar": "يزدهر اليوم بناة السدود الرملية وحراس غابات المنغروف المقدسة وفرق الإرشاد الزراعي."
+        },
+        "observedMetric": null,
+        "source": "KALRO Rainwater & Sand-Dam Guides",
+        "sourceUrl": "https://www.kalro.org/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "KALRO Rainwater & Sand-Dam Guides",
+          "url": "https://www.kalro.org/",
+          "note": "Documenting dryland subsurface water harvesting and agroforestry belts."
+        },
+        {
+          "title": "Kenya Met Seasonal El Nino Bulletins",
+          "url": "https://meteo.go.ke/",
+          "note": "Giving counties early wet/dry forecasts to plan dam and flood buffers."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Kenya civic & scholarly review",
+        "es": "Abierto a revisión cívica en Kenya",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Kenya"
+      },
+      "status": "review_open"
+    }
+  }
+}

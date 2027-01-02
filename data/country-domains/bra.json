@@ -1,0 +1,971 @@
+{
+  "iso": "BRA",
+  "countryName": "Brazil",
+  "countryTradition": {
+    "traditionLabel": {
+      "en": "SUS Health & Amazon Bio-Archive Commons",
+      "es": "Salud SUS y archivo amazónico INPE",
+      "ar": "صحة المجتمع البرازيلية ومشاع الأمازون"
+    },
+    "era": "living",
+    "originRegion": {
+      "en": "Brazil",
+      "es": "Brasil",
+      "ar": "البرازيل"
+    },
+    "originNote": {
+      "en": "Brazil pairs community SUS public-health networks and Mutirão solidarity with Fiocruz biomedical rigor, INPE TerraBrasilis deforestation satellites, and Biblioteca Nacional.",
+      "es": "Brasil une la red comunitaria de salud SUS y solidaridad Mutirão con rigor Fiocruz, satélites TerraBrasilis INPE y Biblioteca Nacional.",
+      "ar": "تجمع البرازيل بين شبكة الصحة المجتمعية وتكافل الموتيراو مع صرامة معهد فيوكروز وأقمار الأمازون والمكتبة الوطنية."
+    },
+    "sources": [
+      {
+        "title": "Fundação Oswaldo Cruz (Fiocruz)",
+        "url": "https://portal.fiocruz.br/",
+        "note": "Stewarding open biomedical, arbovirus, and SUS primary-care verification across Brazil."
+      },
+      {
+        "title": "INPE TerraBrasilis Open Amazon Data",
+        "url": "https://terrabrasilis.dpi.inpe.br/",
+        "note": "Providing free verifiable Amazon, Cerrado, and Pantanal deforestation satellite transparency."
+      }
+    ]
+  },
+  "domains": {
+    "mysteries": {
+      "id": "bra-mysteries",
+      "door": "mysteries",
+      "icon": "chalkboard",
+      "doorTitle": {
+        "en": "Open Problems",
+        "es": "Problemas Abiertos",
+        "ar": "مشكلات مفتوحة"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "SUS Health & Amazon Bio-Archive Commons",
+        "es": "Salud SUS y archivo amazónico INPE",
+        "ar": "صحة المجتمع البرازيلية ومشاع الأمازون"
+      },
+      "chipTitle": {
+        "en": "Verify Amazon clearing, dengue, and bio-models openly at INPE & Fiocruz",
+        "es": "Validar selva INPE, dengue y bio-modelos en Fiocruz",
+        "ar": "التحقق المفتوح من إزالة الغابات وحمى الضنك في فيوكروز وإنبي"
+      },
+      "title": {
+        "en": "INPE & Fiocruz Science: tropical reality checked openly",
+        "es": "Ciencia INPE y Fiocruz: trópico verificado en claro",
+        "ar": "علوم فيوكروز وإنبي: تحقق مفتوح في قلب المناطق المدارية"
+      },
+      "summary": {
+        "en": "Cerrado savannah fires, Amazon canopy gaps, and dengue outbreaks shift rapidly — private dashboards smooth illegal clearings or miss municipal outbreaks.",
+        "es": "Incendios del Cerrado, claros amazónicos y brotes de dengue giran rápido — paneles cerrados ocultan talas o brotes locales.",
+        "ar": "تتغير حرائق السيرّادو وفجوات الأمازون وتفشيات الضنك سريعاً — وتُخفي اللوحات المغلقة القطع غير المشروع."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Context-Only Coverage: 4 of 9 readiness flags are tracked including Critical Context; Brazil remains unrated pending full empirical continuity benchmarks.",
+        "es": "Cobertura contextual: 4 de 9 señales observadas; Brasil sigue sin calificación numérica definitiva aún.",
+        "ar": "تغطية سياقية: رُصدت 4 من 9 إشارات جاهزية؛ وتظل البرازيل دون درجة رقمية كاملة بانتظار المعايير الشاملة."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "discernment",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "Open INPE TerraBrasilis satellite tiles alongside Fiocruz biomedical logs",
+          "es": "Mosaicos satelitales abiertos INPE TerraBrasilis junto a registros Fiocruz",
+          "ar": "خرائط أقمار الأمازون المفتوحة مقترنة بسجلات فيوكروز الحيوية"
+        },
+        "safeguardChecklistIdx": 2
+      },
+      "atlasRefs": [
+        "SC-06",
+        "SC-14"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto matches an automated Pará clearing alert beside verified INPE TerraBrasilis satellite polygons and local river-warden field notes.",
+          "es": "Toto coteja una alerta en Pará con polígonos satelitales verificados INPE TerraBrasilis y notas de campo locales.",
+          "ar": "يقارن توتو إنذار غابات في بارا بمضلعات أقمار إنبي المفتوحة والملاحظات الميدانية للمراقبين."
+        },
+        "totoLine": {
+          "en": "Toto: Satellite polygons verified forest boundaries.",
+          "es": "Toto: Polígonos satelitales verificaron linderos.",
+          "ar": "توتو: مضلعات الأقمار أثبتت حدود الغابة."
+        },
+        "transcript": {
+          "en": "Toto matches an automated Pará clearing alert beside verified INPE TerraBrasilis satellite polygons and local river-warden field notes.",
+          "es": "Toto coteja una alerta en Pará con polígonos satelitales verificados INPE TerraBrasilis y notas de campo locales.",
+          "ar": "يقارن توتو إنذار غابات في بارا بمضلعات أقمار إنبي المفتوحة والملاحظات الميدانية للمراقبين."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Speculative carbon-credit startups claim zero Amazon loss using closed proprietary layers that diverge from transparent INPE PRODES maps.",
+          "es": "Empresas privadas de carbono aseguran deforestación cero con capas cerradas que chocan contra mapas abiertos INPE PRODES.",
+          "ar": "تزعم منصات تجارية خلوّ الأمازون من الفقد مستندةً لطبقات مغلقة تتعارض مع خرائط إنبي الشفافة."
+        },
+        "transcript": {
+          "en": "Speculative carbon-credit startups claim zero Amazon loss using closed proprietary layers that diverge from transparent INPE PRODES maps.",
+          "es": "Empresas privadas de carbono aseguran deforestación cero con capas cerradas que chocan contra mapas abiertos INPE PRODES.",
+          "ar": "تزعم منصات تجارية خلوّ الأمازون من الفقد مستندةً لطبقات مغلقة تتعارض مع خرائط إنبي الشفافة."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do Brazilian biologists, forest guards, and doctors keep climate and health models faithful to evidence?",
+          "es": "¿Cómo mantienen biólogos, guardabosques y médicos brasileños sus modelos climáticos y de salud fieles al dato?",
+          "ar": "كيف يحافظ علماء الأحياء والأطباء البرازيليون على صدق نماذج المناخ والصحة أمام الأدلة؟"
+        },
+        "transcript": {
+          "en": "How do Brazilian biologists, forest guards, and doctors keep climate and health models faithful to evidence?",
+          "es": "¿Cómo mantienen biólogos, guardabosques y médicos brasileños sus modelos climáticos y de salud fieles al dato?",
+          "ar": "كيف يحافظ علماء الأحياء والأطباء البرازيليون على صدق نماذج المناخ والصحة أمام الأدلة؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Cross-verify deforestation and Cerrado burn alerts on terrabrasilis.dpi.inpe.br.",
+              "es": "Contrastar alertas de deforestación e incendios directo en terrabrasilis.dpi.inpe.br.",
+              "ar": "مطابقة تحذيرات إزالة الغابات والحرائق مباشرة في terrabrasilis.dpi.inpe.br."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Anchor vaccine, mosquito, and epidemic guidance to peer studies at portal.fiocruz.br.",
+              "es": "Basar guías de vacunas, arbovirus y epidemias en estudios pares en portal.fiocruz.br.",
+              "ar": "ربط إرشادات اللقاحات والأوبئة بالدراسات المحكمة في portal.fiocruz.br."
+            },
+            "light": "Wisdom",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Include indigenous territory monitors and SUS community agents in validating models.",
+              "es": "Incluir vigilantes territoriales indígenas y agentes comunitarios SUS al validar mapas.",
+              "ar": "إشراك مراقبي الأراضي الأصلية ووكلاء الصحة المجتمعية في التحقق الميداني."
+            },
+            "light": "Fairness",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Pairing INPE TerraBrasilis public satellite proof with Fiocruz peer scrutiny defends both tropical ecosystems and citizen health.",
+          "es": "Unir evidencia satelital abierta INPE TerraBrasilis con rigor Fiocruz defiende selvas tropicales y salud pública.",
+          "ar": "يصون اقتران أدلة الأقمار المفتوحة بتدقيق فيوكروز المخبري النظمَ المدارية وصحة المواطنين معاً."
+        },
+        "actionCardTitle": {
+          "en": "Verify Amazon maps & health briefs on INPE & Fiocruz",
+          "es": "Verifica mapas amazónicos en TerraBrasilis y salud en Fiocruz",
+          "ar": "تحقق من خرائط الأمازون والنشرات الصحية في INPE وFiocruz"
+        },
+        "actionCardStep": {
+          "en": "Inspect official Brazilian deforestation maps at terrabrasilis.dpi.inpe.br and Fiocruz science bulletins at portal.fiocruz.br.",
+          "es": "Revisa mapas oficiales de bosques en terrabrasilis.dpi.inpe.br y boletines médicos en portal.fiocruz.br.",
+          "ar": "تفحص خرائط الغابات الرسمية في terrabrasilis.dpi.inpe.br ونشرات فيوكروز في portal.fiocruz.br."
+        },
+        "pledgeLabel": {
+          "en": "I'll verify Amazon & health claims via INPE & Fiocruz",
+          "es": "Contrastaré cifras ambientales y médicas en INPE y Fiocruz",
+          "ar": "سأتحقق من أخبار الأمازون والصحة عبر INPE وFiocruz"
+        },
+        "transcript": {
+          "en": "Pairing INPE TerraBrasilis public satellite proof with Fiocruz peer scrutiny defends both tropical ecosystems and citizen health.",
+          "es": "Unir evidencia satelital abierta INPE TerraBrasilis con rigor Fiocruz defiende selvas tropicales y salud pública.",
+          "ar": "يصون اقتران أدلة الأقمار المفتوحة بتدقيق فيوكروز المخبري النظمَ المدارية وصحة المواطنين معاً."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "INPE TerraBrasilis and Fundação Oswaldo Cruz publish open environmental and epidemiological data across Brazil today.",
+          "es": "INPE TerraBrasilis y Fiocruz publican hoy datos abiertos ambientales y epidemiológicos por todo Brasil.",
+          "ar": "تنشر مؤسستا INPE وفيوكروز اليوم بيانات بيئية ووبائية مفتوحة في سائر أنحاء البرازيل."
+        },
+        "observedMetric": null,
+        "source": "INPE TerraBrasilis Open Monitoring",
+        "sourceUrl": "https://terrabrasilis.dpi.inpe.br/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "INPE TerraBrasilis Open Monitoring",
+          "url": "https://terrabrasilis.dpi.inpe.br/",
+          "note": "Delivering public high-resolution deforestation and fire sensor transparency."
+        },
+        {
+          "title": "Fiocruz Epidemiological Science",
+          "url": "https://portal.fiocruz.br/",
+          "note": "Advancing independent public health diagnostics and tropical disease research."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Brazil civic & scholarly review",
+        "es": "Abierto a revisión cívica en Brazil",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Brazil"
+      },
+      "status": "review_open"
+    },
+    "gadgets": {
+      "id": "bra-gadgets",
+      "door": "gadgets",
+      "icon": "pocket",
+      "doorTitle": {
+        "en": "Everyday Technologies",
+        "es": "Tecnologías Cotidianas",
+        "ar": "تقنيات يومية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "SUS Health & Amazon Bio-Archive Commons",
+        "es": "Salud SUS y archivo amazónico INPE",
+        "ar": "صحة المجتمع البرازيلية ومشاع الأمازون"
+      },
+      "chipTitle": {
+        "en": "Keep SUS neighborhood clinics, river clinics, and Pix merchants steady",
+        "es": "Clínicas SUS, barcos médicos y comercios seguros sin red",
+        "ar": "استمرار عيادات الصحة المجتمعية والقوارب والمتاجر دون شبكة"
+      },
+      "title": {
+        "en": "UBS Clinics & Boat Pharmacies: rural & favela steadiness",
+        "es": "Clínicas UBS y barcos médicos: firmeza cotidiana",
+        "ar": "العيادات المحلية والصيدليات النهرية: ثبات يومي"
+      },
+      "summary": {
+        "en": "Instant Pix transfers and SUS health records speed daily life — until transmission tower outages freeze cashless shops or Amazon boat clinics.",
+        "es": "Pagos Pix e historiales SUS agilizan el día — hasta que cortes de antena frenan tiendas o clínicas fluviales amazónicas.",
+        "ar": "تُسرّع التحويلات الفورية وسجلات الصحة الحياةَ اليومية — حتى تعطل انقطاعات الأبراج المتاجر والعيادات النهرية."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Brazil shows 4/9 tracked context flags including Enabling Infrastructure; riverine UBS boat clinics depend on solar batteries and paper cards.",
+        "es": "Brasil registra 4 de 9 señales incluida Infraestructura; barcos médicos fluviales operan con baterías solares y cartillas.",
+        "ar": "ترصد البرازيل 4 من 9 إشارات تشمل البنية التحتية؛ وتعتمد العيادات النهرية على البطاريات الشمسية والبطاقات الورقية."
+      },
+      "shadowTag": "Dependence",
+      "binding": {
+        "primary": "t_half",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "Solar battery clinic cold-chains, printed SUS health books, and BRL cash reserve",
+          "es": "Baterías solares médicas, cartillas impresas SUS y efectivo básico en reales BRL",
+          "ar": "بطاريات شمسية للعيادات ودفاتر صحية مطبوعة واحتياطي الريال النقدي"
+        },
+        "safeguardChecklistIdx": 0
+      },
+      "atlasRefs": [
+        "SC-19",
+        "SC-20"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto visits an Amazonas UBS floating riverboat clinic keeping cold-chain vaccines safe with solar batteries and physical vaccination cards.",
+          "es": "Toto visita un barco médico fluvial SUS en el Amazonas protegiendo vacunas con energía solar y cartillas físicas.",
+          "ar": "يزور توتو عيادةً نهرية عائمة في الأمازون تحفظ اللقاحات بالطاقة الشمسية وتوثق الرعاية في البطاقات الورقية."
+        },
+        "totoLine": {
+          "en": "Toto: Riverboat clinic solar & paper charts ran calm.",
+          "es": "Toto: Barco clínico solar y papel mantuvieron orden.",
+          "ar": "توتو: العيادة النهرية الشمسية والسجلات الورقية حافظتا على العمل."
+        },
+        "transcript": {
+          "en": "Toto visits an Amazonas UBS floating riverboat clinic keeping cold-chain vaccines safe with solar batteries and physical vaccination cards.",
+          "es": "Toto visita un barco médico fluvial SUS en el Amazonas protegiendo vacunas con energía solar y cartillas físicas.",
+          "ar": "يزور توتو عيادةً نهرية عائمة في الأمازون تحفظ اللقاحات بالطاقة الشمسية وتوثق الرعاية في البطاقات الورقية."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Pure mobile-wallet and cloud-locked health portals lock out rural families and elders during Amazon floods or suburban blackouts.",
+          "es": "Portales médicos solo en nube y billeteras digitales excluyen a familias rurales y mayores tras apagones e inundaciones.",
+          "ar": "تُقصي البوابات السحابية والمحافظ الرقمية وحدها الأسر الريفية وكبار السن أثناء الانقطاعات والفيضانات."
+        },
+        "transcript": {
+          "en": "Pure mobile-wallet and cloud-locked health portals lock out rural families and elders during Amazon floods or suburban blackouts.",
+          "es": "Portales médicos solo en nube y billeteras digitales excluyen a familias rurales y mayores tras apagones e inundaciones.",
+          "ar": "تُقصي البوابات السحابية والمحافظ الرقمية وحدها الأسر الريفية وكبار السن أثناء الانقطاعات والفيضانات."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How can Brazil pair Pix speed with dependable SUS clinic care across deep forests, sertao, and cities?",
+          "es": "¿Cómo combina Brasil rapidez Pix con atención SUS segura entre selva, sertão y grandes urbes?",
+          "ar": "كيف تجمع البرازيل بين سرعة المعاملات واستمرارية عيادات الصحة عبر الغابات والسرتاو والمدن؟"
+        },
+        "transcript": {
+          "en": "How can Brazil pair Pix speed with dependable SUS clinic care across deep forests, sertao, and cities?",
+          "es": "¿Cómo combina Brasil rapidez Pix con atención SUS segura entre selva, sertão y grandes urbes?",
+          "ar": "كيف تجمع البرازيل بين سرعة المعاملات واستمرارية عيادات الصحة عبر الغابات والسرتاو والمدن؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Equip every UBS post and riverboat clinic with solar batteries and printed logs.",
+              "es": "Equipar cada puesto UBS y barco sanitario con baterías solares y registros en papel.",
+              "ar": "تجهيز كل وحدة صحية وقارب طبي ببطاريات شمسية وسجلات ورقية مساندة."
+            },
+            "light": "Fairness",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Preserve physical real banknotes and non-app SUS health access at all counters.",
+              "es": "Conservar billetes físicos en reales y atención presencial SUS sin app en ventanillas.",
+              "ar": "الإبقاء على الأوراق النقدية والاستقبال الحضوري بالعيادات دون اشتراط التطبيقات."
+            },
+            "light": "Capability",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Ensure community health agents sync offline patient updates cleanly once connected.",
+              "es": "Permitir a agentes comunitarios sincronizar visitas rurales sin señal al reconectar.",
+              "ar": "تمكين العاملين الصحيين من حفظ الزيارات الميدانية دون شبكة ومزامنتها لاحقاً."
+            },
+            "light": "Foresight",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Backing Brazil's beloved SUS community health agents with solar batteries and offline-sync tablets makes care hurricane-proof.",
+          "es": "Respaldar a agentes comunitarios SUS con baterías solares y libretas offline vuelve la salud resistente a apagones.",
+          "ar": "يجعل دعم العاملين الصحيين المجتمعيين بالبطاريات الشمسية والأدوات غير المتصلة الرعايةَ الصحية حصينةً أمام الأعطال."
+        },
+        "actionCardTitle": {
+          "en": "Keep family Caderneta SUS card & backup cash handy",
+          "es": "Conserva cartilla impresa SUS, recetas y efectivo reserva",
+          "ar": "احتفظ بدفتر الصحة الورقي ونقد الطوارئ"
+        },
+        "actionCardStep": {
+          "en": "Verify SUS vaccination guides at gov.br/saude/pt-br and keep printed health booklets, prescriptions, and small bills ready.",
+          "es": "Consulta guías médicas reales en gov.br/saude/pt-br y guarda cartilla física, recetas y billetes pequeños en casa.",
+          "ar": "راجع إرشادات التطعيم على gov.br/saude/pt-br واحتفظ بالدفتر الصحي والوصفات والنقد بالمنزل."
+        },
+        "pledgeLabel": {
+          "en": "I'll back SUS boat/UBS clinics & offline continuity",
+          "es": "Apoyaré clínicas SUS solares y acceso físico en papel",
+          "ar": "سأدعم العيادات الصحية الشمسية والاستمرارية الورقية"
+        },
+        "transcript": {
+          "en": "Backing Brazil's beloved SUS community health agents with solar batteries and offline-sync tablets makes care hurricane-proof.",
+          "es": "Respaldar a agentes comunitarios SUS con baterías solares y libretas offline vuelve la salud resistente a apagones.",
+          "ar": "يجعل دعم العاملين الصحيين المجتمعيين بالبطاريات الشمسية والأدوات غير المتصلة الرعايةَ الصحية حصينةً أمام الأعطال."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Brazil's Ministry of Health and Fiocruz actively support universal UBS community health networks across 5,500+ municipalities today.",
+          "es": "El Ministerio de Salud y Fiocruz sostienen hoy redes comunitarias universales UBS en más de cinco mil municipios.",
+          "ar": "تدعم وزارة الصحة ومعهد فيوكروز اليوم شبكة العيادات المجتمعية الشاملة في آلاف البلديات."
+        },
+        "observedMetric": null,
+        "source": "Ministry of Health Brazil (SUS Network)",
+        "sourceUrl": "https://www.gov.br/saude/pt-br",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "Ministry of Health Brazil (SUS Network)",
+          "url": "https://www.gov.br/saude/pt-br",
+          "note": "Sustaining universal community primary care across urban wards and Amazon basins."
+        },
+        {
+          "title": "Fiocruz Rural & Indigenous Health Support",
+          "url": "https://portal.fiocruz.br/",
+          "note": "Developing robust cold-chain and community diagnostics for remote regions."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Brazil civic & scholarly review",
+        "es": "Abierto a revisión cívica en Brazil",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Brazil"
+      },
+      "status": "review_open"
+    },
+    "epic": {
+      "id": "bra-epic",
+      "door": "epic",
+      "icon": "eye",
+      "doorTitle": {
+        "en": "Transformative Powers",
+        "es": "Poderes Transformadores",
+        "ar": "قدرات تحولية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "SUS Health & Amazon Bio-Archive Commons",
+        "es": "Salud SUS y archivo amazónico INPE",
+        "ar": "صحة المجتمع البرازيلية ومشاع الأمازون"
+      },
+      "chipTitle": {
+        "en": "Strengthen family farmers, nurses, and tech youth via Mutirão co-ops",
+        "es": "Fortalecer agricultura familiar, enfermería y jóvenes Mutirão",
+        "ar": "تعزيز المزارع الأسرية والممرضين والشباب عبر التعاونيات"
+      },
+      "title": {
+        "en": "Mutirão & Cooperative Commons: agency across regions",
+        "es": "Mutirão y cooperativas: autonomía justa regional",
+        "ar": "الموتيراو والتعاونيات: استقلالية عادلة عبر الأقاليم"
+      },
+      "summary": {
+        "en": "Rapid agribusiness automation, credit apps, and service workflows pressure smallholders, app couriers, and clerical staff nationwide.",
+        "es": "Automatización agraria, apps financieras y flujos de oficina presionan a pequeños productores, repartidores y oficinas.",
+        "ar": "تضغط الأتمتة الزراعية وتطبيقات الائتمان والخدمات على صغار المزارعين وسائقي التوصيل والموظفين."
+      },
+      "honestyLabel": "Possible soon",
+      "honestyNote": {
+        "en": "4/9 context flags are observed including Decision Agency; channeling tech tools directly into family farm co-ops builds durable wealth.",
+        "es": "4 de 9 señales observadas incluida Agencia de Decisión; canalizar herramientas hacia cooperativas agrarias protege empleo.",
+        "ar": "رُصدت 4 من 9 إشارات تشمل وكالة القرار؛ ويعزز توجيه الأدوات لتعاونيات الأسر الريفية استدامة الدخل."
+      },
+      "shadowTag": "Control",
+      "binding": {
+        "primary": "p8_post_labor",
+        "secondary": "governance",
+        "dependencyLabel": {
+          "en": "Open agrarian/health vocational ladders plus Portuguese plain appeal rights",
+          "es": "Formación técnica agraria y sanitaria más derecho claro de apelación en portugués",
+          "ar": "مسارات تأهيل زراعية وصحية مفتوحة مع حق تظلم واضح بالبرتغالية"
+        },
+        "safeguardChecklistIdx": 4
+      },
+      "atlasRefs": [
+        "SC-09",
+        "SC-12"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto watches a Bahia family cassava co-op and a Recife nurse use open Fiocruz health workshops and INPE seasonal maps directly.",
+          "es": "Toto ve una cooperativa familiar en Bahía y una enfermera en Recife usar talleres Fiocruz y mapas estacionales INPE.",
+          "ar": "يشاهد توتو تعاونية أسرية في باهيا وممرضةً في ريسيفي تستفيدان من ورش فيوكروز والخرائط الموسمية المفتوحة."
+        },
+        "totoLine": {
+          "en": "Toto: Co-op tools elevated local stewards cleanly.",
+          "es": "Toto: Herramientas cooperativas fortalecieron regiones.",
+          "ar": "توتو: الأدوات التعاونية قوّت الأقاليم."
+        },
+        "transcript": {
+          "en": "Toto watches a Bahia family cassava co-op and a Recife nurse use open Fiocruz health workshops and INPE seasonal maps directly.",
+          "es": "Toto ve una cooperativa familiar en Bahía y una enfermera en Recife usar talleres Fiocruz y mapas estacionales INPE.",
+          "ar": "يشاهد توتو تعاونية أسرية في باهيا وممرضةً في ريسيفي تستفيدان من ورش فيوكروز والخرائط الموسمية المفتوحة."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Closed bank scoring models and delivery-platform algorithms cut off northeast entrepreneurs and couriers without human review in Portuguese.",
+          "es": "Puntuaciones bancarias cerradas y apps de entrega bloquean emprendedores del nordeste y repartidores sin revisión en portugués.",
+          "ar": "تُقصي نماذج التقييم المصرفي المغلقة وتطبيقات التوصيل رواد الشمال الشرقي والسائقين دون مراجعة بالبرتغالية."
+        },
+        "transcript": {
+          "en": "Closed bank scoring models and delivery-platform algorithms cut off northeast entrepreneurs and couriers without human review in Portuguese.",
+          "es": "Puntuaciones bancarias cerradas y apps de entrega bloquean emprendedores del nordeste y repartidores sin revisión en portugués.",
+          "ar": "تُقصي نماذج التقييم المصرفي المغلقة وتطبيقات التوصيل رواد الشمال الشرقي والسائقين دون مراجعة بالبرتغالية."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How can Mutirão solidarity empower Brazilian co-ops, couriers, and health staff during fast automation?",
+          "es": "¿Cómo empodera el espíritu Mutirão a cooperativas agrarias, repartidores y salud en la automatización?",
+          "ar": "كيف تمكّن روح التكافل التعاونيات البرازيلية والسائقين والعاملين الصحيين أثناء التحول؟"
+        },
+        "transcript": {
+          "en": "How can Mutirão solidarity empower Brazilian co-ops, couriers, and health staff during fast automation?",
+          "es": "¿Cómo empodera el espíritu Mutirão a cooperativas agrarias, repartidores y salud en la automatización?",
+          "ar": "كيف تمكّن روح التكافل التعاونيات البرازيلية والسائقين والعاملين الصحيين أثناء التحول؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Expand Portuguese open training linking SUS nurses and family co-ops with solar/water care.",
+              "es": "Ampliar capacitación abierta uniendo enfermería SUS y cooperativas en agua y energía solar.",
+              "ar": "توسيع التدريب المفتوح لربط الكوادر الصحية والتعاونيات الأسرية بالمياه والطاقة الشمسية."
+            },
+            "light": "Capability",
+            "shadow": "Power"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Enforce plain Portuguese right-to-explanation and human review in credit & work apps.",
+              "es": "Exigir explicación clara en portugués y revisión humana en crédito y apps laborales.",
+              "ar": "إلزام حق التفسير بالبرتغالية الواضحة والمراجعة البشرية في القروض والعمل."
+            },
+            "light": "Clarity",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Guarantee open public access to INPE soil/rain analytics for smallholders everywhere.",
+              "es": "Garantizar acceso abierto público a análisis INPE de lluvia y suelo para fincas familiares.",
+              "ar": "ضمان نفاذ مفتوح للجميع لتحليلات الأمطار والتربة دون اشتراكات باهظة."
+            },
+            "light": "Fairness",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Putting INPE land science and Fiocruz health knowledge directly in family cooperatives strengthens agency from Bahia to Rio Grande.",
+          "es": "Poner ciencia territorial INPE y salud Fiocruz en manos de cooperativas fortalece la autonomía de Bahía al sur.",
+          "ar": "يعزز وضع علوم الأرض والصحة في أيدي التعاونيات استقلاليةَ المجتمعات من الشمال إلى الجنوب."
+        },
+        "actionCardTitle": {
+          "en": "Explore public science & health workshops cleanly",
+          "es": "Consulta talleres públicos de salud y ciencia en Fiocruz",
+          "ar": "استكشف ورش العلوم والصحة العامة في فيوكروز"
+        },
+        "actionCardStep": {
+          "en": "Explore free Portuguese scientific courses, SUS materials, and community resources at portal.fiocruz.br and gov.br/saude/pt-br.",
+          "es": "Explora cursos abiertos en portugués y materiales SUS en portal.fiocruz.br y gov.br/saude/pt-br.",
+          "ar": "تصفح الدورات العلمية المفتوحة بالبرتغالية والمواد الصحية في portal.fiocruz.br وgov.br/saude/pt-br."
+        },
+        "pledgeLabel": {
+          "en": "I'll back Mutirão co-ops & plain Portuguese appeal rights",
+          "es": "Apoyaré cooperativas Mutirão y revisión laboral humana",
+          "ar": "سأدعم التعاونيات وحق التظلم الواضح بالبرتغالية"
+        },
+        "transcript": {
+          "en": "Putting INPE land science and Fiocruz health knowledge directly in family cooperatives strengthens agency from Bahia to Rio Grande.",
+          "es": "Poner ciencia territorial INPE y salud Fiocruz en manos de cooperativas fortalece la autonomía de Bahía al sur.",
+          "ar": "يعزز وضع علوم الأرض والصحة في أيدي التعاونيات استقلاليةَ المجتمعات من الشمال إلى الجنوب."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Possible soon",
+        "reason": {
+          "en": "Fiocruz open campus programs and Ministry of Health distance learning serve nurses, farmers, and students nationwide today.",
+          "es": "Campus virtual Fiocruz y formación del Ministerio de Salud atienden hoy a enfermeros, campo y estudiantes.",
+          "ar": "تخدم برامج فيوكروز الافتراضية ومنصات وزارة الصحة اليوم الكوادر الصحية والمزارعين والطلاب."
+        },
+        "observedMetric": null,
+        "source": "Fiocruz Open Campus & Public Learning",
+        "sourceUrl": "https://portal.fiocruz.br/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "Fiocruz Open Campus & Public Learning",
+          "url": "https://portal.fiocruz.br/",
+          "note": "Delivering free Portuguese health-and-environment literacy across municipalities."
+        },
+        {
+          "title": "Ministry of Health Community Training",
+          "url": "https://www.gov.br/saude/pt-br",
+          "note": "Sustaining primary-care workforce skills across urban and interior communities."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Brazil civic & scholarly review",
+        "es": "Abierto a revisión cívica en Brazil",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Brazil"
+      },
+      "status": "review_open"
+    },
+    "movie": {
+      "id": "bra-movie",
+      "door": "movie",
+      "icon": "frame",
+      "doorTitle": {
+        "en": "Culture & Creativity",
+        "es": "Cultura y Creatividad",
+        "ar": "الثقافة والإبداع"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "SUS Health & Amazon Bio-Archive Commons",
+        "es": "Salud SUS y archivo amazónico INPE",
+        "ar": "صحة المجتمع البرازيلية ومشاع الأمازون"
+      },
+      "chipTitle": {
+        "en": "Protect Indigenous tongues, Afro-Brazilian memory, and Biblioteca…",
+        "es": "Cuidar lenguas indígenas, memoria afro y Biblioteca Nacional",
+        "ar": "صون اللغات الأصلية والتراث الأفرو-برازيلي والمكتبة الوطنية"
+      },
+      "title": {
+        "en": "Biblioteca Nacional & Cordel Commons: living Brazilian memory",
+        "es": "Biblioteca Nacional y Cordel: memoria viva plural",
+        "ar": "المكتبة الوطنية وأدب الكورديل: ذاكرة برازيلية حية"
+      },
+      "summary": {
+        "en": "Automated generators erase Brazilian Indigenous languages, Afro-Brazilian oral traditions, and Northeastern Cordel chapbooks behind flat stereotypes.",
+        "es": "Motores automáticos borran lenguas indígenas, memoria afrobrasileña y literatura de Cordel tras clichés planos.",
+        "ar": "تُذيب الأدوات الآلية اللغات الأصلية والتراث الأفرو-برازيلي وأدب الكورديل في صور نمطية سطحية."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Fundação Biblioteca Nacional (gov.br/bn/pt-br) curates rare Luso-Brazilian editions, newspapers, maps, and musical scores openly in Rio.",
+        "es": "La Biblioteca Nacional (gov.br/bn/pt-br) custodia ediciones raras, prensa histórica, mapas y partituras musicales en Río.",
+        "ar": "تصون مؤسسة المكتبة الوطنية (gov.br/bn/pt-br) الطبعات النادرة والصحف التاريخية والخرائط والمدونات الموسيقية."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "discernment",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "Verified Biblioteca Nacional archival citations plus Quilombola & elder consent",
+          "es": "Citas verificadas de la Biblioteca Nacional junto al consentimiento quilombola e indígena",
+          "ar": "إسناد فهارس المكتبة الوطنية الموثقة مع موافقة المجتمعات المحلية الأصلية"
+        },
+        "safeguardChecklistIdx": 2
+      },
+      "atlasRefs": [
+        "SC-17",
+        "SC-18"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto traces a historic Pernambuco Cordel woodcut verse and Choro sheet music directly inside Biblioteca Nacional digitized stacks.",
+          "es": "Toto rastrea versos históricos de Cordel pernambucano y partituras de Choro directo en acervos digitalizados de Biblioteca Nacional.",
+          "ar": "يتتبع توتو نصوص كورديل تاريخية ونوتات موسيقية مباشرة في المقتنيات الرقمية للمكتبة الوطنية."
+        },
+        "totoLine": {
+          "en": "Toto: Cordel & Choro verified inside BN vaults.",
+          "es": "Toto: Cordel y Choro validados en Biblioteca Nacional.",
+          "ar": "توتو: التراث الأدبي والموسيقي موثق بالمكتبة الوطنية."
+        },
+        "transcript": {
+          "en": "Toto traces a historic Pernambuco Cordel woodcut verse and Choro sheet music directly inside Biblioteca Nacional digitized stacks.",
+          "es": "Toto rastrea versos históricos de Cordel pernambucano y partituras de Choro directo en acervos digitalizados de Biblioteca Nacional.",
+          "ar": "يتتبع توتو نصوص كورديل تاريخية ونوتات موسيقية مباشرة في المقتنيات الرقمية للمكتبة الوطنية."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Foreign generative models misrepresent Afro-Brazilian Samba roots, mimic Indigenous sacred chants, and fail regional Portuguese cadence.",
+          "es": "Modelos extranjeros deforman raíces del Samba afrobrasileño, copian cantos indígenas y pierden cadencia regional.",
+          "ar": "تشوّه نماذج خارجية جذور السامبا وتقلد الأناشيد الأصلية دون إذن وتفقد الإيقاع البرتغالي المحلي."
+        },
+        "transcript": {
+          "en": "Foreign generative models misrepresent Afro-Brazilian Samba roots, mimic Indigenous sacred chants, and fail regional Portuguese cadence.",
+          "es": "Modelos extranjeros deforman raíces del Samba afrobrasileño, copian cantos indígenas y pierden cadencia regional.",
+          "ar": "تشوّه نماذج خارجية جذور السامبا وتقلد الأناشيد الأصلية دون إذن وتفقد الإيقاع البرتغالي المحلي."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How can Brazil celebrate Indigenous, Afro-Brazilian, and Sertão traditions respectfully in digital archives?",
+          "es": "¿Cómo celebra Brasil sus culturas indígenas, afrobrasileñas y del Sertão con respeto en archivos digitales?",
+          "ar": "كيف تحتفي البرازيل بالتراث الأصلي والأفرو-برازيلي وتراث الداخل باحترام في الأرشيفات الرقمية؟"
+        },
+        "transcript": {
+          "en": "How can Brazil celebrate Indigenous, Afro-Brazilian, and Sertão traditions respectfully in digital archives?",
+          "es": "¿Cómo celebra Brasil sus culturas indígenas, afrobrasileñas y del Sertão con respeto en archivos digitales?",
+          "ar": "كيف تحتفي البرازيل بالتراث الأصلي والأفرو-برازيلي وتراث الداخل باحترام في الأرشيفات الرقمية؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Anchor Brazilian history and literary references inside gov.br/bn/pt-br archives.",
+              "es": "Anclar citas históricas y literarias dentro de acervos reales en gov.br/bn/pt-br.",
+              "ar": "ربط المراجع التاريخية والأدبية بأرصدة المكتبة الوطنية gov.br/bn/pt-br."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Honor free, prior community consent across Indigenous and Quilombola oral heritage.",
+              "es": "Respetar consentimiento previo comunitario en herencia oral indígena y quilombola.",
+              "ar": "احترام الموافقة المجتمعية المسبقة على التراث الشفهي الأصلي والكيلومبولا."
+            },
+            "light": "Fairness",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Preserve local Cordel woodcut presses, public libraries, and vinyl recordings offline.",
+              "es": "Conservar imprentas locales de Cordel, bibliotecas públicas y acervos sonoros fuera de nube.",
+              "ar": "حفظ مطابع الكورديل المحلية والمكتبات العامة والتسجيلات محلياً."
+            },
+            "light": "Wisdom",
+            "shadow": "Dependence"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Rooting stories in Rio's Biblioteca Nacional and respecting Quilombola and Indigenous consent keeps living Brazilian heritage true.",
+          "es": "Enraizar la historia en la Biblioteca Nacional y respetar el consentimiento comunitario mantiene fiel el legado brasileño.",
+          "ar": "يحفظ ترسيخ السرد في المكتبة الوطنية واحترام موافقة المجتمعات أصالةَ التراث البرازيلي."
+        },
+        "actionCardTitle": {
+          "en": "Explore Hemeroteca & Brazilian classics at BN",
+          "es": "Explora prensa antigua y archivos en gov.br/bn/pt-br",
+          "ar": "استكشف الصحافة والتراث البرازيلي في المكتبة الوطنية"
+        },
+        "actionCardStep": {
+          "en": "Browse Brazil's digitized newspapers, historical maps, Cordel woodcuts, and scores directly at gov.br/bn/pt-br.",
+          "es": "Consulta prensa antigua, mapas históricos, literatura de Cordel y partituras en gov.br/bn/pt-br.",
+          "ar": "تصفح الصحف التاريخية والخرائط وأدب الكورديل والموسيقى مباشرة في gov.br/bn/pt-br."
+        },
+        "pledgeLabel": {
+          "en": "I'll verify Brazilian heritage & credit community keepers",
+          "es": "Verificaré memoria brasileña en la BN y respetaré autores",
+          "ar": "سأتحقق من التراث عبر المكتبة الوطنية وأوثق أصحابه"
+        },
+        "transcript": {
+          "en": "Rooting stories in Rio's Biblioteca Nacional and respecting Quilombola and Indigenous consent keeps living Brazilian heritage true.",
+          "es": "Enraizar la historia en la Biblioteca Nacional y respetar el consentimiento comunitario mantiene fiel el legado brasileño.",
+          "ar": "يحفظ ترسيخ السرد في المكتبة الوطنية واحترام موافقة المجتمعات أصالةَ التراث البرازيلي."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Biblioteca Nacional maintains Brazil's flagship open Hemeroteca Digital press and rare manuscript repository today.",
+          "es": "La Biblioteca Nacional mantiene hoy la Hemeroteca Digital abierta y fondos raros más amplios de Brasil.",
+          "ar": "تدير المكتبة الوطنية اليوم أكبر مستودع صحفي ومخطوطي رقمي مفتوح في البرازيل."
+        },
+        "observedMetric": null,
+        "source": "Fundação Biblioteca Nacional Digital Archive",
+        "sourceUrl": "https://www.gov.br/bn/pt-br",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "Fundação Biblioteca Nacional Digital Archive",
+          "url": "https://www.gov.br/bn/pt-br",
+          "note": "Providing open access to newspapers, scores, photos, and rare Brazilian letters."
+        },
+        {
+          "title": "INPE Socio-Environmental Cultural Geography",
+          "url": "https://terrabrasilis.dpi.inpe.br/",
+          "note": "Respecting demarcated Indigenous and Quilombola territorial boundaries cleanly."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Brazil civic & scholarly review",
+        "es": "Abierto a revisión cívica en Brazil",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Brazil"
+      },
+      "status": "review_open"
+    },
+    "world": {
+      "id": "bra-world",
+      "door": "world",
+      "icon": "lamp",
+      "doorTitle": {
+        "en": "Public Good",
+        "es": "Bien Público",
+        "ar": "الصالح العام"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "SUS Health & Amazon Bio-Archive Commons",
+        "es": "Salud SUS y archivo amazónico INPE",
+        "ar": "صحة المجتمع البرازيلية ومشاع الأمازون"
+      },
+      "chipTitle": {
+        "en": "Defend Amazon rainforest thresholds, hydro basins, and slope towns",
+        "es": "Selva amazónica, cuencas hidroeléctricas y laderas seguras",
+        "ar": "حماية غابات الأمازون والأحواض المائية والبلدات الجبلية"
+      },
+      "title": {
+        "en": "Amazon, Cerrado & Atlantic Slope Shield: climate poise",
+        "es": "Amazonas, Cerrado y sierras: equilibrio climático",
+        "ar": "درع الأمازون والسيرّادو والسفوح: توازن بيئي ومناخي"
+      },
+      "summary": {
+        "en": "Severe droughts across Amazon tributaries converge with intense coastal hillside cloudbursts in Petrópolis and São Paulo coast, alongside hydro reservoir dips.",
+        "es": "Sequías severas amazónicas coinciden con aguaceros en sierras costeras y presión sobre embalses hidroeléctricos.",
+        "ar": "تتزامن مواسم الجفاف الحادة في الأمازون مع أمطار السفوح الجبلية الساحلية وضغط الخزانات الكهرومائية."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Brazil combines INPE satellite monitoring of critical rainforest tipping systems with community slope alerts while expanding resilient drainage.",
+        "es": "Brasil combina monitoreo satelital INPE de biomas críticos con alertas comunitarias en laderas mientras refuerza drenajes.",
+        "ar": "تجمع البرازيل بين الرصد القمري الدقيق للغابات وإنذارات السفوح المجتمعية مع تعزيز شبكات التصريف."
+      },
+      "shadowTag": "Power",
+      "binding": {
+        "primary": "governance",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "INPE forest protection enforcement paired with favela hillside sirens & drains",
+          "es": "Vigilancia territorial INPE unida a sirenas en laderas y desagües vecinales",
+          "ar": "مراقبة الغابات عبر الأقمار مقترنة بصفارات السفوح وتنظيف المصارف"
+        },
+        "safeguardChecklistIdx": 3
+      },
+      "atlasRefs": [
+        "SC-19",
+        "SC-21"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto watches Rio hillside civil-defense crews check rain gauges and test community sirens physically while INPE verifies zero clearing in headwaters.",
+          "es": "Toto ve brigadas serranas probar pluviómetros y sirenas físicas mientras INPE verifica cabeceras amazónicas limpias.",
+          "ar": "يشاهد توتو فرق الدفاع المدني في المرتفعات تفحص مقاييس المطر والصفارات ميدانياً بينما تتابع الأقمار منابع الأمازون."
+        },
+        "totoLine": {
+          "en": "Toto: Biome monitors & slope sirens coordinated cleanly.",
+          "es": "Toto: Biomas y sirenas en laderas actuaron a tiempo.",
+          "ar": "توتو: مراقبة الغابات وصفارات السفوح نسّقتا بدقة."
+        },
+        "transcript": {
+          "en": "Toto watches Rio hillside civil-defense crews check rain gauges and test community sirens physically while INPE verifies zero clearing in headwaters.",
+          "es": "Toto ve brigadas serranas probar pluviómetros y sirenas físicas mientras INPE verifica cabeceras amazónicas limpias.",
+          "ar": "يشاهد توتو فرق الدفاع المدني في المرتفعات تفحص مقاييس المطر والصفارات ميدانياً بينما تتابع الأقمار منابع الأمازون."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Hydro grid management and landslide warnings miscalculate cleanly only when direct river gauges and physical slope checks are cut short.",
+          "es": "La gestión hídrica y de deslaves falla cuando se omiten revisiones físicas de ladera o datos reales de cabecera.",
+          "ar": "يتعثر تسيير السدود وتحذيرات الانهيارات حين تُهمل المعاينات الميدانية للتربة والمجاري."
+        },
+        "transcript": {
+          "en": "Hydro grid management and landslide warnings miscalculate cleanly only when direct river gauges and physical slope checks are cut short.",
+          "es": "La gestión hídrica y de deslaves falla cuando se omiten revisiones físicas de ladera o datos reales de cabecera.",
+          "ar": "يتعثر تسيير السدود وتحذيرات الانهيارات حين تُهمل المعاينات الميدانية للتربة والمجاري."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do Brazilians defend Amazon rainfall engines, hydro basins, and steep urban neighborhoods together?",
+          "es": "¿Cómo defienden brasileños selva amazónica, cuencas hidroeléctricas y barrios en ladera a la vez?",
+          "ar": "كيف يحمي البرازيليون غابات الأمازون الممطرة والأحواض الكهرومائية والأحياء الجبلية معاً؟"
+        },
+        "transcript": {
+          "en": "How do Brazilians defend Amazon rainfall engines, hydro basins, and steep urban neighborhoods together?",
+          "es": "¿Cómo defienden brasileños selva amazónica, cuencas hidroeléctricas y barrios en ladera a la vez?",
+          "ar": "كيف يحمي البرازيليون غابات الأمازون الممطرة والأحواض الكهرومائية والأحياء الجبلية معاً؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Safeguard Amazon and Cerrado biomes openly via TerraBrasilis enforcement.",
+              "es": "Proteger biomas amazónicos y Cerrado con fiscalización abierta vía TerraBrasilis.",
+              "ar": "حماية الأمازون والسيرّادو علناً عبر المراقبة والرقابة المفتوحة في TerraBrasilis."
+            },
+            "light": "Foresight",
+            "shadow": "Power"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Maintain solar batteries on urban hillside warning sirens and check drains physically.",
+              "es": "Mantener baterías solares en sirenas de laderas urbanas y limpiar drenajes físicos.",
+              "ar": "صيانة البطاريات الشمسية لصفارات السفوح وفحص وتنظيف المصارف ميدانياً."
+            },
+            "light": "Capability",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Diversify community solar & hydro storage cleanly without fragile single dams.",
+              "es": "Diversificar energía solar comunitaria e hídrica evitando depender de una sola presa.",
+              "ar": "تنويع الطاقة الشمسية المجتمعية والمائية لتقليل الاعتماد على سد واحد."
+            },
+            "light": "Fairness",
+            "shadow": "Control"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Defending the Amazon's flying rivers openly on TerraBrasilis alongside hillside community sirens protects continental water and cities alike.",
+          "es": "Defender los ríos voladores amazónicos vía TerraBrasilis junto a sirenas en laderas protege todo el continente.",
+          "ar": "تحمي صيانة أنهار الأمازون الجوية علناً بجانب صفارات السفوح المائيةَ القارية والمدن معاً."
+        },
+        "actionCardTitle": {
+          "en": "Track live biome health at TerraBrasilis INPE",
+          "es": "Consulta salud de biomas brasileños en terrabrasilis.dpi.inpe.br",
+          "ar": "تابع صحة الغابات والأحواض في TerraBrasilis INPE"
+        },
+        "actionCardStep": {
+          "en": "Explore open Amazon and Cerrado deforestation monitoring dashboards published by INPE at terrabrasilis.dpi.inpe.br.",
+          "es": "Explora paneles abiertos de monitoreo amazónico y del Cerrado publicados por el INPE en terrabrasilis.dpi.inpe.br.",
+          "ar": "تصفح لوحات مراقبة الأمازون والسيرّادو المفتوحة من المعهد الوطني في terrabrasilis.dpi.inpe.br."
+        },
+        "pledgeLabel": {
+          "en": "I'll back open Amazon stewardship & slope safety",
+          "es": "Apoyaré custodia abierta amazónica y sirenas en laderas",
+          "ar": "سأدعم حماية الأمازون المفتوحة وسلامة السفوح"
+        },
+        "transcript": {
+          "en": "Defending the Amazon's flying rivers openly on TerraBrasilis alongside hillside community sirens protects continental water and cities alike.",
+          "es": "Defender los ríos voladores amazónicos vía TerraBrasilis junto a sirenas en laderas protege todo el continente.",
+          "ar": "تحمي صيانة أنهار الأمازون الجوية علناً بجانب صفارات السفوح المائيةَ القارية والمدن معاً."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "INPE TerraBrasilis satellite dashboards offer real-time open ecological verification relied upon by researchers globally today.",
+          "es": "Los paneles TerraBrasilis del INPE ofrecen hoy verificación ecológica abierta consultada mundialmente.",
+          "ar": "تُوفر لوحات TerraBrasilis اليوم تحققاً بيئياً مفتوحاً يعتمد عليه الباحثون عالمياً."
+        },
+        "observedMetric": null,
+        "source": "INPE TerraBrasilis Deforestation Alerts",
+        "sourceUrl": "https://terrabrasilis.dpi.inpe.br/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "INPE TerraBrasilis Deforestation Alerts",
+          "url": "https://terrabrasilis.dpi.inpe.br/",
+          "note": "Tracking critical rainfall-generating rainforests and Cerrado watersheds openly."
+        },
+        {
+          "title": "Ministry of Health Climate-Resilient Care",
+          "url": "https://www.gov.br/saude/pt-br",
+          "note": "Mobilizing SUS rapid response teams during droughts, smoke events, and floods."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Brazil civic & scholarly review",
+        "es": "Abierto a revisión cívica en Brazil",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Brazil"
+      },
+      "status": "review_open"
+    }
+  }
+}

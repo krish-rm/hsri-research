@@ -1,0 +1,976 @@
+{
+  "iso": "GBR",
+  "countryName": "United Kingdom",
+  "countryTradition": {
+    "traditionLabel": {
+      "en": "Nullius in Verba & NHS Care",
+      "es": "Nullius in verba y red NHS",
+      "ar": "المتحقق التجريبي ورعاية إن إتش إس"
+    },
+    "era": "living",
+    "originRegion": {
+      "en": "United Kingdom",
+      "es": "Reino Unido",
+      "ar": "المملكة المتحدة"
+    },
+    "originNote": {
+      "en": "The UK joins Royal Society experimental verification ('take nobody's word for it'), Bletchley safety tests, and universal NHS care.",
+      "es": "Reino Unido une la verificación experimental de la Royal Society con pruebas de Bletchley y el NHS universal.",
+      "ar": "تجمع بريطانيا بين منهج الجمعية الملكية التجريبي واختبارات بليتشلي للسلامة ورعاية إن إتش إس الشاملة."
+    },
+    "sources": [
+      {
+        "title": "The Royal Society",
+        "url": "https://royalsociety.org/",
+        "note": "World's oldest independent scientific academy founded on experimental repeatability ('Nullius in verba')."
+      },
+      {
+        "title": "UK AI Security / Safety Institute (AISI)",
+        "url": "https://www.aisi.gov.uk/",
+        "note": "Public empirical testing institution evaluating advanced systems before deployment."
+      }
+    ]
+  },
+  "domains": {
+    "mysteries": {
+      "id": "gbr-mysteries",
+      "door": "mysteries",
+      "icon": "chalkboard",
+      "doorTitle": {
+        "en": "Open Problems",
+        "es": "Problemas Abiertos",
+        "ar": "مشكلات مفتوحة"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Nullius in Verba & NHS Care",
+        "es": "Nullius in verba y red NHS",
+        "ar": "المتحقق التجريبي ورعاية إن إتش إس"
+      },
+      "chipTitle": {
+        "en": "Test big models empirically — take nobody's word for it",
+        "es": "Probar modelos con hechos sin fe ciega",
+        "ar": "اختبار النماذج تجريبياً دون تسليم أعمى"
+      },
+      "title": {
+        "en": "Nullius in verba: Royal Society & AISI empirical benchmarks",
+        "es": "Nullius in verba: pruebas empíricas abiertas",
+        "ar": "المعيار التجريبي: اختبارات الجمعية الملكية والمعهد"
+      },
+      "summary": {
+        "en": "Frontier systems claim reasoning breakthroughs across labs — until independent AISI red-teams demand repeatable public tests.",
+        "es": "Sistemas prometen saltos de razonamiento — hasta que equipos independientes exigen pruebas públicas replicables.",
+        "ar": "تدعي النماذج طفرات في الاستدلال — حتى تطلب فرق التدقيق المستقلة اختبارات علمية متكررة."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "UK scores 4/5 safeguards with 120h offline headroom; public empirical evaluation via AISI anchors national trust.",
+        "es": "Reino Unido cumple 4 de 5 salvaguardas y 120h autónomas; la evaluación empírica pública ancla la confianza.",
+        "ar": "تحقق بريطانيا 4 من 5 ضمانات مع 120 ساعة صمود، والاختبار التجريبي العلني يرسخ الثقة."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "discernment",
+        "secondary": "governance",
+        "dependencyLabel": {
+          "en": "Repeatable third-party safety evaluations before high-stakes public rollout",
+          "es": "Evaluaciones replicables independientes antes del despliegue público",
+          "ar": "اختبارات سلامة مستقلة وقابلة للتكرار قبل النشر العام"
+        },
+        "safeguardChecklistIdx": 2
+      },
+      "atlasRefs": [
+        "SC-06",
+        "SC-14"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto brings lab code to an independent inspection bench at Bletchley where test seeds stay locked away from training sets.",
+          "es": "Toto lleva el código a pruebas independientes en Bletchley con casos aislados del entrenamiento.",
+          "ar": "يحمل توتو الشيفرة إلى مختبر بليتشلي المستقل حيث تُختبر على مسائل لم تدخل في التدريب."
+        },
+        "totoLine": {
+          "en": "Toto: Independent test bench clean.",
+          "es": "Toto: Banco de pruebas limpio.",
+          "ar": "توتو: طاولة الاختبار المستقلة نظيفة."
+        },
+        "transcript": {
+          "en": "Toto brings lab code to an independent inspection bench at Bletchley where test seeds stay locked away from training sets.",
+          "es": "Toto lleva el código a pruebas independientes en Bletchley con casos aislados del entrenamiento.",
+          "ar": "يحمل توتو الشيفرة إلى مختبر بليتشلي المستقل حيث تُختبر على مسائل لم تدخل في التدريب."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Labs publish cherry-picked marketing benchmarks, turning regulatory review into guesswork instead of verifiable science.",
+          "es": "Laboratorios publican métricas escogidas y convierten la revisión en conjetura en lugar de ciencia verificable.",
+          "ar": "تنشر الشركات مؤشرات انتقائية فتحول التقييم الرقابي إلى تخمين لا إلى علم تجريبي."
+        },
+        "transcript": {
+          "en": "Labs publish cherry-picked marketing benchmarks, turning regulatory review into guesswork instead of verifiable science.",
+          "es": "Laboratorios publican métricas escogidas y convierten la revisión en conjetura en lugar de ciencia verificable.",
+          "ar": "تنشر الشركات مؤشرات انتقائية فتحول التقييم الرقابي إلى تخمين لا إلى علم تجريبي."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "What stops model evaluation from drifting into self-graded marketing claims?",
+          "es": "¿Qué evita que la evaluación acabe siendo autopropaganda?",
+          "ar": "ما الذي يمنع تقييم النماذج من التحول إلى تسويق ذاتي؟"
+        },
+        "transcript": {
+          "en": "What stops model evaluation from drifting into self-graded marketing claims?",
+          "es": "¿Qué evita que la evaluación acabe siendo autopropaganda?",
+          "ar": "ما الذي يمنع تقييم النماذج من التحول إلى تسويق ذاتي؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Grant statutory inspectors isolated test suites under Royal Society norms.",
+              "es": "Dar pruebas aisladas a inspectores bajo rigor científico.",
+              "ar": "منح المفتشين اختبارات معزولة وفق معايير الجمعية الملكية."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Require failure disclosure reports alongside capability scorecards.",
+              "es": "Exigir informes de fallos junto a tablas de logros.",
+              "ar": "إلزام نشر تقارير الإخفاق بجانب بطاقات الأداء."
+            },
+            "light": "Foresight",
+            "shadow": "Power"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Fund university replication grants open to civic scrutiny.",
+              "es": "Financiar réplicas universitarias abiertas al escrutinio público.",
+              "ar": "تمويل تكرارات جامعية مفتوحة للتدقيق المجتمعي."
+            },
+            "light": "Fairness",
+            "shadow": "Control"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "'Take nobody's word for it' — testing claims on held-out evidence makes scientific hype answer to public reality.",
+          "es": "No fiarse solo de la palabra — probar con evidencia aislada somete la promesa al hecho.",
+          "ar": "مبدأ «لا تأخذ كلام أحد على علاته» يخضع الوعود التقنية للبرهان الواقعي."
+        },
+        "actionCardTitle": {
+          "en": "Check whether a benchmark had independent testers",
+          "es": "Comprueba si hubo evaluadores independientes",
+          "ar": "تحقق هل أُجري الاختبار على يد جهة مستقلة"
+        },
+        "actionCardStep": {
+          "en": "When reading an AI headline, look for held-out third-party inspection notes such as AISI evaluation reports.",
+          "es": "Al leer un titular tecnológico, busca informes de prueba independientes como los de AISI.",
+          "ar": "عند قراءة خبر تقني جديد، ابحث عن تقرير فحص مستقل مثل تقارير معهد AISI."
+        },
+        "pledgeLabel": {
+          "en": "I'll look for independent verification proof",
+          "es": "Buscaré pruebas verificadas independientes",
+          "ar": "سأبحث عن إثبات تحقق مستقل دائماً"
+        },
+        "transcript": {
+          "en": "'Take nobody's word for it' — testing claims on held-out evidence makes scientific hype answer to public reality.",
+          "es": "No fiarse solo de la palabra — probar con evidencia aislada somete la promesa al hecho.",
+          "ar": "مبدأ «لا تأخذ كلام أحد على علاته» يخضع الوعود التقنية للبرهان الواقعي."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "The UK's AISI and Royal Society run active public empirical standards programs today.",
+          "es": "AISI y la Royal Society mantienen programas empíricos públicos activos hoy.",
+          "ar": "يدير معهد السلامة البريطاني والجمعية الملكية برامج تحقق تجريبية نشطة اليوم."
+        },
+        "observedMetric": null,
+        "source": "UK AI Security Institute (AISI)",
+        "sourceUrl": "https://www.aisi.gov.uk/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "UK AI Security Institute (AISI)",
+          "url": "https://www.aisi.gov.uk/",
+          "note": "Publicly mandated empirical safety testing laboratory."
+        },
+        {
+          "title": "The Royal Society",
+          "url": "https://royalsociety.org/",
+          "note": "National academy stewarding open peer-reviewed verification since 1660."
+        },
+        {
+          "title": "Bletchley Park Trust",
+          "url": "https://www.bletchleypark.org.uk/",
+          "note": "Historic cipher-verification heritage site where the 2023 Safety Summit convened."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for United Kingdom civic & scholarly review",
+        "es": "Abierto a revisión cívica en United Kingdom",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول United Kingdom"
+      },
+      "status": "review_open"
+    },
+    "gadgets": {
+      "id": "gbr-gadgets",
+      "door": "gadgets",
+      "icon": "pocket",
+      "doorTitle": {
+        "en": "Everyday Technologies",
+        "es": "Tecnologías Cotidianas",
+        "ar": "تقنيات يومية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Nullius in Verba & NHS Care",
+        "es": "Nullius in verba y red NHS",
+        "ar": "المتحقق التجريبي ورعاية إن إتش إس"
+      },
+      "chipTitle": {
+        "en": "Protect NHS wards and storm rails across Britain's 120-hour window",
+        "es": "Proteger hospitales NHS en un margen de 120 horas",
+        "ar": "حماية مستشفيات إن إتش إس ضمن نافذة 120 ساعة"
+      },
+      "title": {
+        "en": "NHS clinic fail-safes: five-day clinical & weather continuity",
+        "es": "Respaldo NHS: continuidad clínica de cinco días",
+        "ar": "أمان العيادات: استمرارية لخمسة أيام دون سحابة"
+      },
+      "summary": {
+        "en": "Electronic GP triage moves smoothly across UK trusts — until a five-day cloud or storm outage tests hospital offline gear.",
+        "es": "El triaje digital conecta ambulatorios británicos — hasta que un fallo de cinco días prueba su modo local.",
+        "ar": "ينسق الفرز الطبي العيادات البريطانية — حتى يختبر انقطاع لخمسة أيام جاهزية العمل المحلي."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "UK holds 120h (5 days) offline buffer: tight enough that hospital trusts must drill paper and local server fallbacks regularly.",
+        "es": "Reino Unido tiene 120h (5 días) autónomas: exige practicar respaldo local y en papel con rigor.",
+        "ar": "يبلغ مخزون بريطانيا غير المتصل 120 ساعة فقط، مما يحتم تدريب المستشفيات على النسخ الورقي والمحلي."
+      },
+      "shadowTag": "Dependence",
+      "binding": {
+        "primary": "t_half",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "Warm offline GP dispensing, backup ward charts, and storm forecasts",
+          "es": "Dispensación local sin red, historiales impresos y alertas",
+          "ar": "صرف دوائي محلي وبطاقات عنبر احتياطية وتنبيهات طقس"
+        },
+        "safeguardChecklistIdx": 0
+      },
+      "atlasRefs": [
+        "SC-19",
+        "SC-20"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto checks an NHS pharmacy switching cleanly to signed local dispensing scripts during a regional fiber cut.",
+          "es": "Toto prueba una farmacia NHS que pasa sin trabas a recetas locales firmadas tras un corte.",
+          "ar": "يتحقق توتو من صيدلية تنتقل بسلاسة إلى وصفات محلية موقعة عند انقطاع الألياف."
+        },
+        "totoLine": {
+          "en": "Toto: Ward fallback verified cleanly.",
+          "es": "Toto: Respaldo hospitalario verificado.",
+          "ar": "توتو: خطة بديل العنبر مجربة بنجاح."
+        },
+        "transcript": {
+          "en": "Toto checks an NHS pharmacy switching cleanly to signed local dispensing scripts during a regional fiber cut.",
+          "es": "Toto prueba una farmacia NHS que pasa sin trabas a recetas locales firmadas tras un corte.",
+          "ar": "يتحقق توتو من صيدلية تنتقل بسلاسة إلى وصفات محلية موقعة عند انقطاع الألياف."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "A regional health portal freezes during peak flu week when external login servers stall, forcing ad-hoc scrambles.",
+          "es": "Un portal regional se bloquea en plena campaña invernal si cae el servidor externo de accesos.",
+          "ar": "يتجمد نظام الحجز الطبي في ذروة الشتاء إذا توقفت خوادم الدخول الخارجية فجأة."
+        },
+        "transcript": {
+          "en": "A regional health portal freezes during peak flu week when external login servers stall, forcing ad-hoc scrambles.",
+          "es": "Un portal regional se bloquea en plena campaña invernal si cae el servidor externo de accesos.",
+          "ar": "يتجمد نظام الحجز الطبي في ذروة الشتاء إذا توقفت خوادم الدخول الخارجية فجأة."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do NHS clinics keep daily patient care steady across a five-day disruption?",
+          "es": "¿Cómo mantienen su servicio los ambulatorios durante cinco días sin red?",
+          "ar": "كيف تحافظ العيادات على رعاية المرضى خلال خمسة أيام بلا اتصال؟"
+        },
+        "transcript": {
+          "en": "How do NHS clinics keep daily patient care steady across a five-day disruption?",
+          "es": "¿Cómo mantienen su servicio los ambulatorios durante cinco días sin red?",
+          "ar": "كيف تحافظ العيادات على رعاية المرضى خلال خمسة أيام بلا اتصال؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Drilled offline Downtime Kits and local pharmacy records in every PCN.",
+              "es": "Simulacros regulares con kits locales y farmacias autónomas.",
+              "ar": "تدريب دوري بحقائب طوارئ غير متصلة وسجلات صيدلية محلية."
+            },
+            "light": "Capability",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Keep landline nurse hotlines staffed alongside digital booking.",
+              "es": "Conservar líneas telefónicas con enfermería junto a la app.",
+              "ar": "إبقاء خطوط التمريض الهاتفية عاملة بجانب التطبيق الرقمي."
+            },
+            "light": "Fairness",
+            "shadow": "Speed"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Pair Met Office severe weather alerts with ambulance radio backups.",
+              "es": "Enlazar alertas de Met Office con radio para ambulancias.",
+              "ar": "ربط تحذيرات الأرصاد براديو إسعاف مستقل عن الشبكة."
+            },
+            "light": "Foresight",
+            "shadow": "Control"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Practice before failure turns Britain's 120-hour operational margin into calm patient continuity rather than surprise.",
+          "es": "Ensayar antes del fallo convierte el margen de cinco días en atención serena al paciente.",
+          "ar": "التدريب المسبق يحوّل مهلة الـ 120 ساعة إلى استمرارية هادئة لسلامة المرضى."
+        },
+        "actionCardTitle": {
+          "en": "Know your local clinic's offline backup contact",
+          "es": "Ten a mano el teléfono directo de tu centro médico",
+          "ar": "احتفظ برقم عيادتك المباشر لحالات الطوارئ"
+        },
+        "actionCardStep": {
+          "en": "Note down your GP practice landline, nearest walk-in pharmacy, and NHS 111 non-app contacts on paper at home.",
+          "es": "Anota en papel el teléfono de tu centro de salud, farmacia cercana y NHS 111.",
+          "ar": "دوّن على ورقة رقم عيادتك وأقرب صيدلية ورقم الطوارئ بعيداً عن التطبيق."
+        },
+        "pledgeLabel": {
+          "en": "I'll keep clinical & travel info offline",
+          "es": "Conservaré datos médicos y rutas sin red",
+          "ar": "سأحفظ معلومات الرعاية والمسارات دون اتصال"
+        },
+        "transcript": {
+          "en": "Practice before failure turns Britain's 120-hour operational margin into calm patient continuity rather than surprise.",
+          "es": "Ensayar antes del fallo convierte el margen de cinco días en atención serena al paciente.",
+          "ar": "التدريب المسبق يحوّل مهلة الـ 120 ساعة إلى استمرارية هادئة لسلامة المرضى."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "NHS England and the UK Met Office publish operational continuity and emergency preparedness standards today.",
+          "es": "NHS England y Met Office mantienen estándares nacionales de continuidad clínica hoy.",
+          "ar": "تطبق هيئة الصحة البريطانية ومكتب الأرصاد معايير استمرارية وطوارئ معتمدة اليوم."
+        },
+        "observedMetric": null,
+        "source": "NHS England Clinical Standards",
+        "sourceUrl": "https://www.england.nhs.uk/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "NHS England Clinical Standards",
+          "url": "https://www.england.nhs.uk/",
+          "note": "National Health Service continuity and primary-care operations framework."
+        },
+        {
+          "title": "UK Met Office Warnings",
+          "url": "https://www.metoffice.gov.uk/",
+          "note": "Public severe weather warning and hazard forecasting service."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for United Kingdom civic & scholarly review",
+        "es": "Abierto a revisión cívica en United Kingdom",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول United Kingdom"
+      },
+      "status": "review_open"
+    },
+    "epic": {
+      "id": "gbr-epic",
+      "door": "epic",
+      "icon": "eye",
+      "doorTitle": {
+        "en": "Transformative Powers",
+        "es": "Poderes Transformadores",
+        "ar": "قدرات تحولية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Nullius in Verba & NHS Care",
+        "es": "Nullius in verba y red NHS",
+        "ar": "المتحقق التجريبي ورعاية إن إتش إس"
+      },
+      "chipTitle": {
+        "en": "Protect British livelihoods when clerical automation outpaces budgets",
+        "es": "Proteger ingresos si la automatización acelera",
+        "ar": "حماية سبل العيش إذا تسارعت الأتمتة المكتبية"
+      },
+      "title": {
+        "en": "Just industrial transitions: bridging UK service shifts",
+        "es": "Transición laboral justa ante cambios en servicios",
+        "ar": "تحولات عمل عادلة تحمي العاملين والخدمات"
+      },
+      "summary": {
+        "en": "London and regional office hubs automate compliance, coding, and tax prep faster than regional retraining budgets adapt.",
+        "es": "Oficinas regionales y financieras automatizan gestión y código más rápido de lo que se adapta el reciclaje laboral.",
+        "ar": "تُؤتمت المكاتب الإقليمية والمالية المهام أسرع من تكيف ميزانيات إعادة التأهيل والضرائب."
+      },
+      "honestyLabel": "Possible soon",
+      "honestyNote": {
+        "en": "UK clears 4 of 5 checklist items cleanly — economic shock cushion (P8) stays the primary structural gap nationwide.",
+        "es": "Reino Unido cumple 4 de 5 pilares — el colchón económico laboral (P8) sigue siendo la brecha principal.",
+        "ar": "تنجح بريطانيا في 4 من 5 معايير، وتظل وسادة صدمة التوظيف الفجوة الأهم على المستوى الوطني."
+      },
+      "shadowTag": "Control",
+      "binding": {
+        "primary": "p8_post_labor",
+        "secondary": "governance",
+        "dependencyLabel": {
+          "en": "Portable retraining credits and fair wage cushions across UK regions",
+          "es": "Créditos formativos portables y amortiguadores salariales regionales",
+          "ar": "أرصدة تدريب متنقلة وشبكات أمان متوازنة بين المناطق"
+        },
+        "safeguardChecklistIdx": 4
+      },
+      "atlasRefs": [
+        "SC-09",
+        "SC-12"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto follows a displaced paralegal in Leeds using portable training vouchers to step into clinical safety auditing.",
+          "es": "Toto sigue a un técnico en Leeds usando bonos portables para pasar a auditoría de seguridad.",
+          "ar": "يتابع توتو موظفاً في ليدز يستخدم منحة تدريب مرنة للانتقال إلى تدقيق سلامة الأنظمة."
+        },
+        "totoLine": {
+          "en": "Toto: Skills bridge held steady.",
+          "es": "Toto: Puente de empleo firme.",
+          "ar": "توتو: جسر إعادة التأهيل متين."
+        },
+        "transcript": {
+          "en": "Toto follows a displaced paralegal in Leeds using portable training vouchers to step into clinical safety auditing.",
+          "es": "Toto sigue a un técnico en Leeds usando bonos portables para pasar a auditoría de seguridad.",
+          "ar": "يتابع توتو موظفاً في ليدز يستخدم منحة تدريب مرنة للانتقال إلى تدقيق سلامة الأنظمة."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Gains concentrate in centralized cloud platforms while local councils cut adult education and apprenticeship buses.",
+          "es": "Los beneficios se concentran en pocas plataformas mientras ayuntamientos recortan formación de adultos.",
+          "ar": "تتركز العوائد في منصات مركزية بينما تتقلص ميزانيات تعليم الكبار والتدريب المحلي."
+        },
+        "transcript": {
+          "en": "Gains concentrate in centralized cloud platforms while local councils cut adult education and apprenticeship buses.",
+          "es": "Los beneficios se concentran en pocas plataformas mientras ayuntamientos recortan formación de adultos.",
+          "ar": "تتركز العوائد في منصات مركزية بينما تتقلص ميزانيات تعليم الكبار والتدريب المحلي."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How should the UK turn rapid service automation into broad regional prosperity?",
+          "es": "¿Cómo convertir la automatización en prosperidad regional en Reino Unido?",
+          "ar": "كيف تحول بريطانيا تسارع الأتمتة إلى ازدهار إقليمي متوازن؟"
+        },
+        "transcript": {
+          "en": "How should the UK turn rapid service automation into broad regional prosperity?",
+          "es": "¿Cómo convertir la automatización en prosperidad regional en Reino Unido?",
+          "ar": "كيف تحول بريطانيا تسارع الأتمتة إلى ازدهار إقليمي متوازن؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Expand lifelong technical retraining tied to local grid, rail, and care teams.",
+              "es": "Ampliar formación técnica ligada a energía, tren y cuidados.",
+              "ar": "توسيع التدريب التقني المستمر المرتبط بالطاقة والسكك والرعاية."
+            },
+            "light": "Fairness",
+            "shadow": "Control"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Keep human oversight mandatory inside DWP benefit decisions.",
+              "es": "Mantener revisión humana obligatoria en prestaciones públicas.",
+              "ar": "إبقاء المراجعة البشرية إلزامية في قرارات الإعانات العامة."
+            },
+            "light": "Wisdom",
+            "shadow": "Speed"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Mandate advance consultation periods before large cognitive layoffs.",
+              "es": "Exigir diálogo previo ante ajustes masivos por automatización.",
+              "ar": "إلزام التشاور المسبق قبل أي تقليص واسع ناتج عن الأتمتة."
+            },
+            "light": "Clarity",
+            "shadow": "Power"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Pairing workplace consultation with lifelong vocational bridges keeps technological speed accountable to working households.",
+          "es": "Unir diálogo laboral con formación continua somete el cambio técnico al bienestar familiar.",
+          "ar": "يربط الحوار المهني مع التدريب المستمر سرعة التقنية باستقرار الأسر العاملة."
+        },
+        "actionCardTitle": {
+          "en": "Explore community adult-learning or skill-share options",
+          "es": "Explora cursos locales de formación para adultos",
+          "ar": "تعرّف على برامج تعليم الكبار المحلية"
+        },
+        "actionCardStep": {
+          "en": "Check local library, Open-type courses, or union learning hubs for practical cross-disciplinary skills.",
+          "es": "Consulta programas de bibliotecas o centros de aprendizaje locales para ampliar oficios.",
+          "ar": "تفقد دورات المكتبات العامة ومراكز التدريب المحلي لتنويع المهارات."
+        },
+        "pledgeLabel": {
+          "en": "I'll champion human-centered skills policy",
+          "es": "Defenderé políticas de formación centradas en personas",
+          "ar": "سأدعم سياسات تأهيل تضع الإنسان في المركز"
+        },
+        "transcript": {
+          "en": "Pairing workplace consultation with lifelong vocational bridges keeps technological speed accountable to working households.",
+          "es": "Unir diálogo laboral con formación continua somete el cambio técnico al bienestar familiar.",
+          "ar": "يربط الحوار المهني مع التدريب المستمر سرعة التقنية باستقرار الأسر العاملة."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Possible soon",
+        "reason": {
+          "en": "Royal Society skills briefings and AISI deployment studies inform ongoing UK labor-resilience debates.",
+          "es": "Estudios de la Royal Society y AISI alimentan el debate actual sobre resiliencia laboral.",
+          "ar": "تغذي تقارير الجمعية الملكية ومعهد AISI النقاش العام حول مرونة سوق العمل اليوم."
+        },
+        "observedMetric": null,
+        "source": "The Royal Society Science & Workforce Briefs",
+        "sourceUrl": "https://royalsociety.org/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "The Royal Society Science & Workforce Briefs",
+          "url": "https://royalsociety.org/",
+          "note": "Evidence briefs on automation, skills, and UK research capacity."
+        },
+        {
+          "title": "UK AI Security Institute Insights",
+          "url": "https://www.aisi.gov.uk/",
+          "note": "Evaluations of societal deployment risks and workforce readiness."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for United Kingdom civic & scholarly review",
+        "es": "Abierto a revisión cívica en United Kingdom",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول United Kingdom"
+      },
+      "status": "review_open"
+    },
+    "movie": {
+      "id": "gbr-movie",
+      "door": "movie",
+      "icon": "frame",
+      "doorTitle": {
+        "en": "Culture & Creativity",
+        "es": "Cultura y Creatividad",
+        "ar": "الثقافة والإبداع"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Nullius in Verba & NHS Care",
+        "es": "Nullius in verba y red NHS",
+        "ar": "المتحقق التجريبي ورعاية إن إتش إس"
+      },
+      "chipTitle": {
+        "en": "Guard the British Library and BBC/press commons against synthetic spam",
+        "es": "Proteger la British Library del ruido sintético",
+        "ar": "حماية المكتبة البريطانية من التزييف الاصطناعي"
+      },
+      "title": {
+        "en": "British Library provenance: living archival memory",
+        "es": "British Library: trazabilidad viva del archivo público",
+        "ar": "المكتبة البريطانية: أصل موثق للذاكرة العامة"
+      },
+      "summary": {
+        "en": "Generative tools remix centuries of British film, sound, and print — until counterfeit editions blur real archival provenance.",
+        "es": "Herramientas remezclan siglos de cine y libros británicos — hasta que copias falsas borran el origen auténtico.",
+        "ar": "تعيد الأدوات مزج قرون من الصحافة والصوت البريطاني — حتى تطمس النسخ المقلدة المصدر الحقيقي."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "After cyber disruptions showed digital fragility, British Library physical legal-deposit stacks remain vital bedrock.",
+        "es": "Tras disrupciones recientes, los depósitos físicos legales de la British Library siguen siendo pilar vital.",
+        "ar": "بعد انقطاعات تقنية سابقة، تظل مستودعات الإيداع القانوني الورقية في المكتبة البريطانية ركيزة حيوية."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "discernment",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "Signed archival provenance plus offline legal-deposit print & microfilm vaults",
+          "es": "Procedencia firmada más depósito legal impreso sin conexión",
+          "ar": "توثيق مصدري موقّع مع مستودعات إيداع قانوني ورقية"
+        },
+        "safeguardChecklistIdx": 2
+      },
+      "atlasRefs": [
+        "SC-17",
+        "SC-18"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto traces a Victorian newspaper quote cleanly back through the British Library catalog slot to its physical ink sheet.",
+          "es": "Toto rastrea una cita victoriana en la British Library hasta el pliego impreso original.",
+          "ar": "يتتبع توتو اقتباساً تاريخياً في فهرس المكتبة البريطانية حتى نسخته الورقية الأصلية."
+        },
+        "totoLine": {
+          "en": "Toto: Print origin linked directly.",
+          "es": "Toto: Origen impreso enlazado.",
+          "ar": "توتو: المصدر الورقي موثق مباشرة."
+        },
+        "transcript": {
+          "en": "Toto traces a Victorian newspaper quote cleanly back through the British Library catalog slot to its physical ink sheet.",
+          "es": "Toto rastrea una cita victoriana en la British Library hasta el pliego impreso original.",
+          "ar": "يتتبع توتو اقتباساً تاريخياً في فهرس المكتبة البريطانية حتى نسخته الورقية الأصلية."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Search indexes fill with synthesized essays citing invented folio numbers, exhausting historians and readers alike.",
+          "es": "Buscadores se llenan de textos con signaturas inventadas y agotan la verificación ciudadana.",
+          "ar": "تمتلئ محركات البحث بمقالات تذكر أرقام أرشيف وهمية فترهق الباحثين والقراء."
+        },
+        "transcript": {
+          "en": "Search indexes fill with synthesized essays citing invented folio numbers, exhausting historians and readers alike.",
+          "es": "Buscadores se llenan de textos con signaturas inventadas y agotan la verificación ciudadana.",
+          "ar": "تمتلئ محركات البحث بمقالات تذكر أرقام أرشيف وهمية فترهق الباحثين والقراء."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do public libraries keep trusted cultural heritage separate from plausible fabrication?",
+          "es": "¿Cómo separan las bibliotecas patrimonio real de invención verosímil?",
+          "ar": "كيف تفصل المكتبات العامة التراث الموثق عن المختلق المقنع؟"
+        },
+        "transcript": {
+          "en": "How do public libraries keep trusted cultural heritage separate from plausible fabrication?",
+          "es": "¿Cómo separan las bibliotecas patrimonio real de invención verosímil?",
+          "ar": "كيف تفصل المكتبات العامة التراث الموثق عن المختلق المقنع؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Bind every digital snippet to verified British Library persistent shelf IDs.",
+              "es": "Vincular cada fragmento digital a signaturas persistentes reales.",
+              "ar": "ربط كل مقتطف رقمي برقم رف ومصدر ثابت في المكتبة الوطنية."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Preserve regional dialect audio and physical legal deposits offline.",
+              "es": "Conservar audio dialectal y depósito legal en papel sin red.",
+              "ar": "حفظ التسجيلات اللهجية والإيداع الورقي بعيداً عن الأعطال الرقمية."
+            },
+            "light": "Wisdom",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Require visible provenance tags when public broadcasters air synthetic voice.",
+              "es": "Exigir etiquetas claras si la radiodifusión usa voz sintética.",
+              "ar": "إلزام وضع شارة وضوح عند استخدام أصوات مركبة إعلامياً."
+            },
+            "light": "Fairness",
+            "shadow": "Control"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Persistent public shelves plus clear source labeling ensure tomorrow's students always find the real witness beneath the remix.",
+          "es": "Estantes públicos firmes y origen visible aseguran hallar al testigo real tras cualquier remezcla.",
+          "ar": "تحفظ الرفوف الموثوقة والتوثيق الواضح قدرة الأجيال القادمة على بلوغ الشاهد الأصيل."
+        },
+        "actionCardTitle": {
+          "en": "Verify one historical quote back to its library shelf",
+          "es": "Verifica una cita histórica hasta su catálogo",
+          "ar": "تتبع اقتباساً تاريخياً حتى فهرسه الموثوق"
+        },
+        "actionCardStep": {
+          "en": "Look up a primary historical document directly in the British Library catalog rather than via an unsourced summary.",
+          "es": "Consulta un documento original en el catálogo oficial antes de citar un resumen.",
+          "ar": "راجع وثيقة تاريخية من فهرس المكتبة الوطنية مباشرة بدل الاكتفاء بملخص بلا مصدر."
+        },
+        "pledgeLabel": {
+          "en": "I'll verify archival sources directly",
+          "es": "Comprobaré fuentes documentales originales",
+          "ar": "سأرجع إلى المصادر الأرشيفية الأصلية"
+        },
+        "transcript": {
+          "en": "Persistent public shelves plus clear source labeling ensure tomorrow's students always find the real witness beneath the remix.",
+          "es": "Estantes públicos firmes y origen visible aseguran hallar al testigo real tras cualquier remezcla.",
+          "ar": "تحفظ الرفوف الموثوقة والتوثيق الواضح قدرة الأجيال القادمة على بلوغ الشاهد الأصيل."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "The British Library legal deposit system preserves centuries of physical and digital records.",
+          "es": "El depósito legal de la British Library custodia siglos de registros físicos y digitales.",
+          "ar": "يصون نظام الإيداع القانوني في المكتبة البريطانية قروناً من السجلات المادية والرقمية."
+        },
+        "observedMetric": null,
+        "source": "The British Library",
+        "sourceUrl": "https://www.bl.uk/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "The British Library",
+          "url": "https://www.bl.uk/",
+          "note": "UK national library maintaining legal deposit archives and open catalogs."
+        },
+        {
+          "title": "Bletchley Park Archives & Heritage",
+          "url": "https://www.bletchleypark.org.uk/",
+          "note": "Public preservation of wartime computing and verification history."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for United Kingdom civic & scholarly review",
+        "es": "Abierto a revisión cívica en United Kingdom",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول United Kingdom"
+      },
+      "status": "review_open"
+    },
+    "world": {
+      "id": "gbr-world",
+      "door": "world",
+      "icon": "lamp",
+      "doorTitle": {
+        "en": "Public Good",
+        "es": "Bien Público",
+        "ar": "الصالح العام"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Nullius in Verba & NHS Care",
+        "es": "Nullius in verba y red NHS",
+        "ar": "المتحقق التجريبي ورعاية إن إتش إس"
+      },
+      "chipTitle": {
+        "en": "Run Thames tide, NHS logistics, and grid frequency with open oversight",
+        "es": "Gestionar mareas del Támesis y red eléctrica con control",
+        "ar": "إدارة حواجز التايمز والشبكة برقابة عامة واضحة"
+      },
+      "title": {
+        "en": "Shared UK commons: Met Office, NHS & grid accountability",
+        "es": "Común británico: alertas, NHS y control de red",
+        "ar": "المشاع البريطاني: أرصاد مفتوحة ومساءلة الشبكة"
+      },
+      "summary": {
+        "en": "Automated load balancers manage rail timetables, flood barriers, and power — until fragmented privatized APIs obscure blame.",
+        "es": "Balanceadores automáticos regulan trenes, diques y red — hasta que APIs fragmentadas diluyen responsabilidades.",
+        "ar": "تدير الخوارزميات جداول القطارات وحواجز الفيضان والكهرباء — حتى تشتت الواجهات الخاصة المساءلة."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "UK infrastructure (70+/100) and governance (70+/100) pass benchmark bars; 120h backup keeps resilience coordination urgent.",
+        "es": "Reino Unido supera 70/100 en base y gobernanza; las 120h de margen exigen coordinación ágil.",
+        "ar": "تتجاوز بريطانيا عتبة 70 في البنية والحوكمة، بينما تُبقي مهلة 120 ساعة التنسيق حيوياً."
+      },
+      "shadowTag": "Power",
+      "binding": {
+        "primary": "governance",
+        "secondary": "t_half",
+        "dependencyLabel": {
+          "en": "Public safety override rules across UK flood, rail, and power operators",
+          "es": "Reglas públicas de mando en tren, agua y electricidad",
+          "ar": "قواعد إشراف عام ملزمة على مشغلي الفيضان والسكك والطاقة"
+        },
+        "safeguardChecklistIdx": 3
+      },
+      "atlasRefs": [
+        "SC-19",
+        "SC-21"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto links Met Office coastal surge alerts straight to local council barrier crews without waiting on vendor permissions.",
+          "es": "Toto conecta alertas de Met Office con equipos de compuertas locales sin esperar permisos privados.",
+          "ar": "يربط توتو إنذار الفيضان من الأرصاد مباشرة بفرق السدود المحلية دون انتظار موافقات تجارية."
+        },
+        "totoLine": {
+          "en": "Toto: Flood gate command stays public.",
+          "es": "Toto: Mando de compuertas público.",
+          "ar": "توتو: التحكم بالسدود عام وواضح."
+        },
+        "transcript": {
+          "en": "Toto links Met Office coastal surge alerts straight to local council barrier crews without waiting on vendor permissions.",
+          "es": "Toto conecta alertas de Met Office con equipos de compuertas locales sin esperar permisos privados.",
+          "ar": "يربط توتو إنذار الفيضان من الأرصاد مباشرة بفرق السدود المحلية دون انتظار موافقات تجارية."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Outsourced algorithmic dispatchers clash across rail franchises and utilities, delaying joint storm response.",
+          "es": "Despachadores algorítmicos externos chocan entre concesiones y retrasan la respuesta conjunta ante temporales.",
+          "ar": "تتضارب برمجيات التشغيل المستعانة بين الشركات فتؤخر الاستجابة الموحدة للعواصف."
+        },
+        "transcript": {
+          "en": "Outsourced algorithmic dispatchers clash across rail franchises and utilities, delaying joint storm response.",
+          "es": "Despachadores algorítmicos externos chocan entre concesiones y retrasan la respuesta conjunta ante temporales.",
+          "ar": "تتضارب برمجيات التشغيل المستعانة بين الشركات فتؤخر الاستجابة الموحدة للعواصف."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How should vital infrastructure governance evolve alongside predictive automation?",
+          "es": "¿Cómo debe evolucionar el control de infraestructuras ante predicción automática?",
+          "ar": "كيف ينبغي تطوير حوكمة البنية الحيوية مع التنبؤ الآلي؟"
+        },
+        "transcript": {
+          "en": "How should vital infrastructure governance evolve alongside predictive automation?",
+          "es": "¿Cómo debe evolucionar el control de infraestructuras ante predicción automática?",
+          "ar": "كيف ينبغي تطوير حوكمة البنية الحيوية مع التنبؤ الآلي؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Bind utilities and rail franchises to transparent Met Office-linked fallback standards.",
+              "es": "Sujetar redes y trenes a protocolos públicos de respaldo.",
+              "ar": "إلزام شركات السكك والكهرباء بمعايير بديل متصلة بالأرصاد."
+            },
+            "light": "Fairness",
+            "shadow": "Power"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Keep regional mutual-aid reserves ready to cross 120-hour outages cleanly.",
+              "es": "Mantener reservas locales para superar cortes de 120 horas.",
+              "ar": "إبقاء احتياطيات مساعدة إقليمية تتجاوز انقطاعات الـ 120 ساعة."
+            },
+            "light": "Foresight",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Publish plain-English post-incident logs whenever automated dispatch fails.",
+              "es": "Publicar informes claros tras cada fallo de despacho automático.",
+              "ar": "نشر تقارير واضحة بلغة ميسرة عند كل تعطل في التشغيل الآلي."
+            },
+            "light": "Clarity",
+            "shadow": "Control"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Clear public jurisdiction over fragmented utilities turns predictive weather science into reliable protection.",
+          "es": "Jurisdicción pública clara sobre operadores convierte la ciencia meteorológica en escudo fiable.",
+          "ar": "تحوّل السيادة التنظيمية العامة علم الأرصاد التنبؤي إلى حماية فعلية للمجتمع."
+        },
+        "actionCardTitle": {
+          "en": "Check local flood & power outage alerts in your postcode",
+          "es": "Consulta alertas locales de inundación o corte eléctrico",
+          "ar": "راجع تنبيهات الفيضان وانقطاع الكهرباء لمنطقتك"
+        },
+        "actionCardStep": {
+          "en": "Look up Met Office and council emergency preparedness guidance for your local authority this week.",
+          "es": "Revisa las alertas de Met Office y el plan de emergencia de tu municipio esta semana.",
+          "ar": "اطلع هذا الأسبوع على إرشادات مكتب الأرصاد وخطط طوارئ بلديتك المحلية."
+        },
+        "pledgeLabel": {
+          "en": "I'll back transparent public-infrastructure rules",
+          "es": "Apoyaré reglas transparentes de servicio público",
+          "ar": "سأدعم قواعد شفافة للبنية التحتية العامة"
+        },
+        "transcript": {
+          "en": "Clear public jurisdiction over fragmented utilities turns predictive weather science into reliable protection.",
+          "es": "Jurisdicción pública clara sobre operadores convierte la ciencia meteorológica en escudo fiable.",
+          "ar": "تحوّل السيادة التنظيمية العامة علم الأرصاد التنبؤي إلى حماية فعلية للمجتمع."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "UK AISI, Met Office, and NHS England showcase strong oversight pillars working to protect physical resilience.",
+          "es": "AISI, Met Office y NHS muestran pilares firmes de supervisión al servicio del bienestar físico.",
+          "ar": "يجسد معهد AISI ومكتب الأرصاد وهيئة الصحة أركاناً متقدمة للرقابة والسلامة اليوم."
+        },
+        "observedMetric": null,
+        "source": "UK Met Office National Warnings",
+        "sourceUrl": "https://www.metoffice.gov.uk/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "UK Met Office National Warnings",
+          "url": "https://www.metoffice.gov.uk/",
+          "note": "Public weather, coastal surge, and resilience forecasting service."
+        },
+        {
+          "title": "UK AI Security Institute",
+          "url": "https://www.aisi.gov.uk/",
+          "note": "National evaluation body assessing frontier infrastructure risk."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for United Kingdom civic & scholarly review",
+        "es": "Abierto a revisión cívica en United Kingdom",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول United Kingdom"
+      },
+      "status": "review_open"
+    }
+  }
+}

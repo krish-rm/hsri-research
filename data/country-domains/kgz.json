@@ -1,0 +1,971 @@
+{
+  "iso": "KGZ",
+  "countryName": "Kyrgyzstan",
+  "countryTradition": {
+    "traditionLabel": {
+      "en": "Ala-Too Shyrdak Felts, Manas & Glacier Springs",
+      "es": "Fieltro Shyrdak, épica Manas y aguas glaciares",
+      "ar": "لباد الشيراداق وملحمة ماناس وينابيع الأنهار الجليدية"
+    },
+    "era": "living",
+    "originRegion": {
+      "en": "Kyrgyzstan",
+      "es": "Kirguistán",
+      "ar": "قيرغيزستان"
+    },
+    "originNote": {
+      "en": "Kyrgyzstan blends insulated Ala-Too Shyrdak wool felts, yurt craftsmanship, and the oral Manas epic with Kyrgyzhydromet and WHO clinics.",
+      "es": "Kirguistán une fieltro térmico Shyrdak del Ala-Too, carpintería de yurta y épica Manas con Kyrgyzhydromet y la OMS.",
+      "ar": "تجمع قيرغيزستان لباد الشيراداق العازل وحرفة الخيام وملحمة ماناس الشفوية مع الأرصاد الجبلية ومنظمة الصحة."
+    },
+    "sources": [
+      {
+        "title": "Kyrgyzhydromet Weather & Avalanche Service",
+        "url": "https://www.meteo.kg/",
+        "note": "Publishing Tian Shan avalanche alerts, river snowmelt forecasts, and valley advisories."
+      },
+      {
+        "title": "WHO Kyrgyzstan Health Overview",
+        "url": "https://www.who.int/countries/kgz",
+        "note": "Supporting high-mountain family medicine clinics and cold-chain access."
+      }
+    ]
+  },
+  "domains": {
+    "mysteries": {
+      "id": "kgz-mysteries",
+      "door": "mysteries",
+      "icon": "chalkboard",
+      "doorTitle": {
+        "en": "Open Problems",
+        "es": "Problemas Abiertos",
+        "ar": "مشكلات مفتوحة"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Ala-Too Shyrdak Felts, Manas & Glacier Springs",
+        "es": "Fieltro Shyrdak, épica Manas y aguas glaciares",
+        "ar": "لباد الشيراداق وملحمة ماناس وينابيع الأنهار الجليدية"
+      },
+      "chipTitle": {
+        "en": "Verify Tian Shan avalanches & meltwater via Kyrgyzhydromet",
+        "es": "Validar aludes en Tian Shan y deshielo en meteo.kg y OMS",
+        "ar": "التحقق من انهيارات تيان شان والذوبان عبر الأرصاد وWHO"
+      },
+      "title": {
+        "en": "Tian Shan Glacier Physics: pass gauges first",
+        "es": "Física glaciar del Tian Shan: puertos medidos",
+        "ar": "فيزياء أنهار تيان شان الجليدية: القياس أولاً"
+      },
+      "summary": {
+        "en": "High-altitude snow loads on Suusamyr and Torugart passes alongside Naryn spring snowmelt require crisp verified local alerts.",
+        "es": "Nevadas en los pasos Suusamyr y Torugart junto al deshielo del Naryn exigen boletines verificados claros.",
+        "ar": "تتطلب ثلوج ممري سوسامير وتوروغارت وذوبان نهر نارين الربيعي تنبيهاتٍ جبليةً دقيقةً ومفتوحة."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Regional Coverage (1 of 4 baseline pillars tracked in Kyrgyzstan); comprehensive empirical readiness scoring awaits testing.",
+        "es": "Cobertura regional (1 de 4 pilares base observados en Kirguistán); la nota empírica integral aguarda evaluación.",
+        "ar": "تغطية إقليمية (ركيزة واحدة من أربع في قيرغيزستان)؛ والتقييم الشامل ينتظر الدراسة الكاملة."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "discernment",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "Kyrgyzhydromet pass forecasts paired with valley clinic notices",
+          "es": "Pronósticos de paso en meteo.kg junto a avisos médicos de valle",
+          "ar": "توقعات الممرات في meteo.kg مقترنةً بتنبيهات العيادات بالوديان"
+        },
+        "safeguardChecklistIdx": 2
+      },
+      "atlasRefs": [
+        "SC-06",
+        "SC-14"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto reads a pass snow warning on meteo.kg beside a Naryn station observer logging morning ice depth along stone bridge piers.",
+          "es": "Toto consulta una alerta nival en meteo.kg junto a un observador midiendo hielo bajo un puente del Naryn.",
+          "ar": "يقرأ توتو تنبيه الثلوج في meteo.kg بجانب مراقب في نارين يسجل سماكة الجليد قرب ركائز الجسر."
+        },
+        "totoLine": {
+          "en": "Toto: Meteo.kg forecast & bridge check matched cleanly.",
+          "es": "Toto: Pronóstico meteo.kg y puente coincidieron limpio.",
+          "ar": "توتو: تطابق توقع الأرصاد مع قراءة الجسر بوضوح."
+        },
+        "transcript": {
+          "en": "Toto reads a pass snow warning on meteo.kg beside a Naryn station observer logging morning ice depth along stone bridge piers.",
+          "es": "Toto consulta una alerta nival en meteo.kg junto a un observador midiendo hielo bajo un puente del Naryn.",
+          "ar": "يقرأ توتو تنبيه الثلوج في meteo.kg بجانب مراقب في نارين يسجل سماكة الجليد قرب ركائز الجسر."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Old highway avalanche clips race through Bishkek-Osh driver chats before travelers check live bulletins at meteo.kg.",
+          "es": "Videos pasados de aludes corren en chats de la ruta Biskek-Osh antes de abrir los avisos reales en meteo.kg.",
+          "ar": "تنتشر مقاطع الانهيارات الثلجية القديمة في دردشات طريق بيشكيك-أوش قبل فتح تنبيهات meteo.kg الحية."
+        },
+        "transcript": {
+          "en": "Old highway avalanche clips race through Bishkek-Osh driver chats before travelers check live bulletins at meteo.kg.",
+          "es": "Videos pasados de aludes corren en chats de la ruta Biskek-Osh antes de abrir los avisos reales en meteo.kg.",
+          "ar": "تنتشر مقاطع الانهيارات الثلجية القديمة في دردشات طريق بيشكيك-أوش قبل فتح تنبيهات meteo.kg الحية."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do Kyrgyz mountain forecasters, road teams, and herders distinguish active snow risks from stale clips?",
+          "es": "¿Cómo distinguen meteorólogos kirguises, cuadrillas viales y pastores riesgos reales de videos antiguos?",
+          "ar": "كيف يميز متنبئو الجبال وفرق الطرق والرعاة في قيرغيزستان مخاطر الثلوج الحقيقية عن المقاطع القديمة؟"
+        },
+        "transcript": {
+          "en": "How do Kyrgyz mountain forecasters, road teams, and herders distinguish active snow risks from stale clips?",
+          "es": "¿Cómo distinguen meteorólogos kirguises, cuadrillas viales y pastores riesgos reales de videos antiguos?",
+          "ar": "كيف يميز متنبئو الجبال وفرق الطرق والرعاة في قيرغيزستان مخاطر الثلوج الحقيقية عن المقاطع القديمة؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Check official mountain pass avalanche, rain, and river flow releases at meteo.kg.",
+              "es": "Consultar partes oficiales de aludes, lluvia y caudal por paso en meteo.kg.",
+              "ar": "التحقق من تقارير الانهيارات والأمطار ومنسوب الأنهار الرسمية عبر meteo.kg."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Cross-verify highland clinic preparedness and winter potable water guidance at who.int/countries/kgz.",
+              "es": "Contrastar preparación clínica en altura y agua segura invernal mediante who.int/countries/kgz.",
+              "ar": "مطابقة جاهزية العيادات الجبلية وإرشادات مياه الشرب شتاءً عبر who.int/countries/kgz."
+            },
+            "light": "Wisdom",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Preserve local snow-stake stations and valley radio teams warning Bishkek-Osh drivers early.",
+              "es": "Conservar estaciones de nieve en pasos y equipos locales de radio avisando a conductores pronto.",
+              "ar": "الإبقاء على محطات رصد الثلوج وفرق الراديو الجبلي لتنبيه السائقين مبكراً."
+            },
+            "light": "Foresight",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Pairing official meteo.kg bulletins with staffed mountain pass stations and WHO guidance protects Bishkek-Osh travel calmly.",
+          "es": "Unir partes de meteo.kg con estaciones atendidas en pasos de montaña y avisos OMS protege cada trayecto.",
+          "ar": "يحمي ربط نشرات meteo.kg بمحطات الممرات الجبلية وإرشادات الصحة السفرَ بين بيشكيك وأوش بهدوء."
+        },
+        "actionCardTitle": {
+          "en": "Check meteo.kg pass alerts & WHO valley health briefs",
+          "es": "Consulta partes en meteo.kg y salud OMS Kirguistán",
+          "ar": "راجع تنبيهات الممرات في meteo.kg وإرشادات الصحة"
+        },
+        "actionCardStep": {
+          "en": "Track active pass avalanche and watershed bulletins at meteo.kg alongside rural health readiness on who.int/countries/kgz.",
+          "es": "Sigue avisos de alud y cuencas en meteo.kg junto a preparación sanitaria en who.int/countries/kgz.",
+          "ar": "تابع تنبيهات الانهيارات والأحواض في meteo.kg إلى جانب جاهزية العيادات في who.int/countries/kgz."
+        },
+        "pledgeLabel": {
+          "en": "I'll verify mountain pass & snow news at Meteo.kg",
+          "es": "Confirmaré partes de nieve y pasos directo en Meteo.kg",
+          "ar": "سأتحقق من أخبار الثلوج والممرات في الأرصاد أولاً"
+        },
+        "transcript": {
+          "en": "Pairing official meteo.kg bulletins with staffed mountain pass stations and WHO guidance protects Bishkek-Osh travel calmly.",
+          "es": "Unir partes de meteo.kg con estaciones atendidas en pasos de montaña y avisos OMS protege cada trayecto.",
+          "ar": "يحمي ربط نشرات meteo.kg بمحطات الممرات الجبلية وإرشادات الصحة السفرَ بين بيشكيك وأوش بهدوء."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Kyrgyzhydromet continuously monitors high mountain stations and collaborates with WHO on cold-season outpatient support today.",
+          "es": "Kyrgyzhydromet vigila continuamente pasos de montaña y colabora con la OMS en respaldo clínico invernal hoy.",
+          "ar": "تواصل الأرصاد القيرغيزية مراقبة الممرات بالتنسيق مع منظمة الصحة لدعم العيادات شتاءً اليوم."
+        },
+        "observedMetric": null,
+        "source": "Kyrgyzhydromet Mountain Pass Alerts",
+        "sourceUrl": "https://www.meteo.kg/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "Kyrgyzhydromet Mountain Pass Alerts",
+          "url": "https://www.meteo.kg/",
+          "note": "Monitoring Tian Shan snow depth, avalanches, and spring Naryn discharge."
+        },
+        {
+          "title": "WHO Kyrgyzstan Health Overview",
+          "url": "https://www.who.int/countries/kgz",
+          "note": "Supporting high-elevation family clinics and emergency winter response."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Kyrgyzstan civic & scholarly review",
+        "es": "Abierto a revisión cívica en Kyrgyzstan",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Kyrgyzstan"
+      },
+      "status": "review_open"
+    },
+    "gadgets": {
+      "id": "kgz-gadgets",
+      "door": "gadgets",
+      "icon": "pocket",
+      "doorTitle": {
+        "en": "Everyday Technologies",
+        "es": "Tecnologías Cotidianas",
+        "ar": "تقنيات يومية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Ala-Too Shyrdak Felts, Manas & Glacier Springs",
+        "es": "Fieltro Shyrdak, épica Manas y aguas glaciares",
+        "ar": "لباد الشيراداق وملحمة ماناس وينابيع الأنهار الجليدية"
+      },
+      "chipTitle": {
+        "en": "Keep clinic thermal batteries, Som cash & wool felt calm",
+        "es": "Baterías térmicas clínicas, efectivo Som KGS y fieltro",
+        "ar": "بقاء بطاريات العيادات والسوْم النقدي وعزل اللباد الصوفي"
+      },
+      "title": {
+        "en": "Alpine Clinic Solar & Som Cash: winter pass poise",
+        "es": "Clínicas solares alpinas y Som KGS: paso firme",
+        "ar": "طاقة العيادات الجبلية والسوم النقدي: ثبات في الثلوج"
+      },
+      "summary": {
+        "en": "Mobile wallets fill Bishkek and Osh cafes, while severe frost along high pastures and tunnel roads tests grid voltage.",
+        "es": "Billeteras móviles llenan cafés en Biskek y Osh, pero heladas en pasos altos ponen a prueba las líneas.",
+        "ar": "تنتشر المحافظ الهاتفية في بيشكيك وأوش، غير أن الصقيع الشديد في المراعي المرتفعة والممرات يختبر الشبكات."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Rural medical battery packs, Kyrgyzstani Som banknotes, paper family charts, and insulated Shyrdak wool felts steady winter homes.",
+        "es": "Baterías clínicas rurales, billetes Som KGS, fichas impresas y aislantes de fieltro Shyrdak protegen hogares.",
+        "ar": "تحفظ بطاريات العيادات وأوراق السوم النقدية والسجلات المطبوعة وعوازل لباد الشيراداق دفء البيوت."
+      },
+      "shadowTag": "Dependence",
+      "binding": {
+        "primary": "t_half",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "Insulated rural clinic batteries, KGS cash, and wool felt insulation",
+          "es": "Baterías clínicas aisladas, efectivo KGS y aislamiento térmico en fieltro",
+          "ar": "بطاريات عيادات معزولة ونقد KGS وعوازل اللباد الجبلي"
+        },
+        "safeguardChecklistIdx": 0
+      },
+      "atlasRefs": [
+        "SC-19",
+        "SC-20"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto buys hot naan with crisp Som notes at an Issyk-Kul market while the village post keeps cold vaccines safe on battery packs.",
+          "es": "Toto compra pan caliente con billetes Som en Issyk-Kul mientras la posta aldeana enfría vacunas con su batería.",
+          "ar": "يشتري توتو خبزاً ساخناً بأوراق السوم عند إيسيك كول فيما تحفظ النقطة القروية اللقاحات ببطاريتها."
+        },
+        "totoLine": {
+          "en": "Toto: Insulated batteries & Som cash handled mountain frost.",
+          "es": "Toto: Batería aislada y efectivo Som superaron la helada.",
+          "ar": "توتو: تجاوزت البطاريات المعزولة والسوم الصقيعَ الجبلي بيسر."
+        },
+        "transcript": {
+          "en": "Toto buys hot naan with crisp Som notes at an Issyk-Kul market while the village post keeps cold vaccines safe on battery packs.",
+          "es": "Toto compra pan caliente con billetes Som en Issyk-Kul mientras la posta aldeana enfría vacunas con su batería.",
+          "ar": "يشتري توتو خبزاً ساخناً بأوراق السوم عند إيسيك كول فيما تحفظ النقطة القروية اللقاحات ببطاريتها."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Cloud-dependent tills and remote health portals freeze up whenever icy high winds break mountain cell relay links.",
+          "es": "Cajas solo en nube y registros remotos se detienen si el viento helado corta enlaces de altura.",
+          "ar": "تتوقف صناديق الدفع السحابية والبوابات البعيدة متى قطعت الرياح الجليدية وصلات الجبال."
+        },
+        "transcript": {
+          "en": "Cloud-dependent tills and remote health portals freeze up whenever icy high winds break mountain cell relay links.",
+          "es": "Cajas solo en nube y registros remotos se detienen si el viento helado corta enlaces de altura.",
+          "ar": "تتوقف صناديق الدفع السحابية والبوابات البعيدة متى قطعت الرياح الجليدية وصلات الجبال."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do villages from Batken to Karakol keep clinics cold-ready, roads warned, and markets paid through deep blizzards?",
+          "es": "¿Cómo mantienen pueblos de Batken a Karakol vacunas frías, rutas vigiladas y comercio vivo en ventiscas?",
+          "ar": "كيف تحافظ القرى من باتكين إلى كاراكول على تبريد العيادات وإنارة الأسواق رغم العواصف؟"
+        },
+        "transcript": {
+          "en": "How do villages from Batken to Karakol keep clinics cold-ready, roads warned, and markets paid through deep blizzards?",
+          "es": "¿Cómo mantienen pueblos de Batken a Karakol vacunas frías, rutas vigiladas y comercio vivo en ventiscas?",
+          "ar": "كيف تحافظ القرى من باتكين إلى كاراكول على تبريد العيادات وإنارة الأسواق رغم العواصف؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Equip every highland family medicine center with insulated solar-battery storage.",
+              "es": "Dotar cada centro médico familiar de altura con almacenamiento solar aislado y baterías.",
+              "ar": "تجهيز كل مركز طب أسرة جبلي بتخزين شمسي وبطاريات معزولة من الصقيع."
+            },
+            "light": "Capability",
+            "shadow": "Control"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Keep Kyrgyzstani Som banknotes and printed immunization booklets accepted everywhere.",
+              "es": "Mantener billetes Som KGS y cartillas impresas aceptados junto a billeteras digitales.",
+              "ar": "الإبقاء على أوراق السوم النقدية ودفاتر التطعيم الورقية مقبولة في كل مكان."
+            },
+            "light": "Fairness",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Promote breathable sheep-wool Shyrdak felt insulation and highway winter aid shelters.",
+              "es": "Promover aislamiento térmico con fieltro Shyrdak y refugios viales invernales.",
+              "ar": "تشجيع العزل الحراري بلباد الشيراداق الصوفي ومحطات الإغاثة الشتوية بالطرق."
+            },
+            "light": "Foresight",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Insulated solar clinic storage paired with KGS banknotes and thick wool felt architecture anchors winter life calmly.",
+          "es": "Baterías solares aisladas junto a efectivo KGS y fieltro de lana espeso afianzan la vida invernal con serenidad.",
+          "ar": "تُرسّخ بطاريات العيادات المعزولة مع السوم النقدي وعزل اللباد الصوفي طمأنينة الشتاء الجبلي."
+        },
+        "actionCardTitle": {
+          "en": "Carry KGS cash, paper card & storm shelter kit",
+          "es": "Lleva efectivo Som KGS, ficha impresa y equipo de nieve",
+          "ar": "احتفظ بالسوم النقدي والبطاقة الورقية وعدة الشتاء"
+        },
+        "actionCardStep": {
+          "en": "Review winter clinic logistics at who.int/countries/kgz alongside mountain pass advisories on meteo.kg.",
+          "es": "Consulta logística sanitaria invernal en who.int/countries/kgz junto a avisos en meteo.kg.",
+          "ar": "راجع جاهزية العيادات الشتوية في who.int/countries/kgz مع تنبيهات الممرات في meteo.kg."
+        },
+        "pledgeLabel": {
+          "en": "I'll back insulated clinics & Som cash readiness",
+          "es": "Apoyaré clínicas aisladas y disponibilidad en efectivo Som",
+          "ar": "سأدعم عيادات الجبال المعزولة وتوافر السوم النقدي"
+        },
+        "transcript": {
+          "en": "Insulated solar clinic storage paired with KGS banknotes and thick wool felt architecture anchors winter life calmly.",
+          "es": "Baterías solares aisladas junto a efectivo KGS y fieltro de lana espeso afianzan la vida invernal con serenidad.",
+          "ar": "تُرسّخ بطاريات العيادات المعزولة مع السوم النقدي وعزل اللباد الصوفي طمأنينة الشتاء الجبلي."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "High-elevation family clinics backed by solar reserves, dense wool insulation, and daily KGS cash keep communities moving today.",
+          "es": "Clínicas familiares de altura con solar, fieltro térmico y efectivo Som cotidiano sostienen pueblos hoy.",
+          "ar": "تساند عيادات الجبال الشمسية وعوازل الصوف وتداول السوم اليومي المجتمعاتِ اليوم."
+        },
+        "observedMetric": null,
+        "source": "WHO Kyrgyzstan Highland Care",
+        "sourceUrl": "https://www.who.int/countries/kgz",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "WHO Kyrgyzstan Highland Care",
+          "url": "https://www.who.int/countries/kgz",
+          "note": "Supporting family outpatient posts and reliable cold-chain logistics."
+        },
+        {
+          "title": "Kyrgyzhydromet Winter Weather Bulletins",
+          "url": "https://www.meteo.kg/",
+          "note": "Issuing frost, mountain visibility, and blizzard alerts nationwide."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Kyrgyzstan civic & scholarly review",
+        "es": "Abierto a revisión cívica en Kyrgyzstan",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Kyrgyzstan"
+      },
+      "status": "review_open"
+    },
+    "epic": {
+      "id": "kgz-epic",
+      "door": "epic",
+      "icon": "eye",
+      "doorTitle": {
+        "en": "Transformative Powers",
+        "es": "Poderes Transformadores",
+        "ar": "قدرات تحولية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Ala-Too Shyrdak Felts, Manas & Glacier Springs",
+        "es": "Fieltro Shyrdak, épica Manas y aguas glaciares",
+        "ar": "لباد الشيراداق وملحمة ماناس وينابيع الأنهار الجليدية"
+      },
+      "chipTitle": {
+        "en": "Pair Bishkek coders, Shyrdak weavers & clear rules cleanly",
+        "es": "Unir código de Biskek, tejedoras Shyrdak y reglas claras",
+        "ar": "ربط مبرمجي بيشكيك وحرفيات الشيراداق بقواعد واضحة"
+      },
+      "title": {
+        "en": "Bishkek Youth Tech & Jailoo Guilds: even growth",
+        "es": "Tecnología de Biskek y gremios de altura: avance justo",
+        "ar": "تقنية بيشكيك ونقابات المراعي: نمو عادل للجميع"
+      },
+      "summary": {
+        "en": "Software studios in Bishkek and Karakol share mountain valleys with women-led Shyrdak wool collectives and clean mini-hydro teams.",
+        "es": "Estudios digitales en Biskek y Karakol conviven con colectivos femeninos de fieltro Shyrdak y mini-hidráulica.",
+        "ar": "تتشارك فرق البرمجيات في بيشكيك وكاراكول الجبالَ مع تعاونيات نساء الشيراداق وفرق الطاقة المائية النظيفة."
+      },
+      "honestyLabel": "Possible soon",
+      "honestyNote": {
+        "en": "Regional Coverage (1 of 4 baseline pillars); clear Kyrgyz-Russian human appeals and felt-solar training lift highland villages evenly.",
+        "es": "Cobertura regional (1 de 4 pilares); revisión clara en kirguís y ruso más oficios limpios elevan aldeas.",
+        "ar": "تغطية إقليمية (ركيزة واحدة من أربع)؛ وتدعم المراجعة الواضحة بالقيرغيزية والروسية ومهارات الصوف والطاقة القرى."
+      },
+      "shadowTag": "Control",
+      "binding": {
+        "primary": "p8_post_labor",
+        "secondary": "governance",
+        "dependencyLabel": {
+          "en": "Clear Kyrgyz-Russian appeals paired with mini-hydro & felt craft skills",
+          "es": "Apelación clara en kirguís y ruso más formación en mini-hidráulica y fieltro",
+          "ar": "مراجعة واضحة بالقيرغيزية والروسية مع مهارات الميكروهيدرو واللباد"
+        },
+        "safeguardChecklistIdx": 4
+      },
+      "atlasRefs": [
+        "SC-09",
+        "SC-12"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto watches young technicians wire a small solar wool dryer in Kochkor helping women Shyrdak collectives dry winter fleeces faster.",
+          "es": "Toto ve a jóvenes instalar secadores solares de lana en Kochkor que ayudan a colectivos Shyrdak en días húmedos.",
+          "ar": "يشاهد توتو فنيين شباباً يركبون مجففاً شمسياً للصوف في كوتشكور يعين تعاونية شيراداق في الأيام الرطبة."
+        },
+        "totoLine": {
+          "en": "Toto: Solar wool drying boosted Shyrdak artisan work.",
+          "es": "Toto: Secado solar ayudó a artesanas de Kochkor.",
+          "ar": "توتو: سرّع التجفيف الشمسي عملَ حرفيات الشيراداق."
+        },
+        "transcript": {
+          "en": "Toto watches young technicians wire a small solar wool dryer in Kochkor helping women Shyrdak collectives dry winter fleeces faster.",
+          "es": "Toto ve a jóvenes instalar secadores solares de lana en Kochkor que ayudan a colectivos Shyrdak en días húmedos.",
+          "ar": "يشاهد توتو فنيين شباباً يركبون مجففاً شمسياً للصوف في كوتشكور يعين تعاونية شيراداق في الأيام الرطبة."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Opaque delivery-app bans and rigid remote credit rules shut out rural craft cooperatives without clear Kyrgyz explanation.",
+          "es": "Suspensiones opacas en apps y filtros crediticios cerrados excluyen talleres rurales sin explicación en kirguís.",
+          "ar": "تُقصي الحظورات المبهمة ومرشحات الائتمان الصارمة تعاونيات الحرف الريفية دون تفسير واضح بالقيرغيزية."
+        },
+        "transcript": {
+          "en": "Opaque delivery-app bans and rigid remote credit rules shut out rural craft cooperatives without clear Kyrgyz explanation.",
+          "es": "Suspensiones opacas en apps y filtros crediticios cerrados excluyen talleres rurales sin explicación en kirguís.",
+          "ar": "تُقصي الحظورات المبهمة ومرشحات الائتمان الصارمة تعاونيات الحرف الريفية دون تفسير واضح بالقيرغيزية."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How can Kyrgyzstan bridge urban software talent with clean village mini-hydro, orchard irrigation, and women felt collectives?",
+          "es": "¿Cómo conecta Kirguistán talento urbano con mini-hidráulica limpia, frutales y colectivos de fieltro?",
+          "ar": "كيف تربط قيرغيزستان كفاءات البرمجة الحضرية بالطاقة المائية النظيفة والري وتعاونيات اللباد النسائية؟"
+        },
+        "transcript": {
+          "en": "How can Kyrgyzstan bridge urban software talent with clean village mini-hydro, orchard irrigation, and women felt collectives?",
+          "es": "¿Cómo conecta Kirguistán talento urbano con mini-hidráulica limpia, frutales y colectivos de fieltro?",
+          "ar": "كيف تربط قيرغيزستان كفاءات البرمجة الحضرية بالطاقة المائية النظيفة والري وتعاونيات اللباد النسائية؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Expand vocational craft tracks in micro-hydro upkeep, solar wool processing, and drip lines.",
+              "es": "Ampliar escuelas técnicas en mantenimiento mini-hidráulico, procesado solar de lana y riego.",
+              "ar": "توسيع التدريب المهني في صيانة الطاقة المائية المصغرة ومعالجة الصوف الشمسية والري."
+            },
+            "light": "Capability",
+            "shadow": "Power"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Require written Kyrgyz and Russian reasons with swift human appeals inside work and credit apps.",
+              "es": "Exigir motivos escritos en kirguís y ruso y apelación humana ágil en apps de trabajo y crédito.",
+              "ar": "إلزام تبيان الأسباب بالقيرغيزية والروسية مع استئناف بشري سريع في التطبيقات والقروض."
+            },
+            "light": "Clarity",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Back village felt, walnut-honey, and apricot co-ops with open export quality logs.",
+              "es": "Respaldar cooperativas de fieltro, nuez-miel y albaricoque con registros abiertos compartidos.",
+              "ar": "دعم تعاونيات اللباد والجوز والعسل والمشمش بسجلات جودة شفافة مشتركة."
+            },
+            "light": "Fairness",
+            "shadow": "Truth"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Written Kyrgyz-Russian appeals paired with village mini-hydro and solar wool guilds carry technology cleanly into jailoo valleys.",
+          "es": "Apelación clara en kirguís y ruso junto a mini-hidro aldeana y fieltro solar llevan bienestar a cada valle.",
+          "ar": "يُوصل الاستئناف الواضح بالقيرغيزية والروسية مع طاقة الأنهار المصغرة وتعاونيات الصوف التقدمَ لكل الأودية."
+        },
+        "actionCardTitle": {
+          "en": "Support local craft skills & Kyrgyz appeal clarity",
+          "es": "Apoya oficios locales y apelación clara en kirguís",
+          "ar": "ادعم الحرف الريفية ووضوح التظلم بالقيرغيزية"
+        },
+        "actionCardStep": {
+          "en": "Review seasonal mountain basin calendars at meteo.kg alongside rural clinic community profiles on who.int/countries/kgz.",
+          "es": "Revisa calendarios climáticos estacionales en meteo.kg junto a salud rural en who.int/countries/kgz.",
+          "ar": "راجع التقاويم المناخية الموسمية في meteo.kg وملفات الصحة الريفية في who.int/countries/kgz."
+        },
+        "pledgeLabel": {
+          "en": "I'll back readable Kyrgyz appeals & village wool craft",
+          "es": "Apoyaré revisión clara en kirguís y oficios de aldea",
+          "ar": "سأدعم التظلم الواضح بالقيرغيزية وحرف القرى الحية"
+        },
+        "transcript": {
+          "en": "Written Kyrgyz-Russian appeals paired with village mini-hydro and solar wool guilds carry technology cleanly into jailoo valleys.",
+          "es": "Apelación clara en kirguís y ruso junto a mini-hidro aldeana y fieltro solar llevan bienestar a cada valle.",
+          "ar": "يُوصل الاستئناف الواضح بالقيرغيزية والروسية مع طاقة الأنهار المصغرة وتعاونيات الصوف التقدمَ لكل الأودية."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Possible soon",
+        "reason": {
+          "en": "Community Shyrdak cooperatives in Kochkor and Naryn alongside practical highland renewable projects create steady local work today.",
+          "es": "Cooperativas Shyrdak en Kochkor y Naryn junto a energías limpias locales crean empleo rural firme hoy.",
+          "ar": "تُنتج تعاونيات الشيراداق في كوتشكور ونارين مع مشروعات الطاقة النظيفة فرصَ عمل مستقرةً اليوم."
+        },
+        "observedMetric": null,
+        "source": "Kyrgyzhydromet Seasonal Basin Planning",
+        "sourceUrl": "https://www.meteo.kg/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "Kyrgyzhydromet Seasonal Basin Planning",
+          "url": "https://www.meteo.kg/",
+          "note": "Supporting pasture schedules, planting calendars, and hydro forecasts."
+        },
+        {
+          "title": "WHO Kyrgyzstan Rural Community Resilience",
+          "url": "https://www.who.int/countries/kgz",
+          "note": "Backing village cooperatives, clinics, and family livelihood health."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Kyrgyzstan civic & scholarly review",
+        "es": "Abierto a revisión cívica en Kyrgyzstan",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Kyrgyzstan"
+      },
+      "status": "review_open"
+    },
+    "movie": {
+      "id": "kgz-movie",
+      "door": "movie",
+      "icon": "frame",
+      "doorTitle": {
+        "en": "Culture & Creativity",
+        "es": "Cultura y Creatividad",
+        "ar": "الثقافة والإبداع"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Ala-Too Shyrdak Felts, Manas & Glacier Springs",
+        "es": "Fieltro Shyrdak, épica Manas y aguas glaciares",
+        "ar": "لباد الشيراداق وملحمة ماناس وينابيع الأنهار الجليدية"
+      },
+      "chipTitle": {
+        "en": "Credit Manaschy storytellers, Komuz players & Shyrdak villages",
+        "es": "Citar narradores Manaschy, músicos Komuz y aldeas Shyrdak",
+        "ar": "نسبة رواة الماناس وعازفي الكوموز وقرى الشيراداق لأهلها"
+      },
+      "title": {
+        "en": "Manas Epic & Komuz Wood: living oral craft",
+        "es": "Épica Manas y laúd komuz: voz viva con autoría",
+        "ar": "ملحمة ماناس وآلة الكوموز: إبداع شفهي موثق"
+      },
+      "summary": {
+        "en": "UNESCO-listed Manas epic reciters carry thousands of rhythmic verses alongside apricot-wood Komuz luthiers and felt-motif guilds.",
+        "es": "Los recitadores Manaschy UNESCO transmiten miles de versos junto a lutieres de komuz y tejedoras de fieltro.",
+        "ar": "ينقل رواة ملحمة ماناس آلاف الأبيات الشفوية مع صناع آلة الكوموز من خشب المشمش ونقوش نساجات اللباد."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Naming specific Manaschy masters, Komuz villages, and Shyrdak pattern lineages prevents synthetic models from erasing living bearers.",
+        "es": "Acreditar a maestros Manaschy, aldeas de komuz y linajes de diseño Shyrdak frena copias sin autoría.",
+        "ar": "يمنع ذكر أساتذة الماناسشي وقرى الكوموز ومدارس نقوش الشيراداق طمسَ أصحاب التراث الأحياء."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "governance",
+        "secondary": "discernment",
+        "dependencyLabel": {
+          "en": "Offline Kyrgyz oral texts paired with explicit Manaschy & guild credits",
+          "es": "Textos orales kirguises locales y crédito explícito a Manaschy y aldeas",
+          "ar": "نصوص شفهية قيرغيزية دون اتصال مع ذكر الرواة والقرى بوضوح"
+        },
+        "safeguardChecklistIdx": 3
+      },
+      "atlasRefs": [
+        "SC-16",
+        "SC-17"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto listens to a young Komuz musician in Talas learn verses beside a respected village Manaschy elder.",
+          "es": "Toto escucha a un joven intérprete de komuz en Talas aprender versos junto a una maestra Manaschy respetada.",
+          "ar": "يستمع توتو لعازف كوموز شاب في طلاس يتعلم الأبيات بجوار راوي ماناسشي كبير."
+        },
+        "totoLine": {
+          "en": "Toto: Manaschy elders & village guilds stayed honored.",
+          "es": "Toto: Maestros Manaschy y aldeas brillaron juntos.",
+          "ar": "توتو: بقي رواة الماناسشي ونقابات القرى مكرمين."
+        },
+        "transcript": {
+          "en": "Toto listens to a young Komuz musician in Talas learn verses beside a respected village Manaschy elder.",
+          "es": "Toto escucha a un joven intérprete de komuz en Talas aprender versos junto a una maestra Manaschy respetada.",
+          "ar": "يستمع توتو لعازف كوموز شاب في طلاس يتعلم الأبيات بجوار راوي ماناسشي كبير."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Automated pattern and voice generators synthesize Kyrgyz felt ornaments and Manas cadences without naming villages or bearers.",
+          "es": "Generadores automáticos copian motivos Shyrdak y cadencias Manas sin acreditar ni aldeas ni portadores.",
+          "ar": "تُحاكي أدوات التوليد زخارف اللباد وإيقاعات الماناس دون ذكر القرى أو الرواة الأصليين."
+        },
+        "transcript": {
+          "en": "Automated pattern and voice generators synthesize Kyrgyz felt ornaments and Manas cadences without naming villages or bearers.",
+          "es": "Generadores automáticos copian motivos Shyrdak y cadencias Manas sin acreditar ni aldeas ni portadores.",
+          "ar": "تُحاكي أدوات التوليد زخارف اللباد وإيقاعات الماناس دون ذكر القرى أو الرواة الأصليين."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How does Kyrgyzstan honor Manaschy storytellers, Komuz carvers, and regional Shyrdak pattern lineages properly?",
+          "es": "¿Cómo honra Kirguistán a narradores Manaschy, lutieres de komuz y linajes regionales Shyrdak con justicia?",
+          "ar": "كيف تصون قيرغيزستان رواة الماناسشي وصناع الكوموز ومدارس نقوش الشيراداق بإنصاف؟"
+        },
+        "transcript": {
+          "en": "How does Kyrgyzstan honor Manaschy storytellers, Komuz carvers, and regional Shyrdak pattern lineages properly?",
+          "es": "¿Cómo honra Kirguistán a narradores Manaschy, lutieres de komuz y linajes regionales Shyrdak con justicia?",
+          "ar": "كيف تصون قيرغيزستان رواة الماناسشي وصناع الكوموز ومدارس نقوش الشيراداق بإنصاف؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Credit the exact village, Manaschy master, Komuz maker, and region on every showcase.",
+              "es": "Citar con exactitud aldea, maestro Manaschy, lutier de komuz y región en toda difusión.",
+              "ar": "ذكر القرية وراوي الماناسشي وصانع الكوموز والمنطقة بدقة في كل عرض."
+            },
+            "light": "Wisdom",
+            "shadow": "Control"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Keep offline Kyrgyz epic editions, Komuz tunings, and motif glossaries free in schools.",
+              "es": "Mantener ediciones épicas en kirguís, afinaciones komuz y glosarios libres en escuelas.",
+              "ar": "حفظ طبعات الملحمة القيرغيزية وضبط الكوموز ومسارد النقوش مجاناً بالمدارس."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Preserve school yurta-craft circles, Shyrdak sewing collectives, and oral youth circles.",
+              "es": "Cuidar talleres escolares de yurta, costura Shyrdak y círculos juveniles de recitación.",
+              "ar": "صون حلقات المدارس لحرف الخيام والشيراداق والسرد الشفهي."
+            },
+            "light": "Fairness",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Naming village Manaschy bearers, Komuz masters, and Shyrdak lineages alongside offline Kyrgyz editions preserves living honor.",
+          "es": "Nombrar portadores Manaschy, maestros de komuz y linajes Shyrdak junto a ediciones locales preserva el respeto.",
+          "ar": "يصون ذكر رواة الماناسشي وأساتذة الكوموز ومدارس الشيراداق مع الطبعات المحلية كرامةَ التراث الحي."
+        },
+        "actionCardTitle": {
+          "en": "Credit Manaschy elders, Komuz & Kyrgyz valleys",
+          "es": "Cita maestros Manaschy, komuz y colectivos Shyrdak",
+          "ar": "انسب فنون ماناس والكوموز والشيراداق لرواتها وقراها"
+        },
+        "actionCardStep": {
+          "en": "Explore national heritage awareness alongside community health context at who.int/countries/kgz and regional info on meteo.kg.",
+          "es": "Consulta contexto comunitario en who.int/countries/kgz e información regional en meteo.kg.",
+          "ar": "استكشف السياق المجتمعي في who.int/countries/kgz والمعلومات الإقليمية في meteo.kg."
+        },
+        "pledgeLabel": {
+          "en": "I'll credit Manaschy masters & Shyrdak villages",
+          "es": "Citaré narradores Manaschy, komuz y aldeas Shyrdak",
+          "ar": "سأنسب التراث لرواة الماناسشي وقرى الشيراداق"
+        },
+        "transcript": {
+          "en": "Naming village Manaschy bearers, Komuz masters, and Shyrdak lineages alongside offline Kyrgyz editions preserves living honor.",
+          "es": "Nombrar portadores Manaschy, maestros de komuz y linajes Shyrdak junto a ediciones locales preserva el respeto.",
+          "ar": "يصون ذكر رواة الماناسشي وأساتذة الكوموز ومدارس الشيراداق مع الطبعات المحلية كرامةَ التراث الحي."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "UNESCO Manas epic circles, Ala-kiyiz/Shyrdak felt collectives, and youth Komuz schools transmit living mastery today.",
+          "es": "Círculos del Manas UNESCO, colectivos Shyrdak y escuelas de komuz transmiten hoy el arte oral vivo.",
+          "ar": "تنقل حلقات الماناس وتعاونيات الشيراداق ومدارس الكوموز هذا الفنَ الشفهي حياً اليوم."
+        },
+        "observedMetric": null,
+        "source": "WHO Kyrgyzstan Community Culture & Health",
+        "sourceUrl": "https://www.who.int/countries/kgz",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "WHO Kyrgyzstan Community Culture & Health",
+          "url": "https://www.who.int/countries/kgz",
+          "note": "Documenting community social networks across mountainous regions."
+        },
+        {
+          "title": "Kyrgyzhydromet Regional Community Bulletins",
+          "url": "https://www.meteo.kg/",
+          "note": "Reaching pastoralist valleys and towns with localized Kyrgyz advisories."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Kyrgyzstan civic & scholarly review",
+        "es": "Abierto a revisión cívica en Kyrgyzstan",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Kyrgyzstan"
+      },
+      "status": "review_open"
+    },
+    "world": {
+      "id": "kgz-world",
+      "door": "world",
+      "icon": "lamp",
+      "doorTitle": {
+        "en": "Public Good",
+        "es": "Bien Público",
+        "ar": "الصالح العام"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Ala-Too Shyrdak Felts, Manas & Glacier Springs",
+        "es": "Fieltro Shyrdak, épica Manas y aguas glaciares",
+        "ar": "لباد الشيراداق وملحمة ماناس وينابيع الأنهار الجليدية"
+      },
+      "chipTitle": {
+        "en": "Protect Arslanbob walnut forests, glaciers & pasture turf",
+        "es": "Cuidar nogales de Arslanbob, glaciares y prados de altura",
+        "ar": "حماية غابات جوز أرسلانبوب والأنهار الجليدية والمراعي"
+      },
+      "title": {
+        "en": "Arslanbob Walnuts & High Glaciers: Asia's water tower",
+        "es": "Nogales de Arslanbob y glaciares: torre hídrica viva",
+        "ar": "جوز أرسلانبوب والأنهار الجليدية: خزان مياه آسيا الوسطى"
+      },
+      "summary": {
+        "en": "World-famous ancient Arslanbob walnut forests above Jalal-Abad and Tian Shan snowfields hold soil steady and feed clean rivers.",
+        "es": "Los bosques milenarios de nogal en Arslanbob y nieves del Tian Shan fijan suelos y nutren ríos limpios.",
+        "ar": "تُثبت غابات الجوز العتيقة في أرسلانبوب بجلال آباد وحقول ثلوج تيان شان التربةَ وتغذي الأنهار الصافية."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Rotating summer jailoo grazing, native walnut groves, and monitored snow basins slow mudslides and protect downstream valleys.",
+        "es": "Pastoreo rotativo estival en jailoo, nogales nativos y control nival frenan aludes y cuidan valles bajos.",
+        "ar": "يُبطئ الرعي الصيفي المتناوب في المراعي وغابات الجوز ومراقبة الثلوج الانجرافاتِ ويحمي الوديان."
+      },
+      "shadowTag": "Dependence",
+      "binding": {
+        "primary": "infrastructure",
+        "secondary": "discernment",
+        "dependencyLabel": {
+          "en": "Arslanbob wild walnut groves, rotated jailoo turf, and monitored snow basins",
+          "es": "Nogales silvestres de Arslanbob, pasto rotativo jailoo y cuencas nivales",
+          "ar": "غابات جوز أرسلانبوب والمراعي الصيفية المتناوبة والأحواض الجليدية"
+        },
+        "safeguardChecklistIdx": 1
+      },
+      "atlasRefs": [
+        "SC-14",
+        "SC-18"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto walks through wild century-old walnut trees above Arslanbob whose deep roots keep clear spring creeks flowing gently.",
+          "es": "Toto camina entre nogales silvestres centenarios en Arslanbob cuyas raíces mantienen limpios los arroyos.",
+          "ar": "يمشي توتو بين أشجار جوز برية معمرة فوق أرسلانبوب تحفظ جذورها العميقة صفاء الجداول."
+        },
+        "totoLine": {
+          "en": "Toto: Arslanbob walnut roots held steep slopes steady.",
+          "es": "Toto: Raíces de nogal fijaron las laderas con firmeza.",
+          "ar": "توتو: ثبّتت جذور الجوز السفوحَ الجبلية بقوة."
+        },
+        "transcript": {
+          "en": "Toto walks through wild century-old walnut trees above Arslanbob whose deep roots keep clear spring creeks flowing gently.",
+          "es": "Toto camina entre nogales silvestres centenarios en Arslanbob cuyas raíces mantienen limpios los arroyos.",
+          "ar": "يمشي توتو بين أشجار جوز برية معمرة فوق أرسلانبوب تحفظ جذورها العميقة صفاء الجداول."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Overgrazing one high meadow every month breaks fragile alpine sod and sends stony mudflows down spring gullies.",
+          "es": "Sobrepastorear cada mes la misma pradera rompe el césped alpino y desata flujos de lodo primaverales.",
+          "ar": "يمزق الرعي الجائر المستمر في مرعى واحد العشبَ الجبلي ويطلق سيول الوحل والطين في الربيع."
+        },
+        "transcript": {
+          "en": "Overgrazing one high meadow every month breaks fragile alpine sod and sends stony mudflows down spring gullies.",
+          "es": "Sobrepastorear cada mes la misma pradera rompe el césped alpino y desata flujos de lodo primaverales.",
+          "ar": "يمزق الرعي الجائر المستمر في مرعى واحد العشبَ الجبلي ويطلق سيول الوحل والطين في الربيع."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How can Kyrgyzstan conserve ancient Arslanbob fruit-nut forests, rotate highland jailoo pastures, and watch meltwater?",
+          "es": "¿Cómo conserva Kirguistán los nogales milenarios de Arslanbob, rota prados jailoo y vigila el deshielo?",
+          "ar": "كيف تحفظ قيرغيزستان غابات جوز أرسلانبوب وتناوب مراعي الجايلو وتراقب ذوبان الثلوج؟"
+        },
+        "transcript": {
+          "en": "How can Kyrgyzstan conserve ancient Arslanbob fruit-nut forests, rotate highland jailoo pastures, and watch meltwater?",
+          "es": "¿Cómo conserva Kirguistán los nogales milenarios de Arslanbob, rota prados jailoo y vigila el deshielo?",
+          "ar": "كيف تحفظ قيرغيزستان غابات جوز أرسلانبوب وتناوب مراعي الجايلو وتراقب ذوبان الثلوج؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Follow seasonal jailoo pasture rotation maps so fragile alpine sod rests and regrows.",
+              "es": "Respetar turnos estacionales de pasto jailoo para que descanse y rebrote el césped alpino.",
+              "ar": "الالتزام بتناوب الرعي الموسمي في المراعي كي يتجدد العشب الجبلي."
+            },
+            "light": "Foresight",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Protect wild Arslanbob walnut-apple-pistachio forests and plant shelter slopes against mudslides.",
+              "es": "Proteger bosques silvestres de nogal y manzano en Arslanbob y plantar laderas contra aludes.",
+              "ar": "حماية غابات الجوز والتفاح البرية في أرسلانبوب وتشجير السفوح ضد الانجراف."
+            },
+            "light": "Capability",
+            "shadow": "Speed"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Publish watershed meltwater and drinking-spring checks openly via Meteo.kg and WHO.",
+              "es": "Publicar controles de deshielo de cuenca y agua segura mediante meteo.kg y OMS.",
+              "ar": "نشر تقارير ذوبان الثلوج ونقاء ينابيع الشرب بشفافية عبر الأرصاد والصحة."
+            },
+            "light": "Wisdom",
+            "shadow": "Control"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Rested jailoo meadows joined with Arslanbob nut forests and open Meteo.kg glacier tracking safeguard Central Asia's headwaters.",
+          "es": "Prados jailoo descansados junto a nogales de Arslanbob y seguimiento nival en meteo.kg cuidan cabeceras clave.",
+          "ar": "يصون إراحة المراعي الجبلية مع غابات جوز أرسلانبوب ورصد meteo.kg منابعَ المياه الكبرى."
+        },
+        "actionCardTitle": {
+          "en": "Follow Meteo.kg watershed & spring-water notices",
+          "es": "Sigue cuencas en meteo.kg y agua segura en OMS",
+          "ar": "تابع نشرات الأحواض في meteo.kg والمياه الصحية"
+        },
+        "actionCardStep": {
+          "en": "Track river meltwater and snow forecasts at meteo.kg alongside rural water-health briefs at who.int/countries/kgz.",
+          "es": "Observa deshielo y pronósticos nivales en meteo.kg junto a notas sanitarias en who.int/countries/kgz.",
+          "ar": "تابع توقعات الذوبان والثلوج في meteo.kg وإرشادات سلامة المياه في who.int/countries/kgz."
+        },
+        "pledgeLabel": {
+          "en": "I'll back Arslanbob walnut groves & rotated meadows",
+          "es": "Apoyaré nogales de Arslanbob y pastos rotativos",
+          "ar": "سأدعم غابات جوز أرسلانبوب وتناوب المراعي"
+        },
+        "transcript": {
+          "en": "Rested jailoo meadows joined with Arslanbob nut forests and open Meteo.kg glacier tracking safeguard Central Asia's headwaters.",
+          "es": "Prados jailoo descansados junto a nogales de Arslanbob y seguimiento nival en meteo.kg cuidan cabeceras clave.",
+          "ar": "يصون إراحة المراعي الجبلية مع غابات جوز أرسلانبوب ورصد meteo.kg منابعَ المياه الكبرى."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Community pasture committees, wild walnut-grove nurseries, and Meteo.kg station logs safeguard fragile Tian Shan catchments today.",
+          "es": "Comités locales de pasto, viveros de nogal y estaciones de meteo.kg resguardan cuencas del Tian Shan hoy.",
+          "ar": "تحمي لجان المراعي المجتمعية ومشاتل الجوز ومحطات meteo.kg أحواضَ تيان شان الهشة اليوم."
+        },
+        "observedMetric": null,
+        "source": "Kyrgyzhydromet Snow & River Catchments",
+        "sourceUrl": "https://www.meteo.kg/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "Kyrgyzhydromet Snow & River Catchments",
+          "url": "https://www.meteo.kg/",
+          "note": "Monitoring glacier melt runoff, snowpack, and mudflow hazards."
+        },
+        {
+          "title": "WHO Kyrgyzstan Water & Environmental Safety",
+          "url": "https://www.who.int/countries/kgz",
+          "note": "Supporting mountain drinking water quality and flood health."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Kyrgyzstan civic & scholarly review",
+        "es": "Abierto a revisión cívica en Kyrgyzstan",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Kyrgyzstan"
+      },
+      "status": "review_open"
+    }
+  }
+}

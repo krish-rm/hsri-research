@@ -1,0 +1,976 @@
+{
+  "iso": "AGO",
+  "countryName": "Angola",
+  "countryTradition": {
+    "traditionLabel": {
+      "en": "Sona Sand Geometry, Benguela Rails & Kwanza Harvests",
+      "es": "Geometria Sona, vias de Benguela y huertos del Kwanza",
+      "ar": "هندسة سونا وسكة بنغيلا وحقول نهر كوانزا"
+    },
+    "era": "living",
+    "originRegion": {
+      "en": "Angola",
+      "es": "Angola",
+      "ar": "أنغولا"
+    },
+    "originNote": {
+      "en": "Angola pairs Chokwe sona continuous-line sand geometry, Huambo cassava terraces, and kixikila savings circles with INE Angola, WHO, and World Bank baselines.",
+      "es": "Angola une geometria chokwe sona en arena, cultivos de yuca en Huambo y ahorro kixikila con datos de INE Angola, OMS y Banco Mundial.",
+      "ar": "تجمع أنغولا هندسة سونا التراثية وزراعة الكسافا في هوامبو وجمعيات كيشيكيلا مع إحصاء أنغولا والصحة والبنك الدولي."
+    },
+    "sources": [
+      {
+        "title": "Instituto Nacional de Estatistica de Angola (INE)",
+        "url": "https://www.ine.gov.ao/",
+        "note": "Publishing national census, provincial price, agricultural, and demographic series."
+      },
+      {
+        "title": "WHO Angola Health Overview",
+        "url": "https://www.who.int/countries/ago",
+        "note": "Coordinating solar vaccine cold chains, drinking water, and rural clinic readiness."
+      },
+      {
+        "title": "World Bank Angola Country Profile",
+        "url": "https://www.worldbank.org/en/country/angola",
+        "note": "Documenting agriculture resilience, coastal corridors, and provincial development."
+      }
+    ]
+  },
+  "domains": {
+    "mysteries": {
+      "id": "ago-mysteries",
+      "door": "mysteries",
+      "icon": "chalkboard",
+      "doorTitle": {
+        "en": "Open Problems",
+        "es": "Problemas Abiertos",
+        "ar": "مشكلات مفتوحة"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Sona Sand Geometry, Benguela Rails & Kwanza Harvests",
+        "es": "Geometria Sona, vias de Benguela y huertos del Kwanza",
+        "ar": "هندسة سونا وسكة بنغيلا وحقول نهر كوانزا"
+      },
+      "chipTitle": {
+        "en": "Check Cunene drought, Kwanza floods & INE data",
+        "es": "Verificar sequía del Cunene, Kwanza y datos INE",
+        "ar": "التحقق من جفاف كونيني ونهر كوانزا وإحصاء أنغولا"
+      },
+      "title": {
+        "en": "Cunene Drought, Kwanza Crests & Coasts: facts first",
+        "es": "Sequía del Cunene, crecidas del Kwanza y datos INE",
+        "ar": "جفاف كونيني وذرى كوانزا والساحل: البيانات أولاً"
+      },
+      "summary": {
+        "en": "Sharp rainfall swings across Cunene drylands, Kwanza flood basins, and Atlantic ports call for calm provincial facts before rumors.",
+        "es": "Variaciones bruscas de lluvia entre Cunene seco, la cuenca del Kwanza y puertos atlánticos exigen datos claros.",
+        "ar": "تستوجب تقلبات الأمطار بين جفاف كونيني وحوض كوانزا والموانئ بياناتٍ محليةً موثوقة قبل الشائعات."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Regional Coverage (1 of 4 baseline pillars tracked in Angola); comprehensive empirical readiness awaits testing.",
+        "es": "Cobertura regional (1 de 4 pilares base observados en Angola); la evaluación integral aguarda pruebas.",
+        "ar": "تغطية إقليمية (ركيزة واحدة من أربع في أنغولا)؛ والتقييم التجريبي الشامل ينتظر الدراسة الكاملة."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "discernment",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "INE provincial tables paired with WHO bulletins & multilingual radio",
+          "es": "Tablas de ine.gov.ao junto a boletines OMS y radios provinciales",
+          "ar": "جداول ine.gov.ao مع تنبيهات الصحة وإذاعات الأقاليم"
+        },
+        "safeguardChecklistIdx": 2
+      },
+      "atlasRefs": [
+        "SC-06",
+        "SC-14"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto listens in Huambo as local radio pairs official ine.gov.ao harvest tables with Umbundu and Portuguese river notices.",
+          "es": "Toto oye en Huambo una radio unir tablas oficiales de ine.gov.ao con avisos fluviales en umbundu y portugués.",
+          "ar": "يستمع توتو في هوامبو لإذاعةٍ تجمع جداول الحصاد الرسمية في ine.gov.ao بتنبيهات الأنهار باللغة المحلية."
+        },
+        "totoLine": {
+          "en": "Toto: INE harvest table & river mark matched.",
+          "es": "Toto: Tabla INE y marca fluvial coincidieron.",
+          "ar": "توتو: تطابقت جداول الإحصاء ومقاييس النهر."
+        },
+        "transcript": {
+          "en": "Toto listens in Huambo as local radio pairs official ine.gov.ao harvest tables with Umbundu and Portuguese river notices.",
+          "es": "Toto oye en Huambo una radio unir tablas oficiales de ine.gov.ao con avisos fluviales en umbundu y portugués.",
+          "ar": "يستمع توتو في هوامبو لإذاعةٍ تجمع جداول الحصاد الرسمية في ine.gov.ao بتنبيهات الأنهار باللغة المحلية."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Recycled mudslide videos and false market shortage clips travel fast through phone chats before checking ine.gov.ao.",
+          "es": "Videos viejos de deslaves y falsas alertas de escasez circulan por teléfonos antes de revisar ine.gov.ao.",
+          "ar": "تنتشر مقاطع قديمة للانهيارات وشائعات نقص الأسواق عبر الهواتف قبل مراجعة ine.gov.ao."
+        },
+        "transcript": {
+          "en": "Recycled mudslide videos and false market shortage clips travel fast through phone chats before checking ine.gov.ao.",
+          "es": "Videos viejos de deslaves y falsas alertas de escasez circulan por teléfonos antes de revisar ine.gov.ao.",
+          "ar": "تنتشر مقاطع قديمة للانهيارات وشائعات نقص الأسواق عبر الهواتف قبل مراجعة ine.gov.ao."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do Lubango farmers, Lobito port crews, and Malanje clinics check drought, river levels, and prices calmly?",
+          "es": "¿Cómo confirman agricultores de Lubango, puertos de Lobito y clínicas de Malanje lluvias, ríos y precios?",
+          "ar": "كيف يتحقق مزارعو لوبانغو وميناء لوبيتو وعيادات مالانجي من الأمطار والأنهار والأسعار بهدوء؟"
+        },
+        "transcript": {
+          "en": "How do Lubango farmers, Lobito port crews, and Malanje clinics check drought, river levels, and prices calmly?",
+          "es": "¿Cómo confirman agricultores de Lubango, puertos de Lobito y clínicas de Malanje lluvias, ríos y precios?",
+          "ar": "كيف يتحقق مزارعو لوبانغو وميناء لوبيتو وعيادات مالانجي من الأمطار والأنهار والأسعار بهدوء؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Anchor national census, food prices, and provincial agricultural data at ine.gov.ao.",
+              "es": "Basar censos nacionales, precios alimentarios y datos agrarios provinciales en ine.gov.ao.",
+              "ar": "الاعتماد في التعداد وأسعار الغذاء وبيانات الزراعة للأقاليم على ine.gov.ao."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Cross-verify clean water, cholera prevention, and clinic capacity on who.int/countries/ago and worldbank.org.",
+              "es": "Contrastar agua segura, salud preventiva y clínicas en who.int/countries/ago y worldbank.org.",
+              "ar": "مطابقة بيانات المياه والوقاية الصحية والعيادات عبر who.int/countries/ago والبنك الدولي."
+            },
+            "light": "Wisdom",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Keep municipal radio alerts in Portuguese, Umbundu, Kimbundu, Kikongo, and Chokwe beside painted river marks.",
+              "es": "Mantener avisos radiales en portugués, umbundu, kimbundu, kikongo y chokwe junto a marcas fluviales.",
+              "ar": "إبقاء الإذاعات بالبرتغالية والأمبوندو والكيمبوندو والكونغو والتشوكوي بجانب مقاييس النهر."
+            },
+            "light": "Foresight",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Open ine.gov.ao bulletins joined with WHO alerts and multilingual municipal radio stop alarmist clips quickly.",
+          "es": "Boletines abiertos de ine.gov.ao junto a avisos OMS y radio multilingüe frenan alarmas infundadas.",
+          "ar": "توقف نشرات ine.gov.ao المفتوحة مع تنبيهات الصحة والإذاعة متعددة اللغات الشائعات بسرعة."
+        },
+        "actionCardTitle": {
+          "en": "Verify ine.gov.ao stats & WHO Angola health briefs",
+          "es": "Consulta datos en ine.gov.ao y salud OMS Angola",
+          "ar": "تحقق من بيانات ine.gov.ao وتنبيهات الصحة لإنغولا"
+        },
+        "actionCardStep": {
+          "en": "Check provincial consumer prices and population briefs at ine.gov.ao alongside water safety on who.int/countries/ago.",
+          "es": "Revisa precios y censos provinciales en ine.gov.ao junto a agua segura en who.int/countries/ago.",
+          "ar": "راجع الأسعار والإحصاءات المحلية في ine.gov.ao وسلامة المياه في who.int/countries/ago."
+        },
+        "pledgeLabel": {
+          "en": "I'll check ine.gov.ao before forwarding flood clips",
+          "es": "Confirmaré en ine.gov.ao antes de reenviar alertas",
+          "ar": "سأتحقق من ine.gov.ao قبل نشر مقاطع السيول"
+        },
+        "transcript": {
+          "en": "Open ine.gov.ao bulletins joined with WHO alerts and multilingual municipal radio stop alarmist clips quickly.",
+          "es": "Boletines abiertos de ine.gov.ao junto a avisos OMS y radio multilingüe frenan alarmas infundadas.",
+          "ar": "توقف نشرات ine.gov.ao المفتوحة مع تنبيهات الصحة والإذاعة متعددة اللغات الشائعات بسرعة."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "INE provincial statistical desks, municipal radio stations, and coastal port weather offices serve every region today.",
+          "es": "Oficinas provinciales del INE, radios municipales y estaciones portuarias informan en todo el país hoy.",
+          "ar": "تعمل مكاتب الإحصاء في الأقاليم والإذاعات البلدية ومحطات الموانئ لخدمة الناس اليوم."
+        },
+        "observedMetric": null,
+        "source": "INE Angola Statistical Releases",
+        "sourceUrl": "https://www.ine.gov.ao/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "INE Angola Statistical Releases",
+          "url": "https://www.ine.gov.ao/",
+          "note": "Publishing consumer prices, household surveys, and agricultural tables."
+        },
+        {
+          "title": "WHO Angola Water & Public Health",
+          "url": "https://www.who.int/countries/ago",
+          "note": "Supporting municipal water sanitation and epidemic readiness."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Angola civic & scholarly review",
+        "es": "Abierto a revisión cívica en Angola",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Angola"
+      },
+      "status": "review_open"
+    },
+    "gadgets": {
+      "id": "ago-gadgets",
+      "door": "gadgets",
+      "icon": "pocket",
+      "doorTitle": {
+        "en": "Everyday Technologies",
+        "es": "Tecnologías Cotidianas",
+        "ar": "تقنيات يومية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Sona Sand Geometry, Benguela Rails & Kwanza Harvests",
+        "es": "Geometria Sona, vias de Benguela y huertos del Kwanza",
+        "ar": "هندسة سونا وسكة بنغيلا وحقول نهر كوانزا"
+      },
+      "chipTitle": {
+        "en": "Keep clinic solar, Kwanza cash & cassava dryers",
+        "es": "Solar clínico, efectivo Kwanza y secadores",
+        "ar": "بقاء شمسية العيادات ونقد الكوانزا ومجففات الكسافا"
+      },
+      "title": {
+        "en": "Clinic Solar, AOA Notes & Solar Dryers: hold steady",
+        "es": "Solar clínico, efectivo Kwanza y secado rural: firmes",
+        "ar": "شمسية العيادات وأوراق الكوانزا والمجففات: صمود"
+      },
+      "summary": {
+        "en": "When storms or dry-season hydro drops trip long feeders from Bié to Cunene, offline solar clinics and paper notes stay ready.",
+        "es": "Cuando tormentas o estiaje cortan líneas extensas de Bié a Cunene, clínicas solares y efectivo sostienen la vida diaria.",
+        "ar": "عندما تقطع العواصف أو الجفاف خطوط الشبكة الممتدة من بيي إلى كونيني تصمد العيادات الشمسية والنقد الورقي."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Solar vaccine fridges, Angolan Kwanza banknotes, solar cassava-flour tables, and paper health booklets run without cloud towers.",
+        "es": "Neveras solares de vacunas, billetes Kwanza AOA, secadores solares de yuca y cartillas funcionan sin torres activas.",
+        "ar": "تعمل ثلاجات اللقاحات الشمسية وأوراق الكوانزا ومجففات الكسافا الشمسية ودفاتر الصحة دون أبراج اتصال."
+      },
+      "shadowTag": "Dependence",
+      "binding": {
+        "primary": "t_half",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "Solar health posts, AOA cash notes & village cassava dryers",
+          "es": "Postas solares, billetes Kwanza y secadores solares de yuca",
+          "ar": "عيادات شمسية وأوراق الكوانزا ومجففات الكسافا الريفية"
+        },
+        "safeguardChecklistIdx": 0
+      },
+      "atlasRefs": [
+        "SC-19",
+        "SC-20"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto watches women farmers near Huambo dry white cassava slices cleanly under sloped solar-mesh glass cabinets at noon.",
+          "es": "Toto observa cerca de Huambo secar láminas de yuca limpia en armarios solares con malla mientras llueve lejos.",
+          "ar": "يشاهد توتو مزارعاتٍ قرب هوامبو يجففن شرائح الكسافا بنظافةٍ داخل خزائن شمسية محمية."
+        },
+        "totoLine": {
+          "en": "Toto: Solar dryer & clinic fridge stayed running.",
+          "es": "Toto: Secador solar y nevera clínica siguieron activos.",
+          "ar": "توتو: واصل المجفف الشمسي وثلاجة العيادة العمل بثبات."
+        },
+        "transcript": {
+          "en": "Toto watches women farmers near Huambo dry white cassava slices cleanly under sloped solar-mesh glass cabinets at noon.",
+          "es": "Toto observa cerca de Huambo secar láminas de yuca limpia en armarios solares con malla mientras llueve lejos.",
+          "ar": "يشاهد توتو مزارعاتٍ قرب هوامبو يجففن شرائح الكسافا بنظافةٍ داخل خزائن شمسية محمية."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Single mobile-relay drops stall farm market trades and leave isolated rural health posts dark without battery backups.",
+          "es": "Caídas de antenas detienen cobros en mercados y dejan sin frío vacunal a postas remotas sin banco solar.",
+          "ar": "يُربك انقطاع الأبراج معاملاتِ الأسواق ويترك المراكز الصحية البعيدة بلا تبريد دون بطاريات شمسية."
+        },
+        "transcript": {
+          "en": "Single mobile-relay drops stall farm market trades and leave isolated rural health posts dark without battery backups.",
+          "es": "Caídas de antenas detienen cobros en mercados y dejan sin frío vacunal a postas remotas sin banco solar.",
+          "ar": "يُربك انقطاع الأبراج معاملاتِ الأسواق ويترك المراكز الصحية البعيدة بلا تبريد دون بطاريات شمسية."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do Moxico clinics, Benguela fishing towns, and Malanje grain farms stay resilient through storms and line faults?",
+          "es": "¿Cómo mantienen clínicas de Moxico, pescadores de Benguela y granjas de Malanje su servicio ante cortes?",
+          "ar": "كيف تحافظ عيادات موشيكو وصيادو بنغيلا ومزارع مالانجي على اللقاحات والأسواق وقت الأعطال؟"
+        },
+        "transcript": {
+          "en": "How do Moxico clinics, Benguela fishing towns, and Malanje grain farms stay resilient through storms and line faults?",
+          "es": "¿Cómo mantienen clínicas de Moxico, pescadores de Benguela y granjas de Malanje su servicio ante cortes?",
+          "ar": "كيف تحافظ عيادات موشيكو وصيادو بنغيلا ومزارع مالانجي على اللقاحات والأسواق وقت الأعطال؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Equip rural municipal clinics across every province with independent solar-battery vaccine cold rooms.",
+              "es": "Equipar centros de salud rurales de cada provincia con cámaras solares independientes de vacunas y baterías.",
+              "ar": "تجهيز المراكز الصحية الريفية في كل الأقاليم بغرف تبريدٍ شمسية مستقلة للقاحات."
+            },
+            "light": "Capability",
+            "shadow": "Control"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Keep Angolan Kwanza (AOA) notes and printed maternal-child health booklets valid beside digital wallets.",
+              "es": "Mantener billetes Kwanza AOA y cartillas materno-infantiles impresas válidos junto a pagos digitales.",
+              "ar": "إبقاء أوراق الكوانزا الأنغولية AOA ودفاتر صحة الأم والطفل مقبولةً مع الدفع الرقمي."
+            },
+            "light": "Fairness",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Expand cooperative solar cassava dryers, solar borehole water pumps, and insulated fish ice-boxes.",
+              "es": "Ampliar secadores solares de yuca, bombas solares de pozo y cajas térmicas para pesca artesanal.",
+              "ar": "توسيع مجففات الكسافا الشمسية ومضخات الآبار الشمسية وصناديق حفظ الأسماك."
+            },
+            "light": "Foresight",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Provincial clinic solar batteries joined with AOA cash and solar cassava dryers keep food and vaccines safe everywhere.",
+          "es": "Baterías solares clínicas junto a efectivo AOA y secadores de yuca protegen vacunas y alimentos en cada provincia.",
+          "ar": "تحفظ بطاريات العيادات الشمسية مع نقد الكوانزا ومجففات الكسافا الغذاءَ واللقاحات في الأقاليم."
+        },
+        "actionCardTitle": {
+          "en": "Keep child health booklet, AOA cash & solar dryer",
+          "es": "Conserva cartilla infantil, efectivo AOA y secador solar",
+          "ar": "احتفظ بدفتر الطفل ونقد الكوانزا والمجفف الشمسي"
+        },
+        "actionCardStep": {
+          "en": "Track provincial living conditions at ine.gov.ao alongside maternal clinic support on who.int/countries/ago.",
+          "es": "Consulta condiciones de vida en ine.gov.ao junto a salud materna en who.int/countries/ago.",
+          "ar": "راجع أحوال المعيشة في ine.gov.ao وصحة الأم في who.int/countries/ago."
+        },
+        "pledgeLabel": {
+          "en": "I'll back rural solar clinics, AOA cash & dryers",
+          "es": "Apoyaré clínicas solares rurales, efectivo AOA y secado",
+          "ar": "سأدعم العيادات الشمسية ونقد الكوانزا والمجففات"
+        },
+        "transcript": {
+          "en": "Provincial clinic solar batteries joined with AOA cash and solar cassava dryers keep food and vaccines safe everywhere.",
+          "es": "Baterías solares clínicas junto a efectivo AOA y secadores de yuca protegen vacunas y alimentos en cada provincia.",
+          "ar": "تحفظ بطاريات العيادات الشمسية مع نقد الكوانزا ومجففات الكسافا الغذاءَ واللقاحات في الأقاليم."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "WHO-backed provincial vaccine cold chains, village solar boreholes, and everyday AOA market cash serve families today.",
+          "es": "Cadenas vacunales solares apoyadas por OMS, pozos solares y comercio en efectivo AOA operan hoy.",
+          "ar": "تعمل سلاسل تبريد اللقاحات الشمسية والآبار الشمسية والتداول النقدي بالكوانزا اليوم."
+        },
+        "observedMetric": null,
+        "source": "WHO Angola Rural Immunization Logistics",
+        "sourceUrl": "https://www.who.int/countries/ago",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "WHO Angola Rural Immunization Logistics",
+          "url": "https://www.who.int/countries/ago",
+          "note": "Strengthening cold-chain solar units across provinces and hard-to-reach towns."
+        },
+        {
+          "title": "INE Angola Household Services",
+          "url": "https://www.ine.gov.ao/",
+          "note": "Tracking clean water, household electricity, and off-grid access."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Angola civic & scholarly review",
+        "es": "Abierto a revisión cívica en Angola",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Angola"
+      },
+      "status": "review_open"
+    },
+    "epic": {
+      "id": "ago-epic",
+      "door": "epic",
+      "icon": "eye",
+      "doorTitle": {
+        "en": "Transformative Powers",
+        "es": "Poderes Transformadores",
+        "ar": "قدرات تحولية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Sona Sand Geometry, Benguela Rails & Kwanza Harvests",
+        "es": "Geometria Sona, vias de Benguela y huertos del Kwanza",
+        "ar": "هندسة سونا وسكة بنغيلا وحقول نهر كوانزا"
+      },
+      "chipTitle": {
+        "en": "Connect Huambo agronomy, Benguela rail & kixikila",
+        "es": "Unir agronomía de Huambo, Benguela y kixikila",
+        "ar": "ربط زراعة هوامبو وسكة بنغيلا وجمعيات كيشيكيلا"
+      },
+      "title": {
+        "en": "Huambo Agronomy, Lobito Corridor & *Kixikila*: lift",
+        "es": "Agronomía de Huambo, Lobito y mutuas Kixikila: impulso",
+        "ar": "علوم هوامبو وممر لوبيتو وجمعيات كيشيكيلا: نمو"
+      },
+      "summary": {
+        "en": "Angola links Huambo agricultural institutes, Benguela-Lobito port logistics, and women's *kixikila* mutual savings networks.",
+        "es": "Angola enlaza institutos agrarios de Huambo, el corredor portuario de Lobito y redes femeninas de ahorro kixikila.",
+        "ar": "تربط أنغولا معاهد الزراعة في هوامبو وممر ميناء لوبيتو وشبكات الادخار النسائية كيشيكيلا."
+      },
+      "honestyLabel": "Possible soon",
+      "honestyNote": {
+        "en": "Regional Coverage (1 of 4 baseline pillars); clear appeals in Umbundu-Kimbundu-Portuguese and solar cold-hubs lift growth.",
+        "es": "Cobertura regional (1 de 4 pilares); apelación clara en umbundu, kimbundu y portugués más frío solar impulsan ingreso.",
+        "ar": "تغطية إقليمية (ركيزة واحدة من أربع)؛ وتدعم مراجعة التظلم باللغات الوطنية والتبريد الشمسي الدخلَ المحلي."
+      },
+      "shadowTag": "Control",
+      "binding": {
+        "primary": "p8_post_labor",
+        "secondary": "governance",
+        "dependencyLabel": {
+          "en": "Clear appeals in five national languages plus solar cold logistics",
+          "es": "Apelación clara en cinco lenguas nacionales más logística solar fría",
+          "ar": "مراجعة واضحة بخمس لغاتٍ وطنية مع التبريد الشمسي للمحاصيل"
+        },
+        "safeguardChecklistIdx": 4
+      },
+      "atlasRefs": [
+        "SC-09",
+        "SC-12"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto visits a Huambo women's farm co-op weighing beans and honey onto clear Umbundu-Portuguese receipts beside a cold shed.",
+          "es": "Toto visita una cooperativa agrícola en Huambo pesando fríjol y miel con recibos claros junto a un almacén frío.",
+          "ar": "يزور توتو تعاونيةً زراعية في هوامبو تزن الفاصولياء والعسل مع فواتير واضحة بجانب مخزن تبريد."
+        },
+        "totoLine": {
+          "en": "Toto: Clear receipts & cold hub cut crop spoilage.",
+          "es": "Toto: Recibos claros y frío redujeron mermas locales.",
+          "ar": "توتو: حفظت الفواتير الواضحة والتبريد المحاصيل."
+        },
+        "transcript": {
+          "en": "Toto visits a Huambo women's farm co-op weighing beans and honey onto clear Umbundu-Portuguese receipts beside a cold shed.",
+          "es": "Toto visita una cooperativa agrícola en Huambo pesando fríjol y miel con recibos claros junto a un almacén frío.",
+          "ar": "يزور توتو تعاونيةً زراعية في هوامبو تزن الفاصولياء والعسل مع فواتير واضحة بجانب مخزن تبريد."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Opaque delivery-app bans and rigid mobile credit rules block market women and riders without readable human review.",
+          "es": "Bloqueos opacos en apps y filtros automáticos excluyen a vendedoras y repartidores sin revisión humana legible.",
+          "ar": "يُقصي الحظر التطبيقي الآلي وقواعد الائتمان الصارمة البائعاتِ والسائقين دون مراجعةٍ بشرية واضحة."
+        },
+        "transcript": {
+          "en": "Opaque delivery-app bans and rigid mobile credit rules block market women and riders without readable human review.",
+          "es": "Bloqueos opacos en apps y filtros automáticos excluyen a vendedoras y repartidores sin revisión humana legible.",
+          "ar": "يُقصي الحظر التطبيقي الآلي وقواعد الائتمان الصارمة البائعاتِ والسائقين دون مراجعةٍ بشرية واضحة."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How can Angola join Huambo agronomy, Benguela cold freight, Luanda young engineers, and fair *kixikila* mutuals?",
+          "es": "¿Cómo une Angola agronomía de Huambo, carga fría de Benguela, técnicos de Luanda y mutuas kixikila justas?",
+          "ar": "كيف توصل أنغولا بحوث هوامبو بالشحن المبرد في بنغيلا ومهندسي لواندا وجمعيات كيشيكيلا العادلة؟"
+        },
+        "transcript": {
+          "en": "How can Angola join Huambo agronomy, Benguela cold freight, Luanda young engineers, and fair *kixikila* mutuals?",
+          "es": "¿Cómo une Angola agronomía de Huambo, carga fría de Benguela, técnicos de Luanda y mutuas kixikila justas?",
+          "ar": "كيف توصل أنغولا بحوث هوامبو بالشحن المبرد في بنغيلا ومهندسي لواندا وجمعيات كيشيكيلا العادلة؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Expand vocational workshops in solar cold storage, cassava-honey processing, and pump repair across provinces.",
+              "es": "Ampliar talleres técnicos en frío solar, proceso limpio de yuca-miel y reparación de bombas en provincias.",
+              "ar": "توسيع التدريب المهني على التبريد الشمسي ومعالجة الكسافا والعسل وصيانة المضخات."
+            },
+            "light": "Capability",
+            "shadow": "Power"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Require readable appeals in Portuguese, Umbundu, Kimbundu, Kikongo, and Chokwe inside credit and work apps.",
+              "es": "Exigir apelación legible en portugués, umbundu, kimbundu, kikongo y chokwe en apps de crédito y trabajo.",
+              "ar": "إلزام مسارات تظلم مقروءة بالبرتغالية والأمبوندو والكيمبوندو والكونغو والتشوكوي في التطبيقات."
+            },
+            "light": "Clarity",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Back women's *kixikila* savings groups and Benguela artisanal fisher-farm cold co-ops with open weights.",
+              "es": "Apoyar grupos femeninos kixikila y cooperativas pesquero-agrarias de Benguela con pesos verificables.",
+              "ar": "دعم مجموعات كيشيكيلا النسائية وتعاونيات الصيادين والمزارعين في بنغيلا بموازين شفافة."
+            },
+            "light": "Fairness",
+            "shadow": "Truth"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Open multilingual appeals paired with Huambo crop science and coastal cold hubs leave steady wealth inside neighborhoods.",
+          "es": "Apelaciones claras en lenguas locales junto a ciencia agraria de Huambo y frío portuario fortalecen barrios.",
+          "ar": "يبقي اقتران وضوح التظلم باللغات المحلية بعلوم هوامبو الزراعية والتبريد عوائدَ مستقرة في الأحياء."
+        },
+        "actionCardTitle": {
+          "en": "Back local-language appeals & women kixikila co-ops",
+          "es": "Apoya apelación en lenguas locales y grupos kixikila",
+          "ar": "ادعم وضوح التظلم المحلي وتعاونيات كيشيكيلا"
+        },
+        "actionCardStep": {
+          "en": "Consult national labor, agro-diversification, and enterprise notes on worldbank.org/en/country/angola and ine.gov.ao.",
+          "es": "Consulta empleo y diversificación agrícola en worldbank.org/en/country/angola e ine.gov.ao.",
+          "ar": "راجع بيانات العمل والتنويع الزراعي في موقع البنك الدولي وإحصاء ine.gov.ao."
+        },
+        "pledgeLabel": {
+          "en": "I'll support clear appeals & provincial co-ops",
+          "es": "Apoyaré apelación local clara y cooperativas agrarias",
+          "ar": "سأدعم وضوح التظلم المحلي والتعاونيات الزراعية"
+        },
+        "transcript": {
+          "en": "Open multilingual appeals paired with Huambo crop science and coastal cold hubs leave steady wealth inside neighborhoods.",
+          "es": "Apelaciones claras en lenguas locales junto a ciencia agraria de Huambo y frío portuario fortalecen barrios.",
+          "ar": "يبقي اقتران وضوح التظلم باللغات المحلية بعلوم هوامبو الزراعية والتبريد عوائدَ مستقرة في الأحياء."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Possible soon",
+        "reason": {
+          "en": "Angola's long-standing *kixikila* mutuals, Huambo crop research centers, and Lobito coastal traders collaborate across markets today.",
+          "es": "Las mutuas tradicionales kixikila, centros agrarios de Huambo y cooperativas de Lobito actúan hoy.",
+          "ar": "تعمل جمعيات كيشيكيلا المتجذرة ومراكز أبحاث هوامبو وتعاونيات لوبيتو بفاعلية اليوم."
+        },
+        "observedMetric": null,
+        "source": "World Bank Angola Economic Diversification",
+        "sourceUrl": "https://www.worldbank.org/en/country/angola",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "World Bank Angola Economic Diversification",
+          "url": "https://www.worldbank.org/en/country/angola",
+          "note": "Supporting smallholder agriculture, Lobito logistics, and youth skills."
+        },
+        {
+          "title": "INE Angola Labor & Enterprise Data",
+          "url": "https://www.ine.gov.ao/",
+          "note": "Tracking provincial employment, agricultural output, and small trade."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Angola civic & scholarly review",
+        "es": "Abierto a revisión cívica en Angola",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Angola"
+      },
+      "status": "review_open"
+    },
+    "movie": {
+      "id": "ago-movie",
+      "door": "movie",
+      "icon": "frame",
+      "doorTitle": {
+        "en": "Culture & Creativity",
+        "es": "Cultura y Creatividad",
+        "ar": "الثقافة والإبداع"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Sona Sand Geometry, Benguela Rails & Kwanza Harvests",
+        "es": "Geometria Sona, vias de Benguela y huertos del Kwanza",
+        "ar": "هندسة سونا وسكة بنغيلا وحقول نهر كوانزا"
+      },
+      "chipTitle": {
+        "en": "Credit Chokwe *sona* math, *semba* & national tongues",
+        "es": "Citar geometría sona, semba y lenguas locales",
+        "ar": "نسبة هندسة سونا وموسيقى سيمبا واللغات الوطنية"
+      },
+      "title": {
+        "en": "Chokwe *Sona* Art, *Semba* & *Samakaka*: credited",
+        "es": "Geometría sona chokwe, música semba y samakaka: cita",
+        "ar": "فنون سونا التشوكوية وموسيقى سيمبا وساماكاكا: توثيق"
+      },
+      "summary": {
+        "en": "Chokwe *sona* continuous sand drawings embody symmetry and storytelling beside Luanda *semba* guitar and Huíla *samakaka* weave.",
+        "es": "Dibujos chokwe sona en arena unen geometría e historia junto a guitarras semba de Luanda y telas samakaka de Huíla.",
+        "ar": "تجمع رسوم الرمل التشوكوية سونا الهندسة والرواية بجانب غيتار سيمبا في لواندا وأنسجة ساماكاكا في هويلا."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Explicit province naming of Lunda-Moxico *sona* elders, Huíla weavers, and national languages stops silent scraping.",
+        "es": "Nombrar a maestros sona de Lunda-Moxico, tejedoras de Huíla y lenguas nacionales impide copias anónimas.",
+        "ar": "يحول ذكر أساتذة سونا في لوندا وموشيكو ونساجي هويلا واللغات الوطنية دون النسخ مجهول المصدر."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "governance",
+        "secondary": "discernment",
+        "dependencyLabel": {
+          "en": "Offline books in five national languages plus exact province credit",
+          "es": "Libros abiertos en cinco lenguas nacionales con cita por provincia",
+          "ar": "كتيبات مفتوحة بخمس لغات وطنية مع نسبة الأقاليم بدقة"
+        },
+        "safeguardChecklistIdx": 3
+      },
+      "atlasRefs": [
+        "SC-16",
+        "SC-17"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto watches elders in Lunda trace a single continuous *sona* loop around dots in fine white sand while explaining its proverb.",
+          "es": "Toto ve en Lunda trazar una sola línea continua sona alrededor de puntos sobre arena blanca junto a su proverbio.",
+          "ar": "يشاهد توتو شيوخاً في لوندا يرسمون خط سونا متصلاً واحداً حول نقاطٍ في الرمل الأبيض مع شرح مثله."
+        },
+        "totoLine": {
+          "en": "Toto: Continuous sona loop & province kept credit.",
+          "es": "Toto: El trazo sona y su provincia conservaron cita.",
+          "ar": "توتو: حُفظ خط سونا الهندسي واسم إقليمه بدقة."
+        },
+        "transcript": {
+          "en": "Toto watches elders in Lunda trace a single continuous *sona* loop around dots in fine white sand while explaining its proverb.",
+          "es": "Toto ve en Lunda trazar una sola línea continua sona alrededor de puntos sobre arena blanca junto a su proverbio.",
+          "ar": "يشاهد توتو شيوخاً في لوندا يرسمون خط سونا متصلاً واحداً حول نقاطٍ في الرمل الأبيض مع شرح مثله."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Automated pattern and music makers lift *sona* grids, *samakaka* stripes, and *semba* *dikanza* grooves without province attribution.",
+          "es": "Generadores toman cuadrículas sona, telas samakaka y ritmos semba de dikanza omitiendo provincias y autores angoleños.",
+          "ar": "تستل أدوات الرسم والصوت أنماطَ سونا وساماكاكا وإيقاع سيمبا دون الإشارة إلى الأقاليم والمبدعين."
+        },
+        "transcript": {
+          "en": "Automated pattern and music makers lift *sona* grids, *samakaka* stripes, and *semba* *dikanza* grooves without province attribution.",
+          "es": "Generadores toman cuadrículas sona, telas samakaka y ritmos semba de dikanza omitiendo provincias y autores angoleños.",
+          "ar": "تستل أدوات الرسم والصوت أنماطَ سونا وساماكاكا وإيقاع سيمبا دون الإشارة إلى الأقاليم والمبدعين."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How can Angola guard Chokwe *sona* geometric lore, Huíla textiles, Luanda *semba* guilds, and national languages openly?",
+          "es": "¿Cómo protege Angola la geometría sona chokwe, telas de Huíla, el semba de Luanda y lenguas nacionales?",
+          "ar": "كيف تصون أنغولا هندسة سونا التشوكوية وأنسجة هويلا وموسيقى سيمبا ولغاتها الوطنية؟"
+        },
+        "transcript": {
+          "en": "How can Angola guard Chokwe *sona* geometric lore, Huíla textiles, Luanda *semba* guilds, and national languages openly?",
+          "es": "¿Cómo protege Angola la geometría sona chokwe, telas de Huíla, el semba de Luanda y lenguas nacionales?",
+          "ar": "كيف تصون أنغولا هندسة سونا التشوكوية وأنسجة هويلا وموسيقى سيمبا ولغاتها الوطنية؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Cite exact origins—Lunda-Moxico Chokwe sona, Luanda semba-dikanza, Huíla samakaka, Kongo Nza-Kongo crafts.",
+              "es": "Citar origen exacto —sona chokwe de Lunda-Moxico, semba-dikanza de Luanda, samakaka de Huíla y arte kongo—.",
+              "ar": "توثيق الأصل بدقة — سونا تشوكوي في لوندا، سيمبا وديكانزا لواندا، وساماكاكا هويلا وحرف الكونغو."
+            },
+            "light": "Wisdom",
+            "shadow": "Control"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Keep offline school stories open in Portuguese alongside Umbundu, Kimbundu, Kikongo, Chokwe, and Oshiwambo.",
+              "es": "Mantener libros escolares abiertos en portugués junto a umbundu, kimbundu, kikongo, chokwe y oshiwambo.",
+              "ar": "إبقاء القصص المدرسية مفتوحة بالبرتغالية والأمبوندو والكيمبوندو والكيكوغنغو والتشوكوي والأوشيوامبو."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Back museum archives, local craft fairs, and municipal libraries keeping bilingual elder recordings open.",
+              "es": "Apoyar archivos museísticos, ferias artesanales y bibliotecas municipales con grabaciones bilingües de mayores.",
+              "ar": "دعم أرشيف المتاحف ومعارض الحرف والمكتبات البلدية الحافظة لتسجيلات الشيوخ."
+            },
+            "light": "Fairness",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Exact province naming paired with bilingual offline school primers keeps Angola's math, music, and textile crafts rooted.",
+          "es": "Cita provincial exacta junto a cartillas bilingües mantiene arraigadas la geometría, música y tejeduría angoleña.",
+          "ar": "يرسخ التوثيق الدقيق للأقاليم مع الكتيبات ثنائية اللغة هندسةَ أنغولا وموسيقاها وحرفها."
+        },
+        "actionCardTitle": {
+          "en": "Credit sona geometry, semba & national tongues",
+          "es": "Cita geometría sona, semba y lenguas angoleñas",
+          "ar": "انسب هندسة سونا وسيمبا واللغات لأهلها"
+        },
+        "actionCardStep": {
+          "en": "Explore national demographics and schooling across all provinces at ine.gov.ao and health outreach on who.int/countries/ago.",
+          "es": "Consulta educación y demografía provincial en ine.gov.ao junto a difusión en who.int/countries/ago.",
+          "ar": "استكشف بيانات التعليم والأقاليم في ine.gov.ao والتوعية في who.int/countries/ago."
+        },
+        "pledgeLabel": {
+          "en": "I'll credit Chokwe sona, Huíla craft & local tongues",
+          "es": "Citaré sona chokwe, arte de Huíla y lenguas locales",
+          "ar": "سأنسب فنون سونا وهويلا واللغات المحلية لأصحابها"
+        },
+        "transcript": {
+          "en": "Exact province naming paired with bilingual offline school primers keeps Angola's math, music, and textile crafts rooted.",
+          "es": "Cita provincial exacta junto a cartillas bilingües mantiene arraigadas la geometría, música y tejeduría angoleña.",
+          "ar": "يرسخ التوثيق الدقيق للأقاليم مع الكتيبات ثنائية اللغة هندسةَ أنغولا وموسيقاها وحرفها."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Lunda-Chokwe *sona* sand-drawing teachers, Luanda acoustic *semba* bands, and Umbundu-Kimbundu school initiatives teach today.",
+          "es": "Maestros del trazo sona en Lunda, músicos semba de Luanda y programas en lenguas nacionales enseñan hoy.",
+          "ar": "يواصل معلمو سونا في لوندا وفرق سيمبا في لواندا ومبادرات اللغات الوطنية تعليمها اليوم."
+        },
+        "observedMetric": null,
+        "source": "INE Angola Cultural & Education Profile",
+        "sourceUrl": "https://www.ine.gov.ao/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "INE Angola Cultural & Education Profile",
+          "url": "https://www.ine.gov.ao/",
+          "note": "Documenting linguistic diversity and literacy programs across all eighteen provinces."
+        },
+        {
+          "title": "WHO Angola Community Multilingual Outreach",
+          "url": "https://www.who.int/countries/ago",
+          "note": "Working across provincial languages for public-health literacy."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Angola civic & scholarly review",
+        "es": "Abierto a revisión cívica en Angola",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Angola"
+      },
+      "status": "review_open"
+    },
+    "world": {
+      "id": "ago-world",
+      "door": "world",
+      "icon": "lamp",
+      "doorTitle": {
+        "en": "Public Good",
+        "es": "Bien Público",
+        "ar": "الصالح العام"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Sona Sand Geometry, Benguela Rails & Kwanza Harvests",
+        "es": "Geometria Sona, vias de Benguela y huertos del Kwanza",
+        "ar": "هندسة سونا وسكة بنغيلا وحقول نهر كوانزا"
+      },
+      "chipTitle": {
+        "en": "Guard Namibe fog basins, Kissama & Huambo shade",
+        "es": "Cuidar cuencas de Namibe, Kissama y Huambo",
+        "ar": "حماية أحواض ناميبي وكيساما وغابات هوامبو"
+      },
+      "title": {
+        "en": "Namibe *Welwitschia*, Kissama & Kwanza: living shield",
+        "es": "Welwitschia de Namibe, Kissama y Kwanza: refugio vivo",
+        "ar": "فيلفيتشيا ناميبي وكيساما ونهر كوانزا: درع حي"
+      },
+      "summary": {
+        "en": "Rare desert-fog *Welwitschia* plants in Namibe, Kissama-Cameia wetlands, and Huambo-Bié highlands shield water from sea to plateau.",
+        "es": "Las plantas Welwitschia en Namibe, humedales de Kissama-Cameia y montes de Huambo resguardan aguas de costa a meseta.",
+        "ar": "تحمي نباتات فيلفيتشيا الصحراوية في ناميبي وأهوار كيساما وكاميا ومرتفعات هوامبو المياهَ من الساحل للهضبة."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Protecting mangrove estuaries near Luanda-Soyo, Kissama floodplains, and highland tree-crop belts buffers floods and dry spells.",
+        "es": "Cuidar manglares entre Luanda y Soyo, llanuras de Kissama y árboles agrícolas de meseta modera sequías y crecidas.",
+        "ar": "يخفف صون المانغروف بين لواندا وسويو وسهول كيساما وأشجار الهضاب الزراعية آثار الجفاف والسيول."
+      },
+      "shadowTag": "Dependence",
+      "binding": {
+        "primary": "infrastructure",
+        "secondary": "discernment",
+        "dependencyLabel": {
+          "en": "Namibe fog-desert parks, Kissama-Cameia marshes & highland trees",
+          "es": "Parques de niebla en Namibe, humedales Kissama y árboles de meseta",
+          "ar": "محميات ضباب ناميبي وأهوار كيساما وأشجار الهضاب"
+        },
+        "safeguardChecklistIdx": 1
+      },
+      "atlasRefs": [
+        "SC-14",
+        "SC-18"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto walks through Namibe desert morning mist as ancient *Welwitschia* leaves collect coastal dew into dry gravel cleanly.",
+          "es": "Toto camina entre bruma matinal de Namibe donde antiguas Welwitschia recogen rocío marino sobre grava árida.",
+          "ar": "يمشي توتو في ضباب صباح ناميبي بينما تلتقط أوراق فيلفيتشيا العتيقة ندى البحر على الحصى الجاف."
+        },
+        "totoLine": {
+          "en": "Toto: Desert mist & estuary mangroves kept balance.",
+          "es": "Toto: Bruma costera y manglares guardaron equilibrio.",
+          "ar": "توتو: حفظ ضباب الساحل والمانغروف التوازنَ البيئي."
+        },
+        "transcript": {
+          "en": "Toto walks through Namibe desert morning mist as ancient *Welwitschia* leaves collect coastal dew into dry gravel cleanly.",
+          "es": "Toto camina entre bruma matinal de Namibe donde antiguas Welwitschia recogen rocío marino sobre grava árida.",
+          "ar": "يمشي توتو في ضباب صباح ناميبي بينما تلتقط أوراق فيلفيتشيا العتيقة ندى البحر على الحصى الجاف."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Unchecked coastal dredging and wild hillside clearing dry up Huambo springs and strip Namibe-Benguela fish nurseries.",
+          "es": "Dragados costeros sin control y talas en laderas secan nacientes de Huambo y dañan viveros de Namibe y Benguela.",
+          "ar": "يجفف الحفر الساحلي غير المنضبط وقطع تلال هوامبو الينابيعَ ويضر بمفقس أسماك ناميبي وبنغيلا."
+        },
+        "transcript": {
+          "en": "Unchecked coastal dredging and wild hillside clearing dry up Huambo springs and strip Namibe-Benguela fish nurseries.",
+          "es": "Dragados costeros sin control y talas en laderas secan nacientes de Huambo y dañan viveros de Namibe y Benguela.",
+          "ar": "يجفف الحفر الساحلي غير المنضبط وقطع تلال هوامبو الينابيعَ ويضر بمفقس أسماك ناميبي وبنغيلا."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How can Angola safeguard Namibe fog ecology, Kissama-Soyo mangroves, and Huambo-Malanje watershed trees together?",
+          "es": "¿Cómo protege Angola la ecología de niebla en Namibe, manglares de Soyo y bosques de cuenca en Huambo-Malanje?",
+          "ar": "كيف تصون أنغولا بيئة الضباب في ناميبي ومانغروف سويو وأشجار أحواض هوامبو ومالانجي معاً؟"
+        },
+        "transcript": {
+          "en": "How can Angola safeguard Namibe fog ecology, Kissama-Soyo mangroves, and Huambo-Malanje watershed trees together?",
+          "es": "¿Cómo protege Angola la ecología de niebla en Namibe, manglares de Soyo y bosques de cuenca en Huambo-Malanje?",
+          "ar": "كيف تصون أنغولا بيئة الضباب في ناميبي ومانغروف سويو وأشجار أحواض هوامبو ومالانجي معاً؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Expand farmer shade-tree cassava-bean agroforestry and hillside erosion bands across Huambo, Bié, and Malanje.",
+              "es": "Ampliar agroforestería con árboles de sombra, yuca-fríjol y contención de suelos en Huambo, Bié y Malanje.",
+              "ar": "توسيع الزراعة الحرجية بأشجار الظل والكسافا والفاصولياء وحماية التربة في هوامبو وبيي ومالانجي."
+            },
+            "light": "Capability",
+            "shadow": "Speed"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Protect Soyo-Zaire mangroves, Kissama riverbanks, Cameia plains, and Namibe Iona *Welwitschia* basins.",
+              "es": "Proteger manglares de Soyo-Zaire, riberas de Kissama, llanuras de Cameia y cuencas Welwitschia de Iona.",
+              "ar": "حماية مانغروف سويو وزائيري وضفاف كيساما وسهول كاميا وأحواض فيلفيتشيا في إيونا."
+            },
+            "light": "Foresight",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Monitor drought food security and village safe-water wells openly with INE Angola, WHO, and World Bank reviews.",
+              "es": "Vigilar seguridad hídrica y pozos rurales abiertamente junto a INE Angola, OMS y Banco Mundial.",
+              "ar": "مراقبة سلامة المياه الريفية ومخزون الغذاء بشفافية مع INE أنغولا والصحة والبنك الدولي."
+            },
+            "light": "Wisdom",
+            "shadow": "Control"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Highland tree agroforestry paired with Soyo mangroves and Namibe fog conservation shields soils, rivers, and coastal catch.",
+          "es": "Agroforestería de meseta unida a manglares de Soyo y conservación de Namibe protege suelos, ríos y pesca costera.",
+          "ar": "يصون اقتران زراعة أشجار الهضاب بمانغروف سويو وحماية ناميبي التربةَ والأنهار والمصايد الساحلية."
+        },
+        "actionCardTitle": {
+          "en": "Track World Bank water & WHO Angola briefs",
+          "es": "Sigue informes hídricos de Banco Mundial y OMS",
+          "ar": "تابع تقارير المياه للبنك الدولي ومنظمة الصحة"
+        },
+        "actionCardStep": {
+          "en": "Verify provincial water, sanitation, and drought readiness on who.int/countries/ago and worldbank.org/en/country/angola.",
+          "es": "Consulta agua segura, saneamiento y resiliencia climática en who.int/countries/ago y worldbank.org/en/country/angola.",
+          "ar": "راجع بيانات المياه الآمنة ومقاومة الجفاف في who.int/countries/ago والبنك الدولي."
+        },
+        "pledgeLabel": {
+          "en": "I'll back Huambo watersheds & Soyo mangroves",
+          "es": "Apoyaré cuencas de Huambo y manglares de Soyo",
+          "ar": "سأدعم أحواض هوامبو وغابات مانغروف سويو"
+        },
+        "transcript": {
+          "en": "Highland tree agroforestry paired with Soyo mangroves and Namibe fog conservation shields soils, rivers, and coastal catch.",
+          "es": "Agroforestería de meseta unida a manglares de Soyo y conservación de Namibe protege suelos, ríos y pesca costera.",
+          "ar": "يصون اقتران زراعة أشجار الهضاب بمانغروف سويو وحماية ناميبي التربةَ والأنهار والمصايد الساحلية."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Namibe Iona park rangers, Soyo coastal fisher groups, and Huambo agricultural researchers guard ecosystems today.",
+          "es": "Guardas del parque Iona en Namibe, pescadores de Soyo e investigadores agrarios de Huambo trabajan hoy.",
+          "ar": "يعمل حماة متنزه إيونا في ناميبي وصيادو سويو وباحثو هوامبو الزراعيون على صون النظم البيئية اليوم."
+        },
+        "observedMetric": null,
+        "source": "World Bank Angola Climate & Water Resilience",
+        "sourceUrl": "https://www.worldbank.org/en/country/angola",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "World Bank Angola Climate & Water Resilience",
+          "url": "https://www.worldbank.org/en/country/angola",
+          "note": "Backing sustainable highland farming, water networks, and coastal adaptation."
+        },
+        {
+          "title": "WHO Angola Safe Water & Sanitation",
+          "url": "https://www.who.int/countries/ago",
+          "note": "Monitoring village boreholes and drought sanitation readiness."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Angola civic & scholarly review",
+        "es": "Abierto a revisión cívica en Angola",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Angola"
+      },
+      "status": "review_open"
+    }
+  }
+}

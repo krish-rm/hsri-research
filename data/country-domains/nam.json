@@ -1,0 +1,981 @@
+{
+  "iso": "NAM",
+  "countryName": "Namibia",
+  "countryTradition": {
+    "traditionLabel": {
+      "en": "CBNRM Conservancies, Namib Fog Nets & Oshana Bunds",
+      "es": "Reservas comunales CBNRM, redes de niebla y oshanas",
+      "ar": "محميات المجتمع CBNRM وشباك ضباب ناميب والأوشانا"
+    },
+    "era": "living",
+    "originRegion": {
+      "en": "Namibia",
+      "es": "Namibia",
+      "ar": "ناميبيا"
+    },
+    "originNote": {
+      "en": "Namibia unites constitutional community CBNRM conservancies, northern oshana flood bunds, and Gobabeb-UNAM solar fog research with NSA and WHO.",
+      "es": "Namibia une reservas comunales CBNRM, bordos de oshana al norte y ciencia solar-niebla Gobabeb-UNAM con NSA y OMS.",
+      "ar": "توحد ناميبيا محميات المجتمع الدستورية وسدود أوشانا الشمالية وأبحاث غوبابيب وجامعة ناميبيا مع هيئة الإحصاء والصحة."
+    },
+    "sources": [
+      {
+        "title": "Namibia Statistics Agency (NSA)",
+        "url": "https://nsa.org.na/",
+        "note": "Publishing census, regional household, rainfall-food security, and price tables."
+      },
+      {
+        "title": "University of Namibia (UNAM)",
+        "url": "https://www.unam.edu.na/",
+        "note": "Advancing desert fog-harvesting, solar energy, and Benguela marine research."
+      },
+      {
+        "title": "World Bank Namibia Country Profile",
+        "url": "https://www.worldbank.org/en/country/namibia",
+        "note": "Supporting climate adaptation, water security, and rural conservancy jobs."
+      },
+      {
+        "title": "WHO Namibia Health Overview",
+        "url": "https://www.who.int/countries/nam",
+        "note": "Coordinating off-grid clinic cold chains and rural safe-water health."
+      }
+    ]
+  },
+  "domains": {
+    "mysteries": {
+      "id": "nam-mysteries",
+      "door": "mysteries",
+      "icon": "chalkboard",
+      "doorTitle": {
+        "en": "Open Problems",
+        "es": "Problemas Abiertos",
+        "ar": "مشكلات مفتوحة"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "CBNRM Conservancies, Namib Fog Nets & Oshana Bunds",
+        "es": "Reservas comunales CBNRM, redes de niebla y oshanas",
+        "ar": "محميات المجتمع CBNRM وشباك ضباب ناميب والأوشانا"
+      },
+      "chipTitle": {
+        "en": "Verify Etosha-Cuvelai *oshana* & drought via NSA",
+        "es": "Validar crecidas Cuvelai, sequía y datos vía NSA",
+        "ar": "التحقق من فيضان كوفيلاي والجفاف عبر NSA"
+      },
+      "title": {
+        "en": "Cuvelai *Efundja*, Kunene & Arid Coast: stats first",
+        "es": "Crecidas Efundja, Kunene y costa árida: datos claros",
+        "ar": "فيضانات كوفيلاي وكونيني والجفاف: البيانات أولاً"
+      },
+      "summary": {
+        "en": "Sharp shifts between northern Cuvelai seasonal *efundja* floods and Kunene-Hardap multi-year droughts demand open baseline data.",
+        "es": "Cambios entre crecidas efundja en Cuvelai y sequías largas en Kunene y Hardap exigen datos regionales claros.",
+        "ar": "تستلزم التقلبات بين سيول كوفيلاي الموسمية والجفاف الطويل في كونيني وهارداب بياناتٍ واضحة وموثوقة."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Regional Coverage (2 of 4 baseline pillars tracked in Namibia); comprehensive empirical readiness awaits testing.",
+        "es": "Cobertura regional (2 de 4 pilares base observados en Namibia); la evaluación integral aguarda pruebas.",
+        "ar": "تغطية إقليمية (ركيزتان من أربع في ناميبيا)؛ والتقييم التجريبي الشامل ينتظر الدراسة الكاملة."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "discernment",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "NSA tables & UNAM hydro science paired with multilingual radio",
+          "es": "Tablas NSA y ciencia UNAM junto a radio en lenguas locales",
+          "ar": "جداول nsa.org.na وأبحاث UNAM مع الإذاعات المحلية"
+        },
+        "safeguardChecklistIdx": 2
+      },
+      "atlasRefs": [
+        "SC-06",
+        "SC-14"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto watches Oshana farmers check nsa.org.na rainfall-price tables alongside Oshiwambo radio water notices cleanly.",
+          "es": "Toto ve en Oshana contrastar cifras de lluvias y precios de nsa.org.na junto a boletines radiales en oshiwambo.",
+          "ar": "يشاهد توتو مزارعي أوشانا يطابقون نشرات nsa.org.na بمواعيد المياه في إذاعة الأوشيوامبو بدقة."
+        },
+        "totoLine": {
+          "en": "Toto: NSA release & UNAM gauge agreed cleanly.",
+          "es": "Toto: Nota NSA y aforo UNAM coincidieron.",
+          "ar": "توتو: تطابقت نشرة الإحصاء ومقياس جامعة ناميبيا."
+        },
+        "transcript": {
+          "en": "Toto watches Oshana farmers check nsa.org.na rainfall-price tables alongside Oshiwambo radio water notices cleanly.",
+          "es": "Toto ve en Oshana contrastar cifras de lluvias y precios de nsa.org.na junto a boletines radiales en oshiwambo.",
+          "ar": "يشاهد توتو مزارعي أوشانا يطابقون نشرات nsa.org.na بمواعيد المياه في إذاعة الأوشيوامبو بدقة."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Recycled flash-flood videos and false drought-aid alerts circulate down town chats before checking nsa.org.na.",
+          "es": "Videos reciclados de crecidas y avisos falsos de ayuda circulan por teléfonos antes de revisar nsa.org.na.",
+          "ar": "تنتشر مقاطع سيول قديمة وإعلانات مساعدة مزيفة عبر الهواتف قبل مراجعة nsa.org.na."
+        },
+        "transcript": {
+          "en": "Recycled flash-flood videos and false drought-aid alerts circulate down town chats before checking nsa.org.na.",
+          "es": "Videos reciclados de crecidas y avisos falsos de ayuda circulan por teléfonos antes de revisar nsa.org.na.",
+          "ar": "تنتشر مقاطع سيول قديمة وإعلانات مساعدة مزيفة عبر الهواتف قبل مراجعة nsa.org.na."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do Oshakati families, Kunene herders, and Walvis Bay fishers verify *oshana* flows, pastures, and prices calmly?",
+          "es": "¿Cómo confirman familias de Oshakati, pastores de Kunene y puertos de Walvis Bay flujos, pastos y precios?",
+          "ar": "كيف تتحقق أسر أوشاكاتي ورعاة كونيني وصيادو والفيس باي من السيول والمراعي والأسعار بهدوء؟"
+        },
+        "transcript": {
+          "en": "How do Oshakati families, Kunene herders, and Walvis Bay fishers verify *oshana* flows, pastures, and prices calmly?",
+          "es": "¿Cómo confirman familias de Oshakati, pastores de Kunene y puertos de Walvis Bay flujos, pastos y precios?",
+          "ar": "كيف تتحقق أسر أوشاكاتي ورعاة كونيني وصيادو والفيس باي من السيول والمراعي والأسعار بهدوء؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Anchor national census, regional food prices, and household surveys at nsa.org.na.",
+              "es": "Basar censos nacionales, precios regionales y encuestas de hogares en nsa.org.na.",
+              "ar": "الاعتماد في التعداد وأسعار الغذاء والمسوح الإقليمية على nsa.org.na."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Cross-verify desert climate-hydro research and clinic readiness via unam.edu.na and who.int/countries/nam.",
+              "es": "Contrastar ciencia climática del desierto y red clínica en unam.edu.na y who.int/countries/nam.",
+              "ar": "مطابقة أبحاث المناخ الصحراوي وجاهزية العيادات عبر unam.edu.na ومنظمة الصحة."
+            },
+            "light": "Wisdom",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Pair regional radio bulletins in Oshiwambo, Otjiherero, Khoekhoegowab, Rukwangali, Silozi, Afrikaans, and English.",
+              "es": "Mantener radio regional en oshiwambo, otjiherero, khoekhoegowab, rukwangali, silozi, afrikáans e inglés.",
+              "ar": "حفظ البث الإذاعي بالأوشيوامبو والأوتجيهيريرو والخويخو والروكوانغالي والسيلوزي والإنجليزية."
+            },
+            "light": "Foresight",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Open nsa.org.na bulletins joined with UNAM environmental data and multilingual radio calm flood and drought rumors fast.",
+          "es": "Boletines abiertos de nsa.org.na junto a datos UNAM y radio multilingüe despejan rumores de inundación o sequía.",
+          "ar": "تبدد نشرات nsa.org.na المفتوحة مع بيانات UNAM والإذاعات متعددة اللغات شائعات الفيضان والجفاف سريعاً."
+        },
+        "actionCardTitle": {
+          "en": "Check nsa.org.na stats & UNAM climate notes",
+          "es": "Consulta nsa.org.na y estudios UNAM",
+          "ar": "تحقق من إحصاءات nsa.org.na وأبحاث جامعة ناميبيا"
+        },
+        "actionCardStep": {
+          "en": "Verify regional consumer prices and census indicators on nsa.org.na alongside UNAM and WHO Namibia updates.",
+          "es": "Verifica precios y censos en nsa.org.na junto a boletines UNAM y who.int/countries/nam.",
+          "ar": "تحقق من الأسعار ومؤشرات التعداد عبر nsa.org.na وتحديثات جامعة ناميبيا والصحة."
+        },
+        "pledgeLabel": {
+          "en": "I'll verify floods & prices at nsa.org.na first",
+          "es": "Confirmaré datos en nsa.org.na antes de reenviar",
+          "ar": "سأتحقق من السيول والأسعار في nsa.org.na أولاً"
+        },
+        "transcript": {
+          "en": "Open nsa.org.na bulletins joined with UNAM environmental data and multilingual radio calm flood and drought rumors fast.",
+          "es": "Boletines abiertos de nsa.org.na junto a datos UNAM y radio multilingüe despejan rumores de inundación o sequía.",
+          "ar": "تبدد نشرات nsa.org.na المفتوحة مع بيانات UNAM والإذاعات متعددة اللغات شائعات الفيضان والجفاف سريعاً."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Namibia Statistics Agency regional offices, UNAM arid-zone stations, and town radios inform communities today.",
+          "es": "Oficinas regionales de NSA, estaciones UNAM y radios comunitarias informan hoy en todo el país.",
+          "ar": "تعمل مكاتب وكالة الإحصاء ومحطات جامعة ناميبيا والإذاعات الإقليمية لخدمة الجميع اليوم."
+        },
+        "observedMetric": null,
+        "source": "NSA Regional Releases & Prices",
+        "sourceUrl": "https://nsa.org.na/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "NSA Regional Releases & Prices",
+          "url": "https://nsa.org.na/",
+          "note": "Publishing census tables, regional food inflation, and household data."
+        },
+        {
+          "title": "UNAM Arid & Marine Research",
+          "url": "https://www.unam.edu.na/",
+          "note": "Supporting Namib fog science, Benguela oceanography, and field stations."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Namibia civic & scholarly review",
+        "es": "Abierto a revisión cívica en Namibia",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Namibia"
+      },
+      "status": "review_open"
+    },
+    "gadgets": {
+      "id": "nam-gadgets",
+      "door": "gadgets",
+      "icon": "pocket",
+      "doorTitle": {
+        "en": "Everyday Technologies",
+        "es": "Tecnologías Cotidianas",
+        "ar": "تقنيات يومية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "CBNRM Conservancies, Namib Fog Nets & Oshana Bunds",
+        "es": "Reservas comunales CBNRM, redes de niebla y oshanas",
+        "ar": "محميات المجتمع CBNRM وشباك ضباب ناميب والأوشانا"
+      },
+      "chipTitle": {
+        "en": "Keep clinic solar, NAD cash & fog-water nets",
+        "es": "Solar clínico, efectivo NAD y redes de niebla",
+        "ar": "بقاء شمسية العيادات ونقد NAD وشباك الضباب"
+      },
+      "title": {
+        "en": "Solar Clinics, NAD Cash & *Oshigandhi*: reliable",
+        "es": "Clínicas solares, dólar NAD y silos oshigandhi: firmes",
+        "ar": "عيادات شمسية ونقد الدولار وصوامع الدخن: صمود"
+      },
+      "summary": {
+        "en": "Vast distances between Tsumkwe, Kunene outposts, and coastal towns make solar vaccine coolers and NAD notes essential.",
+        "es": "Grandes distancias entre Tsumkwe, puestos de Kunene y la costa hacen vitales neveras solares y billetes NAD.",
+        "ar": "تجعل المسافات الشاسعة بين تسومكوي وكونيني والساحل ثلاجات اللقاحات الشمسية وأوراق NAD أساسيةً."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Off-grid clinic solar cold rooms, Namibian Dollar banknotes, woven *oshigandhi* grain silos, and fog-mesh wells work cleanly offline.",
+        "es": "Cámaras solares clínicas, billetes dólar NAD, silos oshigandhi y mallas de niebla operan sin conexión continua.",
+        "ar": "تعمل غرف التبريد الشمسية وأوراق الدولار الناميبي وصوامع الدخن التقليدية وشباك الضباب دون اتصالٍ دائم."
+      },
+      "shadowTag": "Dependence",
+      "binding": {
+        "primary": "t_half",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "Off-grid clinic solar, NAD notes & fog-mesh water capture",
+          "es": "Solar en postas remotas, efectivo NAD y captación de niebla",
+          "ar": "شمسية العيادات البعيدة ونقد NAD وشباك حصاد الضباب"
+        },
+        "safeguardChecklistIdx": 0
+      },
+      "atlasRefs": [
+        "SC-19",
+        "SC-20"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto watches Topnaar villagers along the Kuiseb River fill drinking tanks cleanly from woven Namib coastal fog-mesh nets.",
+          "es": "Toto observa a familias topnaar junto al río Kuiseb llenar depósitos con agua pura de redes atrapaniebla.",
+          "ar": "يشاهد توتو أهالي توبنار قرب نهر كويسب يملأون الخزانات بمياهٍ نقية من شباك حصد ضباب ناميب."
+        },
+        "totoLine": {
+          "en": "Toto: Fog-mesh net & clinic solar fridge held.",
+          "es": "Toto: Red atrapaniebla y frío clínico resistieron.",
+          "ar": "توتو: واصلت شبكة الضباب وثلاجة العيادة العمل بثبات."
+        },
+        "transcript": {
+          "en": "Toto watches Topnaar villagers along the Kuiseb River fill drinking tanks cleanly from woven Namib coastal fog-mesh nets.",
+          "es": "Toto observa a familias topnaar junto al río Kuiseb llenar depósitos con agua pura de redes atrapaniebla.",
+          "ar": "يشاهد توتو أهالي توبنار قرب نهر كويسب يملأون الخزانات بمياهٍ نقية من شباك حصد ضباب ناميب."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Dust-storm relay blackouts and long desert road breaks cut digital pay apps cleanly off from distant cattle posts.",
+          "es": "Tormentas de arena o cortes de enlace desconectan pagos digitales de puestos ganaderos y reservas lejanas.",
+          "ar": "تقطع عواصف الغبار أو تعطل الأبراج تطبيقاتِ الدفع عن المواقع الرعوية والمناطق البعيدة."
+        },
+        "transcript": {
+          "en": "Dust-storm relay blackouts and long desert road breaks cut digital pay apps cleanly off from distant cattle posts.",
+          "es": "Tormentas de arena o cortes de enlace desconectan pagos digitales de puestos ganaderos y reservas lejanas.",
+          "ar": "تقطع عواصف الغبار أو تعطل الأبراج تطبيقاتِ الدفع عن المواقع الرعوية والمناطق البعيدة."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do Zambezi flood camps, Kunene desert clinics, and Kavango farm towns keep water, grain, and vaccines dependable?",
+          "es": "¿Cómo aseguran campamentos del Zambeze, clínicas de Kunene y Kavango agua, grano y vacunas constantes?",
+          "ar": "كيف تضمن مناطق زمبيزي وعيادات كونيني وكافانغو المياه والحبوب واللقاحات باستمرار؟"
+        },
+        "transcript": {
+          "en": "How do Zambezi flood camps, Kunene desert clinics, and Kavango farm towns keep water, grain, and vaccines dependable?",
+          "es": "¿Cómo aseguran campamentos del Zambeze, clínicas de Kunene y Kavango agua, grano y vacunas constantes?",
+          "ar": "كيف تضمن مناطق زمبيزي وعيادات كونيني وكافانغو المياه والحبوب واللقاحات باستمرار؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Maintain independent solar-battery clinic cold chains and mini-grids in remote settlements like Tsumkwe and Gam.",
+              "es": "Sostener frío vacunal solar independiente y minirredes en asentamientos remotos como Tsumkwe y Gam.",
+              "ar": "صون سلاسل التبريد الشمسية المستقلة والشبكات الصغيرة في تسومكوي وغام والمناطق النائية."
+            },
+            "light": "Capability",
+            "shadow": "Control"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Keep Namibian Dollar (NAD) cash and paper health passports accepted alongside mobile wallets across towns.",
+              "es": "Mantener billetes dólar namibio (NAD) y cartillas impresas válidos junto a pagos móviles en todo el país.",
+              "ar": "إبقاء أوراق الدولار الناميبي NAD ودفاتر الصحة الورقية مقبولةً مع المحافظ الهاتفية."
+            },
+            "light": "Fairness",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Scale solar borehole desalination, Gobabeb fog-capture nets, and elevated *oshigandhi* pearl-millet granaries.",
+              "es": "Ampliar bombas solares desalinizadoras, redes de niebla tipo Gobabeb y silos elevados oshigandhi para mahangu.",
+              "ar": "توسيع تحلية الآبار الشمسية وشباك الضباب وصوامع الدخن المرتفعة أوشيغاندهي."
+            },
+            "light": "Foresight",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Autonomous solar clinics paired with NAD cash, fog-mesh water nets, and elevated millet silos defeat long desert blackouts.",
+          "es": "Clínicas solares autónomas junto a efectivo NAD, mallas de niebla y silos oshigandhi vencen cualquier aislamiento.",
+          "ar": "تتغلب العيادات الشمسية المستقلة مع نقد NAD وشباك الضباب وصوامع الدخن على العزلة والانقطاعات."
+        },
+        "actionCardTitle": {
+          "en": "Keep paper health card, NAD cash & fog-water care",
+          "es": "Conserva cartilla de salud, efectivo NAD y agua segura",
+          "ar": "احتفظ بدفتر الصحة ونقد NAD ورعاية شباك الضباب"
+        },
+        "actionCardStep": {
+          "en": "Check rural energy and water access at nsa.org.na alongside clinic readiness on who.int/countries/nam.",
+          "es": "Consulta energía rural y agua en nsa.org.na junto a frío clínico en who.int/countries/nam.",
+          "ar": "راجع إحصاءات الطاقة والمياه في nsa.org.na وجاهزية العيادات في who.int/countries/nam."
+        },
+        "pledgeLabel": {
+          "en": "I'll back remote solar mini-grids & water nets",
+          "es": "Apoyaré minirredes solares remotas y redes de niebla",
+          "ar": "سأدعم الشبكات الشمسية البعيدة وشباك الضباب"
+        },
+        "transcript": {
+          "en": "Autonomous solar clinics paired with NAD cash, fog-mesh water nets, and elevated millet silos defeat long desert blackouts.",
+          "es": "Clínicas solares autónomas junto a efectivo NAD, mallas de niebla y silos oshigandhi vencen cualquier aislamiento.",
+          "ar": "تتغلب العيادات الشمسية المستقلة مع نقد NAD وشباك الضباب وصوامع الدخن على العزلة والانقطاعات."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Tsumkwe solar mini-grids, Gobabeb fog harvesters, *oshigandhi* granaries, and WHO rural clinic coolers run today.",
+          "es": "Minirredes solares en Tsumkwe, colectores de Gobabeb, silos oshigandhi y frío clínico OMS funcionan hoy.",
+          "ar": "تعمل الشبكات الشمسية في تسومكوي وشباك غوبابيب وصوامع الدخن وثلاجات العيادات اليوم."
+        },
+        "observedMetric": null,
+        "source": "UNAM & Gobabeb Fog-Solar Applied Science",
+        "sourceUrl": "https://www.unam.edu.na/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "UNAM & Gobabeb Fog-Solar Applied Science",
+          "url": "https://www.unam.edu.na/",
+          "note": "Advancing off-grid solar engineering and desert fog-water collection."
+        },
+        {
+          "title": "WHO Namibia Rural Health Cold Chains",
+          "url": "https://www.who.int/countries/nam",
+          "note": "Supporting reliable vaccine refrigeration across sparsely populated regions."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Namibia civic & scholarly review",
+        "es": "Abierto a revisión cívica en Namibia",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Namibia"
+      },
+      "status": "review_open"
+    },
+    "epic": {
+      "id": "nam-epic",
+      "door": "epic",
+      "icon": "eye",
+      "doorTitle": {
+        "en": "Transformative Powers",
+        "es": "Poderes Transformadores",
+        "ar": "قدرات تحولية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "CBNRM Conservancies, Namib Fog Nets & Oshana Bunds",
+        "es": "Reservas comunales CBNRM, redes de niebla y oshanas",
+        "ar": "محميات المجتمع CBNRM وشباك ضباب ناميب والأوشانا"
+      },
+      "chipTitle": {
+        "en": "Join UNAM science, CBNRM jobs & solar crafts",
+        "es": "Unir ciencia UNAM, reservas CBNRM y solar rural",
+        "ar": "ربط علوم جامعة ناميبيا ووظائف CBNRM والمهارات"
+      },
+      "title": {
+        "en": "CBNRM Conservancies, UNAM Labs & *!Nara* Guilds: grow",
+        "es": "Reservas CBNRM, laboratorios UNAM y gremios !Nara: auge",
+        "ar": "محميات المجتمع ومختبرات جامعة ناميبيا ونارا: نمو"
+      },
+      "summary": {
+        "en": "Namibia links UNAM green-engineering labs with rural CBNRM conservancy lodges, !Nara melon harvesters, and women's marula co-ops.",
+        "es": "Namibia enlaza laboratorios UNAM con reservas comunales CBNRM, cosechadoras de melón !nara y cooperativas de marula.",
+        "ar": "تصل ناميبيا مختبرات جامعة ناميبيا بمحميات المجتمع CBNRM وحصّادي بطيخ نارا وتعاونيات زيت المارولا."
+      },
+      "honestyLabel": "Possible soon",
+      "honestyNote": {
+        "en": "Regional Coverage (2 of 4 baseline pillars); clear multilingual appeals and conservancy eco-solar craft spread fair local income.",
+        "es": "Cobertura regional (2 de 4 pilares); apelación clara en lenguas locales y oficio eco-solar amplían ingresos rurales.",
+        "ar": "تغطية إقليمية (ركيزتان من أربع)؛ وتدعم مراجعة التظلم باللغات المحلية والمهارات الشمسية الدخلَ الريفي."
+      },
+      "shadowTag": "Control",
+      "binding": {
+        "primary": "p8_post_labor",
+        "secondary": "governance",
+        "dependencyLabel": {
+          "en": "Readable multilingual appeals plus UNAM solar & conservancy skills",
+          "es": "Apelación clara en lenguas locales más formación solar UNAM-CBNRM",
+          "ar": "مراجعة واضحة باللغات المحلية مع مهارات الطاقة الشمسية والمحميات"
+        },
+        "safeguardChecklistIdx": 4
+      },
+      "atlasRefs": [
+        "SC-09",
+        "SC-12"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto watches north-central women's co-op press pure marula kernel oil on solar-assisted presses with transparent weight tags.",
+          "es": "Toto ve en el norte prensar aceite puro de marula con prensas solares y etiquetas claras de peso justo.",
+          "ar": "يشاهد توتو تعاونيةً نسائية في الشمال تعصر زيت المارولا الصافي بمكابس شمسية وبملصقات وزن شفافة."
+        },
+        "totoLine": {
+          "en": "Toto: Solar marula press kept fair share at home.",
+          "es": "Toto: Prensa solar de marula dejó valor justo local.",
+          "ar": "توتو: حفظت معصرة المارولا الشمسية العائد العادل."
+        },
+        "transcript": {
+          "en": "Toto watches north-central women's co-op press pure marula kernel oil on solar-assisted presses with transparent weight tags.",
+          "es": "Toto ve en el norte prensar aceite puro de marula con prensas solares y etiquetas claras de peso justo.",
+          "ar": "يشاهد توتو تعاونيةً نسائية في الشمال تعصر زيت المارولا الصافي بمكابس شمسية وبملصقات وزن شفافة."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Automated permit portals and sudden urban courier bans lock small rural co-ops out without plain explanations or human review.",
+          "es": "Portales automáticos de permisos y bloqueos súbitos excluyen a pequeñas cooperativas sin explicación ni revisión humana.",
+          "ar": "تستبعد بوابات التراخيص الآلية والحظر المفاجئ التعاونيات الصغيرة دون شرحٍ مبسط أو مراجعة بشرية."
+        },
+        "transcript": {
+          "en": "Automated permit portals and sudden urban courier bans lock small rural co-ops out without plain explanations or human review.",
+          "es": "Portales automáticos de permisos y bloqueos súbitos excluyen a pequeñas cooperativas sin explicación ni revisión humana.",
+          "ar": "تستبعد بوابات التراخيص الآلية والحظر المفاجئ التعاونيات الصغيرة دون شرحٍ مبسط أو مراجعة بشرية."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How can Namibia unite UNAM marine-solar engineers, CBNRM rangers, marula oil guilds, and readable worker safeguards?",
+          "es": "¿Cómo une Namibia ingenieros UNAM, guardas CBNRM, cooperativas de marula y salvaguardas claras para trabajadores?",
+          "ar": "كيف توحد ناميبيا مهندسي جامعة ناميبيا وحماة محميات CBNRM وتعاونيات المارولا وضمانات العاملين؟"
+        },
+        "transcript": {
+          "en": "How can Namibia unite UNAM marine-solar engineers, CBNRM rangers, marula oil guilds, and readable worker safeguards?",
+          "es": "¿Cómo une Namibia ingenieros UNAM, guardas CBNRM, cooperativas de marula y salvaguardas claras para trabajadores?",
+          "ar": "كيف توحد ناميبيا مهندسي جامعة ناميبيا وحماة محميات CBNRM وتعاونيات المارولا وضمانات العاملين؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Expand vocational training in solar borehole maintenance, cold-pressed marula oil, and Benguela marine monitoring.",
+              "es": "Ampliar formación técnica en bombas solares, prensa fría de marula y monitoreo marino en Benguela.",
+              "ar": "توسيع التدريب في صيانة الآبار الشمسية وعصر زيت المارولا ومراقبة بحر بنغيلا."
+            },
+            "light": "Capability",
+            "shadow": "Power"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Ensure plain human appeals in English, Oshiwambo, Otjiherero, Khoekhoegowab, and Rukwangali in portals and loans.",
+              "es": "Garantizar apelación clara en inglés, oshiwambo, otjiherero, khoekhoegowab y rukwangali en portales y créditos.",
+              "ar": "ضمان التظلم المفهوم بالإنجليزية والأوشيوامبو والأوتجيهيريرو والخويخو والروكوانغالي في القروض والبوابات."
+            },
+            "light": "Clarity",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Back CBNRM communal conservancies, Topnaar !nara melon collectives, and women's basket-oil guilds directly.",
+              "es": "Respaldar directamente reservas comunales CBNRM, cosechas !nara topnaar y gremios femeninos de aceite y cestería.",
+              "ar": "دعم محميات المجتمع CBNRM وتعاونيات بطيخ نارا وتعاونيات الزيت والسلال النسائية مباشرة."
+            },
+            "light": "Fairness",
+            "shadow": "Truth"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "UNAM clean-tech training joined with readable local appeals keeps CBNRM tourism and marula oil earnings inside villages.",
+          "es": "Formación UNAM en tecnología limpia junto a apelaciones locales claras deja ingresos CBNRM y de marula en aldeas.",
+          "ar": "يبقي اقتران تدريب جامعة ناميبيا بوضوح التظلم المحلي عوائدَ المحميات والمارولا داخل القرى."
+        },
+        "actionCardTitle": {
+          "en": "Back local-language appeals & CBNRM co-ops",
+          "es": "Apoya apelación en lenguas locales y reservas CBNRM",
+          "ar": "ادعم وضوح التظلم المحلي وتعاونيات المحميات"
+        },
+        "actionCardStep": {
+          "en": "Explore national employment, youth skills, and conservancy gains at worldbank.org/en/country/namibia and unam.edu.na.",
+          "es": "Consulta empleo juvenil y desarrollo de reservas en worldbank.org/en/country/namibia y unam.edu.na.",
+          "ar": "استكشف تقارير العمل والمهارات والمحميات في موقع البنك الدولي وجامعة ناميبيا."
+        },
+        "pledgeLabel": {
+          "en": "I'll back UNAM solar skills & women marula co-ops",
+          "es": "Apoyaré formación solar UNAM y cooperativas marula",
+          "ar": "سأدعم مهارات الطاقة بجامعة ناميبيا وتعاونيات المارولا"
+        },
+        "transcript": {
+          "en": "UNAM clean-tech training joined with readable local appeals keeps CBNRM tourism and marula oil earnings inside villages.",
+          "es": "Formación UNAM en tecnología limpia junto a apelaciones locales claras deja ingresos CBNRM y de marula en aldeas.",
+          "ar": "يبقي اقتران تدريب جامعة ناميبيا بوضوح التظلم المحلي عوائدَ المحميات والمارولا داخل القرى."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Possible soon",
+        "reason": {
+          "en": "Over eighty registered CBNRM communal conservancies, UNAM engineering campuses, and northern marula guilds operate today.",
+          "es": "Más de ochenta reservas comunales CBNRM, campus UNAM y gremios de marula en el norte operan hoy.",
+          "ar": "تعمل أكثر من ثمانين محميةً مجتمعية وكليات جامعة ناميبيا وتعاونيات المارولا في الشمال اليوم."
+        },
+        "observedMetric": null,
+        "source": "World Bank Namibia Jobs & Resilience",
+        "sourceUrl": "https://www.worldbank.org/en/country/namibia",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "World Bank Namibia Jobs & Resilience",
+          "url": "https://www.worldbank.org/en/country/namibia",
+          "note": "Tracking youth employment, green skills, and community nature enterprises."
+        },
+        {
+          "title": "UNAM Engineering & Community Extension",
+          "url": "https://www.unam.edu.na/",
+          "note": "Training Namibian technicians in solar, water, and rural product standards."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Namibia civic & scholarly review",
+        "es": "Abierto a revisión cívica en Namibia",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Namibia"
+      },
+      "status": "review_open"
+    },
+    "movie": {
+      "id": "nam-movie",
+      "door": "movie",
+      "icon": "frame",
+      "doorTitle": {
+        "en": "Culture & Creativity",
+        "es": "Cultura y Creatividad",
+        "ar": "الثقافة والإبداع"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "CBNRM Conservancies, Namib Fog Nets & Oshana Bunds",
+        "es": "Reservas comunales CBNRM, redes de niebla y oshanas",
+        "ar": "محميات المجتمع CBNRM وشباك ضباب ناميب والأوشانا"
+      },
+      "chipTitle": {
+        "en": "Credit /Ui-//aes lore, *iimbale* baskets & tongues",
+        "es": "Citar /Ui-//aes, cestería iimbale y lenguas locales",
+        "ar": "نسبة نقوش أوي آيس وسلال إيمبالي واللغات"
+      },
+      "title": {
+        "en": "/Ui-//aes Heritage, *Iimbale* & Oral Lore: credited",
+        "es": "Patrimonio /Ui-//aes, cestería iimbale y cantos: cita",
+        "ar": "تراث أوي آيس وسلال إيمبالي والتاريخ الشفهي: توثيق"
+      },
+      "summary": {
+        "en": "Kunene's /Ui-//aes (Twyfelfontein) rock engravings, Oshiwambo *iimbale* palm baskets, and San-Nama-Herero stories honor many tongues.",
+        "es": "Grabados de /Ui-//aes en Kunene, cestos iimbale de palma y relatos san-nama-herero celebran lenguas diversas.",
+        "ar": "تجسد نقوش أوي آيس الصخرية في كونيني وسلال إيمبالي وأدب السان والناما والهيريرو تعدديةَ اللغات الحية."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Naming exact Kunene rock-art custodians, Oshana basket weavers, and mother-tongue elders prevents uncredited copying.",
+        "es": "Citar guardianes de /Ui-//aes en Kunene, tejedoras de Oshana y lenguas maternas evita copias sin reconocimiento.",
+        "ar": "يمنع ذكر حماة نقوش كونيني ونساجات أوشانا ورواة اللغات الأم النسخَ دون نسبةٍ واضحة."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "governance",
+        "secondary": "discernment",
+        "dependencyLabel": {
+          "en": "Offline books in mother tongues plus exact conservancy attribution",
+          "es": "Libros escolares en lenguas maternas con crédito exacto por comunidad",
+          "ar": "كتيبات مفتوحة باللغات الأم مع نسبة المحميات والحرف بدقة"
+        },
+        "safeguardChecklistIdx": 3
+      },
+      "atlasRefs": [
+        "SC-16",
+        "SC-17"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto watches Oshana women weave tight makalani-palm *iimbale* baskets dyed with birdplum bark while tagging their guild name.",
+          "es": "Toto ve en Oshana tejer cestos iimbale con palma makalani y tinte natural registrando con orgullo su gremio local.",
+          "ar": "يشاهد توتو نساجاتٍ في أوشانا يجدلن سلال إيمبالي من سعف الماكالاني بأصباغٍ طبيعية مع توثيق اسمهن."
+        },
+        "totoLine": {
+          "en": "Toto: Basket guild & click-language lore honored.",
+          "es": "Toto: Gremio de cestería y lenguas conservaron cita.",
+          "ar": "توتو: حُفظ توثيق نقابة السلال واللغات المحلية."
+        },
+        "transcript": {
+          "en": "Toto watches Oshana women weave tight makalani-palm *iimbale* baskets dyed with birdplum bark while tagging their guild name.",
+          "es": "Toto ve en Oshana tejer cestos iimbale con palma makalani y tinte natural registrando con orgullo su gremio local.",
+          "ar": "يشاهد توتو نساجاتٍ في أوشانا يجدلن سلال إيمبالي من سعف الماكالاني بأصباغٍ طبيعية مع توثيق اسمهن."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Automated art tools imitate /Ui-//aes rock silhouettes, San beadwork, and Herero dresses while erasing community guardians.",
+          "es": "Generadores imitan siluetas rupestres de /Ui-//aes, cuentas san y trajes herero borrando a sus comunidades custodias.",
+          "ar": "تستنسخ أدوات الرسم رسومَ أوي آيس الصخرية وخرز السان وأزياء الهيريرو دون ذكر الجماعات الراعية."
+        },
+        "transcript": {
+          "en": "Automated art tools imitate /Ui-//aes rock silhouettes, San beadwork, and Herero dresses while erasing community guardians.",
+          "es": "Generadores imitan siluetas rupestres de /Ui-//aes, cuentas san y trajes herero borrando a sus comunidades custodias.",
+          "ar": "تستنسخ أدوات الرسم رسومَ أوي آيس الصخرية وخرز السان وأزياء الهيريرو دون ذكر الجماعات الراعية."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How can Namibia safeguard /Ui-//aes rock heritage, Oshiwambo *iimbale* weaving, and living San, Nama, and Herero languages?",
+          "es": "¿Cómo protege Namibia el arte rupestre de /Ui-//aes, la cestería iimbale y las lenguas vivas san, nama y herero?",
+          "ar": "كيف تصون ناميبيا نقوش أوي آيس الصخرية وسلال إيمبالي ولغات السان والناما والهيريرو الحية؟"
+        },
+        "transcript": {
+          "en": "How can Namibia safeguard /Ui-//aes rock heritage, Oshiwambo *iimbale* weaving, and living San, Nama, and Herero languages?",
+          "es": "¿Cómo protege Namibia el arte rupestre de /Ui-//aes, la cestería iimbale y las lenguas vivas san, nama y herero?",
+          "ar": "كيف تصون ناميبيا نقوش أوي آيس الصخرية وسلال إيمبالي ولغات السان والناما والهيريرو الحية؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Credit exact conservancies and makers—/Ui-//aes Kunene guides, Oshana iimbale, Ju/'hoansi Nyae Nyae, Topnaar Kuiseb.",
+              "es": "Citar custodios y gremios —guías de /Ui-//aes, iimbale de Oshana, Nyae Nyae ju/'hoansi y topnaar del Kuiseb—.",
+              "ar": "توثيق الحماة والحرف بدقة — مرشدو أوي آيس، سلال أوشانا، نياعي نياعي، وتوبنار كويسب."
+            },
+            "light": "Wisdom",
+            "shadow": "Control"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Keep offline mother-tongue readers open across Oshiwambo, Otjiherero, Khoekhoegowab, Rukwangali, Silozi, and San.",
+              "es": "Mantener lectores escolares en oshiwambo, otjiherero, khoekhoegowab, rukwangali, silozi y lenguas san.",
+              "ar": "إتاحة القراءة المدرسية دون إنترنت بالأوشيوامبو والأوتجيهيريرو والخويخو والروكوانغالي والسيلوزي والسان."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Preserve regional community museums, living craft cooperatives, and UNAM oral-language archives openly.",
+              "es": "Sostener museos comunales regionales, cooperativas artesanales y archivos lingüísticos abiertos de UNAM.",
+              "ar": "دعم المتاحف الإقليمية وتعاونيات الحرف وأرشيفات اللغات المفتوحة في جامعة ناميبيا."
+            },
+            "light": "Fairness",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Community custodian credits paired with offline mother-tongue school primers protect Namibia's rock art, craft, and click tongues.",
+          "es": "Crédito a guardianes locales junto a libros en lenguas maternas resguarda arte rupestre, cestería y voces vivas.",
+          "ar": "يحمي توثيق الحماة مع الكتيبات المدرسية باللغات الأم نقوش ناميبيا الصخرية وحرفها ولغاتها."
+        },
+        "actionCardTitle": {
+          "en": "Credit /Ui-//aes custodians & local languages",
+          "es": "Cita custodios de /Ui-//aes y lenguas namibias",
+          "ar": "انسب تراث أوي آيس واللغات لأهلها"
+        },
+        "actionCardStep": {
+          "en": "Explore national school and language demographics at nsa.org.na alongside UNAM heritage departments at unam.edu.na.",
+          "es": "Consulta educación y lenguas en nsa.org.na junto a archivos académicos en unam.edu.na.",
+          "ar": "استكشف إحصاءات التعليم واللغات في nsa.org.na وأقسام التراث في unam.edu.na."
+        },
+        "pledgeLabel": {
+          "en": "I'll credit Namibian custodians & mother tongues",
+          "es": "Citaré guardianes locales y lenguas maternas",
+          "ar": "سأنسب التراث لحماته ولغاته الأم"
+        },
+        "transcript": {
+          "en": "Community custodian credits paired with offline mother-tongue school primers protect Namibia's rock art, craft, and click tongues.",
+          "es": "Crédito a guardianes locales junto a libros en lenguas maternas resguarda arte rupestre, cestería y voces vivas.",
+          "ar": "يحمي توثيق الحماة مع الكتيبات المدرسية باللغات الأم نقوش ناميبيا الصخرية وحرفها ولغاتها."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Kunene rock-art community guides, Nyae Nyae mother-tongue schools, and UNAM language researchers collaborate today.",
+          "es": "Guías comunales de Kunene, escuelas maternas de Nyae Nyae e investigadores lingüísticos de UNAM enseñan hoy.",
+          "ar": "يعمل مرشدو كونيني ومدارس نياعي نياعي باللغات الأم وباحثو اللغات في جامعة ناميبيا بنشاط اليوم."
+        },
+        "observedMetric": null,
+        "source": "NSA National Language & Literacy Tables",
+        "sourceUrl": "https://nsa.org.na/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "NSA National Language & Literacy Tables",
+          "url": "https://nsa.org.na/",
+          "note": "Publishing regional mother-tongue households and literacy statistics."
+        },
+        {
+          "title": "UNAM Humanities & Oral Archives",
+          "url": "https://www.unam.edu.na/",
+          "note": "Documenting Namibian languages, oral literature, and living craft traditions."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Namibia civic & scholarly review",
+        "es": "Abierto a revisión cívica en Namibia",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Namibia"
+      },
+      "status": "review_open"
+    },
+    "world": {
+      "id": "nam-world",
+      "door": "world",
+      "icon": "lamp",
+      "doorTitle": {
+        "en": "Public Good",
+        "es": "Bien Público",
+        "ar": "الصالح العام"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "CBNRM Conservancies, Namib Fog Nets & Oshana Bunds",
+        "es": "Reservas comunales CBNRM, redes de niebla y oshanas",
+        "ar": "محميات المجتمع CBNRM وشباك ضباب ناميب والأوشانا"
+      },
+      "chipTitle": {
+        "en": "Guard CBNRM wildlife corridors, *oshana* & ocean",
+        "es": "Cuidar corredores CBNRM, oshanas y el Benguela",
+        "ar": "حماية ممرات المحميات والأوشانا وبحر بنغيلا"
+      },
+      "title": {
+        "en": "CBNRM Corridors, *Oshana* Pans & Benguela: balanced",
+        "es": "Corredores CBNRM, cubetas oshana y Benguela: vivo",
+        "ar": "ممرات المحميات وأحواض أوشانا وبنغيلا: توازن"
+      },
+      "summary": {
+        "en": "Namibia's constitutional communal conservancies shield desert elephants alongside northern *oshana* wetlands and Benguela fish.",
+        "es": "Las reservas comunales constitucionales protegen elefantes del desierto junto a humedales oshana y el mar de Benguela.",
+        "ar": "تصون المحميات المجتمعية الدستورية الفيلةَ الصحراوية بجانب أهوار أوشانا الشمالية ومصايد بنغيلا."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Village-managed waterpoints separating elephant trails from grain stores plus Benguela catch limits safeguard livelihoods cleanly.",
+        "es": "Puntos de agua comunales que evitan conflictos con elefantes junto a cuotas en Benguela protegen campos y mares.",
+        "ar": "تحفظ نقاط المياه المجتمعية العازلة لممرات الفيلة وحصص صيد بنغيلا المحاصيلَ والمصايد بسلام."
+      },
+      "shadowTag": "Dependence",
+      "binding": {
+        "primary": "infrastructure",
+        "secondary": "discernment",
+        "dependencyLabel": {
+          "en": "CBNRM wildlife-water corridors, *oshana* pans & Benguela sea",
+          "es": "Corredores comunales CBNRM, humedales oshana y mar Benguela",
+          "ar": "ممرات محميات المجتمع وأحواض أوشانا وبحر بنغيلا"
+        },
+        "safeguardChecklistIdx": 1
+      },
+      "atlasRefs": [
+        "SC-14",
+        "SC-18"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto watches community game guards log clean water levels at a solar-pumped borehole built outside Kunene village gardens.",
+          "es": "Toto ve a guardas comunales anotar el nivel de agua junto a un pozo solar apartado de huertos en Kunene.",
+          "ar": "يشاهد توتو حماةَ محميةٍ يسجلون منسوب الماء عند بئرٍ شمسيٍ مخصص بعيداً عن مزارع قرية كونيني."
+        },
+        "totoLine": {
+          "en": "Toto: Solar wildlife waterpoint protected village crops.",
+          "es": "Toto: Pozo solar de fauna protegió huertos locales.",
+          "ar": "توتو: حمت بئر المحمية الشمسية محاصيل القرية."
+        },
+        "transcript": {
+          "en": "Toto watches community game guards log clean water levels at a solar-pumped borehole built outside Kunene village gardens.",
+          "es": "Toto ve a guardas comunales anotar el nivel de agua junto a un pozo solar apartado de huertos en Kunene.",
+          "ar": "يشاهد توتو حماةَ محميةٍ يسجلون منسوب الماء عند بئرٍ شمسيٍ مخصص بعيداً عن مزارع قرية كونيني."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Severe multi-year drought and heavy coastal trawling pressure *oshana* fish pans, dryland grazers, and Benguela sardines together.",
+          "es": "Sequías prolongadas y sobrepesca presionan charcas oshana, pastizales áridos y reservas marinas de Benguela.",
+          "ar": "يضغط الجفاف المتكرر والصيد المفرط على برك أوشانا والمراعي الجافة وأسماك بنغيلا معاً."
+        },
+        "transcript": {
+          "en": "Severe multi-year drought and heavy coastal trawling pressure *oshana* fish pans, dryland grazers, and Benguela sardines together.",
+          "es": "Sequías prolongadas y sobrepesca presionan charcas oshana, pastizales áridos y reservas marinas de Benguela.",
+          "ar": "يضغط الجفاف المتكرر والصيد المفرط على برك أوشانا والمراعي الجافة وأسماك بنغيلا معاً."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How can Namibia protect communal CBNRM wildlife corridors, *oshana* seasonal wetlands, and Benguela coastal upwelling?",
+          "es": "¿Cómo protege Namibia corredores comunales CBNRM, humedales oshana y el afloramiento costero de Benguela?",
+          "ar": "كيف تصون ناميبيا ممرات الحياة الفطرية في المحميات وأهوار أوشانا وتيارات بنغيلا الساحلية؟"
+        },
+        "transcript": {
+          "en": "How can Namibia protect communal CBNRM wildlife corridors, *oshana* seasonal wetlands, and Benguela coastal upwelling?",
+          "es": "¿Cómo protege Namibia corredores comunales CBNRM, humedales oshana y el afloramiento costero de Benguela?",
+          "ar": "كيف تصون ناميبيا ممرات الحياة الفطرية في المحميات وأهوار أوشانا وتيارات بنغيلا الساحلية؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Expand *oshana* earth check-bunds, drought-hardy *mahangu* millet cover, and Kunene solar wildlife waterpoints.",
+              "es": "Ampliar bordos de contención en oshanas, mijo mahangu resistente y abrevaderos solares comunales en Kunene.",
+              "ar": "توسيع سدود أوشانا الترابية وزراعة الدخن المقاوم للجفاف ونقاط المياه الشمسية للحيوانات."
+            },
+            "light": "Capability",
+            "shadow": "Speed"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Protect Zambezi-Kavango river floodplains, Cuvelai wetlands, Namib coastal dunes, and Benguela marine zones.",
+              "es": "Proteger llanuras del Zambeze-Kavango, humedales Cuvelai, dunas del Namib y reservas marinas de Benguela.",
+              "ar": "حماية سهول زمبيزي وكافانغو وأهوار كوفيلاي وكثبان ناميب والمناطق البحرية لبنغيلا."
+            },
+            "light": "Foresight",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Track drought pasture conditions and Benguela catches openly via nsa.org.na, UNAM, and World Bank updates.",
+              "es": "Seguir pasturas secas y pesca en Benguela abiertamente con nsa.org.na, UNAM y Banco Mundial.",
+              "ar": "متابعة حالة المراعي ومصايد بنغيلا بشفافية عبر nsa.org.na وجامعة ناميبيا والبنك الدولي."
+            },
+            "light": "Wisdom",
+            "shadow": "Control"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Village CBNRM game guards joined with *oshana* earth bunds and Benguela marine monitoring guard water, wildlife, and catch.",
+          "es": "Guardas comunales CBNRM junto a bordos oshana y monitoreo marino en Benguela cuidan agua, fauna y pesca.",
+          "ar": "يصون حماة المحميات المجتمعية مع سدود أوشانا ومراقبة بنغيلا المياهَ والحياة الفطرية والمصايد."
+        },
+        "actionCardTitle": {
+          "en": "Follow NSA, UNAM & World Bank Namibia notes",
+          "es": "Sigue informes ambientales de NSA, UNAM y BM",
+          "ar": "تابع تقارير الإحصاء وجامعة ناميبيا والبنك الدولي"
+        },
+        "actionCardStep": {
+          "en": "Check water, land-care, and climate readiness updates at worldbank.org/en/country/namibia, nsa.org.na, and unam.edu.na.",
+          "es": "Revisa agua, tierras y clima en worldbank.org/en/country/namibia, nsa.org.na y unam.edu.na.",
+          "ar": "راجع تحديثات المياه والأراضي والمناخ عبر موقع البنك الدولي وnsa.org.na وunam.edu.na."
+        },
+        "pledgeLabel": {
+          "en": "I'll back CBNRM game guards & Benguela stewardship",
+          "es": "Apoyaré guardas CBNRM y cuidado marino en Benguela",
+          "ar": "سأدعم حماة محميات المجتمع وحماية بحر بنغيلا"
+        },
+        "transcript": {
+          "en": "Village CBNRM game guards joined with *oshana* earth bunds and Benguela marine monitoring guard water, wildlife, and catch.",
+          "es": "Guardas comunales CBNRM junto a bordos oshana y monitoreo marino en Benguela cuidan agua, fauna y pesca.",
+          "ar": "يصون حماة المحميات المجتمعية مع سدود أوشانا ومراقبة بنغيلا المياهَ والحياة الفطرية والمصايد."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Namibia's constitutional CBNRM conservancy guards, UNAM Benguela oceanographers, and Cuvelai farmers protect habitats today.",
+          "es": "Guardas comunales CBNRM, oceanógrafos de UNAM en Benguela y agricultores de Cuvelai cuidan ecosistemas hoy.",
+          "ar": "يحمي حماة المحميات وباحثو جامعة ناميبيا البحريون ومزارعو كوفيلاي النظم البيئية اليوم."
+        },
+        "observedMetric": null,
+        "source": "World Bank Namibia Nature & Water Stewardship",
+        "sourceUrl": "https://www.worldbank.org/en/country/namibia",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "World Bank Namibia Nature & Water Stewardship",
+          "url": "https://www.worldbank.org/en/country/namibia",
+          "note": "Supporting community conservancies and climate-smart water security."
+        },
+        {
+          "title": "UNAM Marine & Environmental Institute",
+          "url": "https://www.unam.edu.na/",
+          "note": "Monitoring Benguela coastal stocks, Kuiseb groundwater, and land health."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Namibia civic & scholarly review",
+        "es": "Abierto a revisión cívica en Namibia",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Namibia"
+      },
+      "status": "review_open"
+    }
+  }
+}

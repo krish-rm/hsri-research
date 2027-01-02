@@ -1,0 +1,971 @@
+{
+  "iso": "TKM",
+  "countryName": "Turkmenistan",
+  "countryTradition": {
+    "traditionLabel": {
+      "en": "Karakum Sardoba Domes, Dutar & Woven Carpet Göl",
+      "es": "Aljibes Sardoba, laúd dutar y tapices del Karakum",
+      "ar": "قباب السردوبة في قره قوم وآلة الدوتار والسجاد"
+    },
+    "era": "living",
+    "originRegion": {
+      "en": "Turkmenistan",
+      "es": "Turkmenistán",
+      "ar": "تركمانستان"
+    },
+    "originNote": {
+      "en": "Turkmenistan pairs domed Karakum brick Sardoba rainwater vaults, silk Keteni weaving, and UNESCO Dutar artistry with TurkmenStat and WHO.",
+      "es": "Turkmenistán une bóvedas de lluvia Sardoba en el Karakum, tejido Keteni y arte del dutar con TurkmenStat y la OMS.",
+      "ar": "تجمع تركمانستان قباب السردوبة لحفظ الأمطار بالصحراء ونسيج الحرير والدوتار مع الإحصاء الحكومي والصحة."
+    },
+    "sources": [
+      {
+        "title": "State Committee of Turkmenistan on Statistics",
+        "url": "https://www.stat.gov.tm/",
+        "note": "Publishing national demographic, energy, agriculture, and municipal baselines."
+      },
+      {
+        "title": "WHO Turkmenistan Health Overview",
+        "url": "https://www.who.int/countries/tkm",
+        "note": "Supporting regional primary clinics, desert-heat care, and clean water."
+      }
+    ]
+  },
+  "domains": {
+    "mysteries": {
+      "id": "tkm-mysteries",
+      "door": "mysteries",
+      "icon": "chalkboard",
+      "doorTitle": {
+        "en": "Open Problems",
+        "es": "Problemas Abiertos",
+        "ar": "مشكلات مفتوحة"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Karakum Sardoba Domes, Dutar & Woven Carpet Göl",
+        "es": "Aljibes Sardoba, laúd dutar y tapices del Karakum",
+        "ar": "قباب السردوبة في قره قوم وآلة الدوتار والسجاد"
+      },
+      "chipTitle": {
+        "en": "Verify desert heat, Garagum flow & data via StatGov & WHO",
+        "es": "Validar calor extremo, canales y datos en StatGov y OMS",
+        "ar": "التحقق من حر الصحراء والمياه عبر الإحصاء وWHO"
+      },
+      "title": {
+        "en": "Karakum & Kopet Dag Physics: oasis truth first",
+        "es": "Física del Karakum y Kopet Dag: datos reales primero",
+        "ar": "فيزياء قره قوم وكوبت داغ: القياس الصحراوي أولاً"
+      },
+      "summary": {
+        "en": "Scorching 48C summer desert breezes across the Karakum, Kopet Dag spring runoff, and Caspian shores call for open factual reports.",
+        "es": "Veranos de 48 °C en el Karakum, manantiales del Kopet Dag y costas del Caspio exigen mediciones verificadas.",
+        "ar": "تتطلب حرارة الصيف الفائقة في قره قوم وسيول سفوح كوبت داغ وسواحل قزوين تقاريرَ دقيقةً ومفتوحة."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Regional Coverage (1 of 4 baseline pillars tracked in Turkmenistan); comprehensive empirical readiness scoring awaits testing.",
+        "es": "Cobertura regional (1 de 4 pilares base observados en Turkmenistán); la nota empírica integral aguarda evaluación.",
+        "ar": "تغطية إقليمية (ركيزة واحدة من أربع في تركمانستان)؛ والتقييم الشامل ينتظر الدراسة الكاملة."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "discernment",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "Stat.gov.tm provincial releases paired with Kopet Dag oasis monitors",
+          "es": "Series provinciales de stat.gov.tm junto a vigías de oasis del Kopet Dag",
+          "ar": "نشرات stat.gov.tm الإقليمية مقترنةً بمراقبي واحات كوبت داغ"
+        },
+        "safeguardChecklistIdx": 2
+      },
+      "atlasRefs": [
+        "SC-06",
+        "SC-14"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto reads an agricultural water table on stat.gov.tm beside a Mary canal steward checking sluice depth under mulberry trees.",
+          "es": "Toto consulta una serie agrícola en stat.gov.tm junto a un guardián de canal en Mary midiendo compuertas bajo moreras.",
+          "ar": "يتصفح توتو جدول المياه الزراعي في stat.gov.tm بجانب مراقب قناة في ماري يفحص المنسوب تحت أشجار التوت."
+        },
+        "totoLine": {
+          "en": "Toto: Open Stat.gov.tm data & canal check matched cleanly.",
+          "es": "Toto: Datos stat.gov.tm y compuerta coincidieron claro.",
+          "ar": "توتو: تطابقت أرقام الإحصاء مع قياس القناة بوضوح."
+        },
+        "transcript": {
+          "en": "Toto reads an agricultural water table on stat.gov.tm beside a Mary canal steward checking sluice depth under mulberry trees.",
+          "es": "Toto consulta una serie agrícola en stat.gov.tm junto a un guardián de canal en Mary midiendo compuertas bajo moreras.",
+          "ar": "يتصفح توتو جدول المياه الزراعي في stat.gov.tm بجانب مراقب قناة في ماري يفحص المنسوب تحت أشجار التوت."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Old dust-storm clips and altered heat screenshots race down chats before families check verified public portals.",
+          "es": "Videos viejos de tormentas de arena y capturas de calor corren antes de abrir avisos públicos reales.",
+          "ar": "تسبق مقاطع العواصف الرملية القديمة ولقطات الحرارة المعدلة مراجعة الأسر للنشرات الرسمية."
+        },
+        "transcript": {
+          "en": "Old dust-storm clips and altered heat screenshots race down chats before families check verified public portals.",
+          "es": "Videos viejos de tormentas de arena y capturas de calor corren antes de abrir avisos públicos reales.",
+          "ar": "تسبق مقاطع العواصف الرملية القديمة ولقطات الحرارة المعدلة مراجعة الأسر للنشرات الرسمية."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do Turkmen hydrologists, oasis farmers, and clinics verify extreme summer heat and water levels soberly?",
+          "es": "¿Cómo verifican hidrólogos turcomanos, agricultores de oasis y clínicas olas de calor y caudales?",
+          "ar": "كيف يتحقق خبراء المياه ومزارعو الواحات والعيادات في تركمانستان من موجات الحر ومنسوب المياه بهدوء؟"
+        },
+        "transcript": {
+          "en": "How do Turkmen hydrologists, oasis farmers, and clinics verify extreme summer heat and water levels soberly?",
+          "es": "¿Cómo verifican hidrólogos turcomanos, agricultores de oasis y clínicas olas de calor y caudales?",
+          "ar": "كيف يتحقق خبراء المياه ومزارعو الواحات والعيادات في تركمانستان من موجات الحر ومنسوب المياه بهدوء؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Anchor regional demographic, harvest, and utility baselines openly at stat.gov.tm.",
+              "es": "Basar estadísticas regionales de población, cosechas y servicios en stat.gov.tm.",
+              "ar": "الاستناد في معطيات السكان والمحاصيل والخدمات الإقليمية إلى بيانات stat.gov.tm."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Cross-verify heatwave hydration guidance and primary care readiness via who.int/countries/tkm.",
+              "es": "Contrastar hidratación ante calor extremo y preparación clínica en who.int/countries/tkm.",
+              "ar": "مطابقة إرشادات الترطيب في الحر وجاهزية العيادات عبر who.int/countries/tkm."
+            },
+            "light": "Wisdom",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Preserve local Kopet Dag karez keepers and Amu-canal bridge observers logging physical depth.",
+              "es": "Conservar cuidadores locales de karez en Kopet Dag y observadores físicos de canales.",
+              "ar": "صون حراس الكاريز المحليين في كوبت داغ ومراقبي القنوات لقراءة المناسيب يومياً."
+            },
+            "light": "Foresight",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Linking Stat.gov.tm open statistics with physical oasis karez monitors and WHO advisories calms summer rumors early.",
+          "es": "Unir estadísticas de stat.gov.tm con cuidadores de karez y avisos OMS calma pronto rumores de verano.",
+          "ar": "يُهدّئ ربط إحصاءات stat.gov.tm بمراقبي القنوات ونشرات الصحة شائعاتِ الصيف مبكراً."
+        },
+        "actionCardTitle": {
+          "en": "Verify Turkmenistan Stat.gov.tm & WHO health briefs",
+          "es": "Consulta cifras en stat.gov.tm y salud OMS Turkmenistán",
+          "ar": "راجع أرقام stat.gov.tm وإرشادات الصحة"
+        },
+        "actionCardStep": {
+          "en": "Inspect national social and agricultural indicators at stat.gov.tm alongside clinic heat guidance on who.int/countries/tkm.",
+          "es": "Revisa indicadores agrícolas y sociales en stat.gov.tm junto a guías clínicas en who.int/countries/tkm.",
+          "ar": "راجع المؤشرات الاجتماعية والزراعية في stat.gov.tm وإرشادات الحر في who.int/countries/tkm."
+        },
+        "pledgeLabel": {
+          "en": "I'll verify oasis heat & water figures at official portals",
+          "es": "Confirmaré datos hídricos y climáticos en portales oficiales",
+          "ar": "سأتحقق من معطيات المياه والحر عبر المصادر الرسمية"
+        },
+        "transcript": {
+          "en": "Linking Stat.gov.tm open statistics with physical oasis karez monitors and WHO advisories calms summer rumors early.",
+          "es": "Unir estadísticas de stat.gov.tm con cuidadores de karez y avisos OMS calma pronto rumores de verano.",
+          "ar": "يُهدّئ ربط إحصاءات stat.gov.tm بمراقبي القنوات ونشرات الصحة شائعاتِ الصيف مبكراً."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "TurkmenStat statistical bulletins and WHO regional clinical guidance maintain verifiable public context across velayats today.",
+          "es": "Boletines estadísticos de TurkmenStat y la guía clínica OMS mantienen hoy contexto verificable por velayat.",
+          "ar": "تحفظ نشرات الإحصاء وإرشادات منظمة الصحة سياقاً موثوقاً عبر الولايات اليوم."
+        },
+        "observedMetric": null,
+        "source": "State Committee of Turkmenistan on Statistics",
+        "sourceUrl": "https://www.stat.gov.tm/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "State Committee of Turkmenistan on Statistics",
+          "url": "https://www.stat.gov.tm/",
+          "note": "Publishing regional population, utility, and agricultural tables."
+        },
+        {
+          "title": "WHO Turkmenistan Health Overview",
+          "url": "https://www.who.int/countries/tkm",
+          "note": "Supporting clean water standards and heatwave health care."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Turkmenistan civic & scholarly review",
+        "es": "Abierto a revisión cívica en Turkmenistan",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Turkmenistan"
+      },
+      "status": "review_open"
+    },
+    "gadgets": {
+      "id": "tkm-gadgets",
+      "door": "gadgets",
+      "icon": "pocket",
+      "doorTitle": {
+        "en": "Everyday Technologies",
+        "es": "Tecnologías Cotidianas",
+        "ar": "تقنيات يومية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Karakum Sardoba Domes, Dutar & Woven Carpet Göl",
+        "es": "Aljibes Sardoba, laúd dutar y tapices del Karakum",
+        "ar": "قباب السردوبة في قره قوم وآلة الدوتار والسجاد"
+      },
+      "chipTitle": {
+        "en": "Keep clinic solar cooling, Manat cash & Sardoba shade",
+        "es": "Frío solar clínico, efectivo Manat TMT y sombra Sardoba",
+        "ar": "بقاء تبريد العيادات والمانات النقدي وظلال السردوبة"
+      },
+      "title": {
+        "en": "Oasis Solar Clinics & Manat Cash: desert heat poise",
+        "es": "Clínicas solares de oasis y Manat: calma ante el calor",
+        "ar": "عيادات الواحات الشمسية والمانات النقدي: ثبات صيفي"
+      },
+      "summary": {
+        "en": "Electronic cards expand across Ashgabat and Turkmenbashi, while intense 48C desert summer loads strain local transformers.",
+        "es": "Pagos con tarjeta crecen entre Asjabad y Turkmenbashi, mientras el calor de 48 °C exige transformadores locales.",
+        "ar": "تتوسع البطاقات في عشق آباد وتركمانباشي، غير أن صيف الـ 48 مئوية يضغط على المحولات المحلية."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Health-post solar batteries, Turkmenistani Manat notes, printed medical books, and thick domed brick Sardobas steady daily life.",
+        "es": "Baterías solares en clínicas, billetes Manat TMT, libretas impresas y bóvedas de ladrillo Sardoba mantienen calma.",
+        "ar": "تحفظ بطاريات العيادات الشمسية وأوراق المانات والسجلات الورقية وقباب السردوبة الآجرية استقرار الحياة."
+      },
+      "shadowTag": "Dependence",
+      "binding": {
+        "primary": "t_half",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "Clinic solar-battery storage, TMT banknotes, and thick brick domes",
+          "es": "Batería solar clínica, billetes TMT y bóvedas gruesas de ladrillo",
+          "ar": "بطاريات شمسية للعيادات ونقد TMT وقباب آجرية عازلة"
+        },
+        "safeguardChecklistIdx": 0
+      },
+      "atlasRefs": [
+        "SC-19",
+        "SC-20"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto buys chilled green tea with Manat notes in Mary while the nearby medical station cools vaccines off rooftop solar.",
+          "es": "Toto compra té verde fresco con billetes Manat en Mary mientras la posta médica enfría vacunas con su solar.",
+          "ar": "يشتري توتو شاياً مبرداً بأوراق المانات في ماري بينما تحفظ النقطة الطبية اللقاحات بالطاقة الشمسية."
+        },
+        "totoLine": {
+          "en": "Toto: Solar vaccine cooling & Manat cash stayed crisp.",
+          "es": "Toto: Frío solar médico y efectivo Manat resistieron bien.",
+          "ar": "توتو: صمد التبريد الشمسي والمانات النقدي بثبات."
+        },
+        "transcript": {
+          "en": "Toto buys chilled green tea with Manat notes in Mary while the nearby medical station cools vaccines off rooftop solar.",
+          "es": "Toto compra té verde fresco con billetes Manat en Mary mientras la posta médica enfría vacunas con su solar.",
+          "ar": "يشتري توتو شاياً مبرداً بأوراق المانات في ماري بينما تحفظ النقطة الطبية اللقاحات بالطاقة الشمسية."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Pure cloud payment gates stall neighborhood markets whenever summer air-conditioning peaks drop an oasis feeder.",
+          "es": "Datáfonos solo en nube detienen mercados cuando los picos de climatización sobrecargan un ramal del oasis.",
+          "ar": "تعطل بوابات الدفع السحابية الأسواقَ متى أرهقت أحمال التكييف صيفاً مغذياً محلياً."
+        },
+        "transcript": {
+          "en": "Pure cloud payment gates stall neighborhood markets whenever summer air-conditioning peaks drop an oasis feeder.",
+          "es": "Datáfonos solo en nube detienen mercados cuando los picos de climatización sobrecargan un ramal del oasis.",
+          "ar": "تعطل بوابات الدفع السحابية الأسواقَ متى أرهقت أحمال التكييف صيفاً مغذياً محلياً."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do oasis towns from Balkanabat to Turkmenabat keep medicine chilled, water cool, and shops paid off-grid?",
+          "es": "¿Cómo mantienen oasis de Balkanabat a Turkmenabat vacunas frías, agua fresca y tiendas abiertas sin red?",
+          "ar": "كيف تحفظ مدن الواحات من بلخان آباد إلى تركمان آباد تبريد الدواء والماء وعمل المتاجر دون شبكة؟"
+        },
+        "transcript": {
+          "en": "How do oasis towns from Balkanabat to Turkmenabat keep medicine chilled, water cool, and shops paid off-grid?",
+          "es": "¿Cómo mantienen oasis de Balkanabat a Turkmenabat vacunas frías, agua fresca y tiendas abiertas sin red?",
+          "ar": "كيف تحفظ مدن الواحات من بلخان آباد إلى تركمان آباد تبريد الدواء والماء وعمل المتاجر دون شبكة؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Equip every velayat outpatient clinic with autonomous solar-battery vaccine storage.",
+              "es": "Equipar cada clínica regional con almacenamiento solar autónomo para vacunas.",
+              "ar": "تجهيز كل عيادة بالولايات بتخزين لقاحات شمسي وبطاريات مستقلة."
+            },
+            "light": "Capability",
+            "shadow": "Control"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Keep Turkmenistani Manat banknotes and paper health books accepted alongside bank cards.",
+              "es": "Aceptar billetes Manat TMT y cartillas médicas de papel junto a tarjetas bancarias.",
+              "ar": "إبقاء أوراق المانات النقدية والدفاتر الطبية الورقية مقبولةً مع البطاقات."
+            },
+            "light": "Fairness",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Preserve thick domed brick thermal architecture and shaded neighborhood water reserves.",
+              "es": "Conservar bóvedas térmicas de ladrillo y depósitos vecinales sombreados de agua fresca.",
+              "ar": "صون القباب الآجرية العازلة للحرارة وخزانات المياه المظللة بالأحياء."
+            },
+            "light": "Foresight",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Autonomous clinic solar packs alongside Manat banknotes and thick thermal Sardoba design bridge scorching afternoons peacefully.",
+          "es": "Baterías solares clínicas junto a efectivo Manat y diseño térmico Sardoba salvan tardes tórridas sin tensión.",
+          "ar": "يُعبر اقتران بطاريات العيادات الشمسية بالمانات النقدي وعمارة السردوبة الحرارية حرارة الظهيرة بأمان."
+        },
+        "actionCardTitle": {
+          "en": "Keep paper medical card, Manat notes & summer water",
+          "es": "Conserva cartilla médica impresa, Manat TMT y agua",
+          "ar": "احتفظ بالملف الطبي الورقي والمانات واحتياط الماء"
+        },
+        "actionCardStep": {
+          "en": "Check clinic summer hydration support at who.int/countries/tkm and regional infrastructure series on stat.gov.tm.",
+          "es": "Consulta hidratación clínica estival en who.int/countries/tkm y servicios en stat.gov.tm.",
+          "ar": "راجع إرشادات الترطيب الصحي في who.int/countries/tkm وإحصاءات الخدمات في stat.gov.tm."
+        },
+        "pledgeLabel": {
+          "en": "I'll back autonomous solar clinics & thermal shade",
+          "es": "Apoyaré clínicas solares autónomas y sombra térmica",
+          "ar": "سأدعم شمسية العيادات المستقلة والعمارة المظللة"
+        },
+        "transcript": {
+          "en": "Autonomous clinic solar packs alongside Manat banknotes and thick thermal Sardoba design bridge scorching afternoons peacefully.",
+          "es": "Baterías solares clínicas junto a efectivo Manat y diseño térmico Sardoba salvan tardes tórridas sin tensión.",
+          "ar": "يُعبر اقتران بطاريات العيادات الشمسية بالمانات النقدي وعمارة السردوبة الحرارية حرارة الظهيرة بأمان."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Clinic solar-cooling safeguards, physical Manat acceptance, and cool shaded masonry courtyards hold desert stability today.",
+          "es": "Resguardos solares clínicos, circulación del Manat TMT y patios de ladrillo fresco sostienen hoy la estabilidad.",
+          "ar": "تحفظ وقاية تبريد العيادات وتداول المانات والأفنية الآجرية الباردة استقرار الواحات اليوم."
+        },
+        "observedMetric": null,
+        "source": "WHO Turkmenistan Cold-Chain & Heat Care",
+        "sourceUrl": "https://www.who.int/countries/tkm",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "WHO Turkmenistan Cold-Chain & Heat Care",
+          "url": "https://www.who.int/countries/tkm",
+          "note": "Supporting clinic refrigeration and extreme-heat public advice."
+        },
+        {
+          "title": "TurkmenStat Regional Infrastructure",
+          "url": "https://www.stat.gov.tm/",
+          "note": "Publishing energy, water, and housing indicators across velayats."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Turkmenistan civic & scholarly review",
+        "es": "Abierto a revisión cívica en Turkmenistan",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Turkmenistan"
+      },
+      "status": "review_open"
+    },
+    "epic": {
+      "id": "tkm-epic",
+      "door": "epic",
+      "icon": "eye",
+      "doorTitle": {
+        "en": "Transformative Powers",
+        "es": "Poderes Transformadores",
+        "ar": "قدرات تحولية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Karakum Sardoba Domes, Dutar & Woven Carpet Göl",
+        "es": "Aljibes Sardoba, laúd dutar y tapices del Karakum",
+        "ar": "قباب السردوبة في قره قوم وآلة الدوتار والسجاد"
+      },
+      "chipTitle": {
+        "en": "Connect Ashgabat youth, silk weavers & clean-grid trades",
+        "es": "Unir jóvenes de Asjabad, seda Keteni y energía limpia",
+        "ar": "ربط شباب عشق آباد ونساجات الكتيني بمهارات الطاقة النظيفة"
+      },
+      "title": {
+        "en": "Ashgabat Tech & Keteni Looms: fair regional craft",
+        "es": "Tecnología de Asjabad y telares Keteni: futuro digno",
+        "ar": "تقنية عشق آباد وأنوال الكتيني: مهارات مزدهرة"
+      },
+      "summary": {
+        "en": "Technical institute graduates in Ashgabat and Mary work alongside master carpet weavers, Keteni silk dyers, and solar irrigators.",
+        "es": "Egresados técnicos de Asjabad y Mary conviven con tejedoras de alfombras, tintoreros Keteni y regantes solares.",
+        "ar": "يعمل خريجو المعاهد التقنية في عشق آباد وماري جنباً إلى جنب مع نساجات السجاد وصبّاغي الكتيني وفنيي الري الشمسي."
+      },
+      "honestyLabel": "Possible soon",
+      "honestyNote": {
+        "en": "Regional Coverage (1 of 4 baseline pillars); clear Turkmen human appeals and solar-water craft training empower velayats evenly.",
+        "es": "Cobertura regional (1 de 4 pilares); revisión clara en turcomano y formación solar-hídrica elevan cada velayat.",
+        "ar": "تغطية إقليمية (ركيزة واحدة من أربع)؛ وتدعم المراجعة الواضحة بالتركمانية ومهارات الري الشمسي كل الولايات."
+      },
+      "shadowTag": "Control",
+      "binding": {
+        "primary": "p8_post_labor",
+        "secondary": "governance",
+        "dependencyLabel": {
+          "en": "Clear Turkmen written appeals paired with solar-pump & textile skills",
+          "es": "Apelación clara en turcomano junto a oficios solares de bombeo y tejido",
+          "ar": "مراجعة واضحة بالتركمانية مع مهارات المضخات الشمسية والنسيج"
+        },
+        "safeguardChecklistIdx": 4
+      },
+      "atlasRefs": [
+        "SC-09",
+        "SC-12"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto watches young solar technicians in Ahal wire desert shade-pumps saving time for village Keteni silk cooperatives.",
+          "es": "Toto ve a jóvenes en Ahal instalar bombas solares con sombra que alivian la labor de cooperativas textiles Keteni.",
+          "ar": "يشاهد توتو فنيين شباباً في أهال يركبون مضخات شمسية مظللة تيسر عمل تعاونيات حرير الكتيني."
+        },
+        "totoLine": {
+          "en": "Toto: Solar pumps & dye water helped village weavers.",
+          "es": "Toto: Bombas solares apoyaron a tejedoras del oasis.",
+          "ar": "توتو: عاونت المضخات الشمسية نساجات الواحة."
+        },
+        "transcript": {
+          "en": "Toto watches young solar technicians in Ahal wire desert shade-pumps saving time for village Keteni silk cooperatives.",
+          "es": "Toto ve a jóvenes en Ahal instalar bombas solares con sombra que alivian la labor de cooperativas textiles Keteni.",
+          "ar": "يشاهد توتو فنيين شباباً في أهال يركبون مضخات شمسية مظللة تيسر عمل تعاونيات حرير الكتيني."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Rigid lending filters and automated platform suspensions lock out rural tailors and transporters without clear Turkmen review.",
+          "es": "Filtros de crédito rígidos y bloqueos automáticos excluyen talleres y transportistas sin revisión clara en turcomano.",
+          "ar": "تُقصي مرشحات القروض والتجميدات الآلية الورشَ والناقلين دون مراجعة واضحة بالتركمانية."
+        },
+        "transcript": {
+          "en": "Rigid lending filters and automated platform suspensions lock out rural tailors and transporters without clear Turkmen review.",
+          "es": "Filtros de crédito rígidos y bloqueos automáticos excluyen talleres y transportistas sin revisión clara en turcomano.",
+          "ar": "تُقصي مرشحات القروض والتجميدات الآلية الورشَ والناقلين دون مراجعة واضحة بالتركمانية."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How can Turkmenistan unite engineering institutes with desert solar water skills and village carpet-silk collectives?",
+          "es": "¿Cómo une Turkmenistán institutos técnicos con energía solar hídrica y colectivos rurales de tapiz y seda?",
+          "ar": "كيف تجمع تركمانستان المعاهد الهندسية مع مهارات المياه الشمسية وتعاونيات السجاد والحرير القروية؟"
+        },
+        "transcript": {
+          "en": "How can Turkmenistan unite engineering institutes with desert solar water skills and village carpet-silk collectives?",
+          "es": "¿Cómo une Turkmenistán institutos técnicos con energía solar hídrica y colectivos rurales de tapiz y seda?",
+          "ar": "كيف تجمع تركمانستان المعاهد الهندسية مع مهارات المياه الشمسية وتعاونيات السجاد والحرير القروية؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Expand vocational craft tracks in solar desalination, drip irrigation, and clean textile dyes.",
+              "es": "Ampliar escuelas técnicas en desalación solar, goteo y tintes limpios para seda Keteni.",
+              "ar": "توسيع التدريب المهني في التحلية الشمسية والري بالتنقيط وأصباغ الحرير النظيفة."
+            },
+            "light": "Capability",
+            "shadow": "Power"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Mandate readable Turkmen written reasons inside small-business loans and work portals.",
+              "es": "Exigir motivos escritos claros en turcomano dentro de microcréditos y portales de trabajo.",
+              "ar": "إلزام تبيان الأسباب بوضوح بالتركمانية في قروض المشاريع الصغيرة ومنصات العمل."
+            },
+            "light": "Clarity",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Back regional weaver and orchard co-ops with open quality logs shared by households.",
+              "es": "Respaldar cooperativas de tejedoras y frutales con registros abiertos compartidos.",
+              "ar": "دعم تعاونيات النساجات والبساتين بسجلات جودة شفافة تشرف عليها الأسر."
+            },
+            "light": "Fairness",
+            "shadow": "Truth"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Readable Turkmen administrative review plus vocational solar-irrigation and clean silk-dye crafts strengthen every velayat.",
+          "es": "Revisión clara en turcomano junto a formación solar-hídrica y tintes limpios fortalece cada velayat.",
+          "ar": "يرفع التظلم الواضح بالتركمانية مع تدريب الطاقة الشمسية والري والصباغة النظيفة شأن كل الولايات."
+        },
+        "actionCardTitle": {
+          "en": "Support clear Turkmen appeals & oasis craft skills",
+          "es": "Apoya apelación clara en turcomano y oficios solares",
+          "ar": "ادعم وضوح التظلم بالتركمانية ومهارات الواحات"
+        },
+        "actionCardStep": {
+          "en": "Review regional workforce, cotton-silk, and agricultural series on stat.gov.tm alongside WHO profiles at who.int/countries/tkm.",
+          "es": "Consulta series laborales y agrícolas por región en stat.gov.tm junto a perfiles en who.int/countries/tkm.",
+          "ar": "راجع سلاسل العمل والزراعة في stat.gov.tm وملفات المجتمعات في who.int/countries/tkm."
+        },
+        "pledgeLabel": {
+          "en": "I'll back readable Turkmen appeals & craft training",
+          "es": "Apoyaré revisión clara en turcomano y escuelas de oficio",
+          "ar": "سأدعم وضوح الاستئناف بالتركمانية وتدريب الحرف"
+        },
+        "transcript": {
+          "en": "Readable Turkmen administrative review plus vocational solar-irrigation and clean silk-dye crafts strengthen every velayat.",
+          "es": "Revisión clara en turcomano junto a formación solar-hídrica y tintes limpios fortalece cada velayat.",
+          "ar": "يرفع التظلم الواضح بالتركمانية مع تدريب الطاقة الشمسية والري والصباغة النظيفة شأن كل الولايات."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Possible soon",
+        "reason": {
+          "en": "Vocational agricultural schools, national carpet guilds, and solar oasis testbeds train skilled young artisans today.",
+          "es": "Escuelas agrarias técnicas, gremios de alfombras y proyectos solares de oasis forman artesanos jóvenes hoy.",
+          "ar": "تُدرّب المدارس الزراعية ونقابات السجاد ومختبرات الواحات الشمسية الحرفيين الشباب اليوم."
+        },
+        "observedMetric": null,
+        "source": "TurkmenStat Workforce & Agricultural Data",
+        "sourceUrl": "https://www.stat.gov.tm/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "TurkmenStat Workforce & Agricultural Data",
+          "url": "https://www.stat.gov.tm/",
+          "note": "Tracking regional employment, textile guilds, and orchard enterprises."
+        },
+        {
+          "title": "WHO Turkmenistan Community Health",
+          "url": "https://www.who.int/countries/tkm",
+          "note": "Supporting family well-being across rural and urban velayats."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Turkmenistan civic & scholarly review",
+        "es": "Abierto a revisión cívica en Turkmenistan",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Turkmenistan"
+      },
+      "status": "review_open"
+    },
+    "movie": {
+      "id": "tkm-movie",
+      "door": "movie",
+      "icon": "frame",
+      "doorTitle": {
+        "en": "Culture & Creativity",
+        "es": "Cultura y Creatividad",
+        "ar": "الثقافة والإبداع"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Karakum Sardoba Domes, Dutar & Woven Carpet Göl",
+        "es": "Aljibes Sardoba, laúd dutar y tapices del Karakum",
+        "ar": "قباب السردوبة في قره قوم وآلة الدوتار والسجاد"
+      },
+      "chipTitle": {
+        "en": "Credit Carpet Göl tribes, Keteni silk & Dutar bakhshi",
+        "es": "Citar linajes Göl de alfombra, seda Keteni y bakhshi de dutar",
+        "ar": "نسبة نقوش السجاد القبلية وحرير الكتيني وعازفي الدوتار الباخشي"
+      },
+      "title": {
+        "en": "Dutar Bakhshi & Carpet Göl: steppe lineage named",
+        "es": "Dutar bakhshi y tapices Göl: memoria con nombre",
+        "ar": "الدوتار الباخشي وزخارف السجاد: ذاكرة موثقة لأهلها"
+      },
+      "summary": {
+        "en": "UNESCO-listed Turkmen carpet weaving, silk Keteni craftsmanship, and Dutar bakhshi storytelling carry centuries of velayat identity.",
+        "es": "Alfombras turcomanas UNESCO, seda Keteni y narradores bakhshi del dutar guardan siglos de identidad regional.",
+        "ar": "يحمل نسج السجاد التركماني وحرير الكتيني وفن الدوتار الباخشي قروناً من هوية الأقاليم."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Explicitly naming Akhal, Mary, Balkan, Dashoguz, and Lebap pattern guilds alongside bakhshi elders blocks synthetic flattening.",
+        "es": "Citar gremios regionales de Ahal, Mary, Balkan, Dashoguz y Lebap junto a maestros bakhshi frena copias vacías.",
+        "ar": "يمنع ذكر نقابات أهال وماري وبلخان وداشوغوز وليباب وشيوخ الباخشي تسطيح التراث في التوليد الآلي."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "governance",
+        "secondary": "discernment",
+        "dependencyLabel": {
+          "en": "Offline Turkmen literary editions paired with regional Göl guild credits",
+          "es": "Ediciones literarias turcomanas locales junto al crédito regional de tapices Göl",
+          "ar": "طبعات أدبية تركمانية دون اتصال مع نسبة نقوش السجاد لأقاليمها"
+        },
+        "safeguardChecklistIdx": 3
+      },
+      "atlasRefs": [
+        "SC-16",
+        "SC-17"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto listens to a Dutar bakhshi sing Magtymguly verse beside hand-knotted wool carpet medallions logged cleanly by tribe and town.",
+          "es": "Toto escucha un bakhshi cantar versos de Magtymguly junto a medallones de alfombra catalogados por región.",
+          "ar": "يستمع توتو لعازف دوتار باخشي ينشد أشعار مختوم قلي بجانب زخارف سجاد مفهرسة حسب الإقليم."
+        },
+        "totoLine": {
+          "en": "Toto: Carpet motifs, Magtymguly & bakhshi stayed credited.",
+          "es": "Toto: Tapices, poetas y bakhshi mantuvieron crédito.",
+          "ar": "توتو: بقيت نقوش السجاد والأشعار وعازف الدوتار منسوبين لأهلهم."
+        },
+        "transcript": {
+          "en": "Toto listens to a Dutar bakhshi sing Magtymguly verse beside hand-knotted wool carpet medallions logged cleanly by tribe and town.",
+          "es": "Toto escucha un bakhshi cantar versos de Magtymguly junto a medallones de alfombra catalogados por región.",
+          "ar": "يستمع توتو لعازف دوتار باخشي ينشد أشعار مختوم قلي بجانب زخارف سجاد مفهرسة حسب الإقليم."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Stock pattern engines generate Turkmen Göl medallions without crediting master women weavers or specific velayat traditions.",
+          "es": "Motores gráficos generan medallones Göl sin citar maestras tejedoras ni tradiciones propias de cada velayat.",
+          "ar": "تُنتج أدوات الرسم زخارف السجاد التركماني دون ذكر النساجات الماهرات أو تقاليد الأقاليم."
+        },
+        "transcript": {
+          "en": "Stock pattern engines generate Turkmen Göl medallions without crediting master women weavers or specific velayat traditions.",
+          "es": "Motores gráficos generan medallones Göl sin citar maestras tejedoras ni tradiciones propias de cada velayat.",
+          "ar": "تُنتج أدوات الرسم زخارف السجاد التركماني دون ذكر النساجات الماهرات أو تقاليد الأقاليم."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How does Turkmenistan keep Magtymguly poetry, Dutar bakhshi masters, and regional Göl weaving lineages visibly credited?",
+          "es": "¿Cómo mantiene Turkmenistán poesía clásica, maestros bakhshi del dutar y linajes regionales Göl acreditados?",
+          "ar": "كيف تحفظ تركمانستان شعر مختوم قلي وأساتذة الدوتار ونقوش السجاد الإقليمية منسوبة لأهلها بوضوح؟"
+        },
+        "transcript": {
+          "en": "How does Turkmenistan keep Magtymguly poetry, Dutar bakhshi masters, and regional Göl weaving lineages visibly credited?",
+          "es": "¿Cómo mantiene Turkmenistán poesía clásica, maestros bakhshi del dutar y linajes regionales Göl acreditados?",
+          "ar": "كيف تحفظ تركمانستان شعر مختوم قلي وأساتذة الدوتار ونقوش السجاد الإقليمية منسوبة لأهلها بوضوح؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Credit the exact regional Göl pattern guild, Keteni weavers, and bakhshi master clearly.",
+              "es": "Citar con precisión cada gremio Göl regional, tejedoras Keteni y maestro bakhshi.",
+              "ar": "ذكر النقابة الإقليمية لنقش الغول ونساجات الكتيني وأستاذ الباخشي بوضوح في كل عرض."
+            },
+            "light": "Wisdom",
+            "shadow": "Control"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Keep offline Turkmen literary classics, Dutar tunings, and weaving glossaries open in schools.",
+              "es": "Mantener clásicos turcomanos, afinaciones del dutar y glosarios textiles libres sin conexión.",
+              "ar": "حفظ الأدب التركماني الكلاسيكي وضبط الدوتار ومسارد النسيج مفتوحةً دون اتصال بالمدارس."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Preserve town carpet cooperatives, silk reeling workshops, and youth bakhshi mentorships.",
+              "es": "Cuidar cooperativas locales de alfombras, hilado de seda y mentoría juvenil bakhshi.",
+              "ar": "صون تعاونيات السجاد بالمدن وورش غزل الحرير وتلمذة الدوتار للشباب."
+            },
+            "light": "Fairness",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Naming exact velayat carpet traditions and Dutar bakhshi masters alongside open school editions safeguards living heritage.",
+          "es": "Citar linajes regionales de alfombra y maestros bakhshi junto a ediciones escolares resguarda la herencia viva.",
+          "ar": "يصون ذكر مدارس السجاد الإقليمية وأساتذة الدوتار مع الكتب المدرسية المفتوحة حيويةَ الإبداع."
+        },
+        "actionCardTitle": {
+          "en": "Credit Turkmen Göl lineages, Keteni & bakhshi",
+          "es": "Cita linajes Göl regionales, seda Keteni y maestros bakhshi",
+          "ar": "انسب زخارف الغول وحرير الكتيني والدوتار لأهلها"
+        },
+        "actionCardStep": {
+          "en": "Inspect cultural institution metrics on stat.gov.tm alongside community social context at who.int/countries/tkm.",
+          "es": "Consulta estadísticas de centros culturales en stat.gov.tm y vida comunitaria en who.int/countries/tkm.",
+          "ar": "استعرض بيانات المراكز الثقافية في stat.gov.tm والسياق المجتمعي في who.int/countries/tkm."
+        },
+        "pledgeLabel": {
+          "en": "I'll credit Turkmen Göl weavers & Dutar bakhshi",
+          "es": "Citaré tejedoras turcomanas Göl y maestros bakhshi",
+          "ar": "سأنسب الإبداع لنساجات الغول وأساتذة الدوتار"
+        },
+        "transcript": {
+          "en": "Naming exact velayat carpet traditions and Dutar bakhshi masters alongside open school editions safeguards living heritage.",
+          "es": "Citar linajes regionales de alfombra y maestros bakhshi junto a ediciones escolares resguarda la herencia viva.",
+          "ar": "يصون ذكر مدارس السجاد الإقليمية وأساتذة الدوتار مع الكتب المدرسية المفتوحة حيويةَ الإبداع."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "UNESCO-recognized Turkmen carpet weaving, Keteni silk arts, and Dutar bakhshi transmission thrive in community workshops today.",
+          "es": "El arte del tapiz turcomano UNESCO, la seda Keteni y el dutar bakhshi florecen hoy en talleres vivos.",
+          "ar": "تزدهر فنون السجاد وحرير الكتيني ورواية الدوتار الباخشي في الورش المجتمعية اليوم."
+        },
+        "observedMetric": null,
+        "source": "TurkmenStat Cultural & Education Metrics",
+        "sourceUrl": "https://www.stat.gov.tm/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "TurkmenStat Cultural & Education Metrics",
+          "url": "https://www.stat.gov.tm/",
+          "note": "Tracking museums, libraries, and regional carpet artisan centers."
+        },
+        {
+          "title": "WHO Turkmenistan Social Context",
+          "url": "https://www.who.int/countries/tkm",
+          "note": "Supporting community heritage vitality and well-being."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Turkmenistan civic & scholarly review",
+        "es": "Abierto a revisión cívica en Turkmenistan",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Turkmenistan"
+      },
+      "status": "review_open"
+    },
+    "world": {
+      "id": "tkm-world",
+      "door": "world",
+      "icon": "lamp",
+      "doorTitle": {
+        "en": "Public Good",
+        "es": "Bien Público",
+        "ar": "الصالح العام"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Karakum Sardoba Domes, Dutar & Woven Carpet Göl",
+        "es": "Aljibes Sardoba, laúd dutar y tapices del Karakum",
+        "ar": "قباب السردوبة في قره قوم وآلة الدوتار والسجاد"
+      },
+      "chipTitle": {
+        "en": "Line Garagum canals, grow saxaul & guard Repetek sands",
+        "es": "Revestir canales del Karakum, plantar saxaúl y cuidar Repetek",
+        "ar": "تبطين قنوات قره قوم وزراعة الغضا وحماية محمية ريبيتيك"
+      },
+      "title": {
+        "en": "Repetek Saxaul & Lined Canals: oasis water shield",
+        "es": "Saxaúl de Repetek y canales estancos: escudo árido",
+        "ar": "غضا ريبيتيك والقنوات المبطنة: درع الواحات الرملية"
+      },
+      "summary": {
+        "en": "Across the vast Karakum sands, hardy desert saxaul belts around Repetek and Kopet Dag tree lines anchor dunes and clean air.",
+        "es": "Sobre el vasto Karakum, cinturones de saxaúl en Repetek y laderas del Kopet Dag fijan dunas y limpian el aire.",
+        "ar": "تُثبت أحزمة الغضا الصحراوية في ريبيتيك وسفوح كوبت داغ الكثبانَ الرملية وتنقي الهواء في قره قوم."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Black-and-white saxaul plantations, shaded oasis canals, and Kopet Dag juniper hills lessen desert evaporation and sandstorms cleanly.",
+        "es": "Plantaciones de saxaúl, canales sombreados y enebrales del Kopet Dag reducen evaporación y tolvaneras.",
+        "ar": "تُقلل غابات الغضا البيضاء والسوداء والقنوات المظللة وعرعر كوبت داغ التبخرَ والعواصف الرملية."
+      },
+      "shadowTag": "Dependence",
+      "binding": {
+        "primary": "infrastructure",
+        "secondary": "discernment",
+        "dependencyLabel": {
+          "en": "Repetek desert saxaul belts, lined canals, and Kopet Dag juniper hills",
+          "es": "Cinturones desérticos de saxaúl en Repetek, canales estancos y enebros",
+          "ar": "أحزمة غضا ريبيتيك الصحراوية والقنوات المبطنة وعرعر كوبت داغ"
+        },
+        "safeguardChecklistIdx": 1
+      },
+      "atlasRefs": [
+        "SC-14",
+        "SC-18"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto walks along tree-lined Kopet Dag terraces catching spring snowmelt gently while hardy Repetek saxaul anchors dunes.",
+          "es": "Toto camina por terrazas arboladas del Kopet Dag captando deshielo suave mientras el saxaúl fija las dunas.",
+          "ar": "يمشي توتو على مدرجات كوبت داغ المشجرة وهي تحتضن ذوبان الثلوج بينما يثبت الغضا الكثبان."
+        },
+        "totoLine": {
+          "en": "Toto: Saxaul roots & Kopet Dag trees held sand calm.",
+          "es": "Toto: Saxaúl y árboles del Kopet Dag fijaron la arena.",
+          "ar": "توتو: ثبّت الغضا وأشجار الجبل حركة الرمال."
+        },
+        "transcript": {
+          "en": "Toto walks along tree-lined Kopet Dag terraces catching spring snowmelt gently while hardy Repetek saxaul anchors dunes.",
+          "es": "Toto camina por terrazas arboladas del Kopet Dag captando deshielo suave mientras el saxaúl fija las dunas.",
+          "ar": "يمشي توتو على مدرجات كوبت داغ المشجرة وهي تحتضن ذوبان الثلوج بينما يثبت الغضا الكثبان."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Unlined desert earthen channels evaporate huge irrigation flow into salt pans while clearing shrubs lets dunes march toward roads.",
+          "es": "Canales abiertos en arena pierden enorme caudal por evaporación salina y talar arbustos deja avanzar las dunas.",
+          "ar": "تُفقد القنوات الرملية المكشوفة كمياتٍ كبيرةً من المياه بالتبخر والتملح بينما يطلق قطع الشجيرات زحف الرمال."
+        },
+        "transcript": {
+          "en": "Unlined desert earthen channels evaporate huge irrigation flow into salt pans while clearing shrubs lets dunes march toward roads.",
+          "es": "Canales abiertos en arena pierden enorme caudal por evaporación salina y talar arbustos deja avanzar las dunas.",
+          "ar": "تُفقد القنوات الرملية المكشوفة كمياتٍ كبيرةً من المياه بالتبخر والتملح بينما يطلق قطع الشجيرات زحف الرمال."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How can Turkmenistan bind Karakum sand dunes, cut canal seepage, and keep Kopet Dag juniper ridges thriving?",
+          "es": "¿Cómo fija Turkmenistán dunas del Karakum, reduce pérdidas en canales y cuida los enebros del Kopet Dag?",
+          "ar": "كيف تُثبت تركمانستان كثبان قره قوم وتقلل فاقد القنوات وتصون غابات عرعر كوبت داغ؟"
+        },
+        "transcript": {
+          "en": "How can Turkmenistan bind Karakum sand dunes, cut canal seepage, and keep Kopet Dag juniper ridges thriving?",
+          "es": "¿Cómo fija Turkmenistán dunas del Karakum, reduce pérdidas en canales y cuida los enebros del Kopet Dag?",
+          "ar": "كيف تُثبت تركمانستان كثبان قره قوم وتقلل فاقد القنوات وتصون غابات عرعر كوبت داغ؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Expand native black and white saxaul belts around desert towns, fields, and roads.",
+              "es": "Ampliar cinturones nativos de saxaúl negro y blanco en torno a oasis, campos y rutas.",
+              "ar": "توسيع أحزمة الغضا الأبيض والأسود المحلية حول الواحات والحقول والطرق."
+            },
+            "light": "Foresight",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Line desert irrigation ditches and add drip watering around Ashgabat, Mary, and Dashoguz.",
+              "es": "Revestir canales desérticos y extender goteo entre Asjabad, Mary y Dashoguz.",
+              "ar": "تبطين قنوات الصحراء ونشر الري بالتنقيط في أقاليم عشق آباد وماري وداشوغوز."
+            },
+            "light": "Capability",
+            "shadow": "Speed"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Monitor oasis potable water standards and shelterbelt growth transparently via StatGov & WHO.",
+              "es": "Vigilar estándares de agua potable y cinturones verdes mediante StatGov y OMS.",
+              "ar": "مراقبة معايير مياه الشرب ونمو الأحزمة الخضراء بشفافية عبر الإحصاء والصحة."
+            },
+            "light": "Wisdom",
+            "shadow": "Control"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Native saxaul sand-brakes paired with lined drip canals and Kopet Dag juniper reserves protect desert oases steadily.",
+          "es": "Cinturones nativos de saxaúl junto a riego eficiente y enebrales del Kopet Dag resguardan cada oasis.",
+          "ar": "تحمي أحزمة الغضا المحلية مع القنوات المبطنة ومحميات عرعر كوبت داغ الواحاتِ بثبات."
+        },
+        "actionCardTitle": {
+          "en": "Follow desert water & shelterbelt reports clearly",
+          "es": "Sigue reportes de agua en stat.gov.tm y OMS",
+          "ar": "تابع تقارير المياه والأحزمة الخضراء في الإحصاء والصحة"
+        },
+        "actionCardStep": {
+          "en": "Review agricultural water, forestry, and household access data at stat.gov.tm with WHO water safety at who.int/countries/tkm.",
+          "es": "Revisa datos de agua agrícola y bosque en stat.gov.tm junto a guías OMS en who.int/countries/tkm.",
+          "ar": "اطلع على بيانات مياه الزراعة والغابات في stat.gov.tm وإرشادات السلامة المائية في who.int/countries/tkm."
+        },
+        "pledgeLabel": {
+          "en": "I'll back Repetek saxaul belts & drip-lined canals",
+          "es": "Apoyaré cinturones de saxaúl y canales con goteo",
+          "ar": "سأدعم أحزمة الغضا وتبطين القنوات والري الدقيق"
+        },
+        "transcript": {
+          "en": "Native saxaul sand-brakes paired with lined drip canals and Kopet Dag juniper reserves protect desert oases steadily.",
+          "es": "Cinturones nativos de saxaúl junto a riego eficiente y enebrales del Kopet Dag resguardan cada oasis.",
+          "ar": "تحمي أحزمة الغضا المحلية مع القنوات المبطنة ومحميات عرعر كوبت داغ الواحاتِ بثبات."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "UNESCO-protected Repetek biosphere dunes, Kopet Dag tree lines, and national green-belt drives sustain desert shielding today.",
+          "es": "La biosfera UNESCO de Repetek, las terrazas del Kopet Dag y cinturones verdes protegen hoy los oasis.",
+          "ar": "تحفظ محمية ريبيتيك المدرجة لدى اليونسكو وأحزمة كوبت داغ الخضراء الواحاتِ الصحراوية اليوم."
+        },
+        "observedMetric": null,
+        "source": "TurkmenStat Environmental & Water Indicators",
+        "sourceUrl": "https://www.stat.gov.tm/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "TurkmenStat Environmental & Water Indicators",
+          "url": "https://www.stat.gov.tm/",
+          "note": "Tracking regional forestry, green belts, and water distribution."
+        },
+        {
+          "title": "WHO Turkmenistan Potable Water Safety",
+          "url": "https://www.who.int/countries/tkm",
+          "note": "Supporting clean oasis drinking water and desert heat care."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Turkmenistan civic & scholarly review",
+        "es": "Abierto a revisión cívica en Turkmenistan",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Turkmenistan"
+      },
+      "status": "review_open"
+    }
+  }
+}

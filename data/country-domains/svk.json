@@ -1,0 +1,971 @@
+{
+  "iso": "SVK",
+  "countryName": "Slovakia",
+  "countryTradition": {
+    "traditionLabel": {
+      "en": "SAV Science & Tatra Forest Commons",
+      "es": "Ciencia SAV y bosques del Tatra",
+      "ar": "أكاديمية سلوفاكيا وغابات تاترا"
+    },
+    "era": "living",
+    "originRegion": {
+      "en": "Slovakia",
+      "es": "Eslovaquia",
+      "ar": "سلوفاكيا"
+    },
+    "originNote": {
+      "en": "Slovakia joins Slovak Academy of Sciences (SAV) empirical research and NLCSK Carpathian forest stewardship with Slovensko.sk civic systems.",
+      "es": "Eslovaquia une la Academia Eslovaca de Ciencias (SAV) y el centro forestal NLCSK con el portal cívico Slovensko.sk.",
+      "ar": "تجمع سلوفاكيا بين أبحاث الأكاديمية السلوفاكية للعلوم وإدارة غابات الكاربات والمنصة المدنية الوطنية."
+    },
+    "sources": [
+      {
+        "title": "Slovak Academy of Sciences (SAV)",
+        "url": "https://www.sav.sk/?lang=en",
+        "note": "National public scientific institution uniting Carpathian ecology, computing, and verification."
+      },
+      {
+        "title": "National Forest Centre (NLC Zvolen)",
+        "url": "https://www.nlcsk.org/",
+        "note": "Forestry research and sustainable timber-watershed stewardship across Slovakia."
+      }
+    ]
+  },
+  "domains": {
+    "mysteries": {
+      "id": "svk-mysteries",
+      "door": "mysteries",
+      "icon": "chalkboard",
+      "doorTitle": {
+        "en": "Open Problems",
+        "es": "Problemas Abiertos",
+        "ar": "مشكلات مفتوحة"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "SAV Science & Tatra Forest Commons",
+        "es": "Ciencia SAV y bosques del Tatra",
+        "ar": "أكاديمية سلوفاكيا وغابات تاترا"
+      },
+      "chipTitle": {
+        "en": "Verify Carpathian hydrology, forestry, and weather AI against field…",
+        "es": "Validar modelos de bosques y ríos de los Cárpatos",
+        "ar": "التحقق الميداني من نماذج غابات وأنهار الكاربات"
+      },
+      "title": {
+        "en": "SAV & NLC Zvolen science: Carpathian ecological rigor",
+        "es": "SAV y NLC Zvolen: rigor ecológico abierto",
+        "ar": "الأكاديمية ومركز الغابات: دقة بيئية في جبال الكاربات"
+      },
+      "summary": {
+        "en": "Satellite bark-beetle and watershed models map High Tatras slopes — until coarse grids miss spruce vulnerability.",
+        "es": "Modelos satelitales vigilan escarabajos y cuencas en los Tatras — hasta que mallas gruesas pasan por alto laderas.",
+        "ar": "ترسم النماذج الفضائية غابات تاترا العالية — حتى تتجاهل الشبكات الخشنة هشاشة أشجار التنوب."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Slovakia holds 180h (8-day) offline durability; pairing SAV basic science with NLC forestry checks protects scientific accuracy.",
+        "es": "Eslovaquia sostiene 180h (8 días) autónomas; unir ciencia SAV y revisiones forestales NLC cuida el rigor.",
+        "ar": "تملك سلوفاكيا 180 ساعة صمود، ويحفظ اقتران علم الأكاديمية بفحوص الغابات دقة البحث العلمي."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "discernment",
+        "secondary": "governance",
+        "dependencyLabel": {
+          "en": "Field forestry transect verification alongside open SAV research benchmarks",
+          "es": "Verificación de parcelas forestales unida a ciencia SAV",
+          "ar": "مسوحات غابية ميدانية بجانب معايير أبحاث الأكاديمية"
+        },
+        "safeguardChecklistIdx": 2
+      },
+      "atlasRefs": [
+        "SC-06",
+        "SC-14"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto checks a Tatra spruce map against real forester core samples from NLC Zvolen before declaring bark-beetle risk low.",
+          "es": "Toto coteja un mapa del Tatra con muestras reales de guardas del NLC Zvolen antes de bajar alertas.",
+          "ar": "يقارن توتو خريطة غابات تاترا بعينات حراس الغابات الفعلية من مركز زفولين قبل خفض التنبيه."
+        },
+        "totoLine": {
+          "en": "Toto: Forest transects match satellite.",
+          "es": "Toto: Parcelas confirman al satélite.",
+          "ar": "توتو: المسوحات الميدانية تطابق الأقمار."
+        },
+        "transcript": {
+          "en": "Toto checks a Tatra spruce map against real forester core samples from NLC Zvolen before declaring bark-beetle risk low.",
+          "es": "Toto coteja un mapa del Tatra con muestras reales de guardas del NLC Zvolen antes de bajar alertas.",
+          "ar": "يقارن توتو خريطة غابات تاترا بعينات حراس الغابات الفعلية من مركز زفولين قبل خفض التنبيه."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Unvalidated land-cover software labels storm-damaged spruce stands as healthy canopy for European timber metrics.",
+          "es": "Software sin validar clasifica pinares dañados por vendavales como bosque sano en informes globales.",
+          "ar": "تصنف برمجيات غير مدققة غابات تضررت بالعواصف على أنها صحية في التقارير السطحية."
+        },
+        "transcript": {
+          "en": "Unvalidated land-cover software labels storm-damaged spruce stands as healthy canopy for European timber metrics.",
+          "es": "Software sin validar clasifica pinares dañados por vendavales como bosque sano en informes globales.",
+          "ar": "تصنف برمجيات غير مدققة غابات تضررت بالعواصف على أنها صحية في التقارير السطحية."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How should Slovak forestry and climate institutes keep ecological AI faithful to steep mountain reality?",
+          "es": "¿Cómo mantienen fieles a la montaña real los modelos forestales y climáticos eslovacos?",
+          "ar": "كيف تُبقي معاهد الغابات والمناخ السلوفاكية النماذجَ وفية لواقع الجبال الوعرة؟"
+        },
+        "transcript": {
+          "en": "How should Slovak forestry and climate institutes keep ecological AI faithful to steep mountain reality?",
+          "es": "¿Cómo mantienen fieles a la montaña real los modelos forestales y climáticos eslovacos?",
+          "ar": "كيف تُبقي معاهد الغابات والمناخ السلوفاكية النماذجَ وفية لواقع الجبال الوعرة؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Cross-verify remote sensing openly via NLC Zvolen ground ranger plots.",
+              "es": "Contrastar teledetección abiertamente en parcelas del NLC Zvolen.",
+              "ar": "التحقق المفتوح من الاستشعار عن بُعد عبر قطعات مركز زفولين الأرضية."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Fund peer-reviewed mountain hydrology research at the Slovak Academy (SAV).",
+              "es": "Financiar hidrología de montaña revisada en la Academia SAV.",
+              "ar": "تمويل أبحاث هيدرولوجيا الجبال المحكمة في الأكاديمية السلوفاكية."
+            },
+            "light": "Wisdom",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Include municipal woodsmen and water boards in seasonal drought planning.",
+              "es": "Incluir guardabosques y juntas locales en planes de sequía.",
+              "ar": "إشراك حراس الغابات ومجالس المياه البلدية في خطط الجفاف."
+            },
+            "light": "Foresight",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Walking mountain trails with measuring tapes keeps Slovak forest algorithms grounded in living spruce and soil.",
+          "es": "Recorrer senderos con mediciones reales mantiene los modelos forestales eslovacos anclados al suelo vivo.",
+          "ar": "يبقي السير الميداني بالقياس الحقيقي خوارزميات الغابات السلوفاكية متصلة بالتربة والأشجار الحية."
+        },
+        "actionCardTitle": {
+          "en": "Explore open forest & ecology studies from NLC and SAV",
+          "es": "Explora estudios forestales y ecológicos de NLC y SAV",
+          "ar": "تصفح دراسات الغابات والبيئة من المراكز السلوفاكية"
+        },
+        "actionCardStep": {
+          "en": "Check sav.sk or nlcsk.org briefings on biodiversity and Carpathian watersheds before trusting generic map apps.",
+          "es": "Revisa publicaciones de sav.sk o nlcsk.org sobre biodiversidad y cuencas antes de fiarte de mapas genéricos.",
+          "ar": "اطلع على منشورات sav.sk وnlcsk.org قبل الاعتماد على تطبيقات الخرائط العامة."
+        },
+        "pledgeLabel": {
+          "en": "I'll verify ecological claims with field institutes",
+          "es": "Contrastaré mapas ambientales con institutos de campo",
+          "ar": "سأتحقق من المزاعم البيئية مع المعاهد الميدانية"
+        },
+        "transcript": {
+          "en": "Walking mountain trails with measuring tapes keeps Slovak forest algorithms grounded in living spruce and soil.",
+          "es": "Recorrer senderos con mediciones reales mantiene los modelos forestales eslovacos anclados al suelo vivo.",
+          "ar": "يبقي السير الميداني بالقياس الحقيقي خوارزميات الغابات السلوفاكية متصلة بالتربة والأشجار الحية."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Slovak Academy of Sciences (SAV) and NLC Zvolen maintain active mountain ecosystem verification across Slovakia today.",
+          "es": "La Academia SAV y NLC Zvolen mantienen hoy verificación activa de ecosistemas de montaña en Eslovaquia.",
+          "ar": "تواصل الأكاديمية السلوفاكية ومركز الغابات الرصد الميداني لنظم الجبال البيئية اليوم."
+        },
+        "observedMetric": null,
+        "source": "National Forest Centre (NLCSK)",
+        "sourceUrl": "https://www.nlcsk.org/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "National Forest Centre (NLCSK)",
+          "url": "https://www.nlcsk.org/",
+          "note": "Field monitoring safeguarding Slovakia's Tatra and Carpathian forests."
+        },
+        {
+          "title": "Slovak Academy of Sciences",
+          "url": "https://www.sav.sk/?lang=en",
+          "note": "National public research center advancing earth, ecological, and social verification."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Slovakia civic & scholarly review",
+        "es": "Abierto a revisión cívica en Slovakia",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Slovakia"
+      },
+      "status": "review_open"
+    },
+    "gadgets": {
+      "id": "svk-gadgets",
+      "door": "gadgets",
+      "icon": "pocket",
+      "doorTitle": {
+        "en": "Everyday Technologies",
+        "es": "Tecnologías Cotidianas",
+        "ar": "تقنيات يومية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "SAV Science & Tatra Forest Commons",
+        "es": "Ciencia SAV y bosques del Tatra",
+        "ar": "أكاديمية سلوفاكيا وغابات تاترا"
+      },
+      "chipTitle": {
+        "en": "Keep Slovak clinics, cross-border manufacturing, and rails running…",
+        "es": "Mantener clínicas, fábricas y trenes activos sin red",
+        "ar": "إبقاء العيادات والمصانع والسكك السلوفاكية عاملة دون اتصال"
+      },
+      "title": {
+        "en": "180h Slovak buffer: Bratislava-Košice local continuity",
+        "es": "Reserva eslovaca 180h: continuidad Bratislava-Košice",
+        "ar": "احتياطي سلوفاكيا 180 ساعة: استمرارية براتيسلافا-كوشيتسه"
+      },
+      "summary": {
+        "en": "e-Recept digital prescriptions and eastern rail signaling accelerate Slovakia — until mountain storms cut network relays.",
+        "es": "La receta electrónica y señalización ferroviaria agilizan Eslovaquia — hasta que tormentas aíslan enlaces.",
+        "ar": "تُسرّع الوصفة الإلكترونية وإشارات السكك الحياة — حتى تقطع عواصف الجبال وصلات الشبكة."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Slovakia holds a 180h (8-day) offline horizon; reinforcing mountain clinic batteries and rail overrides secures rural valleys.",
+        "es": "Eslovaquia dispone de 180h (8 días) autónomas; baterías en clínicas rurales y mandos ferroviarios protegen valles.",
+        "ar": "تملك سلوفاكيا مهلة 180 ساعة، ويدعم تجهيز عيادات الجبال ومفاتيح السكك أمنَ الوديان الريفية."
+      },
+      "shadowTag": "Dependence",
+      "binding": {
+        "primary": "t_half",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "Offline pharmacy chronic script caches and mountain rail block switches",
+          "es": "Caché farmacéutico sin red y enclavamientos locales en tren",
+          "ar": "تخزين محلي في الصيدليات ومفاتيح أمان محلية للسكك الجبلية"
+        },
+        "safeguardChecklistIdx": 0
+      },
+      "atlasRefs": [
+        "SC-19",
+        "SC-20"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto checks a Žilina valley pharmacy filling insulin and heart medicine smoothly from signed local backups while masts mend.",
+          "es": "Toto ve una farmacia en Žilina dispensar insulina y fármacos vitales con copias locales mientras reparan antenas.",
+          "ar": "يشاهد توتو صيدلية في جيلينا تصرف الأنسولين وأدوية القلب من نسخة محلية موقعة أثناء إصلاح الأبراج."
+        },
+        "totoLine": {
+          "en": "Toto: Pharmacy filled chronic scripts offline.",
+          "es": "Toto: Farmacia atendió recetas sin red.",
+          "ar": "توتو: الصيدلية صرفت الأدوية المزمنة دون شبكة."
+        },
+        "transcript": {
+          "en": "Toto checks a Žilina valley pharmacy filling insulin and heart medicine smoothly from signed local backups while masts mend.",
+          "es": "Toto ve una farmacia en Žilina dispensar insulina y fármacos vitales con copias locales mientras reparan antenas.",
+          "ar": "يشاهد توتو صيدلية في جيلينا تصرف الأنسولين وأدوية القلب من نسخة محلية موقعة أثناء إصلاح الأبراج."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Citizen ID card readers and rail counters lock out residents whenever single central authentication gateways hang.",
+          "es": "Lectores de carné y taquillas dejan fuera a ciudadanos cuando se cuelga una sola pasarela central.",
+          "ar": "تتعطل أجهزة البطاقات وشبابيك المحطات عندما يتجمد خادم تحقق مركزي وحيد."
+        },
+        "transcript": {
+          "en": "Citizen ID card readers and rail counters lock out residents whenever single central authentication gateways hang.",
+          "es": "Lectores de carné y taquillas dejan fuera a ciudadanos cuando se cuelga una sola pasarela central.",
+          "ar": "تتعطل أجهزة البطاقات وشبابيك المحطات عندما يتجمد خادم تحقق مركزي وحيد."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How should Slovak health clinics and rural railways navigate an eight-day network outage?",
+          "es": "¿Cómo deben operar clínicas y trenes rurales en Eslovaquia durante ocho días sin red?",
+          "ar": "كيف تدير العيادات والسكك الريفية السلوفاكية انقطاع الشبكة لمدة ثمانية أيام؟"
+        },
+        "transcript": {
+          "en": "How should Slovak health clinics and rural railways navigate an eight-day network outage?",
+          "es": "¿Cómo deben operar clínicas y trenes rurales en Eslovaquia durante ocho días sin red?",
+          "ar": "كيف تدير العيادات والسكك الريفية السلوفاكية انقطاع الشبكة لمدة ثمانية أيام؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Maintain non-cloud local pharmacy authorization and printed paper scripts.",
+              "es": "Conservar dispensación local sin nube y recetas en papel.",
+              "ar": "الإبقاء على صلاحية الصرف المحلي دون سحابة والوصفات الورقية."
+            },
+            "light": "Capability",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Ensure Slovensko.sk civic counters keep physical regional backup windows.",
+              "es": "Mantener ventanillas físicas regionales junto a Slovensko.sk.",
+              "ar": "الإبقاء على الشبابيك الحضورية الإقليمية بجانب البوابة الرقمية."
+            },
+            "light": "Fairness",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Equip mountain municipal buildings with emergency radio and power reserves.",
+              "es": "Dotar ayuntamientos serranos de radio y reservas de energía.",
+              "ar": "تجهيز البلديات الجبلية براديو طوارئ واحتياطيات كهرباء."
+            },
+            "light": "Foresight",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Local pharmacy caches plus physical regional offices preserve Slovakia's eight-day buffer across valleys from Trnava to Prešov.",
+          "es": "Cachés locales y oficinas presenciales protegen las 180 horas de Eslovaquia de Trnava a Prešov.",
+          "ar": "تحمي السجلات المحلية والمكاتب الحضورية رصيد الـ 180 ساعة عبر وديان سلوفاكيا كافة."
+        },
+        "actionCardTitle": {
+          "en": "Store offline family medicine & Ministry alerts",
+          "es": "Guarda medicación familiar y avisos civiles offline",
+          "ar": "احفظ قائمة أدوية الأسرة وإرشادات الطوارئ دون اتصال"
+        },
+        "actionCardStep": {
+          "en": "Keep paper copies of key prescriptions, regional clinic contacts, and minv.sk emergency instructions readily accessible.",
+          "es": "Guarda impresos recetas clave, teléfonos médicos regionales y guías de emergencia de minv.sk.",
+          "ar": "احتفظ بنسخ مطبوعة للوصفات الهامة وهواتف العيادات وإرشادات وزارة الداخلية للطوارئ."
+        },
+        "pledgeLabel": {
+          "en": "I'll choose offline-ready civic and health backups",
+          "es": "Elegiré respaldos cívicos y sanitarios sin conexión",
+          "ar": "سأختار بدائل صحية ومدنية تعمل دون اتصال"
+        },
+        "transcript": {
+          "en": "Local pharmacy caches plus physical regional offices preserve Slovakia's eight-day buffer across valleys from Trnava to Prešov.",
+          "es": "Cachés locales y oficinas presenciales protegen las 180 horas de Eslovaquia de Trnava a Prešov.",
+          "ar": "تحمي السجلات المحلية والمكاتب الحضورية رصيد الـ 180 ساعة عبر وديان سلوفاكيا كافة."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Slovensko.sk citizen portal and Interior civil protection guides support multi-channel public service today.",
+          "es": "El portal Slovensko.sk y guías civiles del Ministerio sostienen hoy atención multicanal en Eslovaquia.",
+          "ar": "تدعم بوابة سلوفنسكو وإرشادات الحماية المدنية خدمات متعددة القنوات اليوم."
+        },
+        "observedMetric": null,
+        "source": "Ministry of Interior Civil Protection (MINV)",
+        "sourceUrl": "https://www.minv.sk/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "Ministry of Interior Civil Protection (MINV)",
+          "url": "https://www.minv.sk/",
+          "note": "Coordinating Slovakia's municipal fire, flood, and offline emergency preparedness."
+        },
+        {
+          "title": "Slovensko.sk Citizen Service Portal",
+          "url": "https://www.slovensko.sk/en/title",
+          "note": "Central civic portal linking e-government with territorial offices."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Slovakia civic & scholarly review",
+        "es": "Abierto a revisión cívica en Slovakia",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Slovakia"
+      },
+      "status": "review_open"
+    },
+    "epic": {
+      "id": "svk-epic",
+      "door": "epic",
+      "icon": "eye",
+      "doorTitle": {
+        "en": "Transformative Powers",
+        "es": "Poderes Transformadores",
+        "ar": "قدرات تحولية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "SAV Science & Tatra Forest Commons",
+        "es": "Ciencia SAV y bosques del Tatra",
+        "ar": "أكاديمية سلوفاكيا وغابات تاترا"
+      },
+      "chipTitle": {
+        "en": "Broaden Slovakia's industrial transition beyond auto assembly belts",
+        "es": "Ampliar el futuro laboral más allá del ensamblaje",
+        "ar": "توسيع التحول الصناعي السلوفاكي لما بعد خطوط التجميع"
+      },
+      "title": {
+        "en": "Carpathian skills upgrade: bridging factory & digital towns",
+        "es": "Salto de los Cárpatos: puente entre planta y comarca",
+        "ar": "ترقية مهارات الكاربات: جسر بين المصنع والبلدات"
+      },
+      "summary": {
+        "en": "Automation transforms automotive assembly lines from Bratislava to Žilina — testing support for rural families and regional youth.",
+        "es": "La automatización transforma líneas automotrices de Bratislava a Žilina — probando el apoyo a jóvenes y pueblos.",
+        "ar": "تعيد الأتمتة تشكيل خطوط تجميع السيارات — ما يختبر سبل دعم الأسر الريفية وشباب الأقاليم."
+      },
+      "honestyLabel": "Possible soon",
+      "honestyNote": {
+        "en": "Slovakia crosses the 72h backup bar (180h) yet trails across infrastructure, discernment, governance, and livelihood cushioning.",
+        "es": "Eslovaquia supera 72h autónomas (180h), pero precisa reforzar red, criterio, gobernanza y colchón económico.",
+        "ar": "تتخطى سلوفاكيا حاجز 72 ساعة (180 ساعة)، لكنها تحتاج تقوية البنية والتمحيص والحوكمة ووسادة المعيشة."
+      },
+      "shadowTag": "Control",
+      "binding": {
+        "primary": "p8_post_labor",
+        "secondary": "governance",
+        "dependencyLabel": {
+          "en": "Regional technical apprenticeships linking Košice IT hubs, Prešov, and Žilina",
+          "es": "Formación técnica regional entre polos IT de Košice y provincias",
+          "ar": "تلمذة مهنية إقليمية تربط مراكز التقنية في كوشيتسه بالأقاليم"
+        },
+        "safeguardChecklistIdx": 4
+      },
+      "atlasRefs": [
+        "SC-09",
+        "SC-12"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto watches a Trnava robotics line mechanic earn a clean forestry and solar-grid engineering certificate via SAV evening modules.",
+          "es": "Toto sigue a un mecánico en Trnava certificarse en gestión solar y forestal limpia mediante módulos nocturnos.",
+          "ar": "يشاهد توتو ميكانيكياً في ترنافا ينال شهادة هندسة شبكات شمسية وغابية نظيفة عبر دورات مسائية."
+        },
+        "totoLine": {
+          "en": "Toto: Factory skill grew across sectors.",
+          "es": "Toto: Oficio fabril creció hacia nuevos sectores.",
+          "ar": "توتو: المهارة الصناعية توسعت لقطاعات جديدة."
+        },
+        "transcript": {
+          "en": "Toto watches a Trnava robotics line mechanic earn a clean forestry and solar-grid engineering certificate via SAV evening modules.",
+          "es": "Toto sigue a un mecánico en Trnava certificarse en gestión solar y forestal limpia mediante módulos nocturnos.",
+          "ar": "يشاهد توتو ميكانيكياً في ترنافا ينال شهادة هندسة شبكات شمسية وغابية نظيفة عبر دورات مسائية."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Small rural counties see technical factories automate fast while retraining courses cluster only inside Bratislava.",
+          "es": "Condados rurales ven automatizarse plantas rápido mientras los cursos de reciclaje se concentran solo en Bratislava.",
+          "ar": "تتسارع الأتمتة في الأقاليم بينما تتركز دورات إعادة التأهيل في العاصمة وحدها."
+        },
+        "transcript": {
+          "en": "Small rural counties see technical factories automate fast while retraining courses cluster only inside Bratislava.",
+          "es": "Condados rurales ven automatizarse plantas rápido mientras los cursos de reciclaje se concentran solo en Bratislava.",
+          "ar": "تتسارع الأتمتة في الأقاليم بينما تتركز دورات إعادة التأهيل في العاصمة وحدها."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How can Slovakia ensure both Bratislava-Trnava corridors and eastern valleys thrive through automation?",
+          "es": "¿Cómo prosperan juntos corredores occidentales y valles orientales de Eslovaquia?",
+          "ar": "كيف تزدهر الممرات الصناعية والوديان الشرقية في سلوفاكيا معاً خلال الأتمتة؟"
+        },
+        "transcript": {
+          "en": "How can Slovakia ensure both Bratislava-Trnava corridors and eastern valleys thrive through automation?",
+          "es": "¿Cómo prosperan juntos corredores occidentales y valles orientales de Eslovaquia?",
+          "ar": "كيف تزدهر الممرات الصناعية والوديان الشرقية في سلوفاكيا معاً خلال الأتمتة؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Decentralize adult technical academies across Banská Bystrica, Prešov, and Košice.",
+              "es": "Descentralizar academias técnicas por Banská Bystrica, Prešov y Košice.",
+              "ar": "نشر أكاديميات التأهيل التقني للكبار في الأقاليم كافة."
+            },
+            "light": "Fairness",
+            "shadow": "Control"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Keep clear Slovak human recourse officers on Slovensko.sk welfare portals.",
+              "es": "Garantizar gestores humanos en portales sociales Slovensko.sk.",
+              "ar": "إبقاء موظفي مراجعة بشريين في بوابات الرعاية الإلكترونية."
+            },
+            "light": "Clarity",
+            "shadow": "Power"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Connect local timber, robotics, and geothermal skills with SAV labs.",
+              "es": "Unir madera, robótica y geotermia local con laboratorios SAV.",
+              "ar": "ربط مهارات الأخشاب والروبوتات والطاقة الحرارية بمختبرات الأكاديمية."
+            },
+            "light": "Capability",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Bringing paid transition training directly to Banská Bystrica, Žilina, and Košice keeps bright families rooted regionally.",
+          "es": "Llevar formación de transición a Banská Bystrica, Žilina y Košice arraiga familias en cada región.",
+          "ar": "يُبقي إيصال التدريب المهني المدفوع إلى المدن الإقليمية العائلات والمواهب متجذرة في أقاليمها."
+        },
+        "actionCardTitle": {
+          "en": "Explore public science & adult learning pathways",
+          "es": "Explora formación científica y técnica pública abierta",
+          "ar": "استكشف مسارات التعلم التقني والعلمي العام"
+        },
+        "actionCardStep": {
+          "en": "Check regional university extensions, Slovak Academy lectures (sav.sk), and Slovensko.sk training resources.",
+          "es": "Consulta cursos abiertos regionales, charlas SAV en sav.sk y guías formativas en Slovensko.sk.",
+          "ar": "تصفح المحاضرات العامة في sav.sk وإرشادات التأهيل على Slovensko.sk."
+        },
+        "pledgeLabel": {
+          "en": "I'll back regional career-transition equity",
+          "es": "Apoyaré equidad formativa entre todas las regiones",
+          "ar": "سأدعم عدالة فرص التحول المهني في كل الأقاليم"
+        },
+        "transcript": {
+          "en": "Bringing paid transition training directly to Banská Bystrica, Žilina, and Košice keeps bright families rooted regionally.",
+          "es": "Llevar formación de transición a Banská Bystrica, Žilina y Košice arraiga familias en cada región.",
+          "ar": "يُبقي إيصال التدريب المهني المدفوع إلى المدن الإقليمية العائلات والمواهب متجذرة في أقاليمها."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Possible soon",
+        "reason": {
+          "en": "Slovak Academy of Sciences and national civic education programs support regional workforce development across Slovakia today.",
+          "es": "La Academia SAV y programas cívicos apoyan hoy desarrollo regional de capacidades en toda Eslovaquia.",
+          "ar": "تدعم الأكاديمية السلوفاكية وبرامج التعليم المدني تنمية المهارات الإقليمية اليوم."
+        },
+        "observedMetric": null,
+        "source": "Slovak Academy of Sciences Education",
+        "sourceUrl": "https://www.sav.sk/?lang=en",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "Slovak Academy of Sciences Education",
+          "url": "https://www.sav.sk/?lang=en",
+          "note": "Scientific research and doctoral mobility linking western and eastern regions."
+        },
+        {
+          "title": "Slovensko.sk Regional Guidance",
+          "url": "https://www.slovensko.sk/en/title",
+          "note": "Civic guidance portal informing citizens across all regional self-governments."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Slovakia civic & scholarly review",
+        "es": "Abierto a revisión cívica en Slovakia",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Slovakia"
+      },
+      "status": "review_open"
+    },
+    "movie": {
+      "id": "svk-movie",
+      "door": "movie",
+      "icon": "frame",
+      "doorTitle": {
+        "en": "Culture & Creativity",
+        "es": "Cultura y Creatividad",
+        "ar": "الثقافة والإبداع"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "SAV Science & Tatra Forest Commons",
+        "es": "Ciencia SAV y bosques del Tatra",
+        "ar": "أكاديمية سلوفاكيا وغابات تاترا"
+      },
+      "chipTitle": {
+        "en": "Protect Slovak literature, oral epics, and minority press from AI drift",
+        "es": "Cuidar literatura eslovaca, cantos y prensa minoritaria",
+        "ar": "حماية الأدب السلوفاكي والصحافة والموروث من التحريف"
+      },
+      "title": {
+        "en": "Matica & SAV literary commons: pure Slovak & mountain memory",
+        "es": "Común literario SAV: eslovaco fiel y memoria serrana",
+        "ar": "المشاع الأدبي السلوفاكي: لغة سليمة وذاكرة جبلية"
+      },
+      "summary": {
+        "en": "Global language apps confuse Slovak idioms with Czech or flatten Jánošík oral ballads and Rusyn heritage.",
+        "es": "Aplicaciones globales confunden giros eslovacos con checos o aplanan baladas orales y herencia rutena.",
+        "ar": "تخلط التطبيقات العالمية التعابير السلوفاكية بالتشيكية وتسطح الأناشيد الشعبية والتراث المحلي."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "SAV Linguistics and regional cultural archives actively safeguard authentic Slovak, Rusyn, and Hungarian-Slovak heritage today.",
+        "es": "Lingüística SAV y archivos regionales protegen hoy el patrimonio auténtico eslovaco, ruteno y húngaro-eslovaco.",
+        "ar": "تحرس مؤسسات اللغويات في الأكاديمية والأرشيفات الإقليمية التراث اللغوي السلوفاكي والأقليات اليوم."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "discernment",
+        "secondary": "governance",
+        "dependencyLabel": {
+          "en": "SAV linguistics benchmarks preserving authentic Slovak vocabulary and dialects",
+          "es": "Criterios lingüísticos SAV que preservan vocabulario y dialectos eslovacos",
+          "ar": "معايير لغوية من الأكاديمية تحفظ المفردات واللهجات السلوفاكية"
+        },
+        "safeguardChecklistIdx": 2
+      },
+      "atlasRefs": [
+        "SC-17",
+        "SC-18"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto verifies a Liptov folk tale and Ľudovít Štúr essay quote cleanly against SAV academic corpora before class printing.",
+          "es": "Toto comprueba un cuento de Liptov y una cita de Ľudovít Štúr frente al corpus SAV antes de imprimir en clase.",
+          "ar": "يدقق توتو حكاية من ليبتوف واقتباساً لشـتور أمام مدونات الأكاديمية السلوفاكية قبل الطباعة المدرسية."
+        },
+        "totoLine": {
+          "en": "Toto: Authentic Slovak phrasing confirmed.",
+          "es": "Toto: Fraseo eslovaco auténtico confirmado.",
+          "ar": "توتو: الصياغة السلوفاكية الأصيلة مؤكدة."
+        },
+        "transcript": {
+          "en": "Toto verifies a Liptov folk tale and Ľudovít Štúr essay quote cleanly against SAV academic corpora before class printing.",
+          "es": "Toto comprueba un cuento de Liptov y una cita de Ľudovít Štúr frente al corpus SAV antes de imprimir en clase.",
+          "ar": "يدقق توتو حكاية من ليبتوف واقتباساً لشـتور أمام مدونات الأكاديمية السلوفاكية قبل الطباعة المدرسية."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Automated translation dashboards replace distinct Central and Eastern Slovak expressions with broken machine hybrids.",
+          "es": "Traductores automáticos sustituyen expresiones de Eslovaquia central y oriental por híbridos rotos.",
+          "ar": "تستبدل المترجمات الآلية التعابير الشرقية والوسطى السلوفاكية بهجائن لغوية مكسورة."
+        },
+        "transcript": {
+          "en": "Automated translation dashboards replace distinct Central and Eastern Slovak expressions with broken machine hybrids.",
+          "es": "Traductores automáticos sustituyen expresiones de Eslovaquia central y oriental por híbridos rotos.",
+          "ar": "تستبدل المترجمات الآلية التعابير الشرقية والوسطى السلوفاكية بهجائن لغوية مكسورة."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How does Slovakia preserve distinct literary Slovak and Carpathian regional idioms online?",
+          "es": "¿Cómo preserva Eslovaquia el eslovaco literario y hablas de los Cárpatos en línea?",
+          "ar": "كيف تحافظ سلوفاكيا على صفاء أدبها واللهجات الكارباتية الحية رقمياً؟"
+        },
+        "transcript": {
+          "en": "How does Slovakia preserve distinct literary Slovak and Carpathian regional idioms online?",
+          "es": "¿Cómo preserva Eslovaquia el eslovaco literario y hablas de los Cárpatos en línea?",
+          "ar": "كيف تحافظ سلوفاكيا على صفاء أدبها واللهجات الكارباتية الحية رقمياً؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Partner AI builders cleanly with Slovak Academy of Sciences (SAV) language tools.",
+              "es": "Vincular herramientas de texto con corpus oficiales de la Academia SAV.",
+              "ar": "ربط أدوات اللغة بمدونات معهد اللغويات في الأكاديمية السلوفاكية."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Credit Orava, Spiš, Rusyn, and Roma folk storytellers transparently.",
+              "es": "Acreditar con claridad narradores de Orava, Spiš, rutenos y romaníes.",
+              "ar": "توثيق رواة التراث في أورافا وسبيش والروسين والروما بأمانة."
+            },
+            "light": "Fairness",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Preserve offline print editions and audio collections in regional libraries.",
+              "es": "Conservar ediciones impresas y audios en bibliotecas regionales.",
+              "ar": "حفظ الطبعات الورقية والتسجيلات الصوتية في المكتبات الإقليمية."
+            },
+            "light": "Wisdom",
+            "shadow": "Dependence"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Rooting Slovak text tools directly inside SAV academic corpora honors Ľudovít Štúr's living language craft.",
+          "es": "Anclar herramientas de texto en corpus de la Academia SAV honra el oficio lingüístico vivo de Štúr.",
+          "ar": "يكرّم ربط الأدوات اللغوية بمدونات الأكاديمية إرث لودوفيت شتور في صون اللغة الحية."
+        },
+        "actionCardTitle": {
+          "en": "Compare machine translations against authentic Slovak texts",
+          "es": "Contrasta traducciones con textos reales eslovacos",
+          "ar": "قارن الترجمة الآلية بنصوص سلوفاكية أصلية"
+        },
+        "actionCardStep": {
+          "en": "Read verified literary and historical essays via sav.sk or municipal libraries before relying on automated translations.",
+          "es": "Lee textos históricos y literarios verificados vía sav.sk o bibliotecas antes de fiarte de traducción automática.",
+          "ar": "اقرأ نصوصاً موثقة عبر sav.sk أو المكتبات البلدية قبل الاعتماد على الترجمة الآلية."
+        },
+        "pledgeLabel": {
+          "en": "I'll verify distinct regional languages carefully",
+          "es": "Respetaré con rigor las hablas locales distintas",
+          "ar": "سأتحرى الدقة في صون اللغات واللهجات المتميزة"
+        },
+        "transcript": {
+          "en": "Rooting Slovak text tools directly inside SAV academic corpora honors Ľudovít Štúr's living language craft.",
+          "es": "Anclar herramientas de texto en corpus de la Academia SAV honra el oficio lingüístico vivo de Štúr.",
+          "ar": "يكرّم ربط الأدوات اللغوية بمدونات الأكاديمية إرث لودوفيت شتور في صون اللغة الحية."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "The Slovak Academy of Sciences curates national language dictionaries and regional heritage documentation today.",
+          "es": "La Academia SAV custodia diccionarios nacionales y documentación patrimonial regional hoy.",
+          "ar": "تُشرف الأكاديمية السلوفاكية للعلوم على معاجم اللغة الوطنية وتوثيق التراث الإقليمي اليوم."
+        },
+        "observedMetric": null,
+        "source": "SAV Linguistic & Cultural Research",
+        "sourceUrl": "https://www.sav.sk/?lang=en",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "SAV Linguistic & Cultural Research",
+          "url": "https://www.sav.sk/?lang=en",
+          "note": "Scholarly corpora safeguarding literary Slovak and Carpathian dialects."
+        },
+        {
+          "title": "NLC Forest Folklore & Cultural Ecology",
+          "url": "https://www.nlcsk.org/",
+          "note": "Documenting mountain rural traditions and ecological heritage."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Slovakia civic & scholarly review",
+        "es": "Abierto a revisión cívica en Slovakia",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Slovakia"
+      },
+      "status": "review_open"
+    },
+    "world": {
+      "id": "svk-world",
+      "door": "world",
+      "icon": "lamp",
+      "doorTitle": {
+        "en": "Public Good",
+        "es": "Bien Público",
+        "ar": "الصالح العام"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "SAV Science & Tatra Forest Commons",
+        "es": "Ciencia SAV y bosques del Tatra",
+        "ar": "أكاديمية سلوفاكيا وغابات تاترا"
+      },
+      "chipTitle": {
+        "en": "Coordinate Váh-Danube floods, Tatra winds, and clean geothermal heat…",
+        "es": "Coordinar crecidas Váh-Danubio y geotermia limpia",
+        "ar": "تنسيق فيضانات فاه والدانوب ورياح تاترا والطاقة الحرارية"
+      },
+      "title": {
+        "en": "Tatras & Danube safety: open river & civil preparedness",
+        "es": "Tatras y Danubio: protección fluvial y civil abierta",
+        "ar": "أمان تاترا والدانوب: جاهزية نهرية ومدنية مفتوحة"
+      },
+      "summary": {
+        "en": "Flash floods in Carpathian valleys and High Tatras windthrows stress dams, power lines, and village roads together.",
+        "es": "Riadas en valles cárpatos y vendavales en los Tatras tensan presas, líneas eléctricas y carreteras a la vez.",
+        "ar": "تختبر السيول الخاطفة في وديان الكاربات وعواصف تاترا السدود وخطوط الكهرباء والطرق القروية معاً."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Slovakia combines an 8-day offline reserve with Ministry civil-defense drills, highlighting room for stronger infrastructure and transparency.",
+        "es": "Eslovaquia une 8 días autónomos con simulacros del Ministerio, requiriendo mayor base técnica y transparencia.",
+        "ar": "تجمع سلوفاكيا 8 أيام صمود مع تدريبات وزارة الداخلية، مع فرصة لتعزيز البنية والشفافية."
+      },
+      "shadowTag": "Power",
+      "binding": {
+        "primary": "governance",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "Municipal emergency sirens and Váh flood models linked to Interior drills",
+          "es": "Sirenas locales y modelos del río Váh unidos a simulacros civiles",
+          "ar": "صفارات إنذار بلدية ونماذج نهر فاه مرتبطة بتدريبات الحماية"
+        },
+        "safeguardChecklistIdx": 3
+      },
+      "atlasRefs": [
+        "SC-19",
+        "SC-21"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto watches Upper Nitra and Váh dam operators share open gate logs with volunteer municipal fire brigades before spring thaws.",
+          "es": "Toto ve a gestores de presas del Váh compartir avisos con bomberos municipales voluntarios antes del deshielo.",
+          "ar": "يشاهد توتو مشغلي سدود فاه يتشاركون سجلات التصريف علناً مع فرق الإطفاء البلدية قبل ذوبان الثلوج."
+        },
+        "totoLine": {
+          "en": "Toto: Valley fire halls and dams aligned.",
+          "es": "Toto: Bomberos de valle y presas coordinados.",
+          "ar": "توتو: فرق الوادي والسدود متناغمة."
+        },
+        "transcript": {
+          "en": "Toto watches Upper Nitra and Váh dam operators share open gate logs with volunteer municipal fire brigades before spring thaws.",
+          "es": "Toto ve a gestores de presas del Váh compartir avisos con bomberos municipales voluntarios antes del deshielo.",
+          "ar": "يشاهد توتو مشغلي سدود فاه يتشاركون سجلات التصريف علناً مع فرق الإطفاء البلدية قبل ذوبان الثلوج."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Automated dam alerts skip smaller mountain villages down narrow gorges when external telecommunications stall.",
+          "es": "Alertas automáticas pasan por alto aldeas de gargantas estrechas cuando caen enlaces de red.",
+          "ar": "تتجاهل التنبيهات الآلية قرى الممرات الجبلية الضيقة عند تعطل الاتصالات الخارجية."
+        },
+        "transcript": {
+          "en": "Automated dam alerts skip smaller mountain villages down narrow gorges when external telecommunications stall.",
+          "es": "Alertas automáticas pasan por alto aldeas de gargantas estrechas cuando caen enlaces de red.",
+          "ar": "تتجاهل التنبيهات الآلية قرى الممرات الجبلية الضيقة عند تعطل الاتصالات الخارجية."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do municipal brigades and national science hubs keep Carpathian valleys secure together?",
+          "es": "¿Cómo protegen juntos brigadas locales y centros científicos los valles cárpatos?",
+          "ar": "كيف تحفظ الفرق البلدية والمراكز العلمية الوديان الكارباتية آمنة معاً؟"
+        },
+        "transcript": {
+          "en": "How do municipal brigades and national science hubs keep Carpathian valleys secure together?",
+          "es": "¿Cómo protegen juntos brigadas locales y centros científicos los valles cárpatos?",
+          "ar": "كيف تحفظ الفرق البلدية والمراكز العلمية الوديان الكارباتية آمنة معاً؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Embed direct radio links between flood basins and rural fire stations.",
+              "es": "Enlazar por radio directa cuencas fluviales y parques de bomberos.",
+              "ar": "ربط أحواض السيول بمحطات الإطفاء الريفية باتصال راديوي مباشر."
+            },
+            "light": "Capability",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Publish NLC watershed runoff warnings alongside clear MINV evacuation maps.",
+              "es": "Unir avisos de escorrentía NLC con mapas claros de evacuación MINV.",
+              "ar": "دمج تحذيرات الجريان السطحي بخرائط الإخلاء الواضحة لوزارة الداخلية."
+            },
+            "light": "Clarity",
+            "shadow": "Power"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Preserve local municipal council vote over geothermal and water allocation.",
+              "es": "Respetar decisión municipal en reparto de agua y geotermia.",
+              "ar": "حماية قرار المجالس البلدية في حصص المياه والطاقة الحرارية."
+            },
+            "light": "Fairness",
+            "shadow": "Control"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Linking Interior civil-protection sirens with village volunteer firefighters and NLC forest hydrology saves mountain time cleanly.",
+          "es": "Unir sirenas civiles MINV con bomberos voluntarios y datos forestales NLC gana tiempo vital en montaña.",
+          "ar": "يوفر ربط صفارات الحماية المدنية بمتطوعي القرى وهيدرولوجيا الغابات وقتاً ثميناً في الجبال."
+        },
+        "actionCardTitle": {
+          "en": "Review Slovakia's Ministry of Interior safety checklists",
+          "es": "Revisa listas de prevención civil de minv.sk",
+          "ar": "راجع قوائم السلامة المدنية من وزارة الداخلية السلوفاكية"
+        },
+        "actionCardStep": {
+          "en": "Check municipal alert channels and civil preparedness sheets published openly on minv.sk for your district.",
+          "es": "Revisa canales municipales y hojas preventivas publicadas en minv.sk para tu distrito.",
+          "ar": "تحقق من قنوات التنبيه البلدية وإرشادات الجاهزية المنشورة في minv.sk لمنطقتك."
+        },
+        "pledgeLabel": {
+          "en": "I'll support rural valley warning & forestry readiness",
+          "es": "Apoyaré alertas rurales y cuidado forestal conjunto",
+          "ar": "سأدعم جاهزية التحذير الريفي وإدارة الغابات"
+        },
+        "transcript": {
+          "en": "Linking Interior civil-protection sirens with village volunteer firefighters and NLC forest hydrology saves mountain time cleanly.",
+          "es": "Unir sirenas civiles MINV con bomberos voluntarios y datos forestales NLC gana tiempo vital en montaña.",
+          "ar": "يوفر ربط صفارات الحماية المدنية بمتطوعي القرى وهيدرولوجيا الغابات وقتاً ثميناً في الجبال."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Ministry of Interior (MINV) and NLC Zvolen coordinate Slovakia's civil hazard and forestry risk management today.",
+          "es": "El Ministerio del Interior MINV y NLC Zvolen coordinan hoy gestión civil de riesgos y bosques en Eslovaquia.",
+          "ar": "تُنسق وزارة الداخلية ومركز الغابات إدارة المخاطر المدنية والغابية في سلوفاكيا اليوم."
+        },
+        "observedMetric": null,
+        "source": "Ministry of Interior Civil Protection",
+        "sourceUrl": "https://www.minv.sk/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "Ministry of Interior Civil Protection",
+          "url": "https://www.minv.sk/",
+          "note": "Statutory civil preparedness and municipal hazard response authority."
+        },
+        {
+          "title": "NLC Forest Hydrology & Wildfire Care",
+          "url": "https://www.nlcsk.org/",
+          "note": "Watershed runoff and spruce slope defense protecting Carpathian communities."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Slovakia civic & scholarly review",
+        "es": "Abierto a revisión cívica en Slovakia",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Slovakia"
+      },
+      "status": "review_open"
+    }
+  }
+}

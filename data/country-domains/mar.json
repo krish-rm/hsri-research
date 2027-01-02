@@ -1,0 +1,971 @@
+{
+  "iso": "MAR",
+  "countryName": "Morocco",
+  "countryTradition": {
+    "traditionLabel": {
+      "en": "Khettara Oasis Canals & DGM Watch",
+      "es": "Khettaras del oasis y vigilancia DGM",
+      "ar": "قنوات الخطارات والمرصد المغربي"
+    },
+    "era": "living",
+    "originRegion": {
+      "en": "Morocco",
+      "es": "Marruecos",
+      "ar": "المغرب"
+    },
+    "originNote": {
+      "en": "Morocco pairs Tafilalet Khettara subsurface canals and Amazigh Agdal pasture rules with DGM meteorological radar and HCP public data.",
+      "es": "Marruecos une canales subterráneos khettara de Tafilalet y reglas amazighes agdal con radares DGM y datos abiertos del HCP.",
+      "ar": "يجمع المغرب بين قنوات الخطارات في تافيلالت وأعراف أكدال الأمازيغية لحماية المراعي مع رادارات الأرصاد وإحصاءات المندوبية."
+    },
+    "sources": [
+      {
+        "title": "DGM Meteorology Morocco",
+        "url": "https://www.marocmeteo.ma/",
+        "note": "Issuing High Atlas snow, coastal gale, and valley flash-flood bulletins statewide."
+      },
+      {
+        "title": "HCP Haut-Commissariat au Plan",
+        "url": "https://www.hcp.ma/",
+        "note": "Publishing transparent national demographic, water, and regional infrastructure series."
+      }
+    ]
+  },
+  "domains": {
+    "mysteries": {
+      "id": "mar-mysteries",
+      "door": "mysteries",
+      "icon": "chalkboard",
+      "doorTitle": {
+        "en": "Open Problems",
+        "es": "Problemas Abiertos",
+        "ar": "مشكلات مفتوحة"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Khettara Oasis Canals & DGM Watch",
+        "es": "Khettaras del oasis y vigilancia DGM",
+        "ar": "قنوات الخطارات والمرصد المغربي"
+      },
+      "chipTitle": {
+        "en": "Verify Atlas snowmelt, heat & stats via DGM & HCP",
+        "es": "Validar deshielo del Atlas, olas de calor y cifras en DGM y HCP",
+        "ar": "التحقق من ثلوج الأطلس والحرارة والإحصاءات في DGM وHCP"
+      },
+      "title": {
+        "en": "Atlas & Atlantic Physics: valley check on stone",
+        "es": "Física de Atlas y Atlántico: prueba en valle",
+        "ar": "فيزياء الأطلس والأطلسي: التحقق في الأودية"
+      },
+      "summary": {
+        "en": "High Atlas canyon cloudbursts, Souss drought cycles, and Atlantic sea swells differ ridge by ridge — global apps smooth out local steep slopes.",
+        "es": "Aguaceros en cañones del Atlas, sequías en el Souss y oleaje atlántico cambian por valle — apps simples borran pendientes.",
+        "ar": "تتفاوت سيول أودية الأطلس الكبير وموجات جفاف سوس وأمواج الأطلسي من وادٍ لآخر — وتطمس التطبيقات المبسطة التضاريس."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Regional Coverage (2 of 4 baseline pillars tracked in Morocco); complete empirical readiness scoring awaits full testing.",
+        "es": "Cobertura regional (2 de 4 pilares base en Marruecos); la calificación numérica integral aguarda evaluación completa.",
+        "ar": "تغطية إقليمية (ركيزتان من أربع في المغرب)؛ والتقييم الشامل ينتظر الدراسة الكاملة."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "discernment",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "DGM mountain gauges paired with HCP public statistical baselines",
+          "es": "Pluviómetros DGM en montaña junto a series públicas abiertas del HCP",
+          "ar": "مقاييس الأرصاد الجبلية مقترنة بالسلاسل الإحصائية المفتوحة للمندوبية"
+        },
+        "safeguardChecklistIdx": 2
+      },
+      "atlasRefs": [
+        "SC-06",
+        "SC-14"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto checks an Atlas snowmelt warning on marocmeteo.ma beside an Agdal council measuring mountain well water transparently.",
+          "es": "Toto coteja un aviso de deshielo del Atlas en marocmeteo.ma junto a un consejo agdal midiendo pozos serranos.",
+          "ar": "يقارن توتو تحذير ذوبان ثلوج الأطلس من الأرصاد مع مجلس أكدال المحلي وهو يقيس منسوب آبار الجبل."
+        },
+        "totoLine": {
+          "en": "Toto: DGM gauges & Agdal wells agreed cleanly.",
+          "es": "Toto: DGM y pozos agdal coincidieron con precisión.",
+          "ar": "توتو: تطابقت مقاييس الأرصاد مع آبار أكدال بدقة."
+        },
+        "transcript": {
+          "en": "Toto checks an Atlas snowmelt warning on marocmeteo.ma beside an Agdal council measuring mountain well water transparently.",
+          "es": "Toto coteja un aviso de deshielo del Atlas en marocmeteo.ma junto a un consejo agdal midiendo pozos serranos.",
+          "ar": "يقارن توتو تحذير ذوبان ثلوج الأطلس من الأرصاد مع مجلس أكدال المحلي وهو يقيس منسوب آبار الجبل."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Recycled old flood clips and exaggerated drought screenshots circulate on messaging chats before families check marocmeteo.ma.",
+          "es": "Vídeos reciclados de crecidas pasadas y capturas exageradas circulan en chats antes de revisar marocmeteo.ma.",
+          "ar": "تنتشر مقاطع سيول قديمة ولقطات مبالغ فيها عبر الدردشات قبل مراجعة نشرات marocmeteo.ma الرسمية."
+        },
+        "transcript": {
+          "en": "Recycled old flood clips and exaggerated drought screenshots circulate on messaging chats before families check marocmeteo.ma.",
+          "es": "Vídeos reciclados de crecidas pasadas y capturas exageradas circulan en chats antes de revisar marocmeteo.ma.",
+          "ar": "تنتشر مقاطع سيول قديمة ولقطات مبالغ فيها عبر الدردشات قبل مراجعة نشرات marocmeteo.ma الرسمية."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do Moroccan forecasters and Amazigh oasis stewards pair rapid storm alerts with steady physical basin evidence?",
+          "es": "¿Cómo unen meteorólogos marroquíes y consejos amazighes de oasis alertas rápidas con evidencia física de cuenca?",
+          "ar": "كيف يجمع خبراء الأرصاد وحراس الواحات في المغرب بين سرعة التنبيه وأدلة الأحواض المادية؟"
+        },
+        "transcript": {
+          "en": "How do Moroccan forecasters and Amazigh oasis stewards pair rapid storm alerts with steady physical basin evidence?",
+          "es": "¿Cómo unen meteorólogos marroquíes y consejos amazighes de oasis alertas rápidas con evidencia física de cuenca?",
+          "ar": "كيف يجمع خبراء الأرصاد وحراس الواحات في المغرب بين سرعة التنبيه وأدلة الأحواض المادية؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Cross-verify storm, heat, cold, and flood bulletins directly at marocmeteo.ma.",
+              "es": "Contrastar alertas de lluvia, frío, calor e inundación directamente en marocmeteo.ma.",
+              "ar": "مطابقة تحذيرات الأمطار والبرد والحر والسيول مباشرة عبر marocmeteo.ma."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Anchor population, water, and regional access facts transparently inside hcp.ma.",
+              "es": "Sustentar cifras demográficas, hídricas y regionales en series abiertas de hcp.ma.",
+              "ar": "الاستناد في معطيات السكان والمياه والأقاليم إلى البيانات المفتوحة في hcp.ma."
+            },
+            "light": "Wisdom",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Preserve local Jmaa water elders tracking mountain spring flow directly at village locks.",
+              "es": "Conservar mayores de Jmaa que vigilan caudales y acequias en cada compuerta local.",
+              "ar": "صون شيوخ الجماعة المحليين لمراقبة تدفق العيون والسواقي عند البوابات."
+            },
+            "light": "Foresight",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Combining DGM Atlas radar with local Jmaa water inspections and open HCP series stops rumor clips immediately.",
+          "es": "Unir radares DGM con inspecciones de acequias Jmaa y datos del HCP frena vídeos engañosos al instante.",
+          "ar": "يقترن رادار الأرصاد بفحص القنوات المحلي وإحصاءات المندوبية لوقف الشائعات فوراً."
+        },
+        "actionCardTitle": {
+          "en": "Check official DGM alerts & HCP baselines",
+          "es": "Consulta alertas DGM y cifras abiertas en hcp.ma",
+          "ar": "تحقق من تنبيهات الأرصاد DGM وإحصاءات HCP"
+        },
+        "actionCardStep": {
+          "en": "Bookmark marocmeteo.ma for regional vigilance maps and hcp.ma for open provincial social-water statistics.",
+          "es": "Guarda marocmeteo.ma para mapas de vigilancia regional y hcp.ma para estadísticas provinciales abiertas.",
+          "ar": "احفظ marocmeteo.ma لخرائط اليقظة الإقليمية وhcp.ma للإحصاءات الإقليمية المفتوحة."
+        },
+        "pledgeLabel": {
+          "en": "I'll check DGM vigilance & HCP figures before sharing",
+          "es": "Verificaré vigilancia DGM y datos HCP antes de difundir",
+          "ar": "سأتحقق من يقظة الأرصاد وبيانات المندوبية قبل النشر"
+        },
+        "transcript": {
+          "en": "Combining DGM Atlas radar with local Jmaa water inspections and open HCP series stops rumor clips immediately.",
+          "es": "Unir radares DGM con inspecciones de acequias Jmaa y datos del HCP frena vídeos engañosos al instante.",
+          "ar": "يقترن رادار الأرصاد بفحص القنوات المحلي وإحصاءات المندوبية لوقف الشائعات فوراً."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Morocco's General Directorate of Meteorology and HCP open series publish regular territorial indicators nationwide today.",
+          "es": "La Dirección de Meteorología DGM y las series del HCP publican hoy indicadores territoriales abiertos en todo el país.",
+          "ar": "تنشر المديرية العامة للأرصاد والمندوبية السامية للتخطيط مؤشرات إقليمية منتظمة ومفتوحة اليوم."
+        },
+        "observedMetric": null,
+        "source": "DGM Territorial Vigilance",
+        "sourceUrl": "https://www.marocmeteo.ma/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "DGM Territorial Vigilance",
+          "url": "https://www.marocmeteo.ma/",
+          "note": "Operating provincial warning levels for Atlas snow, flood, heat, and ocean swells."
+        },
+        {
+          "title": "HCP Territorial Statistics",
+          "url": "https://www.hcp.ma/",
+          "note": "Tracking regional demographics, education, and water access openly."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Morocco civic & scholarly review",
+        "es": "Abierto a revisión cívica en Morocco",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Morocco"
+      },
+      "status": "review_open"
+    },
+    "gadgets": {
+      "id": "mar-gadgets",
+      "door": "gadgets",
+      "icon": "pocket",
+      "doorTitle": {
+        "en": "Everyday Technologies",
+        "es": "Tecnologías Cotidianas",
+        "ar": "تقنيات يومية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Khettara Oasis Canals & DGM Watch",
+        "es": "Khettaras del oasis y vigilancia DGM",
+        "ar": "قنوات الخطارات والمرصد المغربي"
+      },
+      "chipTitle": {
+        "en": "Keep Casablanca tram cards, Dirhams, and Atlas clinics working",
+        "es": "Tranvía de Casablanca, dírhams y clínicas del Atlas firmes sin red",
+        "ar": "استمرار بطاقة الترام والدرهم النقدي والعيادات الجبلية دون شبكة"
+      },
+      "title": {
+        "en": "Tramway Chips & Mountain Clinics: offline care",
+        "es": "Tranvía y clínicas serranas: servicio offline",
+        "ar": "تذاكر الترام والعيادات الجبلية: خدمة بلا انقطاع"
+      },
+      "summary": {
+        "en": "Casablanca and Rabat tramways plus Al Boraq high-speed rail speed commutes daily, while Atlas snowstorms isolate high mountain passes.",
+        "es": "Tranvías en Casablanca-Rabat y el tren Al Boraq agilizan ciudades — pero nevadas en el Atlas aíslan puertos de montaña.",
+        "ar": "تُسرّع خطوط الترام والقطار الفائق الحركة الحضرية — لكن ثلوج الأطلس والسيول تعزل الممرات الجبلية أحياناً."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Moroccan infrastructure pairs stored-value tram smartcards and Dirham notes with mountain solar clinic storage and radio.",
+        "es": "La infraestructura une tarjetas físicas de tranvía y dírhams en efectivo con energía solar médica y radio serrana.",
+        "ar": "تجمع البنية التحتية بين بطاقات الترام المخزنة والدرهم النقدي والطاقة الشمسية في العيادات الجبلية."
+      },
+      "shadowTag": "Dependence",
+      "binding": {
+        "primary": "t_half",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "Stored-value tram cards, MAD cash, and Atlas clinic solar banks",
+          "es": "Tarjetas físicas de tranvía, efectivo MAD y baterías solares en clínicas del Atlas",
+          "ar": "بطاقات الترام المادية والدرهم النقدي وبطاريات العيادات الشمسية في الأطلس"
+        },
+        "safeguardChecklistIdx": 0
+      },
+      "atlasRefs": [
+        "SC-19",
+        "SC-20"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto rides the Rabat-Sale tram tapping a loaded plastic pass while an Azilal mountain clinic runs vaccine coolers off solar batteries.",
+          "es": "Toto toma el tranvía Rabat-Salé con tarjeta física mientras una clínica en Azilal enfría vacunas con placas solares.",
+          "ar": "يركب توتو الترام ببطاقة بلاستيكية مشحونة فيما تحافظ عيادة في أزيلال على تبريد اللقاحات بالطاقة الشمسية."
+        },
+        "totoLine": {
+          "en": "Toto: Loaded tram chips & mountain solar held.",
+          "es": "Toto: Tarjetas de tranvía y frío solar respondieron.",
+          "ar": "توتو: بطاقات الترام والتبريد الشمسي الجبلي عملا بثبات."
+        },
+        "transcript": {
+          "en": "Toto rides the Rabat-Sale tram tapping a loaded plastic pass while an Azilal mountain clinic runs vaccine coolers off solar batteries.",
+          "es": "Toto toma el tranvía Rabat-Salé con tarjeta física mientras una clínica en Azilal enfría vacunas con placas solares.",
+          "ar": "يركب توتو الترام ببطاقة بلاستيكية مشحونة فيما تحافظ عيادة في أزيلال على تبريد اللقاحات بالطاقة الشمسية."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Cloud-only clinic booking portals and QR-exclusive market tills halt families when mountain snows sever tower backhaul.",
+          "es": "Citas clínicas solo por web y cobros exclusivos por QR detienen familias si nevadas serranas cortan enlaces.",
+          "ar": "تُعطل بوابات الحجز السحابية والدفع بالرمز وحده الأسر متى قطعت الثلوج أو السيول خطوط الاتصال الجبلية."
+        },
+        "transcript": {
+          "en": "Cloud-only clinic booking portals and QR-exclusive market tills halt families when mountain snows sever tower backhaul.",
+          "es": "Citas clínicas solo por web y cobros exclusivos por QR detienen familias si nevadas serranas cortan enlaces.",
+          "ar": "تُعطل بوابات الحجز السحابية والدفع بالرمز وحده الأسر متى قطعت الثلوج أو السيول خطوط الاتصال الجبلية."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do coastal metros and High Atlas villages keep trams, grocery souks, and pharmacies running cleanly through snow or storm cuts?",
+          "es": "¿Cómo mantienen urbes costeras y aldeas del Atlas tranvías, zocos y farmacias operando en nevadas o crecidas?",
+          "ar": "كيف تحافظ المدن الساحلية وقرى الأطلس الكبير على الترام والأسواق والصيدليات عاملة وقت الثلوج والسيول؟"
+        },
+        "transcript": {
+          "en": "How do coastal metros and High Atlas villages keep trams, grocery souks, and pharmacies running cleanly through snow or storm cuts?",
+          "es": "¿Cómo mantienen urbes costeras y aldeas del Atlas tranvías, zocos y farmacias operando en nevadas o crecidas?",
+          "ar": "كيف تحافظ المدن الساحلية وقرى الأطلس الكبير على الترام والأسواق والصيدليات عاملة وقت الثلوج والسيول؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Preserve offline stored-value tramway cards and Moroccan Dirham banknotes in shops.",
+              "es": "Mantener tarjetas físicas offline de tranvía y aceptación amplia de dírhams en efectivo.",
+              "ar": "الإبقاء على بطاقات الترام غير المتصلة وقبول الأوراق النقدية للدرهم في المتاجر."
+            },
+            "light": "Fairness",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Equip High Atlas and Rif clinics with off-grid solar storage, paper cards, and VHF.",
+              "es": "Equipar clínicas del Atlas y el Rif con baterías solares, fichas en papel y radio VHF.",
+              "ar": "تزويد عيادات الأطلس والريف ببطاريات شمسية مستقلة وسجلات ورقية واتصالات VHF."
+            },
+            "light": "Capability",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Promote battery-powered weather radios and printed winter pass advisories before storms.",
+              "es": "Difundir avisos de nieve y crecida por radio a pilas y tablones comunales en puertos.",
+              "ar": "نشر تنبيهات الثلوج والسيول عبر مذياع البطاريات واللوحات الجماعية قبل العواصف."
+            },
+            "light": "Foresight",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Keeping physical tramway balances and Dirhams handy beside off-grid mountain clinics brings comfort from coast to summit.",
+          "es": "Mantener tarjetas físicas y dírhams junto a clínicas solares serranas brinda calma desde la costa hasta las cumbres.",
+          "ar": "يمنح توفر بطاقات النقل والدرهم النقدي مع العيادات الجبلية الشمسية طمأنينة من الساحل إلى القمم."
+        },
+        "actionCardTitle": {
+          "en": "Check WHO health notes & winter storm bags",
+          "es": "Prepara copias médicas y revisa avisos en marocmeteo.ma",
+          "ar": "احتفظ بالنسخ الطبية وتابع تنبيهات الطقس"
+        },
+        "actionCardStep": {
+          "en": "Combine DGM mountain weather checks at marocmeteo.ma with small Dirham notes, printed family IDs, and solar clinic backups.",
+          "es": "Combina avisos de montaña en marocmeteo.ma con efectivo menor, fichas familiares impresas y apoyo clínico solar.",
+          "ar": "ادمج متابعة طقس الجبال في marocmeteo.ma مع حمل نقد صغير ونسخ طبية مطبوعة ودعم العيادات الشمسية."
+        },
+        "pledgeLabel": {
+          "en": "I'll back mountain clinic solar & offline tram chips",
+          "es": "Apoyaré clínicas solares serranas y tarjetas físicas",
+          "ar": "سأدعم العيادات الجبلية الشمسية وبطاقات النقل المادية"
+        },
+        "transcript": {
+          "en": "Keeping physical tramway balances and Dirhams handy beside off-grid mountain clinics brings comfort from coast to summit.",
+          "es": "Mantener tarjetas físicas y dírhams junto a clínicas solares serranas brinda calma desde la costa hasta las cumbres.",
+          "ar": "يمنح توفر بطاقات النقل والدرهم النقدي مع العيادات الجبلية الشمسية طمأنينة من الساحل إلى القمم."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "High Atlas mobile medical units, stored-value urban tramways, and expanding solar projects support everyday community access today.",
+          "es": "Unidades médicas rurales, tranvías con tarjeta cargada y energía solar sostienen hoy la vida cotidiana.",
+          "ar": "تدعم الوحدات الطبية الجبلية وخطوط الترام ومشاريع الطاقة الشمسية سهولة الحياة اليومية اليوم."
+        },
+        "observedMetric": null,
+        "source": "WHO Morocco Health Preparedness",
+        "sourceUrl": "https://www.who.int/countries/mar",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "WHO Morocco Health Preparedness",
+          "url": "https://www.who.int/countries/mar",
+          "note": "Coordinating mountain and rural clinic maternal care and storm resilience."
+        },
+        {
+          "title": "DGM High Atlas Pass Advisories",
+          "url": "https://www.marocmeteo.ma/",
+          "note": "Providing advance cold, snow, and wind notices for mountain corridors."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Morocco civic & scholarly review",
+        "es": "Abierto a revisión cívica en Morocco",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Morocco"
+      },
+      "status": "review_open"
+    },
+    "epic": {
+      "id": "mar-epic",
+      "door": "epic",
+      "icon": "eye",
+      "doorTitle": {
+        "en": "Transformative Powers",
+        "es": "Poderes Transformadores",
+        "ar": "قدرات تحولية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Khettara Oasis Canals & DGM Watch",
+        "es": "Khettaras del oasis y vigilancia DGM",
+        "ar": "قنوات الخطارات والمرصد المغربي"
+      },
+      "chipTitle": {
+        "en": "Pair Fez craft guilds, Noor solar techs, and argan co-ops fairly",
+        "es": "Unir gremios de Fez, técnicos solares Noor y cooperativas de argán",
+        "ar": "ربط حرفيي فاس وفنيي الطاقة الشمسية وتعاونيات الأركان بإنصاف"
+      },
+      "title": {
+        "en": "Maalem & Argan Co-ops: clean-skill bridges",
+        "es": "Gremios maalem y argán: puente técnico limpio",
+        "ar": "المعلّمون وتعاونيات الأركان: جسر المهارات النظيفة"
+      },
+      "summary": {
+        "en": "Women's Souss argan oil cooperatives, Fez-Marrakesh master artisans (Maalems), and Tanger-Casablanca solar engineers innovate together cleanly.",
+        "es": "Cooperativas femeninas de argán en el Souss, maestros maalems y técnicos solares entre Tánger y Ouarzazate innovan juntos.",
+        "ar": "تبتكر تعاونيات نساء الأركان وحرفيو المدن العريقة ومهندسو الطاقة الشمسية معاً على امتداد البلاد."
+      },
+      "honestyLabel": "Possible soon",
+      "honestyNote": {
+        "en": "Regional Coverage (2 of 4 baseline pillars); plain Arabic-Tamazight-French appeals and clean water-solar craft raise livelihoods.",
+        "es": "Cobertura regional (2 de 4 pilares base); apelación clara en árabe, amazigh y francés y oficios solares elevan ingresos.",
+        "ar": "تغطية إقليمية (ركيزتان من أربع)؛ ويرفع حق الطعن الواضح بالعربية والأمازيغية والفرنسية والمهن الشمسية سبل العيش."
+      },
+      "shadowTag": "Control",
+      "binding": {
+        "primary": "p8_post_labor",
+        "secondary": "governance",
+        "dependencyLabel": {
+          "en": "Arabic-Amazigh-French written appeals plus Maalem clean-energy guilds",
+          "es": "Apelación escrita clara trilingüe más talleres artesanales de energía limpia",
+          "ar": "تظلم مكتوب واضح باللغات الوطنية مقترن بورش الحرفيين للطاقة النظيفة"
+        },
+        "safeguardChecklistIdx": 4
+      },
+      "atlasRefs": [
+        "SC-09",
+        "SC-12"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto watches a Souss argan cooperative weigh solar fruit-drying trays beside an Ouarzazate solar apprentice reading clean pump guides.",
+          "es": "Toto ve a una cooperativa de argán del Souss usar secadores solares junto a un aprendiz de Ouarzazate leyendo guías limpias.",
+          "ar": "يشاهد توتو تعاونية أركان تستخدم مجففات شمسية إلى جانب متدرب طاقة في ورزازات يقرأ أدلة المضخات النظيفة."
+        },
+        "totoLine": {
+          "en": "Toto: Solar co-ops & guilds worked openly.",
+          "es": "Toto: Cooperativas y talleres avanzaron con claridad.",
+          "ar": "توتو: التعاونيات الشمسية والورش عملت بشفافية."
+        },
+        "transcript": {
+          "en": "Toto watches a Souss argan cooperative weigh solar fruit-drying trays beside an Ouarzazate solar apprentice reading clean pump guides.",
+          "es": "Toto ve a una cooperativa de argán del Souss usar secadores solares junto a un aprendiz de Ouarzazate leyendo guías limpias.",
+          "ar": "يشاهد توتو تعاونية أركان تستخدم مجففات شمسية إلى جانب متدرب طاقة في ورزازات يقرأ أدلة المضخات النظيفة."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Opaque delivery-app bans and silent foreign e-commerce buyer algorithms undercut rural women's argan co-ops without clear dialogue.",
+          "es": "Bloqueos opacos a repartidores y algoritmos comerciales externos recortan ingresos a cooperativas de argán sin diálogo.",
+          "ar": "تُضعف عقوبات التطبيقات الغامضة وخوارزميات التسعير عوائد تعاونيات الأركان والموصلين دون حوار واضح."
+        },
+        "transcript": {
+          "en": "Opaque delivery-app bans and silent foreign e-commerce buyer algorithms undercut rural women's argan co-ops without clear dialogue.",
+          "es": "Bloqueos opacos a repartidores y algoritmos comerciales externos recortan ingresos a cooperativas de argán sin diálogo.",
+          "ar": "تُضعف عقوبات التطبيقات الغامضة وخوارزميات التسعير عوائد تعاونيات الأركان والموصلين دون حوار واضح."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How can Morocco unite Maalem craft mastery, women's argan cooperatives, and solar engineering into lasting fair incomes?",
+          "es": "¿Cómo une Marruecos maestría artesanal maalem, cooperativas de argán e ingeniería solar en ingresos justos duraderos?",
+          "ar": "كيف يجمع المغرب بين براعة المعلّمين وتعاونيات الأركان النسائية والهندسة الشمسية لبناء دخول عادلة؟"
+        },
+        "transcript": {
+          "en": "How can Morocco unite Maalem craft mastery, women's argan cooperatives, and solar engineering into lasting fair incomes?",
+          "es": "¿Cómo une Marruecos maestría artesanal maalem, cooperativas de argán e ingeniería solar en ingresos justos duraderos?",
+          "ar": "كيف يجمع المغرب بين براعة المعلّمين وتعاونيات الأركان النسائية والهندسة الشمسية لبناء دخول عادلة؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Expand vocational workshops in solar desalination, oasis drip irrigation, and clean drying.",
+              "es": "Ampliar formación técnica en desalación solar, riego por goteo en oasis y secado limpio.",
+              "ar": "توسيع الورش المهنية في التحلية الشمسية والري بالتنقيط بالواحات والتجفيف النظيف."
+            },
+            "light": "Capability",
+            "shadow": "Power"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Enforce clear Arabic, Tamazight, and French human appeal inside apps and trade portals.",
+              "es": "Exigir revisión humana clara en árabe, amazigh y francés en apps laborales y portales.",
+              "ar": "إلزام المراجعة البشرية الواضحة بالعربية والأمازيغية والفرنسية في التطبيقات والمنصات."
+            },
+            "light": "Clarity",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Back women's Souss argan and carpet co-ops retaining direct control of pricing and brand.",
+              "es": "Respaldar cooperativas femeninas de argán y tejidos dueñas directas de precios y sello.",
+              "ar": "دعم تعاونيات النساء للأركان والنسيج لامتلاك قرار التسعير والعلامة التجارية مباشرة."
+            },
+            "light": "Fairness",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "When women's argan cooperatives govern pricing jointly and youths train on solar desalination, rural valleys grow rich cleanly.",
+          "es": "Cuando cooperativas de argán fijan precios justos y jóvenes dominan desalación solar, los valles prosperan con dignidad.",
+          "ar": "حين تدير التعاونيات النسائية تسعيرها ويتدرّب الشباب على التحلية الشمسية تزدهر الأودية بكرامة."
+        },
+        "actionCardTitle": {
+          "en": "Explore Moroccan economic & climate indicators",
+          "es": "Explora indicadores laborales y de género en hcp.ma",
+          "ar": "استكشف المؤشرات الاقتصادية والمناخية في المغرب"
+        },
+        "actionCardStep": {
+          "en": "Browse provincial employment, women's cooperative trends, and training insights transparently at hcp.ma.",
+          "es": "Consulta tendencias regionales de empleo, cooperativas y capacitación abiertamente en hcp.ma.",
+          "ar": "تصفح اتجاهات التوظيف الإقليمية والتعاونيات والتدريب بوضوح في hcp.ma."
+        },
+        "pledgeLabel": {
+          "en": "I'll support women's co-ops & transparent trade appeals",
+          "es": "Apoyaré cooperativas de argán y trato laboral claro",
+          "ar": "سأدعم التعاونيات النسائية والطعون التجارية الشفافة"
+        },
+        "transcript": {
+          "en": "When women's argan cooperatives govern pricing jointly and youths train on solar desalination, rural valleys grow rich cleanly.",
+          "es": "Cuando cooperativas de argán fijan precios justos y jóvenes dominan desalación solar, los valles prosperan con dignidad.",
+          "ar": "حين تدير التعاونيات النسائية تسعيرها ويتدرّب الشباب على التحلية الشمسية تزدهر الأودية بكرامة."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Possible soon",
+        "reason": {
+          "en": "Women's argan cooperative networks, Maalem apprenticeship halls, and utility-scale solar clean engineering grow strongly today.",
+          "es": "Redes de cooperativas de argán, talleres de maestros maalems e ingeniería solar avanzan hoy con solidez.",
+          "ar": "تنمو شبكات تعاونيات الأركان ومدارس المعلّمين وهندسة الطاقة الشمسية بقوة اليوم."
+        },
+        "observedMetric": null,
+        "source": "HCP Labor & Cooperative Indicators",
+        "sourceUrl": "https://www.hcp.ma/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "HCP Labor & Cooperative Indicators",
+          "url": "https://www.hcp.ma/",
+          "note": "Publishing provincial employment, rural cooperatives, and literacy data."
+        },
+        {
+          "title": "WHO Women's Rural Health & Work",
+          "url": "https://www.who.int/countries/mar",
+          "note": "Supporting community livelihoods linked to primary health."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Morocco civic & scholarly review",
+        "es": "Abierto a revisión cívica en Morocco",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Morocco"
+      },
+      "status": "review_open"
+    },
+    "movie": {
+      "id": "mar-movie",
+      "door": "movie",
+      "icon": "frame",
+      "doorTitle": {
+        "en": "Culture & Creativity",
+        "es": "Cultura y Creatividad",
+        "ar": "الثقافة والإبداع"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Khettara Oasis Canals & DGM Watch",
+        "es": "Khettaras del oasis y vigilancia DGM",
+        "ar": "قنوات الخطارات والمرصد المغربي"
+      },
+      "chipTitle": {
+        "en": "Protect Tifinagh Tamazight, Hassaniya, Zellij, and oral arts",
+        "es": "Proteger escritura tifinagh, hassanía, zellij y artes orales",
+        "ar": "حماية تيفيناغ الأمازيغية والحسانية والزليج والفنون الشفهية"
+      },
+      "title": {
+        "en": "Zellij & Tifinagh Vaults: accredited guild memory",
+        "es": "Zellij y tifinagh: memoria artesanal acreditada",
+        "ar": "الزليج وتيفيناغ: ذاكرة الحرف الموثقة"
+      },
+      "summary": {
+        "en": "Tifinagh Amazigh literature, Hassaniya desert poetry, Fez glazed Zellij geometry, and Gnawa rhythms preserve centuries of living art.",
+        "es": "Literatura amazigh en tifinagh, poesía hassanía, geometría zellij de Fez y ritmos gnawa custodian siglos de arte.",
+        "ar": "تحفظ الأدبيات الأمازيغية بخط تيفيناغ والشعر الحساني وهندسة الزليج الفاسي وإيقاعات كناوة قروناً من الإبداع."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Regional Coverage (2 of 4 pillars); Fez-Taza craft naming and bilingual public reading shelves protect masters against uncredited scraping.",
+        "es": "Cobertura regional (2 de 4 pilares); acreditación artesanal de Fez y Taza junto a acervos bilingües evitan copias sin crédito.",
+        "ar": "تغطية إقليمية (ركيزتان من أربع)؛ ويمنع توثيق حرفيي فاس وتازة والمكتبات متعددة اللغات النسخ دون إسناد."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "discernment",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "Named Maalem guild provenance plus offline Tifinagh-Arabic texts",
+          "es": "Autoría gremial nombrada más colecciones locales tifinagh y árabes offline",
+          "ar": "إثبات مصدر نقابات المعلّمين مقترناً بمطبوعات تيفيناغ والعربية محلياً"
+        },
+        "safeguardChecklistIdx": 2
+      },
+      "atlasRefs": [
+        "SC-04",
+        "SC-16"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto watches a Fez Zellij ceramic cutter match clay-glaze ratios beside a Souss archivist preserving Amazigh oral poems offline.",
+          "es": "Toto ve a un maestro de zellij en Fez cotejar proporciones de esmalte junto a un archivista grabando poesía amazigh offline.",
+          "ar": "يشاهد توتو معلّم زليج في فاس يطابق نسب الطلاء الخزفي إلى جانب باحث يوثق الشعر الأمازيغي محلياً."
+        },
+        "totoLine": {
+          "en": "Toto: Zellij masters & Tifinagh tapes kept names.",
+          "es": "Toto: Maestros y cantos conservaron nombre real.",
+          "ar": "توتو: حفظ معلّمو الزليج والأشرطة أسماءهم الحقيقية."
+        },
+        "transcript": {
+          "en": "Toto watches a Fez Zellij ceramic cutter match clay-glaze ratios beside a Souss archivist preserving Amazigh oral poems offline.",
+          "es": "Toto ve a un maestro de zellij en Fez cotejar proporciones de esmalte junto a un archivista grabando poesía amazigh offline.",
+          "ar": "يشاهد توتو معلّم زليج في فاس يطابق نسب الطلاء الخزفي إلى جانب باحث يوثق الشعر الأمازيغي محلياً."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Stock tile apps and music generators replicate Fez Zellij tessellations and Essaouira Gnawa melodies without crediting Moroccan guilds.",
+          "es": "Motores de diseño imitan teselados zellij de Fez y melodías gnawa de Esauira sin citar ni pagar a gremios marroquíes.",
+          "ar": "تنسخ أدوات تصميم خارجية زخارف الزليج الفاسي وألحان كناوة دون ذكر النقابات المغربية أو إنصافها."
+        },
+        "transcript": {
+          "en": "Stock tile apps and music generators replicate Fez Zellij tessellations and Essaouira Gnawa melodies without crediting Moroccan guilds.",
+          "es": "Motores de diseño imitan teselados zellij de Fez y melodías gnawa de Esauira sin citar ni pagar a gremios marroquíes.",
+          "ar": "تنسخ أدوات تصميم خارجية زخارف الزليج الفاسي وألحان كناوة دون ذكر النقابات المغربية أو إنصافها."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do Moroccan weavers, ceramicists, and poets safeguard Tifinagh books, Gnawa lineages, and Zellij geometry intact?",
+          "es": "¿Cómo salvaguardan tejedoras, ceramistas y poetas marroquíes libros tifinagh, linajes gnawa y geometría zellij?",
+          "ar": "كيف يصون الحرفيون والخزافون والشعراء في المغرب كتب تيفيناغ وتقاليد كناوة وهندسة الزليج كاملة؟"
+        },
+        "transcript": {
+          "en": "How do Moroccan weavers, ceramicists, and poets safeguard Tifinagh books, Gnawa lineages, and Zellij geometry intact?",
+          "es": "¿Cómo salvaguardan tejedoras, ceramistas y poetas marroquíes libros tifinagh, linajes gnawa y geometría zellij?",
+          "ar": "كيف يصون الحرفيون والخزافون والشعراء في المغرب كتب تيفيناغ وتقاليد كناوة وهندسة الزليج كاملة؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Maintain offline Tifinagh, Hassaniya, and Arabic cultural books and music in town libraries.",
+              "es": "Conservar libros y grabaciones en tifinagh, hassanía y árabe offline en bibliotecas.",
+              "ar": "حفظ الكتب والتسجيلات بتيفيناغ والحسانية والعربية في المكتبات المحلية دون سحابة."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Require explicit guild origin tags and fair licensing when traditional Zellij or carpets appear.",
+              "es": "Exigir sello de origen gremial y licencia justa al comercializar zellij o alfombras locales.",
+              "ar": "اشتراط علامة المنشأ النقابي والترخيص العادل عند تسويق الزليج والزرابي التقليدية."
+            },
+            "light": "Fairness",
+            "shadow": "Power"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Pair primary school heritage clubs with Fez Maalems and High Atlas Tazota stone/rug elders.",
+              "es": "Conectar escuelas con maestros maalems de Fez y tejedoras de alfombras del Alto Atlas.",
+              "ar": "ربط نوادي المدارس بمعلّمي فاس ونساجات الزرابي في الأطلس الكبير."
+            },
+            "light": "Wisdom",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Municipal libraries holding Tifinagh and Arabic folktales alongside labeled Maalem craft certifications honor living artistry.",
+          "es": "Bibliotecas municipales con relatos tifinagh y árabes junto a sellos artesanales maalem honran el oficio vivo.",
+          "ar": "تُكرّم المكتبات البلدية المحتضنة لحكايات تيفيناغ والعربية مع شهادات منشأ المعلّمين الحرفةَ الحيّة."
+        },
+        "actionCardTitle": {
+          "en": "Credit local guilds & multilingual heritage",
+          "es": "Cita gremios locales y lenguas vivas de Marruecos",
+          "ar": "انسب التراث للنقابات واللغات الحيّة في المغرب"
+        },
+        "actionCardStep": {
+          "en": "Reference exact Moroccan city guilds, Amazigh weaver cooperatives, and statistical atlases transparently via hcp.ma.",
+          "es": "Cita gremios por ciudad, cooperativas amazighes y datos lingüísticos consultables en hcp.ma.",
+          "ar": "اذكر أسماء نقابات المدن وتعاونيات النسج الأمازيغية وراجع الأطلس الإحصائي عبر hcp.ma."
+        },
+        "pledgeLabel": {
+          "en": "I'll credit Moroccan Maalem guilds & languages",
+          "es": "Citaré gremios maalem, cooperativas y lenguas reales",
+          "ar": "سأوثّق أسماء نقابات المعلّمين واللغات المغربية"
+        },
+        "transcript": {
+          "en": "Municipal libraries holding Tifinagh and Arabic folktales alongside labeled Maalem craft certifications honor living artistry.",
+          "es": "Bibliotecas municipales con relatos tifinagh y árabes junto a sellos artesanales maalem honran el oficio vivo.",
+          "ar": "تُكرّم المكتبات البلدية المحتضنة لحكايات تيفيناغ والعربية مع شهادات منشأ المعلّمين الحرفةَ الحيّة."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "UNESCO-recognized Moroccan cultural arts including Gnawa, Taskiwin, cherry festivals, and Fez crafts endure strongly today.",
+          "es": "Artes vivas reconocidas por la UNESCO como el gnawa, taskiwin y oficios de Fez perduran hoy activamente.",
+          "ar": "تزدهر الفنون المغربية المعترف بها دولياً من كناوة وتسكيون وحرف فاس اليوم."
+        },
+        "observedMetric": null,
+        "source": "HCP Cultural & Linguistic Profiles",
+        "sourceUrl": "https://www.hcp.ma/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "HCP Cultural & Linguistic Profiles",
+          "url": "https://www.hcp.ma/",
+          "note": "Tracking Arabic, Amazigh, and regional community participation."
+        },
+        {
+          "title": "WHO Community Health & Tradition",
+          "url": "https://www.who.int/countries/mar",
+          "note": "Respecting local dialects in public outreach."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Morocco civic & scholarly review",
+        "es": "Abierto a revisión cívica en Morocco",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Morocco"
+      },
+      "status": "review_open"
+    },
+    "world": {
+      "id": "mar-world",
+      "door": "world",
+      "icon": "lamp",
+      "doorTitle": {
+        "en": "Public Good",
+        "es": "Bien Público",
+        "ar": "الصالح العام"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Khettara Oasis Canals & DGM Watch",
+        "es": "Khettaras del oasis y vigilancia DGM",
+        "ar": "قنوات الخطارات والمرصد المغربي"
+      },
+      "chipTitle": {
+        "en": "Revive oasis Khettaras, Atlas cedars, and anti-drought basins",
+        "es": "Reactivar khettaras, cedros del Atlas y cuencas contra sequía",
+        "ar": "إحياء قنوات الخطارات وأرز الأطلس وأحواض مقاومة الجفاف"
+      },
+      "title": {
+        "en": "Khettara & Cedar Shield: palm oasis to summit",
+        "es": "Escudo khettara y cedro: de oasis a cumbre",
+        "ar": "درع الخطارات والأرز: من واحات النخيل إلى القمم"
+      },
+      "summary": {
+        "en": "Multi-year Draa-Souss drought pressure, over-pumped oasis aquifers, and steep Rif-Atlas flash floods test farms and villages closely.",
+        "es": "Sequías en Draa-Souss, sobrebombeo en oasis y crecidas en el Rif y Atlas ponen a prueba aldeas y campos.",
+        "ar": "يختبر جفاف أحواض درعة وسوس واستنزاف الآبار وسيول الريف والأطلس القرى والمزارع بشدة."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Regional Coverage (2 of 4 pillars); reviving gravity Khettara channels, protecting Middle Atlas cedars, and solar desalination build peace.",
+        "es": "Cobertura regional (2 de 4 pilares); reactivar khettaras por gravedad, cedros del Atlas Medio y desalación solar protege.",
+        "ar": "تغطية إقليمية (ركيزتان من أربع)؛ ويُعزز إحياء الخطارات وحماية أرز الأطلس المتوسط والتحلية الشمسية الأمان المائي."
+      },
+      "shadowTag": "Speed",
+      "binding": {
+        "primary": "infrastructure",
+        "secondary": "t_half",
+        "dependencyLabel": {
+          "en": "Gravity Khettara oasis flows plus Middle Atlas cedar forest care",
+          "es": "Khettaras por gravedad en oasis más cuidado de cedros en Atlas Medio",
+          "ar": "قنوات الخطارات بالجاذبية مقترنة بصون غابات أرز الأطلس المتوسط"
+        },
+        "safeguardChecklistIdx": 1
+      },
+      "atlasRefs": [
+        "SC-14",
+        "SC-25"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto inspects a lined Tafilalet Khettara shaft keeping date-palm roots shaded alongside a protected Middle Atlas cedar grove.",
+          "es": "Toto revisa un pozo revestido de khettara en Tafilalet regando palmeras junto a un cedral protegido del Atlas Medio.",
+          "ar": "يتفقد توتو بئر خطارة مبطنة في تافيلالت تروي النخيل بجانب غابة أرز محمية في الأطلس المتوسط."
+        },
+        "totoLine": {
+          "en": "Toto: Khettaras & cedars balanced oasis water.",
+          "es": "Toto: Khettaras y cedros equilibraron el oasis.",
+          "ar": "توتو: الخطارات وغابات الأرز حققتا توازن الواحة."
+        },
+        "transcript": {
+          "en": "Toto inspects a lined Tafilalet Khettara shaft keeping date-palm roots shaded alongside a protected Middle Atlas cedar grove.",
+          "es": "Toto revisa un pozo revestido de khettara en Tafilalet regando palmeras junto a un cedral protegido del Atlas Medio.",
+          "ar": "يتفقد توتو بئر خطارة مبطنة في تافيلالت تروي النخيل بجانب غابة أرز محمية في الأطلس المتوسط."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Deep diesel borehole pumping drains desert aquifers below historic Khettaras while clearing cedar forests speeds erosion and flash floods.",
+          "es": "Pozos diésel profundos vacían acuíferos bajo las khettaras mientras talar cedros acelera erosión y torrentes.",
+          "ar": "يستنزف الضخ العميق الخزانات أسفل الخطارات التاريخية فيما يُسرّع قطع الأرز التعرية والسيول."
+        },
+        "transcript": {
+          "en": "Deep diesel borehole pumping drains desert aquifers below historic Khettaras while clearing cedar forests speeds erosion and flash floods.",
+          "es": "Pozos diésel profundos vacían acuíferos bajo las khettaras mientras talar cedros acelera erosión y torrentes.",
+          "ar": "يستنزف الضخ العميق الخزانات أسفل الخطارات التاريخية فيما يُسرّع قطع الأرز التعرية والسيول."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do Tafilalet oases, High Atlas villages, and coastal cities manage multi-year drought without draining wells dry?",
+          "es": "¿Cómo gestionan oasis de Tafilalet, aldeas del Atlas y costas sequías prolongadas sin secar pozos?",
+          "ar": "كيف تدير واحات تافيلالت وقرى الأطلس والمدن الساحلية سنوات الجفاف دون استنزاف الآبار؟"
+        },
+        "transcript": {
+          "en": "How do Tafilalet oases, High Atlas villages, and coastal cities manage multi-year drought without draining wells dry?",
+          "es": "¿Cómo gestionan oasis de Tafilalet, aldeas del Atlas y costas sequías prolongadas sin secar pozos?",
+          "ar": "كيف تدير واحات تافيلالت وقرى الأطلس والمدن الساحلية سنوات الجفاف دون استنزاف الآبار؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Protect traditional gravity Khettara zones from unchecked deep diesel boreholes.",
+              "es": "Proteger zonas de khettaras tradicionales frente al sobrebombeo con pozos profundos.",
+              "ar": "حماية نطاقات الخطارات التقليدية من الضخ الجائر للآبار العميقة."
+            },
+            "light": "Foresight",
+            "shadow": "Speed"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Defend Middle Atlas cedar forests and Agdal grazing closures holding mountain snowmelt.",
+              "es": "Proteger cedrales del Atlas Medio y reservas agdal que retienen nieve y humedad.",
+              "ar": "صون غابات أرز الأطلس المتوسط وأعراف أكدال الحافظة لثلوج الجبال ورطوبتها."
+            },
+            "light": "Capability",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Pair DGM flash-flood canyon sirens with solar coastal desalination and drip gardens.",
+              "es": "Unir alertas de crecida en marocmeteo.ma con desalación solar costera y riego por goteo.",
+              "ar": "الربط بين تنبيهات السيول في الأرصاد والتحلية الشمسية والري بالتنقيط."
+            },
+            "light": "Fairness",
+            "shadow": "Control"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Defending Khettaras overhead and restoring Middle Atlas cedars with Agdal wisdom secures water from Draa valleys to Casablanca.",
+          "es": "Defender khettaras y cedrales del Atlas Medio con sabiduría agdal asegura agua desde el Draa hasta Casablanca.",
+          "ar": "يؤمّن الدفاع عن الخطارات وترميم غابات الأرز بأعراف أكدال المياهَ من وادي درعة إلى الدار البيضاء."
+        },
+        "actionCardTitle": {
+          "en": "Track Morocco water & flood vigilance",
+          "es": "Sigue mapas hídricos y alertas en marocmeteo.ma y hcp.ma",
+          "ar": "تابع خرائط المياه واليقظة في marocmeteo.ma وhcp.ma"
+        },
+        "actionCardStep": {
+          "en": "Monitor valley flood/drought notices at marocmeteo.ma alongside regional water data at hcp.ma.",
+          "es": "Consulta alertas de sequía e inundación en marocmeteo.ma junto a indicadores de agua en hcp.ma.",
+          "ar": "راجع تنبيهات الجفاف والسيول في marocmeteo.ma ومؤشرات المياه الإقليمية في hcp.ma."
+        },
+        "pledgeLabel": {
+          "en": "I'll support Khettaras, Agdal & cedar conservation",
+          "es": "Apoyaré khettaras, reservas agdal y cedros del Atlas",
+          "ar": "سأدعم الخطارات وأعراف أكدال وحماية غابات الأرز"
+        },
+        "transcript": {
+          "en": "Defending Khettaras overhead and restoring Middle Atlas cedars with Agdal wisdom secures water from Draa valleys to Casablanca.",
+          "es": "Defender khettaras y cedrales del Atlas Medio con sabiduría agdal asegura agua desde el Draa hasta Casablanca.",
+          "ar": "يؤمّن الدفاع عن الخطارات وترميم غابات الأرز بأعراف أكدال المياهَ من وادي درعة إلى الدار البيضاء."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Khettara oasis rehabilitation associations, Agdal forest protection, and coastal solar water hubs operate nationwide today.",
+          "es": "Asociaciones de khettaras, protección forestal agdal y desalación solar costera operan hoy en todo el país.",
+          "ar": "تعمل جمعيات إحياء الخطارات وحماية الغابات بأكدال ومحطات التحلية الشمسية في أنحاء البلاد اليوم."
+        },
+        "observedMetric": null,
+        "source": "DGM Drought & Flash-Flood Notices",
+        "sourceUrl": "https://www.marocmeteo.ma/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "DGM Drought & Flash-Flood Notices",
+          "url": "https://www.marocmeteo.ma/",
+          "note": "Issuing rainfall deficit and mountain valley flood guidance."
+        },
+        {
+          "title": "HCP Water & Oasis Infrastructure",
+          "url": "https://www.hcp.ma/",
+          "note": "Monitoring provincial irrigation and potable water sustainability."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Morocco civic & scholarly review",
+        "es": "Abierto a revisión cívica en Morocco",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Morocco"
+      },
+      "status": "review_open"
+    }
+  }
+}

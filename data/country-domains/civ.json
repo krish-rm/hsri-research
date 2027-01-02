@@ -1,0 +1,971 @@
+{
+  "iso": "CIV",
+  "countryName": "Ivory Coast",
+  "countryTradition": {
+    "traditionLabel": {
+      "en": "Korhogo Cloth, Baoulé Cacao Shade & Comoé Savanna",
+      "es": "Telas de Korhogo, cacao baoulé y sabana Comoé",
+      "ar": "منسوجات كورهوغو وكاكاو باولي وسافانا كوموي"
+    },
+    "era": "living",
+    "originRegion": {
+      "en": "Ivory Coast",
+      "es": "Costa de Marfil",
+      "ar": "كوت ديفوار"
+    },
+    "originNote": {
+      "en": "Ivory Coast weaves Senufo Korhogo mud-dyed cotton cloth, Zaouli craft guilds, and shaded cacao agroforestry with World Bank and WHO.",
+      "es": "Costa de Marfil une telas pintadas de Korhogo, gremios Zaouli y cacao bajo sombra con análisis del Banco Mundial y la OMS.",
+      "ar": "تجمع كوت ديفوار أقمشة كورهوغو المصبوغة بالطين وفنون زاولي وزراعة الكاكاو المظللة مع البنك الدولي ومنظمة الصحة."
+    },
+    "sources": [
+      {
+        "title": "World Bank Côte d'Ivoire Overview",
+        "url": "https://www.worldbank.org/en/country/cotedivoire",
+        "note": "Tracking cashew-cacao agroforestry, rural solar grids, and lagoon resilience."
+      },
+      {
+        "title": "WHO Côte d'Ivoire Health Overview",
+        "url": "https://www.who.int/countries/civ",
+        "note": "Supporting community health workers, immunization cold chains, and water."
+      }
+    ]
+  },
+  "domains": {
+    "mysteries": {
+      "id": "civ-mysteries",
+      "door": "mysteries",
+      "icon": "chalkboard",
+      "doorTitle": {
+        "en": "Open Problems",
+        "es": "Problemas Abiertos",
+        "ar": "مشكلات مفتوحة"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Korhogo Cloth, Baoulé Cacao Shade & Comoé Savanna",
+        "es": "Telas de Korhogo, cacao baoulé y sabana Comoé",
+        "ar": "منسوجات كورهوغو وكاكاو باولي وسافانا كوموي"
+      },
+      "chipTitle": {
+        "en": "Verify coastal lagoon rain & cacao alerts via WB & WHO",
+        "es": "Validar lluvias lagunares y datos en Banco Mundial y OMS",
+        "ar": "التحقق من أمطار البحيرات والكاكاو عبر البنك الدولي وWHO"
+      },
+      "title": {
+        "en": "Ebrié Lagoon & Bandama Basin Physics: truth first",
+        "es": "Laguna Ébrié y río Bandama: medición real",
+        "ar": "فيزياء بحيرة إيبري وحوض بانداما: القياس أولاً"
+      },
+      "summary": {
+        "en": "Intense June coastal cloudbursts in Abidjan's steep ravines alongside Sassandra-Bandama river swells call for clear facts.",
+        "es": "Aguaceros intensos de junio en barrancos de Abiyán junto a crecidas del Bandama y Sassandra exigen datos claros.",
+        "ar": "تتطلب أمطار يونيو الغزيرة في أودية أبيدجان وارتفاع نهري ساساندرا وبانداما معلوماتٍ واضحةً وموثوقة."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Regional Coverage (2 of 4 baseline pillars tracked in Ivory Coast); comprehensive empirical readiness scoring awaits testing.",
+        "es": "Cobertura regional (2 de 4 pilares base observados en Costa de Marfil); la nota empírica integral aguarda evaluación.",
+        "ar": "تغطية إقليمية (ركيزتان من أربع في كوت ديفوار)؛ والتقييم الشامل ينتظر الدراسة الكاملة."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "discernment",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "WHO community sanitation briefs paired with World Bank drainage & farm data",
+          "es": "Guías sanitarias OMS junto a análisis de drenaje y agro en Banco Mundial",
+          "ar": "إرشادات الصحة للمجتمعات مقترنةً ببيانات الصرف والزراعة في البنك الدولي"
+        },
+        "safeguardChecklistIdx": 2
+      },
+      "atlasRefs": [
+        "SC-06",
+        "SC-14"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto checks an urban drainage briefing at worldbank.org/en/country/cotedivoire beside a Grand-Bassam fisher checking lagoon tides.",
+          "es": "Toto consulta notas de drenaje en worldbank.org/en/country/cotedivoire junto a un pescador revisando mareas en Grand-Bassam.",
+          "ar": "يتابع توتو مذكرة تصريف الأمطار في البنك الدولي بجانب صياد في غراند بسام يتفقد منسوب البحيرة."
+        },
+        "totoLine": {
+          "en": "Toto: Lagoon tide marks & drainage guidance matched.",
+          "es": "Toto: Marea lagunar y guías oficiales coincidieron.",
+          "ar": "توتو: تطابقت قراءة مد البحيرة مع الإرشادات الرسمية."
+        },
+        "transcript": {
+          "en": "Toto checks an urban drainage briefing at worldbank.org/en/country/cotedivoire beside a Grand-Bassam fisher checking lagoon tides.",
+          "es": "Toto consulta notas de drenaje en worldbank.org/en/country/cotedivoire junto a un pescador revisando mareas en Grand-Bassam.",
+          "ar": "يتابع توتو مذكرة تصريف الأمطار في البنك الدولي بجانب صياد في غراند بسام يتفقد منسوب البحيرة."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Recycled Cocody-Yopougon flood clips race through messaging apps before commuters check municipal advisories.",
+          "es": "Clips pasados de crecidas en Cocody y Yopougon corren en chats antes de abrir avisos municipales.",
+          "ar": "تنتشر مقاطع فيضانات كوكودي ويوبوغون القديمة في المحادثات قبل التحقق من الإعلانات البلدية."
+        },
+        "transcript": {
+          "en": "Recycled Cocody-Yopougon flood clips race through messaging apps before commuters check municipal advisories.",
+          "es": "Clips pasados de crecidas en Cocody y Yopougon corren en chats antes de abrir avisos municipales.",
+          "ar": "تنتشر مقاطع فيضانات كوكودي ويوبوغون القديمة في المحادثات قبل التحقق من الإعلانات البلدية."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do Abidjan ravine neighborhoods, Bouaké growers, and Grand-Bassam boatmen verify flood risks cleanly?",
+          "es": "¿Cómo verifican barrios en barrancos de Abiyán, productores de Bouaké y barqueros crecidas con rigor?",
+          "ar": "كيف يتحقق أهالي أبيدجان ومزارعو بواكي وقوارب غراند بسام من مخاطر السيول بوضوح؟"
+        },
+        "transcript": {
+          "en": "How do Abidjan ravine neighborhoods, Bouaké growers, and Grand-Bassam boatmen verify flood risks cleanly?",
+          "es": "¿Cómo verifican barrios en barrancos de Abiyán, productores de Bouaké y barqueros crecidas con rigor?",
+          "ar": "كيف يتحقق أهالي أبيدجان ومزارعو بواكي وقوارب غراند بسام من مخاطر السيول بوضوح؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Cross-verify urban storm drainage, cashew-cacao, and rural infrastructure at worldbank.org/en/country/cotedivoire.",
+              "es": "Contrastar drenaje urbano, agroforestal e infraestructura rural en worldbank.org/en/country/cotedivoire.",
+              "ar": "مطابقة بيانات الصرف الحضري والزراعة والبنية التحتية في worldbank.org/en/country/cotedivoire."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Check June flood-hygiene, malaria, and primary clinic preparedness via who.int/countries/civ.",
+              "es": "Verificar higiene en lluvias de junio, malaria y preparación clínica en who.int/countries/civ.",
+              "ar": "التحقق من إرشادات النظافة في الأمطار والملاريا وجاهزية العيادات عبر who.int/countries/civ."
+            },
+            "light": "Wisdom",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Preserve local neighborhood radio warnings in Dioula, Baoulé, Bété, and French with lagoon markers.",
+              "es": "Conservar radios vecinales en dioula, baoulé, bété y francés junto a hitos físicos en lagunas.",
+              "ar": "صون الإذاعات المحلية بالديولا والباولي والبيتي والفرنسية مع علامات منسوب البحيرات."
+            },
+            "light": "Foresight",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Uniting local-language community radio directly with lagoon level poles and WHO sanitation notes stops June storm rumors quickly.",
+          "es": "Unir radios comunitarias en lenguas locales con escalas lagunares y guías OMS corta pronto rumores de lluvias.",
+          "ar": "يُنهي ربط الإذاعات المحلية بمقاييس البحيرات ونشرات الصحة شائعاتِ أمطار يونيو سريعاً."
+        },
+        "actionCardTitle": {
+          "en": "Check Ivory Coast drainage & WHO health briefs",
+          "es": "Consulta drenaje en Banco Mundial y salud OMS",
+          "ar": "راجع بيانات البنية التحتية وإرشادات الصحة بكوت ديفوار"
+        },
+        "actionCardStep": {
+          "en": "Review infrastructure briefs on worldbank.org/en/country/cotedivoire alongside clinic guidance at who.int/countries/civ.",
+          "es": "Revisa infraestructura en worldbank.org/en/country/cotedivoire junto a clínicas en who.int/countries/civ.",
+          "ar": "راجع ملفات البنية التحتية في البنك الدولي وإرشادات العيادات في who.int/countries/civ."
+        },
+        "pledgeLabel": {
+          "en": "I'll check storm & cacao data at verified sources",
+          "es": "Confirmaré avisos de lluvias y cultivos en fuentes reales",
+          "ar": "سأتحقق من أخبار الأمطار والمحاصيل من المصادر الموثوقة"
+        },
+        "transcript": {
+          "en": "Uniting local-language community radio directly with lagoon level poles and WHO sanitation notes stops June storm rumors quickly.",
+          "es": "Unir radios comunitarias en lenguas locales con escalas lagunares y guías OMS corta pronto rumores de lluvias.",
+          "ar": "يُنهي ربط الإذاعات المحلية بمقاييس البحيرات ونشرات الصحة شائعاتِ أمطار يونيو سريعاً."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Expanded Abidjan storm-drain corridors and national community health networks strengthen preparedness across towns today.",
+          "es": "Nuevos drenajes pluviales en Abiyán y redes sanitarias comunitarias fortalecen hoy la prevención.",
+          "ar": "تُعزز قنوات تصريف الأمطار المطورة في أبيدجان والشبكات الصحية المجتمعية الاستعدادَ اليوم."
+        },
+        "observedMetric": null,
+        "source": "World Bank Côte d'Ivoire Drainage & Infra",
+        "sourceUrl": "https://www.worldbank.org/en/country/cotedivoire",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "World Bank Côte d'Ivoire Drainage & Infra",
+          "url": "https://www.worldbank.org/en/country/cotedivoire",
+          "note": "Tracking Abidjan flood resilience, rural electricity, and farm crops."
+        },
+        {
+          "title": "WHO Côte d'Ivoire Health Overview",
+          "url": "https://www.who.int/countries/civ",
+          "note": "Supporting community health centers and flood-season clean water."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Ivory Coast civic & scholarly review",
+        "es": "Abierto a revisión cívica en Ivory Coast",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Ivory Coast"
+      },
+      "status": "review_open"
+    },
+    "gadgets": {
+      "id": "civ-gadgets",
+      "door": "gadgets",
+      "icon": "pocket",
+      "doorTitle": {
+        "en": "Everyday Technologies",
+        "es": "Tecnologías Cotidianas",
+        "ar": "تقنيات يومية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Korhogo Cloth, Baoulé Cacao Shade & Comoé Savanna",
+        "es": "Telas de Korhogo, cacao baoulé y sabana Comoé",
+        "ar": "منسوجات كورهوغو وكاكاو باولي وسافانا كوموي"
+      },
+      "chipTitle": {
+        "en": "Keep clinic solar packs, CFA cash & ceramic chillers",
+        "es": "Solar en postas, efectivo CFA XOF y tinajas frescas",
+        "ar": "بقاء بطاريات العيادات والفرنك الأفريقي وأواني التبريد الفخارية"
+      },
+      "title": {
+        "en": "Solar Village Clinics & CFA Cash: rural calm",
+        "es": "Clínicas solares de aldea y Franco CFA: calma rural",
+        "ar": "عيادات القرى الشمسية والفرنك النقدي: ثبات ريفي"
+      },
+      "summary": {
+        "en": "Mobile money thrives across Abidjan, Bouaké, and San-Pédro, while deep Cavally and Savanes camps rely on solar backups.",
+        "es": "El dinero móvil domina Abiyán y Bouaké, mientras aldeas en Cavally y Savanes confían en respaldo solar.",
+        "ar": "ينتشر الدفع الهاتفي في أبيدجان وبواكي، بينما تعتمد قرى كافالي وسافان على الطاقة الشمسية."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Village health-post solar fridges, West African CFA notes, printed maternal cards, and shaded clay cooling jars hold daily steadiness.",
+        "es": "Neveras solares en postas rurales, billetes CFA XOF, carnés impresos y cántaros de barro dan firmeza.",
+        "ar": "تحفظ ثلاجات المراكز الصحية الشمسية وأوراق الفرنك والسجلات المطبوعة وجرار الفخار الباردة الاستقرار."
+      },
+      "shadowTag": "Dependence",
+      "binding": {
+        "primary": "t_half",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "Outpatient solar cold-chains, XOF cash, and cooling clay jars",
+          "es": "Cadena solar ambulatoria, efectivo XOF y cántaros cerámicos refrescantes",
+          "ar": "تبريد شمسي للعيادات ونقد XOF وجرار فخارية مبردة"
+        },
+        "safeguardChecklistIdx": 0
+      },
+      "atlasRefs": [
+        "SC-19",
+        "SC-20"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto buys grilled plantain with crisp CFA notes in Korhogo while the nearby village clinic preserves cold doses cleanly on solar.",
+          "es": "Toto compra plátano asado con billetes CFA en Korhogo mientras la posta rural enfría vacunas con placas solares.",
+          "ar": "يشترى توتو الموز المشوي بأوراق الفرنك في كورهوغو بينما تحفظ العيادة القروية اللقاحات بالطاقة الشمسية."
+        },
+        "totoLine": {
+          "en": "Toto: Solar cold-chain & CFA cash stayed seamless.",
+          "es": "Toto: Frío solar y efectivo CFA operaron sin fallos.",
+          "ar": "توتو: التبريد الشمسي والفرنك النقدي عملا بسلاسة."
+        },
+        "transcript": {
+          "en": "Toto buys grilled plantain with crisp CFA notes in Korhogo while the nearby village clinic preserves cold doses cleanly on solar.",
+          "es": "Toto compra plátano asado con billetes CFA en Korhogo mientras la posta rural enfría vacunas con placas solares.",
+          "ar": "يشترى توتو الموز المشوي بأوراق الفرنك في كورهوغو بينما تحفظ العيادة القروية اللقاحات بالطاقة الشمسية."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Mobile tower battery drops pause digital market checkouts whenever dry northern harmattan winds or June storms cut rural links.",
+          "es": "Cortes de torres móviles frenan cobros digitales en mercados durante vientos del norte o lluvias de junio.",
+          "ar": "تعطل انقطاعات أبراج الاتصال معاملات الدفع الرقمي بالأسواق متى هبت رياح الشمال أو عواصف يونيو."
+        },
+        "transcript": {
+          "en": "Mobile tower battery drops pause digital market checkouts whenever dry northern harmattan winds or June storms cut rural links.",
+          "es": "Cortes de torres móviles frenan cobros digitales en mercados durante vientos del norte o lluvias de junio.",
+          "ar": "تعطل انقطاعات أبراج الاتصال معاملات الدفع الرقمي بالأسواق متى هبت رياح الشمال أو عواصف يونيو."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do villages from Odienné savannas to Bondoukou hills keep vaccines cold and village shops trading off-grid?",
+          "es": "¿Cómo mantienen pueblos de Odienné a Bondoukou vacunas frías y mercados abiertos sin red?",
+          "ar": "كيف تُبقي القرى من سافانا أوديني إلى تلال بوندوكو برودة اللقاحات وعمل الأسواق دون شبكة؟"
+        },
+        "transcript": {
+          "en": "How do villages from Odienné savannas to Bondoukou hills keep vaccines cold and village shops trading off-grid?",
+          "es": "¿Cómo mantienen pueblos de Odienné a Bondoukou vacunas frías y mercados abiertos sin red?",
+          "ar": "كيف تُبقي القرى من سافانا أوديني إلى تلال بوندوكو برودة اللقاحات وعمل الأسواق دون شبكة؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Equip every rural health post from Savanes to Bas-Sassandra with autonomous solar cold chains.",
+              "es": "Dotar cada posta sanitaria de Savanes al Bajo Sassandra con cadena de frío solar autónoma.",
+              "ar": "تجهيز كل مركز صحي من سافان إلى با ساساندرا بسلاسل تبريد شمسية مستقلة."
+            },
+            "light": "Capability",
+            "shadow": "Control"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Keep West African CFA banknotes and paper vaccination booklets accepted beside mobile apps.",
+              "es": "Conservar billetes Franco CFA XOF y cartillas impresas aceptadas junto a billeteras móviles.",
+              "ar": "إبقاء أوراق الفرنك الأفريقي النقدية ودفاتر التطعيم الورقية مقبولة مع المحافظ الهاتفية."
+            },
+            "light": "Fairness",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Promote breathable courtyard clay cooling jars, clean rainwater tanks, and solar torches.",
+              "es": "Conservar cántaros cerámicos frescos de patio, depósitos pluviales limpios y linternas solares.",
+              "ar": "تعزيز جرار التبريد الفخارية بالأفنية وخزانات الأمطار النقية والمصابيح الشمسية."
+            },
+            "light": "Foresight",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Autonomous clinic solar cold chains paired with CFA cash and breathable clay water jars protect families calmly through storms.",
+          "es": "Cadenas solares clínicas junto a efectivo CFA y cántaros frescos protegen con serenidad en tormentas.",
+          "ar": "تجمع سلاسل تبريد العيادات الشمسية مع الفرنك النقدي وجرار التبريد الفخارية حمايةً هادئة في العواصف."
+        },
+        "actionCardTitle": {
+          "en": "Keep paper health book, CFA notes & clay cooling pot",
+          "es": "Guarda cartilla impresa, francos CFA y cántaro fresco",
+          "ar": "احتفظ بالدفتر الورقي والفرنك النقدي وجرة الماء الفخارية"
+        },
+        "actionCardStep": {
+          "en": "Verify clinic cold-chain and clean water support at who.int/countries/civ alongside grid figures on worldbank.org/en/country/cotedivoire.",
+          "es": "Revisa frío clínico y agua segura en who.int/countries/civ junto a datos eléctricos en worldbank.org/en/country/cotedivoire.",
+          "ar": "راجع تبريد العيادات وسلامة المياه في who.int/countries/civ وبيانات الكهرباء في البنك الدولي."
+        },
+        "pledgeLabel": {
+          "en": "I'll back rural clinic solar & cash readiness",
+          "es": "Apoyaré clínicas rurales solares y disponibilidad en efectivo CFA",
+          "ar": "سأدعم شمسية العيادات الريفية واستمرار الدفع النقدي"
+        },
+        "transcript": {
+          "en": "Autonomous clinic solar cold chains paired with CFA cash and breathable clay water jars protect families calmly through storms.",
+          "es": "Cadenas solares clínicas junto a efectivo CFA y cántaros frescos protegen con serenidad en tormentas.",
+          "ar": "تجمع سلاسل تبريد العيادات الشمسية مع الفرنك النقدي وجرار التبريد الفخارية حمايةً هادئة في العواصف."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Nationwide rural electrification expansion, community health-worker cold chains, and everyday XOF circulation back villages today.",
+          "es": "Expansión eléctrica rural, cadena fría comunitaria y efectivo CFA cotidiano respaldan aldeas hoy.",
+          "ar": "تدعم الكهربة الريفية المتوسعة وسلاسل التبريد المجتمعية وتداول الفرنك النقدي القرى اليوم."
+        },
+        "observedMetric": null,
+        "source": "WHO Côte d'Ivoire Rural Clinics",
+        "sourceUrl": "https://www.who.int/countries/civ",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "WHO Côte d'Ivoire Rural Clinics",
+          "url": "https://www.who.int/countries/civ",
+          "note": "Supporting community health worker immunization and clean water."
+        },
+        {
+          "title": "World Bank Côte d'Ivoire Rural Power",
+          "url": "https://www.worldbank.org/en/country/cotedivoire",
+          "note": "Tracking solar microgrids and nationwide village electrification."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Ivory Coast civic & scholarly review",
+        "es": "Abierto a revisión cívica en Ivory Coast",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Ivory Coast"
+      },
+      "status": "review_open"
+    },
+    "epic": {
+      "id": "civ-epic",
+      "door": "epic",
+      "icon": "eye",
+      "doorTitle": {
+        "en": "Transformative Powers",
+        "es": "Poderes Transformadores",
+        "ar": "قدرات تحولية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Korhogo Cloth, Baoulé Cacao Shade & Comoé Savanna",
+        "es": "Telas de Korhogo, cacao baoulé y sabana Comoé",
+        "ar": "منسوجات كورهوغو وكاكاو باولي وسافانا كوموي"
+      },
+      "chipTitle": {
+        "en": "Unite Abidjan engineers, cacao-cashew co-ops & Korhogo",
+        "es": "Unir código de Abiyán, cacao-anacardo y tejedores Korhogo",
+        "ar": "ربط مهندسي أبيدجان وتعاونيات الكاكاو والكاجو وكورهوغو"
+      },
+      "title": {
+        "en": "Bouaké Cashew & Korhogo Craft: local value",
+        "es": "Anacardo de Bouaké y telares Korhogo: valor local",
+        "ar": "كاجو بواكي وحرفة كورهوغو: قيمة مضافة محلياً"
+      },
+      "summary": {
+        "en": "Dynamic software engineers in Abidjan and Yamoussoukro partner alongside cashew processors in Bouaké, cacao co-ops, and Korhogo weavers.",
+        "es": "Jóvenes técnicos de Abiyán y Yamusukro conviven con procesadores de anacardo en Bouaké, cacao y telares Korhogo.",
+        "ar": "يتعاون مهندسو البرمجيات في أبيدجان وياموسوكرو مع معالجي الكاجو في بواكي وتعاونيات الكاكاو ونساجي كورهوغو."
+      },
+      "honestyLabel": "Possible soon",
+      "honestyNote": {
+        "en": "Regional Coverage (2 of 4 baseline pillars); clear multi-language human appeals and local solar-shelling value uplift districts.",
+        "es": "Cobertura regional (2 de 4 pilares); revisión clara local y valor agregado solar en anacardo-cacao elevan distritos.",
+        "ar": "تغطية إقليمية (ركيزتان من أربع)؛ وتدعم المراجعة الواضحة باللغات المحلية والقيمة المضافة للتصنيع الأقاليم."
+      },
+      "shadowTag": "Control",
+      "binding": {
+        "primary": "p8_post_labor",
+        "secondary": "governance",
+        "dependencyLabel": {
+          "en": "Readable Dioula-Baoulé-Bété-French appeals plus clean agro-processing",
+          "es": "Apelación clara en dioula, baoulé, bété y francés más agroindustria limpia",
+          "ar": "مراجعة واضحة بالديولا والباولي والبيتي والفرنسية مع التصنيع النظيف"
+        },
+        "safeguardChecklistIdx": 4
+      },
+      "atlasRefs": [
+        "SC-09",
+        "SC-12"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto watches young Korhogo technicians build solar cassava-and-cashew dryers giving women co-ops higher clean roast earnings.",
+          "es": "Toto ve a jóvenes en Korhogo instalar secadores solares de mandioca y anacardo elevando ganancias cooperativas.",
+          "ar": "يشاهد توتو فنيين شباباً في كورهوغو يركبون مجففات شمسية للكسافا والكاجو ترفع أرباح تعاونيات النساء."
+        },
+        "totoLine": {
+          "en": "Toto: Local solar cashew-attiéké dryers raised incomes.",
+          "es": "Toto: Secadores solares locales multiplicaron ingresos.",
+          "ar": "توتو: رفعت المجففات الشمسية المحلية دخول التعاونيات."
+        },
+        "transcript": {
+          "en": "Toto watches young Korhogo technicians build solar cassava-and-cashew dryers giving women co-ops higher clean roast earnings.",
+          "es": "Toto ve a jóvenes en Korhogo instalar secadores solares de mandioca y anacardo elevando ganancias cooperativas.",
+          "ar": "يشاهد توتو فنيين شباباً في كورهوغو يركبون مجففات شمسية للكسافا والكاجو ترفع أرباح تعاونيات النساء."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Opaque delivery-app bans and rigid remote credit rules lock out market riders and attiéké co-ops without clear language review.",
+          "es": "Bloqueos opacos en apps y filtros rígidos excluyen repartidores y cooperativas sin revisión en su idioma.",
+          "ar": "تُقصي الحظورات الآلية ومرشحات القروض الموصلين وتعاونيات الأتيكي دون مراجعة بلغتهم."
+        },
+        "transcript": {
+          "en": "Opaque delivery-app bans and rigid remote credit rules lock out market riders and attiéké co-ops without clear language review.",
+          "es": "Bloqueos opacos en apps y filtros rígidos excluyen repartidores y cooperativas sin revisión en su idioma.",
+          "ar": "تُقصي الحظورات الآلية ومرشحات القروض الموصلين وتعاونيات الأتيكي دون مراجعة بلغتهم."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How can Côte d'Ivoire keep more cashew, cacao, and shea processing inside Bouaké-Korhogo-Daloa cooperatives fairly?",
+          "es": "¿Cómo retiene Costa de Marfil mayor transformación local de anacardo, cacao y karité en cooperativas?",
+          "ar": "كيف تُبقي كوت ديفوار قيمةَ تصنيع الكاجو والكاكاو والشيا داخل تعاونيات بواكي وكورهوغو ودالوا بعدالة؟"
+        },
+        "transcript": {
+          "en": "How can Côte d'Ivoire keep more cashew, cacao, and shea processing inside Bouaké-Korhogo-Daloa cooperatives fairly?",
+          "es": "¿Cómo retiene Costa de Marfil mayor transformación local de anacardo, cacao y karité en cooperativas?",
+          "ar": "كيف تُبقي كوت ديفوار قيمةَ تصنيع الكاجو والكاكاو والشيا داخل تعاونيات بواكي وكورهوغو ودالوا بعدالة؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Expand vocational craft tracks in cashew shelling mechanics, solar cacao drying, and cassava mills.",
+              "es": "Ampliar formación práctica en mecánica de anacardo, secado solar de cacao y molinos de mandioca.",
+              "ar": "توسيع التدريب المهني في ميكانيكا تقشير الكاجو والتجفيف الشمسي للكاكاو ومطاحن الكسافا."
+            },
+            "light": "Capability",
+            "shadow": "Power"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Enforce readable Dioula, Baoulé, Bété, Senufo, and French appeal options in gig and loan apps.",
+              "es": "Exigir apelación legible en dioula, baoulé, bété, senufo y francés en apps laborales y crédito.",
+              "ar": "إلزام خيارات تظلم واضحة بالديولا والباولي والبيتي والسينوفو والفرنسية في التطبيقات والقروض."
+            },
+            "light": "Clarity",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Promote smallholder cacao, cashew, and women attiéké co-ops with open shared quality ledgers.",
+              "es": "Impulsar cooperativas de cacao, anacardo y attiéké femenino con registros compartidos abiertos.",
+              "ar": "دعم تعاونيات صغار مزارعي الكاكاو والكاجو وتعاونيات الأتيكي النسائية بسجلات جودة مفتوحة."
+            },
+            "light": "Fairness",
+            "shadow": "Truth"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Readable multi-language work appeals joined with local solar cashew-cacao processing co-ops anchor lasting prosperity outside ports.",
+          "es": "Apelación clara en lenguas locales junto a transformación solar cooperativa arraiga prosperidad tierra adentro.",
+          "ar": "يرسّخ الاستئناف الواضح باللغات المحلية مع تعاونيات التصنيع الشمسي للكاجو والكاكاو الازدهارَ بالداخل."
+        },
+        "actionCardTitle": {
+          "en": "Back local-language appeals & cashew co-ops",
+          "es": "Apoya apelación clara local y transformación de anacardo",
+          "ar": "ادعم وضوح التظلم المحلي وتعاونيات تصنيع الكاجو"
+        },
+        "actionCardStep": {
+          "en": "Explore agro-processing and cooperative employment briefs on worldbank.org/en/country/cotedivoire alongside who.int/countries/civ.",
+          "es": "Consulta empleo y agroindustria en worldbank.org/en/country/cotedivoire junto a salud en who.int/countries/civ.",
+          "ar": "استكشف مذكرات التصنيع الزراعي والتوظيف في البنك الدولي وصحة المجتمعات في who.int/countries/civ."
+        },
+        "pledgeLabel": {
+          "en": "I'll back local processing & readable gig appeals",
+          "es": "Apoyaré transformación local y apelación clara en lenguas",
+          "ar": "سأدعم التصنيع المحلي ووضوح التظلم باللغات المحلية"
+        },
+        "transcript": {
+          "en": "Readable multi-language work appeals joined with local solar cashew-cacao processing co-ops anchor lasting prosperity outside ports.",
+          "es": "Apelación clara en lenguas locales junto a transformación solar cooperativa arraiga prosperidad tierra adentro.",
+          "ar": "يرسّخ الاستئناف الواضح باللغات المحلية مع تعاونيات التصنيع الشمسي للكاجو والكاكاو الازدهارَ بالداخل."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Possible soon",
+        "reason": {
+          "en": "Expanding domestic cashew-shelling parks in Bouaké-Korhogo and women attiéké cassava cooperatives create skilled jobs nationwide today.",
+          "es": "Nuevas plantas de anacardo en Bouaké-Korhogo y cooperativas femeninas de attiéké crean empleos calificados hoy.",
+          "ar": "تُنتج مصانع معالجة الكاجو في بواكي وكورهوغو وتعاونيات نساء الأتيكي وظائفَ ماهرةً اليوم."
+        },
+        "observedMetric": null,
+        "source": "World Bank Côte d'Ivoire Value-Added Crops",
+        "sourceUrl": "https://www.worldbank.org/en/country/cotedivoire",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "World Bank Côte d'Ivoire Value-Added Crops",
+          "url": "https://www.worldbank.org/en/country/cotedivoire",
+          "note": "Tracking domestic cashew processing, cacao co-ops, and youth jobs."
+        },
+        {
+          "title": "WHO Côte d'Ivoire Community Health",
+          "url": "https://www.who.int/countries/civ",
+          "note": "Supporting worker and rural cooperative household well-being."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Ivory Coast civic & scholarly review",
+        "es": "Abierto a revisión cívica en Ivory Coast",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Ivory Coast"
+      },
+      "status": "review_open"
+    },
+    "movie": {
+      "id": "civ-movie",
+      "door": "movie",
+      "icon": "frame",
+      "doorTitle": {
+        "en": "Culture & Creativity",
+        "es": "Cultura y Creatividad",
+        "ar": "الثقافة والإبداع"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Korhogo Cloth, Baoulé Cacao Shade & Comoé Savanna",
+        "es": "Telas de Korhogo, cacao baoulé y sabana Comoé",
+        "ar": "منسوجات كورهوغو وكاكاو باولي وسافانا كوموي"
+      },
+      "chipTitle": {
+        "en": "Credit Korhogo cloth artists, Zaouli dancers & Griots",
+        "es": "Citar pintores de Korhogo, danza Zaouli y tradiciones",
+        "ar": "نسبة رسامي أقمشة كورهوغو ورقصة زاولي ورواة التراث لأهلهم"
+      },
+      "title": {
+        "en": "Korhogo Cloth, Zaouli & Zouglou: voices named",
+        "es": "Telas de Korhogo, Zaouli y Zouglou: con nombre",
+        "ar": "أقمشة كورهوغو وزاولي وزوغلو: أصالة موثقة"
+      },
+      "summary": {
+        "en": "UNESCO-listed Gouro Zaouli dance and Senufo Korhogo mud-painted cloths join Baoulé goldweights, Attié horns, and Zouglou music.",
+        "es": "La danza Zaouli gouro UNESCO y telas pintadas de Korhogo se unen a pesas baoulé, música Zouglou y narradores.",
+        "ar": "تتحد رقصة زاولي الغورية وأقمشة كورهوغو المرسومة بالطين مع أوزان باولي وموسيقى زوغلو وروايات البلاد."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Explicit naming of Waraniéné Korhogo guilds, Gouro Zaouli villages, Baoulé-Agni-Bété-Dioula bearers protects creativity.",
+        "es": "Citar con exactitud aldeas tejedoras de Waraniéné-Korhogo, pueblos Zaouli gouro y lenguas locales evita plagios.",
+        "ar": "يمنع ذكر نقابات ورانييني-كورهوغو وقرى زاولي وحاملي التراث من مختلف الشعوب طمسَ الإبداع."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "governance",
+        "secondary": "discernment",
+        "dependencyLabel": {
+          "en": "Offline multilingual Ivorian readers plus exact town guild credits",
+          "es": "Lecturas marfileñas multilingües locales y crédito exacto por aldea y gremio",
+          "ar": "قراءات متعددة اللغات دون اتصال مع ذكر القرى والنقابات بدقة"
+        },
+        "safeguardChecklistIdx": 3
+      },
+      "atlasRefs": [
+        "SC-16",
+        "SC-17"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto watches a Fakaha weaver-painter in Korhogo brush dark mineral clay pigment onto strips tagged cleanly by compound and village.",
+          "es": "Toto ve a un maestro en Fakaha pintar con barro mineral tiras de algodón firmadas por taller y aldea.",
+          "ar": "يشاهد توتو فناناً في فاهاكا بكورهوغو يرسم بالصلصال المعدني الداكن على قطنٍ منسوبٍ لورشته وقريته."
+        },
+        "totoLine": {
+          "en": "Toto: Fakaha mud cloth & Gouro guilds stayed honored.",
+          "es": "Toto: Telas de Fakaha y gremios gouro guardaron autoría.",
+          "ar": "توتو: بقي فنانو فاهاكا ونقابات غورو مكرمين."
+        },
+        "transcript": {
+          "en": "Toto watches a Fakaha weaver-painter in Korhogo brush dark mineral clay pigment onto strips tagged cleanly by compound and village.",
+          "es": "Toto ve a un maestro en Fakaha pintar con barro mineral tiras de algodón firmadas por taller y aldea.",
+          "ar": "يشاهد توتو فناناً في فاهاكا بكورهوغو يرسم بالصلصال المعدني الداكن على قطنٍ منسوبٍ لورشته وقريته."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Design and music tools mimic Korhogo symbolic animals and Zaouli flute rhythms without crediting Senufo towns or Gouro masters.",
+          "es": "Motores copian figuras de Korhogo y flautas Zaouli sin citar pueblos senufo, gremios gouro ni autores.",
+          "ar": "تنسخ أدوات التصميم والصوت رموز كورهوغو وإيقاعات زاولي دون ذكر بلدات سينوفو أو أساتذة غورو."
+        },
+        "transcript": {
+          "en": "Design and music tools mimic Korhogo symbolic animals and Zaouli flute rhythms without crediting Senufo towns or Gouro masters.",
+          "es": "Motores copian figuras de Korhogo y flautas Zaouli sin citar pueblos senufo, gremios gouro ni autores.",
+          "ar": "تنسخ أدوات التصميم والصوت رموز كورهوغو وإيقاعات زاولي دون ذكر بلدات سينوفو أو أساتذة غورو."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How does Côte d'Ivoire preserve Korhogo cloth guilds, Gouro Zaouli dancers, Grand-Bassam archives, and diverse oral languages?",
+          "es": "¿Cómo preserva Costa de Marfil telas de Korhogo, danza Zaouli gouro, archivos de Grand-Bassam y lenguas orales?",
+          "ar": "كيف تصون كوت ديفوار نقابات كورهوغو وراقصي زاولي وأرشيف غراند بسام وتنوع اللغات الشفهية؟"
+        },
+        "transcript": {
+          "en": "How does Côte d'Ivoire preserve Korhogo cloth guilds, Gouro Zaouli dancers, Grand-Bassam archives, and diverse oral languages?",
+          "es": "¿Cómo preserva Costa de Marfil telas de Korhogo, danza Zaouli gouro, archivos de Grand-Bassam y lenguas orales?",
+          "ar": "كيف تصون كوت ديفوار نقابات كورهوغو وراقصي زاولي وأرشيف غراند بسام وتنوع اللغات الشفهية؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Credit exact communities—Waraniéné-Fakaha Korhogo, Zuenoula-Bouaflé Zaouli, Grand-Bassam—cleanly.",
+              "es": "Citar con precisión comunidades —Waraniéné-Fakaha, Zuenoula-Bouaflé Zaouli, Grand-Bassam—.",
+              "ar": "ذكر المجتمعات بدقة — ورانييني-فاهاكا بكورهوغو، زينولا زاولي، غراند بسام."
+            },
+            "light": "Wisdom",
+            "shadow": "Control"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Keep offline Ivorian literature, Dioula, Baoulé, Bété, Senufo, and French storybooks accessible.",
+              "es": "Mantener literatura y cuentos en dioula, baoulé, bété, senufo y francés accesibles sin conexión.",
+              "ar": "حفظ الأدب والحكايات بالديولا والباولي والبيتي والسينوفو والفرنسية دون اتصال."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Preserve town Balafon-kora music halls, Korhogo weaver compounds, and school storytelling.",
+              "es": "Cuidar talleres escolares de balafón, patios tejedores de Korhogo y narración oral juvenil.",
+              "ar": "صون حلقات البالافون والكورا وورش نسج كورهوغو والسرد المدرسي للشباب."
+            },
+            "light": "Fairness",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Exact community and artisan naming alongside offline multilingual storybooks keeps Ivorian woven and danced culture proud.",
+          "es": "Citar comunidades y gremios junto a libros multilingües sin conexión cuida la riqueza tejida y musical.",
+          "ar": "يصون ذكر المجتمعات والحرفيين مع الكتب متعددة اللغات فخرَ الإبداع الإيفواري المنسوج والمنطوق."
+        },
+        "actionCardTitle": {
+          "en": "Credit Korhogo, Zaouli & Ivorian languages",
+          "es": "Cita pueblos de Korhogo, Zaouli y lenguas vivas",
+          "ar": "انسب التراث لكورهوغو وزاولي ولغات كوت ديفوار"
+        },
+        "actionCardStep": {
+          "en": "Explore national community diversity context via who.int/countries/civ alongside education briefs on worldbank.org/en/country/cotedivoire.",
+          "es": "Consulta diversidad comunitaria en who.int/countries/civ junto a educación en worldbank.org/en/country/cotedivoire.",
+          "ar": "استكشف التنوع المجتمعي في who.int/countries/civ ومؤشرات التعليم في البنك الدولي."
+        },
+        "pledgeLabel": {
+          "en": "I'll credit Korhogo weavers & Ivorian bearers",
+          "es": "Citaré tejedores de Korhogo y portadores culturales",
+          "ar": "سأنسب التراث لنساجي كورهوغو وحاملي الثقافة"
+        },
+        "transcript": {
+          "en": "Exact community and artisan naming alongside offline multilingual storybooks keeps Ivorian woven and danced culture proud.",
+          "es": "Citar comunidades y gremios junto a libros multilingües sin conexión cuida la riqueza tejida y musical.",
+          "ar": "يصون ذكر المجتمعات والحرفيين مع الكتب متعددة اللغات فخرَ الإبداع الإيفواري المنسوج والمنطوق."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "UNESCO Gouro Zaouli ensembles, Senufo Waraniéné weavers, and UNESCO Grand-Bassam heritage centers train youth actively today.",
+          "es": "Conjuntos Zaouli UNESCO, tejedores de Waraniéné y centros de Grand-Bassam forman jóvenes hoy.",
+          "ar": "تُدرّب فرق زاولي ونساجو ورانييني ومراكز غراند بسام التراثية الشبابَ بفاعلية اليوم."
+        },
+        "observedMetric": null,
+        "source": "WHO Côte d'Ivoire Community Diversity",
+        "sourceUrl": "https://www.who.int/countries/civ",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "WHO Côte d'Ivoire Community Diversity",
+          "url": "https://www.who.int/countries/civ",
+          "note": "Communicating public health across 60+ Ivorian language communities."
+        },
+        {
+          "title": "World Bank Côte d'Ivoire Social & Schools",
+          "url": "https://www.worldbank.org/en/country/cotedivoire",
+          "note": "Tracking schooling, cultural tourism, and youth community centers."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Ivory Coast civic & scholarly review",
+        "es": "Abierto a revisión cívica en Ivory Coast",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Ivory Coast"
+      },
+      "status": "review_open"
+    },
+    "world": {
+      "id": "civ-world",
+      "door": "world",
+      "icon": "lamp",
+      "doorTitle": {
+        "en": "Public Good",
+        "es": "Bien Público",
+        "ar": "الصالح العام"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Korhogo Cloth, Baoulé Cacao Shade & Comoé Savanna",
+        "es": "Telas de Korhogo, cacao baoulé y sabana Comoé",
+        "ar": "منسوجات كورهوغو وكاكاو باولي وسافانا كوموي"
+      },
+      "chipTitle": {
+        "en": "Protect Taï forest, shade-grown cacao & coastal lagoons",
+        "es": "Cuidar selva de Taï, cacao agroforestal y lagunas costeras",
+        "ar": "حماية غابة تاي والكاكاو المظلل والبحيرات الساحلية"
+      },
+      "title": {
+        "en": "Taï Canopy & Shade Cacao Parks: green buffer",
+        "es": "Selva de Taï y cacao bajo sombra: escudo natural",
+        "ar": "مظلة تاي وبساتين الكاكاو المظللة: درع الغابة"
+      },
+      "summary": {
+        "en": "Ancient UNESCO Taï primary rainforests in the west join farmer-planted tall shade trees above cacao plots and Assinie-Ébrié lagoons.",
+        "es": "La selva primaria de Taï UNESCO se une a árboles altos sobre cacao y lagunas de Assinie-Ébrié protegiendo el clima.",
+        "ar": "تتحد غابة تاي المطيرة العتيقة غرباً مع الأشجار المظللة لمزارع الكاكاو وبحيرات أسيني وإيبري لحماية المناخ والمياه."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Shade-tree cacao agroforestry restoring degraded clearings beside community-patrolled Taï parks cools fields and shelters wildlife.",
+        "es": "Agroforestería de cacao bajo sombra junto a patrullas vecinales de Taï refresca cultivos y fauna.",
+        "ar": "تُلطف الزراعة الحرجية للكاكاو المظلل مع دوريات مجتمع غابة تاي المحاصيلَ والحياة البرية."
+      },
+      "shadowTag": "Dependence",
+      "binding": {
+        "primary": "infrastructure",
+        "secondary": "discernment",
+        "dependencyLabel": {
+          "en": "Taï primary canopy, cacao agroforestry shade trees, and coastal lagoons",
+          "es": "Dosel primario de Taï, sombra agroforestal de cacao y lagunas",
+          "ar": "أشجار غابة تاي والأشجار المظللة للكاكاو والبحيرات الساحلية"
+        },
+        "safeguardChecklistIdx": 1
+      },
+      "atlasRefs": [
+        "SC-14",
+        "SC-18"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto walks under native iroko and akpi shade saplings planted cooperatively above young cacao pods shielding soil moisture.",
+          "es": "Toto camina bajo brotes nativos de iroko y akpi plantados sobre cacao joven protegiendo humedad del suelo.",
+          "ar": "يمشي توتو تحت شتلات الإيروكو والأكبي المزروعة تعاونياً فوق شجيرات الكاكاو لتحفظ رطوبة التربة."
+        },
+        "totoLine": {
+          "en": "Toto: Shade-tree cacao kept pods cool & soil damp.",
+          "es": "Toto: Sombra nativa refrescó cacao y suelo húmedo.",
+          "ar": "توتو: حفظت الأشجار المظللة برودة الكاكاو ورطوبة التربة."
+        },
+        "transcript": {
+          "en": "Toto walks under native iroko and akpi shade saplings planted cooperatively above young cacao pods shielding soil moisture.",
+          "es": "Toto camina bajo brotes nativos de iroko y akpi plantados sobre cacao joven protegiendo humedad del suelo.",
+          "ar": "يمشي توتو تحت شتلات الإيروكو والأكبي المزروعة تعاونياً فوق شجيرات الكاكاو لتحفظ رطوبة التربة."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Full-sun clearing inside classified forest reserves leaves old cacao stressed by dry winds and opens soils to rapid June washouts.",
+          "es": "Desmontar reservas forestales para cacao a pleno sol estresa plantas bajo vientos secos y provoca deslaves.",
+          "ar": "يُجهد قطع الغابات المحمية لزراعة الكاكاو المكشوف الأشجارَ في الرياح الجافة ويعرض التربة للانجراف."
+        },
+        "transcript": {
+          "en": "Full-sun clearing inside classified forest reserves leaves old cacao stressed by dry winds and opens soils to rapid June washouts.",
+          "es": "Desmontar reservas forestales para cacao a pleno sol estresa plantas bajo vientos secos y provoca deslaves.",
+          "ar": "يُجهد قطع الغابات المحمية لزراعة الكاكاو المكشوف الأشجارَ في الرياح الجافة ويعرض التربة للانجراف."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How can Côte d'Ivoire blend thriving smallholder cacao harvests with shade trees, Taï park boundaries, and lagoon mangroves?",
+          "es": "¿Cómo combina Costa de Marfil buenas cosechas de cacao con árboles de sombra, selva Taï y manglares?",
+          "ar": "كيف تجمع كوت ديفوار وفرةَ محصول الكاكاو مع الأشجار المظللة وحدود غابة تاي والمانغروف الساحلي؟"
+        },
+        "transcript": {
+          "en": "How can Côte d'Ivoire blend thriving smallholder cacao harvests with shade trees, Taï park boundaries, and lagoon mangroves?",
+          "es": "¿Cómo combina Costa de Marfil buenas cosechas de cacao con árboles de sombra, selva Taï y manglares?",
+          "ar": "كيف تجمع كوت ديفوار وفرةَ محصول الكاكاو مع الأشجار المظللة وحدود غابة تاي والمانغروف الساحلي؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Expand native akpi, framiré, and kola shade trees inside smallholder cacao and coffee farms.",
+              "es": "Ampliar árboles nativos de sombra akpi, framiré y nuez de cola dentro de cafetales y cacaotales.",
+              "ar": "توسيع زراعة أشجار الظل المحلية كالأكبي والفراميري والكولا داخل مزارع الكاكاو والقهوة."
+            },
+            "light": "Foresight",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Support village park guards protecting UNESCO Taï and Comoé Savanna intact canopies and lagoon mangroves.",
+              "es": "Apoyar guardas aldeanos cuidando selva Taï, sabana Comoé y manglares lagunares de Assinie-Ébrié.",
+              "ar": "دعم حراس القرى في صون غابة تاي وسافانا كوموي ومانغروف بحيرات أسيني وإيبري."
+            },
+            "light": "Capability",
+            "shadow": "Speed"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Publish rural potable water checks and Abidjan urban flood-channel updates openly via WB & WHO.",
+              "es": "Difundir controles de agua potable y drenaje urbano mediante Banco Mundial y OMS.",
+              "ar": "نشر فحوص نقاء المياه وتحديثات قنوات تصريف الأمطار بشفافية عبر البنك الدولي والصحة."
+            },
+            "light": "Wisdom",
+            "shadow": "Control"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Native shade trees over cacao paired with Taï-Comoé community patrols and lagoon mangroves guard harvests, soils, and bays together.",
+          "es": "Árboles de sombra sobre cacao junto a vigilancia de Taï-Comoé y manglares cuidan cosecha, suelo y lagunas.",
+          "ar": "يصون اقتران الأشجار المظللة للكاكاو بدوريات تاي وكوموي ومانغروف البحيرات المحاصيلَ والتربة والسواحل معاً."
+        },
+        "actionCardTitle": {
+          "en": "Follow cacao agroforestry & lagoon health notes",
+          "es": "Sigue agroforestería en Banco Mundial y agua OMS",
+          "ar": "تابع الزراعة المظللة وصحة البحيرات بكوت ديفوار"
+        },
+        "actionCardStep": {
+          "en": "Examine shade-cacao agroforestry and flood drainage briefs on worldbank.org/en/country/cotedivoire alongside who.int/countries/civ.",
+          "es": "Consulta cacao agroforestal y drenaje en worldbank.org/en/country/cotedivoire y salud en who.int/countries/civ.",
+          "ar": "راجع ملفات الكاكاو المظلل والصرف في البنك الدولي وإرشادات الصحة في who.int/countries/civ."
+        },
+        "pledgeLabel": {
+          "en": "I'll back shade-cacao agroforestry & Taï parks",
+          "es": "Apoyaré cacao agroforestal bajo sombra y selva Taï",
+          "ar": "سأدعم الكاكاو المظلل وصون غابة تاي وسافانا كوموي"
+        },
+        "transcript": {
+          "en": "Native shade trees over cacao paired with Taï-Comoé community patrols and lagoon mangroves guard harvests, soils, and bays together.",
+          "es": "Árboles de sombra sobre cacao junto a vigilancia de Taï-Comoé y manglares cuidan cosecha, suelo y lagunas.",
+          "ar": "يصون اقتران الأشجار المظللة للكاكاو بدوريات تاي وكوموي ومانغروف البحيرات المحاصيلَ والتربة والسواحل معاً."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Cooperative shade-cacao replanting initiatives, Comoé-Taï village patrol committees, and Abidjan drainage repairs build buffers today.",
+          "es": "Replantación cooperativa de cacao bajo sombra, patrullas de Taï-Comoé y obras de drenaje actúan hoy.",
+          "ar": "تُثمر مبادرات إعادة تشجير الكاكاو المظلل ولجان حماية تاي وكوموي وإصلاح الصرف اليوم."
+        },
+        "observedMetric": null,
+        "source": "World Bank Côte d'Ivoire Forests & Cacao",
+        "sourceUrl": "https://www.worldbank.org/en/country/cotedivoire",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "World Bank Côte d'Ivoire Forests & Cacao",
+          "url": "https://www.worldbank.org/en/country/cotedivoire",
+          "note": "Supporting zero-deforestation shade cacao and urban drainage protection."
+        },
+        {
+          "title": "WHO Côte d'Ivoire Safe Water Care",
+          "url": "https://www.who.int/countries/civ",
+          "note": "Backing lagoon sanitation and rural potable well testing."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Ivory Coast civic & scholarly review",
+        "es": "Abierto a revisión cívica en Ivory Coast",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Ivory Coast"
+      },
+      "status": "review_open"
+    }
+  }
+}

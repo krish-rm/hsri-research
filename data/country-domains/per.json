@@ -1,0 +1,971 @@
+{
+  "iso": "PER",
+  "countryName": "Peru",
+  "countryTradition": {
+    "traditionLabel": {
+      "en": "Andean Ayni Terraces & SENAMHI Craft",
+      "es": "Terrazas Ayni andinas y alerta SENAMHI",
+      "ar": "مدرجات الأيني الأنديزية وأرصاد سينامهي"
+    },
+    "era": "living",
+    "originRegion": {
+      "en": "Peru",
+      "es": "Perú",
+      "ar": "بيرو"
+    },
+    "originNote": {
+      "en": "Peru connects millennia-old Andean Ayni reciprocal labor, Waru-Waru frost beds, and Amunas mountain recharge with SENAMHI stations and INEI public data.",
+      "es": "Perú conecta el trabajo recíproco Ayni, camellones Waru-Waru y amunas con estaciones SENAMHI y estadísticas INEI.",
+      "ar": "تربط بيرو عمل الأيني التكافلي ومدرجات الزراعة الأنديزية وتغذية المياه الجبلية مع محطات الأرصاد وهيئة الإحصاء."
+    },
+    "sources": [
+      {
+        "title": "SENAMHI National Meteorology and Hydrology Peru",
+        "url": "https://www.gob.pe/senamhi",
+        "note": "Monitoring coastal El Niño currents, Andean frosts, Amazon rains, and UV radiation."
+      },
+      {
+        "title": "INEI National Institute of Statistics and Informatics",
+        "url": "https://www.gob.pe/inei",
+        "note": "Publishing open demographic, rural utility, and socioeconomic baselines across regions."
+      }
+    ]
+  },
+  "domains": {
+    "mysteries": {
+      "id": "per-mysteries",
+      "door": "mysteries",
+      "icon": "chalkboard",
+      "doorTitle": {
+        "en": "Open Problems",
+        "es": "Problemas Abiertos",
+        "ar": "مشكلات مفتوحة"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Andean Ayni Terraces & SENAMHI Craft",
+        "es": "Terrazas Ayni andinas y alerta SENAMHI",
+        "ar": "مدرجات الأيني الأنديزية وأرصاد سينامهي"
+      },
+      "chipTitle": {
+        "en": "Verify coastal El Niño, Andean frosts, and glacier thaw at SENAMHI",
+        "es": "Validar El Niño, heladas andinas y glaciares en SENAMHI",
+        "ar": "التحقق المفتوح من النينو والصقيع الأنديزي والأنهار الجليدية في سينامهي"
+      },
+      "title": {
+        "en": "Amunas & El Niño Science: climate from coast to peaks",
+        "es": "Amunas y El Niño: clima de costa a puna en claro",
+        "ar": "علوم الأموناس والنينو: من الساحل إلى قمم الأنديز"
+      },
+      "summary": {
+        "en": "Coastal El Niño warm-water surges, sudden 4,000-meter Altiplano freezes, and Cordillera Blanca glacier melts shift swiftly across vertical valleys.",
+        "es": "El Niño costero, heladas a 4.000 metros y deshielo glaciar giran brusco entre valles verticales del Perú.",
+        "ar": "تتقلب موجات النينو الساحلية وصقيع الألتيبلانو وذوبان أنهار الجبال البيضاء سريعاً بين الوديان المتباينة."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Context-Only Coverage: 4 of 9 readiness flags are tracked across Peru; empirical continuity ratings await full cross-country evaluation.",
+        "es": "Cobertura contextual: 4 de 9 señales observadas en Perú; la nota comparativa completa aguarda calibración integral.",
+        "ar": "تغطية سياقية: رُصدت 4 من 9 إشارات جاهزية في بيرو، بينما ينتظر التصنيف الكامل التقييم المقارن الشامل."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "discernment",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "Open SENAMHI valley gauges alongside Quechua farmer frost notes and INEI logs",
+          "es": "Estaciones SENAMHI por valle junto a saberes agrarios andinos y series INEI",
+          "ar": "محطات الأرصاد المفتوحة بكل وادٍ مقترنة بملاحظات المزارعين والإحصاء الرسمي"
+        },
+        "safeguardChecklistIdx": 2
+      },
+      "atlasRefs": [
+        "SC-06",
+        "SC-14"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto matches a Cusco valley freeze warning beside SENAMHI hillside thermometers and traditional bio-indicator crop checks.",
+          "es": "Toto coteja un aviso de helada en Cusco con termómetros de ladera SENAMHI y registros agrarios comunitarios.",
+          "ar": "يقارن توتو تحذير صقيع في كوسكو بمقاييس حرارة السفوح الميدانية للأرصاد وملاحظات المزارعين."
+        },
+        "totoLine": {
+          "en": "Toto: Hillside gauges caught frost inversions early.",
+          "es": "Toto: Termómetros altos captaron helada temprana.",
+          "ar": "توتو: مقاييس السفوح رصدت الصقيع مبكراً."
+        },
+        "transcript": {
+          "en": "Toto matches a Cusco valley freeze warning beside SENAMHI hillside thermometers and traditional bio-indicator crop checks.",
+          "es": "Toto coteja un aviso de helada en Cusco con termómetros de ladera SENAMHI y registros agrarios comunitarios.",
+          "ar": "يقارن توتو تحذير صقيع في كوسكو بمقاييس حرارة السفوح الميدانية للأرصاد وملاحظات المزارعين."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Generic global apps average Lima coast warmth into Huancayo valleys, masking deadly frost inversions hitting family potato harvests.",
+          "es": "Apps globales promedian costa con sierra ocultando heladas letales que queman cultivos familiares de papa.",
+          "ar": "تخلط تطبيقات عالمية حرارة الساحل بوديان المرتفعات، فتخفي موجات صقيع تضرب محاصيل الأسر."
+        },
+        "transcript": {
+          "en": "Generic global apps average Lima coast warmth into Huancayo valleys, masking deadly frost inversions hitting family potato harvests.",
+          "es": "Apps globales promedian costa con sierra ocultando heladas letales que queman cultivos familiares de papa.",
+          "ar": "تخلط تطبيقات عالمية حرارة الساحل بوديان المرتفعات، فتخفي موجات صقيع تضرب محاصيل الأسر."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do Peruvian meteorologists and Andean communities keep microclimate forecasts truthful across altitudes?",
+          "es": "¿Cómo mantienen meteorólogos peruanos y comunidades fieles los avisos entre costa, sierra y selva?",
+          "ar": "كيف يحافظ خبراء الأرصاد والمجتمعات في بيرو على دقة التوقعات عبر الساحل والجبال والغابة؟"
+        },
+        "transcript": {
+          "en": "How do Peruvian meteorologists and Andean communities keep microclimate forecasts truthful across altitudes?",
+          "es": "¿Cómo mantienen meteorólogos peruanos y comunidades fieles los avisos entre costa, sierra y selva?",
+          "ar": "كيف يحافظ خبراء الأرصاد والمجتمعات في بيرو على دقة التوقعات عبر الساحل والجبال والغابة؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Cross-verify El Niño rain, frost, and river alerts directly on gob.pe/senamhi.",
+              "es": "Contrastar lluvias de El Niño, heladas y crecidas directo en gob.pe/senamhi.",
+              "ar": "مطابقة تحذيرات النينو والصقيع والفيضانات مباشرة عبر gob.pe/senamhi."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Anchor regional water and rural baseline policy inside open gob.pe/inei datasets.",
+              "es": "Basar el reparto regional hídrico y rural en estadísticas abiertas de gob.pe/inei.",
+              "ar": "ربط سياسات المياه والريف بالإحصاءات المفتوحة عبر gob.pe/inei."
+            },
+            "light": "Wisdom",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Preserve rural farmer weather observers checking nocturnal frost inversions locally.",
+              "es": "Conservar observadores rurales que midan inversiones nocturnas de helada en campo.",
+              "ar": "الاحتفاظ بمراقبي الأرصاد الريفيين لقياس الصقيع الليلي ميدانياً."
+            },
+            "light": "Fairness",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Blending Peru's ancient vertical ecological wisdom with open SENAMHI microclimate gauges turns steep geography into clear knowledge.",
+          "es": "Unir sabiduría ecológica vertical con mediciones abiertas SENAMHI vuelve conocimiento claro cada piso climático.",
+          "ar": "يحوّل اقتران الحكمة البيئية الأنديزية بمقاييس المناخ الدقيق معرفةَ الجبال إلى أداة حماية واضحة."
+        },
+        "actionCardTitle": {
+          "en": "Check microclimate frost & river warnings at SENAMHI",
+          "es": "Revisa heladas, lluvias y estadísticas reales en SENAMHI e INEI",
+          "ar": "تحقق من تحذيرات الصقيع والأمطار والإحصاءات في سينامهي وINEI"
+        },
+        "actionCardStep": {
+          "en": "Follow regional climate alerts at gob.pe/senamhi and check district socioeconomic baselines at gob.pe/inei.",
+          "es": "Sigue alertas climáticas regionales en gob.pe/senamhi y revisa datos distritales en gob.pe/inei.",
+          "ar": "تابع التنبيهات المناخية الإقليمية في gob.pe/senamhi والإحصاءات المحلية في gob.pe/inei."
+        },
+        "pledgeLabel": {
+          "en": "I'll verify Andean & coastal weather at SENAMHI",
+          "es": "Verificaré heladas y lluvias directo en SENAMHI",
+          "ar": "سأتحقق من طقس الأنديز والساحل مباشرة عبر سينامهي"
+        },
+        "transcript": {
+          "en": "Blending Peru's ancient vertical ecological wisdom with open SENAMHI microclimate gauges turns steep geography into clear knowledge.",
+          "es": "Unir sabiduría ecológica vertical con mediciones abiertas SENAMHI vuelve conocimiento claro cada piso climático.",
+          "ar": "يحوّل اقتران الحكمة البيئية الأنديزية بمقاييس المناخ الدقيق معرفةَ الجبال إلى أداة حماية واضحة."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "SENAMHI microclimate stations and INEI district reporting maintain open public baselines across coast, sierra, and Amazon today.",
+          "es": "Estaciones SENAMHI y reportes INEI sostienen hoy bases abiertas en costa, sierra y selva.",
+          "ar": "تواصل محطات سينامهي وتقارير المعهد الوطني للإحصاء اليوم توفير قواعد مفتوحة عبر الساحل والجبل والغابة."
+        },
+        "observedMetric": null,
+        "source": "SENAMHI Climate & Basin Advisories",
+        "sourceUrl": "https://www.gob.pe/senamhi",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "SENAMHI Climate & Basin Advisories",
+          "url": "https://www.gob.pe/senamhi",
+          "note": "Issuing valley-level El Niño, frost, and Andean river flood alerts."
+        },
+        {
+          "title": "INEI District Utility & Agricultural Stats",
+          "url": "https://www.gob.pe/inei",
+          "note": "Tracking public household connectivity and rural farm infrastructure."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Peru civic & scholarly review",
+        "es": "Abierto a revisión cívica en Peru",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Peru"
+      },
+      "status": "review_open"
+    },
+    "gadgets": {
+      "id": "per-gadgets",
+      "door": "gadgets",
+      "icon": "pocket",
+      "doorTitle": {
+        "en": "Everyday Technologies",
+        "es": "Tecnologías Cotidianas",
+        "ar": "تقنيات يومية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Andean Ayni Terraces & SENAMHI Craft",
+        "es": "Terrazas Ayni andinas y alerta SENAMHI",
+        "ar": "مدرجات الأيني الأنديزية وأرصاد سينامهي"
+      },
+      "chipTitle": {
+        "en": "Keep high-mountain health posts, Lima rail cards, and boat markets…",
+        "es": "Postas de altura, trenes y botes estables sin red",
+        "ar": "استمرار المراكز الصحية الجبلية والمواصلات والأسواق النهرية دون شبكة"
+      },
+      "title": {
+        "en": "Solar Postas & Combi Cash: resilient altitude craft",
+        "es": "Postas solares y efectivo: solidez en altura y selva",
+        "ar": "المراكز الشمسية والنقد المحلي: صمود عبر الارتفاعات"
+      },
+      "summary": {
+        "en": "Coastal corridors run rapidly on digital apps — while 4,000m Puno clinics and Amazon river markets face muddy slides cutting telecom links cleanly.",
+        "es": "Corredores costeros vuelan en apps — mientras postas a 4.000 metros en Puno y ríos amazónicos sufren cortes por huaycos.",
+        "ar": "تعمل الممرات الساحلية بالتطبيقات — بينما تواجه عيادات المرتفعات وأسواق الأمازون النهرية انزلاقات تقطع الاتصالات."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Enabling Infrastructure is among Peru's 4/9 context flags; high-altitude solar battery medical kits keep postas dependable off-grid.",
+        "es": "Infraestructura integra las 4/9 señales en Perú; baterías solares en postas altas sostienen atención sin red.",
+        "ar": "تندرج البنية التحتية ضمن الإشارات الأربع؛ وتحفظ البطاريات الشمسية في المراكز الجبلية استمرار الرعاية."
+      },
+      "shadowTag": "Dependence",
+      "binding": {
+        "primary": "t_half",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "Solar battery posta clinics, offline Metropolitano transit cards, and sol cash",
+          "es": "Postas con batería solar, tarjetas físicas de transporte y efectivo en soles",
+          "ar": "مراكز صحية ببطاريات شمسية وبطاقات نقل مادية ونقد بالسول"
+        },
+        "safeguardChecklistIdx": 0
+      },
+      "atlasRefs": [
+        "SC-19",
+        "SC-20"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto sees an Apurímac community clinic keeping vaccines cold with solar battery banks and handwritten chronic ledgers during rainy-season huayco cuts.",
+          "es": "Toto ve una posta en Apurímac mantener vacunas frías con paneles solares e historiales en papel tras cortes por huayco.",
+          "ar": "يرى توتو مركزاً صحياً في أبوريماك يحفظ اللقاحات بالطاقة الشمسية والسجلات الورقية أثناء انقطاع الطريق بالانهيارات."
+        },
+        "totoLine": {
+          "en": "Toto: Solar postas & paper cards stayed steady.",
+          "es": "Toto: Postas solares y cartillas siguieron firmes.",
+          "ar": "توتو: المراكز الشمسية والبطاقات الورقية صمدت."
+        },
+        "transcript": {
+          "en": "Toto sees an Apurímac community clinic keeping vaccines cold with solar battery banks and handwritten chronic ledgers during rainy-season huayco cuts.",
+          "es": "Toto ve una posta en Apurímac mantener vacunas frías con paneles solares e historiales en papel tras cortes por huayco.",
+          "ar": "يرى توتو مركزاً صحياً في أبوريماك يحفظ اللقاحات بالطاقة الشمسية والسجلات الورقية أثناء انقطاع الطريق بالانهيارات."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "App-locked bank transfers and smartphone-only appointment portals leave rural mothers waiting miles from telecom reception.",
+          "es": "Giros bloqueados en app o citas médicas solo digitales dejan aisladas a familias rurales lejos de antenas móviles.",
+          "ar": "تعزل التحويلات والمواعيد المعتمدة على الهاتف الذكي وحده الأسرَ الريفية البعيدة عن أبراج الإشارة."
+        },
+        "transcript": {
+          "en": "App-locked bank transfers and smartphone-only appointment portals leave rural mothers waiting miles from telecom reception.",
+          "es": "Giros bloqueados en app o citas médicas solo digitales dejan aisladas a familias rurales lejos de antenas móviles.",
+          "ar": "تعزل التحويلات والمواعيد المعتمدة على الهاتف الذكي وحده الأسرَ الريفية البعيدة عن أبراج الإشارة."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How does Peru bridge Lima transit convenience with bullet-proof solar clinics in the Andes and Loreto rivers?",
+          "es": "¿Cómo une Perú comodidad urbana con postas solares invulnerables en Andes y ríos de Loreto?",
+          "ar": "كيف تجمع بيرو بين سلاسة النقل الحضري والعيادات الشمسية الحصينة في الأنديز وأنهار لوريتو؟"
+        },
+        "transcript": {
+          "en": "How does Peru bridge Lima transit convenience with bullet-proof solar clinics in the Andes and Loreto rivers?",
+          "es": "¿Cómo une Perú comodidad urbana con postas solares invulnerables en Andes y ríos de Loreto?",
+          "ar": "كيف تجمع بيرو بين سلاسة النقل الحضري والعيادات الشمسية الحصينة في الأنديز وأنهار لوريتو؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Back every high-mountain and river posta médica with solar cold-chains and paper logs.",
+              "es": "Respaldar cada posta médica andina y fluvial con cadena solar y cuadernos físicos.",
+              "ar": "دعم كل مركز صحي جبلي ونهري بسلاسل تبريد شمسية وسجلات ورقية."
+            },
+            "light": "Fairness",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Preserve Peruvian sol banknotes and physical Lima transit chip cards offline.",
+              "es": "Conservar billetes físicos en soles y tarjetas de tránsito offline en Lima y regiones.",
+              "ar": "الإبقاء على النقد الفعلي بالسول وبطاقات النقل غير المتصلة في ليما والأقاليم."
+            },
+            "light": "Capability",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Include Quechua, Aymara, and Shipibo voice phone lines alongside web health portals.",
+              "es": "Mantener atención telefónica en quechua, aimara y lenguas amazónicas junto a portales web.",
+              "ar": "توفير خطوط هاتفية بالكيتشوا والأيمارا ولغات الأمازون بجانب البوابات الرقمية."
+            },
+            "light": "Clarity",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Equitable engineering in Peru means solar batteries and paper medical books hold just as cleanly at 4,200 meters as on Lima streets.",
+          "es": "Ingeniería justa en Perú significa que baterías solares y libros médicos funcionen igual a 4.200 metros que en Lima.",
+          "ar": "تعني الهندسة المنصفة في بيرو أن تعمل البطاريات الشمسية والدفاتر الطبية بكفاءة عند 4200 متر كما في ليما."
+        },
+        "actionCardTitle": {
+          "en": "Keep family clinic cards, small soles & FM radio ready",
+          "es": "Conserva cartilla médica, soles pequeños y radio a pilas",
+          "ar": "احتفظ بالبطاقة الصحية وفئات السول الصغيرة وراديو البطاريات"
+        },
+        "actionCardStep": {
+          "en": "Keep paper medical records, drinking water, small Peruvian sol notes, and a flashlight/radio in an accessible family quake bag.",
+          "es": "Guarda libreta médica impresa, agua, billetes menores en soles y linterna-radio en tu mochila de emergencia.",
+          "ar": "احفظ الملفات الطبية الورقية والمياه ونقود السول الصغيرة ومصباح الراديو في حقيبة الطوارئ."
+        },
+        "pledgeLabel": {
+          "en": "I'll back solar postas & multilingual health lines",
+          "es": "Apoyaré postas solares y atención en lenguas originarias",
+          "ar": "سأدعم المراكز الشمسية والخطوط متعددة اللغات"
+        },
+        "transcript": {
+          "en": "Equitable engineering in Peru means solar batteries and paper medical books hold just as cleanly at 4,200 meters as on Lima streets.",
+          "es": "Ingeniería justa en Perú significa que baterías solares y libros médicos funcionen igual a 4.200 metros que en Lima.",
+          "ar": "تعني الهندسة المنصفة في بيرو أن تعمل البطاريات الشمسية والدفاتر الطبية بكفاءة عند 4200 متر كما في ليما."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "SENAMHI frost/huayco coordination and INEI rural utility tracking illuminate off-grid needs across departments today.",
+          "es": "Coordinación SENAMHI e informes INEI muestran hoy dónde reforzar energía y salud rural por departamentos.",
+          "ar": "يُبرز تنسيق الأرصاد وإحصاءات الريف اليوم المواقعَ الأشد حاجة لدعم الطاقة والصحة دون شبكة."
+        },
+        "observedMetric": null,
+        "source": "INEI Rural Health & Utility Coverage",
+        "sourceUrl": "https://www.gob.pe/inei",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "INEI Rural Health & Utility Coverage",
+          "url": "https://www.gob.pe/inei",
+          "note": "Mapping high-altitude clinic electricity and connectivity across twenty-four regions."
+        },
+        {
+          "title": "SENAMHI Frost & Huayco Preparedness",
+          "url": "https://www.gob.pe/senamhi",
+          "note": "Alerting mountain road teams and rural postas ahead of landslides and freezes."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Peru civic & scholarly review",
+        "es": "Abierto a revisión cívica en Peru",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Peru"
+      },
+      "status": "review_open"
+    },
+    "epic": {
+      "id": "per-epic",
+      "door": "epic",
+      "icon": "eye",
+      "doorTitle": {
+        "en": "Transformative Powers",
+        "es": "Poderes Transformadores",
+        "ar": "قدرات تحولية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Andean Ayni Terraces & SENAMHI Craft",
+        "es": "Terrazas Ayni andinas y alerta SENAMHI",
+        "ar": "مدرجات الأيني الأنديزية وأرصاد سينامهي"
+      },
+      "chipTitle": {
+        "en": "Empower textile weavers, small mines, farmers, and youth co-ops fairly",
+        "es": "Impulsar tejedoras, agro familiar y jóvenes cooperativistas",
+        "ar": "تمكين النسّاجات والمزارعين والشباب عبر التعاونيات المتكافئة"
+      },
+      "title": {
+        "en": "Ayni Co-op Commons: dignified highland-to-coast skills",
+        "es": "Ayni cooperativo: oficios dignos de sierra a costa",
+        "ar": "مشاع الأيني التعاوني: كفاءات كريمة من الجبال إلى الساحل"
+      },
+      "summary": {
+        "en": "Rapid digital credit scoring, agro-export grading, and retail platforms reshape highland weaver co-ops, urban couriers, and small mines fast.",
+        "es": "Crédito digital, clasificación agraria y plataformas cambian rápido el trabajo de tejedoras, repartidores y comercios.",
+        "ar": "تُبدّل أنظمة الائتمان والفرز التجاري والمنصات ظروف عمل النساجات وسائقي التوصيل والتجارة سريعاً."
+      },
+      "honestyLabel": "Possible soon",
+      "honestyNote": {
+        "en": "Peru holds 4/9 context flags including Decision Agency; honoring Ayni cooperative mutuality in skills & fair pricing shields families cleanly.",
+        "es": "Perú registra 4 de 9 señales incluida Agencia; honrar la reciprocidad Ayni en capacitación y precios protege familias.",
+        "ar": "ترصد بيرو 4 من 9 إشارات تشمل وكالة القرار؛ ويحمي إحياء روح التكافل التعاوني في التدريب والتسعير الأسرَ."
+      },
+      "shadowTag": "Control",
+      "binding": {
+        "primary": "p8_post_labor",
+        "secondary": "governance",
+        "dependencyLabel": {
+          "en": "Community Ayni co-op workshops plus plain Spanish/Quechua appeal rights",
+          "es": "Talleres cooperativos Ayni más apelación clara en español y lenguas originarias",
+          "ar": "ورش تعاونية بروح الأيني مقترنة بحق مراجعة واضح بالإسبانية والكيتشوا"
+        },
+        "safeguardChecklistIdx": 4
+      },
+      "atlasRefs": [
+        "SC-09",
+        "SC-12"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto watches a Puno alpaca-weaving cooperative connect directly with international buyers while keeping price and pattern pricing choices local.",
+          "es": "Toto ve a una cooperativa alpaquera en Puno vender directo al mundo conservando control local sobre precios y diseños.",
+          "ar": "يشاهد توتو تعاونية نسج الألبكة في بونو تتواصل مباشرة مع المشترين مع احتفاظها بقرار الأسعار والنقوش."
+        },
+        "totoLine": {
+          "en": "Toto: Ayni co-ops held pricing & craft pride locally.",
+          "es": "Toto: Cooperativas Ayni cuidaron precios e identidad.",
+          "ar": "توتو: تعاونيات الأيني صانت الأسعار والفخر المحلي."
+        },
+        "transcript": {
+          "en": "Toto watches a Puno alpaca-weaving cooperative connect directly with international buyers while keeping price and pattern pricing choices local.",
+          "es": "Toto ve a una cooperativa alpaquera en Puno vender directo al mundo conservando control local sobre precios y diseños.",
+          "ar": "يشاهد توتو تعاونية نسج الألبكة في بونو تتواصل مباشرة مع المشترين مع احتفاظها بقرار الأسعار والنقوش."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Closed automated delivery metrics and opaque agri-broker prices penalize highland smallholders who lack Spanish/English legalese.",
+          "es": "Métricas cerradas de reparto y precios opacos castigan a productores serranos sin asesoría legal compleja.",
+          "ar": "تُجحف مقاييس المنصات المغلقة وأسعار الوسطاء المبهمة بحق صغار منتجي المرتفعات دون حماية واضحة."
+        },
+        "transcript": {
+          "en": "Closed automated delivery metrics and opaque agri-broker prices penalize highland smallholders who lack Spanish/English legalese.",
+          "es": "Métricas cerradas de reparto y precios opacos castigan a productores serranos sin asesoría legal compleja.",
+          "ar": "تُجحف مقاييس المنصات المغلقة وأسعار الوسطاء المبهمة بحق صغار منتجي المرتفعات دون حماية واضحة."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How can Ayni mutualism shape fair digital markets and clean engineering trades from Cusco to Lima?",
+          "es": "¿Cómo guía el mutualismo Ayni mercados digitales justos y oficios limpios desde Cusco a Lima?",
+          "ar": "كيف يوجّه تكافل الأيني الأسواقَ الرقمية العادلة والمهن الهندسية النظيفة من كوسكو إلى ليما؟"
+        },
+        "transcript": {
+          "en": "How can Ayni mutualism shape fair digital markets and clean engineering trades from Cusco to Lima?",
+          "es": "¿Cómo guía el mutualismo Ayni mercados digitales justos y oficios limpios desde Cusco a Lima?",
+          "ar": "كيف يوجّه تكافل الأيني الأسواقَ الرقمية العادلة والمهن الهندسية النظيفة من كوسكو إلى ليما؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Expand rural technical centers teaching solar Amunas pumps and soil diagnostics.",
+              "es": "Ampliar centros técnicos rurales en bombas solares, siembra de agua y suelos.",
+              "ar": "توسيع المراكز التقنية الريفية لتعليم المضخات الشمسية وحصاد المياه وتشخيص التربة."
+            },
+            "light": "Capability",
+            "shadow": "Power"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Enforce plain Spanish & Quechua explanation rights in credit and platform ratings.",
+              "es": "Exigir explicación sencilla en español y quechua en crédito y calificaciones web.",
+              "ar": "إلزام التفسير المبسط بالإسبانية والكيتشوا في قرارات الائتمان والمنصات."
+            },
+            "light": "Clarity",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Back alpaca, coffee, and cacao cooperatives with direct open export verification.",
+              "es": "Respaldar cooperativas alpaqueras, cafeteras y cacaoteras con trazabilidad abierta.",
+              "ar": "دعم تعاونيات الألبكة والبن والكاكاو بأدوات تحقق وتتبع مفتوحة."
+            },
+            "light": "Fairness",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Bringing ancient Ayni reciprocity into transparent pricing and solar/water training leaves value inside mountain and coast towns.",
+          "es": "Llevar la reciprocidad Ayni a precios claros y formación solar-hídrica mantiene valor en cada comunidad.",
+          "ar": "يُبقي إدخال تكافل الأيني في التسعير الشفاف والتدريب المائي والشمسي القيمةَ داخل القرى والمدن."
+        },
+        "actionCardTitle": {
+          "en": "Review regional economic & rural profiles at INEI",
+          "es": "Consulta estadísticas productivas regionales en gob.pe/inei",
+          "ar": "اطلع على الملفات الإحصائية للإنتاج والأرياف في INEI"
+        },
+        "actionCardStep": {
+          "en": "Compare verified agricultural, artisan, and municipal employment baselines across Peru publicly at gob.pe/inei.",
+          "es": "Consulta estadísticas reales agrarias, artesanales y de empleo por regiones en el portal oficial gob.pe/inei.",
+          "ar": "راجع إحصاءات الزراعة والحرف والعمل الموثقة عبر أقاليم بيرو في gob.pe/inei."
+        },
+        "pledgeLabel": {
+          "en": "I'll back Ayni co-ops & clear multilingual recourse",
+          "es": "Apoyaré cooperativas Ayni y explicaciones claras",
+          "ar": "سأدعم تعاونيات الأيني وحقوق التفسير متعددة اللغات"
+        },
+        "transcript": {
+          "en": "Bringing ancient Ayni reciprocity into transparent pricing and solar/water training leaves value inside mountain and coast towns.",
+          "es": "Llevar la reciprocidad Ayni a precios claros y formación solar-hídrica mantiene valor en cada comunidad.",
+          "ar": "يُبقي إدخال تكافل الأيني في التسعير الشفاف والتدريب المائي والشمسي القيمةَ داخل القرى والمدن."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Possible soon",
+        "reason": {
+          "en": "INEI regional bulletins document smallholder cooperative growth alongside SENAMHI seasonal agro-climate services today.",
+          "es": "Boletines INEI documentan hoy el impulso cooperativo junto a servicios agroclimáticos abiertos del SENAMHI.",
+          "ar": "تُوثق نشرات المعهد القومي للإحصاء اليوم نمو التعاونيات بجانب خدمات الأرصاد الزراعية المفتوحة."
+        },
+        "observedMetric": null,
+        "source": "INEI Cooperative & Agricultural Indicators",
+        "sourceUrl": "https://www.gob.pe/inei",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "INEI Cooperative & Agricultural Indicators",
+          "url": "https://www.gob.pe/inei",
+          "note": "Providing transparent regional metrics empowering farm and artisan associations."
+        },
+        {
+          "title": "SENAMHI Agrometeorological Assistance",
+          "url": "https://www.gob.pe/senamhi",
+          "note": "Delivering open frost, rain, and planting guidance supporting highland co-ops."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Peru civic & scholarly review",
+        "es": "Abierto a revisión cívica en Peru",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Peru"
+      },
+      "status": "review_open"
+    },
+    "movie": {
+      "id": "per-movie",
+      "door": "movie",
+      "icon": "frame",
+      "doorTitle": {
+        "en": "Culture & Creativity",
+        "es": "Cultura y Creatividad",
+        "ar": "الثقافة والإبداع"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Andean Ayni Terraces & SENAMHI Craft",
+        "es": "Terrazas Ayni andinas y alerta SENAMHI",
+        "ar": "مدرجات الأيني الأنديزية وأرصاد سينامهي"
+      },
+      "chipTitle": {
+        "en": "Preserve Quechua, Aymara, Shipibo oral epics & Chavin-to-Inca textiles",
+        "es": "Cuidar quechua, aimara, shipibo y textilería ancestral",
+        "ar": "حفظ ملاحم الكيتشوا والأيمارا والشيبيبو ومنسوجات الأنديز والأمازون"
+      },
+      "title": {
+        "en": "Quipu & Polyphonic Memory: Quechua, Aymara & Amazon",
+        "es": "Quipu y memoria viva: quechua, aimara y selva",
+        "ar": "الكيبو والذاكرة الحية: الكيتشوا والأيمارا والأمازون بأمانة"
+      },
+      "summary": {
+        "en": "Global language models confuse Quechua dialect varieties, alter Amazonian Shipibo Kené geometric motifs uncredited, and invent Andean myths.",
+        "es": "Modelos globales confunden variedades quechuas, copian diseños shipibo Kené sin crédito e inventan mitos andinos.",
+        "ar": "تخلط النماذج العالمية لهجات الكيتشوا وتنسخ نقوش الكيني الأمازونية دون إسناد وتختلق أساطير أنديزية."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Peruvian community stewards and national researchers safeguard living Quechua, Aymara, and 48 Indigenous Amazonian/Andean tongues publicly.",
+        "es": "Comunidades peruanas e investigadores nacionales custodian hoy el quechua, aimara y decenas de lenguas originarias.",
+        "ar": "يرعى أمناء المجتمعات والباحثون الوطنيون اليوم لغات الكيتشوا والأيمارا والعشرات من اللغات المحلية الحية."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "discernment",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "Community-consented linguistic databases anchored in exact INEI ethnic maps",
+          "es": "Bases lingüísticas con permiso comunitario ligadas a mapas reales del INEI",
+          "ar": "قواعد بيانات لغوية بموافقة المجتمعات ومرتبطة بخرائط المعهد القومي للإحصاء"
+        },
+        "safeguardChecklistIdx": 2
+      },
+      "atlasRefs": [
+        "SC-17",
+        "SC-18"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto verifies an Ayacucho Retablo artisan guild's history and a Shipibo herbalist song with explicit family and river attribution.",
+          "es": "Toto verifica la historia de un retablo ayacuchano y un canto medicinal shipibo con atribución familiar y fluvial exacta.",
+          "ar": "يتحقق توتو من تاريخ حرفيي أياكوتشو وأنشودة عشبية أمازونية بإسناد دقيق للعائلة والنهر."
+        },
+        "totoLine": {
+          "en": "Toto: Artisan guilds & native chants credited cleanly.",
+          "es": "Toto: Gremios artesanos y cantos acreditados con rigor.",
+          "ar": "توتو: روابط الحرفيين والأناشيد موثقة بأمانة."
+        },
+        "transcript": {
+          "en": "Toto verifies an Ayacucho Retablo artisan guild's history and a Shipibo herbalist song with explicit family and river attribution.",
+          "es": "Toto verifica la historia de un retablo ayacuchano y un canto medicinal shipibo con atribución familiar y fluvial exacta.",
+          "ar": "يتحقق توتو من تاريخ حرفيي أياكوتشو وأنشودة عشبية أمازونية بإسناد دقيق للعائلة والنهر."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Foreign generative clothing apps reproduce sacred Taquile island weaves and Nazca patterns cleanly stripped of living weavers' consent.",
+          "es": "Apps extranjeras reproducen tejidos sagrados de Taquile y motivos ancestrales sin consentimiento ni beneficio local.",
+          "ar": "تُنتج تطبيقات أجنبية منسوجات جزيرة تاكيلي المقدسة تجارياً دون موافقة أو عائد للنساجين المحليين."
+        },
+        "transcript": {
+          "en": "Foreign generative clothing apps reproduce sacred Taquile island weaves and Nazca patterns cleanly stripped of living weavers' consent.",
+          "es": "Apps extranjeras reproducen tejidos sagrados de Taquile y motivos ancestrales sin consentimiento ni beneficio local.",
+          "ar": "تُنتج تطبيقات أجنبية منسوجات جزيرة تاكيلي المقدسة تجارياً دون موافقة أو عائد للنساجين المحليين."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How can Peru's forty-eight living languages and master weavers guard collective consent in digital spaces?",
+          "es": "¿Cómo protegen las decenas de lenguas peruanas y maestros tejedores su consentimiento colectivo digital?",
+          "ar": "كيف تصون لغات بيرو الحية وخبراء النسيج حقَّ الموافقة الجماعية في الفضاء الرقمي؟"
+        },
+        "transcript": {
+          "en": "How can Peru's forty-eight living languages and master weavers guard collective consent in digital spaces?",
+          "es": "¿Cómo protegen las decenas de lenguas peruanas y maestros tejedores su consentimiento colectivo digital?",
+          "ar": "كيف تصون لغات بيرو الحية وخبراء النسيج حقَّ الموافقة الجماعية في الفضاء الرقمي؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Enforce collective attribution & free prior consent for Shipibo, Quechua, and Taquile art.",
+              "es": "Exigir atribución colectiva y consentimiento previo en arte shipibo, quechua y de Taquile.",
+              "ar": "إلزام الإسناد الجماعي والموافقة الحرة المسبقة لفنون شيبيبو وكيتشوا وتاكيلي."
+            },
+            "light": "Fairness",
+            "shadow": "Control"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Anchor bilingual educational media in accurate regional data from gob.pe/inei.",
+              "es": "Anclar medios educativos bilingües en datos censales y culturales precisos de gob.pe/inei.",
+              "ar": "ترسيخ الوسائط التعليمية ثنائية اللغة في البيانات الدقيقة لـ gob.pe/inei."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Preserve physical woven textile calendars, retablo molds, and community radio tapes.",
+              "es": "Conservar calendarios textiles físicos, moldes de retablo y cintas de radio comunitaria.",
+              "ar": "حفظ تقاويم النسيج المادية والقوالب الحرفية وأشرطة الإذاعات المجتمعية."
+            },
+            "light": "Wisdom",
+            "shadow": "Dependence"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Honoring the collective intellect encoded in Quipu knots and Kené patterns means keeping community consent non-negotiable.",
+          "es": "Honrar la inteligencia colectiva tejida en quipus y diseños Kené exige que el consentimiento comunitario sea irrenunciable.",
+          "ar": "يتطلب تكريم الذكاء الجماعي المنسوج في عقد الكيبو ونقوش الكيني جعلَ موافقة المجتمع مبدأً ثابتاً."
+        },
+        "actionCardTitle": {
+          "en": "Check open language & ethnic census data at INEI",
+          "es": "Consulta censos culturales y lingüísticos reales en gob.pe/inei",
+          "ar": "راجع الإحصاءات الثقافية واللغوية المفتوحة في INEI"
+        },
+        "actionCardStep": {
+          "en": "Explore official Peruvian mother-tongue, cultural heritage, and regional statistics transparently at gob.pe/inei.",
+          "es": "Consulta cifras oficiales de lenguas maternas, identidad y regiones con transparencia en gob.pe/inei.",
+          "ar": "تصفح الإحصاءات الرسمية للغات الأم والتراث الإقليمي بشفافية عبر gob.pe/inei."
+        },
+        "pledgeLabel": {
+          "en": "I'll respect Indigenous weaves & collective consent",
+          "es": "Respetaré tejidos originarios y su consentimiento colectivo",
+          "ar": "سأحترم المنسوجات الأصلية والموافقة الجماعية"
+        },
+        "transcript": {
+          "en": "Honoring the collective intellect encoded in Quipu knots and Kené patterns means keeping community consent non-negotiable.",
+          "es": "Honrar la inteligencia colectiva tejida en quipus y diseños Kené exige que el consentimiento comunitario sea irrenunciable.",
+          "ar": "يتطلب تكريم الذكاء الجماعي المنسوج في عقد الكيبو ونقوش الكيني جعلَ موافقة المجتمع مبدأً ثابتاً."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "INEI national census tables document Peru's vibrant multi-lingual reality across departments supporting bilingual schooling today.",
+          "es": "Tablas censales INEI documentan hoy la riqueza multilingüe de los departamentos respaldando educación intercultural.",
+          "ar": "تُوثق جداول التعداد الوطني اليوم الثراء اللغوي عبر الأقاليم دعماً للتعليم ثنائي اللغة."
+        },
+        "observedMetric": null,
+        "source": "INEI Cultural & Mother-Tongue Census",
+        "sourceUrl": "https://www.gob.pe/inei",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "INEI Cultural & Mother-Tongue Census",
+          "url": "https://www.gob.pe/inei",
+          "note": "Mapping Quechua, Aymara, Ashaninka, Awajun, and Shipibo speaker communities."
+        },
+        {
+          "title": "SENAMHI Bilingual Regional Weather Outreach",
+          "url": "https://www.gob.pe/senamhi",
+          "note": "Translating vital frost and flood alerts cleanly into Quechua and Aymara."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Peru civic & scholarly review",
+        "es": "Abierto a revisión cívica en Peru",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Peru"
+      },
+      "status": "review_open"
+    },
+    "world": {
+      "id": "per-world",
+      "door": "world",
+      "icon": "lamp",
+      "doorTitle": {
+        "en": "Public Good",
+        "es": "Bien Público",
+        "ar": "الصالح العام"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Andean Ayni Terraces & SENAMHI Craft",
+        "es": "Terrazas Ayni andinas y alerta SENAMHI",
+        "ar": "مدرجات الأيني الأنديزية وأرصاد سينامهي"
+      },
+      "chipTitle": {
+        "en": "Protect Andean Amunas water recharge, huayco paths, and Pacific tsunamis",
+        "es": "Recarga Amunas andinas, rutas de huayco y tsunamis",
+        "ar": "حماية قنوات أموناس الجبلية ومسارات الانهيارات الطينية وتسونامي الهادئ"
+      },
+      "title": {
+        "en": "Amunas & Waru-Waru Shield: ancestor hydrology alive",
+        "es": "Amunas y Waru-Waru: hidrología viva frente al clima",
+        "ar": "أموناس ووارو-وارو: هيدرولوجيا الأجداد أمام تقلب المناخ"
+      },
+      "summary": {
+        "en": "Intense Coastal El Niño mudslides (huaycos) slam steep Lima ravines while Altiplano frosts threaten crops and glacier melt shrinks summer rivers.",
+        "es": "Huaycos intensos por El Niño costero bajan por quebradas mientras heladas y retroceso glaciar reducen agua estival.",
+        "ar": "تنحدر السيول الطينية الكثيفة عبر أودية الساحل خلال النينو بينما يقلص انحسار الجليد مياه الصيف."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Peru is actively restoring ancient stone Amunas channels that soak peak mountain rain into underground springs feeding Lima's dry season.",
+        "es": "Perú restaura canales ancestrales Amunas que infiltran lluvia pico en manantiales subterráneos para meses secos.",
+        "ar": "تُعيد بيرو تأهيل قنوات أموناس الحجرية العريقة التي تُسرّب أمطار الذروة للينابيع الجوفية في مواسم الجفاف."
+      },
+      "shadowTag": "Power",
+      "binding": {
+        "primary": "governance",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "Restored Amunas infiltration canals paired with SENAMHI huayco warnings & whistles",
+          "es": "Acequias restauradas Amunas junto a alertas de huayco SENAMHI y vigías vecinales",
+          "ar": "قنوات التسرب المرممة مقترنة بإنذارات السيول الطينية والمراقبين المحليين"
+        },
+        "safeguardChecklistIdx": 3
+      },
+      "atlasRefs": [
+        "SC-19",
+        "SC-21"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto watches Huarochirí elders and engineers reopen stone Amunas ditches above Lima to catch torrential rains before mudslides gather speed.",
+          "es": "Toto ve a comuneros en Huarochirí y técnicos abrir acequias Amunas para absorber lluvias antes de que bajen huaycos.",
+          "ar": "يشاهد توتو شيوخ القرى والمهندسين في هواروشيري يفتحون قنوات أموناس الحجرية لامتصاص الأمطار قبل اشتداد السيول."
+        },
+        "totoLine": {
+          "en": "Toto: Amunas stone ditches recharged springs cleanly.",
+          "es": "Toto: Acequias Amunas recargaron manantiales sin lodo.",
+          "ar": "توتو: قنوات أموناس غذّت الينابيع بنقاء."
+        },
+        "transcript": {
+          "en": "Toto watches Huarochirí elders and engineers reopen stone Amunas ditches above Lima to catch torrential rains before mudslides gather speed.",
+          "es": "Toto ve a comuneros en Huarochirí y técnicos abrir acequias Amunas para absorber lluvias antes de que bajen huaycos.",
+          "ar": "يشاهد توتو شيوخ القرى والمهندسين في هواروشيري يفتحون قنوات أموناس الحجرية لامتصاص الأمطار قبل اشتداد السيول."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Remote ravine sensors fail during mudslides if concrete walls block historical riverbeds or block neighbors from physical siren access.",
+          "es": "Sensores de quebrada fallan bajo el lodo si muros bloquean cauces naturales o dejan a barrios sin sirena física.",
+          "ar": "تتعطل المستشعرات تحت الطين إذا سدت المنشآت مجاري الأودية الطبيعية أو حُرمت الأحياء من الصفارات اليدوية."
+        },
+        "transcript": {
+          "en": "Remote ravine sensors fail during mudslides if concrete walls block historical riverbeds or block neighbors from physical siren access.",
+          "es": "Sensores de quebrada fallan bajo el lodo si muros bloquean cauces naturales o dejan a barrios sin sirena física.",
+          "ar": "تتعطل المستشعرات تحت الطين إذا سدت المنشآت مجاري الأودية الطبيعية أو حُرمت الأحياء من الصفارات اليدوية."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do ancient Amunas water-sowing channels and Waru-Waru beds shield Peru cleanly against drought and huaycos?",
+          "es": "¿Cómo protegen las amunas de siembra hídrica y los waru-waru frente a sequías y huaycos?",
+          "ar": "كيف تحمي قنوات زراعة المياه (أموناس) ومصاطب وارو-وارو بيرو من الجفاف والانهيارات؟"
+        },
+        "transcript": {
+          "en": "How do ancient Amunas water-sowing channels and Waru-Waru beds shield Peru cleanly against drought and huaycos?",
+          "es": "¿Cómo protegen las amunas de siembra hídrica y los waru-waru frente a sequías y huaycos?",
+          "ar": "كيف تحمي قنوات زراعة المياه (أموناس) ومصاطب وارو-وارو بيرو من الجفاف والانهيارات؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Invest in scaling stone Amunas mountain water-harvesting and Waru-Waru terraces.",
+              "es": "Ampliar restauración de canales Amunas de siembra de agua y camellones Waru-Waru.",
+              "ar": "التوسع في ترميم قنوات أموناس لحصاد المياه الجبلي ومصاطب وارو-وارو."
+            },
+            "light": "Foresight",
+            "shadow": "Power"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Keep ravine huayco alert sirens, bridges, and coastal tsunami horns battery-backed.",
+              "es": "Mantener sirenas de huayco en quebradas y tsunamis con baterías autónomas.",
+              "ar": "صيانة صفارات الانهيارات الطينية في الأودية والتسونامي ببطاريات مستقلة."
+            },
+            "light": "Capability",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Broadcast SENAMHI El Niño and frost alerts plainly in Quechua, Aymara, and Spanish.",
+              "es": "Difundir alertas SENAMHI de El Niño y heladas en quechua, aimara y español claro.",
+              "ar": "بث تحذيرات النينو والصقيع بوضوح بالكيتشوا والأيمارا والإسبانية عبر الإذاعة."
+            },
+            "light": "Clarity",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Reviving 1,500-year-old Amunas water recharge right beside SENAMHI Doppler radar proves ancestral craft solves tomorrow's droughts.",
+          "es": "Revivir acequias Amunas de 1.500 años junto al radar SENAMHI prueba que el saber ancestral resuelve sequías futuras.",
+          "ar": "يُثبت إحياء قنوات أموناس الممتدة لـ 1500 عام بجانب رادار الأرصاد أن حكمة الأجداد تحل أزمات المستقبل."
+        },
+        "actionCardTitle": {
+          "en": "Follow El Niño, frost & huayco alerts at SENAMHI",
+          "es": "Consulta alertas de huayco, helada y El Niño en gob.pe/senamhi",
+          "ar": "تابع تحذيرات النينو والصقيع والانهيارات في سينامهي"
+        },
+        "actionCardStep": {
+          "en": "Track regional rain, mountain freezes, and coastal wave advisories directly at gob.pe/senamhi during El Niño seasons.",
+          "es": "Revisa lluvias serranas, heladas y alertas costeras en gob.pe/senamhi durante temporadas de lluvias y frío.",
+          "ar": "راجع نشرات الأمطار الجبلية والصقيع والأمواج مباشرة عبر gob.pe/senamhi."
+        },
+        "pledgeLabel": {
+          "en": "I'll support Amunas water sowing & bilingual alerts",
+          "es": "Apoyaré siembra hídrica Amunas y alertas bilingües",
+          "ar": "سأدعم قنوات أموناس لحصاد المياه والإنذار متعدد اللغات"
+        },
+        "transcript": {
+          "en": "Reviving 1,500-year-old Amunas water recharge right beside SENAMHI Doppler radar proves ancestral craft solves tomorrow's droughts.",
+          "es": "Revivir acequias Amunas de 1.500 años junto al radar SENAMHI prueba que el saber ancestral resuelve sequías futuras.",
+          "ar": "يُثبت إحياء قنوات أموناس الممتدة لـ 1500 عام بجانب رادار الأرصاد أن حكمة الأجداد تحل أزمات المستقبل."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "SENAMHI hydrologists and highland comunidades campesinas collaborate across watersheds keeping water buffers and alerts flowing today.",
+          "es": "Hidrólogos SENAMHI y comunidades campesinas colaboran hoy en cuencas sosteniendo agua y alertas.",
+          "ar": "يتعاون علماء المياه ومجتمعات المرتفعات اليوم في الأحواض لحفظ احتياطي المياه وتدفق الإنذارات."
+        },
+        "observedMetric": null,
+        "source": "SENAMHI Highland & Coastal Warnings",
+        "sourceUrl": "https://www.gob.pe/senamhi",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "SENAMHI Highland & Coastal Warnings",
+          "url": "https://www.gob.pe/senamhi",
+          "note": "Monitoring torrential mountain rains and coastal El Niño warming alerts."
+        },
+        {
+          "title": "INEI Watershed & Rural Infrastructure Baselines",
+          "url": "https://www.gob.pe/inei",
+          "note": "Mapping highland water access guiding community Amunas investments."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Peru civic & scholarly review",
+        "es": "Abierto a revisión cívica en Peru",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Peru"
+      },
+      "status": "review_open"
+    }
+  }
+}

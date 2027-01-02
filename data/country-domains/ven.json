@@ -1,0 +1,971 @@
+{
+  "iso": "VEN",
+  "countryName": "Venezuela",
+  "countryTradition": {
+    "traditionLabel": {
+      "en": "Andean Conucos, Orinoco Llanos & Cuatro Lute",
+      "es": "Conucos andinos, esteros llaneros y cuatro vivo",
+      "ar": "مزارع كونوكو الأنديزية وسهول أورينوكو والكواترو"
+    },
+    "era": "living",
+    "originRegion": {
+      "en": "Venezuela",
+      "es": "Venezuela",
+      "ar": "فنزويلا"
+    },
+    "originNote": {
+      "en": "Venezuela combines Mérida stone-terraced polyculture Conucos, Orinoco Llanos seasonal estero dikes, and cuatro-El Sistema music with INE and WHO.",
+      "es": "Venezuela une conucos andinos en terrazas, esteros estacionales del Orinoco y música del cuatro con datos INE y OMS.",
+      "ar": "تجمع فنزويلا مزارع كونوكو الأنديزية وسهول أورينوكو الموسمية وموسيقى الكواترو مع بيانات المعهد الوطني والصحة."
+    },
+    "sources": [
+      {
+        "title": "National Institute of Statistics Venezuela (INE)",
+        "url": "https://www.ine.gob.ve/",
+        "note": "Publishing state population, demographic, agricultural, and household baselines."
+      },
+      {
+        "title": "WHO Venezuela Health Overview",
+        "url": "https://www.who.int/countries/ven",
+        "note": "Supporting immunization cold chains, malaria care, and rural clinic access."
+      }
+    ]
+  },
+  "domains": {
+    "mysteries": {
+      "id": "ven-mysteries",
+      "door": "mysteries",
+      "icon": "chalkboard",
+      "doorTitle": {
+        "en": "Open Problems",
+        "es": "Problemas Abiertos",
+        "ar": "مشكلات مفتوحة"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Andean Conucos, Orinoco Llanos & Cuatro Lute",
+        "es": "Conucos andinos, esteros llaneros y cuatro vivo",
+        "ar": "مزارع كونوكو الأنديزية وسهول أورينوكو والكواترو"
+      },
+      "chipTitle": {
+        "en": "Verify Orinoco floods, mountain rain & data via INE & WHO",
+        "es": "Validar crecidas del Orinoco, lluvias y datos en INE y OMS",
+        "ar": "التحقق من فيضان أورينوكو وأمطار الجبال عبر الإحصاء وWHO"
+      },
+      "title": {
+        "en": "Orinoco & Andean Valley Physics: real gauges first",
+        "es": "Física del Orinoco y los Andes: medición real",
+        "ar": "فيزياء نهر أورينوكو والأنديز: القياسات أولاً"
+      },
+      "summary": {
+        "en": "Heavy Orinoco-Caroní wet-season swells, steep Ávila and Mérida cloudbursts, and Llanos droughts ask for sober local data.",
+        "es": "Crecidas invernales del Orinoco y Caroní junto a aguaceros andinos y sequías llaneras exigen datos claros.",
+        "ar": "تتطلب فيضانات أورينوكو وكاروني وأمطار جبال الأنديز وجفاف السهول بياناتٍ حوضيةً دقيقةً وموثوقة."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Regional Coverage (1 of 4 baseline pillars tracked in Venezuela); comprehensive empirical readiness scoring awaits testing.",
+        "es": "Cobertura regional (1 de 4 pilares base observados en Venezuela); la nota empírica integral aguarda evaluación.",
+        "ar": "تغطية إقليمية (ركيزة واحدة من أربع في فنزويلا)؛ والتقييم الشامل ينتظر الدراسة الكاملة."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "discernment",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "INE state baselines paired with river-pier & rural clinic checks",
+          "es": "Series estatales de ine.gob.ve junto a vigías fluviales y ambulatorios",
+          "ar": "سلاسل الولايات في ine.gob.ve مقترنةً بمراقبة الأنهار والعيادات"
+        },
+        "safeguardChecklistIdx": 2
+      },
+      "atlasRefs": [
+        "SC-06",
+        "SC-14"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto checks a regional bulletin on ine.gob.ve beside a Ciudad Bolívar boatman watching painted stone steps along the Orinoco.",
+          "es": "Toto consulta una serie regional en ine.gob.ve junto a un barquero observando peldaños pintados del Orinoco.",
+          "ar": "يقرأ توتو نشرة إقليمية في ine.gob.ve بجانب بحارٍ في سيوداد بوليفار يراقب درجات قياس نهر أورينوكو."
+        },
+        "totoLine": {
+          "en": "Toto: INE regional context & Orinoco marks aligned.",
+          "es": "Toto: Cifras del INE y escalas del Orinoco coincidieron.",
+          "ar": "توتو: تطابقت أرقام الإحصاء ومقاييس نهر أورينوكو."
+        },
+        "transcript": {
+          "en": "Toto checks a regional bulletin on ine.gob.ve beside a Ciudad Bolívar boatman watching painted stone steps along the Orinoco.",
+          "es": "Toto consulta una serie regional en ine.gob.ve junto a un barquero observando peldaños pintados del Orinoco.",
+          "ar": "يقرأ توتو نشرة إقليمية في ine.gob.ve بجانب بحارٍ في سيوداد بوليفار يراقب درجات قياس نهر أورينوكو."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Old Vargas slide photos and doctored hydro-dam rumors race across phone chats before families verify primary releases.",
+          "es": "Fotos pasadas de deslaves y falsos rumores de represas corren por chats antes de consultar boletines reales.",
+          "ar": "تنتشر صور الانهيارات القديمة وشائعات السدود المفبركة قبل مراجعة المصادر الرسمية الموثوقة."
+        },
+        "transcript": {
+          "en": "Old Vargas slide photos and doctored hydro-dam rumors race across phone chats before families verify primary releases.",
+          "es": "Fotos pasadas de deslaves y falsos rumores de represas corren por chats antes de consultar boletines reales.",
+          "ar": "تنتشر صور الانهيارات القديمة وشائعات السدود المفبركة قبل مراجعة المصادر الرسمية الموثوقة."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do Ciudad Bolívar port boatmen, Mérida valley farmers, and clinics verify flood and outage reports cleanly?",
+          "es": "¿Cómo verifican barqueros en Bolívar, agricultores de Mérida y clínicas noticias sobre crecidas y servicios?",
+          "ar": "كيف يتحقق ملاحو بوليفار ومزارعو ميريدا والعيادات في فنزويلا من أخبار السيول والخدمات بدقة؟"
+        },
+        "transcript": {
+          "en": "How do Ciudad Bolívar port boatmen, Mérida valley farmers, and clinics verify flood and outage reports cleanly?",
+          "es": "¿Cómo verifican barqueros en Bolívar, agricultores de Mérida y clínicas noticias sobre crecidas y servicios?",
+          "ar": "كيف يتحقق ملاحو بوليفار ومزارعو ميريدا والعيادات في فنزويلا من أخبار السيول والخدمات بدقة؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Cross-verify state demographic, parish, and utility baselines at ine.gob.ve.",
+              "es": "Contrastar cifras estatales de población, parroquias y servicios públicos en ine.gob.ve.",
+              "ar": "مطابقة بيانات الولايات والبلديات للسكان والخدمات في ine.gob.ve."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Check primary clinic readiness, safe drinking water, and malaria prevention via who.int/countries/ven.",
+              "es": "Verificar preparación de ambulatorios, agua segura y control de malaria en who.int/countries/ven.",
+              "ar": "التحقق من جاهزية العيادات ومياه الشرب والوقاية من الملاريا عبر who.int/countries/ven."
+            },
+            "light": "Wisdom",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Preserve local Orinoco stone gauge readers and Andean parish radio alerts along mountain valleys.",
+              "es": "Conservar lectores locales en escalas del Orinoco y radios parroquiales en valles andinos.",
+              "ar": "صون مراقبي مقاييس أورينوكو الحجرية وشبكات الراديو المحلية في أودية الأنديز."
+            },
+            "light": "Foresight",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Uniting INE state series directly with Orinoco stone gauge keepers and WHO health advisories clears rumor noise rapidly.",
+          "es": "Unir series estatales de ine.gob.ve con lectores del Orinoco y guías OMS disipa rumores pronto.",
+          "ar": "يُزيل ربط سلاسل ine.gob.ve بمراقبي أورينوكو ونشرات الصحة ضجيجَ الشائعات سريعاً."
+        },
+        "actionCardTitle": {
+          "en": "Check Venezuela INE tables & WHO clinic guidance",
+          "es": "Consulta datos en ine.gob.ve y salud OMS Venezuela",
+          "ar": "راجع إحصاءات فنزويلا في INE وإرشادات الصحة"
+        },
+        "actionCardStep": {
+          "en": "Review state baselines at ine.gob.ve alongside rural outpatient and safe water guidance on who.int/countries/ven.",
+          "es": "Revisa bases estatales en ine.gob.ve junto a guías sanitarias rurales en who.int/countries/ven.",
+          "ar": "استعرض جداول الولايات في ine.gob.ve مع إرشادات العيادات والمياه في who.int/countries/ven."
+        },
+        "pledgeLabel": {
+          "en": "I'll verify Orinoco & mountain alerts at real sources",
+          "es": "Confirmaré avisos del Orinoco y sierra en fuentes reales",
+          "ar": "سأتحقق من أخبار أورينوكو والجبال من مصادرها الرسمية"
+        },
+        "transcript": {
+          "en": "Uniting INE state series directly with Orinoco stone gauge keepers and WHO health advisories clears rumor noise rapidly.",
+          "es": "Unir series estatales de ine.gob.ve con lectores del Orinoco y guías OMS disipa rumores pronto.",
+          "ar": "يُزيل ربط سلاسل ine.gob.ve بمراقبي أورينوكو ونشرات الصحة ضجيجَ الشائعات سريعاً."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Open INE national releases alongside WHO support for outpatient vaccination and safe rural water guide grounded planning today.",
+          "es": "Publicaciones del INE y apoyo OMS en vacunación y agua rural guían hoy información práctica.",
+          "ar": "تُسند نشرات المعهد الوطني والدعم الصحي للتطعيم والمياه الريفية التخطيطَ الواقعي اليوم."
+        },
+        "observedMetric": null,
+        "source": "National Institute of Statistics (INE)",
+        "sourceUrl": "https://www.ine.gob.ve/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "National Institute of Statistics (INE)",
+          "url": "https://www.ine.gob.ve/",
+          "note": "Publishing state-level population, agriculture, and municipal metrics."
+        },
+        {
+          "title": "WHO Venezuela Health Overview",
+          "url": "https://www.who.int/countries/ven",
+          "note": "Backing rural clinic immunization, safe water, and tropical health care."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Venezuela civic & scholarly review",
+        "es": "Abierto a revisión cívica en Venezuela",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Venezuela"
+      },
+      "status": "review_open"
+    },
+    "gadgets": {
+      "id": "ven-gadgets",
+      "door": "gadgets",
+      "icon": "pocket",
+      "doorTitle": {
+        "en": "Everyday Technologies",
+        "es": "Tecnologías Cotidianas",
+        "ar": "تقنيات يومية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Andean Conucos, Orinoco Llanos & Cuatro Lute",
+        "es": "Conucos andinos, esteros llaneros y cuatro vivo",
+        "ar": "مزارع كونوكو الأنديزية وسهول أورينوكو والكواترو"
+      },
+      "chipTitle": {
+        "en": "Keep clinic solar cold-chains, cash options & water jugs",
+        "es": "Frío solar en ambulatorios, efectivo mixto y agua segura",
+        "ar": "بقاء تبريد العيادات الشمسية والخيارات النقدية ومخزون المياه"
+      },
+      "title": {
+        "en": "Ambulatorio Solar & Mixed Cash: grid outage poise",
+        "es": "Ambulatorios solares y efectivo: calma en cortes",
+        "ar": "شمسية العيادات وتعدد الدفع: ثبات عند الانقطاع"
+      },
+      "summary": {
+        "en": "Instant mobile Pago Móvil clears urban markets rapidly, while frontier Amazonas and Apure towns rely heavily on solar packs.",
+        "es": "Pago Móvil agiliza mercados urbanos, mientras pueblos de Amazonas y Apure precisan fuerte respaldo solar.",
+        "ar": "تُسرّع المدفوعات الهاتفية أسواق المدن، بينما تحتاج بلدات الأمازون وأبوري لدعمٍ شمسيٍّ مستقل."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Outpatient solar battery fridges, dual Bolívar-cash change, printed clinic booklets, and clean home water tanks hold steady across outages.",
+        "es": "Frío solar en ambulatorios, cambio en efectivo Bolívar, cartillas impresas y tanques de agua dan calma.",
+        "ar": "تحفظ ثلاجات العيادات الشمسية وتوفر البوليفار النقدي والسجلات المطبوعة وخزانات المياه استقرار الحياة."
+      },
+      "shadowTag": "Dependence",
+      "binding": {
+        "primary": "t_half",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "Ambulatorio solar cold chains, physical cash reserves, and gravity tanks",
+          "es": "Cadena solar en ambulatorios, efectivo físico y tanques por gravedad",
+          "ar": "تبريد شمسي للعيادات ونقد ورقي وخزانات مياه بالجاذبية"
+        },
+        "safeguardChecklistIdx": 0
+      },
+      "atlasRefs": [
+        "SC-19",
+        "SC-20"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto buys hot maize arepas with small cash notes in Mérida while the local ambulatorio cools vaccines cleanly off rooftop solar.",
+          "es": "Toto compra arepas calientes con efectivo menudo en Mérida mientras el ambulatorio enfría vacunas con su solar.",
+          "ar": "يشترى توتو فطائر الأريبا بأوراق نقدية صغيرة في ميريدا بينما يحفظ المركز الصحي اللقاحات بالطاقة الشمسية."
+        },
+        "totoLine": {
+          "en": "Toto: Solar clinic cooling & cash reserves held calm.",
+          "es": "Toto: Frío solar médico y efectivo sostuvieron bien.",
+          "ar": "توتو: التبريد الشمسي والاحتياطي النقدي عملا بهدوء."
+        },
+        "transcript": {
+          "en": "Toto buys hot maize arepas with small cash notes in Mérida while the local ambulatorio cools vaccines cleanly off rooftop solar.",
+          "es": "Toto compra arepas calientes con efectivo menudo en Mérida mientras el ambulatorio enfría vacunas con su solar.",
+          "ar": "يشترى توتو فطائر الأريبا بأوراق نقدية صغيرة في ميريدا بينما يحفظ المركز الصحي اللقاحات بالطاقة الشمسية."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Cell-dependent Pago Móvil apps pause local groceries and pharmacies whenever transmission blackouts sweep western states.",
+          "es": "Pagos móviles dependientes de red frenan abastos y farmacias cuando un corte afecta estados del oeste.",
+          "ar": "تعطل التطبيقات المعتمدة على الشبكة البقالات والصيدليات متى طالت انقطاعاتُ النقل الولاياتِ الغربية."
+        },
+        "transcript": {
+          "en": "Cell-dependent Pago Móvil apps pause local groceries and pharmacies whenever transmission blackouts sweep western states.",
+          "es": "Pagos móviles dependientes de red frenan abastos y farmacias cuando un corte afecta estados del oeste.",
+          "ar": "تعطل التطبيقات المعتمدة على الشبكة البقالات والصيدليات متى طالت انقطاعاتُ النقل الولاياتِ الغربية."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do towns from Zulia plains to Amazonas riverbanks keep vaccines chilled, water pumped, and groceries moving offline?",
+          "es": "¿Cómo mantienen pueblos del Zulia al río Amazonas vacunas frías, agua y abastos operando sin red?",
+          "ar": "كيف تُبقي البلدات من سهول زوليا إلى ضفاف الأمازون تبريد اللقاحات والمياه والأسواق عاملةً دون شبكة؟"
+        },
+        "transcript": {
+          "en": "How do towns from Zulia plains to Amazonas riverbanks keep vaccines chilled, water pumped, and groceries moving offline?",
+          "es": "¿Cómo mantienen pueblos del Zulia al río Amazonas vacunas frías, agua y abastos operando sin red?",
+          "ar": "كيف تُبقي البلدات من سهول زوليا إلى ضفاف الأمازون تبريد اللقاحات والمياه والأسواق عاملةً دون شبكة؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Equip every rural ambulatorio and island clinic with autonomous solar-battery vaccine storage.",
+              "es": "Dotar cada ambulatorio rural y posta fluvial con almacenamiento solar autónomo para vacunas.",
+              "ar": "تجهيز كل عيادة ريفية ونقطة نهرية بتخزين لقاحات شمسي وبطاريات مستقلة."
+            },
+            "light": "Capability",
+            "shadow": "Control"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Keep small Bolívar banknotes and printed health booklets accepted alongside mobile payments.",
+              "es": "Mantener billetes Bolívar VES y cartillas médicas impresas aceptadas junto a pagos móviles.",
+              "ar": "إبقاء أوراق البوليفار النقدية والملفات الطبية المطبوعة مقبولةً مع الدفع الهاتفي."
+            },
+            "light": "Fairness",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Promote rooftop water storage tanks, ceramic filters, and battery FM town storm radios.",
+              "es": "Conservar tanques domésticos elevados, filtros cerámicos y radios FM comunitarias con pilas.",
+              "ar": "تعزيز خزانات الأسطح ومرشحات الفخار وأجهزة الراديو المجتمعية بالبطاريات."
+            },
+            "light": "Foresight",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Solar-powered ambulatorios paired with physical cash options and home clay-filter tanks shelter families reliably past blackouts.",
+          "es": "Ambulatorios solares junto a efectivo físico y tanques con filtro protegen familias durante cualquier corte.",
+          "ar": "تجمع العيادات الشمسية مع خيارات النقد وخزانات المياه المزودة بمرشحات حمايةً موثوقةً وقت الانقطاع."
+        },
+        "actionCardTitle": {
+          "en": "Keep paper medical card, small cash & stored water",
+          "es": "Guarda cartilla médica impresa, efectivo y agua segura",
+          "ar": "احتفظ بالملف الورقي والنقد الصغير ومخزون الماء"
+        },
+        "actionCardStep": {
+          "en": "Verify outpatient vaccination and water boiling support at who.int/countries/ven alongside utility tables on ine.gob.ve.",
+          "es": "Consulta vacunación clínica y agua segura en who.int/countries/ven junto a tablas en ine.gob.ve.",
+          "ar": "راجع إرشادات التطعيم وسلامة المياه في who.int/countries/ven وجداول الخدمات في ine.gob.ve."
+        },
+        "pledgeLabel": {
+          "en": "I'll back ambulatorio solar & mixed-payment access",
+          "es": "Apoyaré solar en ambulatorios y pagos sin exclusión",
+          "ar": "سأدعم شمسية العيادات وتنوع وسائل الدفع"
+        },
+        "transcript": {
+          "en": "Solar-powered ambulatorios paired with physical cash options and home clay-filter tanks shelter families reliably past blackouts.",
+          "es": "Ambulatorios solares junto a efectivo físico y tanques con filtro protegen familias durante cualquier corte.",
+          "ar": "تجمع العيادات الشمسية مع خيارات النقد وخزانات المياه المزودة بمرشحات حمايةً موثوقةً وقت الانقطاع."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Solar cold-chain upgrades for isolated Amazonas-Orinoco clinics and widespread rooftop tank storage guard daily health today.",
+          "es": "Mejoras solares de frío en clínicas aisladas del Orinoco-Amazonas y tanques vecinales protegen hoy.",
+          "ar": "تحفظ ترقيات التبريد الشمسي للعيادات المعزولة وخزانات الأسطح صحةَ الناس اليوم."
+        },
+        "observedMetric": null,
+        "source": "WHO Venezuela Clinic Solar & Cold Chain",
+        "sourceUrl": "https://www.who.int/countries/ven",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "WHO Venezuela Clinic Solar & Cold Chain",
+          "url": "https://www.who.int/countries/ven",
+          "note": "Supporting solar vaccine fridges and clean rural water nationwide."
+        },
+        {
+          "title": "INE Venezuela Household Utilities",
+          "url": "https://www.ine.gob.ve/",
+          "note": "Tracking regional housing, water, and electricity indicators."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Venezuela civic & scholarly review",
+        "es": "Abierto a revisión cívica en Venezuela",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Venezuela"
+      },
+      "status": "review_open"
+    },
+    "epic": {
+      "id": "ven-epic",
+      "door": "epic",
+      "icon": "eye",
+      "doorTitle": {
+        "en": "Transformative Powers",
+        "es": "Poderes Transformadores",
+        "ar": "قدرات تحولية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Andean Conucos, Orinoco Llanos & Cuatro Lute",
+        "es": "Conucos andinos, esteros llaneros y cuatro vivo",
+        "ar": "مزارع كونوكو الأنديزية وسهول أورينوكو والكواترو"
+      },
+      "chipTitle": {
+        "en": "Connect engineers, Mérida Conuco farmers & cacao co-ops",
+        "es": "Unir ingenieros, conucos andinos y cooperativas de cacao",
+        "ar": "ربط المهندسين ومزارعي الكونوكو وتعاونيات الكاكاو"
+      },
+      "title": {
+        "en": "Chuao Cacao & Andean Conucos: fair local skill",
+        "es": "Cacao de Chuao y conucos andinos: oficio digno",
+        "ar": "كاكاو تشواو ومزارع الكونوكو: مهارات كريمة"
+      },
+      "summary": {
+        "en": "Resourceful university youth in Caracas and Valencia partner with Barlovento-Chuao fine cacao growers and Mérida vegetable terraces.",
+        "es": "Jóvenes técnicos de Caracas y Valencia conviven con cacaoteros de Barlovento-Chuao y cultivos andinos.",
+        "ar": "يتعاون الشباب التقني في كاراكاس وفالنسيا مع مزارعي كاكاو تشواو وبارلوفينتو ومدرجات الخضروات في ميريدا."
+      },
+      "honestyLabel": "Possible soon",
+      "honestyNote": {
+        "en": "Regional Coverage (1 of 4 baseline pillars); clear Spanish-Indigenous appeals and clean solar cacao-coffee crafts help regions.",
+        "es": "Cobertura regional (1 de 4 pilares); revisión clara en español y lenguas originarias más cacao solar elevan regiones.",
+        "ar": "تغطية إقليمية (ركيزة واحدة من أربع)؛ وتدعم المراجعة الواضحة بالإسبانية ولغات الشعوب ومهارات الكاكاو الأقاليم."
+      },
+      "shadowTag": "Control",
+      "binding": {
+        "primary": "p8_post_labor",
+        "secondary": "governance",
+        "dependencyLabel": {
+          "en": "Clear Spanish & Indigenous appeals plus solar cacao-drying & soil care",
+          "es": "Apelación clara en español y lenguas originarias más secado solar de cacao",
+          "ar": "مراجعة واضحة بالإسبانية واللغات الأصلية مع مهارات التجفيف الشمسي للكاكاو"
+        },
+        "safeguardChecklistIdx": 4
+      },
+      "atlasRefs": [
+        "SC-09",
+        "SC-12"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto watches young engineers in Miranda pair raised solar cacao fermenters with fine-aroma family cooperatives.",
+          "es": "Toto ve a jóvenes en Miranda unir fermentadores solares elevados con cooperativas familiares de cacao fino.",
+          "ar": "يشاهد توتو مهندسين شباباً في ميراندا يربطون مخمّرات الكاكاو الشمسية المرتفعة بتعاونيات الأسر المنتجة."
+        },
+        "totoLine": {
+          "en": "Toto: Solar cacao dryers boosted Barlovento quality.",
+          "es": "Toto: Secadores solares elevaron calidad del cacao fino.",
+          "ar": "توتو: رفعت المجففات الشمسية جودةَ كاكاو بارلوفينتو."
+        },
+        "transcript": {
+          "en": "Toto watches young engineers in Miranda pair raised solar cacao fermenters with fine-aroma family cooperatives.",
+          "es": "Toto ve a jóvenes en Miranda unir fermentadores solares elevados con cooperativas familiares de cacao fino.",
+          "ar": "يشاهد توتو مهندسين شباباً في ميراندا يربطون مخمّرات الكاكاو الشمسية المرتفعة بتعاونيات الأسر المنتجة."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Opaque courier-app bans and rigid credit filters lock out urban riders and small growers without clear human explanation.",
+          "es": "Bloqueos automáticos en apps y filtros rígidos excluyen repartidores y pequeños productores sin revisión humana.",
+          "ar": "تُقصي الحظورات الآلية ومرشحات القروض الموصلين وصغار المزارعين دون تفسير بشري واضح."
+        },
+        "transcript": {
+          "en": "Opaque courier-app bans and rigid credit filters lock out urban riders and small growers without clear human explanation.",
+          "es": "Bloqueos automáticos en apps y filtros rígidos excluyen repartidores y pequeños productores sin revisión humana.",
+          "ar": "تُقصي الحظورات الآلية ومرشحات القروض الموصلين وصغار المزارعين دون تفسير بشري واضح."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How can Venezuela unite urban technical talent with Chuao-Barlovento fine cacao, Mérida soil terraces, and Llanos cheese co-ops?",
+          "es": "¿Cómo une Venezuela talento técnico urbano con cacao fino de Chuao-Barlovento, andenes de Mérida y queserías?",
+          "ar": "كيف تصل فنزويلا كفاءاتها التقنية الحضرية بكاكاو تشواو ومدرجات ميريدا وتعاونيات ألبان السهول؟"
+        },
+        "transcript": {
+          "en": "How can Venezuela unite urban technical talent with Chuao-Barlovento fine cacao, Mérida soil terraces, and Llanos cheese co-ops?",
+          "es": "¿Cómo une Venezuela talento técnico urbano con cacao fino de Chuao-Barlovento, andenes de Mérida y queserías?",
+          "ar": "كيف تصل فنزويلا كفاءاتها التقنية الحضرية بكاكاو تشواو ومدرجات ميريدا وتعاونيات ألبان السهول؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Expand vocational craft tracks in solar cacao-coffee drying, drip water, and clean cooling.",
+              "es": "Ampliar formación práctica en secado solar de cacao-café, riego por goteo y frío limpio.",
+              "ar": "توسيع التدريب المهني في التجفيف الشمسي للكاكاو والقهوة والري بالتنقيط والتبريد النظيف."
+            },
+            "light": "Capability",
+            "shadow": "Power"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Enforce readable Spanish and Indigenous-language human review in work apps and farm credit.",
+              "es": "Exigir revisión humana clara en español y lenguas indígenas en apps laborales y microcréditos.",
+              "ar": "إلزام المراجعة البشرية المكتوبة بالإسبانية واللغات الأصلية في التطبيقات والقروض الزراعية."
+            },
+            "light": "Clarity",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Back village fine-cacao, Andean potato, and Quíbor pottery co-ops with open shared ledgers.",
+              "es": "Respaldar cooperativas de cacao fino, papa andina y loza de Quíbor con registros abiertos.",
+              "ar": "دعم تعاونيات الكاكاو الفاخر وبطاطس الأنديز وخزف كويبور بسجلات شفافة."
+            },
+            "light": "Fairness",
+            "shadow": "Truth"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Readable human appeals across Venezuelan regions joined with solar fine-cacao and soil crafts lift rural towns steadily.",
+          "es": "Apelación humana clara junto a cacao fino solar y suelos andinos fortalece con calma cada pueblo rural.",
+          "ar": "يدعم التظلم البشري الواضح مع مهارات الكاكاو الفاخر والتربة الأنديزية المدنَ الريفية بثبات."
+        },
+        "actionCardTitle": {
+          "en": "Support clear work appeals & fine cacao co-ops",
+          "es": "Apoya claridad laboral y cooperativas de cacao y sierra",
+          "ar": "ادعم وضوح التظلم العمالي وتعاونيات الكاكاو والجبال"
+        },
+        "actionCardStep": {
+          "en": "Inspect regional agriculture and workforce counts at ine.gob.ve alongside community health support on who.int/countries/ven.",
+          "es": "Consulta agricultura y empleo regional en ine.gob.ve y apoyo comunitario en who.int/countries/ven.",
+          "ar": "راجع بيانات الزراعة والعمل في ine.gob.ve والدعم المجتمعي في who.int/countries/ven."
+        },
+        "pledgeLabel": {
+          "en": "I'll back readable gig appeals & solar fine cacao",
+          "es": "Apoyaré revisión clara laboral y cooperativas de cacao",
+          "ar": "سأدعم وضوح استئناف العمل وتعاونيات الكاكاو الفاخر"
+        },
+        "transcript": {
+          "en": "Readable human appeals across Venezuelan regions joined with solar fine-cacao and soil crafts lift rural towns steadily.",
+          "es": "Apelación humana clara junto a cacao fino solar y suelos andinos fortalece con calma cada pueblo rural.",
+          "ar": "يدعم التظلم البشري الواضح مع مهارات الكاكاو الفاخر والتربة الأنديزية المدنَ الريفية بثبات."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Possible soon",
+        "reason": {
+          "en": "Chuao-Ocumare artisan cacao guilds, Quíbor clay artisans, and Andean Conuco families sustain prized craft today.",
+          "es": "Gremios de cacao en Chuao-Ocumare, alfareros de Quíbor y conucos andinos sostienen hoy oficio valioso.",
+          "ar": "تحافظ نقابات كاكاو تشواو وأوكوماري وخزافو كويبور ومزارع الكونوكو على حِرَفٍ رفيعة اليوم."
+        },
+        "observedMetric": null,
+        "source": "INE Venezuela Crops & Labor",
+        "sourceUrl": "https://www.ine.gob.ve/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "INE Venezuela Crops & Labor",
+          "url": "https://www.ine.gob.ve/",
+          "note": "Tracking regional cacao, coffee, Andean harvests, and small trade."
+        },
+        {
+          "title": "WHO Venezuela Rural Well-Being",
+          "url": "https://www.who.int/countries/ven",
+          "note": "Supporting farming and artisanal family health access."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Venezuela civic & scholarly review",
+        "es": "Abierto a revisión cívica en Venezuela",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Venezuela"
+      },
+      "status": "review_open"
+    },
+    "movie": {
+      "id": "ven-movie",
+      "door": "movie",
+      "icon": "frame",
+      "doorTitle": {
+        "en": "Culture & Creativity",
+        "es": "Cultura y Creatividad",
+        "ar": "الثقافة والإبداع"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Andean Conucos, Orinoco Llanos & Cuatro Lute",
+        "es": "Conucos andinos, esteros llaneros y cuatro vivo",
+        "ar": "مزارع كونوكو الأنديزية وسهول أورينوكو والكواترو"
+      },
+      "chipTitle": {
+        "en": "Honor Llanero harp-cuatro, Wayuu bags & El Sistema",
+        "es": "Citar arpa-cuatro llanero, mochilas wayú y El Sistema",
+        "ar": "تكريم موسيقى الهارب والكواترو وحقائب الوايو ونظام إل سيستيما"
+      },
+      "title": {
+        "en": "Joropo Llanero, Cuatro & Wayuu Looms: arts named",
+        "es": "Joropo llanero, cuatro y telares wayú: autoría viva",
+        "ar": "جوروبو السهول والكواترو وأنوال الوايو: إبداع موثق"
+      },
+      "summary": {
+        "en": "Youth El Sistema string nuclei harmonize beside vibrant Joropo Llanero harp-cuatro-maracas trios, Wayuu bags, and Yare Devils.",
+        "es": "Núcleos juveniles de El Sistema armonizan junto a tríos de arpa-cuatro-maracas, tejidos wayú y Diablos de Yare.",
+        "ar": "تتناغم أوركسترا الشباب إل سيستيما مع ثلاثيات الهارب والكواترو والماراكاس، ومنسوجات الوايو واحتفالات ياري."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Explicit naming of Carora cuatro luthiers, Wayuu-Pemón-Warao-Ye'kwana makers, and town Joropo guilds stops erasure.",
+        "es": "Citar lutieres de cuatro en Carora, tejedoras wayú, pueblos pemón-warao-ye'kwana y joropos frena plagios.",
+        "ar": "يمنع ذكر صناع الكواترو في كارورا ونساجات الوايو وشعوب بيمون وواراو وييكوانا طمسَ المبدعين."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "governance",
+        "secondary": "discernment",
+        "dependencyLabel": {
+          "en": "Offline Venezuelan & Indigenous primers plus exact guild credits",
+          "es": "Libros venezolanos e indígenas locales junto al crédito a lutieres y pueblos",
+          "ar": "كتب فنزويلية وباللغات الأصلية دون اتصال مع ذكر القرى والصناع"
+        },
+        "safeguardChecklistIdx": 3
+      },
+      "atlasRefs": [
+        "SC-16",
+        "SC-17"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto listens to a Lara Carora luthier test cedar cuatro resonance beside hand-woven Warao moriche palm baskets.",
+          "es": "Toto escucha a un lutier de Carora probar un cuatro de cedro junto a cestas warao de palma moriche tejidas.",
+          "ar": "يستمع توتو لصانع كواترو في كارورا يختبر رنين خشب الأرز بجانب سلال سعف النخيل المنسوجة لشعب واراو."
+        },
+        "totoLine": {
+          "en": "Toto: Carora luthiers, Warao & Wayuu stayed honored.",
+          "es": "Toto: Lutieres de Carora, warao y wayú brillaron.",
+          "ar": "توتو: بقي صناع كارورا وفنانو واراو ووايو مكرمين."
+        },
+        "transcript": {
+          "en": "Toto listens to a Lara Carora luthier test cedar cuatro resonance beside hand-woven Warao moriche palm baskets.",
+          "es": "Toto escucha a un lutier de Carora probar un cuatro de cedro junto a cestas warao de palma moriche tejidas.",
+          "ar": "يستمع توتو لصانع كواترو في كارورا يختبر رنين خشب الأرز بجانب سلال سعف النخيل المنسوجة لشعب واراو."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Audio and design tools remix Joropo bandola rhythms and Wayuu geometric patterns without crediting towns, llaneros, or weavers.",
+          "es": "Motores copian bandola llanera y geometría wayú sin acreditar pueblos, cantores de contrapunteo ni tejedoras.",
+          "ar": "تنسخ أدوات الصوت والتصميم ألحان الباندولا ونقوش الوايو دون ذكر البلدات أو المطربين أو النساجات."
+        },
+        "transcript": {
+          "en": "Audio and design tools remix Joropo bandola rhythms and Wayuu geometric patterns without crediting towns, llaneros, or weavers.",
+          "es": "Motores copian bandola llanera y geometría wayú sin acreditar pueblos, cantores de contrapunteo ni tejedoras.",
+          "ar": "تنسخ أدوات الصوت والتصميم ألحان الباندولا ونقوش الوايو دون ذكر البلدات أو المطربين أو النساجات."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How does Venezuela credit regional Joropo traditions, Carora luthiers, El Sistema music towns, and Indigenous weaves?",
+          "es": "¿Cómo acredita Venezuela sus tradiciones de joropo, lutieres de Carora, núcleos musicales y telares indígenas?",
+          "ar": "كيف تصون فنزويلا تقاليد الجوروبو الإقليمية وصناع الكواترو في كارورا ومدارس الموسيقى ومنسوجات السكان الأصليين؟"
+        },
+        "transcript": {
+          "en": "How does Venezuela credit regional Joropo traditions, Carora luthiers, El Sistema music towns, and Indigenous weaves?",
+          "es": "¿Cómo acredita Venezuela sus tradiciones de joropo, lutieres de Carora, núcleos musicales y telares indígenas?",
+          "ar": "كيف تصون فنزويلا تقاليد الجوروبو الإقليمية وصناع الكواترو في كارورا ومدارس الموسيقى ومنسوجات السكان الأصليين؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Credit exact communities—Carora cuatro, San Francisco de Yare, Barinas joropo, Wayuu, Warao.",
+              "es": "Citar comunidades exactas —cuatro de Carora, Diablos de Yare, joropo llanero, wayú, warao—.",
+              "ar": "ذكر المجتمعات بدقة — كواترو كارورا، ياري، جوروبو باريناس، وايو، واراو."
+            },
+            "light": "Wisdom",
+            "shadow": "Control"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Keep offline Venezuelan poetry, music scores, and Wayuu-Pemón-Warao primers free locally.",
+              "es": "Mantener poesía venezolana, partituras y cartillas wayú, pemón y warao libres sin conexión.",
+              "ar": "حفظ الشعر الفنزويلي والنوتات الموسيقية وكتب الوايو والبيمون والواراو مجاناً دون اتصال."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Preserve town El Sistema youth rehearsals, Carora luthier schools, and curagua weaving guilds.",
+              "es": "Cuidar ensayos locales de El Sistema, escuelas de cuatro en Carora y tejidos de curagua.",
+              "ar": "صون بروفات إل سيستيما بالبلدات ومدارس الكواترو في كارورا ونقابات نسيج الكوراغوا."
+            },
+            "light": "Fairness",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Explicit village, Indigenous-nation, and luthier naming alongside free offline scores honors every Venezuelan note and weave.",
+          "es": "Nombrar pueblos, naciones indígenas y lutieres junto a partituras libres sin conexión honra cada acorde y tejido.",
+          "ar": "يكرّم نسب القرى والشعوب الأصلية وصناع الآلات مع النوتات المفتوحة كلَّ لحنٍ ونسيج."
+        },
+        "actionCardTitle": {
+          "en": "Credit Carora luthiers, Joropo & Indigenous guilds",
+          "es": "Cita lutieres de Carora, joropos y pueblos indígenas",
+          "ar": "انسب التراث لصناع كارورا والجوروبو والشعوب الأصلية"
+        },
+        "actionCardStep": {
+          "en": "Explore cultural demographic diversity at ine.gob.ve alongside community outreach context via who.int/countries/ven.",
+          "es": "Consulta diversidad demográfica en ine.gob.ve y contexto comunitario en who.int/countries/ven.",
+          "ar": "استكشف التنوع السكاني في ine.gob.ve والتواصل المجتمعي في who.int/countries/ven."
+        },
+        "pledgeLabel": {
+          "en": "I'll credit Venezuelan luthiers, Joropo & weavers",
+          "es": "Citaré lutieres venezolanos, joropo y tejedoras",
+          "ar": "سأنسب التراث لصناع الآلات والجوروبو والنساجات"
+        },
+        "transcript": {
+          "en": "Explicit village, Indigenous-nation, and luthier naming alongside free offline scores honors every Venezuelan note and weave.",
+          "es": "Nombrar pueblos, naciones indígenas y lutieres junto a partituras libres sin conexión honra cada acorde y tejido.",
+          "ar": "يكرّم نسب القرى والشعوب الأصلية وصناع الآلات مع النوتات المفتوحة كلَّ لحنٍ ونسيج."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "UNESCO Curagua fiber weaving, Dancing Devils of Yare, El Sistema town nuclei, and Carora workshops nurture living mastery today.",
+          "es": "Tejido de curagua UNESCO, Diablos de Yare, núcleos El Sistema y talleres de Carora cultivan hoy maestría.",
+          "ar": "ترعى نقابات الكوراغوا واحتفالات ياري ومراكز إل سيستيما وورش كارورا هذا الإبداعَ الحي اليوم."
+        },
+        "observedMetric": null,
+        "source": "INE Venezuela Diversity & Education",
+        "sourceUrl": "https://www.ine.gob.ve/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "INE Venezuela Diversity & Education",
+          "url": "https://www.ine.gob.ve/",
+          "note": "Documenting state libraries, schools, and Indigenous peoples."
+        },
+        {
+          "title": "WHO Venezuela Community Engagement",
+          "url": "https://www.who.int/countries/ven",
+          "note": "Partnering across urban parishes, Llanos towns, and Indigenous villages."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Venezuela civic & scholarly review",
+        "es": "Abierto a revisión cívica en Venezuela",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Venezuela"
+      },
+      "status": "review_open"
+    },
+    "world": {
+      "id": "ven-world",
+      "door": "world",
+      "icon": "lamp",
+      "doorTitle": {
+        "en": "Public Good",
+        "es": "Bien Público",
+        "ar": "الصالح العام"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Andean Conucos, Orinoco Llanos & Cuatro Lute",
+        "es": "Conucos andinos, esteros llaneros y cuatro vivo",
+        "ar": "مزارع كونوكو الأنديزية وسهول أورينوكو والكواترو"
+      },
+      "chipTitle": {
+        "en": "Guard Orinoco basin, Andean páramos & Caribbean reefs",
+        "es": "Cuidar cuenca del Orinoco, páramos andinos y arrecifes",
+        "ar": "حماية حوض أورينوكو ومراعي البارامو الأنديزية والشعاب"
+      },
+      "title": {
+        "en": "Andean Páramos & Orinoco Delta: continental shield",
+        "es": "Páramos andinos y delta del Orinoco: escudo de agua",
+        "ar": "البارامو الأنديزي ودلتا أورينوكو: درع المياه القاري"
+      },
+      "summary": {
+        "en": "Velvety frailejón sponges high in Mérida's Sierra Nevada páramos sip mist to feed clear Andean rivers toward the vast Orinoco Delta.",
+        "es": "Esponjas de frailejón en páramos de Mérida captan niebla alimentando ríos claros hacia el gran delta del Orinoco.",
+        "ar": "ترتشف نباتات الفريليخون في مرتفعات البارامو بميريدا الضبابَ لتغذي الأنهار الصافية نحو دلتا أورينوكو الواسعة."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Guarded Mérida frailejón moorlands, seasonal Llanos estero water dikes, and Warao delta mangroves moderate floods and dry months.",
+        "es": "Páramos protegidos de frailejón, esteros llaneros y manglares warao del delta moderan crecidas y sequías.",
+        "ar": "تُخفف مرتفعات البارامو المحمية وحواجز السهول الموسمية ومانغروف دلتا واراو حدة الفيضانات والجفاف."
+      },
+      "shadowTag": "Dependence",
+      "binding": {
+        "primary": "infrastructure",
+        "secondary": "discernment",
+        "dependencyLabel": {
+          "en": "Mérida frailejón páramos, Llanos estero dikes, and Warao delta mangroves",
+          "es": "Páramos de frailejón, módulos llaneros de agua y manglares del delta",
+          "ar": "نباتات البارامو الجبلية وحواجز سهول اللانوس ومانغروف الدلتا"
+        },
+        "safeguardChecklistIdx": 1
+      },
+      "atlasRefs": [
+        "SC-14",
+        "SC-18"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto walks calmly along misty Mérida páramo trails where spongy frailejón leaves drip clean ice-cold water into valley streams.",
+          "es": "Toto camina entre neblina de páramo en Mérida donde hojas esponjosas de frailejón gotean agua limpia al valle.",
+          "ar": "يمشي توتو في ضباب بارامو ميريدا حيث تقطر أوراق الفريليخون الإسفنجية ماءً عذباً نحو جدول الوادي."
+        },
+        "totoLine": {
+          "en": "Toto: Frailejón mist sponges fed valley streams.",
+          "es": "Toto: Frailejones del páramo nutrieron arroyos limpios.",
+          "ar": "توتو: غذّت نباتات البارامو جداول الوادي بصفاء."
+        },
+        "transcript": {
+          "en": "Toto walks calmly along misty Mérida páramo trails where spongy frailejón leaves drip clean ice-cold water into valley streams.",
+          "es": "Toto camina entre neblina de páramo en Mérida donde hojas esponjosas de frailejón gotean agua limpia al valle.",
+          "ar": "يمشي توتو في ضباب بارامو ميريدا حيث تقطر أوراق الفريليخون الإسفنجية ماءً عذباً نحو جدول الوادي."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Plowing high páramo peatlands above tree lines and draining Llanos seasonal ponds dries mountain springs during summer months.",
+          "es": "Arar turberas altas del páramo y drenar esteros llaneros seca manantiales serranos y llanos en verano.",
+          "ar": "يُجفف حرث مستنقعات البارامو العالية وتجفيف برك اللانوس الموسمية ينابيعَ الجبال والسهول في الصيف."
+        },
+        "transcript": {
+          "en": "Plowing high páramo peatlands above tree lines and draining Llanos seasonal ponds dries mountain springs during summer months.",
+          "es": "Arar turberas altas del páramo y drenar esteros llaneros seca manantiales serranos y llanos en verano.",
+          "ar": "يُجفف حرث مستنقعات البارامو العالية وتجفيف برك اللانوس الموسمية ينابيعَ الجبال والسهول في الصيف."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How can Venezuela protect high Mérida-Trujillo páramos, keep Llanos estero ponds balanced, and guard delta mangroves?",
+          "es": "¿Cómo protege Venezuela páramos de Mérida y Trujillo, esteros llaneros y manglares del Orinoco-Morrocoy?",
+          "ar": "كيف تحمي فنزويلا بارامو ميريدا وتروخيو وبرك سهول اللانوس الموسمية ومانغروف الدلتا وموروكوي؟"
+        },
+        "transcript": {
+          "en": "How can Venezuela protect high Mérida-Trujillo páramos, keep Llanos estero ponds balanced, and guard delta mangroves?",
+          "es": "¿Cómo protege Venezuela páramos de Mérida y Trujillo, esteros llaneros y manglares del Orinoco-Morrocoy?",
+          "ar": "كيف تحمي فنزويلا بارامو ميريدا وتروخيو وبرك سهول اللانوس الموسمية ومانغروف الدلتا وموروكوي؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Keep high Andean frailejón páramo peatlands unplowed so cloud mist feeds springs steadily.",
+              "es": "Mantener intactas turberas de frailejón en páramos altos captando niebla para manantiales.",
+              "ar": "إبقاء أراضي الفريليخون المرتفعة بالبارامو دون حرث لتجمع الضباب وتغذي الينابيع باستمرار."
+            },
+            "light": "Foresight",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Defend Morrocoy-Margarita reef mangroves, Orinoco-Warao delta woods, and Llanos flood modules.",
+              "es": "Cuidar manglares de Morrocoy y el delta del Orinoco junto a esteros estacionales en los Llanos.",
+              "ar": "حماية مانغروف موروكوي ودلتا أورينوكو وبرك احتجاز المياه الموسمية في السهول."
+            },
+            "light": "Capability",
+            "shadow": "Speed"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Publish municipal drinking-water and basin health trends openly via INE and WHO.",
+              "es": "Publicar calidad de agua potable municipal y estado de cuencas mediante INE y OMS.",
+              "ar": "نشر تقارير جودة مياه الشرب وحالة الأحواض بشفافية عبر المعهد والصحة."
+            },
+            "light": "Wisdom",
+            "shadow": "Control"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Unplowed Mérida frailejón sponges joined with Llanos seasonal esteros and delta mangroves protect continental freshwaters.",
+          "es": "Páramos intactos de frailejón junto a esteros llaneros y manglares del delta cuidan aguas continentales.",
+          "ar": "يصون الحفاظ على نباتات الفريليخون بالبارامو مع برك السهول ومانغروف الدلتا المياهَ العذبة القارية."
+        },
+        "actionCardTitle": {
+          "en": "Track watershed care & water safety via INE & WHO",
+          "es": "Sigue cuencas en ine.gob.ve y agua segura OMS",
+          "ar": "تابع صون الأحواض وسلامة المياه في فنزويلا"
+        },
+        "actionCardStep": {
+          "en": "Monitor state land and water tables at ine.gob.ve alongside potable water guidance on who.int/countries/ven.",
+          "es": "Consulta agua y tierra estatal en ine.gob.ve junto a guías de agua segura en who.int/countries/ven.",
+          "ar": "راقب جداول الأراضي والمياه في ine.gob.ve وإرشادات سلامة المياه في who.int/countries/ven."
+        },
+        "pledgeLabel": {
+          "en": "I'll back high Andean páramos & Llanos esteros",
+          "es": "Apoyaré páramos andinos intactos y esteros del Llano",
+          "ar": "سأدعم حماية البارامو الأنديزي وبرك سهول اللانوس"
+        },
+        "transcript": {
+          "en": "Unplowed Mérida frailejón sponges joined with Llanos seasonal esteros and delta mangroves protect continental freshwaters.",
+          "es": "Páramos intactos de frailejón junto a esteros llaneros y manglares del delta cuidan aguas continentales.",
+          "ar": "يصون الحفاظ على نباتات الفريليخون بالبارامو مع برك السهول ومانغروف الدلتا المياهَ العذبة القارية."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Sierra Nevada páramo community rangers, Llanos biological stations, and Warao delta stewards sustain great basins today.",
+          "es": "Guardapáramos locales en Sierra Nevada, estaciones llaneras y pueblos warao del delta cuidan cuencas hoy.",
+          "ar": "يحفظ حراس بارامو سييرا نيفادا ومحطات اللانوس وشعب واراو في الدلتا الأحواضَ الكبرى اليوم."
+        },
+        "observedMetric": null,
+        "source": "INE Venezuela Water & Regional Land",
+        "sourceUrl": "https://www.ine.gob.ve/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "INE Venezuela Water & Regional Land",
+          "url": "https://www.ine.gob.ve/",
+          "note": "Reporting state water coverage, parks, and rural populations."
+        },
+        {
+          "title": "WHO Venezuela Water & Health",
+          "url": "https://www.who.int/countries/ven",
+          "note": "Supporting safe village water monitoring and clinic sanitation."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Venezuela civic & scholarly review",
+        "es": "Abierto a revisión cívica en Venezuela",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Venezuela"
+      },
+      "status": "review_open"
+    }
+  }
+}

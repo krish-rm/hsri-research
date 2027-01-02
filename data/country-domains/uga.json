@@ -1,0 +1,976 @@
+{
+  "iso": "UGA",
+  "countryName": "Uganda",
+  "countryTradition": {
+    "traditionLabel": {
+      "en": "Olubugo Barkcloth, Kampala Tech & Bulungi Bwansi",
+      "es": "Corteza Olubugo, innovación Kampala y Bulungi Bwansi",
+      "ar": "نسيج لحاء أولوبوغو وتقنية كمبالا وتعاونيات القرى"
+    },
+    "era": "living",
+    "originRegion": {
+      "en": "Uganda",
+      "es": "Uganda",
+      "ar": "أوغندا"
+    },
+    "originNote": {
+      "en": "Uganda joins Buganda Olubugo mutuba-tree barkcloth craft, Kampala engineering builders, and bulungi bwansi civic works with UBOS, UNMA, and NLU.",
+      "es": "Uganda une corteza vegetal olubugo del árbol mutuba, ingenieros de Kampala y acción cívica bulungi bwansi con UBOS, UNMA y NLU.",
+      "ar": "تجمع أوغندا نسيج لحاء شجر الموتوبا (أولوبوغو) ومهندسي كمبالا والمبادرات المجتمعية مع مكتب الإحصاء والأرصاد والمكتبة الوطنية."
+    },
+    "sources": [
+      {
+        "title": "Uganda Bureau of Statistics (UBOS)",
+        "url": "https://www.ubos.org/",
+        "note": "Publishing national census, district household, agriculture, and economic baselines."
+      },
+      {
+        "title": "Uganda National Meteorological Authority (UNMA)",
+        "url": "https://www.unma.go.ug/",
+        "note": "Issuing district seasonal rainfall, Lake Victoria squall, and flood alerts."
+      },
+      {
+        "title": "National Library of Uganda (NLU)",
+        "url": "https://www.nlu.go.ug/",
+        "note": "Stewarding Ugandan regional literature, community libraries, and linguistic archives."
+      }
+    ]
+  },
+  "domains": {
+    "mysteries": {
+      "id": "uga-mysteries",
+      "door": "mysteries",
+      "icon": "chalkboard",
+      "doorTitle": {
+        "en": "Open Problems",
+        "es": "Problemas Abiertos",
+        "ar": "مشكلات مفتوحة"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Olubugo Barkcloth, Kampala Tech & Bulungi Bwansi",
+        "es": "Corteza Olubugo, innovación Kampala y Bulungi Bwansi",
+        "ar": "نسيج لحاء أولوبوغو وتقنية كمبالا وتعاونيات القرى"
+      },
+      "chipTitle": {
+        "en": "Verify Victoria squalls, Elgon rains & stats via UNMA",
+        "es": "Validar tormentas del Victoria, Elgon y cifras vía UNMA",
+        "ar": "التحقق من عواصف فيكتوريا وأمطار إلغون والإحصاء عبر الأرصاد"
+      },
+      "title": {
+        "en": "Mount Elgon, Kasese & Lake Victoria: gauges first",
+        "es": "Monte Elgon, Kasese y lago Victoria: medición directa",
+        "ar": "جبل إلغون وكاسيسي وبحيرة فيكتوريا: القياس أولاً"
+      },
+      "summary": {
+        "en": "Flash swells down Rwenzori-Kasese rivers and Mount Elgon slopes beside strong Lake Victoria squalls need calm verified alerts.",
+        "es": "Crecidas rápidas desde el Rwenzori-Kasese y laderas del Elgon junto a chubascos en el lago Victoria exigen alertas fiables.",
+        "ar": "تتطلب سيول أنهار روينزوري-كاسيسي ومنحدرات جبل إلغون مع عواصف بحيرة فيكتوريا تنبيهاتٍ علمية وميدانية واضحة."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Regional Coverage (2 of 4 baseline pillars tracked in Uganda); comprehensive empirical readiness awaits testing.",
+        "es": "Cobertura regional (2 de 4 pilares base observados en Uganda); la nota integral aguarda evaluación.",
+        "ar": "تغطية إقليمية (ركيزتان من أربع في أوغندا)؛ والتقييم التجريبي الشامل ينتظر الدراسة الكاملة."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "discernment",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "UNMA weather bulletins paired with UBOS baselines & river staff posts",
+          "es": "Boletines unma.go.ug junto a cifras ubos.org y escalas de ríos",
+          "ar": "نشرات unma.go.ug مع بيانات ubos.org ومقاييس الأنهار والبحيرات"
+        },
+        "safeguardChecklistIdx": 2
+      },
+      "atlasRefs": [
+        "SC-06",
+        "SC-14"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto watches a Mbale sector volunteer match an unma.go.ug seasonal warning with ubos.org district baselines and Lugisu FM news.",
+          "es": "Toto ve en Mbale cotejar un aviso estacional de unma.go.ug con cifras distritales en ubos.org y radio en lugisu.",
+          "ar": "يشاهد توتو متطوعاً في مبالي يطابق تحذيرات unma.go.ug مع بيانات المناطق في ubos.org ونشرة الإذاعة باللوغيسو."
+        },
+        "totoLine": {
+          "en": "Toto: UNMA alert & UBOS district chart matched.",
+          "es": "Toto: Alerta UNMA y tabla UBOS coincidieron.",
+          "ar": "توتو: تطابقت نشرة الأرصاد مع جدول مكتب الإحصاء بوضوح."
+        },
+        "transcript": {
+          "en": "Toto watches a Mbale sector volunteer match an unma.go.ug seasonal warning with ubos.org district baselines and Lugisu FM news.",
+          "es": "Toto ve en Mbale cotejar un aviso estacional de unma.go.ug con cifras distritales en ubos.org y radio en lugisu.",
+          "ar": "يشاهد توتو متطوعاً في مبالي يطابق تحذيرات unma.go.ug مع بيانات المناطق في ubos.org ونشرة الإذاعة باللوغيسو."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Outdated Kasese Nyamwamba flood clips and edited Kampala storm videos travel down chats faster than checking unma.go.tz or unma.go.ug.",
+          "es": "Videos viejos del río Nyamwamba en Kasese y tormentas editadas corren por chats antes de consultar unma.go.ug.",
+          "ar": "تنتشر مقاطع قديمة لفيضان نهر نياموامبا في كاسيسي وعواصف كمبالا قبل مراجعة نشرات unma.go.ug."
+        },
+        "transcript": {
+          "en": "Outdated Kasese Nyamwamba flood clips and edited Kampala storm videos travel down chats faster than checking unma.go.tz or unma.go.ug.",
+          "es": "Videos viejos del río Nyamwamba en Kasese y tormentas editadas corren por chats antes de consultar unma.go.ug.",
+          "ar": "تنتشر مقاطع قديمة لفيضان نهر نياموامبا في كاسيسي وعواصف كمبالا قبل مراجعة نشرات unma.go.ug."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do Lake Victoria fisher boats, Kasese mountain towns, and Gulu grain wards verify heavy storms and public stats cleanly?",
+          "es": "¿Cómo confirman barqueros del lago Victoria, pueblos de Kasese y barrios de Gulu tormentas y cifras sin rumores?",
+          "ar": "كيف تتحقق قوارب بحيرة فيكتوريا وقرى كاسيسي وأحياء غولو من العواصف والأرقام الرسمية دون شائعات؟"
+        },
+        "transcript": {
+          "en": "How do Lake Victoria fisher boats, Kasese mountain towns, and Gulu grain wards verify heavy storms and public stats cleanly?",
+          "es": "¿Cómo confirman barqueros del lago Victoria, pueblos de Kasese y barrios de Gulu tormentas y cifras sin rumores?",
+          "ar": "كيف تتحقق قوارب بحيرة فيكتوريا وقرى كاسيسي وأحياء غولو من العواصف والأرقام الرسمية دون شائعات؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Anchor district rainfall, Lake Victoria gale advisories, and onset dates openly at unma.go.ug.",
+              "es": "Basar lluvias distritales, galernas del lago Victoria e inicio de estación directamente en unma.go.ug.",
+              "ar": "الاعتماد في أمطار المناطق وعواصف بحيرة فيكتوريا ومواعيد المواسم على unma.go.ug."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Cross-verify district household, agricultural, and utility baselines openly at ubos.org.",
+              "es": "Contrastar cifras distritales de hogares, cultivos y servicios abiertamente en ubos.org.",
+              "ar": "مطابقة بيانات الأسر والزراعة والخدمات الأساسية بالمناطق عبر موقع ubos.org."
+            },
+            "light": "Wisdom",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Preserve town radio advisories in Luganda, Runyankole-Rukiga, Luo, Lusoga, Lugisu, and English near piers.",
+              "es": "Conservar avisos radiales en luganda, runyankole, luo, lusoga, lugisu e inglés junto a reglas portuarias.",
+              "ar": "صون النشرات الإذاعية باللوغندا والرونيانكولي واللوو واللوسوغا واللوغيسو والإنجليزية مع مقاييس المراسي."
+            },
+            "light": "Foresight",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "UNMA district forecasts joined with UBOS baselines and multi-language community radio turn flash storm panic into steady planning.",
+          "es": "Pronósticos de unma.go.ug junto a datos ubos.org y radio multilingüe convierten alarmas en prevención calma.",
+          "ar": "يحوّل اقتران توقعات unma.go.ug بجداول ubos.org والإذاعات متعددة اللغات ذعرَ العواصف إلى استعداد هادئ."
+        },
+        "actionCardTitle": {
+          "en": "Check UNMA weather & UBOS district data",
+          "es": "Consulta clima en unma.go.ug y cifras en ubos.org",
+          "ar": "راجع الأرصاد الأوغندية unma.go.ug وإحصاءات UBOS"
+        },
+        "actionCardStep": {
+          "en": "Verify seasonal weather advisories at unma.go.ug alongside district statistics on ubos.org and archives at nlu.go.ug.",
+          "es": "Verifica alertas en unma.go.ug junto a cifras distritales en ubos.org y archivos en nlu.go.ug.",
+          "ar": "تحقق من تنبيهات الطقس في unma.go.ug والإحصاءات في ubos.org وأرشيف المكتبة في nlu.go.ug."
+        },
+        "pledgeLabel": {
+          "en": "I'll verify floods & rains via UNMA & UBOS",
+          "es": "Confirmaré lluvias y cifras vía unma.go.ug y ubos.org",
+          "ar": "سأتحقق من الأمطار والبيانات عبر الأرصاد الأوغندية والإحصاء"
+        },
+        "transcript": {
+          "en": "UNMA district forecasts joined with UBOS baselines and multi-language community radio turn flash storm panic into steady planning.",
+          "es": "Pronósticos de unma.go.ug junto a datos ubos.org y radio multilingüe convierten alarmas en prevención calma.",
+          "ar": "يحوّل اقتران توقعات unma.go.ug بجداول ubos.org والإذاعات متعددة اللغات ذعرَ العواصف إلى استعداد هادئ."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "UNMA forecast desks, UBOS district statisticians, and multi-language Uganda community radio stations serve every region today.",
+          "es": "Mesas de pronóstico UNMA, estadísticos UBOS y radios comunitarias multilingües sirven hoy a cada región.",
+          "ar": "تعمل مكاتب unma.go.ug وإحصائيو ubos.org والإذاعات المجتمعية لخدمة كافة الأقاليم اليوم."
+        },
+        "observedMetric": null,
+        "source": "UNMA Uganda Weather Bulletins",
+        "sourceUrl": "https://www.unma.go.ug/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "UNMA Uganda Weather Bulletins",
+          "url": "https://www.unma.go.ug/",
+          "note": "Issuing seasonal agricultural rain outlooks and Lake Victoria wind cautions."
+        },
+        {
+          "title": "UBOS District Baselines",
+          "url": "https://www.ubos.org/",
+          "note": "Publishing population, agriculture, solar, and living-standard statistics."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Uganda civic & scholarly review",
+        "es": "Abierto a revisión cívica en Uganda",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Uganda"
+      },
+      "status": "review_open"
+    },
+    "gadgets": {
+      "id": "uga-gadgets",
+      "door": "gadgets",
+      "icon": "pocket",
+      "doorTitle": {
+        "en": "Everyday Technologies",
+        "es": "Tecnologías Cotidianas",
+        "ar": "تقنيات يومية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Olubugo Barkcloth, Kampala Tech & Bulungi Bwansi",
+        "es": "Corteza Olubugo, innovación Kampala y Bulungi Bwansi",
+        "ar": "نسيج لحاء أولوبوغو وتقنية كمبالا وتعاونيات القرى"
+      },
+      "chipTitle": {
+        "en": "Keep clinic solar, Shilling cash & earthen water pots",
+        "es": "Solar clínico, efectivo Chelín y tinajas frescas",
+        "ar": "بقاء شمسية العيادات ونقد الشلن وأواني الماء الفخارية"
+      },
+      "title": {
+        "en": "HC-III Solar, UGX Notes & Solar Dryers: steady care",
+        "es": "Solar en centros HC-III, chelines UGX y secado: calma",
+        "ar": "شمسية المراكز الصحية ونقد UGX: ثبات يومي"
+      },
+      "summary": {
+        "en": "Mobile money links Kampala and towns effortlessly, yet Ssese Islands and Karamoja clinics rely on autonomous solar cold rooms.",
+        "es": "Pagos móviles enlazan ciudades, aunque islas Ssese y clínicas en Karamoja confían en cámaras solares autónomas.",
+        "ar": "تربط المحافظ المدن بسلاسة، لكن جزر سيسي وعيادات كاراموجا تعتمد على غرف التبريد الشمسية المستقلة."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Autonomous HC-III health-center solar chillers, Ugandan Shilling notes, printed vaccination cards, and cool clay water jars endure calmly.",
+        "es": "Neveras solares en centros HC-III, billetes UGX, cartillas impresas y cántaros frescos resisten cortes con firmeza.",
+        "ar": "تصمد الثلاجات الشمسية بمراكز HC-III وأوراق الشلن الأوغندي UGX وبطاقات التطعيم الورقية وأواني الفخار دائماً."
+      },
+      "shadowTag": "Dependence",
+      "binding": {
+        "primary": "t_half",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "HC-III solar cold-chains, UGX banknotes & clean clay water filters",
+          "es": "Cadena solar HC-III, billetes UGX y filtros cerámicos de agua",
+          "ar": "تبريد شمسي بمراكز HC-III ونقد UGX ومرشحات مياه خزفية"
+        },
+        "safeguardChecklistIdx": 0
+      },
+      "atlasRefs": [
+        "SC-19",
+        "SC-20"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto watches a Karamoja clinic aide inspect bright solar vaccine gauges beside cool clay water filters and Ugandan Shilling change.",
+          "es": "Toto ve en Karamoja revisar termómetros de una nevera solar clínica junto a filtros cerámicos y billetes UGX.",
+          "ar": "يشاهد توتو مساعداً صحياً في كاراموجا يفحص ثلاجةً شمسية بجانب مرشحات المياه الخزفية وأوراق الشلن الأوغندي."
+        },
+        "totoLine": {
+          "en": "Toto: Karamoja solar cooler & UGX worked cleanly.",
+          "es": "Toto: Nevera solar en Karamoja y efectivo UGX operaron bien.",
+          "ar": "توتو: ثلاجة كاراموجا الشمسية ونقد UGX عملا بسلاسة."
+        },
+        "transcript": {
+          "en": "Toto watches a Karamoja clinic aide inspect bright solar vaccine gauges beside cool clay water filters and Ugandan Shilling change.",
+          "es": "Toto ve en Karamoja revisar termómetros de una nevera solar clínica junto a filtros cerámicos y billetes UGX.",
+          "ar": "يشاهد توتو مساعداً صحياً في كاراموجا يفحص ثلاجةً شمسية بجانب مرشحات المياه الخزفية وأوراق الشلن الأوغندي."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Equatorial storms drop rural power feeders and tower relays across island counties and western tea hills during busy market days.",
+          "es": "Tormentas ecuatoriales tumban líneas rurales y torres entre islas y colinas de té en pleno día de mercado.",
+          "ar": "تسقط العواصف الاستوائية الخطوط والأبراج في الجزر وتلال الشاي الغربية خلال أيام الأسواق المزدحمة."
+        },
+        "transcript": {
+          "en": "Equatorial storms drop rural power feeders and tower relays across island counties and western tea hills during busy market days.",
+          "es": "Tormentas ecuatoriales tumban líneas rurales y torres entre islas y colinas de té en pleno día de mercado.",
+          "ar": "تسقط العواصف الاستوائية الخطوط والأبراج في الجزر وتلال الشاي الغربية خلال أيام الأسواق المزدحمة."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do Ssese Island health posts, Moroto clinics, and West Nile markets hold cooling and trade steady off-grid?",
+          "es": "¿Cómo sostienen postas de islas Ssese, clínicas de Moroto y mercados del Nilo Occidental frío y pagos sin red?",
+          "ar": "كيف تحفظ مراكز جزر سيسي وعيادات موروتو وأسواق غرب النيل التبريد والتجارة بثبات دون شبكة؟"
+        },
+        "transcript": {
+          "en": "How do Ssese Island health posts, Moroto clinics, and West Nile markets hold cooling and trade steady off-grid?",
+          "es": "¿Cómo sostienen postas de islas Ssese, clínicas de Moroto y mercados del Nilo Occidental frío y pagos sin red?",
+          "ar": "كيف تحفظ مراكز جزر سيسي وعيادات موروتو وأسواق غرب النيل التبريد والتجارة بثبات دون شبكة؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Equip every rural HC-III health center and Ssese Island clinic with autonomous solar vaccine cold rooms.",
+              "es": "Equipar cada centro rural HC-III y posta de islas Ssese con cámaras solares autónomas de vacunas.",
+              "ar": "تجهيز كل مركز صحي ريفي HC-III وعيادات جزر سيسي بغرف تبريد شمسية مستقلة."
+            },
+            "light": "Capability",
+            "shadow": "Control"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Keep Ugandan Shilling (UGX) banknotes and printed child-health books accepted alongside mobile wallets.",
+              "es": "Mantener billetes de Chelín UGX y cartillas pediátricas impresas aceptados junto a billeteras móviles.",
+              "ar": "إبقاء أوراق الشلن الأوغندي UGX ودفاتر صحة الأطفال الورقية مقبولةً بجانب المحافظ الهاتفية."
+            },
+            "light": "Fairness",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Promote Ugandan clay ceramic water filters, solar fruit-matoke dryers, and battery community FM radios.",
+              "es": "Fomentar filtros cerámicos ugandeses de agua, secadores solares de fruta-matoke y radios FM con pilas.",
+              "ar": "تعزيز مرشحات المياه الفخارية المحلية ومجففات الفواكه والماتوكي الشمسية وأجهزة الراديو بالبطاريات."
+            },
+            "light": "Foresight",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Solar HC-III health chillers paired with Ugandan Shilling notes and ceramic water filters shield islands and dry plains alike.",
+          "es": "Frío solar HC-III junto a billetes UGX y filtros cerámicos protegen islas lacustres y llanuras secas.",
+          "ar": "يصون التبريد الشمسي بمراكز HC-III مع أوراق الشلن ومرشحات المياه الخزفية الجزرَ والسهول الجافة."
+        },
+        "actionCardTitle": {
+          "en": "Keep paper card, UGX cash & ceramic filter",
+          "es": "Conserva cartilla impresa, efectivo UGX y filtro cerámico",
+          "ar": "احتفظ بالبطاقة الورقية ونقد UGX والمرشح الخزفي"
+        },
+        "actionCardStep": {
+          "en": "Explore household off-grid energy and water figures at ubos.org alongside weather seasons on unma.go.ug.",
+          "es": "Consulta energía rural y agua en ubos.org junto a estaciones de lluvia en unma.go.ug.",
+          "ar": "استكشف بيانات الطاقة والمياه الريفية في ubos.org والتوقعات الموسمية في unma.go.ug."
+        },
+        "pledgeLabel": {
+          "en": "I'll back autonomous HC-III solar & UGX cash access",
+          "es": "Apoyaré solar HC-III autónomo y acceso mixto en UGX",
+          "ar": "سأدعم شمسية مراكز HC-III وتكامل النقد والهاتف"
+        },
+        "transcript": {
+          "en": "Solar HC-III health chillers paired with Ugandan Shilling notes and ceramic water filters shield islands and dry plains alike.",
+          "es": "Frío solar HC-III junto a billetes UGX y filtros cerámicos protegen islas lacustres y llanuras secas.",
+          "ar": "يصون التبريد الشمسي بمراكز HC-III مع أوراق الشلن ومرشحات المياه الخزفية الجزرَ والسهول الجافة."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Off-grid HC-III solar health clinics, locally crafted Kampala ceramic water filters, and cash-plus-mobile stalls serve Uganda today.",
+          "es": "Clínicas solares HC-III, filtros cerámicos de Kampala y puestos mixtos con UGX sirven hoy en el país.",
+          "ar": "تعمل مراكز HC-III الشمسية ومرشحات كمبالا الفخارية وأسواق النقد والهاتف في أرجاء أوغندا اليوم."
+        },
+        "observedMetric": null,
+        "source": "UBOS Uganda Energy & Services",
+        "sourceUrl": "https://www.ubos.org/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "UBOS Uganda Energy & Services",
+          "url": "https://www.ubos.org/",
+          "note": "Tracking rural solar energy, clean water access, and clinic infrastructure."
+        },
+        {
+          "title": "UNMA Uganda Storm Preparedness",
+          "url": "https://www.unma.go.ug/",
+          "note": "Alerting island and highland towns ahead of severe convective squalls."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Uganda civic & scholarly review",
+        "es": "Abierto a revisión cívica en Uganda",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Uganda"
+      },
+      "status": "review_open"
+    },
+    "epic": {
+      "id": "uga-epic",
+      "door": "epic",
+      "icon": "eye",
+      "doorTitle": {
+        "en": "Transformative Powers",
+        "es": "Poderes Transformadores",
+        "ar": "قدرات تحولية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Olubugo Barkcloth, Kampala Tech & Bulungi Bwansi",
+        "es": "Corteza Olubugo, innovación Kampala y Bulungi Bwansi",
+        "ar": "نسيج لحاء أولوبوغو وتقنية كمبالا وتعاونيات القرى"
+      },
+      "chipTitle": {
+        "en": "Connect Kampala-Makerere devs, coffee & shea co-ops",
+        "es": "Unir innovadores de Kampala-Makerere, café y karité",
+        "ar": "ربط مطوري كمبالا وماكيريري وتعاونيات القهوة والشيا"
+      },
+      "title": {
+        "en": "Makerere Builders, Rwenzori Coffee & Nilotica: lift",
+        "es": "Ingenieros de Makerere, café del Rwenzori y karité: alza",
+        "ar": "مبتكرو ماكيريري وقهوة روينزوري وشيا الشمال: نمو عادل"
+      },
+      "summary": {
+        "en": "Makerere-Kampala agricultural engineers and fintech builders connect with Rwenzori Arabica growers and Lira *nilotica* shea women.",
+        "es": "Ingenieros agrarios y digitales de Makerere-Kampala colaboran con cafetaleros del Rwenzori y mujeres del karité nilotica.",
+        "ar": "يتعاون مهندسو الزراعة والبرمجة في ماكيريري وكمبالا مع مزارعي قهوة روينزوري ونساء زبدة الشيا في ليرا."
+      },
+      "honestyLabel": "Possible soon",
+      "honestyNote": {
+        "en": "Regional Coverage (2 of 4 baseline pillars); clear multi-language appeals and solar agro-cooling raise smallholder income.",
+        "es": "Cobertura regional (2 de 4 pilares); apelación clara multilingüe y frío solar agrícola elevan ingresos.",
+        "ar": "تغطية إقليمية (ركيزتان من أربع)؛ وتدعم مراجعة التظلم باللغات المحلية والتبريد الشمسي دخلَ المزارعين."
+      },
+      "shadowTag": "Control",
+      "binding": {
+        "primary": "p8_post_labor",
+        "secondary": "governance",
+        "dependencyLabel": {
+          "en": "Clear Luganda-Runyankole-Luo-English appeals plus solar cold tech",
+          "es": "Apelación clara en luganda, runyankole, luo e inglés más frío solar",
+          "ar": "مراجعة واضحة باللوغندا والرونيانكولي واللوو والإنجليزية مع تقنية التبريد الشمسي"
+        },
+        "safeguardChecklistIdx": 4
+      },
+      "atlasRefs": [
+        "SC-09",
+        "SC-12"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto watches a Lira women cooperative press soft creamy *nilotica* shea butter off solar power with transparent scale printouts.",
+          "es": "Toto ve en Lira a una cooperativa femenina extraer crema suave de karité nilotica con energía solar y boletas claras.",
+          "ar": "يشاهد توتو تعاونيةً نسائية في ليرا يعصرن زبدة الشيا النيلية بالطاقة الشمسية مع وصولات وزنٍ واضحة ومقروءة."
+        },
+        "totoLine": {
+          "en": "Toto: Solar nilotica press & clear slip empowered co-op.",
+          "es": "Toto: Prensa solar nilotica y boleta clara empoderaron socias.",
+          "ar": "توتو: مكّنت المعصرة الشمسية والوصولات الواضحة تعاونيةَ النساء."
+        },
+        "transcript": {
+          "en": "Toto watches a Lira women cooperative press soft creamy *nilotica* shea butter off solar power with transparent scale printouts.",
+          "es": "Toto ve en Lira a una cooperativa femenina extraer crema suave de karité nilotica con energía solar y boletas claras.",
+          "ar": "يشاهد توتو تعاونيةً نسائية في ليرا يعصرن زبدة الشيا النيلية بالطاقة الشمسية مع وصولات وزنٍ واضحة ومقروءة."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Opaque delivery-app locks and unexplainable mobile loan scoring shut out boda-boda riders and women SACCOs without human appeal.",
+          "es": "Bloqueos opacos en apps y puntajes cerrados excluyen motoristas boda-boda y grupos SACCO sin apelación humana.",
+          "ar": "يُقصي الحظر التطبيقي ومرشحات القروض المغلقة سائقي البودا بودا وجمعيات النساء دون مراجعةٍ بشرية واضحة."
+        },
+        "transcript": {
+          "en": "Opaque delivery-app locks and unexplainable mobile loan scoring shut out boda-boda riders and women SACCOs without human appeal.",
+          "es": "Bloqueos opacos en apps y puntajes cerrados excluyen motoristas boda-boda y grupos SACCO sin apelación humana.",
+          "ar": "يُقصي الحظر التطبيقي ومرشحات القروض المغلقة سائقي البودا بودا وجمعيات النساء دون مراجعةٍ بشرية واضحة."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How can Uganda connect Makerere hardware labs with Kasese-Bugisu coffee stations, northern nilotica shea, and readable SACCOs?",
+          "es": "¿Cómo enlaza Uganda laboratorios de Makerere con café de Kasese-Bugisu, karité del norte y SACCO legibles?",
+          "ar": "كيف تصل أوغندا مختبرات ماكيريري بمحطات قهوة كاسيسي وبوغيسو وشيا الشمال وجمعيات إقراضٍ واضحة؟"
+        },
+        "transcript": {
+          "en": "How can Uganda connect Makerere hardware labs with Kasese-Bugisu coffee stations, northern nilotica shea, and readable SACCOs?",
+          "es": "¿Cómo enlaza Uganda laboratorios de Makerere con café de Kasese-Bugisu, karité del norte y SACCO legibles?",
+          "ar": "كيف تصل أوغندا مختبرات ماكيريري بمحطات قهوة كاسيسي وبوغيسو وشيا الشمال وجمعيات إقراضٍ واضحة؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Expand vocational engineering in solar milk-and-fish chillers, clean coffee washing, and *nilotica* pressing.",
+              "es": "Ampliar formación en enfriadores solares lácteos-pesqueros, lavado limpio de café y prensado nilotica.",
+              "ar": "توسيع التدريب الهندسي في مبردات الحليب والأسماك الشمسية وغسل البن وعصر الشيا النيلية."
+            },
+            "light": "Capability",
+            "shadow": "Power"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Require readable Luganda, Runyankole, Luo, Lusoga, Ateso, and English appeals in gig apps and SACCOs.",
+              "es": "Exigir apelación legible en luganda, runyankole, luo, lusoga, ateso e inglés en apps y cooperativas SACCO.",
+              "ar": "إلزام مسارات تظلم مقروءة باللوغندا والرونيانكولي واللوو واللوسوغا والأتيسو والإنجليزية في المنصات والقروض."
+            },
+            "light": "Clarity",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Back women *nilotica* shea, Bugisu-Rwenzori coffee, and Luweero vanilla collectives with open receipts.",
+              "es": "Respaldar cooperativas femeninas de karité nilotica, café Bugisu-Rwenzori y vainilla con recibos abiertos.",
+              "ar": "دعم تعاونيات النساء في الشيا النيلية وبن بوغيسو وروينزوري وفانيلا لوويرو بوصولات مفتوحة."
+            },
+            "light": "Fairness",
+            "shadow": "Truth"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Makerere rural cold-tech joined with readable multi-language SACCO appeals strengthens both city boda riders and upcountry harvests.",
+          "es": "Frío rural de Makerere junto a reglas SACCO en lenguas locales fortalece repartidores urbanos y cosechas rurales.",
+          "ar": "يقوّي اقتران تقنيات ماكيريري الريفية بوضوح قواعد القروض المحلية مداخيلَ المدن والحصاد معاً."
+        },
+        "actionCardTitle": {
+          "en": "Back Makerere agro-solar & clear SACCO appeals",
+          "es": "Apoya agro-solar Makerere y apelación SACCO clara",
+          "ar": "ادعم تقنيات ماكيريري الزراعية ووضوح قروض التعاونيات"
+        },
+        "actionCardStep": {
+          "en": "Explore national crops, youth enterprise, and workforce stats at ubos.org alongside seasonal rains on unma.go.ug.",
+          "es": "Consulta cultivos, empleo juvenil y empresas en ubos.org junto a lluvias en unma.go.ug.",
+          "ar": "استكشف بيانات المحاصيل ومشاريع الشباب والعمل في ubos.org والتوقعات الموسمية في unma.go.ug."
+        },
+        "pledgeLabel": {
+          "en": "I'll back solar nilotica guilds & readable SACCO rules",
+          "es": "Apoyaré gremios solares nilotica y reglas SACCO claras",
+          "ar": "سأدعم نقابات الشيا الشمسية ووضوح قروض التعاونيات"
+        },
+        "transcript": {
+          "en": "Makerere rural cold-tech joined with readable multi-language SACCO appeals strengthens both city boda riders and upcountry harvests.",
+          "es": "Frío rural de Makerere junto a reglas SACCO en lenguas locales fortalece repartidores urbanos y cosechas rurales.",
+          "ar": "يقوّي اقتران تقنيات ماكيريري الريفية بوضوح قواعد القروض المحلية مداخيلَ المدن والحصاد معاً."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Possible soon",
+        "reason": {
+          "en": "Makerere youth engineering labs, Mbale-Kasese coffee cooperatives, and Northern women shea-butter associations thrive today.",
+          "es": "Laboratorios juveniles de Makerere, cooperativas de café en Mbale-Kasese y asociaciones de karité florecen hoy.",
+          "ar": "تعمل مختبرات ماكيريري الشبابية وتعاونيات قهوة مبالي وكاسيسي وجمعيات زبدة الشيا بالشمال بنشاط اليوم."
+        },
+        "observedMetric": null,
+        "source": "UBOS Uganda Agriculture & SMEs",
+        "sourceUrl": "https://www.ubos.org/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "UBOS Uganda Agriculture & SMEs",
+          "url": "https://www.ubos.org/",
+          "note": "Documenting regional coffee, shea, dairy output, and cooperative growth."
+        },
+        {
+          "title": "UNMA Uganda Agro-Weather",
+          "url": "https://www.unma.go.ug/",
+          "note": "Guiding post-harvest solar drying across northern and mountain districts."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Uganda civic & scholarly review",
+        "es": "Abierto a revisión cívica en Uganda",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Uganda"
+      },
+      "status": "review_open"
+    },
+    "movie": {
+      "id": "uga-movie",
+      "door": "movie",
+      "icon": "frame",
+      "doorTitle": {
+        "en": "Culture & Creativity",
+        "es": "Cultura y Creatividad",
+        "ar": "الثقافة والإبداع"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Olubugo Barkcloth, Kampala Tech & Bulungi Bwansi",
+        "es": "Corteza Olubugo, innovación Kampala y Bulungi Bwansi",
+        "ar": "نسيج لحاء أولوبوغو وتقنية كمبالا وتعاونيات القرى"
+      },
+      "chipTitle": {
+        "en": "Credit *Olubugo* barkcloth, *Adungu* & NLU books",
+        "es": "Citar corteza Olubugo, arpa Adungu y archivos NLU",
+        "ar": "نسبة نسيج أولوبوغو وقيثارة أدونغو ومكتبة أوغندا لأهلها"
+      },
+      "title": {
+        "en": "*Olubugo* Barkcloth, *Adungu* & NLU Literature: kept",
+        "es": "Corteza Olubugo, arpa Adungu y literatura NLU: cita",
+        "ar": "لحاء أولوبوغو وقيثارة أدونغو وأدب المكتبة: توثيق"
+      },
+      "summary": {
+        "en": "UNESCO-honored *Olubugo* beaten mutuba barkcloth craft, Alur *Adungu* bow harps, and Uganda's National Library unite 50+ tongues.",
+        "es": "La corteza batida olubugo del mutuba, el arpa adungu alur y la Biblioteca Nacional NLU unen más de 50 lenguas.",
+        "ar": "تجمع حرفة طرق لحاء الموتوبا (أولوبوغو) وقيثارة أدونغو الآلورية والمكتبة الوطنية الأوغندية أكثر من خمسين لغةٍ حية."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Explicit naming of Masaka-Bukomansimbi *Olubugo* barkcloth makers, Nebbi *Adungu* luthiers, and NLU authors prevents flat copying.",
+        "es": "Citar artesanos olubugo de Masaka-Bukomansimbi, lutieres adungu de Nebbi y autores de nlu.go.ug evita copias planas.",
+        "ar": "يمنع ذكر صناع أولوبوغو في ماساكا وبوكومانسيمبي وصانعي أدونغو في نيبي ومؤلفي nlu.go.ug النسخَ المبتور."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "governance",
+        "secondary": "discernment",
+        "dependencyLabel": {
+          "en": "NLU digital & community bookshops plus exact town guild citations",
+          "es": "Bibliotecas abiertas nlu.go.ug junto a cita exacta de gremios y pueblos",
+          "ar": "المكتبة الوطنية nlu.go.ug مع كتب مفتوحة ونسبة القرى والنقابات بدقة"
+        },
+        "safeguardChecklistIdx": 3
+      },
+      "atlasRefs": [
+        "SC-16",
+        "SC-17"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto watches a Bukomansimbi artisan mallet reddish *mutuba* bark evenly beside a youth librarian cataloguing Luganda books at NLU.",
+          "es": "Toto ve en Bukomansimbi batir corteza mutuba rojiza junto a una bibliotecaria que cataloga libros en luganda para la NLU.",
+          "ar": "يشاهد توتو حرفياً في بوكومانسيمبي يطرق لحاء شجرة الموتوبا المحمر بجانب أمينة مكتبة تفهرس كتب اللوغندا في nlu.go.ug."
+        },
+        "totoLine": {
+          "en": "Toto: Bukomansimbi Olubugo guild & NLU cited cleanly.",
+          "es": "Toto: Gremio Olubugo de Bukomansimbi y NLU citados.",
+          "ar": "توتو: حُفظ توثيق نقابة أولوبوغو وأرشيف المكتبة الوطنية."
+        },
+        "transcript": {
+          "en": "Toto watches a Bukomansimbi artisan mallet reddish *mutuba* bark evenly beside a youth librarian cataloguing Luganda books at NLU.",
+          "es": "Toto ve en Bukomansimbi batir corteza mutuba rojiza junto a una bibliotecaria que cataloga libros en luganda para la NLU.",
+          "ar": "يشاهد توتو حرفياً في بوكومانسيمبي يطرق لحاء شجرة الموتوبا المحمر بجانب أمينة مكتبة تفهرس كتب اللوغندا في nlu.go.ug."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Generative art engines imitate warm terracotta *Olubugo* bark textures and *Adungu* melodies while dropping towns and Ugandan tongues.",
+          "es": "Modelos imitan texturas terracota olubugo y melodías adungu omitiendo pueblos artesanos y lenguas ugandesas.",
+          "ar": "تنسخ الأدوات ملمس لحاء أولوبوغو وألحان أدونغو دون ذكر بوكومانسيمبي أو نيبي أو اللغات الأوغندية."
+        },
+        "transcript": {
+          "en": "Generative art engines imitate warm terracotta *Olubugo* bark textures and *Adungu* melodies while dropping towns and Ugandan tongues.",
+          "es": "Modelos imitan texturas terracota olubugo y melodías adungu omitiendo pueblos artesanos y lenguas ugandesas.",
+          "ar": "تنسخ الأدوات ملمس لحاء أولوبوغو وألحان أدونغو دون ذكر بوكومانسيمبي أو نيبي أو اللغات الأوغندية."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How does Uganda safeguard Bukomansimbi *Olubugo* barkcloth craft, *Adungu*-and-*Amadinda* music, and 50+ NLU-archived languages?",
+          "es": "¿Cómo protege Uganda corteza olubugo de Bukomansimbi, música adungu y amadinda y más de 50 lenguas en la NLU?",
+          "ar": "كيف تصون أوغندا نسيج أولوبوغو وموسيقى أدونغو وأماديندا وأكثر من ٥٠ لغةً محفوظةً بالمكتبة الوطنية؟"
+        },
+        "transcript": {
+          "en": "How does Uganda safeguard Bukomansimbi *Olubugo* barkcloth craft, *Adungu*-and-*Amadinda* music, and 50+ NLU-archived languages?",
+          "es": "¿Cómo protege Uganda corteza olubugo de Bukomansimbi, música adungu y amadinda y más de 50 lenguas en la NLU?",
+          "ar": "كيف تصون أوغندا نسيج أولوبوغو وموسيقى أدونغو وأماديندا وأكثر من ٥٠ لغةً محفوظةً بالمكتبة الوطنية؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Credit exact traditions and towns—Bukomansimbi-Masaka Olubugo, Nebbi Adungu, Busoga xylophones, Toro craft.",
+              "es": "Citar pueblos y tradiciones —olubugo Bukomansimbi-Masaka, adungu de Nebbi, xilófonos busoga, talla toro—.",
+              "ar": "ذكر البلدات والتقاليد بدقة — أولوبوغو ماساكا، أدونغو نيبي، إكسيليفون بوسوغا، وحرف تورو."
+            },
+            "light": "Wisdom",
+            "shadow": "Control"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Keep NLU offline reading packs accessible across Luganda, Runyankole-Rukiga, Luo, Lusoga, Ateso, and English.",
+              "es": "Mantener lotes de lectura NLU sin conexión en luganda, runyankole, luo, lusoga, ateso e inglés.",
+              "ar": "حفظ حزم القراءة للمكتبة الوطنية دون اتصال باللوغندا والرونيانكولي واللوو واللوسوغا والأتيسو والإنجليزية."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Preserve village *mutuba* bark-fig tree nurseries, district NLU libraries, and youth oral storytellers.",
+              "es": "Cuidar viveros comunales de árboles mutuba, bibliotecas distritales NLU y narración oral juvenil.",
+              "ar": "صون مشاتل شجر الموتوبا المجتمعية ومكتبات المناطق التابعة للمكتبة الوطنية ورواة الشباب."
+            },
+            "light": "Fairness",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "National Library community archives joined with Masaka barkcloth and Nebbi instrument credits keep Ugandan creativity rooted.",
+          "es": "Archivos comunitarios de la NLU junto a cita de Masaka y Nebbi mantienen arraigada la creación ugandesa.",
+          "ar": "يرسخ اقتران أرشيف المكتبة الوطنية بتوثيق نقابات ماساكا ونيبي الإبداعَ الأوغندي الأصيل."
+        },
+        "actionCardTitle": {
+          "en": "Explore NLU archives & credit Uganda craft",
+          "es": "Explora archivos nlu.go.ug y cita gremios locales",
+          "ar": "تصفح المكتبة الوطنية nlu.go.ug وانسب الحرف لأهلها"
+        },
+        "actionCardStep": {
+          "en": "Explore Uganda's national bibliography and community library network at nlu.go.ug alongside demographics on ubos.org.",
+          "es": "Explora bibliografía nacional y bibliotecas en nlu.go.ug junto a datos en ubos.org.",
+          "ar": "استكشف الببليوغرافيا الوطنية وشبكة المكتبات في nlu.go.ug والإحصاءات في ubos.org."
+        },
+        "pledgeLabel": {
+          "en": "I'll credit Olubugo barkcloth & support NLU libraries",
+          "es": "Citaré corteza olubugo y apoyaré bibliotecas NLU",
+          "ar": "سأنسب نسيج أولوبوغو وأدعم المكتبة الوطنية الأوغندية"
+        },
+        "transcript": {
+          "en": "National Library community archives joined with Masaka barkcloth and Nebbi instrument credits keep Ugandan creativity rooted.",
+          "es": "Archivos comunitarios de la NLU junto a cita de Masaka y Nebbi mantienen arraigada la creación ugandesa.",
+          "ar": "يرسخ اقتران أرشيف المكتبة الوطنية بتوثيق نقابات ماساكا ونيبي الإبداعَ الأوغندي الأصيل."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "The National Library of Uganda (NLU) district network, Bukomansimbi *Olubugo* masters, and community publishing houses flourish today.",
+          "es": "La red distrital de la NLU, maestros olubugo de Bukomansimbi y editoriales comunitarias florecen hoy.",
+          "ar": "تواصل شبكة المكتبة الوطنية الأوغندية وصناع أولوبوغو في بوكومانسيمبي ودور النشر المجتمعية نشاطها اليوم."
+        },
+        "observedMetric": null,
+        "source": "National Library of Uganda (NLU)",
+        "sourceUrl": "https://www.nlu.go.ug/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "National Library of Uganda (NLU)",
+          "url": "https://www.nlu.go.ug/",
+          "note": "Archiving Ugandan publications, mother-tongue stories, and public libraries."
+        },
+        {
+          "title": "UBOS Regional Education Profile",
+          "url": "https://www.ubos.org/",
+          "note": "Documenting schools, literacy, and diverse linguistic communities across districts."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Uganda civic & scholarly review",
+        "es": "Abierto a revisión cívica en Uganda",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Uganda"
+      },
+      "status": "review_open"
+    },
+    "world": {
+      "id": "uga-world",
+      "door": "world",
+      "icon": "lamp",
+      "doorTitle": {
+        "en": "Public Good",
+        "es": "Bien Público",
+        "ar": "الصالح العام"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Olubugo Barkcloth, Kampala Tech & Bulungi Bwansi",
+        "es": "Corteza Olubugo, innovación Kampala y Bulungi Bwansi",
+        "ar": "نسيج لحاء أولوبوغو وتقنية كمبالا وتعاونيات القرى"
+      },
+      "chipTitle": {
+        "en": "Guard Lubigi-Mabira, Elgon slopes & Albertine rift",
+        "es": "Cuidar humedales Lubigi-Mabira, Elgon y falla Albertina",
+        "ar": "حماية أهوار لوبيغي ومابيرا وسفوح إلغون والوادي المتصدع"
+      },
+      "title": {
+        "en": "Bwindi-Mabira Canopy, Papyrus Swamps & Nile: shield",
+        "es": "Selvas Bwindi-Mabira, papiros y Nilo: escudo vivo",
+        "ar": "غابات بويندي ومابيرا وأهوار البردي والنيل: درع المياه"
+      },
+      "summary": {
+        "en": "Ancient Bwindi-Rwenzori-Mabira rainforests join Lake Victoria papyrus wetlands filtering storm runoff before reaching the White Nile.",
+        "es": "Selvas antiguas de Bwindi-Rwenzori-Mabira se unen a humedales de papiro del lago Victoria filtrando aguas hacia el Nilo.",
+        "ar": "تلتقي غابات بويندي وروينزوري ومابيرا العتيقة بأهوار بردي بحيرة فيكتوريا لتنقية المياه نحو النيل الأبيض."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Community *bulungi bwansi* papyrus swamp restoration and *mutuba*-tree coffee shade keep springs pure and urban flooding milder.",
+        "es": "Restauración comunal bulungi bwansi de papiros y sombra mutuba en cafetales cuidan manantiales y suavizan crecidas.",
+        "ar": "تحفظ استعادة أهوار البردي عبر مبادرات بولونغي بوانسي وظلال أشجار الموتوبا فوق القهوة الينابيعَ نقية وتخفف السيول."
+      },
+      "shadowTag": "Dependence",
+      "binding": {
+        "primary": "infrastructure",
+        "secondary": "discernment",
+        "dependencyLabel": {
+          "en": "Victoria papyrus wetland sponges, Mabira-Bwindi canopy & mutuba shade",
+          "es": "Esponjas de papiro en Victoria, dosel Mabira-Bwindi y sombra mutuba",
+          "ar": "أهوار بردي فيكتوريا ومظلة مابيرا وبويندي وظلال الموتوبا"
+        },
+        "safeguardChecklistIdx": 1
+      },
+      "atlasRefs": [
+        "SC-14",
+        "SC-18"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto walks along a green restored Nakivubo-Lubigi papyrus buffer watching clear filtered rainwater slip safely toward Lake Victoria.",
+          "es": "Toto camina por un cinturón restaurado de papiros en Nakivubo-Lubigi viendo fluir agua clara al lago Victoria.",
+          "ar": "يمشي توتو على طول حزام بردي متجدد في ناكيفوبو-لوبيغي حيث يتدفق ماء المطر المصفّى بنقاء نحو بحيرة فيكتوريا."
+        },
+        "totoLine": {
+          "en": "Toto: Restored papyrus marsh filtered city storm runoff.",
+          "es": "Toto: Pantano de papiro restaurado filtró crecidas urbanas.",
+          "ar": "توتو: صفّت أهوار البردي المجددة جريانَ أمطار المدينة."
+        },
+        "transcript": {
+          "en": "Toto walks along a green restored Nakivubo-Lubigi papyrus buffer watching clear filtered rainwater slip safely toward Lake Victoria.",
+          "es": "Toto camina por un cinturón restaurado de papiros en Nakivubo-Lubigi viendo fluir agua clara al lago Victoria.",
+          "ar": "يمشي توتو على طول حزام بردي متجدد في ناكيفوبو-لوبيغي حيث يتدفق ماء المطر المصفّى بنقاء نحو بحيرة فيكتوريا."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Encroaching landfill over Kampala-Wakiso papyrus marshes and clearing Elgon steep-slope trees unleash flash mudslides and floods.",
+          "es": "Invadir pantanos de papiro en Kampala-Wakiso y talar laderas en Elgon desata deslaves e inundaciones repentinas.",
+          "ar": "يُطلق الردم العشوائي لأهوار البردي وقطع أشجار منحدرات جبل إلغون السيولَ والانزلاقات الفجائية."
+        },
+        "transcript": {
+          "en": "Encroaching landfill over Kampala-Wakiso papyrus marshes and clearing Elgon steep-slope trees unleash flash mudslides and floods.",
+          "es": "Invadir pantanos de papiro en Kampala-Wakiso y talar laderas en Elgon desata deslaves e inundaciones repentinas.",
+          "ar": "يُطلق الردم العشوائي لأهوار البردي وقطع أشجار منحدرات جبل إلغون السيولَ والانزلاقات الفجائية."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How can Uganda defend Lake Victoria papyrus sponges, Kasese-Elgon tree cover, and Bwindi-Murchison watershed parks?",
+          "es": "¿Cómo defiende Uganda esponjas de papiro del Victoria, bosques en Kasese-Elgon y cuencas de Bwindi-Murchison?",
+          "ar": "كيف تصون أوغندا أهوار بردي فيكتوريا والغطاء الشجري في كاسيسي وإلغون وأحواض بويندي ومورتشيسون؟"
+        },
+        "transcript": {
+          "en": "How can Uganda defend Lake Victoria papyrus sponges, Kasese-Elgon tree cover, and Bwindi-Murchison watershed parks?",
+          "es": "¿Cómo defiende Uganda esponjas de papiro del Victoria, bosques en Kasese-Elgon y cuencas de Bwindi-Murchison?",
+          "ar": "كيف تصون أوغندا أهوار بردي فيكتوريا والغطاء الشجري في كاسيسي وإلغون وأحواض بويندي ومورتشيسون؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Restore and boundary-mark Lake Victoria-Kyoga papyrus wetlands filtering city storm drainage and silt cleanly.",
+              "es": "Restaurar y demarcar humedales de papiro entre Victoria y Kyoga que filtran lluvias urbanas y sedimentos.",
+              "ar": "استعادة وترسيم أهوار البردي بين فيكتوريا وكيوجا لتصفية أمطار المدن والرواسب بنقاء."
+            },
+            "light": "Foresight",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Expand Mount Elgon and Rwenzori bamboo-cordia-mutuba hillside agroforestry stabilizing fragile slopes.",
+              "es": "Ampliar agroforestería serrana con bambú, cordia y mutuba entre Monte Elgon y Rwenzori estabilizando laderas.",
+              "ar": "توسيع الحراجة الزراعية بالخيزران والموتوبا على منحدرات جبل إلغون وروينزوري لتثبيت التربة."
+            },
+            "light": "Capability",
+            "shadow": "Speed"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Pair district flood forecasts at unma.go.ug with water-sanitation metrics openly on ubos.org.",
+              "es": "Unir avisos distritales de crecidas en unma.go.ug con cifras de agua segura en ubos.org.",
+              "ar": "ربط تحذيرات الفيضان في unma.go.ug بمؤشرات المياه والصرف بشفافية عبر ubos.org."
+            },
+            "light": "Wisdom",
+            "shadow": "Control"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Demarcated papyrus wetland sponges paired with Elgon-Rwenzori hillside trees and UNMA alerts protect cities, farms, and Nile waters.",
+          "es": "Humedales de papiro demarcados junto a árboles serranos Elgon-Rwenzori y avisos UNMA protegen ciudades y el Nilo.",
+          "ar": "تحفظ أهوار البردي المرسمة مع أشجار منحدرات إلغون وروينزوري وتنبيهات الأرصاد المدنَ والمزارع ومياه النيل."
+        },
+        "actionCardTitle": {
+          "en": "Follow UNMA climate & UBOS water stats",
+          "es": "Sigue clima unma.go.ug y datos agua ubos.org",
+          "ar": "تابع الأرصاد في unma.go.ug وإحصاءات المياه في ubos.org"
+        },
+        "actionCardStep": {
+          "en": "Monitor district storm warnings at unma.go.ug alongside environmental and clean water figures on ubos.org.",
+          "es": "Consulta alertas de tormenta en unma.go.ug junto a cifras de agua y bosque en ubos.org.",
+          "ar": "راقب تحذيرات العواصف في unma.go.ug ومؤشرات الغابات والمياه في ubos.org."
+        },
+        "pledgeLabel": {
+          "en": "I'll back Lake Victoria papyrus marshes & slope trees",
+          "es": "Apoyaré pantanos de papiro y bosques en laderas",
+          "ar": "سأدعم أهوار بردي فيكتوريا وتشجير المنحدرات"
+        },
+        "transcript": {
+          "en": "Demarcated papyrus wetland sponges paired with Elgon-Rwenzori hillside trees and UNMA alerts protect cities, farms, and Nile waters.",
+          "es": "Humedales de papiro demarcados junto a árboles serranos Elgon-Rwenzori y avisos UNMA protegen ciudades y el Nilo.",
+          "ar": "تحفظ أهوار البردي المرسمة مع أشجار منحدرات إلغون وروينزوري وتنبيهات الأرصاد المدنَ والمزارع ومياه النيل."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Kampala-Wakiso papyrus conservation brigades, Elgon community tree planters, and Bwindi-Mgahinga forest boards act today.",
+          "es": "Brigadas conservadoras de papiros en Kampala-Wakiso, plantadores del Elgon y juntas de Bwindi-Mgahinga actúan hoy.",
+          "ar": "تعمل فرق صون أهوار البردي في كمبالا وواكيسو وغارسو أشجار إلغون ومجالس بويندي ومغاهينغا بفاعلية اليوم."
+        },
+        "observedMetric": null,
+        "source": "UNMA Uganda Flood & Slope Alerts",
+        "sourceUrl": "https://www.unma.go.ug/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "UNMA Uganda Flood & Slope Alerts",
+          "url": "https://www.unma.go.ug/",
+          "note": "Warning mountain and lakeside districts ahead of El Niño and seasonal peaks."
+        },
+        {
+          "title": "UBOS Uganda Environment & Water",
+          "url": "https://www.ubos.org/",
+          "note": "Reporting wetland protection, forestry cover, and household safe water."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Uganda civic & scholarly review",
+        "es": "Abierto a revisión cívica en Uganda",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Uganda"
+      },
+      "status": "review_open"
+    }
+  }
+}

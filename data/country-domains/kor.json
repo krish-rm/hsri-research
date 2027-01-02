@@ -1,0 +1,971 @@
+{
+  "iso": "KOR",
+  "countryName": "South Korea",
+  "countryTradition": {
+    "traditionLabel": {
+      "en": "Ondol Resilience & Pumasi Commons",
+      "es": "Resiliencia Ondol y común Pumasi",
+      "ar": "صمود أوندول وتكافل بوماسي الكوري"
+    },
+    "era": "living",
+    "originRegion": {
+      "en": "South Korea",
+      "es": "Corea del Sur",
+      "ar": "كوريا الجنوبية"
+    },
+    "originNote": {
+      "en": "South Korea blends ancestral Ondol thermal ingenuity and Pumasi reciprocal aid with KAIST science, KMA open weather, and NLK/gov.kr portals.",
+      "es": "Corea del Sur une el ingenio térmico ancestral Ondol y ayuda mutua Pumasi con ciencia KAIST, KMA y archivo NLK.",
+      "ar": "تجمع كوريا الجنوبية بين ابتكار أوندول الحراري المتوارث وتكافل بوماسي المجتمعي مع علوم كايست والأرصاد والمكتبة الوطنية."
+    },
+    "sources": [
+      {
+        "title": "KAIST Korea Advanced Institute of Science",
+        "url": "https://www.kaist.ac.kr/en/",
+        "note": "Premier engineering university advancing transparent AI evaluation and semiconductor safety."
+      },
+      {
+        "title": "Korea Meteorological Administration Open Data",
+        "url": "https://data.kma.go.kr/",
+        "note": "Open national hazard monitoring covering monsoon floods, typhoons, and heatwaves."
+      }
+    ]
+  },
+  "domains": {
+    "mysteries": {
+      "id": "kor-mysteries",
+      "door": "mysteries",
+      "icon": "chalkboard",
+      "doorTitle": {
+        "en": "Open Problems",
+        "es": "Problemas Abiertos",
+        "ar": "مشكلات مفتوحة"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Ondol Resilience & Pumasi Commons",
+        "es": "Resiliencia Ondol y común Pumasi",
+        "ar": "صمود أوندول وتكافل بوماسي الكوري"
+      },
+      "chipTitle": {
+        "en": "Verify semiconductor and weather AI models cleanly at KAIST and KMA",
+        "es": "Validar modelos de chips y clima en KAIST y KMA",
+        "ar": "التحقق المفتوح من نماذج الرقائق والطقس في كايست والأرصاد"
+      },
+      "title": {
+        "en": "KAIST & KMA open benchmarks: scientific scrutiny in Seoul",
+        "es": "Pruebas abiertas KAIST y KMA: rigor científico",
+        "ar": "كايست والأرصاد: اختبارات علمية شفافة للمناخ والرقائق"
+      },
+      "summary": {
+        "en": "High-speed chip design and typhoon forecasting rely heavily on automated solvers — until opaque errors sneak past review.",
+        "es": "Diseño veloz de chips y previsión de tifones usan cálculo automático — hasta que fallos opacos esquivan revisión.",
+        "ar": "يعتمد تصميم الرقائق السريع والتنبؤ بالأعاصير على محاكاة آلية — حتى تمر أخطاء خفية دون فحص."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "South Korea clears infrastructure (70+) and holds 120h (5-day) buffer while public discernment still needs independent audit habits.",
+        "es": "Corea del Sur supera infraestructura base y sostiene 120h (5 días), mientras el criterio público pide verificación abierta.",
+        "ar": "تجتاز كوريا الجنوبية البنية التحتية ولها صمود 120 ساعة، بينما يحتاج التمحيص العام لتعزيز الفحص المستقل."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "discernment",
+        "secondary": "governance",
+        "dependencyLabel": {
+          "en": "Open KMA observational series alongside peer-reviewed KAIST testbeds",
+          "es": "Series abiertas KMA unidas a bancos de prueba revisados en KAIST",
+          "ar": "سلاسل رصد الأرصاد المفتوحة بجانب مختبرات الاختبار الأكاديمية"
+        },
+        "safeguardChecklistIdx": 2
+      },
+      "atlasRefs": [
+        "SC-06",
+        "SC-14"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto matches a Busan typhoon track model beside live KMA coastal buoy direct logs before harbor cranes lock.",
+          "es": "Toto compara una ruta de tifón en Busan con registros directos de boyas KMA antes de detener grúas portuarias.",
+          "ar": "يقارن توتو مسار إعصار بوسان بسجلات عوامات الأرصاد الساحلية المباشرة قبل إغلاق رافعات الميناء."
+        },
+        "totoLine": {
+          "en": "Toto: Buoy observations confirmed sea track.",
+          "es": "Toto: Boyas confirmaron ruta marina.",
+          "ar": "توتو: العوامات البحرية أكدت المسار."
+        },
+        "transcript": {
+          "en": "Toto matches a Busan typhoon track model beside live KMA coastal buoy direct logs before harbor cranes lock.",
+          "es": "Toto compara una ruta de tifón en Busan con registros directos de boyas KMA antes de detener grúas portuarias.",
+          "ar": "يقارن توتو مسار إعصار بوسان بسجلات عوامات الأرصاد الساحلية المباشرة قبل إغلاق رافعات الميناء."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Hasty corporate AI announcements tout record benchmarks on leaked tests while struggling under sudden East Sea monsoon anomalies.",
+          "es": "Anuncios corporativos presumen puntuaciones sobre pruebas filtradas pero fallan ante monzones reales del Mar del Este.",
+          "ar": "تتباهى إعلانات تجارية بنتائج مبهرة على اختبارات متسربة وتتعثر أمام تغيرات الرياح الموسمية الحقيقية."
+        },
+        "transcript": {
+          "en": "Hasty corporate AI announcements tout record benchmarks on leaked tests while struggling under sudden East Sea monsoon anomalies.",
+          "es": "Anuncios corporativos presumen puntuaciones sobre pruebas filtradas pero fallan ante monzones reales del Mar del Este.",
+          "ar": "تتباهى إعلانات تجارية بنتائج مبهرة على اختبارات متسربة وتتعثر أمام تغيرات الرياح الموسمية الحقيقية."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do Korean scientists and weather crews pair computing speed with hard empirical proof?",
+          "es": "¿Cómo unen científicos y meteorólogos coreanos velocidad de cálculo con prueba empírica dura?",
+          "ar": "كيف يجمع العلماء وفرق الأرصاد الكورية بين سرعة الحوسبة والبرهان التجريبي الصلب؟"
+        },
+        "transcript": {
+          "en": "How do Korean scientists and weather crews pair computing speed with hard empirical proof?",
+          "es": "¿Cómo unen científicos y meteorólogos coreanos velocidad de cálculo con prueba empírica dura?",
+          "ar": "كيف يجمع العلماء وفرق الأرصاد الكورية بين سرعة الحوسبة والبرهان التجريبي الصلب؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Cross-verify automated monsoon & air alerts directly on data.kma.go.kr.",
+              "es": "Contrastar alertas automáticas de lluvias y aire directo en data.kma.go.kr.",
+              "ar": "مطابقة تنبيهات الأمطار وجودة الهواء علناً عبر بيانات الأرصاد المفتوحة."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Require peer-reviewed KAIST and KOSIS statistical replication on public AI.",
+              "es": "Exigir réplica estadística KAIST y KOSIS en sistemas públicos.",
+              "ar": "اشتراط تكرار إحصائي ومخبري مستقل على الأنظمة العامة."
+            },
+            "light": "Wisdom",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Teach middle and high schools source audit habits beyond exam drills.",
+              "es": "Enseñar contraste de fuentes en escuelas más allá de exámenes.",
+              "ar": "تعليم مهارات تدقيق المصادر في المدارس بعيداً عن الحفظ الامتحاني."
+            },
+            "light": "Foresight",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Combining KAIST mathematical rigor with KOSIS and data.kma.go.kr open gauges guards truth beyond fast marketing.",
+          "es": "Unir rigor matemático KAIST con mediciones abiertas KOSIS y KMA protege la verdad sobre el márketing rápido.",
+          "ar": "يحفظ اقتران الصرامة الرياضية بقياسات الإحصاء والأرصاد المفتوحة الحقيقةَ أمام الضجيج التسويقي."
+        },
+        "actionCardTitle": {
+          "en": "Check raw climate & population facts on kosis.kr & data.kma.go.kr",
+          "es": "Consulta datos reales de clima y sociedad en kosis.kr y KMA",
+          "ar": "راجع حقائق الطقس والسكان الخام على kosis.kr وموقع الأرصاد"
+        },
+        "actionCardStep": {
+          "en": "Verify viral weather or economic claims directly on data.kma.go.kr or Statistics Korea's kosis.kr/eng/.",
+          "es": "Verifica afirmaciones virales climáticas o económicas directamente en data.kma.go.kr o kosis.kr/eng/.",
+          "ar": "تأكد من المزاعم المناخية والاقتصادية مباشرة في بيانات الأرصاد والإحصاء الكوري."
+        },
+        "pledgeLabel": {
+          "en": "I'll verify rapid tech & weather claims on open portals",
+          "es": "Contrastaré cifras rápidas con portales abiertos",
+          "ar": "سأتحقق من المزاعم السريعة عبر البوابات المفتوحة"
+        },
+        "transcript": {
+          "en": "Combining KAIST mathematical rigor with KOSIS and data.kma.go.kr open gauges guards truth beyond fast marketing.",
+          "es": "Unir rigor matemático KAIST con mediciones abiertas KOSIS y KMA protege la verdad sobre el márketing rápido.",
+          "ar": "يحفظ اقتران الصرامة الرياضية بقياسات الإحصاء والأرصاد المفتوحة الحقيقةَ أمام الضجيج التسويقي."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "KAIST, KMA Open Data Portal, and KOSIS operate world-class transparent data commons across South Korea today.",
+          "es": "KAIST, KMA y KOSIS operan hoy portales transparentes de datos abiertos de primer nivel en Corea del Sur.",
+          "ar": "تُدير كايست وبوابة الأرصاد وهيئة الإحصاء اليوم منظومة بيانات عامة شفافة رفيعة المستوى."
+        },
+        "observedMetric": null,
+        "source": "KMA Open Meteorology Portal",
+        "sourceUrl": "https://data.kma.go.kr/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "KMA Open Meteorology Portal",
+          "url": "https://data.kma.go.kr/",
+          "note": "Free citizen and researcher access to radar, buoy, and climate measurements."
+        },
+        {
+          "title": "KOSIS Korean Statistical Information Service",
+          "url": "https://kosis.kr/eng/",
+          "note": "Authoritative public demographic, labor, and economic baseline statistics."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for South Korea civic & scholarly review",
+        "es": "Abierto a revisión cívica en South Korea",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول South Korea"
+      },
+      "status": "review_open"
+    },
+    "gadgets": {
+      "id": "kor-gadgets",
+      "door": "gadgets",
+      "icon": "pocket",
+      "doorTitle": {
+        "en": "Everyday Technologies",
+        "es": "Tecnologías Cotidianas",
+        "ar": "تقنيات يومية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Ondol Resilience & Pumasi Commons",
+        "es": "Resiliencia Ondol y común Pumasi",
+        "ar": "صمود أوندول وتكافل بوماسي الكوري"
+      },
+      "chipTitle": {
+        "en": "Guard Seoul subways, hospital kiosks, and mobile ID within 120 hours",
+        "es": "Metro de Seúl, hospitales y pagos móviles en 120 horas",
+        "ar": "حماية مترو سيول والمستشفيات والهوية المحمولة ضمن 120 ساعة"
+      },
+      "title": {
+        "en": "120h hyper-connected buffer: metro, clinics & cash fallback",
+        "es": "Margen hiperconectado 120h: metro, clínica y efectivo",
+        "ar": "صمود 120 ساعة الفائق الترابط: بدائل المترو والعيادات والنقد"
+      },
+      "summary": {
+        "en": "Korea's hyper-fast mobile IDs, subways, and cashless cafes glide effortlessly — until five-day cloud/cable interruptions hit dense cities.",
+        "es": "Pagos móviles y metro vuelan en Corea — hasta que un fallo de cinco días en cables pone a prueba la autonomía local.",
+        "ar": "تسير المعاملات المحمولة والمترو والمقاهي بلا أوراق — حتى يختبر انقطاع لخمسة أيام استقلالية الأنظمة المحلية."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "South Korea excels in infrastructure (70+) yet holds a compact 120h (5-day) buffer: mobile-only reliance creates brittle single-point risk.",
+        "es": "Corea sobresale en infraestructura pero mantiene un margen compacto de 120h (5 días): depender solo del móvil genera fragilidad.",
+        "ar": "تتفوق كوريا في البنية التحتية لكنها تقف عند رصيد مدمج قدره 120 ساعة، مما يجعل الاعتماد على الهاتف وحده نقطة هشاشة."
+      },
+      "shadowTag": "Dependence",
+      "binding": {
+        "primary": "t_half",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "Physical T-money transit reserve cards, offline clinic rosters, and Ondol backups",
+          "es": "Tarjetas físicas T-money, fichas clínicas offline y respaldo térmico",
+          "ar": "بطاقات نقل مادية وسجلات عيادات غير متصلة واحتياطي التدفئة"
+        },
+        "safeguardChecklistIdx": 0
+      },
+      "atlasRefs": [
+        "SC-19",
+        "SC-20"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto checks a Daejeon clinic keeping paper emergency charts and local battery routers alive while heavy rains flood a switch hub.",
+          "es": "Toto prueba una clínica de Daejeon con historiales de emergencia en papel y baterías locales durante lluvias intensas.",
+          "ar": "يتفحص توتو عيادة في دايجون تحتفظ ببطاقات طوارئ ورقية وموجهات ببطاريات محلية أثناء أمطار غزيرة."
+        },
+        "totoLine": {
+          "en": "Toto: Clinic batteries & paper logs held.",
+          "es": "Toto: Baterías y fichas de papel sostuvieron atención.",
+          "ar": "توتو: البطاريات والملفات الورقية حافظت على الرعاية."
+        },
+        "transcript": {
+          "en": "Toto checks a Daejeon clinic keeping paper emergency charts and local battery routers alive while heavy rains flood a switch hub.",
+          "es": "Toto prueba una clínica de Daejeon con historiales de emergencia en papel y baterías locales durante lluvias intensas.",
+          "ar": "يتفحص توتو عيادة في دايجون تحتفظ ببطاقات طوارئ ورقية وموجهات ببطاريات محلية أثناء أمطار غزيرة."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Pure mobile-pass authentication locks neighborhood stores and elder bus riders out whenever data-center fires disrupt telecom trunks.",
+          "es": "Accesos puramente móviles dejan fuera a tiendas vecinales y mayores si incendios dañan centros de datos.",
+          "ar": "تُقصي المصادقة المعتمدة على التطبيقات وحدها المتاجر المحلية وكبار السن إذا تضررت مراكز البيانات."
+        },
+        "transcript": {
+          "en": "Pure mobile-pass authentication locks neighborhood stores and elder bus riders out whenever data-center fires disrupt telecom trunks.",
+          "es": "Accesos puramente móviles dejan fuera a tiendas vecinales y mayores si incendios dañan centros de datos.",
+          "ar": "تُقصي المصادقة المعتمدة على التطبيقات وحدها المتاجر المحلية وكبار السن إذا تضررت مراكز البيانات."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How does ultra-connected Korea keep everyday tools safe across a five-day cloud interruption?",
+          "es": "¿Cómo protege Corea hiperconectada sus herramientas cotidianas en cinco días sin nube?",
+          "ar": "كيف تحافظ كوريا الفائقة الاتصال على أدوات الحياة اليومية آمنة لخمسة أيام دون سحابة؟"
+        },
+        "transcript": {
+          "en": "How does ultra-connected Korea keep everyday tools safe across a five-day cloud interruption?",
+          "es": "¿Cómo protege Corea hiperconectada sus herramientas cotidianas en cinco días sin nube?",
+          "ar": "كيف تحافظ كوريا الفائقة الاتصال على أدوات الحياة اليومية آمنة لخمسة أيام دون سحابة؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Keep physical T-money cards, cash reserves, and non-app senior clinic counters.",
+              "es": "Conservar tarjetas físicas, efectivo y atención presencial para mayores.",
+              "ar": "الحفاظ على بطاقات النقل المادية والنقد والشبابيك الحضورية لكبار السن."
+            },
+            "light": "Fairness",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Require multi-path failover power & battery storage inside Korean data centers.",
+              "es": "Exigir doble ruta eléctrica y baterías autónomas en centros de datos.",
+              "ar": "إلزام مراكز البيانات بمسارات طاقة متعددة وبطاريات احتياطية."
+            },
+            "light": "Capability",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Preserve Ondol floor-heating manuals and local gas valves free of remote locks.",
+              "es": "Mantener válvulas de gas y calefacción Ondol libres de bloqueos remotos.",
+              "ar": "إبقاء صمامات الغاز والتدفئة المنزلية حرة من الأقفال عن بُعد."
+            },
+            "light": "Foresight",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Honoring Korea's Ondol engineering alongside physical T-money cards keeps hyper-connected cities calm through 120-hour glitches.",
+          "es": "Unir la ingeniería térmica Ondol con tarjetas físicas mantiene serenas las ciudades hiperconectadas ante cortes.",
+          "ar": "يُبقي اقتران كفاءة التدفئة بالبطاقات المادية المدنَ فائقة الاتصال هادئة خلال الأعطال."
+        },
+        "actionCardTitle": {
+          "en": "Keep physical transport cards & family contacts offline",
+          "es": "Lleva tarjeta física de transporte y teléfonos en papel",
+          "ar": "احتفظ ببطاقة مواصلات مادية وأرقام الأسرة ورقياً"
+        },
+        "actionCardStep": {
+          "en": "Carry one physical transit/bank card, household medication notes, and emergency cash alongside mobile apps.",
+          "es": "Lleva siempre una tarjeta física, notas médicas y efectivo de reserva junto a tus apps móviles.",
+          "ar": "احمل بطاقة نقل ومصرفاً مادية وقائمة أدوية ونقد طوارئ بجانب تطبيقات الهاتف."
+        },
+        "pledgeLabel": {
+          "en": "I'll keep physical fallbacks alongside mobile ease",
+          "es": "Conservaré respaldos físicos junto al uso móvil",
+          "ar": "سأحتفظ ببدائل مادية بجانب الراحة الرقمية"
+        },
+        "transcript": {
+          "en": "Honoring Korea's Ondol engineering alongside physical T-money cards keeps hyper-connected cities calm through 120-hour glitches.",
+          "es": "Unir la ingeniería térmica Ondol con tarjetas físicas mantiene serenas las ciudades hiperconectadas ante cortes.",
+          "ar": "يُبقي اقتران كفاءة التدفئة بالبطاقات المادية المدنَ فائقة الاتصال هادئة خلال الأعطال."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Gov.kr civic continuity standards and KAIST fault-tolerant networking guide multi-path resilience across Korea today.",
+          "es": "Las normas cívicas gov.kr y redes tolerantes a fallos de KAIST guían hoy la continuidad multirruta en Corea.",
+          "ar": "توجه معايير البوابة الحكومية gov.kr وأبحاث كايست المرونة متعددة المسارات اليوم."
+        },
+        "observedMetric": null,
+        "source": "Gov.kr National Public Service Portal",
+        "sourceUrl": "https://www.gov.kr/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "Gov.kr National Public Service Portal",
+          "url": "https://www.gov.kr/",
+          "note": "Unifying online access alongside regional community center counters (Jumin Center)."
+        },
+        {
+          "title": "KAIST Resilient Computing & Grids",
+          "url": "https://www.kaist.ac.kr/en/",
+          "note": "Engineering power-and-server diversity eliminating single data-center failure."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for South Korea civic & scholarly review",
+        "es": "Abierto a revisión cívica en South Korea",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول South Korea"
+      },
+      "status": "review_open"
+    },
+    "epic": {
+      "id": "kor-epic",
+      "door": "epic",
+      "icon": "eye",
+      "doorTitle": {
+        "en": "Transformative Powers",
+        "es": "Poderes Transformadores",
+        "ar": "قدرات تحولية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Ondol Resilience & Pumasi Commons",
+        "es": "Resiliencia Ondol y común Pumasi",
+        "ar": "صمود أوندول وتكافل بوماسي الكوري"
+      },
+      "chipTitle": {
+        "en": "Protect Korea's youth, seniors, and clerical workers during rapid tech…",
+        "es": "Proteger jóvenes, mayores y oficinas en olas tecnológicas",
+        "ar": "حماية الشباب وكبار السن وموظفي المكاتب خلال التحولات السريعة"
+      },
+      "title": {
+        "en": "Pumasi & Jumin Center bridges: humane transition shields",
+        "es": "Puente Pumasi y centros locales: escudo humano",
+        "ar": "جسور بوماسي والمراكز المحلية: درع انتقالي إنساني"
+      },
+      "summary": {
+        "en": "Samsung/conglomerate efficiency and clerical AI evolve intensely fast — testing governance (under 70) and Korea's tight economic shock cushion.",
+        "es": "Eficiencia industrial y automatización de oficina avanzan velozmente — poniendo a prueba gobernanza y colchón económico.",
+        "ar": "تتسارع الكفاءة الصناعية وأتمتة المكاتب بشدة — ما يختبر الحوكمة ووسادة الأمان الاقتصادي الضيقة."
+      },
+      "honestyLabel": "Possible soon",
+      "honestyNote": {
+        "en": "South Korea clears infrastructure and 120h backup (2/5) yet falls below cutoffs on governance, discernment, and livelihood cushion.",
+        "es": "Corea supera base y 120h (2/5), pero gobernanza, criterio y colchón económico aún quedan bajo el umbral.",
+        "ar": "تجتاز كوريا البنية و120 ساعة صمود (2/5)، بينما تحتاج الحوكمة والتمحيص ووسادة المعيشة للتقوية."
+      },
+      "shadowTag": "Control",
+      "binding": {
+        "primary": "p8_post_labor",
+        "secondary": "governance",
+        "dependencyLabel": {
+          "en": "Lifelong Pumasi-style community retraining and clear benefit appeal portals",
+          "es": "Recualificación continua tipo Pumasi y portales claros de apelación",
+          "ar": "تأهيل مجتمعي مستمر بروح بوماسي وبوابات تظلم واضحة"
+        },
+        "safeguardChecklistIdx": 4
+      },
+      "atlasRefs": [
+        "SC-09",
+        "SC-12"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto watches a Suwon accounting clerk and a retired technician pair up at a Jumin Center to learn clean grid-storage inspection.",
+          "es": "Toto ve a una contable en Suwon y un técnico retirado unirse en un centro vecinal para aprender inspección de baterías limpias.",
+          "ar": "يشاهد توتو موظفة محاسبة في سوون وفنياً متقاعداً يتعاونان في المركز المجتمعي لتعلم فحص بطاريات الشبكة النظيفة."
+        },
+        "totoLine": {
+          "en": "Toto: Generations bridged work transitions cleanly.",
+          "es": "Toto: Generaciones unieron la transición laboral.",
+          "ar": "توتو: الأجيال عبرت التحول المهني معاً."
+        },
+        "transcript": {
+          "en": "Toto watches a Suwon accounting clerk and a retired technician pair up at a Jumin Center to learn clean grid-storage inspection.",
+          "es": "Toto ve a una contable en Suwon y un técnico retirado unirse en un centro vecinal para aprender inspección de baterías limpias.",
+          "ar": "يشاهد توتو موظفة محاسبة في سوون وفنياً متقاعداً يتعاونان في المركز المجتمعي لتعلم فحص بطاريات الشبكة النظيفة."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Automated hiring filters and high-pressure office metrics exhaust young graduates while older displaced staff lack soft landing.",
+          "es": "Filtros automáticos de empleo y métricas intensas agotan a jóvenes mientras mayores pierden puentes suaves.",
+          "ar": "تُرهق مرشحات التوظيف الآلية ومقاييس الضغط الخريجين بينما يفتقر الأكبر سناً لجسور انتقال مرنة."
+        },
+        "transcript": {
+          "en": "Automated hiring filters and high-pressure office metrics exhaust young graduates while older displaced staff lack soft landing.",
+          "es": "Filtros automáticos de empleo y métricas intensas agotan a jóvenes mientras mayores pierden puentes suaves.",
+          "ar": "تُرهق مرشحات التوظيف الآلية ومقاييس الضغط الخريجين بينما يفتقر الأكبر سناً لجسور انتقال مرنة."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How can Korea's Pumasi spirit turn blistering tech speed into shared security across generations?",
+          "es": "¿Cómo transforma el espíritu Pumasi coreano la velocidad técnica en seguridad compartida entre edades?",
+          "ar": "كيف تحوّل روح بوماسي التعاونية السرعة التقنية الهائلة إلى أمان مشترك عبر الأجيال؟"
+        },
+        "transcript": {
+          "en": "How can Korea's Pumasi spirit turn blistering tech speed into shared security across generations?",
+          "es": "¿Cómo transforma el espíritu Pumasi coreano la velocidad técnica en seguridad compartida entre edades?",
+          "ar": "كيف تحوّل روح بوماسي التعاونية السرعة التقنية الهائلة إلى أمان مشترك عبر الأجيال؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Expand lifelong transition stipends and fair elder-work bridges at Jumin Centers.",
+              "es": "Ampliar ayudas de transición continua en centros vecinales Jumin Center.",
+              "ar": "توسيع منح التحول المهني المستمر وجسور عمل الكبار في المراكز البلدية."
+            },
+            "light": "Fairness",
+            "shadow": "Control"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Enforce clear Korean plain-language transparency inside hiring & loan scores.",
+              "es": "Exigir explicación clara en coreano en puntuaciones de empleo y crédito.",
+              "ar": "إلزام الشفافية باللغة الكورية المبسطة في تقييمات التوظيف والائتمان."
+            },
+            "light": "Clarity",
+            "shadow": "Power"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Support SME suppliers outside conglomerates with shared KAIST clean-tech training.",
+              "es": "Apoyar pymes proveedoras con formación técnica abierta vía KAIST.",
+              "ar": "دعم المنشآت الصغيرة الموردة بتدريب تقني مشترك عبر الجامعات."
+            },
+            "light": "Capability",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Activating Korea's beloved local Jumin Centers as lifelong reskilling and human appeal hubs protects generations side by side.",
+          "es": "Convertir los centros locales Jumin en polos de reciclaje y apelación humana protege a jóvenes y mayores juntos.",
+          "ar": "يحمي تفعيل المراكز البلدية المحلية كمنصات للتأهيل والمراجعة البشرية الأجيالَ كافةً جنباً إلى جنب."
+        },
+        "actionCardTitle": {
+          "en": "Check open public career & lifelong education portals",
+          "es": "Consulta educación continua y oportunidades en gov.kr",
+          "ar": "اطلع على بوابات التعليم المستمر والفرص العامة"
+        },
+        "actionCardStep": {
+          "en": "Browse local Jumin Center / gov.kr adult learning grants or mentor a practical non-screen skill locally.",
+          "es": "Consulta becas locales de formación continua en gov.kr o comparte un oficio práctico en tu centro vecinal.",
+          "ar": "تصفح منح التعلم المستمر في gov.kr أو شارك مهارة عملية في مركز حيك."
+        },
+        "pledgeLabel": {
+          "en": "I'll support humane, cross-generation work shields",
+          "es": "Apoyaré protecciones laborales entre generaciones",
+          "ar": "سأدعم شبكات حماية مهنية إنسانية بين الأجيال"
+        },
+        "transcript": {
+          "en": "Activating Korea's beloved local Jumin Centers as lifelong reskilling and human appeal hubs protects generations side by side.",
+          "es": "Convertir los centros locales Jumin en polos de reciclaje y apelación humana protege a jóvenes y mayores juntos.",
+          "ar": "يحمي تفعيل المراكز البلدية المحلية كمنصات للتأهيل والمراجعة البشرية الأجيالَ كافةً جنباً إلى جنب."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Possible soon",
+        "reason": {
+          "en": "Gov.kr and Statistics Korea (KOSIS) track demographic shifts, SME support, and lifelong learning across provinces today.",
+          "es": "Gov.kr y Statistics Korea (KOSIS) siguen hoy transición demográfica, pymes y educación continua en todas las provincias.",
+          "ar": "تُتابع بوابة gov.kr وهيئة الإحصاء اليوم التحولات الديموغرافية ودعم المؤسسات الصغيرة والتعلم المستمر."
+        },
+        "observedMetric": null,
+        "source": "KOSIS Employment & Demographic Commons",
+        "sourceUrl": "https://kosis.kr/eng/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "KOSIS Employment & Demographic Commons",
+          "url": "https://kosis.kr/eng/",
+          "note": "Transparent tracking of household income, aging workforce, and SME trends."
+        },
+        {
+          "title": "Gov.kr Lifelong Learning & Welfare Portal",
+          "url": "https://www.gov.kr/",
+          "note": "Citizen portal connecting municipal Jumin desks with adult training."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for South Korea civic & scholarly review",
+        "es": "Abierto a revisión cívica en South Korea",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول South Korea"
+      },
+      "status": "review_open"
+    },
+    "movie": {
+      "id": "kor-movie",
+      "door": "movie",
+      "icon": "frame",
+      "doorTitle": {
+        "en": "Culture & Creativity",
+        "es": "Cultura y Creatividad",
+        "ar": "الثقافة والإبداع"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Ondol Resilience & Pumasi Commons",
+        "es": "Resiliencia Ondol y común Pumasi",
+        "ar": "صمود أوندول وتكافل بوماسي الكوري"
+      },
+      "chipTitle": {
+        "en": "Guard Hangul heritage, National Library (NLK), and living Korean arts",
+        "es": "Cuidar patrimonio Hangul, Biblioteca NLK y artes vivas",
+        "ar": "حفظ إرث الهانغل والمكتبة الوطنية والفنون الكورية الحية"
+      },
+      "title": {
+        "en": "NLK & Hangul provenance: authentic Korean story commons",
+        "es": "NLK y Hangul: memoria coreana sin plagios",
+        "ar": "المكتبة الوطنية والهانغل: مشاع ثقافي كوري أصيل"
+      },
+      "summary": {
+        "en": "Worldwide K-culture remixes and uncredited voice clones imitate Pansori singers, actors, and webtoon artists without permission.",
+        "es": "Mezclas globales y clones vocales imitan cantores Pansori, actores y dibujantes de webtoon sin permiso ni crédito.",
+        "ar": "تقلد المحركات مغني البانسوري والممثلين ورسامي الويبتون دون إذن أو إسناد لحقوقهم."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "National Library of Korea (nl.go.kr) and Korea's pioneering clear-labeling discussions guard creator consent and Hangul precision.",
+        "es": "La Biblioteca Nacional de Corea (nl.go.kr) y normas pioneras de etiquetado cuidan autoría y precisión del Hangul.",
+        "ar": "تصون المكتبة الوطنية الكورية (nl.go.kr) ومبادرات الوسم الواضح حقوق المبدعين ودقة لغة الهانغل."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "discernment",
+        "secondary": "governance",
+        "dependencyLabel": {
+          "en": "Verified NLK archival provenance plus transparent synthetic labeling",
+          "es": "Procedencia archivística NLK verificada y etiquetado sintético claro",
+          "ar": "توثيق مصدري من المكتبة الوطنية مع وسم واضح للمحتوى المركب"
+        },
+        "safeguardChecklistIdx": 2
+      },
+      "atlasRefs": [
+        "SC-17",
+        "SC-18"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto traces a Joseon Pansori lyric and Jeju haenyeo sea song straight to National Library of Korea verified recordings.",
+          "es": "Toto rastrea versos Pansori de Joseon y cantos de buceadoras de Jeju directo a grabaciones en la Biblioteca Nacional.",
+          "ar": "يتتبع توتو نصوص البانسوري التراثية وأغاني غواصات جيجو مباشرة إلى تسجيلات المكتبة الوطنية الكورية الموثقة."
+        },
+        "totoLine": {
+          "en": "Toto: Haenyeo oral song credited cleanly.",
+          "es": "Toto: Canto oral de Jeju acreditado en claro.",
+          "ar": "توتو: الأغنية التراثية موثقة باسم أصحابها."
+        },
+        "transcript": {
+          "en": "Toto traces a Joseon Pansori lyric and Jeju haenyeo sea song straight to National Library of Korea verified recordings.",
+          "es": "Toto rastrea versos Pansori de Joseon y cantos de buceadoras de Jeju directo a grabaciones en la Biblioteca Nacional.",
+          "ar": "يتتبع توتو نصوص البانسوري التراثية وأغاني غواصات جيجو مباشرة إلى تسجيلات المكتبة الوطنية الكورية الموثقة."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Cloned voice apps flood social clips with synthetic K-pop vocals and misattributed Joseon quotes lacking historical proof.",
+          "es": "Aplicaciones clonadas inundan redes con voces clonadas y citas falsas de Joseon sin respaldo documental.",
+          "ar": "تغرق تطبيقات الاستنساخ الصوتي المنصات بأصوات مقلدة واقتباسات تاريخية مختلقة بلا سند."
+        },
+        "transcript": {
+          "en": "Cloned voice apps flood social clips with synthetic K-pop vocals and misattributed Joseon quotes lacking historical proof.",
+          "es": "Aplicaciones clonadas inundan redes con voces clonadas y citas falsas de Joseon sin respaldo documental.",
+          "ar": "تغرق تطبيقات الاستنساخ الصوتي المنصات بأصوات مقلدة واقتباسات تاريخية مختلقة بلا سند."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How can King Sejong's Hangul clarity mission protect Korean creators and historical texts online?",
+          "es": "¿Cómo protege la claridad del Hangul del rey Sejong a creadores y textos históricos en línea?",
+          "ar": "كيف تحمي رسالة وضوح خط الهانغل المبدعين الكوريين والنصوص التاريخية رقمياً؟"
+        },
+        "transcript": {
+          "en": "How can King Sejong's Hangul clarity mission protect Korean creators and historical texts online?",
+          "es": "¿Cómo protege la claridad del Hangul del rey Sejong a creadores y textos históricos en línea?",
+          "ar": "كيف تحمي رسالة وضوح خط الهانغل المبدعين الكوريين والنصوص التاريخية رقمياً؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Anchor Korean history tools to National Library (nl.go.kr) verified scans.",
+              "es": "Anclar herramientas históricas a escaneos verificados en nl.go.kr.",
+              "ar": "ربط أدوات التاريخ الكوري بالمسوحات الموثقة في المكتبة الوطنية."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Enforce creator licensing & clear synthetic labels for music, voices, and art.",
+              "es": "Exigir licencias de creadores y etiquetas claras en voz y arte.",
+              "ar": "تطبيق تراخيص المبدعين وعلامات الوضوح على الصوت والفن."
+            },
+            "light": "Fairness",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Preserve regional Jeju, Jeolla, and Gyeongsang dialect archives offline.",
+              "es": "Conservar archivos dialectales de Jeju, Jeolla y Gyeongsang sin red.",
+              "ar": "حفظ أرشيفات لهجات جيجو والأقاليم في مستودعات غير متصلة."
+            },
+            "light": "Wisdom",
+            "shadow": "Dependence"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "King Sejong created Hangul so ordinary citizens could read and verify truth for themselves — clear provenance honors his gift.",
+          "es": "El rey Sejong creó el Hangul para que cualquiera verificara la verdad por sí mismo: la procedencia clara lo honra.",
+          "ar": "ابتكر الملك سيجونغ أبجدية الهانغل ليمكّن عامة الناس من القراءة والتحقق بأنفسهم؛ والتوثيق الواضح يخلّد تلك القيمة."
+        },
+        "actionCardTitle": {
+          "en": "Verify historic editions inside nl.go.kr archives",
+          "es": "Explora ediciones reales en archivos de nl.go.kr",
+          "ar": "تحقق من الطبعات التاريخية في أرشيف المكتبة الوطنية الكورية"
+        },
+        "actionCardStep": {
+          "en": "Look up historical texts via National Library of Korea (nl.go.kr) and check synthetic content labels before sharing media.",
+          "es": "Consulta textos reales en nl.go.kr y revisa etiquetas de síntesis antes de compartir vídeos o voces en red.",
+          "ar": "تصفح النصوص الأصلية في nl.go.kr وتحقق من شارات المحتوى قبل مشاركة الصوتيات والمقاطع."
+        },
+        "pledgeLabel": {
+          "en": "I'll credit Korean creators & verify Hangul archives",
+          "es": "Respetaré autores coreanos y verificaré archivos Hangul",
+          "ar": "سأوثّق المبدعين الكوريين وأتحقق من أرشيفات الهانغل"
+        },
+        "transcript": {
+          "en": "King Sejong created Hangul so ordinary citizens could read and verify truth for themselves — clear provenance honors his gift.",
+          "es": "El rey Sejong creó el Hangul para que cualquiera verificara la verdad por sí mismo: la procedencia clara lo honra.",
+          "ar": "ابتكر الملك سيجونغ أبجدية الهانغل ليمكّن عامة الناس من القراءة والتحقق بأنفسهم؛ والتوثيق الواضح يخلّد تلك القيمة."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "National Library of Korea maintains nationwide legal-deposit open catalogs protecting Hangul literary and oral works today.",
+          "es": "La Biblioteca Nacional de Corea mantiene hoy catálogos abiertos cuidando obras en Hangul y tradición oral.",
+          "ar": "تدير المكتبة الوطنية الكورية اليوم فهارس مفتوحة لحماية الأدب الكوري والتراث الشفهي."
+        },
+        "observedMetric": null,
+        "source": "National Library of Korea (NLK)",
+        "sourceUrl": "https://www.nl.go.kr/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "National Library of Korea (NLK)",
+          "url": "https://www.nl.go.kr/",
+          "note": "Preserving historical Korean woodblocks, Hangul literature, and modern archives."
+        },
+        {
+          "title": "Gov.kr Cultural & Digital Labeling",
+          "url": "https://www.gov.kr/",
+          "note": "Advancing transparent content labeling protecting creators and public trust."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for South Korea civic & scholarly review",
+        "es": "Abierto a revisión cívica en South Korea",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول South Korea"
+      },
+      "status": "review_open"
+    },
+    "world": {
+      "id": "kor-world",
+      "door": "world",
+      "icon": "lamp",
+      "doorTitle": {
+        "en": "Public Good",
+        "es": "Bien Público",
+        "ar": "الصالح العام"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Ondol Resilience & Pumasi Commons",
+        "es": "Resiliencia Ondol y común Pumasi",
+        "ar": "صمود أوندول وتكافل بوماسي الكوري"
+      },
+      "chipTitle": {
+        "en": "Guard monsoon flood tunnels, nuclear/clean grids, and air quality openly",
+        "es": "Vigilar túneles de monzón, red limpia y aire con apertura",
+        "ar": "حماية أنفاق سيول الموسمية والشبكات النظيفة وجودة الهواء بشفافية"
+      },
+      "title": {
+        "en": "Han River & KMA commons: clear flood & typhoon command",
+        "es": "Río Han y KMA: mando abierto ante tifones y lluvias",
+        "ar": "مشاع نهر هان والأرصاد: قيادة واضحة للأمطار والأعاصير"
+      },
+      "summary": {
+        "en": "Intense East Asian monsoon cloudbursts and urban underground subways test Seoul and Busan stormwater gates in minutes.",
+        "es": "Lluvias monzónicas intensas prueban metros subterráneos y compuertas pluviales de Seúl y Busán en minutos.",
+        "ar": "تختبر أمطار الرياح الموسمية الكثيفة مترو الأنفاق وبوابات تصريف سيول وبوسان في دقائق."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "South Korea couples strong physical engineering and KMA alerts with an urgent push to improve governance clarity and 120h grid autonomy.",
+        "es": "Corea del Sur une sólida ingeniería física y alertas KMA con la necesidad de reforzar gobernanza y autonomía de 120h.",
+        "ar": "تجمع كوريا الجنوبية هندسة مادية قوية وإنذارات الأرصاد مع أولوية تعزيز شفافية الحوكمة واستقلالية 120 ساعة."
+      },
+      "shadowTag": "Power",
+      "binding": {
+        "primary": "governance",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "Public KMA emergency broadcasts and manual flood-tunnel sluice protocols",
+          "es": "Avisos públicos KMA y protocolos manuales en túneles pluviales",
+          "ar": "بث طوارئ الأرصاد العام وبروتوكولات التحكم اليدوي في أنفاق الفيضان"
+        },
+        "safeguardChecklistIdx": 3
+      },
+      "atlasRefs": [
+        "SC-19",
+        "SC-21"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto watches Han River flood-wall crews and subway station chiefs act immediately on transparent KMA cloudburst warnings.",
+          "es": "Toto ve a operarios del río Han y jefes de metro actuar rápido con alertas KMA abiertas y claras.",
+          "ar": "يشاهد توتو طواقم سدود نهر هان ومديري محطات المترو يتصرفون فوراً بناءً على تحذيرات الأرصاد المفتوحة."
+        },
+        "totoLine": {
+          "en": "Toto: Subway flood doors closed cleanly.",
+          "es": "Toto: Compuertas del metro cerradas a tiempo.",
+          "ar": "توتو: بوابات فيضان المترو أُغلقت في الوقت المناسب."
+        },
+        "transcript": {
+          "en": "Toto watches Han River flood-wall crews and subway station chiefs act immediately on transparent KMA cloudburst warnings.",
+          "es": "Toto ve a operarios del río Han y jefes de metro actuar rápido con alertas KMA abiertas y claras.",
+          "ar": "يشاهد توتو طواقم سدود نهر هان ومديري محطات المترو يتصرفون فوراً بناءً على تحذيرات الأرصاد المفتوحة."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Automated building energy-shedding systems cut underground lighting unexpectedly without warning local safety wardens.",
+          "es": "Sistemas automáticos reducen luz subterránea sin avisar a vigilantes vecinales durante lluvias intensas.",
+          "ar": "تخفض أنظمة تلقائية إضاءة الأنفاق فجأة دون تنبيه مراقبي السلامة المحليين أثناء الأمطار الغزيرة."
+        },
+        "transcript": {
+          "en": "Automated building energy-shedding systems cut underground lighting unexpectedly without warning local safety wardens.",
+          "es": "Sistemas automáticos reducen luz subterránea sin avisar a vigilantes vecinales durante lluvias intensas.",
+          "ar": "تخفض أنظمة تلقائية إضاءة الأنفاق فجأة دون تنبيه مراقبي السلامة المحليين أثناء الأمطار الغزيرة."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do Korea's engineering cities unify flood gates, subways, and grid resilience openly?",
+          "es": "¿Cómo unifican las ciudades coreanas compuertas, metro y red eléctrica con claridad pública?",
+          "ar": "كيف توحّد المدن الهندسية الكورية بوابات الفيضان والمترو واستقرار الشبكة بشفافية؟"
+        },
+        "transcript": {
+          "en": "How do Korea's engineering cities unify flood gates, subways, and grid resilience openly?",
+          "es": "¿Cómo unifican las ciudades coreanas compuertas, metro y red eléctrica con claridad pública?",
+          "ar": "كيف توحّد المدن الهندسية الكورية بوابات الفيضان والمترو واستقرار الشبكة بشفافية؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Keep data.kma.go.kr storm, fine-dust, and river radar streams 100% open.",
+              "es": "Mantener 100 % abiertos radares KMA de tormentas, ríos y aire.",
+              "ar": "إبقاء رادارات الأرصاد للعواصف والأنهار والغبار مفتوحة 100%."
+            },
+            "light": "Clarity",
+            "shadow": "Power"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Empower local Gu-office and subway teams with mechanical flood-gate overrides.",
+              "es": "Dotar a distritos Gu y estaciones de mando mecánico en compuertas.",
+              "ar": "تمكين فرق الأحياء والمحطات من مفاتيح تحكم ميكانيكية لبوابات المياه."
+            },
+            "light": "Capability",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Include transparent post-monsoon audits inside public infrastructure portals.",
+              "es": "Publicar auditorías claras tras cada monzón en portales públicos.",
+              "ar": "نشر تقارير تدقيق واضحة بعد كل موسم أمطار على البوابات العامة."
+            },
+            "light": "Fairness",
+            "shadow": "Control"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Linking KMA's ultra-fast radar openly to subway station crews turns dense engineering into calm metropolitan protection.",
+          "es": "Enlazar el radar ágil de KMA directo con equipos de metro vuelve la densidad urbana protección serena.",
+          "ar": "يحوّل ربط رادار الأرصاد السريع مباشرة بفرق محطات المترو الكثافةَ الحضرية إلى حماية هادئة."
+        },
+        "actionCardTitle": {
+          "en": "Check open KMA radar & local flood shelter routes",
+          "es": "Consulta radar KMA y refugios locales ante lluvias",
+          "ar": "راجع رادار الأرصاد المفتوح ومسارات الملاجئ المطرية"
+        },
+        "actionCardStep": {
+          "en": "Explore kma.go.kr or data.kma.go.kr live warnings and locate neighborhood underground flood-safe exits.",
+          "es": "Mira alertas en vivo en kma.go.kr y confirma salidas seguras locales ante lluvias intensas.",
+          "ar": "تصفح تحذيرات kma.go.kr المباشرة وتعرف على مخارج السلامة المحلية من السيول."
+        },
+        "pledgeLabel": {
+          "en": "I'll back open urban storm & grid readiness",
+          "es": "Apoyaré alertas abiertas urbanas de tormenta y red",
+          "ar": "سأدعم جاهزية المدن المفتوحة للعواصف والشبكات"
+        },
+        "transcript": {
+          "en": "Linking KMA's ultra-fast radar openly to subway station crews turns dense engineering into calm metropolitan protection.",
+          "es": "Enlazar el radar ágil de KMA directo con equipos de metro vuelve la densidad urbana protección serena.",
+          "ar": "يحوّل ربط رادار الأرصاد السريع مباشرة بفرق محطات المترو الكثافةَ الحضرية إلى حماية هادئة."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Korea Meteorological Administration (KMA) maintains continuous public radar, typhoon, and air-quality portals today.",
+          "es": "La Administración Meteorológica KMA mantiene hoy portales públicos continuos de radar, tifones y aire.",
+          "ar": "تُشغّل إدارة الأرصاد الكورية اليوم بوابات علنية متواصلة للرادار والأعاصير وجودة الهواء."
+        },
+        "observedMetric": null,
+        "source": "KMA Live Hazard & Radar Network",
+        "sourceUrl": "https://www.kma.go.kr/eng/index.jsp",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "KMA Live Hazard & Radar Network",
+          "url": "https://www.kma.go.kr/eng/index.jsp",
+          "note": "Public early alerts for monsoon floods, coastal typhoons, and seismic shocks."
+        },
+        {
+          "title": "KMA Open Data Commons",
+          "url": "https://data.kma.go.kr/",
+          "note": "Zero-fee access enabling municipal and citizen preparedness apps."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for South Korea civic & scholarly review",
+        "es": "Abierto a revisión cívica en South Korea",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول South Korea"
+      },
+      "status": "review_open"
+    }
+  }
+}

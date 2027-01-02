@@ -1,0 +1,971 @@
+{
+  "iso": "MEX",
+  "countryName": "Mexico",
+  "countryTradition": {
+    "traditionLabel": {
+      "en": "Chinampa Water Guilds & CENAPRED Craft",
+      "es": "Chinampas, milpa y alerta CENAPRED",
+      "ar": "تقنية التشينامباس وإنذار الكوارث المكسيكي"
+    },
+    "era": "living",
+    "originRegion": {
+      "en": "Mexico",
+      "es": "México",
+      "ar": "المكسيك"
+    },
+    "originNote": {
+      "en": "Mexico blends Mesoamerican Chinampa wetland agriculture and Milpa biodiversity with CENAPRED seismic/volcanic watch and SENER clean-grid engineering.",
+      "es": "México une agricultura lacustre Chinampa y milpa biodiversa con vigilancia sísmico-volcánica CENAPRED y energía SENER.",
+      "ar": "تجمع المكسيك بين زراعة التشينامباس المائية والتنوع الحيوي للميلبا مع رصد البراكين والزلازل ومشروعات الطاقة."
+    },
+    "sources": [
+      {
+        "title": "CENAPRED National Center for Disaster Prevention",
+        "url": "https://www.gob.mx/cenapred",
+        "note": "Coordinating seismic alarms, Popocatépetl volcanic watch, and municipal flood guides."
+      },
+      {
+        "title": "SENER Ministry of Energy Mexico",
+        "url": "https://www.gob.mx/sener",
+        "note": "Publishing national electrical transition, hydro, and geothermal baselines."
+      }
+    ]
+  },
+  "domains": {
+    "mysteries": {
+      "id": "mex-mysteries",
+      "door": "mysteries",
+      "icon": "chalkboard",
+      "doorTitle": {
+        "en": "Open Problems",
+        "es": "Problemas Abiertos",
+        "ar": "مشكلات مفتوحة"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Chinampa Water Guilds & CENAPRED Craft",
+        "es": "Chinampas, milpa y alerta CENAPRED",
+        "ar": "تقنية التشينامباس وإنذار الكوارث المكسيكي"
+      },
+      "chipTitle": {
+        "en": "Verify volcano ash, SASMEX quakes, and energy data at CENAPRED & SENER",
+        "es": "Validar ceniza volcánica, sismos y energía en CENAPRED y SENER",
+        "ar": "التحقق المفتوح من البراكين والزلازل والطاقة في المكسيك"
+      },
+      "title": {
+        "en": "Popocatépetl & Valley Science: hazards tested against rock",
+        "es": "Popocatépetl y ciencia sísmica: prueba física",
+        "ar": "علوم البراكين والوادي: التحقق الميداني الصارم"
+      },
+      "summary": {
+        "en": "Deep Pacific subduction quakes, Popocatépetl ash plumes, and Category-5 Acapulco hurricanes strengthen fast — sloppy private apps omit local topography.",
+        "es": "Sismos del Pacífico, ceniza del Popocatépetl y huracanes categoría 5 aceleran rápido — apps simples omiten relieve local.",
+        "ar": "تتسارع زلازل الهادئ وأعمدة رماد البراكين والأعاصير القوية — وتغفل التطبيقات المبسطة التضاريس المحلية."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Context-Only Coverage: 4 of 9 readiness flags are tracked across Mexico; empirical readiness ratings await comprehensive testing.",
+        "es": "Cobertura contextual: 4 de 9 señales observadas en México; la evaluación numérica completa aguarda calibración.",
+        "ar": "تغطية سياقية: رُصدت 4 من 9 إشارات جاهزية في المكسيك، وتنتظر الدرجة الكاملة التقييم الشامل."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "discernment",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "Physical CENAPRED seismographs and ash gauges alongside SENER logs",
+          "es": "Sismógrafos y sensores CENAPRED físicos junto a registros abiertos SENER",
+          "ar": "مقاييس الزلازل والرماد الميدانية مقترنة بسجلات الطاقة المفتوحة"
+        },
+        "safeguardChecklistIdx": 2
+      },
+      "atlasRefs": [
+        "SC-06",
+        "SC-14"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto matches a Puebla volcano ashfall forecast beside physical CENAPRED lahar slope monitors and village observer radios.",
+          "es": "Toto coteja un pronóstico de ceniza volcánica cerca de Puebla con monitores físicos de lahar CENAPRED y vigías locales.",
+          "ar": "يقارن توتو توقع سقوط الرماد البركاني قرب بويبلا بمراقبات الانهيارات الفعلية وفرق الرصد المحلية."
+        },
+        "totoLine": {
+          "en": "Toto: Physical volcano monitors checked ash plumes.",
+          "es": "Toto: Sensores de volcán validaron plumas reales.",
+          "ar": "توتو: مستشعرات البركان فحصت سحب الرماد."
+        },
+        "transcript": {
+          "en": "Toto matches a Puebla volcano ashfall forecast beside physical CENAPRED lahar slope monitors and village observer radios.",
+          "es": "Toto coteja un pronóstico de ceniza volcánica cerca de Puebla con monitores físicos de lahar CENAPRED y vigías locales.",
+          "ar": "يقارن توتو توقع سقوط الرماد البركاني قرب بويبلا بمراقبات الانهيارات الفعلية وفرق الرصد المحلية."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Viral social bots recycle old earthquake videos during minor tremors, causing crowded evacuations before checking official CENAPRED bulletins.",
+          "es": "Bots sociales viralizan vídeos sísmicos antiguos ante temblores leves provocando pánico sin consultar CENAPRED.",
+          "ar": "تنشر حسابات آلية مقاطع قديمة أثناء الهزات الخفيفة مثيرةً ذعراً قبل مراجعة نشرات المركز الرسمي."
+        },
+        "transcript": {
+          "en": "Viral social bots recycle old earthquake videos during minor tremors, causing crowded evacuations before checking official CENAPRED bulletins.",
+          "es": "Bots sociales viralizan vídeos sísmicos antiguos ante temblores leves provocando pánico sin consultar CENAPRED.",
+          "ar": "تنشر حسابات آلية مقاطع قديمة أثناء الهزات الخفيفة مثيرةً ذعراً قبل مراجعة نشرات المركز الرسمي."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do Mexican earth scientists and volcano monitors pair 60-second SASMEX warning speed with hard physical evidence?",
+          "es": "¿Cómo unen científicos mexicanos la velocidad de alerta sísmica con evidencia física comprobada?",
+          "ar": "كيف يجمع علماء الأرض في المكسيك بين سرعة الإنذار المبكر والأدلة المادية الدقيقة؟"
+        },
+        "transcript": {
+          "en": "How do Mexican earth scientists and volcano monitors pair 60-second SASMEX warning speed with hard physical evidence?",
+          "es": "¿Cómo unen científicos mexicanos la velocidad de alerta sísmica con evidencia física comprobada?",
+          "ar": "كيف يجمع علماء الأرض في المكسيك بين سرعة الإنذار المبكر والأدلة المادية الدقيقة؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Cross-verify Popocatépetl ash, hurricane, and seismic guides at gob.mx/cenapred.",
+              "es": "Contrastar guías de ceniza volcánica, ciclones y sismos en gob.mx/cenapred.",
+              "ar": "مطابقة إرشادات الرماد البركاني والأعاصير والزلازل عبر gob.mx/cenapred."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Anchor electrical reserve and geothermal data openly inside gob.mx/sener.",
+              "es": "Basar reservas eléctricas y geotermia en datos abiertos de gob.mx/sener.",
+              "ar": "ربط بيانات احتياطي الكهرباء والطاقة الحرارية بمصادر gob.mx/sener المفتوحة."
+            },
+            "light": "Wisdom",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Preserve ejido community guards tracking highland wells and volcano streams directly.",
+              "es": "Conservar guardias ejidales que vigilen pozos serranos y barrancas en persona.",
+              "ar": "صون مراقبة المجتمعات الريفية للآبار والوديان الجبلية ميدانياً."
+            },
+            "light": "Fairness",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Pairing CENAPRED volcanic instrumentation with neighborhood Brigadas keeps calm preparedness sharper than viral screens.",
+          "es": "Unir instrumentación CENAPRED con brigadas vecinales vuelve la calma más precisa que cualquier rumor viral.",
+          "ar": "يُبقي اقتران أجهزة الوقاية الوطنية بفرق الأحياء الاستعدادَ الهادئ أصدق من الشائعات."
+        },
+        "actionCardTitle": {
+          "en": "Check volcano & disaster guides at CENAPRED",
+          "es": "Revisa alertas de volcanes, lluvias y sismos en CENAPRED",
+          "ar": "تحقق من إرشادات البراكين والكوارث في CENAPRED"
+        },
+        "actionCardStep": {
+          "en": "Verify earthquake preparedness, hurricane shelters, and volcano alert phases directly on gob.mx/cenapred.",
+          "es": "Consulta fases volcánicas, refugios de ciclón y protocolos de sismo directamente en gob.mx/cenapred.",
+          "ar": "راجع مراحل التنبيه البركاني وملاجئ الأعاصير وإرشادات الزلازل مباشرة في gob.mx/cenapred."
+        },
+        "pledgeLabel": {
+          "en": "I'll check official CENAPRED bulletins before sharing",
+          "es": "Verificaré boletines reales CENAPRED antes de compartir",
+          "ar": "سأتحقق من نشرات CENAPRED الرسمية قبل المشاركة"
+        },
+        "transcript": {
+          "en": "Pairing CENAPRED volcanic instrumentation with neighborhood Brigadas keeps calm preparedness sharper than viral screens.",
+          "es": "Unir instrumentación CENAPRED con brigadas vecinales vuelve la calma más precisa que cualquier rumor viral.",
+          "ar": "يُبقي اقتران أجهزة الوقاية الوطنية بفرق الأحياء الاستعدادَ الهادئ أصدق من الشائعات."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "CENAPRED and SENER publish open disaster-prevention manuals and national energy planning series across all thirty-two states today.",
+          "es": "CENAPRED y SENER publican hoy manuales abiertos de prevención y energía por los treinta y dos estados.",
+          "ar": "تنشر مؤسستا الوقاية والطاقة اليوم أدلة مفتوحة للسلامة وتخطيط الكهرباء في جميع الولايات."
+        },
+        "observedMetric": null,
+        "source": "CENAPRED Atlas & Hazard Manuals",
+        "sourceUrl": "https://www.gob.mx/cenapred",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "CENAPRED Atlas & Hazard Manuals",
+          "url": "https://www.gob.mx/cenapred",
+          "note": "Delivering open municipal hazard maps and community civil-protection guides."
+        },
+        {
+          "title": "SENER National Energy Planning",
+          "url": "https://www.gob.mx/sener",
+          "note": "Publishing transparent power-grid fuel mix and regional transmission reliability."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Mexico civic & scholarly review",
+        "es": "Abierto a revisión cívica en Mexico",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Mexico"
+      },
+      "status": "review_open"
+    },
+    "gadgets": {
+      "id": "mex-gadgets",
+      "door": "gadgets",
+      "icon": "pocket",
+      "doorTitle": {
+        "en": "Everyday Technologies",
+        "es": "Tecnologías Cotidianas",
+        "ar": "تقنيات يومية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Chinampa Water Guilds & CENAPRED Craft",
+        "es": "Chinampas, milpa y alerta CENAPRED",
+        "ar": "تقنية التشينامباس وإنذار الكوارث المكسيكي"
+      },
+      "chipTitle": {
+        "en": "Keep Mexico City Metro cards, clinics, and Tiendas steady post-quake",
+        "es": "Tarjetas Metro CDMX, clínicas y tienditas seguras sin nube",
+        "ar": "استمرار بطاقة المترو والعيادات والمتاجر المحلية بعد الزلازل"
+      },
+      "title": {
+        "en": "Movilidad Cards & Brigadas: urban-to-pueblo backup",
+        "es": "Tarjeta Movilidad y brigadas: respaldo sin red",
+        "ar": "بطاقة التنقل والفرق المجتمعية: بديل يصمد بلا شبكة"
+      },
+      "summary": {
+        "en": "Metro tap cards and QR kiosks move Mexico City daily — yet September earthquakes and Pacific hurricanes sever substations across Oaxaca and Guerrero cleanly.",
+        "es": "Tarjetas de movilidad mueven ciudades — pero sismos y huracanes en Oaxaca y Guerrero apagan subestaciones de golpe.",
+        "ar": "تحرك بطاقات النقل المدن يومياً — لكن الزلازل والأعاصير تقطع المحطات الكهربائية والاتصالات أحياناً."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Enabling Infrastructure is tracked among Mexico's 4/9 context flags; physical peso bills and municipal battery horns bridge blackouts.",
+        "es": "Infraestructura integra las 4/9 señales en México; billetes físicos y bocinas municipales sostienen calma sin luz.",
+        "ar": "تندرج البنية التحتية ضمن الإشارات الأربع؛ وتسد الأوراق النقدية وصفارات البلديات فجوة الانقطاعات."
+      },
+      "shadowTag": "Dependence",
+      "binding": {
+        "primary": "t_half",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "Physical stored-value Metro chips, peso banknotes, and battery quake alarms",
+          "es": "Tarjetas físicas de transporte local, efectivo en pesos y alarmas sísmicas a pila",
+          "ar": "بطاقات نقل مادية مخزنة وأوراق البيزو النقدية ومنبهات الزلازل بالبطاريات"
+        },
+        "safeguardChecklistIdx": 0
+      },
+      "atlasRefs": [
+        "SC-19",
+        "SC-20"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto boards a Mexico City trolleybus accepting offline stored-value Movilidad Integrada cards while a neighborhood pharmacy reads handwritten prescriptions calmly.",
+          "es": "Toto sube a un trolebús capitalino aceptando tarjeta física offline mientras la farmacia vecinal surte recetas manuscritas.",
+          "ar": "يستقل توتو الحافلة الكهربائية ببطاقة نقل مادية غير متصلة بينما تصرف الصيدلية المحلية الوصفات الورقية بهدوء."
+        },
+        "totoLine": {
+          "en": "Toto: Offline Metro chips & cash stayed smooth.",
+          "es": "Toto: Tarjetas locales y efectivo mantuvieron calma.",
+          "ar": "توتو: البطاقات غير المتصلة والنقد حفظا الهدوء."
+        },
+        "transcript": {
+          "en": "Toto boards a Mexico City trolleybus accepting offline stored-value Movilidad Integrada cards while a neighborhood pharmacy reads handwritten prescriptions calmly.",
+          "es": "Toto sube a un trolebús capitalino aceptando tarjeta física offline mientras la farmacia vecinal surte recetas manuscritas.",
+          "ar": "يستقل توتو الحافلة الكهربائية ببطاقة نقل مادية غير متصلة بينما تصرف الصيدلية المحلية الوصفات الورقية بهدوء."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Smart parking garages and cloud banking locks stall commuters and coastal families whenever Category-5 storms knock out power trunks.",
+          "es": "Estacionamientos y bancos solo digitales detienen usuarios y familias costeras tras huracanes severos.",
+          "ar": "تعطل المواقف والمصارف المعتمدة على السحابة وحدها السكانَ والأسر الساحلية بعد الأعاصير المدمرة."
+        },
+        "transcript": {
+          "en": "Smart parking garages and cloud banking locks stall commuters and coastal families whenever Category-5 storms knock out power trunks.",
+          "es": "Estacionamientos y bancos solo digitales detienen usuarios y familias costeras tras huracanes severos.",
+          "ar": "تعطل المواقف والمصارف المعتمدة على السحابة وحدها السكانَ والأسر الساحلية بعد الأعاصير المدمرة."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do Mexican cities and Sierra communities keep clinics, transport, and markets smooth after big quakes or hurricanes?",
+          "es": "¿Cómo mantienen ciudades mexicanas y sierras clínicas, transporte y mercados activos tras sismos o ciclones?",
+          "ar": "كيف تحافظ المدن المكسيكية وقرى الجبال على العيادات والمواصلات والأسواق عاملة بعد الزلازل والأعاصير؟"
+        },
+        "transcript": {
+          "en": "How do Mexican cities and Sierra communities keep clinics, transport, and markets smooth after big quakes or hurricanes?",
+          "es": "¿Cómo mantienen ciudades mexicanas y sierras clínicas, transporte y mercados activos tras sismos o ciclones?",
+          "ar": "كيف تحافظ المدن المكسيكية وقرى الجبال على العيادات والمواصلات والأسواق عاملة بعد الزلازل والأعاصير؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Keep physical stored-value transit cards and Mexican peso banknotes accepted broadly.",
+              "es": "Conservar tarjetas físicas de movilidad offline y aceptación amplia de efectivo en pesos.",
+              "ar": "الإبقاء على بطاقات التنقل المادية غير المتصلة وقبول أوراق البيزو النقدية."
+            },
+            "light": "Fairness",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Equip rural ejido health centers in Sierra regions with solar batteries and VHF radio.",
+              "es": "Dotar centros de salud serranos con baterías solares, frío autónomo y radio VHF.",
+              "ar": "تجهيز المراكز الصحية الجبلية ببطاريات شمسية ولاسلكي VHF."
+            },
+            "light": "Capability",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Preserve home mochilas de emergencia with battery radio and manual door keys.",
+              "es": "Promover mochila de emergencia con radio a pilas, agua y llaves manuales.",
+              "ar": "ترسيخ ثقافة حقيبة الطوارئ المنزلية براديو البطاريات والمفاتيح اليدوية."
+            },
+            "light": "Foresight",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Adding solar micro-storage inside rural clinics right beside physical transit cards keeps communities calm when grids tremble.",
+          "es": "Sumar almacenamiento solar rural junto a tarjetas físicas urbanas mantiene serenas las comunidades al temblar.",
+          "ar": "يُبقي تزويد العيادات الريفية بالتخزين الشمسي مع بطاقات التنقل المادية المجتمعات هادئة وقت الهزات."
+        },
+        "actionCardTitle": {
+          "en": "Pack a family Mochila de Emergencia with radio & cash",
+          "es": "Prepara tu Mochila de Emergencia con radio, papeles y pesos",
+          "ar": "جهز حقيبة الطوارئ العائلية بالراديو والوثائق والنقد"
+        },
+        "actionCardStep": {
+          "en": "Follow CENAPRED Mochila de Emergencia checklists at gob.mx/cenapred with paper medical IDs, water, flashlight, and small bills.",
+          "es": "Revisa la guía Mochila de Emergencia en gob.mx/cenapred con copias médicas en papel, agua, linterna y efectivo.",
+          "ar": "اتبع قائمة حقيبة الطوارئ في gob.mx/cenapred واضعاً الوثائق الطبية الورقية والمياه والمصباح والنقد."
+        },
+        "pledgeLabel": {
+          "en": "I'll maintain an offline Mochila de Emergencia",
+          "es": "Mantendré mochila familiar con radio y efectivo lista",
+          "ar": "سأحافظ على حقيبة طوارئ جاهزة بالراديو والنقد"
+        },
+        "transcript": {
+          "en": "Adding solar micro-storage inside rural clinics right beside physical transit cards keeps communities calm when grids tremble.",
+          "es": "Sumar almacenamiento solar rural junto a tarjetas físicas urbanas mantiene serenas las comunidades al temblar.",
+          "ar": "يُبقي تزويد العيادات الريفية بالتخزين الشمسي مع بطاقات التنقل المادية المجتمعات هادئة وقت الهزات."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "CENAPRED promotes hands-on family emergency backpacks and municipal brigadas across neighborhoods and schools today.",
+          "es": "CENAPRED promueve hoy mochilas de emergencia y brigadas vecinales en barrios y escuelas de todo el país.",
+          "ar": "تُشجع الوقاية الوطنية اليوم حقائب الطوارئ العائلية وفرق الأحياء عبر المدارس والمناطق."
+        },
+        "observedMetric": null,
+        "source": "CENAPRED Family Emergency Backpack Guide",
+        "sourceUrl": "https://www.gob.mx/cenapred",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "CENAPRED Family Emergency Backpack Guide",
+          "url": "https://www.gob.mx/cenapred",
+          "note": "Outlining practical offline household survival supplies for quakes and storms."
+        },
+        {
+          "title": "SENER Rural Clean Microgrid Programs",
+          "url": "https://www.gob.mx/sener",
+          "note": "Extending off-grid solar storage to remote Sierra and desert municipalities."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Mexico civic & scholarly review",
+        "es": "Abierto a revisión cívica en Mexico",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Mexico"
+      },
+      "status": "review_open"
+    },
+    "epic": {
+      "id": "mex-epic",
+      "door": "epic",
+      "icon": "eye",
+      "doorTitle": {
+        "en": "Transformative Powers",
+        "es": "Poderes Transformadores",
+        "ar": "قدرات تحولية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Chinampa Water Guilds & CENAPRED Craft",
+        "es": "Chinampas, milpa y alerta CENAPRED",
+        "ar": "تقنية التشينامباس وإنذار الكوارث المكسيكي"
+      },
+      "chipTitle": {
+        "en": "Empower artisans, engineers, and border/rural cooperatives evenly",
+        "es": "Impulsar artesanos, ingenieros y cooperativas por igual",
+        "ar": "تمكين الحرفيين والمهندسين والتعاونيات الريفية بإنصاف"
+      },
+      "title": {
+        "en": "Ejido & Cooperativa Craft: fair regional skill bridges",
+        "es": "Ejidos y cooperativas: puentes técnicos dignos",
+        "ar": "الأراضي الجماعية والتعاونيات: جسور مهارة كريمة"
+      },
+      "summary": {
+        "en": "Nearshoring automotive lines, platform courier apps, and rural water pressures test mid-career mechanics and campesinos across thirty-two states.",
+        "es": "Líneas automotrices, apps de reparto y presión hídrica prueban a mecánicos veteranos y campesinos por igual.",
+        "ar": "تختبر خطوط التصنيع وتطبيقات التوصيل وضغوط المياه الميكانيكيين المخضرمين والمزارعين عبر الولايات."
+      },
+      "honestyLabel": "Possible soon",
+      "honestyNote": {
+        "en": "4 of 9 context flags are tracked including Decision Agency; channeling clean-grid & water training into cooperative workshops strengthens livelihoods.",
+        "es": "4 de 9 señales observadas incluida Agencia; llevar formación limpia e hídrica a talleres cooperativos fortalece ingresos.",
+        "ar": "رُصدت 4 من 9 إشارات تشمل وكالة القرار؛ ويعزز توجيه التدريب نحو التعاونيات صمودَ الدخل."
+      },
+      "shadowTag": "Control",
+      "binding": {
+        "primary": "p8_post_labor",
+        "secondary": "governance",
+        "dependencyLabel": {
+          "en": "Polytechnic clean-grid training plus plain Spanish worker/credit appeals",
+          "es": "Formación politécnica en redes limpias más apelación laboral y crediticia clara",
+          "ar": "تأهيل تقني في الشبكات النظيفة مقترن بحق تظلم واضح بالإسبانية"
+        },
+        "safeguardChecklistIdx": 4
+      },
+      "atlasRefs": [
+        "SC-09",
+        "SC-12"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto watches a Oaxaca coffee cooperative and a Monterrey plant technician inspect solar cold-chain wiring using open engineering standards.",
+          "es": "Toto ve a una cooperativa cafetera en Oaxaca y un técnico en Monterrey revisar cableado solar frío con normas abiertas.",
+          "ar": "يشاهد توتو تعاونية بن في واهاكا وفنياً في مونتيري يراجعان معاً تمديدات التبريد الشمسي وفق معايير مفتوحة."
+        },
+        "totoLine": {
+          "en": "Toto: Open standards bridged workshop & co-op.",
+          "es": "Toto: Normas abiertas unieron taller y cooperativa.",
+          "ar": "توتو: المعايير المفتوحة جمعت الورشة بالتعاونية."
+        },
+        "transcript": {
+          "en": "Toto watches a Oaxaca coffee cooperative and a Monterrey plant technician inspect solar cold-chain wiring using open engineering standards.",
+          "es": "Toto ve a una cooperativa cafetera en Oaxaca y un técnico en Monterrey revisar cableado solar frío con normas abiertas.",
+          "ar": "يشاهد توتو تعاونية بن في واهاكا وفنياً في مونتيري يراجعان معاً تمديدات التبريد الشمسي وفق معايير مفتوحة."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Opaque delivery-app deactivation rules and closed factory quota targets penalize couriers and weavers without clear Spanish human review.",
+          "es": "Suspensiones automáticas opacas en reparto o metas fabriles cerradas sancionan sin revisión humana clara en español.",
+          "ar": "تفرض تطبيقات التوصيل وأنظمة الحصص المغلقة عقوبات فورية دون مراجعة بشرية واضحة بالإسبانية."
+        },
+        "transcript": {
+          "en": "Opaque delivery-app deactivation rules and closed factory quota targets penalize couriers and weavers without clear Spanish human review.",
+          "es": "Suspensiones automáticas opacas en reparto o metas fabriles cerradas sancionan sin revisión humana clara en español.",
+          "ar": "تفرض تطبيقات التوصيل وأنظمة الحصص المغلقة عقوبات فورية دون مراجعة بشرية واضحة بالإسبانية."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How can Mexico turn industrial engineering and ancestral cooperativism into durable shared security?",
+          "es": "¿Cómo transforma México ingeniería industrial y cooperativismo ancestral en seguridad compartida duradera?",
+          "ar": "كيف تحوّل المكسيك الهندسة الصناعية والتعاونيات العريقة إلى أمان مهني مشترك ومستدام؟"
+        },
+        "transcript": {
+          "en": "How can Mexico turn industrial engineering and ancestral cooperativism into durable shared security?",
+          "es": "¿Cómo transforma México ingeniería industrial y cooperativismo ancestral en seguridad compartida duradera?",
+          "ar": "كيف تحوّل المكسيك الهندسة الصناعية والتعاونيات العريقة إلى أمان مهني مشترك ومستدام؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Expand public engineering education around solar grids, geothermal, and water reuse.",
+              "es": "Ampliar educación pública técnica en microrredes solares, geotermia y agua limpia.",
+              "ar": "توسيع التعليم الهندسي العام في الشبكات الشمسية والطاقة الحرارية وتدوير المياه."
+            },
+            "light": "Capability",
+            "shadow": "Power"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Require plain Spanish written recourse inside gig apps, banking, and hiring filters.",
+              "es": "Exigir explicación escrita clara en español en apps de reparto, bancos y empleo.",
+              "ar": "إلزام التفسير المكتوب بالإسبانية الواضحة في التطبيقات والمصارف والتوظيف."
+            },
+            "light": "Clarity",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Back indigenous artisan and cacao cooperatives controlling local pricing directly.",
+              "es": "Respaldar cooperativas artesanales y agrarias dueñas directas de precios y calidad.",
+              "ar": "دعم تعاونيات الحرفيين والكاكاو لتمتلك قرار تسعيرها المباشر."
+            },
+            "light": "Fairness",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Pairing industrial talent with transparent cooperative ownership ensures nearshoring lifts Oaxaca campesinos alongside factory towns.",
+          "es": "Unir talento industrial con propiedad cooperativa transparente asegura beneficios desde fábricas hasta Oaxaca.",
+          "ar": "يضمن اقتران الكفاءات الصناعية بملكية التعاونيات الشفافة وصولَ التنمية إلى القرى والمدن الصناعية معاً."
+        },
+        "actionCardTitle": {
+          "en": "Explore public energy & risk preparedness resources",
+          "es": "Consulta recursos abiertos energéticos y de protección civil",
+          "ar": "استكشف الموارد العامة للطاقة والوقاية المدنية"
+        },
+        "actionCardStep": {
+          "en": "Review open national clean-energy transition reports at gob.mx/sener and community risk training at gob.mx/cenapred.",
+          "es": "Revisa reportes abiertos de transición energética en gob.mx/sener y guías comunitarias en gob.mx/cenapred.",
+          "ar": "اطلع على تقارير تحول الطاقة النظيفة في gob.mx/sener وأدلة التدريب المجتمعي في gob.mx/cenapred."
+        },
+        "pledgeLabel": {
+          "en": "I'll back transparent worker appeals & rural co-ops",
+          "es": "Apoyaré apelación laboral clara y cooperativas rurales",
+          "ar": "سأدعم حق مراجعة العمال والتعاونيات الريفية"
+        },
+        "transcript": {
+          "en": "Pairing industrial talent with transparent cooperative ownership ensures nearshoring lifts Oaxaca campesinos alongside factory towns.",
+          "es": "Unir talento industrial con propiedad cooperativa transparente asegura beneficios desde fábricas hasta Oaxaca.",
+          "ar": "يضمن اقتران الكفاءات الصناعية بملكية التعاونيات الشفافة وصولَ التنمية إلى القرى والمدن الصناعية معاً."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Possible soon",
+        "reason": {
+          "en": "SENER energy transition guides and CENAPRED municipal brigades coordinate technical safety learning across states today.",
+          "es": "Guías SENER de transición energética y brigadas CENAPRED coordinan hoy formación técnica segura en los estados.",
+          "ar": "تُنسق وزارة الطاقة وهيئة الوقاية اليوم برامج التدريب التقني الآمن عبر الولايات."
+        },
+        "observedMetric": null,
+        "source": "SENER Clean Technology & Workforce Outlooks",
+        "sourceUrl": "https://www.gob.mx/sener",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "SENER Clean Technology & Workforce Outlooks",
+          "url": "https://www.gob.mx/sener",
+          "note": "Informing vocational planning around geothermal, solar, and grid modernization."
+        },
+        {
+          "title": "CENAPRED Community Resilience Brigades",
+          "url": "https://www.gob.mx/cenapred",
+          "note": "Training neighborhood volunteers across schools, workshops, and municipalities."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Mexico civic & scholarly review",
+        "es": "Abierto a revisión cívica en Mexico",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Mexico"
+      },
+      "status": "review_open"
+    },
+    "movie": {
+      "id": "mex-movie",
+      "door": "movie",
+      "icon": "frame",
+      "doorTitle": {
+        "en": "Culture & Creativity",
+        "es": "Cultura y Creatividad",
+        "ar": "الثقافة والإبداع"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Chinampa Water Guilds & CENAPRED Craft",
+        "es": "Chinampas, milpa y alerta CENAPRED",
+        "ar": "تقنية التشينامباس وإنذار الكوارث المكسيكي"
+      },
+      "chipTitle": {
+        "en": "Safeguard 68 Indigenous tongues, Milpa seed lore, and mural arts",
+        "es": "Cuidar 68 lenguas originarias, milpa y patrimonio mural",
+        "ar": "حفظ 68 لغة أصلية ومعارف البذور وفنون الجداريات بأمانة"
+      },
+      "title": {
+        "en": "Sixty-Eight Tongues & Codex Memory: attributed craft",
+        "es": "Sesenta y ocho lenguas y códices: autoría viva",
+        "ar": "ثمانٍ وستون لغة وذاكرة المخطوطات: إبداع موثق"
+      },
+      "summary": {
+        "en": "Automated text and art tools ignore Nahuatl, Maya, Zapotec, Mixtec, and Rarámuri voices while copying Talavera & Oaxaca textiles uncredited.",
+        "es": "Motores ignoran náhuatl, maya, zapoteco, mixteco y rarámuri mientras copian textiles oaxaqueños y talavera sin crédito.",
+        "ar": "تُهمل الأدوات الآلية لغات الناهواتل والمايا والزابوتيك والميكستيك وتنسخ منسوجات واهاكا والفخار دون إسناد."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Mexico actively recognizes sixty-eight Indigenous linguistic groupings alongside centuries of codices, Son Jarocho verse, and artisan guilds.",
+        "es": "México reconoce sesenta y ocho agrupaciones lingüísticas originarias junto a códices, Son Jarocho y gremios artesanos.",
+        "ar": "تعترف المكسيك بثمانٍ وستين مجموعة لغوية أصلية بجانب المخطوطات التراثية والموسيقى الشعبية ونقابات الحرف."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "discernment",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "Community-consented indigenous language preservation paired with craft attribution",
+          "es": "Preservación lingüística con consentimiento comunitario unida a crédito artesano",
+          "ar": "حفظ اللغات الأصلية بموافقة المجتمعات مقترناً بتوثيق الحرفيين"
+        },
+        "safeguardChecklistIdx": 2
+      },
+      "atlasRefs": [
+        "SC-17",
+        "SC-18"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto verifies a Zapotec wool-dye recipe and Veracruz Son Jarocho décima carried respectfully with exact town and artisan family names.",
+          "es": "Toto verifica una receta de tinte natural zapoteca y una décima de Son Jarocho con nombres exactos de pueblo y taller.",
+          "ar": "يتحقق توتو من وصفة صباغة طبيعية زابوتيكية وأبيات تراثية موثقة باسم البلدة وعائلة الحرفيين."
+        },
+        "totoLine": {
+          "en": "Toto: Sixty-eight living tongues & guilds honored.",
+          "es": "Toto: Sesenta y ocho lenguas y talleres honrados.",
+          "ar": "توتو: اللغات وروابط الحرف موثقة باحترام."
+        },
+        "transcript": {
+          "en": "Toto verifies a Zapotec wool-dye recipe and Veracruz Son Jarocho décima carried respectfully with exact town and artisan family names.",
+          "es": "Toto verifica una receta de tinte natural zapoteca y una décima de Son Jarocho con nombres exactos de pueblo y taller.",
+          "ar": "يتحقق توتو من وصفة صباغة طبيعية زابوتيكية وأبيات تراثية موثقة باسم البلدة وعائلة الحرفيين."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Fast clothing generators lift sacred Oaxaca Huipil embroidery patterns cleanly stripped of village names for overseas retail.",
+          "es": "Generadores textiles replican bordados sagrados huipiles de Oaxaca sin nombre de aldea ni consentimiento colectivo.",
+          "ar": "تنسخ مولدات الملابس نقوش التطريز التقليدي في واهاكا تجارياً دون ذكر اسم القرية أو موافقة صانعاتها."
+        },
+        "transcript": {
+          "en": "Fast clothing generators lift sacred Oaxaca Huipil embroidery patterns cleanly stripped of village names for overseas retail.",
+          "es": "Generadores textiles replican bordados sagrados huipiles de Oaxaca sin nombre de aldea ni consentimiento colectivo.",
+          "ar": "تنسخ مولدات الملابس نقوش التطريز التقليدي في واهاكا تجارياً دون ذكر اسم القرية أو موافقة صانعاتها."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How can Mexican digital tools honor sixty-eight living languages and village weavers instead of extracting uncredited style?",
+          "es": "¿Cómo honran las herramientas digitales sesenta y ocho lenguas y tejedoras locales sin apropiarse su arte?",
+          "ar": "كيف تكرّم الأدوات الرقمية اللغات الحية الثماني والستين والنساجين بدلاً من استغلال فنونهم دون إسناد؟"
+        },
+        "transcript": {
+          "en": "How can Mexican digital tools honor sixty-eight living languages and village weavers instead of extracting uncredited style?",
+          "es": "¿Cómo honran las herramientas digitales sesenta y ocho lenguas y tejedoras locales sin apropiarse su arte?",
+          "ar": "كيف تكرّم الأدوات الرقمية اللغات الحية الثماني والستين والنساجين بدلاً من استغلال فنونهم دون إسناد؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Protect collective village attribution and free consent on Huipil, Alebrije, and pottery.",
+              "es": "Proteger autoría colectiva aldeana y consentimiento previo en huipiles, alebrijes y barro.",
+              "ar": "حماية الملكية الجماعية للقرى والموافقة المسبقة في المنسوجات والفخار."
+            },
+            "light": "Fairness",
+            "shadow": "Control"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Build open Nahuatl, Maya, and Zapotec audio libraries led by native youth and elders.",
+              "es": "Crear acervos orales en náhuatl, maya y zapoteco guiados por jóvenes y sabios locales.",
+              "ar": "إنشاء أرشيفات صوتية بالناهواتل والمايا والزابوتيك يقودها الشباب وكبار السن."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Preserve local municipal archives, codex facsimiles, and oral cassettes offline.",
+              "es": "Conservar archivos municipales, facsímiles de códices y grabaciones fuera de la nube.",
+              "ar": "حفظ الأرشيفات البلدية ونسخ المخطوطات والتسجيلات محلياً."
+            },
+            "light": "Wisdom",
+            "shadow": "Dependence"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Just as traditional Milpa grows corn, beans, and squash together for resilience, cultural tools thrive only when elders own the seed.",
+          "es": "Como la milpa une maíz, frijol y calabaza, la memoria digital florece cuando las comunidades custodian su semilla.",
+          "ar": "تماماً كما تنمو نباتات الميلبا متكافلةً، تزدهر الذاكرة الرقمية حين يملك أهلُها جذورها."
+        },
+        "actionCardTitle": {
+          "en": "Honor local weavers & verify official regional archives",
+          "es": "Respeta autoría artesana y consulta historia oficial regional",
+          "ar": "احترم توثيق الحرفيين وتحقق من المصادر الإقليمية الرسمية"
+        },
+        "actionCardStep": {
+          "en": "Credit named pueblos and artisan guilds whenever sharing Mexican weaves, pottery, and disaster history guides from CENAPRED.",
+          "es": "Acredita pueblos y talleres locales al compartir textiles, cerámica y crónicas de prevención desde fuentes abiertas.",
+          "ar": "وثّق أسماء القرى وروابط الحرفيين عند مشاركة المنسوجات والفخار والمصادر التاريخية."
+        },
+        "pledgeLabel": {
+          "en": "I'll credit Mexican artisans & sixty-eight living tongues",
+          "es": "Acreditaré artesanos mexicanos y sesenta y ocho lenguas",
+          "ar": "سأوثق الحرفيين المكسيكيين واللغات الحية"
+        },
+        "transcript": {
+          "en": "Just as traditional Milpa grows corn, beans, and squash together for resilience, cultural tools thrive only when elders own the seed.",
+          "es": "Como la milpa une maíz, frijol y calabaza, la memoria digital florece cuando las comunidades custodian su semilla.",
+          "ar": "تماماً كما تنمو نباتات الميلبا متكافلةً، تزدهر الذاكرة الرقمية حين يملك أهلُها جذورها."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "CENAPRED historical disaster chronicles and regional community museums document diverse pueblo stewardship across states today.",
+          "es": "Crónicas históricas CENAPRED y museos locales documentan hoy el cuidado comunitario en pueblos de todo el país.",
+          "ar": "تُوثق السجلات التاريخية والمتاحف المجتمعية اليوم رعاية القرى للتراث across الولايات."
+        },
+        "observedMetric": null,
+        "source": "CENAPRED Historical Community Chronicles",
+        "sourceUrl": "https://www.gob.mx/cenapred",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "CENAPRED Historical Community Chronicles",
+          "url": "https://www.gob.mx/cenapred",
+          "note": "Recording civic mutual aid lessons from 1985 and 2017 earthquakes cleanly."
+        },
+        {
+          "title": "SENER Rural & Indigenous Energy Equity",
+          "url": "https://www.gob.mx/sener",
+          "note": "Supporting community-owned solar microgrids respected across regional territories."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Mexico civic & scholarly review",
+        "es": "Abierto a revisión cívica en Mexico",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Mexico"
+      },
+      "status": "review_open"
+    },
+    "world": {
+      "id": "mex-world",
+      "door": "world",
+      "icon": "lamp",
+      "doorTitle": {
+        "en": "Public Good",
+        "es": "Bien Público",
+        "ar": "الصالح العام"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Chinampa Water Guilds & CENAPRED Craft",
+        "es": "Chinampas, milpa y alerta CENAPRED",
+        "ar": "تقنية التشينامباس وإنذار الكوارث المكسيكي"
+      },
+      "chipTitle": {
+        "en": "Defend Valley chinampas, Pacific hurricane coasts, and quakes calmly",
+        "es": "Chinampas del valle, costas de huracán y alerta sísmica",
+        "ar": "حماية تشينامباس الوادي وسواحل الأعاصير وإنذار الزلازل"
+      },
+      "title": {
+        "en": "Chinampa & SASMEX Shield: living water & seismic care",
+        "es": "Chinampas y alerta SASMEX: agua viva y templanza",
+        "ar": "درع التشينامباس والإنذار الزلزالي: رعاية مائية وأمان"
+      },
+      "summary": {
+        "en": "Urban aquifer drawdown below Mexico City meets rapid Category-5 hurricanes hitting Guerrero & Yucatán alongside volcanic ash emergencies.",
+        "es": "Hundimiento de acuíferos bajo la capital coincide con huracanes categoría 5 en costas y alertas volcánicas.",
+        "ar": "يترافق استنزاف المياه الجوفية أسفل العاصمة مع أعاصير الفئة الخامسة الساحلية وطوارئ البراكين."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Mexico blends ancient water-retaining Xochimilco Chinampas with community Topos rescue solidarity and calibrated CENAPRED risk manuals.",
+        "es": "México une chinampas de Xochimilco que retienen agua con brigadas Topos y manuales públicos CENAPRED.",
+        "ar": "تجمع المكسيك بين قنوات شوشيميلكو الحافظة للمياه وتضامن فرق الإنقاذ والأدلة الوقائية الوطنية."
+      },
+      "shadowTag": "Power",
+      "binding": {
+        "primary": "governance",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "Restored Xochimilco Chinampa canals paired with physical hurricane & quake horns",
+          "es": "Canales chinamperos restaurados unidos a sirenas físicas sísmicas y de huracán",
+          "ar": "قنوات التشينامباس المرممة مقترنة بصفارات الزلازل والأعاصير المادية"
+        },
+        "safeguardChecklistIdx": 3
+      },
+      "atlasRefs": [
+        "SC-19",
+        "SC-21"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto watches Xochimilco growers clear floating Chinampa waterways catching summer deluge while urban brigadas test seismic whistles.",
+          "es": "Toto ve a chinamperos en Xochimilco limpiar canales que absorben tormentas mientras brigadas prueban silbatos sísmicos.",
+          "ar": "يشاهد توتو مزارعي شوشيميلكو ينظفون القنوات الماصة للأمطار بينما تختبر فرق الأحياء صفارات الإنذار اليدوية."
+        },
+        "totoLine": {
+          "en": "Toto: Chinampa sponges & neighborhood whistles held calm.",
+          "es": "Toto: Canales chinampa y silbatos locales respondieron.",
+          "ar": "توتو: قنوات التشينامباس وصفارات الأحياء حفظت الهدوء."
+        },
+        "transcript": {
+          "en": "Toto watches Xochimilco growers clear floating Chinampa waterways catching summer deluge while urban brigadas test seismic whistles.",
+          "es": "Toto ve a chinamperos en Xochimilco limpiar canales que absorben tormentas mientras brigadas prueban silbatos sísmicos.",
+          "ar": "يشاهد توتو مزارعي شوشيميلكو ينظفون القنوات الماصة للأمطار بينما تختبر فرق الأحياء صفارات الإنذار اليدوية."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Remote urban water pumps and coastal radio masts collapse during storm surges if municipal emergency shelters lack independent generators.",
+          "es": "Bombas de agua urbanas y torres costeras caen en tormentas si refugios municipales carecen de generador y radio propio.",
+          "ar": "تتعطل مضخات المياه الحضرية وأبراج السواحل في العواصف إذا افتقرت الملاجئ البلدية للمولدات واللاسلكي المستقل."
+        },
+        "transcript": {
+          "en": "Remote urban water pumps and coastal radio masts collapse during storm surges if municipal emergency shelters lack independent generators.",
+          "es": "Bombas de agua urbanas y torres costeras caen en tormentas si refugios municipales carecen de generador y radio propio.",
+          "ar": "تتعطل مضخات المياه الحضرية وأبراج السواحل في العواصف إذا افتقرت الملاجئ البلدية للمولدات واللاسلكي المستقل."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How can Mexico restore valley sponge wetlands while storm-proofing coastal shelters on both oceans?",
+          "es": "¿Cómo restaura México humedales chinamperos mientras blinda refugios costeros en ambos océanos?",
+          "ar": "كيف تعيد المكسيك تأهيل أراضي التشينامباس الرطبة مع تحصين ملاجئ السواحل على المحيطين؟"
+        },
+        "transcript": {
+          "en": "How can Mexico restore valley sponge wetlands while storm-proofing coastal shelters on both oceans?",
+          "es": "¿Cómo restaura México humedales chinamperos mientras blinda refugios costeros en ambos océanos?",
+          "ar": "كيف تعيد المكسيك تأهيل أراضي التشينامباس الرطبة مع تحصين ملاجئ السواحل على المحيطين؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Protect Xochimilco Chinampas and mountain forest watersheds recharging valley aquifers.",
+              "es": "Proteger chinampas de Xochimilco y bosques altos que recargan acuíferos del valle.",
+              "ar": "حماية قنوات شوشيميلكو وغابات المرتفعات المغذية للخزانات الجوفية."
+            },
+            "light": "Foresight",
+            "shadow": "Power"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Keep coastal civil-defense shelters stocked with solar batteries, water, and radios.",
+              "es": "Mantener refugios costeros con baterías solares, reservas de agua y radio VHF.",
+              "ar": "تزويد الملاجئ الساحلية ببطاريات شمسية ومخزون مياه ولاسلكي VHF."
+            },
+            "light": "Capability",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Preserve citizen Topos drills and clear audible neighborhood alerts before storms.",
+              "es": "Preservar simulacros ciudadanos tipo Topos y alertas sonoras claras vecinales.",
+              "ar": "استدامة تدريبات المتطوعين الأهلية والصفارات الواضحة المسموعة قبل العواصف."
+            },
+            "light": "Clarity",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Restoring sponge Chinampas and equipping coastal shelters with off-grid solar VHF links protects valleys and bays alike.",
+          "es": "Restaurar chinampas esponja y dotar refugios costeros con radio solar protege por igual valles y bahías.",
+          "ar": "يحمي ترميم قنوات التشينامباس وتجهيز الملاجئ الساحلية بلاسلكي شمسي الوديانَ والخلجانَ معاً."
+        },
+        "actionCardTitle": {
+          "en": "Practice quake safety & hurricane prep via CENAPRED",
+          "es": "Sigue guías de sismos y ciclones en gob.mx/cenapred",
+          "ar": "تدرّب على سلامة الزلازل والأعاصير عبر CENAPRED"
+        },
+        "actionCardStep": {
+          "en": "Review official volcano semaphore rules, seismic drills, and hurricane checklists directly at gob.mx/cenapred.",
+          "es": "Revisa semáforos volcánicos, simulacros sísmicos y guías de huracanes directamente en gob.mx/cenapred.",
+          "ar": "راجع دلالات الألوان البركانية وتدريبات الزلازل والأعاصير مباشرة في gob.mx/cenapred."
+        },
+        "pledgeLabel": {
+          "en": "I'll back Chinampa sponges & solar storm shelters",
+          "es": "Apoyaré chinampas vivas y refugios costeros solares",
+          "ar": "سأدعم قنوات التشينامباس والملاجئ الشمسية الساحلية"
+        },
+        "transcript": {
+          "en": "Restoring sponge Chinampas and equipping coastal shelters with off-grid solar VHF links protects valleys and bays alike.",
+          "es": "Restaurar chinampas esponja y dotar refugios costeros con radio solar protege por igual valles y bahías.",
+          "ar": "يحمي ترميم قنوات التشينامباس وتجهيز الملاجئ الساحلية بلاسلكي شمسي الوديانَ والخلجانَ معاً."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "CENAPRED civil protection training and SENER community clean-power programs anchor disaster prevention nationwide today.",
+          "es": "Capacitación CENAPRED y programas limpios SENER sostienen hoy prevención práctica de desastres en todo el país.",
+          "ar": "ترسخ تدريبات الوقاية الوطنية وبرامج الطاقة النظيفة اليوم الوقاية من الكوارث في البلاد."
+        },
+        "observedMetric": null,
+        "source": "CENAPRED Seismic & Hurricane Protocols",
+        "sourceUrl": "https://www.gob.mx/cenapred",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "CENAPRED Seismic & Hurricane Protocols",
+          "url": "https://www.gob.mx/cenapred",
+          "note": "Sharing neighborhood civil-defense procedures forged in real emergencies."
+        },
+        {
+          "title": "SENER Clean Distributed Storage",
+          "url": "https://www.gob.mx/sener",
+          "note": "Promoting resilient off-grid solar storage across vulnerable communities."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Mexico civic & scholarly review",
+        "es": "Abierto a revisión cívica en Mexico",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Mexico"
+      },
+      "status": "review_open"
+    }
+  }
+}

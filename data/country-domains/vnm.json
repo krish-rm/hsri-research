@@ -1,0 +1,971 @@
+{
+  "iso": "VNM",
+  "countryName": "Vietnam",
+  "countryTradition": {
+    "traditionLabel": {
+      "en": "Red River Dike Guilds & Mekong Adaptation",
+      "es": "Diques del Río Rojo y delta del Mekong",
+      "ar": "سدود النهر الأحمر وتكيف دلتا ميكونغ"
+    },
+    "era": "living",
+    "originRegion": {
+      "en": "Vietnam",
+      "es": "Vietnam",
+      "ar": "فيتنام"
+    },
+    "originNote": {
+      "en": "Vietnam draws on a millennium of Red River commune dike stewardship (Ho De) and Mekong floating adaptation paired with NCHMF storm warnings and NLV archives.",
+      "es": "Vietnam combina milenios de cuidado comunal de diques Ho De y adaptación en el Mekong con alertas NCHMF y archivos NLV.",
+      "ar": "تجمع فيتنام بين إرث صيانة سدود النهر الأحمر والتكيف في دلتا ميكونغ مع إنذارات الأرصاد والمكتبة الوطنية."
+    },
+    "sources": [
+      {
+        "title": "NCHMF National Centre for Hydro-Meteorological Forecasting",
+        "url": "https://nchmf.gov.vn/",
+        "note": "Issuing East Sea typhoon, Red River flood, and Mekong saltwater intrusion alerts."
+      },
+      {
+        "title": "National Library of Vietnam (NLV)",
+        "url": "https://nlv.gov.vn/",
+        "note": "Stewarding Nom script, Lac Viet history, and multi-ethnic documentary collections in Hanoi."
+      }
+    ]
+  },
+  "domains": {
+    "mysteries": {
+      "id": "vnm-mysteries",
+      "door": "mysteries",
+      "icon": "chalkboard",
+      "doorTitle": {
+        "en": "Open Problems",
+        "es": "Problemas Abiertos",
+        "ar": "مشكلات مفتوحة"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Red River Dike Guilds & Mekong Adaptation",
+        "es": "Diques del Río Rojo y delta del Mekong",
+        "ar": "سدود النهر الأحمر وتكيف دلتا ميكونغ"
+      },
+      "chipTitle": {
+        "en": "Verify East Sea typhoons and Mekong salinity models openly at NCHMF",
+        "es": "Validar tifones y salinidad del Mekong en NCHMF",
+        "ar": "التحقق المفتوح من نماذج الأعاصير وملوحة ميكونغ في الأرصاد"
+      },
+      "title": {
+        "en": "Red River & Mekong Science: delta physics tested against tides",
+        "es": "Ciencia del Delta: mareas y tifones bajo prueba real",
+        "ar": "علوم النهر الأحمر وميكونغ: التحقق من الفيزياء أمام المد"
+      },
+      "summary": {
+        "en": "Sub-surface Mekong saltwater wedges and sudden highland flash floods outwit uncalibrated weather models when river-mouth gauges go unchecked.",
+        "es": "Cuñas salinas en el Mekong y riadas serranas burlan modelos sin calibración cuando faltan lecturas reales en estuarios.",
+        "ar": "تتجاوز ملوحة دلتا ميكونغ الجوفية وسيول المرتفعات النماذجَ غير المعايرة عند إغفال قياسات المصبات."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Early Baseline Stage: 2 of 4 readiness pillars hold partial tracking across Vietnam; direct river-mouth salinity checks stay central.",
+        "es": "Etapa inicial: 2 de 4 pilares base tienen seguimiento parcial en Vietnam; medir salinidad en estuarios sigue vital.",
+        "ar": "مرحلة الرصد المبكر: يحظى ركنان من 4 بمتابعة جزئية؛ ويبقى رصد ملوحة المصبات الميداني أساسياً."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "discernment",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "Physical Mekong salinity and Red River dike gauges beside NCHMF warnings",
+          "es": "Medidores físicos de salinidad y diques junto a boletines del NCHMF",
+          "ar": "مقاييس الملوحة والسدود الميدانية مقترنة بنشرات الأرصاد الهيدرولوجية"
+        },
+        "safeguardChecklistIdx": 2
+      },
+      "atlasRefs": [
+        "SC-06",
+        "SC-14"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto checks an automated Ca Mau salinity-rise forecast beside manual boat hydrometer readings logged by Ben Tre commune stewards.",
+          "es": "Toto coteja un aviso automático de salinidad en Ca Mau con hidrómetros manuales en barcas comunitarias de Ben Tre.",
+          "ar": "يقارن توتو توقعات ارتفاع الملوحة في كا ماو بقراءات الهيدرومتر اليدوية لقوارب المزارعين في بن تري."
+        },
+        "totoLine": {
+          "en": "Toto: Boat hydrometers checked estuarine salinity.",
+          "es": "Toto: Hidrómetros en barca comprobaron salinidad.",
+          "ar": "توتو: قياسات القوارب تحققت من ملوحة المصب."
+        },
+        "transcript": {
+          "en": "Toto checks an automated Ca Mau salinity-rise forecast beside manual boat hydrometer readings logged by Ben Tre commune stewards.",
+          "es": "Toto coteja un aviso automático de salinidad en Ca Mau con hidrómetros manuales en barcas comunitarias de Ben Tre.",
+          "ar": "يقارن توتو توقعات ارتفاع الملوحة في كا ماو بقراءات الهيدرومتر اليدوية لقوارب المزارعين في بن تري."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Generic coastal charts smooth away critical estuary salt wedges, leaving orchard irrigation pumps pulling brackish water too late.",
+          "es": "Mapas genéricos suavizan avances salinos críticos y hacen que bombas de huerta tomen agua salobre.",
+          "ar": "تُخفي الخرائط العامة تداخل المياه المالحة الدقيق، ما يضطر مضخات البساتين لسحب مياه مالحة."
+        },
+        "transcript": {
+          "en": "Generic coastal charts smooth away critical estuary salt wedges, leaving orchard irrigation pumps pulling brackish water too late.",
+          "es": "Mapas genéricos suavizan avances salinos críticos y hacen que bombas de huerta tomen agua salobre.",
+          "ar": "تُخفي الخرائط العامة تداخل المياه المالحة الدقيق، ما يضطر مضخات البساتين لسحب مياه مالحة."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do Vietnamese hydrologists and delta communes pair forecasting speed with honest estuary readings?",
+          "es": "¿Cómo unen hidrólogos y comunas vietnamitas rapidez predictiva con medición real en estuarios?",
+          "ar": "كيف يجمع علماء المياه ومجتمعات الدلتا بين سرعة التنبؤ وصدق قياسات المصبات؟"
+        },
+        "transcript": {
+          "en": "How do Vietnamese hydrologists and delta communes pair forecasting speed with honest estuary readings?",
+          "es": "¿Cómo unen hidrólogos y comunas vietnamitas rapidez predictiva con medición real en estuarios?",
+          "ar": "كيف يجمع علماء المياه ومجتمعات الدلتا بين سرعة التنبؤ وصدق قياسات المصبات؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Cross-verify typhoon tracks, heavy rain, and estuary warnings directly on nchmf.gov.vn.",
+              "es": "Contrastar rutas de tifón, lluvias intensas y estuarios directamente en nchmf.gov.vn.",
+              "ar": "مطابقة مسارات الأعاصير والأمطار والمصبات مباشرة على nchmf.gov.vn."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Combine river-boat hydrometers and commune dike logs alongside digital models.",
+              "es": "Combinar hidrómetros en barcas y bitácoras comunales junto a modelos digitales.",
+              "ar": "دمج قياسات القوارب وسجلات السدود الشعبية بجانب النماذج الرقمية."
+            },
+            "light": "Wisdom",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Preserve open historical hydrological chronologies inside National Library holdings.",
+              "es": "Conservar series históricas hidrológicas abiertas dentro de archivos en nlv.gov.vn.",
+              "ar": "حفظ السجلات التاريخية للأنهار والفيضانات علناً في أرشيف المكتبة الوطنية."
+            },
+            "light": "Fairness",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "When automated salinity alerts submit strictly to live boat hydrometers and NCHMF buoys, delta orchards stay green.",
+          "es": "Cuando las alertas automáticas se someten a hidrómetros reales y boyas NCHMF, los huertos del delta siguen verdes.",
+          "ar": "حين تخضع تنبيهات الملوحة الآلية لقراءات الهيدرومتر المباشرة وعوامات الأرصاد تبقى بساتين الدلتا خضراء."
+        },
+        "actionCardTitle": {
+          "en": "Verify typhoon & flood bulletins at nchmf.gov.vn",
+          "es": "Consulta tifones, lluvias y ríos reales en nchmf.gov.vn",
+          "ar": "تحقق من الأعاصير والفيضانات مباشرة في nchmf.gov.vn"
+        },
+        "actionCardStep": {
+          "en": "Check verified storm tracks, upland flash-flood warnings, and Mekong hydrology updates directly at nchmf.gov.vn.",
+          "es": "Revisa rutas oficiales de tormentas, crecidas serranas e hidrología del Mekong en nchmf.gov.vn.",
+          "ar": "راجع مسارات العواصف وتحذيرات السيول وهيدرولوجيا ميكونغ مباشرة على nchmf.gov.vn."
+        },
+        "pledgeLabel": {
+          "en": "I'll verify storm & water feeds directly on NCHMF",
+          "es": "Contrastaré alertas hídricas directo en nchmf.gov.vn",
+          "ar": "سأتحقق من العواصف والمياه مباشرة عبر NCHMF"
+        },
+        "transcript": {
+          "en": "When automated salinity alerts submit strictly to live boat hydrometers and NCHMF buoys, delta orchards stay green.",
+          "es": "Cuando las alertas automáticas se someten a hidrómetros reales y boyas NCHMF, los huertos del delta siguen verdes.",
+          "ar": "حين تخضع تنبيهات الملوحة الآلية لقراءات الهيدرومتر المباشرة وعوامات الأرصاد تبقى بساتين الدلتا خضراء."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "NCHMF operates public storm, landslide, and delta hydrology reporting serving river provinces across Vietnam today.",
+          "es": "El NCHMF difunde hoy reportes públicos de tormentas, deslaves e hidrología deltaica por todas las provincias.",
+          "ar": "تُدير الهيئة الوطنية اليوم نشرات العواصف والانهيارات وهيدرولوجيا الدلتا لكل الأقاليم."
+        },
+        "observedMetric": null,
+        "source": "NCHMF Storm & Delta Bulletins",
+        "sourceUrl": "https://nchmf.gov.vn/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "NCHMF Storm & Delta Bulletins",
+          "url": "https://nchmf.gov.vn/",
+          "note": "Issuing primary typhoon, river crest, and estuary advisories nationwide."
+        },
+        {
+          "title": "National Library of Vietnam Environmental Chronicles",
+          "url": "https://nlv.gov.vn/",
+          "note": "Preserving centuries of Red River hydrological and agricultural annals."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Vietnam civic & scholarly review",
+        "es": "Abierto a revisión cívica en Vietnam",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Vietnam"
+      },
+      "status": "review_open"
+    },
+    "gadgets": {
+      "id": "vnm-gadgets",
+      "door": "gadgets",
+      "icon": "pocket",
+      "doorTitle": {
+        "en": "Everyday Technologies",
+        "es": "Tecnologías Cotidianas",
+        "ar": "تقنيات يومية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Red River Dike Guilds & Mekong Adaptation",
+        "es": "Diques del Río Rojo y delta del Mekong",
+        "ar": "سدود النهر الأحمر وتكيف دلتا ميكونغ"
+      },
+      "chipTitle": {
+        "en": "Keep commune health stations, river ferries, and local apps steady…",
+        "es": "Postas de salud comunales, ferris y pagos estables offline",
+        "ar": "استمرار المراكز الصحية المحلية والعبارات والمعاملات دون شبكة"
+      },
+      "title": {
+        "en": "Commune Stations & Dike Radios: steady everyday grace",
+        "es": "Postas comunales y radio de diques: solidez diaria",
+        "ar": "المراكز البلدية وإذاعة السدود: ثبات يومي موثوق"
+      },
+      "summary": {
+        "en": "Rapid QR banking and digital health books flourish in cities — while central-coast typhoons rip rural fiber poles across mountain passes.",
+        "es": "Banca QR y cartillas digitales crecen rápido — mientras tifones costeros derriban postes de fibra en pasos serranos.",
+        "ar": "تنتشر المعاملات الرقمية والصحية سريعاً — بينما تقتلع أعاصير الساحل الأوسط أعمدة الألياف في الممرات الجبلية."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Vietnam tracks 2/4 baseline pillars today; decentralized commune loudspeaker networks and solar station packs safeguard offline continuity.",
+        "es": "Vietnam sigue 2 de 4 pilares hoy; altavoces comunales y baterías solares protegen la continuidad local sin red.",
+        "ar": "يتتبع التقييم ركنين من 4 اليوم؛ وتصون مكبرات البلديات وحزم الطاقة الشمسية الاستمرارية المحلية."
+      },
+      "shadowTag": "Dependence",
+      "binding": {
+        "primary": "t_half",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "Solar battery clinic coolers, commune radio speakers, and paper health books",
+          "es": "Neveras solares en postas, altavoces comunales de radio y cartillas impresas",
+          "ar": "مبردات شمسية للمراكز وإذاعات البلديات الصوتية والدفاتر الصحية الورقية"
+        },
+        "safeguardChecklistIdx": 0
+      },
+      "atlasRefs": [
+        "SC-19",
+        "SC-20"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto sees a Quang Nam commune health station keep prenatal checks and vaccine storage running on batteries and paper records after winds knock out towers.",
+          "es": "Toto ve una posta en Quang Nam mantener controles y vacunas con batería y registros en papel tras caer las antenas.",
+          "ar": "يرى توتو مركزاً صحياً بلدياً في كوانغ نام يواصل متابعة الحوامل وحفظ اللقاحات بالبطاريات والدفاتر الورقية بعد العاصفة."
+        },
+        "totoLine": {
+          "en": "Toto: Solar clinic batteries & radio poles held firm.",
+          "es": "Toto: Batería clínica y radio comunal siguieron firmes.",
+          "ar": "توتو: بطاريات المركز وإذاعة البلدية صمدتا."
+        },
+        "transcript": {
+          "en": "Toto sees a Quang Nam commune health station keep prenatal checks and vaccine storage running on batteries and paper records after winds knock out towers.",
+          "es": "Toto ve una posta en Quang Nam mantener controles y vacunas con batería y registros en papel tras caer las antenas.",
+          "ar": "يرى توتو مركزاً صحياً بلدياً في كوانغ نام يواصل متابعة الحوامل وحفظ اللقاحات بالبطاريات والدفاتر الورقية بعد العاصفة."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Cloud-only health insurance lookups and QR stalls block elders and highland farmers whenever severe typhoons interrupt mobile coverage.",
+          "es": "Consultas sanitarias solo en nube y pagos QR bloquean a mayores y agricultores cuando un tifón corta cobertura móvil.",
+          "ar": "تُعطّل مراجعات التأمين الصحي السحابية والدفع السحابي وحده كبار السن والمزارعين أثناء انقطاع الإشارة."
+        },
+        "transcript": {
+          "en": "Cloud-only health insurance lookups and QR stalls block elders and highland farmers whenever severe typhoons interrupt mobile coverage.",
+          "es": "Consultas sanitarias solo en nube y pagos QR bloquean a mayores y agricultores cuando un tifón corta cobertura móvil.",
+          "ar": "تُعطّل مراجعات التأمين الصحي السحابية والدفع السحابي وحده كبار السن والمزارعين أثناء انقطاع الإشارة."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do Vietnamese communes keep health posts, farmers' markets, and storm warnings running without internet?",
+          "es": "¿Cómo mantienen comunas vietnamitas postas de salud, mercados y avisos activos sin internet?",
+          "ar": "كيف تحفظ البلديات الفيتنامية استمرار المراكز الصحية والأسواق والإنذارات دون إنترنت؟"
+        },
+        "transcript": {
+          "en": "How do Vietnamese communes keep health posts, farmers' markets, and storm warnings running without internet?",
+          "es": "¿Cómo mantienen comunas vietnamitas postas de salud, mercados y avisos activos sin internet?",
+          "ar": "كيف تحفظ البلديات الفيتنامية استمرار المراكز الصحية والأسواق والإنذارات دون إنترنت؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Keep commune loudspeakers, FM cyclone radio, and battery backup poles maintained.",
+              "es": "Mantener altavoces comunales, radio FM de ciclón y respaldo de baterías en postes.",
+              "ar": "صيانة مكبرات البلديات وإذاعة الأعاصير FM وبطارياتها الاحتياطية."
+            },
+            "light": "Capability",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Ensure every commune health post stocks solar battery coolers and printed ledgers.",
+              "es": "Dotar cada posta comunal de neveras solares a batería y cuadernos impresos.",
+              "ar": "تجهيز كل مركز صحي بمبردات بطاريات شمسية وسجلات ورقية مطبوعة."
+            },
+            "light": "Fairness",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Preserve Vietnam dong cash and non-app hospital queues alongside digital QR ease.",
+              "es": "Conservar efectivo en dong y turnos hospitalarios presenciales junto al uso QR.",
+              "ar": "الإبقاء على النقد الفعلي وشبابيك الحضور المباشر بجانب الدفع السحابي."
+            },
+            "light": "Clarity",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Combining Vietnam's trusty commune loudspeaker culture with clinic solar packs keeps every ward informed and cared for off-grid.",
+          "es": "Unir los altavoces comunales de Vietnam con baterías solares médicas mantiene informado y cuidado cada barrio.",
+          "ar": "يُبقي اقتران منظومة الإذاعة البلدية ببطاريات المراكز الشمسية كلّ حي واعياً ومخدماً دون اتصال."
+        },
+        "actionCardTitle": {
+          "en": "Stock typhoon dry kits, paper ID & backup cash",
+          "es": "Prepara mochila de tifón con documentos impresos y efectivo",
+          "ar": "جهز عدة الأعاصير بالوثائق الورقية ونقد الطوارئ"
+        },
+        "actionCardStep": {
+          "en": "Keep family health booklets, IDs, prescription lists, small cash, and an emergency radio sealed dry before typhoon season.",
+          "es": "Guarda cartillas médicas, documentos, recetas, efectivo menor y radio de emergencia en bolsa seca antes de tifones.",
+          "ar": "احفظ الدفاتر الصحية والوثائق وقائمة الأدوية ونقداً صغيراً وراديو طوارئ في حقيبة جافة."
+        },
+        "pledgeLabel": {
+          "en": "I'll back commune radio & solar clinic readiness",
+          "es": "Apoyaré radio comunal y clínicas solares sin red",
+          "ar": "سأدعم الإذاعة البلدية وجهوزية العيادات الشمسية"
+        },
+        "transcript": {
+          "en": "Combining Vietnam's trusty commune loudspeaker culture with clinic solar packs keeps every ward informed and cared for off-grid.",
+          "es": "Unir los altavoces comunales de Vietnam con baterías solares médicas mantiene informado y cuidado cada barrio.",
+          "ar": "يُبقي اقتران منظومة الإذاعة البلدية ببطاريات المراكز الشمسية كلّ حي واعياً ومخدماً دون اتصال."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "NCHMF storm coordination integrates seamlessly with municipal commune warning desks from the mountains to the sea today.",
+          "es": "La coordinación de tormentas NCHMF se enlaza hoy con redes comunales de alerta desde la montaña hasta el mar.",
+          "ar": "يتكامل تنسيق العواصف عبر الأرصاد مع مكاتب الإنذار البلدية من الجبال إلى البحر اليوم."
+        },
+        "observedMetric": null,
+        "source": "NCHMF Commune Storm Coordination",
+        "sourceUrl": "https://nchmf.gov.vn/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "NCHMF Commune Storm Coordination",
+          "url": "https://nchmf.gov.vn/",
+          "note": "Delivering typhoon briefings tailored for provincial and commune warning channels."
+        },
+        {
+          "title": "NLV Public Information Continuity",
+          "url": "https://nlv.gov.vn/",
+          "note": "Supporting community reading houses keeping verified local knowledge accessible offline."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Vietnam civic & scholarly review",
+        "es": "Abierto a revisión cívica en Vietnam",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Vietnam"
+      },
+      "status": "review_open"
+    },
+    "epic": {
+      "id": "vnm-epic",
+      "door": "epic",
+      "icon": "eye",
+      "doorTitle": {
+        "en": "Transformative Powers",
+        "es": "Poderes Transformadores",
+        "ar": "قدرات تحولية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Red River Dike Guilds & Mekong Adaptation",
+        "es": "Diques del Río Rojo y delta del Mekong",
+        "ar": "سدود النهر الأحمر وتكيف دلتا ميكونغ"
+      },
+      "chipTitle": {
+        "en": "Guide electronics, textile, and coffee farmers fairly through tech…",
+        "es": "Guiar electrónica, textil y caficultores con equidad",
+        "ar": "توجيه تحولات الإلكترونيات والنسيج ومزارعي البن بإنصاف"
+      },
+      "title": {
+        "en": "Commune Craft & Delta Co-ops: steady shared skill bridges",
+        "es": "Cooperativas locales: puentes compartidos de oficio",
+        "ar": "التعاونيات الحرفية والدلتوية: جسور مهارة عادلة"
+      },
+      "summary": {
+        "en": "Factory electronics assembly, garment lines, and commodity platforms change fast — putting mid-career workers and smallholders under pressure.",
+        "es": "Ensamblaje electrónico, textil y plataformas cambian velozmente — presionando a operarios adultos y pequeños finqueros.",
+        "ar": "تتبدل خطوط تجميع الإلكترونيات والمنسوجات والمنصات بسرعة — ما يضغط على العمال وصغار المزارعين."
+      },
+      "honestyLabel": "Possible soon",
+      "honestyNote": {
+        "en": "With 2/4 baseline tracking today, pairing Vietnam's disciplined technical workshops with clear Vietnamese appeal rights builds lasting agency.",
+        "es": "Con 2 de 4 pilares seguidos hoy, unir talleres técnicos con reglas claras en vietnamita fortalece autonomía duradera.",
+        "ar": "مع متابعة ركنين من 4، يعزز ربط الورش التقنية بحق التفسير الواضح بالفيتنامية قدرة التكيف."
+      },
+      "shadowTag": "Control",
+      "binding": {
+        "primary": "p8_post_labor",
+        "secondary": "governance",
+        "dependencyLabel": {
+          "en": "Commune technical training cooperatives plus plain Vietnamese appeal rules",
+          "es": "Cooperativas locales de oficio con derecho claro de revisión en vietnamita",
+          "ar": "تعاونيات تأهيل بلدية مع حق مراجعة وتظلم واضح بالفيتنامية"
+        },
+        "safeguardChecklistIdx": 4
+      },
+      "atlasRefs": [
+        "SC-09",
+        "SC-12"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto watches a Bac Ninh assembly technician and a Dak Lak coffee grower train jointly in solar irrigation maintenance and open record audits.",
+          "es": "Toto ve a una operaria en Bac Ninh y un caficultor en Dak Lak formarse en riego solar y registros abiertos.",
+          "ar": "يشاهد توتو فنية تجميع ومزارع بن يتدربان معاً على صيانة الري الشمسي وتدقيق السجلات المفتوحة."
+        },
+        "totoLine": {
+          "en": "Toto: Co-op skills widened rural & factory agency.",
+          "es": "Toto: Oficios compartidos fortalecieron autonomía.",
+          "ar": "توتو: المهارات المشتركة وسّعت استقلالية العمل."
+        },
+        "transcript": {
+          "en": "Toto watches a Bac Ninh assembly technician and a Dak Lak coffee grower train jointly in solar irrigation maintenance and open record audits.",
+          "es": "Toto ve a una operaria en Bac Ninh y un caficultor en Dak Lak formarse en riego solar y registros abiertos.",
+          "ar": "يشاهد توتو فنية تجميع ومزارع بن يتدربان معاً على صيانة الري الشمسي وتدقيق السجلات المفتوحة."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Opaque e-commerce fees and automated factory quotas dock bonuses abruptly without explaining inputs in clear language.",
+          "es": "Tarifas opacas y metas fabriles automáticas recortan bonos de golpe sin explicar cálculos en lengua clara.",
+          "ar": "تخفض رسوم المنصات وحصص المصانع الآلية الدخلَ فجأة دون شرح واضح بالعبارات المحلية."
+        },
+        "transcript": {
+          "en": "Opaque e-commerce fees and automated factory quotas dock bonuses abruptly without explaining inputs in clear language.",
+          "es": "Tarifas opacas y metas fabriles automáticas recortan bonos de golpe sin explicar cálculos en lengua clara.",
+          "ar": "تخفض رسوم المنصات وحصص المصانع الآلية الدخلَ فجأة دون شرح واضح بالعبارات المحلية."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How can Vietnam's factory towns and farming cooperatives steer rapid industrial upgrades without leaving workers behind?",
+          "es": "¿Cómo guían fábricas y cooperativas agrarias vietnamitas el salto técnico sin dejar a operarios atrás?",
+          "ar": "كيف تقود المدن الصناعية والتعاونيات الزراعية التحديث التقني دون ترك العمال خلفها؟"
+        },
+        "transcript": {
+          "en": "How can Vietnam's factory towns and farming cooperatives steer rapid industrial upgrades without leaving workers behind?",
+          "es": "¿Cómo guían fábricas y cooperativas agrarias vietnamitas el salto técnico sin dejar a operarios atrás?",
+          "ar": "كيف تقود المدن الصناعية والتعاونيات الزراعية التحديث التقني دون ترك العمال خلفها؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Expand provincial vocational bridges into solar grids, clean machining, and hydro repair.",
+              "es": "Ampliar formación provincial en energía solar, mecánica limpia y reparación hídrica.",
+              "ar": "توسيع التأهيل المهني الإقليمي نحو الطاقة الشمسية والميكانيكا وصيانة المياه."
+            },
+            "light": "Capability",
+            "shadow": "Power"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Mandate clear Vietnamese-language reasoning on loan, platform, and quota rules.",
+              "es": "Exigir explicación clara en vietnamita en reglas de crédito, plataforma y metas.",
+              "ar": "إلزام التفسير الواضح بالفيتنامية في قرارات الائتمان والمنصات والإنتاج."
+            },
+            "light": "Clarity",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Back delta agricultural cooperatives owning local cold storage and salinity gauges.",
+              "es": "Apoyar cooperativas del delta dueñas de cámaras frías y sensores propios de agua.",
+              "ar": "دعم تعاونيات الدلتا لتمتلك مخازن تبريد ومقاييس مياه خاصة بها."
+            },
+            "light": "Fairness",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Equipping Vietnamese factory towns and farm co-ops with inspectable tools and clear vocational ladders locks in shared gains.",
+          "es": "Dotar fábricas y cooperativas con herramientas auditables y formación clara consolida beneficios compartidos.",
+          "ar": "يُرسخ تزويد المصانع والتعاونيات بأدوات قابلة للتدقيق ومسارات تدريب واضحة المكاسبَ المشتركة."
+        },
+        "actionCardTitle": {
+          "en": "Verify open educational & agricultural manuals at NLV",
+          "es": "Explora manuales técnicos y patrimonio público en nlv.gov.vn",
+          "ar": "استكشف الأدلة المعرفية والتراثية المفتوحة في nlv.gov.vn"
+        },
+        "actionCardStep": {
+          "en": "Browse Vietnam's open reference collections at National Library (nlv.gov.vn) and local vocational literacy hubs.",
+          "es": "Consulta colecciones abiertas en la Biblioteca Nacional (nlv.gov.vn) y centros locales de estudio técnico.",
+          "ar": "تصفح المجموعات المرجعية المفتوحة في المكتبة الوطنية nlv.gov.vn ومراكز التعليم المهني."
+        },
+        "pledgeLabel": {
+          "en": "I'll back Vietnamese skill ladders & co-op agency",
+          "es": "Apoyaré escalas técnicas claras y cooperativas",
+          "ar": "سأدعم مسارات التأهيل بالفيتنامية والتعاونيات"
+        },
+        "transcript": {
+          "en": "Equipping Vietnamese factory towns and farm co-ops with inspectable tools and clear vocational ladders locks in shared gains.",
+          "es": "Dotar fábricas y cooperativas con herramientas auditables y formación clara consolida beneficios compartidos.",
+          "ar": "يُرسخ تزويد المصانع والتعاونيات بأدوات قابلة للتدقيق ومسارات تدريب واضحة المكاسبَ المشتركة."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Possible soon",
+        "reason": {
+          "en": "National Library of Vietnam and NCHMF climate outreach build public science readiness across sixty-plus provinces today.",
+          "es": "La Biblioteca Nacional NLV y boletines NCHMF refuerzan hoy preparación científica pública en todas las provincias.",
+          "ar": "تعزز المكتبة الوطنية وبرامج الأرصاد اليوم الجاهزية العلمية العامة في سائر الأقاليم."
+        },
+        "observedMetric": null,
+        "source": "National Library of Vietnam Open Catalog",
+        "sourceUrl": "https://nlv.gov.vn/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "National Library of Vietnam Open Catalog",
+          "url": "https://nlv.gov.vn/",
+          "note": "Delivering bibliographic access supporting students, technicians, and civic libraries."
+        },
+        {
+          "title": "NCHMF Agricultural & Water Briefings",
+          "url": "https://nchmf.gov.vn/",
+          "note": "Helping farming cooperatives plan planting dates amid changing monsoons."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Vietnam civic & scholarly review",
+        "es": "Abierto a revisión cívica en Vietnam",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Vietnam"
+      },
+      "status": "review_open"
+    },
+    "movie": {
+      "id": "vnm-movie",
+      "door": "movie",
+      "icon": "frame",
+      "doorTitle": {
+        "en": "Culture & Creativity",
+        "es": "Cultura y Creatividad",
+        "ar": "الثقافة والإبداع"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Red River Dike Guilds & Mekong Adaptation",
+        "es": "Diques del Río Rojo y delta del Mekong",
+        "ar": "سدود النهر الأحمر وتكيف دلتا ميكونغ"
+      },
+      "chipTitle": {
+        "en": "Safeguard Nom script classics, Ca Tru song, and NLV Hanoi archives",
+        "es": "Cuidar escritura Nom, canto Ca Tru y archivo NLV",
+        "ar": "صون مخطوطات النُوم وغناء كا ترو وأرشيف المكتبة الوطنية بهانوي"
+      },
+      "title": {
+        "en": "NLV & Quoc Ngu Commons: living script & folk memory",
+        "es": "NLV y memoria folk: escritura Nom y voces vivas",
+        "ar": "المكتبة الوطنية الفيتنامية: ذاكرة النُوم والغناء"
+      },
+      "summary": {
+        "en": "Generic text tools strip delicate Vietnamese tonal diacritics and scramble ancient Han-Nom woodblocks and Tay, Hmong, Khmer, and Cham oral heritage.",
+        "es": "Herramientas genéricas omiten diacríticos tonales del vietnamita y confunden xilografías Han-Nom y cantos de minorías.",
+        "ar": "تُفقد الأدوات العامة التشكيل النغمي الفيتنامي وتخلط المطبوعات الخشبية التراثية وتراث القوميات المحلية."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "The National Library of Vietnam (nlv.gov.vn) in Hanoi stewards digitized Han-Nom woodblocks, rare Indochina journals, and multi-ethnic heritage safely.",
+        "es": "La Biblioteca Nacional de Vietnam (nlv.gov.vn) custodia xilografías Han-Nom, prensa histórica y archivos multiétnicos.",
+        "ar": "تصون المكتبة الوطنية الفيتنامية (nlv.gov.vn) الألواح الخشبية التاريخية والصحافة والتراث متعدد القوميات."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "discernment",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "NLV digitized Han-Nom scans paired with native community dialect attribution",
+          "es": "Escaneos Han-Nom verificados NLV junto a atribución dialectal comunitaria",
+          "ar": "مسوحات الألواح التاريخية في المكتبة الوطنية مع توثيق اللهجات والمجتمعات"
+        },
+        "safeguardChecklistIdx": 2
+      },
+      "atlasRefs": [
+        "SC-17",
+        "SC-18"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto verifies a Northern Quan Ho folk duet and 18th-century Han-Nom chronicle directly inside National Library of Vietnam archives.",
+          "es": "Toto verifica un dúo folclórico Quan Ho y una crónica Han-Nom del siglo XVIII directo en fondos de nlv.gov.vn.",
+          "ar": "يتحقق توتو من ثنائي شعبي كوان هو ومدونة تاريخية من القرن الثامن عشر مباشرة في أرشيف المكتبة الوطنية."
+        },
+        "totoLine": {
+          "en": "Toto: Diacritics & Han-Nom matched NLV scans.",
+          "es": "Toto: Tilde tonal y Han-Nom validados en NLV.",
+          "ar": "توتو: النغمات والنصوص التاريخية مطابقة للأرشيف."
+        },
+        "transcript": {
+          "en": "Toto verifies a Northern Quan Ho folk duet and 18th-century Han-Nom chronicle directly inside National Library of Vietnam archives.",
+          "es": "Toto verifica un dúo folclórico Quan Ho y una crónica Han-Nom del siglo XVIII directo en fondos de nlv.gov.vn.",
+          "ar": "يتحقق توتو من ثنائي شعبي كوان هو ومدونة تاريخية من القرن الثامن عشر مباشرة في أرشيف المكتبة الوطنية."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Non-tonal AI voiceovers drop Vietnamese six-tone meaning completely and fabricate false origins for traditional Water Puppetry legends.",
+          "es": "Voces sintéticas sin tonos alteran significados enteros e inventan orígenes falsos de leyendas sobre marionetas de agua.",
+          "ar": "تشوه الأصوات الآلية النغمات الست للفيتنامية بالكامل وتختلق أصولاً مغلوطة لفن عرائس الماء."
+        },
+        "transcript": {
+          "en": "Non-tonal AI voiceovers drop Vietnamese six-tone meaning completely and fabricate false origins for traditional Water Puppetry legends.",
+          "es": "Voces sintéticas sin tonos alteran significados enteros e inventan orígenes falsos de leyendas sobre marionetas de agua.",
+          "ar": "تشوه الأصوات الآلية النغمات الست للفيتنامية بالكامل وتختلق أصولاً مغلوطة لفن عرائس الماء."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How can Vietnam protect all six tones, Han-Nom calligraphy, and highland minority stories in modern tools?",
+          "es": "¿Cómo protege Vietnam sus seis tonos, caligrafía Han-Nom y relatos de minorías en herramientas modernas?",
+          "ar": "كيف تحمي فيتنام النغمات الست وخطوط النُوم وحكايات قوميات المرتفعات في الأدوات الحديثة؟"
+        },
+        "transcript": {
+          "en": "How can Vietnam protect all six tones, Han-Nom calligraphy, and highland minority stories in modern tools?",
+          "es": "¿Cómo protege Vietnam sus seis tonos, caligrafía Han-Nom y relatos de minorías en herramientas modernas?",
+          "ar": "كيف تحمي فيتنام النغمات الست وخطوط النُوم وحكايات قوميات المرتفعات في الأدوات الحديثة؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Anchor historical quotations, Han-Nom, and folk studies directly to nlv.gov.vn.",
+              "es": "Anclar citas históricas, Han-Nom y estudios populares directamente en nlv.gov.vn.",
+              "ar": "ربط الاقتباسات التاريخية والنصوص التراثية مباشرة بالمكتبة الوطنية nlv.gov.vn."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Enforce strict six-tone diacritic preservation and highland community consent.",
+              "es": "Exigir respeto estricto a seis tonos y consentimiento de comunidades serranas.",
+              "ar": "إلزام الحفاظ الدقيق على النغمات الست وموافقة مجتمعات المرتفعات."
+            },
+            "light": "Fairness",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Preserve stone steles, bamboo books, woodblocks, and village stage tapes offline.",
+              "es": "Conservar estelas, libros de bambú, xilografías y grabaciones locales sin nube.",
+              "ar": "حفظ المسلات الحجرية والمطبوعات الخشبية والتسجيلات الشعبية محلياً."
+            },
+            "light": "Wisdom",
+            "shadow": "Dependence"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Preserving Vietnamese six-tone precision and NLV's Han-Nom heritage ensures tools deepen identity instead of blurring it.",
+          "es": "Cuidar los seis tonos vietnamitas y el acervo Han-Nom en la NLV fortalece la identidad en lugar de diluirla.",
+          "ar": "يضمن صون دقة النغمات الست وإرث المكتبة الوطنية أن تعزز الأدوات الهوية لا أن تطمسها."
+        },
+        "actionCardTitle": {
+          "en": "Explore Han-Nom & historical catalogs at nlv.gov.vn",
+          "es": "Explora acervos Han-Nom y prensa antigua en nlv.gov.vn",
+          "ar": "استكشف فهارس التراث التاريخي في nlv.gov.vn"
+        },
+        "actionCardStep": {
+          "en": "Browse Vietnam's digitized historical press, Han-Nom manuscripts, and ethnic heritage collections directly at nlv.gov.vn.",
+          "es": "Explora prensa antigua, manuscritos Han-Nom y archivos culturales de Vietnam en nlv.gov.vn.",
+          "ar": "تصفح الصحافة التاريخية والمخطوطات والتراث الثقافي الفيتنامي مباشرة على nlv.gov.vn."
+        },
+        "pledgeLabel": {
+          "en": "I'll preserve six-tone precision & verify via NLV",
+          "es": "Respetaré los seis tonos y archivos reales en NLV",
+          "ar": "سأصون دقة النغمات الست وأتحقق عبر المكتبة الوطنية"
+        },
+        "transcript": {
+          "en": "Preserving Vietnamese six-tone precision and NLV's Han-Nom heritage ensures tools deepen identity instead of blurring it.",
+          "es": "Cuidar los seis tonos vietnamitas y el acervo Han-Nom en la NLV fortalece la identidad en lugar de diluirla.",
+          "ar": "يضمن صون دقة النغمات الست وإرث المكتبة الوطنية أن تعزز الأدوات الهوية لا أن تطمسها."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "National Library of Vietnam partners across Hanoi and regional provinces today safeguarding multilingual documentary heritage.",
+          "es": "La Biblioteca Nacional NLV colabora hoy desde Hanói con provincias custodiando patrimonio documental multilingüe.",
+          "ar": "تتعاون المكتبة الوطنية الفيتنامية اليوم من هانوي مع الأقاليم لحماية التراث الوثائقي المتنوع."
+        },
+        "observedMetric": null,
+        "source": "National Library of Vietnam Heritage Vaults",
+        "sourceUrl": "https://nlv.gov.vn/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "National Library of Vietnam Heritage Vaults",
+          "url": "https://nlv.gov.vn/",
+          "note": "Safeguarding digitized Han-Nom texts and living archival catalogs."
+        },
+        {
+          "title": "NCHMF Traditional Agricultural Calendar Notes",
+          "url": "https://nchmf.gov.vn/",
+          "note": "Connecting multi-century seasonal flood chronicles with modern hydrology."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Vietnam civic & scholarly review",
+        "es": "Abierto a revisión cívica en Vietnam",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Vietnam"
+      },
+      "status": "review_open"
+    },
+    "world": {
+      "id": "vnm-world",
+      "door": "world",
+      "icon": "lamp",
+      "doorTitle": {
+        "en": "Public Good",
+        "es": "Bien Público",
+        "ar": "الصالح العام"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Red River Dike Guilds & Mekong Adaptation",
+        "es": "Diques del Río Rojo y delta del Mekong",
+        "ar": "سدود النهر الأحمر وتكيف دلتا ميكونغ"
+      },
+      "chipTitle": {
+        "en": "Guard Red River dikes, East Sea typhoons, and Mekong floating homes",
+        "es": "Cuidar diques del Río Rojo, tifones y Mekong flotante",
+        "ar": "حماية سدود النهر الأحمر وأعاصير البحر ومنازل ميكونغ العائمة"
+      },
+      "title": {
+        "en": "Ho De & Floating Delta Shield: dikes & salinity balance",
+        "es": "Diques Ho De y delta flotante: equilibrio ante crecidas",
+        "ar": "سدود هو دي والدلتا العائمة: توازن أمام الفيضان والملوحة"
+      },
+      "summary": {
+        "en": "Super-typhoons crossing the East Sea slam central lagoons while upstream dam releases and rising tides squeeze Mekong rice fields cleanly.",
+        "es": "Supertifones en el Mar del Este azotan lagunas mientras crecidas y mareas presionan arrozales del delta del Mekong.",
+        "ar": "تضرب الأعاصير القوية السواحل الوسطى بينما يضغط المد والجزر على حقول أرز دلتا ميكونغ."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Vietnam's commune dike watches (`Ho De`) inspect physical seepage visibly alongside live NCHMF hydrological warnings.",
+        "es": "La vigilancia comunal de diques (Ho De) revisa filtraciones en persona junto a boletines hidrológicos NCHMF.",
+        "ar": "تُفحص سدود الأنهار ميدانياً لاكتشاف التسربات مع متابعة النشرات الهيدرولوجية المباشرة."
+      },
+      "shadowTag": "Power",
+      "binding": {
+        "primary": "governance",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "Commune Ho De physical dike patrols linked to NCHMF radar & sluice controls",
+          "es": "Patrullas físicas vecinales Ho De junto a radar NCHMF y esclusas manuales",
+          "ar": "دوريات فحص السدود الميدانية مقترنة برادار الأرصاد والبوابات اليدوية"
+        },
+        "safeguardChecklistIdx": 3
+      },
+      "atlasRefs": [
+        "SC-19",
+        "SC-21"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto watches Hanoi suburban Red River wardens inspect sandbag stockpiles and manual spillway cranks hours ahead of river crests.",
+          "es": "Toto ve a vigilantes del Río Rojo revisar reservas de arena y manivelas de aliviadero horas antes de la crecida.",
+          "ar": "يشاهد توتو مراقبي النهر الأحمر يفحصون أكياس الرمل وروافع التصريف اليدوية قبل ساعات من ارتفاع المنسوب."
+        },
+        "totoLine": {
+          "en": "Toto: Dike patrols & manual winches stayed clear.",
+          "es": "Toto: Patrullas de dique y tornos respondieron claros.",
+          "ar": "توتو: دوريات السد والروافع اليدوية استجابت بوضوح."
+        },
+        "transcript": {
+          "en": "Toto watches Hanoi suburban Red River wardens inspect sandbag stockpiles and manual spillway cranks hours ahead of river crests.",
+          "es": "Toto ve a vigilantes del Río Rojo revisar reservas de arena y manivelas de aliviadero horas antes de la crecida.",
+          "ar": "يشاهد توتو مراقبي النهر الأحمر يفحصون أكياس الرمل وروافع التصريف اليدوية قبل ساعات من ارتفاع المنسوب."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Over-centralized remote estuary sluices leave shrimp farmers and rice cooperatives stranded if software delays freshwater flushing.",
+          "es": "Esclusas remotas centralizadas dejan en espera a granjas y arroceros si fallos retrasan lavado con agua dulce.",
+          "ar": "تترك بوابات المصبات المدارة مركزياً المزارعين عالقين إذا تأخر فتح المياه العذبة بسبب خلل برمجي."
+        },
+        "transcript": {
+          "en": "Over-centralized remote estuary sluices leave shrimp farmers and rice cooperatives stranded if software delays freshwater flushing.",
+          "es": "Esclusas remotas centralizadas dejan en espera a granjas y arroceros si fallos retrasan lavado con agua dulce.",
+          "ar": "تترك بوابات المصبات المدارة مركزياً المزارعين عالقين إذا تأخر فتح المياه العذبة بسبب خلل برمجي."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do Vietnamese coastal communes preserve Red River dikes, Mekong sluices, and boat shelters together?",
+          "es": "¿Cómo protegen comunas costeras diques del Río Rojo, esclusas del Mekong y refugios pesqueros?",
+          "ar": "كيف تصون البلديات سدود النهر الأحمر وبوابات ميكونغ وملاجئ القوارب معاً؟"
+        },
+        "transcript": {
+          "en": "How do Vietnamese coastal communes preserve Red River dikes, Mekong sluices, and boat shelters together?",
+          "es": "¿Cómo protegen comunas costeras diques del Río Rojo, esclusas del Mekong y refugios pesqueros?",
+          "ar": "كيف تصون البلديات سدود النهر الأحمر وبوابات ميكونغ وملاجئ القوارب معاً؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Maintain local Ho De commune embankment patrols, sandbags, and manual gates.",
+              "es": "Mantener brigadas Ho De locales, costales de arena y compuertas manuales listas.",
+              "ar": "صيانة دوريات السدود المحلية وأكياس الرمل والبوابات اليدوية."
+            },
+            "light": "Capability",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Protect coastal mangrove barriers and freshwater holding ponds against salt surge.",
+              "es": "Proteger barreras de manglar y estanques de agua dulce contra mareas salinas.",
+              "ar": "حماية أحزمة المانغروف وبرك المياه العذبة من مد الملوحة."
+            },
+            "light": "Foresight",
+            "shadow": "Power"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Ensure typhoon paths and dam discharge notices broadcast via commune speakers.",
+              "es": "Transmitir rutas de tifón y descargas de presas por altavoces comunales y radio.",
+              "ar": "بث مسارات الأعاصير وإشعارات تصريف السدود عبر مكبرات البلدية والإذاعة."
+            },
+            "light": "Clarity",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Blending millennia-tested Ho De embankment guilds with real-time NCHMF warnings makes every storm response calm and tactile.",
+          "es": "Mezclar gremios de diques Ho De milenarios con avisos NCHMF en tiempo real vuelve serena y firme cada respuesta.",
+          "ar": "يجعل مزج نقابات صيانة السدود العريقة بإنذارات الأرصاد الآنية كل استجابة للعواصف هادئة ومتماسكة."
+        },
+        "actionCardTitle": {
+          "en": "Track storm alerts & flood warnings at nchmf.gov.vn",
+          "es": "Consulta rutas de tifones y crecidas en nchmf.gov.vn",
+          "ar": "تابع تحذيرات العواصف والفيضانات في nchmf.gov.vn"
+        },
+        "actionCardStep": {
+          "en": "Check coastal storm bulletins, river crests, and landslide warnings directly at nchmf.gov.vn during rainy months.",
+          "es": "Revisa avisos de tormenta, crecidas fluviales y deslaves en nchmf.gov.vn durante la temporada lluviosa.",
+          "ar": "راجع نشرات العواصف الساحلية ومناسيب الأنهار والانهيارات على nchmf.gov.vn خلال موسم الأمطار."
+        },
+        "pledgeLabel": {
+          "en": "I'll back Ho De dike patrols & commune readiness",
+          "es": "Apoyaré brigadas Ho De y alertas locales",
+          "ar": "سأدعم دوريات السدود والاستعداد البلدي"
+        },
+        "transcript": {
+          "en": "Blending millennia-tested Ho De embankment guilds with real-time NCHMF warnings makes every storm response calm and tactile.",
+          "es": "Mezclar gremios de diques Ho De milenarios con avisos NCHMF en tiempo real vuelve serena y firme cada respuesta.",
+          "ar": "يجعل مزج نقابات صيانة السدود العريقة بإنذارات الأرصاد الآنية كل استجابة للعواصف هادئة ومتماسكة."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "NCHMF hydrological forecasts coordinate river reservoirs, fishing fleets, and provincial dike watches across Vietnam today.",
+          "es": "Los pronósticos NCHMF coordinan hoy embalses, flotas pesqueras y vigilancia provincial de diques.",
+          "ar": "تُنسّق توقعات الأرصاد اليوم عمل السدود وأساطيل الصيد ودوريات الأنهار عبر فيتنام."
+        },
+        "observedMetric": null,
+        "source": "NCHMF Dike & Coastal Flood Advisories",
+        "sourceUrl": "https://nchmf.gov.vn/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "NCHMF Dike & Coastal Flood Advisories",
+          "url": "https://nchmf.gov.vn/",
+          "note": "Delivering continuous river-basin and typhoon guidance protecting communes."
+        },
+        {
+          "title": "National Library Agricultural History Vaults",
+          "url": "https://nlv.gov.vn/",
+          "note": "Preserving centuries of community dike-management records for study."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Vietnam civic & scholarly review",
+        "es": "Abierto a revisión cívica en Vietnam",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Vietnam"
+      },
+      "status": "review_open"
+    }
+  }
+}

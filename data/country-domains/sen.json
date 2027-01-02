@@ -1,0 +1,971 @@
+{
+  "iso": "SEN",
+  "countryName": "Senegal",
+  "countryTradition": {
+    "traditionLabel": {
+      "en": "Xawaré Kora Lore, Teranga Guilds & Sine Saloum",
+      "es": "Trovadores kora, hospitalidad Teranga y manglar Saloum",
+      "ar": "رواة الكورا وضيافة التيرانغا وأهوار سين سالوم"
+    },
+    "era": "living",
+    "originRegion": {
+      "en": "Senegal",
+      "es": "Senegal",
+      "ar": "السنغال"
+    },
+    "originNote": {
+      "en": "Senegal pairs Griot Kora storytelling, Teranga civic solidarity, and Sine Saloum mangrove oyster guilds with ANACIM weather and WHO clinics.",
+      "es": "Senegal une narradores de kora, hospitalidad cívica Teranga y manglares del Sine Saloum con ANACIM y la OMS.",
+      "ar": "تجمع السنغال رواية الكورا وضيافة التيرانغا المدنية وحرف أهوار سين سالوم مع الأرصاد الجوية ومنظمة الصحة."
+    },
+    "sources": [
+      {
+        "title": "ANACIM Weather & Climate Senegal",
+        "url": "https://www.anacim.sn/",
+        "note": "Issuing Sahel monsoon forecasts, Dakar coastal squall alerts, and sea swells."
+      },
+      {
+        "title": "WHO Senegal Health Overview",
+        "url": "https://www.who.int/countries/sen",
+        "note": "Supporting rural health huts, solar cold chains, and flood-season sanitation."
+      }
+    ]
+  },
+  "domains": {
+    "mysteries": {
+      "id": "sen-mysteries",
+      "door": "mysteries",
+      "icon": "chalkboard",
+      "doorTitle": {
+        "en": "Open Problems",
+        "es": "Problemas Abiertos",
+        "ar": "مشكلات مفتوحة"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Xawaré Kora Lore, Teranga Guilds & Sine Saloum",
+        "es": "Trovadores kora, hospitalidad Teranga y manglar Saloum",
+        "ar": "رواة الكورا وضيافة التيرانغا وأهوار سين سالوم"
+      },
+      "chipTitle": {
+        "en": "Verify coastal swells, rains & dust via ANACIM & WHO",
+        "es": "Validar oleajes, lluvias y polvo en ANACIM y OMS",
+        "ar": "التحقق من أمواج الساحل والأمطار والغبار عبر الأرصاد وWHO"
+      },
+      "title": {
+        "en": "Senegal River, Casamance & Atlantic Physics: radar first",
+        "es": "Río Senegal, Casamance y Atlántico: radar primero",
+        "ar": "فيزياء نهر السنغال وكازامانس والمحيط: الأرصاد أولاً"
+      },
+      "summary": {
+        "en": "Atlantic coastal swells from Saint-Louis to Dakar, intense August downpours, and Senegal-Gambia river rises need crisp alerts.",
+        "es": "Marejadas en Saint-Louis y Dakar junto a lluvias fuertes de agosto y crecidas del río Senegal exigen avisos claros.",
+        "ar": "تتطلب أمواج الأطلسي من سانت لويس إلى داكار وغزارة أمطار أغسطس وارتفاع نهر السنغال تنبيهاتٍ واضحةً ودقيقة."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Regional Coverage (2 of 4 baseline pillars tracked in Senegal); comprehensive empirical readiness scoring awaits testing.",
+        "es": "Cobertura regional (2 de 4 pilares base observados en Senegal); la nota empírica integral aguarda evaluación.",
+        "ar": "تغطية إقليمية (ركيزتان من أربع في السنغال)؛ والتقييم الشامل ينتظر الدراسة الكاملة."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "discernment",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "ANACIM seasonal bulletins paired with Wolof-Pulaar-Serer radio",
+          "es": "Boletines estacionales de anacim.sn junto a radios locales y postas",
+          "ar": "نشرات الأرصاد في anacim.sn مقترنةً بالإذاعات المحلية والعيادات"
+        },
+        "safeguardChecklistIdx": 2
+      },
+      "atlasRefs": [
+        "SC-06",
+        "SC-14"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto checks a Saint-Louis sea-swell notice at anacim.sn beside a Guet Ndar pirogue fisher preparing ropes safely ashore.",
+          "es": "Toto consulta un aviso de oleaje en anacim.sn junto a un pescador en Guet Ndar resguardando su piragua con calma.",
+          "ar": "يتابع توتو تنبيه ارتفاع الموج في anacim.sn بجانب صياد في غيت ندار يثبت قاربه على الشاطئ بأمان."
+        },
+        "totoLine": {
+          "en": "Toto: ANACIM coastal swell alerts & landing prep synced.",
+          "es": "Toto: Avisos marinos ANACIM y pescadores coincidieron.",
+          "ar": "توتو: تطابق تنبيه الأرصاد مع استعداد الصيادين بوضوح."
+        },
+        "transcript": {
+          "en": "Toto checks a Saint-Louis sea-swell notice at anacim.sn beside a Guet Ndar pirogue fisher preparing ropes safely ashore.",
+          "es": "Toto consulta un aviso de oleaje en anacim.sn junto a un pescador en Guet Ndar resguardando su piragua con calma.",
+          "ar": "يتابع توتو تنبيه ارتفاع الموج في anacim.sn بجانب صياد في غيت ندار يثبت قاربه على الشاطئ بأمان."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Recycled Dakar flooding clips and false sea-wall rumors race through chats faster than residents open anacim.sn.",
+          "es": "Videos pasados de inundaciones en Dakar y falsos avisos corren por chats antes de verificar en anacim.sn.",
+          "ar": "تسبق مقاطع فيضانات داكار القديمة وشائعات البحر تحقق السكان من موقع anacim.sn."
+        },
+        "transcript": {
+          "en": "Recycled Dakar flooding clips and false sea-wall rumors race through chats faster than residents open anacim.sn.",
+          "es": "Videos pasados de inundaciones en Dakar y falsos avisos corren por chats antes de verificar en anacim.sn.",
+          "ar": "تسبق مقاطع فيضانات داكار القديمة وشائعات البحر تحقق السكان من موقع anacim.sn."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do Guet Ndar pirogue fishers, Kaolack farmers, and rural health posts verify storms and floods without panic?",
+          "es": "¿Cómo verifican pescadores de Guet Ndar, agricultores de Kaolack y postas de salud tormentas y lluvias sin pánico?",
+          "ar": "كيف يتحقق صيادو غيت ندار ومزارعو كاولاك والمراكز الصحية في السنغال من العواصف والفيضانات بهدوء؟"
+        },
+        "transcript": {
+          "en": "How do Guet Ndar pirogue fishers, Kaolack farmers, and rural health posts verify storms and floods without panic?",
+          "es": "¿Cómo verifican pescadores de Guet Ndar, agricultores de Kaolack y postas de salud tormentas y lluvias sin pánico?",
+          "ar": "كيف يتحقق صيادو غيت ندار ومزارعو كاولاك والمراكز الصحية في السنغال من العواصف والفيضانات بهدوء؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Anchor sea swells, August storm rain, and seasonal Sahel onset advisories at anacim.sn.",
+              "es": "Basar avisos de oleaje, lluvias de agosto e inicio estacional directamente en anacim.sn.",
+              "ar": "الاستناد في أمواج البحر وأمطار أغسطس ومواسم الساحل مباشرةً إلى anacim.sn."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Cross-verify urban flood sanitation and clinic readiness guidance via who.int/countries/sen.",
+              "es": "Contrastar saneamiento en lluvias y preparación clínica mediante who.int/countries/sen.",
+              "ar": "التحقق من إرشادات الصرف الصحي في الأمطار وجاهزية العيادات عبر who.int/countries/sen."
+            },
+            "light": "Wisdom",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Preserve green-yellow coastal landing flags and rural community radio alerts in Wolof and Pulaar.",
+              "es": "Conservar banderas costeras de embarque y alertas radiales rurales en wolof, pulaar y serer.",
+              "ar": "صون رايات التحذير الساحلية وبث الإذاعات الريفية بالولوف والبلار والسيرير."
+            },
+            "light": "Foresight",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Linking ANACIM forecasts with Wolof-Pulaar-Serer community radio and landing beach flags protects fishers and farms alike.",
+          "es": "Unir pronósticos de anacim.sn con radios comunitarias en lenguas locales y banderas protege pesca y campo.",
+          "ar": "يحمي ربط توقعات anacim.sn بالإذاعات المحلية ورايات الشواطئ الصيادين والمزارعين معاً."
+        },
+        "actionCardTitle": {
+          "en": "Check Senegal ANACIM alerts & WHO water health",
+          "es": "Consulta alertas en anacim.sn y salud OMS Senegal",
+          "ar": "راجع تنبيهات الأرصاد في السنغال وإرشادات الصحة"
+        },
+        "actionCardStep": {
+          "en": "Verify sea swells, rainfall, and heat alerts at anacim.sn alongside rural health support on who.int/countries/sen.",
+          "es": "Verifica oleajes, lluvias y calor en anacim.sn junto a respaldo sanitario en who.int/countries/sen.",
+          "ar": "تحقق من أمواج البحر والأمطار والحر في anacim.sn مع الدعم الصحي في who.int/countries/sen."
+        },
+        "pledgeLabel": {
+          "en": "I'll verify Sahel rain & swell warnings via ANACIM",
+          "es": "Confirmaré lluvias y oleaje del Atlántico en anacim.sn",
+          "ar": "سأتحقق من أمطار الساحل والأمواج عبر الأرصاد"
+        },
+        "transcript": {
+          "en": "Linking ANACIM forecasts with Wolof-Pulaar-Serer community radio and landing beach flags protects fishers and farms alike.",
+          "es": "Unir pronósticos de anacim.sn con radios comunitarias en lenguas locales y banderas protege pesca y campo.",
+          "ar": "يحمي ربط توقعات anacim.sn بالإذاعات المحلية ورايات الشواطئ الصيادين والمزارعين معاً."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "ANACIM early-warning partnerships with artisanal pirogue ports and rural farmers already save lives at sea and ashore today.",
+          "es": "Las alertas ANACIM junto a puertos de piraguas y agricultores salvan vidas en mar y tierra hoy.",
+          "ar": "تحمي شراكات الإنذار المبكر بين الأرصاد وموانئ الصيادين والمزارعين الأرواحَ اليوم."
+        },
+        "observedMetric": null,
+        "source": "ANACIM Weather & Marine Senegal",
+        "sourceUrl": "https://www.anacim.sn/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "ANACIM Weather & Marine Senegal",
+          "url": "https://www.anacim.sn/",
+          "note": "Broadcasting Sahel agricultural rain forecasts and pirogue sea-swell warnings."
+        },
+        {
+          "title": "WHO Senegal Health Overview",
+          "url": "https://www.who.int/countries/sen",
+          "note": "Supporting primary health huts, vaccines, and flood sanitation."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Senegal civic & scholarly review",
+        "es": "Abierto a revisión cívica en Senegal",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Senegal"
+      },
+      "status": "review_open"
+    },
+    "gadgets": {
+      "id": "sen-gadgets",
+      "door": "gadgets",
+      "icon": "pocket",
+      "doorTitle": {
+        "en": "Everyday Technologies",
+        "es": "Tecnologías Cotidianas",
+        "ar": "تقنيات يومية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Xawaré Kora Lore, Teranga Guilds & Sine Saloum",
+        "es": "Trovadores kora, hospitalidad Teranga y manglar Saloum",
+        "ar": "رواة الكورا وضيافة التيرانغا وأهوار سين سالوم"
+      },
+      "chipTitle": {
+        "en": "Keep clinic solar huts, CFA cash & ceramic chillers",
+        "es": "Solar en casos de salud, efectivo CFA y tinajas frescas",
+        "ar": "بقاء شمسية أكواخ الصحة والفرنك الأفريقي وأواني التبريد الفخارية"
+      },
+      "title": {
+        "en": "Case de Santé Solar & CFA Cash: rural heat peace",
+        "es": "Postas de salud solares y franco CFA: calma ante el calor",
+        "ar": "الأكواخ الصحية الشمسية والفرنك النقدي: ثبات في الحر"
+      },
+      "summary": {
+        "en": "Mobile Wave and Orange Money speed daily trade across Dakar and Thiès, while rural Ferlo herding camps rely on solar packs.",
+        "es": "Wave y Orange Money agilizan Dakar y Thiès, mientras campamentos del Ferlo dependen de energía solar portátil.",
+        "ar": "تنتشر محافظ Wave وOrange Money في داكار وتيس، بينما تعتمد مخيمات الرعي في فيرلو على الألواح الشمسية."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Rural Case de Santé solar vaccine fridges, West African CFA notes, printed maternal cards, and breathable clay *canaris* water jars guard health.",
+        "es": "Neveras solares en Cases de Santé, billetes CFA XOF, cartillas en papel y cántaros canaris dan frescor.",
+        "ar": "تحفظ ثلاجات اللقاحات الشمسية بأكواخ الصحة وأوراق الفرنك النقدي والسجلات الورقية وأواني الكاناري الفخارية العافية."
+      },
+      "shadowTag": "Dependence",
+      "binding": {
+        "primary": "t_half",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "Case de Santé solar cold-chains, XOF cash, and cooling clay canaris",
+          "es": "Cadena solar en Cases de Santé, efectivo XOF y cántaros de barro canaris",
+          "ar": "تبريد شمسي بأكواخ الصحة ونقد XOF وجرار الكاناري الفخارية"
+        },
+        "safeguardChecklistIdx": 0
+      },
+      "atlasRefs": [
+        "SC-19",
+        "SC-20"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto drinks cool millet porridge beside crisp CFA notes in Kaolack while the village health hut keeps cold doses on roof solar.",
+          "es": "Toto bebe mijo fresco pagado con billetes CFA en Kaolack mientras el puesto de salud enfría vacunas con su solar.",
+          "ar": "يشرب توتو عصيدة الدخن الباردة المدفوعة بالفرنك في كاولاك بينما تحفظ العيادة القروية اللقاحات بالطاقة الشمسية."
+        },
+        "totoLine": {
+          "en": "Toto: Solar Case de Santé & CFA cash stayed reliable.",
+          "es": "Toto: Solar clínico y efectivo CFA funcionaron con calma.",
+          "ar": "توتو: العيادة الشمسية والفرنك النقدي عملا بثبات."
+        },
+        "transcript": {
+          "en": "Toto drinks cool millet porridge beside crisp CFA notes in Kaolack while the village health hut keeps cold doses on roof solar.",
+          "es": "Toto bebe mijo fresco pagado con billetes CFA en Kaolack mientras el puesto de salud enfría vacunas con su solar.",
+          "ar": "يشرب توتو عصيدة الدخن الباردة المدفوعة بالفرنك في كاولاك بينما تحفظ العيادة القروية اللقاحات بالطاقة الشمسية."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Pure mobile network dips stall Wave-OM village shops and fuel depots whenever rural dry-season winds trip tower batteries.",
+          "es": "Caídas de red móvil bloquean cobros Wave-OM en mercados si vientos secos tumban baterías de antenas.",
+          "ar": "تعطل انقطاعات الشبكة معاملات Wave وOrange Money في القرى متى تعطلت بطاريات الأبراج."
+        },
+        "transcript": {
+          "en": "Pure mobile network dips stall Wave-OM village shops and fuel depots whenever rural dry-season winds trip tower batteries.",
+          "es": "Caídas de red móvil bloquean cobros Wave-OM en mercados si vientos secos tumban baterías de antenas.",
+          "ar": "تعطل انقطاعات الشبكة معاملات Wave وOrange Money في القرى متى تعطلت بطاريات الأبراج."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do towns from Tambacounda to Ziguinchor keep vaccines chilled, water sweet, and neighborhood shops open offline?",
+          "es": "¿Cómo mantienen pueblos de Tambacounda a Ziguinchor vacunas frías, agua fresca y tiendas abiertas sin red?",
+          "ar": "كيف تُبقي البلدات من تامباكوندا إلى زيغينشور برودة اللقاحات وعذوبة المياه وعمل المتاجر دون شبكة؟"
+        },
+        "transcript": {
+          "en": "How do towns from Tambacounda to Ziguinchor keep vaccines chilled, water sweet, and neighborhood shops open offline?",
+          "es": "¿Cómo mantienen pueblos de Tambacounda a Ziguinchor vacunas frías, agua fresca y tiendas abiertas sin red?",
+          "ar": "كيف تُبقي البلدات من تامباكوندا إلى زيغينشور برودة اللقاحات وعذوبة المياه وعمل المتاجر دون شبكة؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Equip every rural Case de Santé and island clinic with autonomous solar-battery cold chains.",
+              "es": "Dotar cada Case de Santé rural y clínica insular con cadena de frío solar autónoma.",
+              "ar": "تجهيز كل كوخ صحي ريفي وعيادة جزيرية بسلاسل تبريد شمسية وبطاريات مستقلة."
+            },
+            "light": "Capability",
+            "shadow": "Control"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Keep West African CFA banknotes and printed maternal books accepted beside mobile money.",
+              "es": "Mantener billetes Franco CFA XOF y cartillas impresas aceptados junto al dinero móvil.",
+              "ar": "إبقاء أوراق الفرنك الأفريقي النقدية ودفاتر الأمومة الورقية مقبولةً مع الدفع الهاتفي."
+            },
+            "light": "Fairness",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Preserve breathable fired-clay *canaris* water jars, shaded neem courts, and solar lanterns.",
+              "es": "Conservar cántaros porosos canaris, patios sombreados de neem y linternas solares vecinales.",
+              "ar": "صون أواني الفخار المسامية المبردة للماء وأفنية أشجار النيم المظللة والمصابيح الشمسية."
+            },
+            "light": "Foresight",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Autonomous Case de Santé solar cold-chains paired with CFA cash and breathable clay *canaris* keep heat and outages easy to weather.",
+          "es": "Postas solares autónomas junto a efectivo CFA y cántaros canaris hacen llevaderos el calor y cortes.",
+          "ar": "يجمع استقلال الأكواخ الصحية الشمسية مع الفرنك النقدي وجرار الكاناري الفخارية مواجهةً ميسورةً للحر والانقطاع."
+        },
+        "actionCardTitle": {
+          "en": "Keep paper health book, CFA notes & clay jar",
+          "es": "Guarda cartilla médica impresa, francos CFA y cántaro",
+          "ar": "احتفظ بالدفتر الورقي والفرنك النقدي وجرة الماء الفخارية"
+        },
+        "actionCardStep": {
+          "en": "Review rural health cold-chain support at who.int/countries/sen alongside heat advisories on anacim.sn.",
+          "es": "Revisa frío clínico rural en who.int/countries/sen junto a avisos de calor en anacim.sn.",
+          "ar": "راجع تبريد العيادات الريفية في who.int/countries/sen وتنبيهات الحر في anacim.sn."
+        },
+        "pledgeLabel": {
+          "en": "I'll back autonomous health-hut solar & clay chillers",
+          "es": "Apoyaré postas solares autónomas y cántaros frescos canaris",
+          "ar": "سأدعم شمسية الأكواخ الصحية وجرار التبريد الفخارية"
+        },
+        "transcript": {
+          "en": "Autonomous Case de Santé solar cold-chains paired with CFA cash and breathable clay *canaris* keep heat and outages easy to weather.",
+          "es": "Postas solares autónomas junto a efectivo CFA y cántaros canaris hacen llevaderos el calor y cortes.",
+          "ar": "يجمع استقلال الأكواخ الصحية الشمسية مع الفرنك النقدي وجرار الكاناري الفخارية مواجهةً ميسورةً للحر والانقطاع."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Solarized health huts across Kolda-Matam, porous clay water cooling craftsmanship, and cash-plus-mobile convenience serve daily life today.",
+          "es": "Postas solares en Kolda-Matam, cántaros porosos y convivencia entre efectivo y móvil sirven hoy.",
+          "ar": "تخدم الأكواخ الصحية الشمسية وأواني التبريد الفخارية وتوافر النقد والهاتف حياةَ الناس اليوم."
+        },
+        "observedMetric": null,
+        "source": "WHO Senegal Rural Cold Chain",
+        "sourceUrl": "https://www.who.int/countries/sen",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "WHO Senegal Rural Cold Chain",
+          "url": "https://www.who.int/countries/sen",
+          "note": "Backing solar vaccine storage at village Cases de Santé nationwide."
+        },
+        {
+          "title": "ANACIM Senegal Heat & Drought Advisories",
+          "url": "https://www.anacim.sn/",
+          "note": "Issuing dry-season Ferlo-Matam extreme heat warnings."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Senegal civic & scholarly review",
+        "es": "Abierto a revisión cívica en Senegal",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Senegal"
+      },
+      "status": "review_open"
+    },
+    "epic": {
+      "id": "sen-epic",
+      "door": "epic",
+      "icon": "eye",
+      "doorTitle": {
+        "en": "Transformative Powers",
+        "es": "Poderes Transformadores",
+        "ar": "قدرات تحولية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Xawaré Kora Lore, Teranga Guilds & Sine Saloum",
+        "es": "Trovadores kora, hospitalidad Teranga y manglar Saloum",
+        "ar": "رواة الكورا وضيافة التيرانغا وأهوار سين سالوم"
+      },
+      "chipTitle": {
+        "en": "Unite Dakar youth tech, Casamance farms & weaver guilds",
+        "es": "Unir código de Dakar, huertas de Casamance y tejedores",
+        "ar": "ربط شباب داكار ومزارعي كازامانس ونقابات النسيج"
+      },
+      "title": {
+        "en": "Niayes Orchards & Dakar Tech: fair value local",
+        "es": "Huertas de Niayes y tech de Dakar: valor justo",
+        "ar": "بساتين نياي وتقنية داكار: قيمة محلية عادلة"
+      },
+      "summary": {
+        "en": "Vibrant software engineers in Dakar and Diamniadio work beside Niayes vegetable growers, Casamance mango guilds, and weavers.",
+        "es": "Jóvenes de software en Dakar y Diamniadio conviven con horticultores de Niayes, mango de Casamance y telares.",
+        "ar": "يعمل شباب البرمجيات في داكار وديامنياديو جنباً إلى جنب مع مزارعي بساتين نياي ومانجو كازامانس والنساجين."
+      },
+      "honestyLabel": "Possible soon",
+      "honestyNote": {
+        "en": "Regional Coverage (2 of 4 baseline pillars); clear Wolof-Pulaar-Serer-French appeals and solar drip-cold crafts lift regions.",
+        "es": "Cobertura regional (2 de 4 pilares); revisión clara en wolof-pulaar-serer-francés y frío solar elevan regiones.",
+        "ar": "تغطية إقليمية (ركيزتان من أربع)؛ وتدعم المراجعة الواضحة باللغات المحلية ومهارات التبريد الشمسي الأقاليم."
+      },
+      "shadowTag": "Control",
+      "binding": {
+        "primary": "p8_post_labor",
+        "secondary": "governance",
+        "dependencyLabel": {
+          "en": "Readable Wolof-Pulaar-Serer-French appeals plus solar cooling & weaving",
+          "es": "Apelación clara en lenguas locales más frío solar agrícola y telar",
+          "ar": "مراجعة واضحة بالولوف والبلار والسيرير والفرنسية مع مهارات التبريد والنسيج"
+        },
+        "safeguardChecklistIdx": 4
+      },
+      "atlasRefs": [
+        "SC-09",
+        "SC-12"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto watches young Thiès engineers wire solar vegetable cold-rooms keeping Niayes onions and Casamance mangoes crisp.",
+          "es": "Toto ve a jóvenes de Thiès instalar cámaras frías solares que conservan cebollas de Niayes y mangos frescos.",
+          "ar": "يشاهد توتو مهندسين شباباً في تييس يركبون غرف تبريد شمسية تحفظ خضار نياي ومانجو كازامانس طازجة."
+        },
+        "totoLine": {
+          "en": "Toto: Solar village cold-rooms saved onion harvests.",
+          "es": "Toto: Frío solar vecinal salvó cosechas de cebolla.",
+          "ar": "توتو: حفظت غرف التبريد الشمسية القروية مواسم البصل."
+        },
+        "transcript": {
+          "en": "Toto watches young Thiès engineers wire solar vegetable cold-rooms keeping Niayes onions and Casamance mangoes crisp.",
+          "es": "Toto ve a jóvenes de Thiès instalar cámaras frías solares que conservan cebollas de Niayes y mangos frescos.",
+          "ar": "يشاهد توتو مهندسين شباباً في تييس يركبون غرف تبريد شمسية تحفظ خضار نياي ومانجو كازامانس طازجة."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Opaque delivery-app bans and rigid micro-credit gates shut out scooter riders and women fish-smokers without clear Wolof review.",
+          "es": "Bloqueos automáticos de apps y filtros rígidos excluyen repartidores y pescadoras sin revisión clara en wolof.",
+          "ar": "تُقصي الحظورات الآلية ومرشحات القروض الموصلين وبائعات الأسماك دون مراجعة واضحة بالولوف."
+        },
+        "transcript": {
+          "en": "Opaque delivery-app bans and rigid micro-credit gates shut out scooter riders and women fish-smokers without clear Wolof review.",
+          "es": "Bloqueos automáticos de apps y filtros rígidos excluyen repartidores y pescadoras sin revisión clara en wolof.",
+          "ar": "تُقصي الحظورات الآلية ومرشحات القروض الموصلين وبائعات الأسماك دون مراجعة واضحة بالولوف."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How can Senegal join Dakar software talent with solar produce cold-rooms, clean fish-smoking kilns, and Casamance crafts?",
+          "es": "¿Cómo une Senegal talento de Dakar con frío solar agrícola, hornos limpios de pesca y oficios de Casamance?",
+          "ar": "كيف تجمع السنغال كفاءات داكار بغرف التبريد الزراعي الشمسية وأفران تجفيف السمك النظيفة وحرف كازامانس؟"
+        },
+        "transcript": {
+          "en": "How can Senegal join Dakar software talent with solar produce cold-rooms, clean fish-smoking kilns, and Casamance crafts?",
+          "es": "¿Cómo une Senegal talento de Dakar con frío solar agrícola, hornos limpios de pesca y oficios de Casamance?",
+          "ar": "كيف تجمع السنغال كفاءات داكار بغرف التبريد الزراعي الشمسية وأفران تجفيف السمك النظيفة وحرف كازامانس؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Expand vocational craft tracks in solar produce cold-storage, drip pumps, and clean fish ovens.",
+              "es": "Ampliar formación práctica en frío solar agrícola, bombeo y hornos limpios de pescado.",
+              "ar": "توسيع التدريب المهني في التبريد الشمسي للخضار ومضخات التنقيط وأفران السمك النظيفة."
+            },
+            "light": "Capability",
+            "shadow": "Power"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Enforce readable Wolof, Pulaar, Serer, Diola, and French appeal options in apps and credit.",
+              "es": "Exigir apelación legible en wolof, pulaar, serer, diola y francés en apps y microcréditos.",
+              "ar": "إلزام مسارات تظلم واضحة بالولوف والبلار والسيرير والديولا والفرنسية في التطبيقات والقروض."
+            },
+            "light": "Clarity",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Back women oyster, mango, and Manjak cotton weave co-ops with open shared grading ledgers.",
+              "es": "Respaldar cooperativas femeninas de ostras, mango y tela manjak con registros compartidos.",
+              "ar": "دعم تعاونيات النساء للمحار والمانجو ومنسوجات المانجاك بسجلات جودة شفافة."
+            },
+            "light": "Fairness",
+            "shadow": "Truth"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Clear appeals across Senegal's languages joined with solar cold-rooms and Manjak-fishery co-ops anchor sturdy regional prosperity.",
+          "es": "Apelación clara en lenguas locales junto a frío solar agrícola y cooperativas pesqueras crea vigor regional.",
+          "ar": "يدعم التظلم الواضح باللغات المحلية مع غرف التبريد الشمسية وتعاونيات الصيد والنسيج الرخاءَ الإقليمي."
+        },
+        "actionCardTitle": {
+          "en": "Back local-language appeals & solar cold-rooms",
+          "es": "Apoya apelación clara local y cámaras frías solares",
+          "ar": "ادعم وضوح التظلم المحلي وغرف التبريد الشمسية"
+        },
+        "actionCardStep": {
+          "en": "Follow agricultural rainfall planting guides at anacim.sn alongside rural family health support on who.int/countries/sen.",
+          "es": "Consulta calendarios agrícolas en anacim.sn y bienestar rural en who.int/countries/sen.",
+          "ar": "راجع تقاويم الطقس الزراعية في anacim.sn ودعم صحة الأسر في who.int/countries/sen."
+        },
+        "pledgeLabel": {
+          "en": "I'll back local-language appeals & women co-ops",
+          "es": "Apoyaré revisión clara local y cooperativas femeninas",
+          "ar": "سأدعم وضوح الاستئناف المحلي وتعاونيات النساء"
+        },
+        "transcript": {
+          "en": "Clear appeals across Senegal's languages joined with solar cold-rooms and Manjak-fishery co-ops anchor sturdy regional prosperity.",
+          "es": "Apelación clara en lenguas locales junto a frío solar agrícola y cooperativas pesqueras crea vigor regional.",
+          "ar": "يدعم التظلم الواضح باللغات المحلية مع غرف التبريد الشمسية وتعاونيات الصيد والنسيج الرخاءَ الإقليمي."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Possible soon",
+        "reason": {
+          "en": "Sine Saloum women mangrove-oyster guilds, solar cold-storage farms in Niayes, and clean Saint-Louis fish kilns grow today.",
+          "es": "Gremios femeninos de ostras en Saloum, frío solar en Niayes y hornos limpios en Saint-Louis crecen hoy.",
+          "ar": "تنمو نقابات النساء لمحار سين سالوم ومزارع التبريد الشمسي في نياي والأفران النظيفة اليوم."
+        },
+        "observedMetric": null,
+        "source": "ANACIM Agro-Meteorology Senegal",
+        "sourceUrl": "https://www.anacim.sn/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "ANACIM Agro-Meteorology Senegal",
+          "url": "https://www.anacim.sn/",
+          "note": "Guiding smallholder vegetable, millet, and orchard sowing calendars."
+        },
+        {
+          "title": "WHO Senegal Community Health",
+          "url": "https://www.who.int/countries/sen",
+          "note": "Supporting rural cooperatives and healthy clean fish processing."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Senegal civic & scholarly review",
+        "es": "Abierto a revisión cívica en Senegal",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Senegal"
+      },
+      "status": "review_open"
+    },
+    "movie": {
+      "id": "sen-movie",
+      "door": "movie",
+      "icon": "frame",
+      "doorTitle": {
+        "en": "Culture & Creativity",
+        "es": "Cultura y Creatividad",
+        "ar": "الثقافة والإبداع"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Xawaré Kora Lore, Teranga Guilds & Sine Saloum",
+        "es": "Trovadores kora, hospitalidad Teranga y manglar Saloum",
+        "ar": "رواة الكورا وضيافة التيرانغا وأهوار سين سالوم"
+      },
+      "chipTitle": {
+        "en": "Honor Kora griots, Sabar drummers & Manjak looms",
+        "es": "Citar maestros kora, tambores sabar y telares manjak",
+        "ar": "تكريم رواة الكورا وقارعي السابار وأنوال المانجاك بأسمائهم"
+      },
+      "title": {
+        "en": "Kora Strings, Sabar & Xawaré: living lore named",
+        "es": "Cuerdas kora, sabar y xawaré: herencia con nombre",
+        "ar": "أوتار الكورا والسابار والخواري: تراث موثق لأهله"
+      },
+      "summary": {
+        "en": "UNESCO-listed Xawaré oral epics and 21-string Kora masterworks unite with Sabar rhythms, Dakar cinema, and Manjak narrow-strip looms.",
+        "es": "Épicas orales Xawaré UNESCO y música de kora se unen a tambores sabar, cine de Dakar y telares manjak.",
+        "ar": "تلتقي ملاحم الخواري الشفوية وألحان الكورا ذات الـ 21 وتراً مع إيقاعات السابار وسينما داكار وأنوال المانجاك."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Explicit naming of Casamance kora families, Sine-Saloum griots, Manjak weavers, and six national languages stops erasure.",
+        "es": "Citar familias de kora en Casamance, griots del Saloum, tejedores manjak y lenguas nacionales evita olvidos.",
+        "ar": "يمنع ذكر أسر عازفي الكورا في كازامانس ورواة سين سالوم ونساجي المانجاك واللغات الوطنية الست طمسَ الإبداع."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "governance",
+        "secondary": "discernment",
+        "dependencyLabel": {
+          "en": "Offline multilingual Senegal readers plus named griot & weaver credits",
+          "es": "Textos senegaleses multilingües locales y crédito a griots y tejedores",
+          "ar": "نصوص سنغالية متعددة اللغات دون اتصال مع ذكر الرواة والنساجين"
+        },
+        "safeguardChecklistIdx": 3
+      },
+      "atlasRefs": [
+        "SC-16",
+        "SC-17"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto listens to a Ziguinchor kora builder tune calabash-skin resonance beside children reading Wolof, Pulaar, and Serer stories.",
+          "es": "Toto escucha a un lutier de Ziguinchor afinar una kora de calabaza junto a niños leyendo en wolof, pulaar y serer.",
+          "ar": "يستمع توتو لصانع كورا في زيغينشور يضبط رنين القرع بجانب أطفال يقرؤون قصصاً بالولوف والبلار والسيرير."
+        },
+        "totoLine": {
+          "en": "Toto: Ziguinchor kora makers & six languages stayed cited.",
+          "es": "Toto: Lutieres de Ziguinchor y lenguas brillaron.",
+          "ar": "توتو: بقي صناع الكورا واللغات المحلية الستة مكرمين."
+        },
+        "transcript": {
+          "en": "Toto listens to a Ziguinchor kora builder tune calabash-skin resonance beside children reading Wolof, Pulaar, and Serer stories.",
+          "es": "Toto escucha a un lutier de Ziguinchor afinar una kora de calabaza junto a niños leyendo en wolof, pulaar y serer.",
+          "ar": "يستمع توتو لصانع كورا في زيغينشور يضبط رنين القرع بجانب أطفال يقرؤون قصصاً بالولوف والبلار والسيرير."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Audio and pattern generators copy Mbalax-Sabar percussion and Manjak strip weaving without crediting Casamance or Sine-Saloum masters.",
+          "es": "Generadores imitan percusión Mbalax-Sabar y telas manjak sin acreditar maestros de Casamance o Sine Saloum.",
+          "ar": "تنسخ أدوات الصوت والتصميم إيقاعات السابار ونسيج المانجاك دون ذكر أساتذة كازامانس وسين سالوم."
+        },
+        "transcript": {
+          "en": "Audio and pattern generators copy Mbalax-Sabar percussion and Manjak strip weaving without crediting Casamance or Sine-Saloum masters.",
+          "es": "Generadores imitan percusión Mbalax-Sabar y telas manjak sin acreditar maestros de Casamance o Sine Saloum.",
+          "ar": "تنسخ أدوات الصوت والتصميم إيقاعات السابار ونسيج المانجاك دون ذكر أساتذة كازامانس وسين سالوم."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How does Senegal protect Wolof-Pulaar-Serer-Diola-Mandinka-Soninké oral masters, glass painters, and Manjak weavers with credit?",
+          "es": "¿Cómo protege Senegal maestros orales en sus lenguas nacionales, pintura bajo vidrio suwèr y telares manjak?",
+          "ar": "كيف تصون السنغال رواة اللغات الوطنية الست وفناني الرسم على الزجاج ونساجي المانجاك بالإسناد الدقيق؟"
+        },
+        "transcript": {
+          "en": "How does Senegal protect Wolof-Pulaar-Serer-Diola-Mandinka-Soninké oral masters, glass painters, and Manjak weavers with credit?",
+          "es": "¿Cómo protege Senegal maestros orales en sus lenguas nacionales, pintura bajo vidrio suwèr y telares manjak?",
+          "ar": "كيف تصون السنغال رواة اللغات الوطنية الست وفناني الرسم على الزجاج ونساجي المانجاك بالإسناد الدقيق؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Credit the exact village guild—Casamance kora, Sine-Saloum griots, Suwèr glass art, Manjak—openly.",
+              "es": "Citar gremio exacto —kora de Casamance, griots del Saloum, vidrio suwèr, telar manjak—.",
+              "ar": "ذكر النقابة القروية والمبدع بدقة — كورا كازامانس، رواة سالوم، رسم السوير على الزجاج، مانجاك."
+            },
+            "light": "Wisdom",
+            "shadow": "Control"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Keep offline Wolof, Pulaar, Serer, Diola, Mandinka, and French literary collections free locally.",
+              "es": "Mantener literatura y cuentos en wolof, pulaar, serer, diola, mandinka y francés sin conexión.",
+              "ar": "حفظ الآداب والحكايات بالولوف والبلار والسيرير والديولا والماندينكا والفرنسية دون اتصال."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Preserve town Sabar-Kora circles, Suwèr under-glass painting workshops, and Dakar cinema clubs.",
+              "es": "Cuidar círculos escolares de kora y sabar, pintura en vidrio suwèr y cine clubes vecinales.",
+              "ar": "صون حلقات الكورا والسابار وورش الرسم خلف الزجاج ونوادي السينما بالأحياء."
+            },
+            "light": "Fairness",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Explicit griot, glass-painter, and weaver credits alongside offline six-language editions keep Senegalese voices shining cleanly.",
+          "es": "Nombrar griots, pintores suwèr y tejedores junto a libros en seis lenguas sin conexión cuida el alma creativa.",
+          "ar": "يحفظ نسب الرواة ورسامي الزجاج والنساجين مع الكتب المفتوحة باللغات الست حيويةَ الإبداع السنغالي."
+        },
+        "actionCardTitle": {
+          "en": "Credit Kora, Suwèr glass & national languages",
+          "es": "Cita maestros kora, pintura suwèr, manjak y lenguas vivas",
+          "ar": "انسب التراث لأساتذة الكورا ورسم السوير ولغات السنغال"
+        },
+        "actionCardStep": {
+          "en": "Explore community outreach and multilingual programs via who.int/countries/sen alongside regional outreach on anacim.sn.",
+          "es": "Consulta difusión comunitaria multilingüe en who.int/countries/sen junto a avisos en anacim.sn.",
+          "ar": "استكشف التواصل المجتمعي متعدد اللغات في who.int/countries/sen والنشرات الإقليمية في anacim.sn."
+        },
+        "pledgeLabel": {
+          "en": "I'll credit Senegal's Kora families & six languages",
+          "es": "Citaré familias kora de Senegal, suwèr y seis lenguas",
+          "ar": "سأنسب التراث لأسر الكورا واللغات الست بالسنغال"
+        },
+        "transcript": {
+          "en": "Explicit griot, glass-painter, and weaver credits alongside offline six-language editions keep Senegalese voices shining cleanly.",
+          "es": "Nombrar griots, pintores suwèr y tejedores junto a libros en seis lenguas sin conexión cuida el alma creativa.",
+          "ar": "يحفظ نسب الرواة ورسامي الزجاج والنساجين مع الكتب المفتوحة باللغات الست حيويةَ الإبداع السنغالي."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "UNESCO Xawaré tradition, Suwèr under-glass ateliers in Dakar-Thiès, and community Wolof-Pulaar literacy circles thrive today.",
+          "es": "La tradición Xawaré UNESCO, talleres suwèr en Dakar-Thiès y círculos lectores en lenguas locales viven hoy.",
+          "ar": "تزدهر تقاليد الخواري وورش الرسم على الزجاج وحلقات القراءة باللغات المحلية اليوم."
+        },
+        "observedMetric": null,
+        "source": "WHO Senegal Multilingual Community Outreach",
+        "sourceUrl": "https://www.who.int/countries/sen",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "WHO Senegal Multilingual Community Outreach",
+          "url": "https://www.who.int/countries/sen",
+          "note": "Communicating health campaigns in Wolof, Pulaar, Serer, Diola, and French."
+        },
+        {
+          "title": "ANACIM Rural Radio Language Bulletins",
+          "url": "https://www.anacim.sn/",
+          "note": "Delivering local climate bulletins in Senegal's national languages."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Senegal civic & scholarly review",
+        "es": "Abierto a revisión cívica en Senegal",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Senegal"
+      },
+      "status": "review_open"
+    },
+    "world": {
+      "id": "sen-world",
+      "door": "world",
+      "icon": "lamp",
+      "doorTitle": {
+        "en": "Public Good",
+        "es": "Bien Público",
+        "ar": "الصالح العام"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Xawaré Kora Lore, Teranga Guilds & Sine Saloum",
+        "es": "Trovadores kora, hospitalidad Teranga y manglar Saloum",
+        "ar": "رواة الكورا وضيافة التيرانغا وأهوار سين سالوم"
+      },
+      "chipTitle": {
+        "en": "Restore Sine Saloum mangroves, Casamance & Niayes dunes",
+        "es": "Restaurar manglares Sine Saloum, Casamance y dunas Niayes",
+        "ar": "إحياء مانغروف سين سالوم وكازامانس وكثبان نياي الخضراء"
+      },
+      "title": {
+        "en": "Casamance Mangroves & Great Green Wall: shield",
+        "es": "Manglares de Casamance y Gran Muralla Verde: escudo",
+        "ar": "مانغروف كازامانس والسور الأخضر الكبير: درع الساحل والساحل"
+      },
+      "summary": {
+        "en": "Millions of villager-planted mangroves along Sine Saloum and Casamance creeks meet northern Great Green Wall acacia-baobab belts.",
+        "es": "Millones de manglares plantados en Sine Saloum y Casamance se unen al cinturón norteño de acacias y baobabs.",
+        "ar": "تتصل ملايين شتلات المانغروف المزروعة بأيدي القرويين في سين سالوم وكازامانس بأحزمة السنط والباوباب شمالاً."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Restored Saloum tidal mangrove roots breeding oysters alongside Ferlo Great Green Wall tree plots calm Atlantic surges and sand winds.",
+        "es": "Raíces de manglar en Saloum junto a parcelas de la Gran Muralla Verde en Ferlo frenan mareas y viento seco.",
+        "ar": "تُخفف جذور المانغروف المرممة في سالوم مع مزارع السور الأخضر الكبير في فيرلو أمواجَ البحر وزحف الرمال."
+      },
+      "shadowTag": "Dependence",
+      "binding": {
+        "primary": "infrastructure",
+        "secondary": "discernment",
+        "dependencyLabel": {
+          "en": "Village-planted Saloum-Casamance mangroves, Niayes pines, and Ferlo trees",
+          "es": "Manglares de Saloum y Casamance, pinos de Niayes y árboles del Ferlo",
+          "ar": "مانغروف قرى سالوم وكازامانس وصنوبر كثبان نياي وأشجار فيرلو"
+        },
+        "safeguardChecklistIdx": 1
+      },
+      "atlasRefs": [
+        "SC-14",
+        "SC-18"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto paddles past Sine Saloum mangrove roots crowded with wild oysters holding sea waves calm behind village embankments.",
+          "es": "Toto rema junto a raíces de manglar en Sine Saloum llenas de ostras que calman el oleaje frente a diques.",
+          "ar": "يجذف توتو بجانب جذور مانغروف سين سالوم الغنية بالمحار التي تهدئ الأمواج أمام سدود القرى."
+        },
+        "totoLine": {
+          "en": "Toto: Community mangrove nurseries rebuilt Saloum reefs.",
+          "es": "Toto: Viveros comunales de manglar revivieron Saloum.",
+          "ar": "توتو: أحيت مشاتل المانغروف المجتمعية نظامَ سالوم البيئي."
+        },
+        "transcript": {
+          "en": "Toto paddles past Sine Saloum mangrove roots crowded with wild oysters holding sea waves calm behind village embankments.",
+          "es": "Toto rema junto a raíces de manglar en Sine Saloum llenas de ostras que calman el oleaje frente a diques.",
+          "ar": "يجذف توتو بجانب جذور مانغروف سين سالوم الغنية بالمحار التي تهدئ الأمواج أمام سدود القرى."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Cutting Filao pine belts on coastal Niayes dunes or draining rice-creek mangroves lets salt seawater creep into fresh vegetable wells.",
+          "es": "Talar pinos filao en dunas costeras de Niayes y secar manglares deja entrar agua salada a pozos agrícolas.",
+          "ar": "يسمح قطع أحزمة الكازوارينا على كثبان نياي الساحلية وتجفيف المانغروف بتسرب ملوحة البحر إلى آبار الخضار."
+        },
+        "transcript": {
+          "en": "Cutting Filao pine belts on coastal Niayes dunes or draining rice-creek mangroves lets salt seawater creep into fresh vegetable wells.",
+          "es": "Talar pinos filao en dunas costeras de Niayes y secar manglares deja entrar agua salada a pozos agrícolas.",
+          "ar": "يسمح قطع أحزمة الكازوارينا على كثبان نياي الساحلية وتجفيف المانغروف بتسرب ملوحة البحر إلى آبار الخضار."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How can Senegalese communities sustain Sine Saloum mangrove reforestation, Niayes dune pines, and Ferlo Great Green Wall orchards?",
+          "es": "¿Cómo sostienen comunidades de Senegal manglares en Sine Saloum, dunas de Niayes y la Gran Muralla Verde?",
+          "ar": "كيف تديم المجتمعات تشجير مانغروف سين سالوم وكثبان نياي وبساتين السور الأخضر الكبير في فيرلو؟"
+        },
+        "transcript": {
+          "en": "How can Senegalese communities sustain Sine Saloum mangrove reforestation, Niayes dune pines, and Ferlo Great Green Wall orchards?",
+          "es": "¿Cómo sostienen comunidades de Senegal manglares en Sine Saloum, dunas de Niayes y la Gran Muralla Verde?",
+          "ar": "كيف تديم المجتمعات تشجير مانغروف سين سالوم وكثبان نياي وبساتين السور الأخضر الكبير في فيرلو؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Keep villager-led Sine Saloum and Casamance mangrove restoration active with women oyster guilds.",
+              "es": "Sostener viveros vecinales de manglar en Sine Saloum y Casamance junto a recolectoras de ostras.",
+              "ar": "استدامة مشاتل المانغروف المجتمعية في سين سالوم وكازامانس مع تعاونيات النساء للمحار."
+            },
+            "light": "Foresight",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Protect coastal Niayes dune shelterbelts and grow hardy Ferlo jujube-baobab-acacia plots.",
+              "es": "Cuidar cinturones costeros en dunas de Niayes y ampliar parcelas de azufaifo, baobab y acacia.",
+              "ar": "حماية أحزمة الكثبان الساحلية في نياي وتوسيع مزارع السدر والباوباب والسنط في فيرلو."
+            },
+            "light": "Capability",
+            "shadow": "Speed"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Monitor dry-season wells and coastal sea swells openly via ANACIM and WHO links.",
+              "es": "Vigilar pozos estacionales y oleajes costeros abiertamente mediante ANACIM y OMS.",
+              "ar": "مراقبة الآبار الموسمية وأمواج الساحل بشفافية عبر الأرصاد والصحة."
+            },
+            "light": "Wisdom",
+            "shadow": "Control"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Villager mangrove nurseries alongside Niayes dune pines and Ferlo green-wall plots guard coastlines, wells, and oysters cleanly.",
+          "es": "Viveros aldeanos de manglar junto a dunas de Niayes y parcelas verdes en Ferlo protegen costas y pozos.",
+          "ar": "يحمي اقتران مشاتل المانغروف القروية بحماية كثبان نياي وبساتين فيرلو السواحلَ والآبار والمحار."
+        },
+        "actionCardTitle": {
+          "en": "Follow coastal swell & tree resilience bulletins",
+          "es": "Sigue clima y oleajes en anacim.sn y agua OMS",
+          "ar": "تابع تنبيهات الساحل والمناخ والمياه في السنغال"
+        },
+        "actionCardStep": {
+          "en": "Review seasonal Ferlo and coastal warnings at anacim.sn alongside clean water safety at who.int/countries/sen.",
+          "es": "Revisa alertas en Ferlo y costa en anacim.sn junto a agua segura en who.int/countries/sen.",
+          "ar": "اطلع على تحذيرات فيرلو والسواحل في anacim.sn وإرشادات سلامة المياه في who.int/countries/sen."
+        },
+        "pledgeLabel": {
+          "en": "I'll back Saloum mangrove guilds & Niayes dunes",
+          "es": "Apoyaré viveros de manglar en Saloum y dunas de Niayes",
+          "ar": "سأدعم مشاتل مانغروف سالوم وحماية كثبان نياي"
+        },
+        "transcript": {
+          "en": "Villager mangrove nurseries alongside Niayes dune pines and Ferlo green-wall plots guard coastlines, wells, and oysters cleanly.",
+          "es": "Viveros aldeanos de manglar junto a dunas de Niayes y parcelas verdes en Ferlo protegen costas y pozos.",
+          "ar": "يحمي اقتران مشاتل المانغروف القروية بحماية كثبان نياي وبساتين فيرلو السواحلَ والآبار والمحار."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "World-famous village mangrove replanting in Sine Saloum-Casamance and Ferlo community Great Green Wall plots lead West Africa today.",
+          "es": "La célebre replantación aldeana de manglar en Saloum-Casamance y el Ferlo lideran hoy África Occidental.",
+          "ar": "تقود مبادرات القرى لتشجير مانغروف سالوم وكازامانس ومزارع السور الأخضر غربَ أفريقيا اليوم."
+        },
+        "observedMetric": null,
+        "source": "ANACIM Climate & Coastal Alerts",
+        "sourceUrl": "https://www.anacim.sn/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "ANACIM Climate & Coastal Alerts",
+          "url": "https://www.anacim.sn/",
+          "note": "Supporting Ferlo green-wall planting dates and marine storm alerts."
+        },
+        {
+          "title": "WHO Senegal Safe Water Protection",
+          "url": "https://www.who.int/countries/sen",
+          "note": "Guarding coastal freshwater wells against saltwater storm intrusion."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Senegal civic & scholarly review",
+        "es": "Abierto a revisión cívica en Senegal",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Senegal"
+      },
+      "status": "review_open"
+    }
+  }
+}

@@ -1,0 +1,971 @@
+{
+  "iso": "ZWE",
+  "countryName": "Zimbabwe",
+  "countryTradition": {
+    "traditionLabel": {
+      "en": "Dry-Stone Craft, Pfumvudza Plots & Mbira Heritage",
+      "es": "Cantería de piedra seca, Pfumvudza y tradición mbira",
+      "ar": "عمارة الحجر الجاف وبفومفودزا وتراث المبيرا"
+    },
+    "era": "living",
+    "originRegion": {
+      "en": "Zimbabwe",
+      "es": "Zimbabue",
+      "ar": "زيمبابوي"
+    },
+    "originNote": {
+      "en": "Zimbabwe pairs dry-stone masonry craft, farmer pfumvudza mulch-basin conservation, and mbira music lore with ZimStat and WHO.",
+      "es": "Zimbabue une cantería tradicional en piedra seca, siembra de conservación pfumvudza y música mbira con ZimStat y OMS.",
+      "ar": "تجمع زيمبابوي براعة البناء بالحجر الجاف وزراعة الحفر المغطاة بفومفودزا وموسيقى المبيرا مع هيئة الإحصاء والصحة."
+    },
+    "sources": [
+      {
+        "title": "ZimStat (Zimbabwe National Statistics Agency)",
+        "url": "https://www.zimstat.co.zw/",
+        "note": "Publishing national census, food-crop, consumer-price, and district living baselines."
+      },
+      {
+        "title": "WHO Zimbabwe Health Overview",
+        "url": "https://www.who.int/countries/zwe",
+        "note": "Backing rural clinic solar cold chains, safe borehole sanitation, and cholera readiness."
+      }
+    ]
+  },
+  "domains": {
+    "mysteries": {
+      "id": "zwe-mysteries",
+      "door": "mysteries",
+      "icon": "chalkboard",
+      "doorTitle": {
+        "en": "Open Problems",
+        "es": "Problemas Abiertos",
+        "ar": "مشكلات مفتوحة"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Dry-Stone Craft, Pfumvudza Plots & Mbira Heritage",
+        "es": "Cantería de piedra seca, Pfumvudza y tradición mbira",
+        "ar": "عمارة الحجر الجاف وبفومفودزا وتراث المبيرا"
+      },
+      "chipTitle": {
+        "en": "Verify El Niño drought, cyclones & stats via ZimStat",
+        "es": "Validar sequía El Niño, ciclones y cifras vía ZimStat",
+        "ar": "التحقق من الجفاف والأعاصير والإحصاء عبر ZimStat"
+      },
+      "title": {
+        "en": "Eastern Highlands Cyclones & Dry Spells: data first",
+        "es": "Ciclones en el Este y sequías: datos oficiales primero",
+        "ar": "أعاصير المرتفعات الشرقية ومواسم الجفاف: البيانات أولاً"
+      },
+      "summary": {
+        "en": "Cyclones sweeping Chimanimani-Chipinge valleys alongside El Niño dry spells across Matabeleland need steady verified data.",
+        "es": "Ciclones en los valles de Chimanimani-Chipinge junto a sequías El Niño en Matabeleland exigen datos claros.",
+        "ar": "تستوجب أعاصير أودية تشيمانيماني وتشيبينغي مع موجات جفاف ماتابيليلاند بياناتٍ إحصائية وميدانية موثوقة."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Regional Coverage (1 of 4 baseline pillars tracked in Zimbabwe); comprehensive empirical readiness awaits testing.",
+        "es": "Cobertura regional (1 de 4 pilares base observados en Zimbabue); la nota integral aguarda evaluación.",
+        "ar": "تغطية إقليمية (ركيزة واحدة من أربع في زيمبابوي)؛ والتقييم التجريبي الشامل ينتظر الدراسة الكاملة."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "discernment",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "ZimStat official tables paired with WHO alerts & valley gauges",
+          "es": "Tablas oficiales zimstat.co.zw junto a avisos OMS y reglas de valle",
+          "ar": "جداول zimstat.co.zw الرسمية مع تنبيهات الصحة ومقاييس الأودية"
+        },
+        "safeguardChecklistIdx": 2
+      },
+      "atlasRefs": [
+        "SC-06",
+        "SC-14"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto listens near Masvingo as a community host pairs zimstat.co.zw food-belt baselines with Shona and Ndebele clinic-water tips.",
+          "es": "Toto escucha cerca de Masvingo unir cifras alimentarias de zimstat.co.zw con guías claras de agua en shona y ndebele.",
+          "ar": "يستمع توتو قرب ماسفينغو إلى إذاعةٍ تجمع جداول الغذاء في zimstat.co.zw بإرشادات المياه الآمنة بالشونا والنديبيلي."
+        },
+        "totoLine": {
+          "en": "Toto: ZimStat baseline & clinic notice synced.",
+          "es": "Toto: Base ZimStat y aviso clínico coincidieron.",
+          "ar": "توتو: تطابق جدول الإحصاء مع التنبيه الصحي بوضوح."
+        },
+        "transcript": {
+          "en": "Toto listens near Masvingo as a community host pairs zimstat.co.zw food-belt baselines with Shona and Ndebele clinic-water tips.",
+          "es": "Toto escucha cerca de Masvingo unir cifras alimentarias de zimstat.co.zw con guías claras de agua en shona y ndebele.",
+          "ar": "يستمع توتو قرب ماسفينغو إلى إذاعةٍ تجمع جداول الغذاء في zimstat.co.zw بإرشادات المياه الآمنة بالشونا والنديبيلي."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Recycled Chimanimani storm clips and false water-ban chain texts travel fast down phones before checking zimstat.co.zw or WHO.",
+          "es": "Clips viejos de tormentas en Chimanimani y falsos avisos de agua corren antes de verificar zimstat.co.zw o la OMS.",
+          "ar": "تنتشر مقاطع قديمة لعواصف تشيمانيماني وشائعات المياه عبر الهواتف قبل التحقق من zimstat.co.zw أو الصحة."
+        },
+        "transcript": {
+          "en": "Recycled Chimanimani storm clips and false water-ban chain texts travel fast down phones before checking zimstat.co.zw or WHO.",
+          "es": "Clips viejos de tormentas en Chimanimani y falsos avisos de agua corren antes de verificar zimstat.co.zw o la OMS.",
+          "ar": "تنتشر مقاطع قديمة لعواصف تشيمانيماني وشائعات المياه عبر الهواتف قبل التحقق من zimstat.co.zw أو الصحة."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do Chimanimani growers, Lupane clinics, and Harare townships confirm rainfall facts, borehole safety, and prices?",
+          "es": "¿Cómo confirman granjas de Chimanimani, postas de Lupane y barrios de Harare lluvias, agua segura y precios?",
+          "ar": "كيف يتحقق مزارعو تشيمانيماني وعيادات لوباني وأحياء هراري من الأمطار وسلامة الآبار والأسعار؟"
+        },
+        "transcript": {
+          "en": "How do Chimanimani growers, Lupane clinics, and Harare townships confirm rainfall facts, borehole safety, and prices?",
+          "es": "¿Cómo confirman granjas de Chimanimani, postas de Lupane y barrios de Harare lluvias, agua segura y precios?",
+          "ar": "كيف يتحقق مزارعو تشيمانيماني وعيادات لوباني وأحياء هراري من الأمطار وسلامة الآبار والأسعار؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Anchor national census, food-price, energy, and district agricultural baselines openly at zimstat.co.zw.",
+              "es": "Basar censos nacionales, precios alimentarios, energía y cultivos distritales directamente en zimstat.co.zw.",
+              "ar": "الاعتماد في بيانات التعداد وأسعار الغذاء والطاقة والزراعة على الموقع الرسمي zimstat.co.zw."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Cross-verify urban-rural cholera water sanitation and clinic readiness at who.int/countries/zwe.",
+              "es": "Contrastar higiene de agua potable, prevención sanitaria y postas rurales directamente en who.int/countries/zwe.",
+              "ar": "مطابقة إرشادات سلامة المياه والوقاية الوبائية وجاهزية العيادات عبر who.int/countries/zwe."
+            },
+            "light": "Wisdom",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Preserve town radio advisories in Shona, Ndebele, Tonga, Kalanga, and English beside gauge posts.",
+              "es": "Conservar avisos radiales en shona, ndebele, tonga, kalanga e inglés junto a reglas en ríos.",
+              "ar": "صون النشرات الإذاعية بالشونا والنديبيلي والتونغا والكالانغا والإنجليزية مع مقاييس الأنهار."
+            },
+            "light": "Foresight",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Official ZimStat data paired with Shona-Ndebele-Tonga community radio and WHO clinic updates keep provinces prepared cleanly.",
+          "es": "Cifras zimstat.co.zw junto a radio en shona, ndebele y tonga más guías OMS mantienen informadas las provincias.",
+          "ar": "تُبقي بيانات zimstat.co.zw مع الإذاعات المحلية وتحديثات الصحة الأقاليمَ على أهبة الاستعداد بهدوء."
+        },
+        "actionCardTitle": {
+          "en": "Check ZimStat Zimbabwe & WHO health alerts",
+          "es": "Consulta cifras en zimstat.co.zw y avisos OMS",
+          "ar": "راجع إحصاءات ZimStat وتنبيهات الصحة لزيمبابوي"
+        },
+        "actionCardStep": {
+          "en": "Verify provincial price and crop indicators at zimstat.co.zw alongside water safety updates on who.int/countries/zwe.",
+          "es": "Verifica precios y cultivos en zimstat.co.zw junto a guías de agua segura en who.int/countries/zwe.",
+          "ar": "تحقق من الأسعار والمحاصيل في zimstat.co.zw وإرشادات المياه الآمنة في who.int/countries/zwe."
+        },
+        "pledgeLabel": {
+          "en": "I'll verify crops & alerts via ZimStat & WHO",
+          "es": "Confirmaré cosechas y alertas vía zimstat.co.zw y OMS",
+          "ar": "سأتحقق من المحاصيل والتنبيهات عبر الإحصاء والصحة"
+        },
+        "transcript": {
+          "en": "Official ZimStat data paired with Shona-Ndebele-Tonga community radio and WHO clinic updates keep provinces prepared cleanly.",
+          "es": "Cifras zimstat.co.zw junto a radio en shona, ndebele y tonga más guías OMS mantienen informadas las provincias.",
+          "ar": "تُبقي بيانات zimstat.co.zw مع الإذاعات المحلية وتحديثات الصحة الأقاليمَ على أهبة الاستعداد بهدوء."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "ZimStat provincial offices, Chimanimani disaster monitors, and Shona-Ndebele community broadcasters inform towns today.",
+          "es": "Oficinas provinciales ZimStat, monitores de Chimanimani y emisoras en shona y ndebele informan hoy.",
+          "ar": "تعمل مكاتب zimstat.co.zw ومراقبو الكوارث في تشيمانيماني والإذاعات المحلية بانتظام اليوم."
+        },
+        "observedMetric": null,
+        "source": "ZimStat Official Baselines",
+        "sourceUrl": "https://www.zimstat.co.zw/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "ZimStat Official Baselines",
+          "url": "https://www.zimstat.co.zw/",
+          "note": "Publishing provincial household, agricultural harvest, and price indices."
+        },
+        {
+          "title": "WHO Zimbabwe Water & Clinics",
+          "url": "https://www.who.int/countries/zwe",
+          "note": "Supporting borehole disinfection, clinic cold chains, and disease alerts."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Zimbabwe civic & scholarly review",
+        "es": "Abierto a revisión cívica en Zimbabwe",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Zimbabwe"
+      },
+      "status": "review_open"
+    },
+    "gadgets": {
+      "id": "zwe-gadgets",
+      "door": "gadgets",
+      "icon": "pocket",
+      "doorTitle": {
+        "en": "Everyday Technologies",
+        "es": "Tecnologías Cotidianas",
+        "ar": "تقنيات يومية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Dry-Stone Craft, Pfumvudza Plots & Mbira Heritage",
+        "es": "Cantería de piedra seca, Pfumvudza y tradición mbira",
+        "ar": "عمارة الحجر الجاف وبفومفودزا وتراث المبيرا"
+      },
+      "chipTitle": {
+        "en": "Keep clinic solar, ZiG/USD cash & solar water wells",
+        "es": "Solar clínico, efectivo y bombas solares rurales",
+        "ar": "بقاء شمسية العيادات والنقد المتداول ومضخات الآبار الشمسية"
+      },
+      "title": {
+        "en": "Clinic Solar Cold Rooms, Solar Boreholes & Cash: calm",
+        "es": "Solar en clínicas, pozos solares y efectivo: firmeza",
+        "ar": "شمسية العيادات والآبار الشمسية والنقد: صمود يومي"
+      },
+      "summary": {
+        "en": "Mobile wallets link busy towns daily, yet dry-season Kariba power dips make rural solar boreholes and clinics essential.",
+        "es": "Billeteras móviles enlazan ciudades, aunque bajas hidroeléctricas vuelven vitales los pozos y clínicas solares.",
+        "ar": "تنتشر المحافظ في المدن، غير أن انقطاعات الكهرباء الموسمية تجعل آبار القرى والعيادات الشمسية ضرورية."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Autonomous clinic solar vaccine fridges, community solar borehole kiosks, multi-currency cash notes, and printed health cards hold calm.",
+        "es": "Neveras solares clínicas, quioscos solares de pozo, billetes circulantes y cartillas médicas impresas dan firmeza.",
+        "ar": "تصمد الثلاجات الشمسية بالعيادات وأكشاك الآبار الشمسية والنقد المتداول وبطاقات الصحة الورقية أثناء الانقطاع."
+      },
+      "shadowTag": "Dependence",
+      "binding": {
+        "primary": "t_half",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "Clinic solar cold-chains, solar borehole kiosks & multi-cash options",
+          "es": "Cadena solar clínica, pozos solares y efectivo accesible",
+          "ar": "تبريد شمسي بالعيادات وآبار مياه شمسية وتنوع خيارات الدفع"
+        },
+        "safeguardChecklistIdx": 0
+      },
+      "atlasRefs": [
+        "SC-19",
+        "SC-20"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto watches mothers fill clean jerrycans at a solar borehole kiosk in Gwanda beside a clinic vaccine solar panel humming quietly.",
+          "es": "Toto ve en Gwanda llenar bidones de agua limpia en un pozo solar junto a paneles que enfrían la clínica vecina.",
+          "ar": "يشاهد توتو أمهاتٍ في غواندا يملأن المياه النقية من بئرٍ شمسية بجانب ألواحٍ تشغّل ثلاجة العيادة المجاورة."
+        },
+        "totoLine": {
+          "en": "Toto: Solar Gwanda borehole & clinic ran smoothly.",
+          "es": "Toto: Pozo solar de Gwanda y clínica operaron bien.",
+          "ar": "توتو: البئر الشمسية في غواندا والعيادة عملتا بسلاسة."
+        },
+        "transcript": {
+          "en": "Toto watches mothers fill clean jerrycans at a solar borehole kiosk in Gwanda beside a clinic vaccine solar panel humming quietly.",
+          "es": "Toto ve en Gwanda llenar bidones de agua limpia en un pozo solar junto a paneles que enfrían la clínica vecina.",
+          "ar": "يشاهد توتو أمهاتٍ في غواندا يملأن المياه النقية من بئرٍ شمسية بجانب ألواحٍ تشغّل ثلاجة العيادة المجاورة."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Long load-shedding windows drop phone towers across highveld townships and leave diesel-dependent pumps idle when fuel runs short.",
+          "es": "Largas horas sin red apagan torres móviles y detienen bombas diésel cuando falta combustible en aldeas.",
+          "ar": "تعطل ساعات قطع الكهرباء الطويلة أبراجَ الهاتف وتوقف مضخات الديزل عند شح الوقود."
+        },
+        "transcript": {
+          "en": "Long load-shedding windows drop phone towers across highveld townships and leave diesel-dependent pumps idle when fuel runs short.",
+          "es": "Largas horas sin red apagan torres móviles y detienen bombas diésel cuando falta combustible en aldeas.",
+          "ar": "تعطل ساعات قطع الكهرباء الطويلة أبراجَ الهاتف وتوقف مضخات الديزل عند شح الوقود."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do Matabeleland south villages, Binga clinics, and high-density Harare wards secure clean water, cold care, and commerce?",
+          "es": "¿Cómo aseguran aldeas del sur en Matabeleland, clínicas de Binga y barrios agua limpia, frío clínico y pagos?",
+          "ar": "كيف تؤمن قرى ماتابيليلاند الجنوبية وعيادات بينغا وأحياء هراري المياه النقية والتبريد والتجارة؟"
+        },
+        "transcript": {
+          "en": "How do Matabeleland south villages, Binga clinics, and high-density Harare wards secure clean water, cold care, and commerce?",
+          "es": "¿Cómo aseguran aldeas del sur en Matabeleland, clínicas de Binga y barrios agua limpia, frío clínico y pagos?",
+          "ar": "كيف تؤمن قرى ماتابيليلاند الجنوبية وعيادات بينغا وأحياء هراري المياه النقية والتبريد والتجارة؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Equip rural clinics and township water points with autonomous solar cold rooms and solar borehole pumps.",
+              "es": "Dotar postas rurales y tomas urbanas con cámaras solares autónomas de frío y bombas solares de pozo.",
+              "ar": "تجهيز العيادات الريفية ونقاط المياه بغرف تبريدٍ ومضخات آبارٍ شمسية مستقلة."
+            },
+            "light": "Capability",
+            "shadow": "Control"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Keep physical banknotes and printed clinic-and-card books accepted beside Ecocash and mobile pay.",
+              "es": "Mantener billetes físicos y libretas clínicas impresas aceptados junto a billeteras móviles Ecocash.",
+              "ar": "إبقاء الأوراق النقدية المتداولة ودفاتر الصحة الورقية مقبولةً بجانب الدفع الهاتفي."
+            },
+            "light": "Fairness",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Promote local solar water-heaters, sand-dam water storage, and battery community radio kits.",
+              "es": "Fomentar calentadores solares locales, presas de arena para agua y radios comunitarias con pilas.",
+              "ar": "تعزيز السخانات الشمسية المحلية والسدود الرملية لتخزين المياه وأجهزة الراديو بالبطاريات."
+            },
+            "light": "Foresight",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Solar borehole kiosks joined with autonomous clinic solar and cash-plus-mobile access secure clean water and daily care calmly.",
+          "es": "Pozos solares comunales junto a frío solar clínico y pagos mixtos aseguran agua limpia y salud serena.",
+          "ar": "تؤمن آبار المياه الشمسية مع تبريد العيادات وتنوع وسائل الدفع المياهَ النقية والرعاية اليومية."
+        },
+        "actionCardTitle": {
+          "en": "Keep printed clinic book, cash & solar water point",
+          "es": "Conserva cartilla impresa, efectivo y pozo solar seguro",
+          "ar": "احتفظ بالدفتر الورقي والنقد وتابع نقاط المياه الشمسية"
+        },
+        "actionCardStep": {
+          "en": "Check clinic cold-chain and borehole safety at who.int/countries/zwe alongside household energy stats on zimstat.co.zw.",
+          "es": "Revisa frío clínico y pozos en who.int/countries/zwe junto a energía doméstica en zimstat.co.zw.",
+          "ar": "راجع جاهزية التبريد والآبار في who.int/countries/zwe وإحصاءات الطاقة في zimstat.co.zw."
+        },
+        "pledgeLabel": {
+          "en": "I'll back township solar boreholes & clinic solar",
+          "es": "Apoyaré pozos solares barriales y solar clínico",
+          "ar": "سأدعم آبار الأحياء الشمسية وشمسية العيادات"
+        },
+        "transcript": {
+          "en": "Solar borehole kiosks joined with autonomous clinic solar and cash-plus-mobile access secure clean water and daily care calmly.",
+          "es": "Pozos solares comunales junto a frío solar clínico y pagos mixtos aseguran agua limpia y salud serena.",
+          "ar": "تؤمن آبار المياه الشمسية مع تبريد العيادات وتنوع وسائل الدفع المياهَ النقية والرعاية اليومية."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Solar-pumped community boreholes across Matabeleland and Harare, WHO solar clinic fridges, and solar mini-grids operate today.",
+          "es": "Pozos solares comunitarios en Matabeleland y Harare, neveras solares OMS y minirredes solares operan hoy.",
+          "ar": "تعمل آبار القرى الشمسية في ماتابيليلاند وهراري وثلاجات العيادات الشمسية اليوم."
+        },
+        "observedMetric": null,
+        "source": "WHO Zimbabwe Borehole & Cold Chains",
+        "sourceUrl": "https://www.who.int/countries/zwe",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "WHO Zimbabwe Borehole & Cold Chains",
+          "url": "https://www.who.int/countries/zwe",
+          "note": "Supporting solar clinic vaccine cold storage and safe drinking water."
+        },
+        {
+          "title": "ZimStat Energy & Household Infrastructure",
+          "url": "https://www.zimstat.co.zw/",
+          "note": "Tracking solar lighting, borehole coverage, and mobile connectivity."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Zimbabwe civic & scholarly review",
+        "es": "Abierto a revisión cívica en Zimbabwe",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Zimbabwe"
+      },
+      "status": "review_open"
+    },
+    "epic": {
+      "id": "zwe-epic",
+      "door": "epic",
+      "icon": "eye",
+      "doorTitle": {
+        "en": "Transformative Powers",
+        "es": "Poderes Transformadores",
+        "ar": "قدرات تحولية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Dry-Stone Craft, Pfumvudza Plots & Mbira Heritage",
+        "es": "Cantería de piedra seca, Pfumvudza y tradición mbira",
+        "ar": "عمارة الحجر الجاف وبفومفودزا وتراث المبيرا"
+      },
+      "chipTitle": {
+        "en": "Scale *pfumvudza* farmers, women craft & Harare youth",
+        "es": "Escalar agricultores Pfumvudza, artesanía y jóvenes",
+        "ar": "توسيع مزارعي بفومفودزا وحرف النساء وشباب هراري"
+      },
+      "title": {
+        "en": "Highveld Tech, *Pfumvudza* Co-ops & Stone Guilds: lift",
+        "es": "Tecnología, agricultores Pfumvudza y escultores: alza",
+        "ar": "تقنية المرتفعات ومزارعو بفومفودزا ونحاتو الحجر: نمو"
+      },
+      "summary": {
+        "en": "Skilled Harare-Bulawayo engineering youth share Zimbabwe with smallholders practicing *pfumvudza* mulching and women craft guilds.",
+        "es": "Jóvenes técnicos de Harare-Bulawayo conviven con pequeños agricultores pfumvudza y gremios artesanales femeninos.",
+        "ar": "يتعاون شباب الهندسة في هراري وبولاوايو مع صغار مزارعي بفومفودزا ونقابات الحرف اليدوية النسائية."
+      },
+      "honestyLabel": "Possible soon",
+      "honestyNote": {
+        "en": "Regional Coverage (1 of 4 baseline pillars); clear Shona-Ndebele-English appeals and solar processing raise rural resilience.",
+        "es": "Cobertura regional (1 de 4 pilares); apelación clara en shona, ndebele e inglés más proceso solar elevan ingresos.",
+        "ar": "تغطية إقليمية (ركيزة واحدة من أربع)؛ وتدعم مراجعة التظلم المحلية والتصنيع الشمسي الدخولَ الريفية."
+      },
+      "shadowTag": "Control",
+      "binding": {
+        "primary": "p8_post_labor",
+        "secondary": "governance",
+        "dependencyLabel": {
+          "en": "Clear Shona-Ndebele-English appeals plus solar milling & agro-tech",
+          "es": "Apelación clara en shona, ndebele e inglés más molienda y agro-solar",
+          "ar": "مراجعة واضحة بالشونا والنديبيلي والإنجليزية مع الطحن الشمسي والتقنية الزراعية"
+        },
+        "safeguardChecklistIdx": 4
+      },
+      "atlasRefs": [
+        "SC-09",
+        "SC-12"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto watches women farmers near Mutoko dry red chilies and small grains on clean solar trays linked to printed scale receipts.",
+          "es": "Toto ve cerca de Mutoko a agricultoras secar chiles y granos pequeños en bandejas solares con recibos claros.",
+          "ar": "يشاهد توتو مزارعاتٍ قرب موتوكو يجففن الفلفل الحار والحبوب التقليدية فوق صوانٍ شمسية بوصولات وزنٍ واضحة."
+        },
+        "totoLine": {
+          "en": "Toto: Solar grain dryers saved harvest value locally.",
+          "es": "Toto: Secadores solares conservaron valor local en Mutoko.",
+          "ar": "توتو: حفظت مجففات الشمس عائدَ الحصاد في موتوكو."
+        },
+        "transcript": {
+          "en": "Toto watches women farmers near Mutoko dry red chilies and small grains on clean solar trays linked to printed scale receipts.",
+          "es": "Toto ve cerca de Mutoko a agricultoras secar chiles y granos pequeños en bandejas solares con recibos claros.",
+          "ar": "يشاهد توتو مزارعاتٍ قرب موتوكو يجففن الفلفل الحار والحبوب التقليدية فوق صوانٍ شمسية بوصولات وزنٍ واضحة."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Opaque delivery-app bans and confusing multi-currency fee cuts squeeze urban couriers and rural grain sellers without appeal.",
+          "es": "Bloqueos opacos en apps y comisiones confusas reducen ingresos a repartidores y vendedores rurales sin apelación.",
+          "ar": "يضغط الحظر التطبيقي والرسوم الغامضة على الموصلين ومزارعي الحبوب دون مسار تظلمٍ واضح."
+        },
+        "transcript": {
+          "en": "Opaque delivery-app bans and confusing multi-currency fee cuts squeeze urban couriers and rural grain sellers without appeal.",
+          "es": "Bloqueos opacos en apps y comisiones confusas reducen ingresos a repartidores y vendedores rurales sin apelación.",
+          "ar": "يضغط الحظر التطبيقي والرسوم الغامضة على الموصلين ومزارعي الحبوب دون مسار تظلمٍ واضح."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How can Zimbabwe pair Harare-Bulawayo tech builders with *pfumvudza* grain growers, women pottery-basket co-ops, and clear credit?",
+          "es": "¿Cómo enlaza Zimbabue talento de Harare-Bulawayo con granjas pfumvudza, alfareras-tejedoras y crédito claro?",
+          "ar": "كيف تصل زيمبابوي مواهب هراري وبولاوايو بمزارعي بفومفودزا وتعاونيات الفخار والسلال وقروضٍ واضحة؟"
+        },
+        "transcript": {
+          "en": "How can Zimbabwe pair Harare-Bulawayo tech builders with *pfumvudza* grain growers, women pottery-basket co-ops, and clear credit?",
+          "es": "¿Cómo enlaza Zimbabue talento de Harare-Bulawayo con granjas pfumvudza, alfareras-tejedoras y crédito claro?",
+          "ar": "كيف تصل زيمبابوي مواهب هراري وبولاوايو بمزارعي بفومفودزا وتعاونيات الفخار والسلال وقروضٍ واضحة؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Expand vocational craft tracks in solar drip-and-borehole repair, clean small-grain milling, and metal fabrication.",
+              "es": "Ampliar escuelas técnicas en riego solar, molienda limpia de sorgo-mijo y metalistería local.",
+              "ar": "توسيع التدريب المهني في صيانة الري الشمسي وطحن الذرة الرفيعة والدخن والحدادة."
+            },
+            "light": "Capability",
+            "shadow": "Power"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Require plain readable fee and appeal rules in Shona, Ndebele, Tonga, and English across payment apps and loans.",
+              "es": "Exigir reglas claras de comisiones y apelación en shona, ndebele, tonga e inglés en pagos y préstamos.",
+              "ar": "إلزام وضوح الرسوم والتظلم بالشونا والنديبيلي والتونغا والإنجليزية في التطبيقات والقروض."
+            },
+            "light": "Clarity",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Back women *ilala* palm basketry, Honde Valley tea-avocado, and drought-hardy millet-sorghum co-ops.",
+              "es": "Apoyar cooperativas femeninas de cestería ilala, té-aguacate de Honde y mijo-sorgo resistente a sequía.",
+              "ar": "دعم تعاونيات النساء في سلال النخيل وشاي وأفوكادو هوندي والدخن المقاوم للجفاف بأسعارٍ شفافة."
+            },
+            "light": "Fairness",
+            "shadow": "Truth"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Solar small-grain dryers joined with transparent fee rules in local languages strengthen farmers, artisans, and urban riders together.",
+          "es": "Secadores solares de grano junto a tarifas claras en lenguas locales fortalecen granjas, artesanas y repartidores.",
+          "ar": "يقوي اقتران مجففات الحبوب الشمسية بوضوح الرسوم باللغات المحلية المزارعينَ والحرفيات والموصلين معاً."
+        },
+        "actionCardTitle": {
+          "en": "Back local-language fee clarity & solar grain co-ops",
+          "es": "Apoya tarifas claras locales y cooperativas solares",
+          "ar": "ادعم وضوح الرسوم المحلي وتعاونيات الحبوب الشمسية"
+        },
+        "actionCardStep": {
+          "en": "Check national agricultural yields, youth jobs, and prices at zimstat.co.zw alongside community health on who.int/countries/zwe.",
+          "es": "Consulta cosechas, empleo y precios en zimstat.co.zw junto a comunidad en who.int/countries/zwe.",
+          "ar": "راجع المحاصيل ومؤشرات العمل والأسعار في zimstat.co.zw والتواصل الصحي في who.int/countries/zwe."
+        },
+        "pledgeLabel": {
+          "en": "I'll back drought-hardy millet co-ops & clear fees",
+          "es": "Apoyaré cooperativas de mijo y tarifas claras locales",
+          "ar": "سأدعم تعاونيات الدخن المقاوم للجفاف ووضوح الرسوم"
+        },
+        "transcript": {
+          "en": "Solar small-grain dryers joined with transparent fee rules in local languages strengthen farmers, artisans, and urban riders together.",
+          "es": "Secadores solares de grano junto a tarifas claras en lenguas locales fortalecen granjas, artesanas y repartidores.",
+          "ar": "يقوي اقتران مجففات الحبوب الشمسية بوضوح الرسوم باللغات المحلية المزارعينَ والحرفيات والموصلين معاً."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Possible soon",
+        "reason": {
+          "en": "Honde Valley smallholder tea-fruit groups, Binga-Lupane *ilala* basketry women, and highveld youth repair shops operate today.",
+          "es": "Productores de té-fruta en Honde, cesteras ilala de Binga-Lupane y talleres juveniles operan hoy.",
+          "ar": "تعمل مجموعات شاي وفاكهة وادي هوندي ونساجات سلال بينغا ولوباني وورش الشباب اليوم."
+        },
+        "observedMetric": null,
+        "source": "ZimStat Agriculture & Workforce",
+        "sourceUrl": "https://www.zimstat.co.zw/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "ZimStat Agriculture & Workforce",
+          "url": "https://www.zimstat.co.zw/",
+          "note": "Tracking small-grain sorghum-millet production, SMEs, and youth skills."
+        },
+        {
+          "title": "WHO Zimbabwe Women & Community",
+          "url": "https://www.who.int/countries/zwe",
+          "note": "Partnering with rural women clubs and district market groups."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Zimbabwe civic & scholarly review",
+        "es": "Abierto a revisión cívica en Zimbabwe",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Zimbabwe"
+      },
+      "status": "review_open"
+    },
+    "movie": {
+      "id": "zwe-movie",
+      "door": "movie",
+      "icon": "frame",
+      "doorTitle": {
+        "en": "Culture & Creativity",
+        "es": "Cultura y Creatividad",
+        "ar": "الثقافة والإبداع"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Dry-Stone Craft, Pfumvudza Plots & Mbira Heritage",
+        "es": "Cantería de piedra seca, Pfumvudza y tradición mbira",
+        "ar": "عمارة الحجر الجاف وبفومفودزا وتراث المبيرا"
+      },
+      "chipTitle": {
+        "en": "Credit *Mbira*, Shona stone art & 16 official tongues",
+        "es": "Citar música Mbira, escultura en piedra y 16 lenguas",
+        "ar": "نسبة موسيقى المبيرا ونحت الحجر ولغات زيمبابوي الست عشرة لأهلها"
+      },
+      "title": {
+        "en": "*Mbira Dzavadzimu*, Tengenenge Stone & Poets: kept",
+        "es": "Mbira Dzavadzimu, escultura Tengenenge y poesía: cita",
+        "ar": "آلة المبيرا ونحت حجر تنغينينغي والشعراء: توثيق"
+      },
+      "summary": {
+        "en": "UNESCO-honored *Mbira Dzavadzimu* thumb-pianos, Guruve-Chitungwiza serpentine stone carvers, and Tonga-Ndebele-Shona lore thrive.",
+        "es": "La mbira dzavadzimu, escultores en serpentinita de Guruve-Chitungwiza y tradición shona-ndebele-tonga florecen.",
+        "ar": "تتألق آلة المبيرا التراثية وفن نحت الحجر الأملس في غوروفي وتشيتونغويزا وأدب الشونا والنديبيلي والتونغا."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Explicit naming of Guruve-Tengenenge stone guilds, Mhondoro *mbira* makers, and all 16 official languages protects authorship.",
+        "es": "Citar talleres de piedra en Guruve-Tengenenge, lutieres de mbira y las 16 lenguas oficiales resguarda autoría.",
+        "ar": "يمنع ذكر نقابات النحت في غوروفي وتنغينينغي وصناع المبيرا ولغات البلاد الست عشرة الطمسَ في التوليد الآلي."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "governance",
+        "secondary": "discernment",
+        "dependencyLabel": {
+          "en": "Offline multilingual books across Zimbabwe's official languages",
+          "es": "Textos libres en las lenguas oficiales con cita exacta de talleres",
+          "ar": "كتيبات مفتوحة باللغات الوطنية مع نسبة المدارس والمدن بدقة"
+        },
+        "safeguardChecklistIdx": 3
+      },
+      "atlasRefs": [
+        "SC-16",
+        "SC-17"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto watches a Guruve sculptor carve warm springstone birds while a Bulawayo student logs the family guild and Ndebele verse.",
+          "es": "Toto ve en Guruve tallar aves en piedra mientras una estudiante de Bulawayo registra gremio familiar y versos ndebele.",
+          "ar": "يشاهد توتو نحاتاً في غوروفي يشكل طيوراً حجرية فيما تدون طالبة من بولاوايو اسم النقابة والقصائد بالنديبيلي."
+        },
+        "totoLine": {
+          "en": "Toto: Guruve sculptors & Bulawayo poets stayed cited.",
+          "es": "Toto: Escultores de Guruve y poetas mantuvieron cita.",
+          "ar": "توتو: حُفظ توثيق نحاتي غوروفي وشعراء بولاوايو."
+        },
+        "transcript": {
+          "en": "Toto watches a Guruve sculptor carve warm springstone birds while a Bulawayo student logs the family guild and Ndebele verse.",
+          "es": "Toto ve en Guruve tallar aves en piedra mientras una estudiante de Bulawayo registra gremio familiar y versos ndebele.",
+          "ar": "يشاهد توتو نحاتاً في غوروفي يشكل طيوراً حجرية فيما تدون طالبة من بولاوايو اسم النقابة والقصائد بالنديبيلي."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Global audio and 3D engines copy *mbira* melodies, Matebeleland mural walls, and stone silhouettes while dropping towns and tongues.",
+          "es": "Motores copian melodías mbira, murales de Matobo y esculturas omitiendo pueblos, escultores y lenguas del país.",
+          "ar": "تنسخ الأدوات أنغام المبيرا وجداريات ماتوبو ومنحوتات الحجر دون ذكر بلداتها أو لغاتها الأصلية."
+        },
+        "transcript": {
+          "en": "Global audio and 3D engines copy *mbira* melodies, Matebeleland mural walls, and stone silhouettes while dropping towns and tongues.",
+          "es": "Motores copian melodías mbira, murales de Matobo y esculturas omitiendo pueblos, escultores y lenguas del país.",
+          "ar": "تنسخ الأدوات أنغام المبيرا وجداريات ماتوبو ومنحوتات الحجر دون ذكر بلداتها أو لغاتها الأصلية."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How does Zimbabwe protect *Mbira* luthiers, Guruve-Chitungwiza stone guilds, Matobo mural painters, and 16 official languages?",
+          "es": "¿Cómo protege Zimbabue lutieres de mbira, escultores de Guruve, muralistas de Matobo y sus 16 lenguas oficiales?",
+          "ar": "كيف تصون زيمبابوي صناع المبيرا ونقابة حجر غوروفي ورسامات ماتوبو واللغات الست عشرة مع الإسناد؟"
+        },
+        "transcript": {
+          "en": "How does Zimbabwe protect *Mbira* luthiers, Guruve-Chitungwiza stone guilds, Matobo mural painters, and 16 official languages?",
+          "es": "¿Cómo protege Zimbabue lutieres de mbira, escultores de Guruve, muralistas de Matobo y sus 16 lenguas oficiales?",
+          "ar": "كيف تصون زيمبابوي صناع المبيرا ونقابة حجر غوروفي ورسامات ماتوبو واللغات الست عشرة مع الإسناد؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Credit exact communities—Guruve-Tengenenge stone guilds, Mhondoro mbira, Matobo murals, Binga Tonga craft.",
+              "es": "Citar comunidades exactas —escultores de Guruve-Tengenenge, mbira Mhondoro, murales de Matobo, cestería Binga—.",
+              "ar": "ذكر المجتمعات بدقة — نحاتو غوروفي وتنغينينغي، مبيرا مهوندورو، جداريات ماتوبو، وحرف تونغا بينغا."
+            },
+            "light": "Wisdom",
+            "shadow": "Control"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Keep offline school books and tales open across Shona, Ndebele, Tonga, Kalanga, Venda, Shangani, Ndau, and sign.",
+              "es": "Mantener libros escolares abiertos en shona, ndebele, tonga, kalanga, venda, shangani, ndau y lengua de señas.",
+              "ar": "إتاحة الكتب والقصص دون اتصال بالشونا والنديبيلي والتونغا والكالانغا والفيندا والشانغاني ولغة الإشارة."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Preserve school *mbira*-and-*marimba* music rooms, Bulawayo community libraries, and stone apprenticeships.",
+              "es": "Apoyar aulas escolares de mbira y marimba, bibliotecas en Bulawayo y aprendizaje artesanal en piedra.",
+              "ar": "دعم حصص المبيرا والماريمبا بالمدارس ومكتبات بولاوايو المجتمعية وتلمذة النحت على الحجر."
+            },
+            "light": "Fairness",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Exact attribution across Mashonaland, Midlands, and Matabeleland guilds paired with open mother-tongue books protects living art.",
+          "es": "Cita exacta desde Mashonaland a Matabeleland junto a libros en lenguas maternas resguarda el arte vivo.",
+          "ar": "يحفظ التوثيق الدقيق للنقابات من ماشونالاند إلى ماتابيليلاند مع كتب اللغات الأم الفنونَ الحية."
+        },
+        "actionCardTitle": {
+          "en": "Credit Mbira, Tengenenge & all 16 tongues",
+          "es": "Cita mbira, Tengenenge y las 16 lenguas oficiales",
+          "ar": "انسب المبيرا وتنغينينغي ولغات زيمبابوي الست عشرة لأهلها"
+        },
+        "actionCardStep": {
+          "en": "Explore national demographics and literacy statistics at zimstat.co.zw alongside community health on who.int/countries/zwe.",
+          "es": "Consulta demografía y educación en zimstat.co.zw junto a comunidad en who.int/countries/zwe.",
+          "ar": "استكشف إحصاءات السكان والتعليم في zimstat.co.zw والتواصل المجتمعي في who.int/countries/zwe."
+        },
+        "pledgeLabel": {
+          "en": "I'll credit Guruve stone carvers, mbira & 16 tongues",
+          "es": "Citaré escultores de Guruve, mbira y 16 lenguas",
+          "ar": "سأنسب التراث لنحاتي غوروفي والمبيرا واللغات الست عشرة"
+        },
+        "transcript": {
+          "en": "Exact attribution across Mashonaland, Midlands, and Matabeleland guilds paired with open mother-tongue books protects living art.",
+          "es": "Cita exacta desde Mashonaland a Matabeleland junto a libros en lenguas maternas resguarda el arte vivo.",
+          "ar": "يحفظ التوثيق الدقيق للنقابات من ماشونالاند إلى ماتابيليلاند مع كتب اللغات الأم الفنونَ الحية."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Tengenenge-Chitungwiza sculptor collectives, Bulawayo-Harare *mbira* schools, and mother-tongue authors publish actively today.",
+          "es": "Colectivos escultóricos de Tengenenge-Chitungwiza, escuelas de mbira y autores en lenguas locales crean hoy.",
+          "ar": "تواصل تعاونيات النحت في تنغينينغي وتشيتونغويزا ومدارس المبيرا ومؤلفو اللغات الأم العطاء اليوم."
+        },
+        "observedMetric": null,
+        "source": "ZimStat Literacy & Regions",
+        "sourceUrl": "https://www.zimstat.co.zw/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "ZimStat Literacy & Regions",
+          "url": "https://www.zimstat.co.zw/",
+          "note": "Documenting provincial literacy, schools, and sixteen recognized languages."
+        },
+        {
+          "title": "WHO Zimbabwe Community Outreach",
+          "url": "https://www.who.int/countries/zwe",
+          "note": "Publishing inclusive health guidance in Shona, Ndebele, Tonga, and English."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Zimbabwe civic & scholarly review",
+        "es": "Abierto a revisión cívica en Zimbabwe",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Zimbabwe"
+      },
+      "status": "review_open"
+    },
+    "world": {
+      "id": "zwe-world",
+      "door": "world",
+      "icon": "lamp",
+      "doorTitle": {
+        "en": "Public Good",
+        "es": "Bien Público",
+        "ar": "الصالح العام"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Dry-Stone Craft, Pfumvudza Plots & Mbira Heritage",
+        "es": "Cantería de piedra seca, Pfumvudza y tradición mbira",
+        "ar": "عمارة الحجر الجاف وبفومفودزا وتراث المبيرا"
+      },
+      "chipTitle": {
+        "en": "Scale *pfumvudza* mulch basins, sand-dams & Zambezi",
+        "es": "Ampliar hoyos Pfumvudza, presas de arena y Zambeze",
+        "ar": "توسيع حفر بفومفودزا المغطاة وسدود الرمل وحوض زمبيزي"
+      },
+      "title": {
+        "en": "*Pfumvudza* Basins, Sand-Dams & Eastern Highlands: shield",
+        "es": "Hoyos Pfumvudza, presas de arena y sierras del Este: escudo",
+        "ar": "حفر بفومفودزا وسدود الرمل والمرتفعات الشرقية: درع الجفاف"
+      },
+      "summary": {
+        "en": "Farmer *pfumvudza* grass-mulched planting basins capture scarce rain cleanly beside sand-storage river dams and Eastern mist canopies.",
+        "es": "Hoyos agrícolas pfumvudza cubiertos con rastrojo atrapan lluvias breves junto a presas de arena y selvas orientales.",
+        "ar": "تحفظ حفر الزراعة المغطاة بالقش (*بفومفودزا*) مياهَ المطر الشحيحة بجانب السدود الرملية وغابات المرتفعات الشرقية."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Grass-mulched planting stations, small sand-dams across dry *gwizi* channels, and restored valley vleis curb runoff and nourish millet.",
+        "es": "Estaciones cubiertas con paja, pequeñas presas en cauces secos y humedales vlei frenan escorrentía y nutren el mijo.",
+        "ar": "تحد محطات الزراعة المغطاة وسدود الرمل على الأودية الجافة واستعادة المستنقعات العشبية من الجرف وتغذي المحاصيل."
+      },
+      "shadowTag": "Dependence",
+      "binding": {
+        "primary": "infrastructure",
+        "secondary": "discernment",
+        "dependencyLabel": {
+          "en": "Pfumvudza mulch basins, dry-river sand-dams & Nyanga cloud woods",
+          "es": "Hoyos cubiertos pfumvudza, presas de arena y bosques de Nyanga",
+          "ar": "حفر بفومفودزا المغطاة وسدود الأودية الرملية وغابات نيانغا"
+        },
+        "safeguardChecklistIdx": 1
+      },
+      "atlasRefs": [
+        "SC-14",
+        "SC-18"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto crouches beside a thick grass-mulched *pfumvudza* hole in Chivi holding cool damp soil days after a brief afternoon shower.",
+          "es": "Toto observa en Chivi un hoyo pfumvudza bien acolchado conservando tierra húmeda días después de un aguacero breve.",
+          "ar": "يقف توتو قرب حفرة بفومفودزا مغطاةً جيداً بالقش في تشيفي حيث ظلت التربة رطبةً لأيام بعد هطولٍ قصير."
+        },
+        "totoLine": {
+          "en": "Toto: Grass mulch & pfumvudza basin held scarce rain.",
+          "es": "Toto: Acolchado pfumvudza retuvo lluvia escasa.",
+          "ar": "توتو: حفظ تغطيس القش في بفومفودزا رطوبة المطر القليل."
+        },
+        "transcript": {
+          "en": "Toto crouches beside a thick grass-mulched *pfumvudza* hole in Chivi holding cool damp soil days after a brief afternoon shower.",
+          "es": "Toto observa en Chivi un hoyo pfumvudza bien acolchado conservando tierra húmeda días después de un aguacero breve.",
+          "ar": "يقف توتو قرب حفرة بفومفودزا مغطاةً جيداً بالقش في تشيفي حيث ظلت التربة رطبةً لأيام بعد هطولٍ قصير."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Burning crop stalks bare before storms and plowing down steep wetland *dambos* dries valley springs and washes topsoil away.",
+          "es": "Quemar rastrojos antes de tormentas y arar humedales de valle dambos seca manantiales y erosiona suelo fértil.",
+          "ar": "يجفف حرق القش وحراثة الأودية الرطبة (*الدامبوز*) الينابيعَ ويجرف التربة الخصبة مع أول سيل."
+        },
+        "transcript": {
+          "en": "Burning crop stalks bare before storms and plowing down steep wetland *dambos* dries valley springs and washes topsoil away.",
+          "es": "Quemar rastrojos antes de tormentas y arar humedales de valle dambos seca manantiales y erosiona suelo fértil.",
+          "ar": "يجفف حرق القش وحراثة الأودية الرطبة (*الدامبوز*) الينابيعَ ويجرف التربة الخصبة مع أول سيل."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How can Zimbabwe expand *pfumvudza* straw-mulch conservation, sand-dams in dry rivers, and Nyanga-Chimanimani mountain woods?",
+          "es": "¿Cómo amplía Zimbabue acolchado pfumvudza, presas de arena en ríos secos y bosques montanos de Nyanga-Chimanimani?",
+          "ar": "كيف توسع زيمبابوي الزراعة المغطاة بفومفودزا وسدود الرمل بالأودية وغابات جبال نيانغا وتشيمانيماني؟"
+        },
+        "transcript": {
+          "en": "How can Zimbabwe expand *pfumvudza* straw-mulch conservation, sand-dams in dry rivers, and Nyanga-Chimanimani mountain woods?",
+          "es": "¿Cómo amplía Zimbabue acolchado pfumvudza, presas de arena en ríos secos y bosques montanos de Nyanga-Chimanimani?",
+          "ar": "كيف توسع زيمبابوي الزراعة المغطاة بفومفودزا وسدود الرمل بالأودية وغابات جبال نيانغا وتشيمانيماني؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Expand straw-mulched *pfumvudza* conservation basins and contour tied-ridges across dry-belt wards.",
+              "es": "Ampliar hoyos cubiertos de paja pfumvudza y caballones en contorno en distritos de baja lluvia.",
+              "ar": "توسيع حفر بفومفودزا المغطاة بالقش والخطوط الكنتورية الحافظة للرطوبة في مناطق الجفاف."
+            },
+            "light": "Capability",
+            "shadow": "Speed"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Protect headwater *vlei* sponge wetlands, build dry-channel sand-dams, and guard Chimanimani-Nyanga forests.",
+              "es": "Proteger humedales de cabecera vlei, construir presas de arena en cauces secos y cuidar bosques orientales.",
+              "ar": "حماية أهوار الينابيع العلوية وبناء سدود الرمل بالأودية الجافة وحراسة غابات تشيمانيماني ونيانغا."
+            },
+            "light": "Foresight",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Track seasonal drought harvest data and safe borehole monitoring openly via ZimStat & WHO.",
+              "es": "Vigilar cosechas en sequía y pozos seguros abiertamente mediante redes de zimstat.co.zw y OMS.",
+              "ar": "متابعة بيانات حصاد الجفاف وسلامة الآبار بشفافية عبر zimstat.co.zw ومنظمة الصحة."
+            },
+            "light": "Wisdom",
+            "shadow": "Control"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Straw-mulched basins paired with dry-river sand-dams and intact valley *vleis* cushion smallholder farms through El Niño years.",
+          "es": "Hoyos cubiertos junto a presas de arena y humedales vlei intactos protegen cosechas familiares en años secos.",
+          "ar": "تحمي الحفر المغطاة مع سدود الرمل والأهوار العلوية المزارعَ الصغيرة في سنوات الجفاف."
+        },
+        "actionCardTitle": {
+          "en": "Follow ZimStat crops & WHO safe-water alerts",
+          "es": "Sigue datos ZimStat y agua segura OMS",
+          "ar": "تابع بيانات الزراعة في ZimStat وإرشادات المياه"
+        },
+        "actionCardStep": {
+          "en": "Monitor crop and living baselines at zimstat.co.zw alongside borehole drinking-water safety on who.int/countries/zwe.",
+          "es": "Consulta cosechas y condiciones en zimstat.co.zw junto a seguridad de pozos en who.int/countries/zwe.",
+          "ar": "راقب المحاصيل والمؤشرات في zimstat.co.zw وسلامة مياه الآبار في who.int/countries/zwe."
+        },
+        "pledgeLabel": {
+          "en": "I'll back pfumvudza mulch & dry-river sand-dams",
+          "es": "Apoyaré acolchado pfumvudza y presas de arena rurales",
+          "ar": "سأدعم حفر بفومفودزا المغطاة وسدود الرمل"
+        },
+        "transcript": {
+          "en": "Straw-mulched basins paired with dry-river sand-dams and intact valley *vleis* cushion smallholder farms through El Niño years.",
+          "es": "Hoyos cubiertos junto a presas de arena y humedales vlei intactos protegen cosechas familiares en años secos.",
+          "ar": "تحمي الحفر المغطاة مع سدود الرمل والأهوار العلوية المزارعَ الصغيرة في سنوات الجفاف."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Millions of smallholder *pfumvudza* plots, dryland sand-dam community groups, and Eastern Highlands forest keepers operate today.",
+          "es": "Millones de parcelas pfumvudza, brigadas de presas de arena y guardas orientales de bosques actúan hoy.",
+          "ar": "تعمل ملايين الحقول المعتمدة على بفومفودزا ومجموعات السدود الرملية وحماة غابات المرتفعات الشرقية اليوم."
+        },
+        "observedMetric": null,
+        "source": "ZimStat Agricultural Conservation Surveys",
+        "sourceUrl": "https://www.zimstat.co.zw/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "ZimStat Agricultural Conservation Surveys",
+          "url": "https://www.zimstat.co.zw/",
+          "note": "Reporting smallholder climate-resilient grain output and land use."
+        },
+        {
+          "title": "WHO Zimbabwe Clean Water & Drought",
+          "url": "https://www.who.int/countries/zwe",
+          "note": "Supporting safe village boreholes and drought preparedness."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Zimbabwe civic & scholarly review",
+        "es": "Abierto a revisión cívica en Zimbabwe",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Zimbabwe"
+      },
+      "status": "review_open"
+    }
+  }
+}

@@ -1,0 +1,976 @@
+{
+  "iso": "IRL",
+  "countryName": "Ireland",
+  "countryTradition": {
+    "traditionLabel": {
+      "en": "Meitheal & Dúchas Civic Commons",
+      "es": "Meitheal y comunes Dúchas",
+      "ar": "ميثيال ومشاع دوخاس المعرفي"
+    },
+    "era": "living",
+    "originRegion": {
+      "en": "Ireland",
+      "es": "Irlanda",
+      "ar": "أيرلندا"
+    },
+    "originNote": {
+      "en": "Ireland pairs Meitheal cooperative mutual aid with the Dúchas folklore commons and Citizens Information clarity.",
+      "es": "Irlanda une la ayuda mutua Meitheal con el archivo popular Dúchas y la claridad de Citizens Information.",
+      "ar": "تجمع أيرلندا بين تقليد ميثيال التعاوني وأرشيف دوخاس التراثي ومنصة معلومات المواطنين الواضحة."
+    },
+    "sources": [
+      {
+        "title": "Dúchas National Folklore Archive",
+        "url": "https://www.duchas.ie/en",
+        "note": "Digitized community-collected Irish folklore and Meitheal Dúchas volunteer transcription commons."
+      },
+      {
+        "title": "Citizens Information Ireland",
+        "url": "https://www.citizensinformation.ie/en/",
+        "note": "Statutory plain-language portal translating public entitlements for every resident."
+      }
+    ]
+  },
+  "domains": {
+    "mysteries": {
+      "id": "irl-mysteries",
+      "door": "mysteries",
+      "icon": "chalkboard",
+      "doorTitle": {
+        "en": "Open Problems",
+        "es": "Problemas Abiertos",
+        "ar": "مشكلات مفتوحة"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Meitheal & Dúchas Civic Commons",
+        "es": "Meitheal y comunes Dúchas",
+        "ar": "ميثيال ومشاع دوخاس المعرفي"
+      },
+      "chipTitle": {
+        "en": "Keep Atlantic weather and ocean inquiry grounded in open evidence",
+        "es": "Ciencia climática atlántica con evidencia abierta",
+        "ar": "أبحاث المحيط والمناخ بأدلة مفتوحة"
+      },
+      "title": {
+        "en": "Open Academy: Royal Irish Academy & Atlantic science commons",
+        "es": "Academia abierta: ciencia atlántica transparente",
+        "ar": "الأكاديمية المفتوحة: علوم الأطلسي بشفافية"
+      },
+      "summary": {
+        "en": "Autonomous models map North Atlantic currents and marine ecosystems — until black-box weights hide measurement gaps.",
+        "es": "Modelos autónomos cartografían el Atlántico Norte — hasta que pesos opacos ocultan lagunas reales de medición.",
+        "ar": "ترسم النماذج تيارات الأطلسي ونظمه البيئية — حتى تُخفي الصناديق المغلقة فجوات القياس الفعلي."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Ireland passes 3 of 5 safeguards with 200h offline window and strong discernment (70/100); automated science models still need peer audit.",
+        "es": "Irlanda supera 3 de 5 salvaguardas y 200h autónomas; los modelos científicos requieren auditoría abierta.",
+        "ar": "تحقق أيرلندا 3 من 5 ضمانات و200 ساعة صمود، وتحتاج النماذج العلمية لمراجعة بشرية مفتوحة."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "discernment",
+        "secondary": "governance",
+        "dependencyLabel": {
+          "en": "Human peer review and uncertainty reporting alongside model outputs",
+          "es": "Revisión por pares y márgenes de duda junto al modelo",
+          "ar": "مراجعة الأقران وإظهار حدود اليقين بجانب مخرجات النموذج"
+        },
+        "safeguardChecklistIdx": 2
+      },
+      "atlasRefs": [
+        "SC-06",
+        "SC-14"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto tests Atlantic salinity clues with Dublin and Galway researchers without hiding the sensor logs.",
+          "es": "Toto cruza datos de salinidad con equipos de Dublín y Galway dejando ver los registros reales.",
+          "ar": "يتفحص توتو قياسات الملوحة مع باحثي دبلن وغالواي مع إبقاء سجلات المستشعرات ظاهرة."
+        },
+        "totoLine": {
+          "en": "Toto: Open sensor logs intact.",
+          "es": "Toto: Registros abiertos intactos.",
+          "ar": "توتو: سجلات القياس المفتوحة سليمة."
+        },
+        "transcript": {
+          "en": "Toto tests Atlantic salinity clues with Dublin and Galway researchers without hiding the sensor logs.",
+          "es": "Toto cruza datos de salinidad con equipos de Dublín y Galway dejando ver los registros reales.",
+          "ar": "يتفحص توتو قياسات الملوحة مع باحثي دبلن وغالواي مع إبقاء سجلات المستشعرات ظاهرة."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "A slick ocean-forecasting suite smooths over missing buoy readings, presenting high-certainty charts that mislead coastal planners.",
+          "es": "Un sistema suaviza lecturas faltantes de boyas y muestra mapas seguros que engañan a planificadores costeros.",
+          "ar": "يمسح نظام توقعات بحرية قراءات ناقصة ويصدر خرائط تبدو قطعية فتضلل مخططي السواحل."
+        },
+        "transcript": {
+          "en": "A slick ocean-forecasting suite smooths over missing buoy readings, presenting high-certainty charts that mislead coastal planners.",
+          "es": "Un sistema suaviza lecturas faltantes de boyas y muestra mapas seguros que engañan a planificadores costeros.",
+          "ar": "يمسح نظام توقعات بحرية قراءات ناقصة ويصدر خرائط تبدو قطعية فتضلل مخططي السواحل."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How should Irish research institutions publish machine-assisted environmental discoveries?",
+          "es": "¿Cómo deben publicar hallazgos asistidos las instituciones irlandesas?",
+          "ar": "كيف ينبغي للمؤسسات البحثية نشر الاكتشافات المدعومة آلياً؟"
+        },
+        "transcript": {
+          "en": "How should Irish research institutions publish machine-assisted environmental discoveries?",
+          "es": "¿Cómo deben publicar hallazgos asistidos las instituciones irlandesas?",
+          "ar": "كيف ينبغي للمؤسسات البحثية نشر الاكتشافات المدعومة آلياً؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Show raw buoy gaps and Royal Irish Academy peer notes beside every map.",
+              "es": "Mostrar huecos de boyas y notas académicas junto a cada mapa.",
+              "ar": "إظهار فجوات القياس وملاحظات الأكاديمية الملكية بجانب كل خريطة."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Require reproducible open notebooks before policy adoption.",
+              "es": "Exigir cuadernos abiertos reproducibles antes de legislar.",
+              "ar": "اشتراط دفاتر برمجية مفتوحة وقابلة للتكرار قبل اعتماد السياسات."
+            },
+            "light": "Foresight",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Include coastal fishers and citizen monitors in dataset validation.",
+              "es": "Integrar pescadores y observadores locales en la validación.",
+              "ar": "إشراك الصيادين والمراقبين الساحليين في التحقق من البيانات."
+            },
+            "light": "Fairness",
+            "shadow": "Power"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Peer verification plus local coastal stewards turn synthetic models into trustworthy shared knowledge.",
+          "es": "La revisión abierta más vigías costeros convierten modelos en conocimiento fiable.",
+          "ar": "تحول المراجعة المفتوحة مع مراقبي السواحل النماذج الآلية إلى معرفة مشتركة موثوقة."
+        },
+        "actionCardTitle": {
+          "en": "Inspect certainty ranges before trusting an automated forecast",
+          "es": "Revisa márgenes de incertidumbre antes de confiar en un mapa",
+          "ar": "تحقق من هامش عدم اليقين قبل الوثوق بالتوقع"
+        },
+        "actionCardStep": {
+          "en": "Open Met Éireann or an Academy brief this week and compare raw station observations against headline summaries.",
+          "es": "Consulta un parte de Met Éireann y compara observaciones reales con el resumen.",
+          "ar": "راجع نشرة ميت إيريان وقارن رصد المحطات الخام بالملخصات الآلية."
+        },
+        "pledgeLabel": {
+          "en": "I'll check raw evidence behind automated maps",
+          "es": "Contrastaré datos reales tras mapas automáticos",
+          "ar": "سأتحقق من الأدلة الخام خلف الخرائط الآلية"
+        },
+        "transcript": {
+          "en": "Peer verification plus local coastal stewards turn synthetic models into trustworthy shared knowledge.",
+          "es": "La revisión abierta más vigías costeros convierten modelos en conocimiento fiable.",
+          "ar": "تحول المراجعة المفتوحة مع مراقبي السواحل النماذج الآلية إلى معرفة مشتركة موثوقة."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Met Éireann and Royal Irish Academy publish open observation archives today.",
+          "es": "Met Éireann y la Academia publican observaciones abiertas hoy.",
+          "ar": "تنشر ميت إيريان والأكاديمية الملكية الأيرلندية بيانات رصد مفتوحة اليوم."
+        },
+        "observedMetric": null,
+        "source": "Royal Irish Academy",
+        "sourceUrl": "https://www.ria.ie/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "Royal Irish Academy",
+          "url": "https://www.ria.ie/",
+          "note": "All-island independent learned society advancing open peer-reviewed research."
+        },
+        {
+          "title": "Met Éireann Irish Meteorological Service",
+          "url": "https://www.met.ie/",
+          "note": "National open weather and marine observation service supporting resilient planning."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Ireland civic & scholarly review",
+        "es": "Abierto a revisión cívica en Ireland",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Ireland"
+      },
+      "status": "review_open"
+    },
+    "gadgets": {
+      "id": "irl-gadgets",
+      "door": "gadgets",
+      "icon": "pocket",
+      "doorTitle": {
+        "en": "Everyday Technologies",
+        "es": "Tecnologías Cotidianas",
+        "ar": "تقنيات يومية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Meitheal & Dúchas Civic Commons",
+        "es": "Meitheal y comunes Dúchas",
+        "ar": "ميثيال ومشاع دوخاس المعرفي"
+      },
+      "chipTitle": {
+        "en": "Keep community clinics and rural rails working if distant clouds drop",
+        "es": "Clínicas rurales listas si cae la nube distante",
+        "ar": "إبقاء العيادات الريفية عاملة إذا انقطعت السحابة"
+      },
+      "title": {
+        "en": "HSE local buffers: 200-hour rural clinic & storm fallback",
+        "es": "Reservas HSE: 200 horas de respaldo clínico local",
+        "ar": "احتياطي الصحة: 200 ساعة عمل محلية عند الانقطاع"
+      },
+      "summary": {
+        "en": "Digital prescriptions flow smoothly across Ireland — until an Atlantic storm cuts fiber to rural parishes.",
+        "es": "Las recetas digitales fluyen hoy — hasta que un temporal atlántico aísla parroquias rurales.",
+        "ar": "تتدفق الوصفات الرقمية بسلاسة — حتى يقطع إعصار أطلسي الاتصال عن البلدات الريفية."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Ireland sustains 200h (8 days) offline capacity and 74.2/100 infrastructure; local clinic sync guards rural continuity.",
+        "es": "Irlanda alcanza 200h (8 días) y 74.2/100 en infraestructura; la caché local protege zonas rurales.",
+        "ar": "تحافظ أيرلندا على 200 ساعة صمود و74.2/100 بنية تحتية، والتخزين المحلي يحمي الأرياف."
+      },
+      "shadowTag": "Dependence",
+      "binding": {
+        "primary": "infrastructure",
+        "secondary": "t_half",
+        "dependencyLabel": {
+          "en": "Offline patient summaries and local battery microgrids across rural clinics",
+          "es": "Resúmenes médicos locales y microbaterías en clínicas rurales",
+          "ar": "ملخصات طبية محلية وبطاريات احتياطية للعيادات الريفية"
+        },
+        "safeguardChecklistIdx": 1
+      },
+      "atlasRefs": [
+        "SC-19",
+        "SC-20"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto checks rural HSE pharmacies carrying cached allergy records when coastal masts go quiet.",
+          "es": "Toto verifica farmacias rurales con historiales locales guardados cuando cae la antena costera.",
+          "ar": "يفحص توتو صيدليات ريفية تحتفظ بسجلات الحساسية محلياً عند توقف الشبكة."
+        },
+        "totoLine": {
+          "en": "Toto: Local clinic cache ready.",
+          "es": "Toto: Caché clínica local lista.",
+          "ar": "توتو: ذاكرة العيادة المحلية جاهزة."
+        },
+        "transcript": {
+          "en": "Toto checks rural HSE pharmacies carrying cached allergy records when coastal masts go quiet.",
+          "es": "Toto verifica farmacias rurales con historiales locales guardados cuando cae la antena costera.",
+          "ar": "يفحص توتو صيدليات ريفية تحتفظ بسجلات الحساسية محلياً عند توقف الشبكة."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Mandatory central cloud sign-in blocks pharmacists from opening emergency medicine rosters during storm blackouts.",
+          "es": "Un acceso único central impide abrir listas médicas de urgencia durante un apagón por tormenta.",
+          "ar": "يمنع تسجيل الدخول السحابي الإلزامي الصيادلة من فتح قوائم الطوارئ أثناء انقطاع العاصفة."
+        },
+        "transcript": {
+          "en": "Mandatory central cloud sign-in blocks pharmacists from opening emergency medicine rosters during storm blackouts.",
+          "es": "Un acceso único central impide abrir listas médicas de urgencia durante un apagón por tormenta.",
+          "ar": "يمنع تسجيل الدخول السحابي الإلزامي الصيادلة من فتح قوائم الطوارئ أثناء انقطاع العاصفة."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How should everyday health and town gadgets bridge an eight-day outage?",
+          "es": "¿Cómo deben sostener un corte de ocho días las herramientas locales?",
+          "ar": "كيف يجب أن تصمد الأدوات الصحية والبلدية ثمانية أيام دون إنترنت؟"
+        },
+        "transcript": {
+          "en": "How should everyday health and town gadgets bridge an eight-day outage?",
+          "es": "¿Cómo deben sostener un corte de ocho días las herramientas locales?",
+          "ar": "كيف يجب أن تصمد الأدوات الصحية والبلدية ثمانية أيام دون إنترنت؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Cache signed 10-day essential medication lists on clinic terminals.",
+              "es": "Guardar listas médicas firmadas para 10 días en terminales locales.",
+              "ar": "حفظ قوائم الدواء الموقعة لعشرة أيام على أجهزة العيادة."
+            },
+            "light": "Capability",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Pair GP clinics with solar-battery backup and paper downtime cards.",
+              "es": "Combinar respaldo solar con tarjetas impresas de contingencia.",
+              "ar": "دعم العيادات ببطاريات شمسية وبطاقات ورقية للطوارئ."
+            },
+            "light": "Foresight",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Train local Meitheal volunteers to run manual clinic triage checks.",
+              "es": "Capacitar voluntarios Meitheal para triaje manual comunitario.",
+              "ar": "تدريب متطوعي ميثيال على فرز الطوارئ يدوياً في الأزمات."
+            },
+            "light": "Fairness",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Ireland's 200-hour buffer turns hardware into a quiet safety net when storm winds isolate western peninsulas.",
+          "es": "El margen de 200 horas convierte cada equipo local en red de respaldo ante temporales.",
+          "ar": "يحوّل رصيد الـ 200 ساعة الأجهزة اليومية إلى شبكة أمان صلبة وقت العواصف."
+        },
+        "actionCardTitle": {
+          "en": "Store emergency numbers and health info offline",
+          "es": "Guarda teléfonos e historial médico sin conexión",
+          "ar": "احفظ أرقام الطوارئ ومعلوماتك الصحية دون اتصال"
+        },
+        "actionCardStep": {
+          "en": "Keep an up-to-date paper card of household medications and clinic numbers alongside synced phone copies.",
+          "es": "Mantén una tarjeta impresa con medicación esencial y teléfonos locales junto al móvil.",
+          "ar": "احتفظ ببطاقة ورقية محدثة للأدوية الضرورية وأرقام العيادة بجانب الهاتف."
+        },
+        "pledgeLabel": {
+          "en": "I'll keep offline health & storm backups",
+          "es": "Mantendré respaldos de salud y tormentas offline",
+          "ar": "سأحتفظ بنسخ احتياطية صحية غير متصلة"
+        },
+        "transcript": {
+          "en": "Ireland's 200-hour buffer turns hardware into a quiet safety net when storm winds isolate western peninsulas.",
+          "es": "El margen de 200 horas convierte cada equipo local en red de respaldo ante temporales.",
+          "ar": "يحوّل رصيد الـ 200 ساعة الأجهزة اليومية إلى شبكة أمان صلبة وقت العواصف."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Health Service Executive & Met Éireann publish seasonal storm and primary care resilience guides.",
+          "es": "El HSE y Met Éireann publican guías de resiliencia primaria y tormentas.",
+          "ar": "تنشر هيئة الصحة وميت إيريان أدلة الاستعداد للعواصف واستمرار الرعاية الأولية."
+        },
+        "observedMetric": null,
+        "source": "HSE Health Service Executive",
+        "sourceUrl": "https://www.hse.ie/eng/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "HSE Health Service Executive",
+          "url": "https://www.hse.ie/eng/",
+          "note": "National public health service coordinating urban and rural community care."
+        },
+        {
+          "title": "Met Éireann Warnings & Resilience",
+          "url": "https://www.met.ie/",
+          "note": "National severe-weather alerting guiding local infrastructure buffering."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Ireland civic & scholarly review",
+        "es": "Abierto a revisión cívica en Ireland",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Ireland"
+      },
+      "status": "review_open"
+    },
+    "epic": {
+      "id": "irl-epic",
+      "door": "epic",
+      "icon": "eye",
+      "doorTitle": {
+        "en": "Transformative Powers",
+        "es": "Poderes Transformadores",
+        "ar": "قدرات تحولية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Meitheal & Dúchas Civic Commons",
+        "es": "Meitheal y comunes Dúchas",
+        "ar": "ميثيال ومشاع دوخاس المعرفي"
+      },
+      "chipTitle": {
+        "en": "Keep public voice strong as automated systems transform knowledge jobs",
+        "es": "Voz ciudadana firme ante cambios laborales rápidos",
+        "ar": "حماية صوت المواطن مع تغير وظائف المعرفة"
+      },
+      "title": {
+        "en": "Meitheal transitions: Citizens Information & job shields",
+        "es": "Transición Meitheal: claridad y escudo laboral",
+        "ar": "تحول ميثيال: وضوح المعلومات وحماية سبل العيش"
+      },
+      "summary": {
+        "en": "New coordination systems boost software, pharma, and admin productivity — testing whether towns share transitions fairly.",
+        "es": "Nuevos sistemas elevan productividad en servicios y fármacos — probando si el cambio protege medios de vida.",
+        "ar": "ترفع الأنظمة الإنتاجية في البرمجيات والدواء والإدارة — ما يختبر عدالة التحول الوظيفي للمجتمع."
+      },
+      "honestyLabel": "Possible soon",
+      "honestyNote": {
+        "en": "Ireland's lowest score sits in economic transition cushion (21/100) and governance (64.5/100); open rights guides bridge rapid shifts.",
+        "es": "El menor margen irlandés está en colchón económico (21/100) y gobernanza (64.5/100).",
+        "ar": "أضيق هامش في أيرلندا هو وسادة التحول الاقتصادي (21/100) والحوكمة (64.5/100)."
+      },
+      "shadowTag": "Control",
+      "binding": {
+        "primary": "p8_post_labor",
+        "secondary": "governance",
+        "dependencyLabel": {
+          "en": "Plain-language worker transitions, apprenticeship grants, and social protection buffers",
+          "es": "Transición laboral clara, formación técnica y colchón social",
+          "ar": "وضوح حقوق الانتقال المهني والتدريب التطبيقي وشبكات الأمان"
+        },
+        "safeguardChecklistIdx": 4
+      },
+      "atlasRefs": [
+        "SC-09",
+        "SC-12"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto traces how automated triage frees nurses' hours while retraining clerical staff for community coordination.",
+          "es": "Toto muestra cómo la automatización descarga papeles y abre plazas de coordinación vecinal.",
+          "ar": "يتابع توتو كيف يوفر الفرز الآلي وقت الممرضين ويؤهل الموظفين الإداريين لتنسيق المجتمع."
+        },
+        "totoLine": {
+          "en": "Toto: Transition rights clearly posted.",
+          "es": "Toto: Derechos de transición claros.",
+          "ar": "توتو: حقوق الانتقال منشورة بوضوح."
+        },
+        "transcript": {
+          "en": "Toto traces how automated triage frees nurses' hours while retraining clerical staff for community coordination.",
+          "es": "Toto muestra cómo la automatización descarga papeles y abre plazas de coordinación vecinal.",
+          "ar": "يتابع توتو كيف يوفر الفرز الآلي وقت الممرضين ويؤهل الموظفين الإداريين لتنسيق المجتمع."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Complex restructuring notices arrive in dense automated templates, leaving small firms and workers unsure what support applies.",
+          "es": "Avisos complejos llegan en plantillas frías y dejan a pymes y empleados sin guía de apoyo.",
+          "ar": "تصل إشعارات إعادة الهيكلة بقوالب جامدة تترك الموظفين والشركات الصغيرة بلا توجيه واضح."
+        },
+        "transcript": {
+          "en": "Complex restructuring notices arrive in dense automated templates, leaving small firms and workers unsure what support applies.",
+          "es": "Avisos complejos llegan en plantillas frías y dejan a pymes y empleados sin guía de apoyo.",
+          "ar": "تصل إشعارات إعادة الهيكلة بقوالب جامدة تترك الموظفين والشركات الصغيرة بلا توجيه واضح."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "What makes breakthrough automation serve Irish communities rather than hollowing towns out?",
+          "es": "¿Qué hace que la automatización fortalezca las localidades irlandesas?",
+          "ar": "ما الذي يجعل الأتمتة تخدم البلدات الأيرلندية دون إضعاف معيشتها؟"
+        },
+        "transcript": {
+          "en": "What makes breakthrough automation serve Irish communities rather than hollowing towns out?",
+          "es": "¿Qué hace que la automatización fortalezca las localidades irlandesas?",
+          "ar": "ما الذي يجعل الأتمتة تخدم البلدات الأيرلندية دون إضعاف معيشتها؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Deliver Citizens Information plain-language support steps with every transition.",
+              "es": "Entregar guías claras de Citizens Information en cada reajuste.",
+              "ar": "تقديم خطوات واضحة من بوابة معلومات المواطنين مع كل تحول وظيفي."
+            },
+            "light": "Fairness",
+            "shadow": "Control"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Fund regional technical fellowships tied to green grid and housing retrofits.",
+              "es": "Financiar becas regionales para redes limpias y vivienda.",
+              "ar": "تمويل منح تدريب إقليمية لمشاريع الطاقة النظيفة وتحديث المساكن."
+            },
+            "light": "Capability",
+            "shadow": "Speed"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Protect mandatory human caseworkers for disability and housing decisions.",
+              "es": "Garantizar gestores humanos en vivienda y discapacidad.",
+              "ar": "إبقاء مشرف بشري إلزامي في قرارات السكن والرعاية الاجتماعية."
+            },
+            "light": "Wisdom",
+            "shadow": "Power"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Mutual aid — Meitheal — ensures speed in Dublin offices translates into shared capacity across every county.",
+          "es": "El espíritu Meitheal convierte la agilidad tecnológica en capacidad compartida en cada condado.",
+          "ar": "يضمن مبدأ ميثيال التعاوني أن تتحول السرعة التقنية إلى قدرة مشتركة في كل مقاطعة."
+        },
+        "actionCardTitle": {
+          "en": "Map one skill you can mentor or swap locally",
+          "es": "Ofrece o intercambia un oficio en tu comunidad",
+          "ar": "شارك مهارة أو تبادل خبرة محلياً"
+        },
+        "actionCardStep": {
+          "en": "Check Citizens Information training supports or join a local community skill-share group.",
+          "es": "Revisa apoyos formativos de Citizens Information o súmate a un grupo local de oficios.",
+          "ar": "اطلع على منح التدريب المتاحة أو انضم لمجموعة تبادل مهارات محلية."
+        },
+        "pledgeLabel": {
+          "en": "I'll support fair human-paced transitions",
+          "es": "Apoyaré transiciones justas a ritmo humano",
+          "ar": "سأدعم تحولات مهنية عادلة بوتيرة بشرية"
+        },
+        "transcript": {
+          "en": "Mutual aid — Meitheal — ensures speed in Dublin offices translates into shared capacity across every county.",
+          "es": "El espíritu Meitheal convierte la agilidad tecnológica en capacidad compartida en cada condado.",
+          "ar": "يضمن مبدأ ميثيال التعاوني أن تتحول السرعة التقنية إلى قدرة مشتركة في كل مقاطعة."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Possible soon",
+        "reason": {
+          "en": "Ireland's statutory Citizens Information Board pairs public entitlements with accessible county clinics.",
+          "es": "Citizens Information combina derechos públicos claros con oficinas locales accesibles.",
+          "ar": "يجمع مجلس معلومات المواطنين الحقوق العامة الواضحة مع مكاتب إرشاد محلية."
+        },
+        "observedMetric": null,
+        "source": "Citizens Information Public Portal",
+        "sourceUrl": "https://www.citizensinformation.ie/en/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "Citizens Information Public Portal",
+          "url": "https://www.citizensinformation.ie/en/",
+          "note": "Plain-language statutory guidance on employment, retraining, and social protections."
+        },
+        {
+          "title": "Irish Research & Higher Education Commons",
+          "url": "https://www.dcu.ie/",
+          "note": "University partnership network supporting civic literacy and open learning."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Ireland civic & scholarly review",
+        "es": "Abierto a revisión cívica en Ireland",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Ireland"
+      },
+      "status": "review_open"
+    },
+    "movie": {
+      "id": "irl-movie",
+      "door": "movie",
+      "icon": "frame",
+      "doorTitle": {
+        "en": "Culture & Creativity",
+        "es": "Cultura y Creatividad",
+        "ar": "الثقافة والإبداع"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Meitheal & Dúchas Civic Commons",
+        "es": "Meitheal y comunes Dúchas",
+        "ar": "ميثيال ومشاع دوخاس المعرفي"
+      },
+      "chipTitle": {
+        "en": "Archive rural Gaelic and town memory without flattening accents",
+        "es": "Archivar memoria oral irlandesa sin borrar acentos",
+        "ar": "أرشفة الذاكرة الشفهية دون طمس اللهجات"
+      },
+      "title": {
+        "en": "Dúchas living memory: crowd-transcribed oral history",
+        "es": "Memoria viva Dúchas: transcripción ciudadana oral",
+        "ar": "ذاكرة دوخاس الحية: تدوين تشاركي للتراث الشفهي"
+      },
+      "summary": {
+        "en": "Speech tools transcribe 1937 Schools' Collection notebooks in minutes — risking stiff spelling that erases Connemara and Donegal idioms.",
+        "es": "Herramientas transcriben cuadernos históricos al instante — con riesgo de borrar giros de Connemara y Donegal.",
+        "ar": "تحول البرامج دفاتر التراث في دقائق — مع خطر محو لهجات كونيمارا ودونيغال."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Meitheal Dúchas already pairs volunteers with digitized 1930s notebooks across Ireland today.",
+        "es": "Meitheal Dúchas ya une voluntarios con cuadernos digitalizados de los años 30 en toda Irlanda.",
+        "ar": "يربط مشروع ميثيال دوخاس المتطوعين بدفاتر ثلاثينيات القرن الماضي الرقمية اليوم."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "discernment",
+        "secondary": "governance",
+        "dependencyLabel": {
+          "en": "Community volunteer verification honoring regional Irish and Hiberno-English idioms",
+          "es": "Validación comunitaria que respeta modismos regionales",
+          "ar": "تدقيق مجتمعي يصون التعابير الأيرلندية المحلية"
+        },
+        "safeguardChecklistIdx": 2
+      },
+      "atlasRefs": [
+        "SC-17",
+        "SC-18"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto matches faded fountain-pen script against grandmothers' recordings while asking village readers which turn of phrase fits.",
+          "es": "Toto compara caligrafía antigua con audios locales preguntando a lectores qué expresión encaja.",
+          "ar": "يقارن توتو الخط اليدوي القديم بتسجيلات الجدات ويسأل أبناء القرية عن العبارة الأصوب."
+        },
+        "totoLine": {
+          "en": "Toto: Dialect nuance preserved.",
+          "es": "Toto: Matiz dialectal preservado.",
+          "ar": "توتو: دقة اللهجة محفوظة."
+        },
+        "transcript": {
+          "en": "Toto matches faded fountain-pen script against grandmothers' recordings while asking village readers which turn of phrase fits.",
+          "es": "Toto compara caligrafía antigua con audios locales preguntando a lectores qué expresión encaja.",
+          "ar": "يقارن توتو الخط اليدوي القديم بتسجيلات الجدات ويسأل أبناء القرية عن العبارة الأصوب."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Auto-correct forces every coastal proverbs notebook into sterile standard prose, severing place names from lived sound.",
+          "es": "El autocorrector aplana refranes costeros en prosa estándar y desconecta nombres de lugar de su voz.",
+          "ar": "يفرض المصحح الآلي صياغة نمطية جافة تمحو الأمثال المحلية وأصوات الأمكنة."
+        },
+        "transcript": {
+          "en": "Auto-correct forces every coastal proverbs notebook into sterile standard prose, severing place names from lived sound.",
+          "es": "El autocorrector aplana refranes costeros en prosa estándar y desconecta nombres de lugar de su voz.",
+          "ar": "يفرض المصحح الآلي صياغة نمطية جافة تمحو الأمثال المحلية وأصوات الأمكنة."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How should cultural tools protect regional dialects and oral manuscripts?",
+          "es": "¿Cómo deben cuidar las herramientas los dialectos y manuscritos?",
+          "ar": "كيف ينبغي أن تصون الأدوات الرقمية اللهجات والمخطوطات الشفهية؟"
+        },
+        "transcript": {
+          "en": "How should cultural tools protect regional dialects and oral manuscripts?",
+          "es": "¿Cómo deben cuidar las herramientas los dialectos y manuscritos?",
+          "ar": "كيف ينبغي أن تصون الأدوات الرقمية اللهجات والمخطوطات الشفهية؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Route uncertain drafts to Meitheal Dúchas volunteer proofreaders.",
+              "es": "Enviar borradores dudosos a correctores voluntarios de Dúchas.",
+              "ar": "إحالة المسودات غير المؤكدة إلى مدققي ميثيال دوخاس المتطوعين."
+            },
+            "light": "Wisdom",
+            "shadow": "Truth"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Link every text line to original manuscript page images.",
+              "es": "Enlazar cada línea al facsímil original del manuscrito.",
+              "ar": "ربط كل سطر نصي بصورة صفحة المخطوط الأصلي."
+            },
+            "light": "Clarity",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Preserve Irish Manuscripts Commission open scholarly provenance.",
+              "es": "Conservar trazabilidad editorial de la Comisión de Manuscritos.",
+              "ar": "حفظ التوثيق المصدري لدى لجنة المخطوطات الأيرلندية."
+            },
+            "light": "Fairness",
+            "shadow": "Power"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Volunteers on Meitheal Dúchas prove that crowd care makes machines humble assistants to living memory.",
+          "es": "Meitheal Dúchas demuestra que la comunidad vuelve a las máquinas asistentes humildes de la memoria.",
+          "ar": "يثبت متطوعو ميثيال دوخاس أن مشاركة الناس تجعل الآلة خادمة أمينة للذاكرة الحية."
+        },
+        "actionCardTitle": {
+          "en": "Transcribe one heritage page or record a family phrase",
+          "es": "Transcribe una página o graba un dicho familiar",
+          "ar": "دوّن صفحة تراثية أو احفظ مثلاً عائلياً"
+        },
+        "actionCardStep": {
+          "en": "Browse duchas.ie and read a local Schools' Collection story from your parish or region.",
+          "es": "Explora duchas.ie y lee o ayuda a transcribir una página histórica.",
+          "ar": "تصفح موقع دوخاس واقرأ أو راجع صفحة من حكايات المدارس التاريخية."
+        },
+        "pledgeLabel": {
+          "en": "I'll help keep living dialects audible",
+          "es": "Ayudaré a conservar vivas las hablas locales",
+          "ar": "سأسهم في حفظ اللهجات والحكايات الحية"
+        },
+        "transcript": {
+          "en": "Volunteers on Meitheal Dúchas prove that crowd care makes machines humble assistants to living memory.",
+          "es": "Meitheal Dúchas demuestra que la comunidad vuelve a las máquinas asistentes humildes de la memoria.",
+          "ar": "يثبت متطوعو ميثيال دوخاس أن مشاركة الناس تجعل الآلة خادمة أمينة للذاكرة الحية."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Dúchas hosts tens of thousands of digitized folklore pages verified openly via Meitheal Dúchas.",
+          "es": "Dúchas alberga decenas de miles de páginas verificadas abiertamente en Meitheal Dúchas.",
+          "ar": "يضم أرشيف دوخاس عشرات الآلاف من الصفحات التراثية المدققة علناً."
+        },
+        "observedMetric": null,
+        "source": "Dúchas Schools Collection",
+        "sourceUrl": "https://www.duchas.ie/en",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "Dúchas Schools Collection",
+          "url": "https://www.duchas.ie/en",
+          "note": "Irish National Folklore Collection interactive transcription archive."
+        },
+        {
+          "title": "Irish Manuscripts Commission",
+          "url": "https://www.irishmanuscripts.ie/",
+          "note": "Statutory body safeguarding and publishing Irish historical manuscripts."
+        },
+        {
+          "title": "Dublin City University Dúchas Collaboration",
+          "url": "https://www.dcu.ie/",
+          "note": "Research infrastructure supporting Irish-language and folklore digitization."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Ireland civic & scholarly review",
+        "es": "Abierto a revisión cívica en Ireland",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Ireland"
+      },
+      "status": "review_open"
+    },
+    "world": {
+      "id": "irl-world",
+      "door": "world",
+      "icon": "lamp",
+      "doorTitle": {
+        "en": "Public Good",
+        "es": "Bien Público",
+        "ar": "الصالح العام"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Meitheal & Dúchas Civic Commons",
+        "es": "Meitheal y comunes Dúchas",
+        "ar": "ميثيال ومشاع دوخاس المعرفي"
+      },
+      "chipTitle": {
+        "en": "Coordinate Atlantic storms, clean grids, and parish mutual aid openly",
+        "es": "Coordinar temporales atlánticos y ayuda vecinal abierta",
+        "ar": "تنسيق طوارئ العواصف والشبكات مع المساعدة المحلية"
+      },
+      "title": {
+        "en": "Atlantic storm commons: Met Éireann & rural micro-buffers",
+        "es": "Comunes ante temporales: Met Éireann y reservas rurales",
+        "ar": "مشاع مواجهة العواصف: رصد مفتوح واحتياطي ريفي"
+      },
+      "summary": {
+        "en": "Smart grid balancers pair offshore wind with storm forecasts — until distant servers gate emergency dispatch.",
+        "es": "Redes inteligentes combinan viento marino con alertas — hasta que servidores lejanos traban avisos locales.",
+        "ar": "توازن الشبكات طاقة الرياح البحرية مع التوقعات — حتى تعطل خوادم بعيدة توجيه الطوارئ."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Ireland holds 74.2/100 infrastructure and 200h backup; community Meitheal radio keeps wind and care connected.",
+        "es": "Irlanda suma 74.2/100 en base técnica y 200h de respaldo; la coordinación local evita aislamientos.",
+        "ar": "تحوز أيرلندا 74.2/100 في البنية التحتية و200 ساعة صمود، والتنسيق الأهلي يكملها."
+      },
+      "shadowTag": "Power",
+      "binding": {
+        "primary": "governance",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "Public county warning governance alongside national weather & grid operators",
+          "es": "Gobernanza pública local junto a meteorología y red eléctrica",
+          "ar": "حوكمة إنذار محلية بشراكة الأرصاد ومشغلي الشبكة"
+        },
+        "safeguardChecklistIdx": 3
+      },
+      "atlasRefs": [
+        "SC-19",
+        "SC-21"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto connects coastal GAA halls, Met Éireann alerts, and battery trailers hours before Atlantic gales make landfall.",
+          "es": "Toto enlaza centros locales, alertas de Met Éireann y baterías antes de tocar tierra el temporal.",
+          "ar": "يربط توتو المراكز البلدية وتنبيهات ميت إيريان والبطاريات المتنقلة قبل وصول العاصفة بساعات."
+        },
+        "totoLine": {
+          "en": "Toto: Parish shelters synced safely.",
+          "es": "Toto: Refugios locales sincronizados.",
+          "ar": "توتو: مراكز الإيواء منسقة بأمان."
+        },
+        "transcript": {
+          "en": "Toto connects coastal GAA halls, Met Éireann alerts, and battery trailers hours before Atlantic gales make landfall.",
+          "es": "Toto enlaza centros locales, alertas de Met Éireann y baterías antes de tocar tierra el temporal.",
+          "ar": "يربط توتو المراكز البلدية وتنبيهات ميت إيريان والبطاريات المتنقلة قبل وصول العاصفة بساعات."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Proprietary energy apps push conflicting shutoff instructions across neighboring towns with zero county oversight.",
+          "es": "Apps privadas envían cortes contradictorios entre pueblos vecinos sin control público del condado.",
+          "ar": "ترسل تطبيقات تجارية أوامر فصل متضاربة بين البلدات دون رقابة مدنية عامة."
+        },
+        "transcript": {
+          "en": "Proprietary energy apps push conflicting shutoff instructions across neighboring towns with zero county oversight.",
+          "es": "Apps privadas envían cortes contradictorios entre pueblos vecinos sin control público del condado.",
+          "ar": "ترسل تطبيقات تجارية أوامر فصل متضاربة بين البلدات دون رقابة مدنية عامة."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "Who governs public storm coordination when fast algorithms route power and relief?",
+          "es": "¿Quién gobierna la respuesta ante temporales cuando el cálculo asigna luz y ayuda?",
+          "ar": "من يدير تنسيق العواصف حين توزع الخوارزميات الكهرباء والإغاثة؟"
+        },
+        "transcript": {
+          "en": "Who governs public storm coordination when fast algorithms route power and relief?",
+          "es": "¿Quién gobierna la respuesta ante temporales cuando el cálculo asigna luz y ayuda?",
+          "ar": "من يدير تنسيق العواصف حين توزع الخوارزميات الكهرباء والإغاثة؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Keep Met Éireann and county civil defence protocols legally sovereign over private feeds.",
+              "es": "Mantener protocolo legal público sobre avisos privados.",
+              "ar": "إبقاء بروتوكولات الأرصاد والدفاع المدني حاكمة على المنصات الخاصة."
+            },
+            "light": "Fairness",
+            "shadow": "Power"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Broadcast clear offline SMS and FM radio storm checklists before outages.",
+              "es": "Difundir listas claras por radio FM y SMS antes del corte.",
+              "ar": "بث إرشادات العواصف عبر الإذاعة والرسائل النصية قبل الانقطاع."
+            },
+            "light": "Capability",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Publish post-storm grid fairness audits openly for every county.",
+              "es": "Publicar auditorías abiertas tras cada temporal por condado.",
+              "ar": "نشر تدقيق علني لعدالة توزيع الكهرباء بعد كل عاصفة."
+            },
+            "light": "Clarity",
+            "shadow": "Control"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Open national weather warnings paired with neighborhood Meitheal solidarity turn shared foresight into safety.",
+          "es": "Alertas públicas abiertas más solidaridad Meitheal convierten la previsión en abrigo real.",
+          "ar": "تحول التحذيرات المفتوحة مع تضامن ميثيال الاستعداد المسبق إلى أمان ملموس."
+        },
+        "actionCardTitle": {
+          "en": "Test a local storm & neighbor check-in plan",
+          "es": "Prepara un plan vecinal sencillo ante temporales",
+          "ar": "أعدّ خطة تفقد جوار بسيطة للعواصف"
+        },
+        "actionCardStep": {
+          "en": "Bookmark met.ie warnings and agree with one neighbor on offline check-ins during red weather alerts.",
+          "es": "Guarda met.ie y acuerda con un vecino cómo comprobar cómo estáis en alerta roja.",
+          "ar": "احفظ نشرة met.ie واتفق مع جار على آلية تواصل غير متصلة عند الإنذار الأحمر."
+        },
+        "pledgeLabel": {
+          "en": "I'll pair public alerts with neighbor care",
+          "es": "Uniré alertas públicas con cuidado vecinal",
+          "ar": "سأجمع بين الإنذار العام وتفقد الجيران"
+        },
+        "transcript": {
+          "en": "Open national weather warnings paired with neighborhood Meitheal solidarity turn shared foresight into safety.",
+          "es": "Alertas públicas abiertas más solidaridad Meitheal convierten la previsión en abrigo real.",
+          "ar": "تحول التحذيرات المفتوحة مع تضامن ميثيال الاستعداد المسبق إلى أمان ملموس."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Met Éireann's open warning system and Citizens Information emergency sheets operate nationwide today.",
+          "es": "El sistema abierto de alertas de Met Éireann opera hoy en todo el país.",
+          "ar": "تعمل منظومة إنذار ميت إيريان ومعلومات الطوارئ الوطنية على مستوى البلاد اليوم."
+        },
+        "observedMetric": null,
+        "source": "Met Éireann National Weather Service",
+        "sourceUrl": "https://www.met.ie/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "Met Éireann National Weather Service",
+          "url": "https://www.met.ie/",
+          "note": "Official public meteorological warnings and storm coordination."
+        },
+        {
+          "title": "HSE Winter & Emergency Preparedness",
+          "url": "https://www.hse.ie/eng/",
+          "note": "Public continuity planning across Irish community health networks."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Ireland civic & scholarly review",
+        "es": "Abierto a revisión cívica en Ireland",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Ireland"
+      },
+      "status": "review_open"
+    }
+  }
+}

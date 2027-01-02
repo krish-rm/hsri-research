@@ -1,0 +1,976 @@
+{
+  "iso": "BEN",
+  "countryName": "Benin",
+  "countryTradition": {
+    "traditionLabel": {
+      "en": "Ganvié Lake Stilt Towns, Abomey Guilds & Songhaï Farms",
+      "es": "Palafitos de Ganvié, gremios de Abomey y granja Songhaï",
+      "ar": "بيوت غانفييه العائمة ونقابات أبومي ومزارع سونغهاي"
+    },
+    "era": "living",
+    "originRegion": {
+      "en": "Benin",
+      "es": "Benín",
+      "ar": "بنين"
+    },
+    "originNote": {
+      "en": "Benin unites Ganvié's Lake Nokoué stilt villages, Abomey appliqué guilds, and Porto-Novo Songhaï agro-ecology with uac.bj, World Bank, and WHO.",
+      "es": "Benín une los palafitos de Ganvié en el lago Nokoué, gremios de Abomey y agroecología Songhaï con uac.bj, Banco Mundial y OMS.",
+      "ar": "تجمع بنين قرى غانفييه العائمة ببحيرة نوكوي ونقابات أبومي وزراعة سونغهاي مع جامعة أبومي كالافي والبنك الدولي والصحة."
+    },
+    "sources": [
+      {
+        "title": "Université d'Abomey-Calavi (UAC)",
+        "url": "https://uac.bj/",
+        "note": "Advancing West African agronomy, lake hydrology, public health, and climate studies."
+      },
+      {
+        "title": "World Bank Benin Overview",
+        "url": "https://www.worldbank.org/en/country/benin",
+        "note": "Tracking coastal resilience, cotton/cashew value chains, and rural energy access."
+      },
+      {
+        "title": "WHO Benin Health Overview",
+        "url": "https://www.who.int/countries/ben",
+        "note": "Supporting community health posts, solar vaccine cold chains, and water safety."
+      }
+    ]
+  },
+  "domains": {
+    "mysteries": {
+      "id": "ben-mysteries",
+      "door": "mysteries",
+      "icon": "chalkboard",
+      "doorTitle": {
+        "en": "Open Problems",
+        "es": "Problemas Abiertos",
+        "ar": "مشكلات مفتوحة"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Ganvié Lake Stilt Towns, Abomey Guilds & Songhaï Farms",
+        "es": "Palafitos de Ganvié, gremios de Abomey y granja Songhaï",
+        "ar": "بيوت غانفييه العائمة ونقابات أبومي ومزارع سونغهاي"
+      },
+      "chipTitle": {
+        "en": "Verify Ouémé floods & coastal data via UAC & WHO",
+        "es": "Validar crecidas del Ouémé y costas vía UAC y OMS",
+        "ar": "التحقق من فيضان ويمي والسواحل عبر جامعة أبومي كالافي"
+      },
+      "title": {
+        "en": "Ouémé Delta Floods & Monsoon: lakeside checks",
+        "es": "Delta del Ouémé y monzón: mediciones locales",
+        "ar": "دلتا ويمي والرياح الموسمية: القياس الميداني أولاً"
+      },
+      "summary": {
+        "en": "Seasonal rises along the Ouémé valley into Lake Nokoué plus Gulf of Guinea swells near Grand-Popo require clear open data.",
+        "es": "Crecidas estacionales del valle del Ouémé hacia el lago Nokoué y marejadas en Grand-Popo exigen datos claros.",
+        "ar": "تستدعي فيضانات نهر ويمي نحو بحيرة نوكوي وأمواج غراند بوبو بياناتٍ علميةً واضحة وموثوقة."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Regional Coverage (1 of 4 baseline pillars tracked in Benin); comprehensive empirical readiness scoring awaits testing.",
+        "es": "Cobertura regional (1 de 4 pilares base observados en Benín); la nota empírica integral aguarda evaluación.",
+        "ar": "تغطية إقليمية (ركيزة واحدة من أربع في بنين)؛ والتقييم التجريبي الشامل ينتظر الدراسة الكاملة."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "discernment",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "UAC hydrology studies paired with WHO health bulletins & gauge posts",
+          "es": "Estudios hidrológicos UAC junto a avisos OMS y reglas ribereñas",
+          "ar": "دراسات المياه بجامعة أبومي كالافي مع نشرات الصحة ومقاييس النهر"
+        },
+        "safeguardChecklistIdx": 2
+      },
+      "atlasRefs": [
+        "SC-06",
+        "SC-14"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto watches a Calavi hydrologist match a riverside gauge reading near Zagnanado with Fon-language radio flood guidance cleanly.",
+          "es": "Toto ve a un hidrólogo en Calavi cotejar la regla fluvial en Zagnanado con boletines radiales en lengua fon.",
+          "ar": "يشاهد توتو باحثاً في كالافي يطابق مقياس النهر قرب زاغنانادو مع نشرة إذاعية باللغة الفونية."
+        },
+        "totoLine": {
+          "en": "Toto: Lakeside gauge matched Fon radio bulletin.",
+          "es": "Toto: Regla ribereña y boletín en fon coincidieron.",
+          "ar": "توتو: تطابق مقياس النهر مع النشرة الإذاعية بوضوح."
+        },
+        "transcript": {
+          "en": "Toto watches a Calavi hydrologist match a riverside gauge reading near Zagnanado with Fon-language radio flood guidance cleanly.",
+          "es": "Toto ve a un hidrólogo en Calavi cotejar la regla fluvial en Zagnanado con boletines radiales en lengua fon.",
+          "ar": "يشاهد توتو باحثاً في كالافي يطابق مقياس النهر قرب زاغنانادو مع نشرة إذاعية باللغة الفونية."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Recycled Lagos-delta flood videos spread across town chats before families cross-check Cotonou lagoon levels or uac.bj notes.",
+          "es": "Videos reciclados de crecidas vecinas corren en chats antes de verificar niveles del lago Nokoué o notas uac.bj.",
+          "ar": "تنتشر مقاطع قديمة لفيضانات مجاورة قبل مراجعة مناسيب بحيرة كوتونو أو نشرات uac.bj."
+        },
+        "transcript": {
+          "en": "Recycled Lagos-delta flood videos spread across town chats before families cross-check Cotonou lagoon levels or uac.bj notes.",
+          "es": "Videos reciclados de crecidas vecinas corren en chats antes de verificar niveles del lago Nokoué o notas uac.bj.",
+          "ar": "تنتشر مقاطع قديمة لفيضانات مجاورة قبل مراجعة مناسيب بحيرة كوتونو أو نشرات uac.bj."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do Lake Nokoué canoe towns, Ouémé farmers, and Cotonou clinics verify rising river water without panic?",
+          "es": "¿Cómo verifican barqueros de Nokoué, agricultores del Ouémé y clínicas crecidas reales sin rumores?",
+          "ar": "كيف يتحقق صيادو بحيرة نوكوي ومزارعو ويمي والعيادات من ارتفاع المياه بلا شائعات؟"
+        },
+        "transcript": {
+          "en": "How do Lake Nokoué canoe towns, Ouémé farmers, and Cotonou clinics verify rising river water without panic?",
+          "es": "¿Cómo verifican barqueros de Nokoué, agricultores del Ouémé y clínicas crecidas reales sin rumores?",
+          "ar": "كيف يتحقق صيادو بحيرة نوكوي ومزارعو ويمي والعيادات من ارتفاع المياه بلا شائعات؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Anchor scientific hydrology, coastal erosion briefs, and public training at uac.bj.",
+              "es": "Basar hidrología, estudios de erosión costera y formación abierta directamente en uac.bj.",
+              "ar": "استناد الدراسات المائية وتآكل السواحل والتدريب العلمي المفتوح إلى uac.bj."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Keep rural infrastructure, cashew-belt, and coastal protection notes clear via World Bank briefs.",
+              "es": "Consultar notas de infraestructura rural, anacardo y defensa costera en informes del Banco Mundial.",
+              "ar": "مراجعة مؤشرات البنية الريفية وحماية السواحل بشفافية عبر تقارير البنك الدولي."
+            },
+            "light": "Wisdom",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Preserve town radio bulletins in Fon, Yoruba, Bariba, and Dendi alongside painted bridge gauges.",
+              "es": "Conservar boletines radiales en fon, yoruba, bariba y dendi junto a escalas pintadas en puentes.",
+              "ar": "صون النشرات الإذاعية بالفونية واليوروبا والباريبا والديدني مع مقاييس الجسور."
+            },
+            "light": "Foresight",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Scientific hydrologists at Abomey-Calavi paired with Fon-Yoruba-Bariba radio and river posts stop rumor cascades cleanly.",
+          "es": "Científicos de Abomey-Calavi junto a radio en fon, yoruba y bariba más reglas de río frenan rumores.",
+          "ar": "يوقف اقتران باحثي أبومي كالافي بالإذاعات المحلية ومقاييس الأنهار الشائعاتِ بوضوح."
+        },
+        "actionCardTitle": {
+          "en": "Check UAC research & WHO/World Bank Benin briefs",
+          "es": "Revisa estudios en uac.bj y fichas OMS/Banco Mundial",
+          "ar": "راجع أبحاث جامعة أبومي كالافي وبيانات الصحة"
+        },
+        "actionCardStep": {
+          "en": "Follow university research at uac.bj alongside country health and coastal resilience briefs on who.int/countries/ben and worldbank.org/en/country/benin.",
+          "es": "Consulta investigaciones en uac.bj junto a salud y resiliencia en who.int/countries/ben y worldbank.org/en/country/benin.",
+          "ar": "تابع الأبحاث في uac.bj وموجزات الصحة والصمود الساحلي في who.int/countries/ben والبنك الدولي."
+        },
+        "pledgeLabel": {
+          "en": "I'll verify Ouémé floods via UAC & river gauges",
+          "es": "Confirmaré crecidas del Ouémé vía uac.bj y reglas de río",
+          "ar": "سأتحقق من فيضانات ويمي عبر الأبحاث ومقاييس النهر"
+        },
+        "transcript": {
+          "en": "Scientific hydrologists at Abomey-Calavi paired with Fon-Yoruba-Bariba radio and river posts stop rumor cascades cleanly.",
+          "es": "Científicos de Abomey-Calavi junto a radio en fon, yoruba y bariba más reglas de río frenan rumores.",
+          "ar": "يوقف اقتران باحثي أبومي كالافي بالإذاعات المحلية ومقاييس الأنهار الشائعاتِ بوضوح."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Abomey-Calavi hydrology teams, Ouémé delta communes, and multilingual FM radios anchor daily water awareness today.",
+          "es": "Equipos hídricos de Abomey-Calavi, comunas del delta y radios multilingües sostienen la alerta hoy.",
+          "ar": "تدعم فرق المياه بأبومي كالافي وبلديات الدلتا والإذاعات المحلية الوعي المائي اليوم."
+        },
+        "observedMetric": null,
+        "source": "Université d'Abomey-Calavi Research",
+        "sourceUrl": "https://uac.bj/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "Université d'Abomey-Calavi Research",
+          "url": "https://uac.bj/",
+          "note": "Studying Ouémé basin hydrology, agronomy, and coastal lagoon adaptation."
+        },
+        {
+          "title": "WHO Benin Field Briefs",
+          "url": "https://www.who.int/countries/ben",
+          "note": "Coordinating flood sanitation and safe water alerts across lake communes."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Benin civic & scholarly review",
+        "es": "Abierto a revisión cívica en Benin",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Benin"
+      },
+      "status": "review_open"
+    },
+    "gadgets": {
+      "id": "ben-gadgets",
+      "door": "gadgets",
+      "icon": "pocket",
+      "doorTitle": {
+        "en": "Everyday Technologies",
+        "es": "Tecnologías Cotidianas",
+        "ar": "تقنيات يومية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Ganvié Lake Stilt Towns, Abomey Guilds & Songhaï Farms",
+        "es": "Palafitos de Ganvié, gremios de Abomey y granja Songhaï",
+        "ar": "بيوت غانفييه العائمة ونقابات أبومي ومزارع سونغهاي"
+      },
+      "chipTitle": {
+        "en": "Keep clinic solar, CFA cash & Songhaï biodigesters",
+        "es": "Solar clínico, efectivo CFA y biodigestores Songhaï",
+        "ar": "بقاء الطاقة الشمسية للعيادات ونقد الفرنك ومخمرات سونغهاي"
+      },
+      "title": {
+        "en": "Clinic Solar, CFA Notes & Songhaï Gas: off-grid steadiness",
+        "es": "Solar clínico, CFA y gas Songhaï: calma diaria",
+        "ar": "شمسية العيادات ونقد CFA وغاز سونغهاي: ثبات يومي"
+      },
+      "summary": {
+        "en": "Dantokpa market traders pair mobile wallets with CFA banknotes while rural clinics rely on solar vaccine fridges and clean water.",
+        "es": "El mercado Dantokpa combina pagos móviles y francos CFA mientras postas rurales confían en frío solar y agua segura.",
+        "ar": "يجمع سوق دانتوكبا بين الدفع الهاتفي وأوراق الفرنك CFA فيما تعتمد العيادات الريفية على ثلاجات الطاقة الشمسية."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Solar-powered clinic cold rooms, clean CFA notes, printed maternal booklets, and earthen water jars hold calm during grid dips.",
+        "es": "Cámaras solares en clínicas, billetes CFA, cartillas impresas y tinajas frescas mantienen firmeza ante cortes.",
+        "ar": "تحفظ غرف التبريد الشمسية وأوراق CFA ودفاتر الأمومة الورقية وأواني الفخار السكينةَ وقت الانقطاع."
+      },
+      "shadowTag": "Dependence",
+      "binding": {
+        "primary": "t_half",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "Rural clinic solar cold-chains, CFA banknotes, and ceramic water filters",
+          "es": "Cadena solar en clínicas, billetes CFA y filtros cerámicos de agua",
+          "ar": "تبريد شمسي بالعيادات وأوراق فرنك CFA ومرشحات مياه خزفية"
+        },
+        "safeguardChecklistIdx": 0
+      },
+      "atlasRefs": [
+        "SC-19",
+        "SC-20"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto watches a midwife near Natitingou read temperatures off a bright solar fridge while farmers buy feed using CFA cash.",
+          "es": "Toto ve a una partera cerca de Natitingou revisar una nevera solar clínica mientras granjeros pagan con CFA.",
+          "ar": "يشاهد توتو قابلةً قرب ناتيتينغو تفحص ثلاجة لقاحات شمسية فيما يسدد المزارعون بالفرنك النقدي."
+        },
+        "totoLine": {
+          "en": "Toto: Solar cold fridge & CFA cash worked seamlessly.",
+          "es": "Toto: Nevera solar y efectivo CFA operaron sin fallos.",
+          "ar": "توتو: الثلاجة الشمسية والنقد عملا دون انقطاع."
+        },
+        "transcript": {
+          "en": "Toto watches a midwife near Natitingou read temperatures off a bright solar fridge while farmers buy feed using CFA cash.",
+          "es": "Toto ve a una partera cerca de Natitingou revisar una nevera solar clínica mientras granjeros pagan con CFA.",
+          "ar": "يشاهد توتو قابلةً قرب ناتيتينغو تفحص ثلاجة لقاحات شمسية فيما يسدد المزارعون بالفرنك النقدي."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Cell-tower blackouts during coastal squalls freeze pure app checkouts from Dantokpa stalls to northern Parakou bus depots.",
+          "es": "Cortes de antenas bajo chubascos bloquean cobros solo en app desde puestos en Dantokpa hasta terminales en Parakou.",
+          "ar": "تعطل انقطاعات الأبراج وقت العواصف الدفعَ التطبيقي في أسواق دانتوكبا ومحطات باراكو."
+        },
+        "transcript": {
+          "en": "Cell-tower blackouts during coastal squalls freeze pure app checkouts from Dantokpa stalls to northern Parakou bus depots.",
+          "es": "Cortes de antenas bajo chubascos bloquean cobros solo en app desde puestos en Dantokpa hasta terminales en Parakou.",
+          "ar": "تعطل انقطاعات الأبراج وقت العواصف الدفعَ التطبيقي في أسواق دانتوكبا ومحطات باراكو."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do Atacora mountain clinics, Ganvié stilt markets, and Porto-Novo farms keep cold chains and daily commerce resilient?",
+          "es": "¿Cómo protegen clínicas de Atacora, mercados de Ganvié y granjas de Porto-Novo cadena de frío y pagos sin red?",
+          "ar": "كيف تصون عيادات أتاكورا وأسواق غانفييه ومزارع بورتو نوفو سلاسل التبريد والتبادل بلا شبكة؟"
+        },
+        "transcript": {
+          "en": "How do Atacora mountain clinics, Ganvié stilt markets, and Porto-Novo farms keep cold chains and daily commerce resilient?",
+          "es": "¿Cómo protegen clínicas de Atacora, mercados de Ganvié y granjas de Porto-Novo cadena de frío y pagos sin red?",
+          "ar": "كيف تصون عيادات أتاكورا وأسواق غانفييه ومزارع بورتو نوفو سلاسل التبريد والتبادل بلا شبكة؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Expand autonomous solar-battery vaccine fridges and Songhaï biodigester power across districts.",
+              "es": "Ampliar neveras solares autónomas de vacunas y biodigestores estilo Songhaï en distritos rurales.",
+              "ar": "توسيع ثلاجات اللقاحات الشمسية المستقلة ومخمرات الغاز الحيوي على طراز سونغهاي في الأقاليم."
+            },
+            "light": "Capability",
+            "shadow": "Control"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Keep CFA Franc notes and printed child-health cards accepted beside mobile payment apps.",
+              "es": "Mantener billetes CFA y cartillas pediátricas impresas aceptados junto a billeteras móviles.",
+              "ar": "إبقاء أوراق الفرنك CFA وبطاقات صحة الأطفال الورقية مقبولةً بجانب المحافظ الهاتفية."
+            },
+            "light": "Fairness",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Promote Songhaï bio-charcoal stoves, shaded ceramic drinking jars, and hand-crank clinics lamps.",
+              "es": "Fomentar cocinas limpias Songhaï, cántaros cerámicos filtrantes y lámparas manuales clínicas.",
+              "ar": "تعزيز مواقد سونغهاي النظيفة والمرشحات الفخارية ومصابيح الطوارئ للعيادات."
+            },
+            "light": "Foresight",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Autonomous solar cold chains joined with CFA banknotes and Songhaï clean biogas hold households steady when power lines blink.",
+          "es": "Frío solar autónomo junto a billetes CFA y biogás limpio Songhaï protegen hogares cuando falla la red.",
+          "ar": "يصون التبريد الشمسي المستقل مع أوراق CFA والغاز الحيوي النظيف الأسرَ عند انقطاع الشبكة."
+        },
+        "actionCardTitle": {
+          "en": "Keep paper health card, CFA cash & ceramic filter",
+          "es": "Conserva cartilla impresa, francos CFA y filtro cerámico",
+          "ar": "احتفظ بالدفتر الورقي وأوراق CFA ومرشح الفخار"
+        },
+        "actionCardStep": {
+          "en": "Check immunization cold-chain notes at who.int/countries/ben alongside clean rural energy stats on worldbank.org/en/country/benin.",
+          "es": "Revisa apoyo de frío y agua segura en who.int/countries/ben junto a energía rural en worldbank.org/en/country/benin.",
+          "ar": "راجع دعم التبريد والمياه في who.int/countries/ben ومؤشرات الطاقة الريفية لدى البنك الدولي."
+        },
+        "pledgeLabel": {
+          "en": "I'll back autonomous clinic solar & CFA access",
+          "es": "Apoyaré solar clínico autónomo y acceso en CFA y móvil",
+          "ar": "سأدعم شمسية العيادات المستقلة وتنوع وسائل الدفع"
+        },
+        "transcript": {
+          "en": "Autonomous solar cold chains joined with CFA banknotes and Songhaï clean biogas hold households steady when power lines blink.",
+          "es": "Frío solar autónomo junto a billetes CFA y biogás limpio Songhaï protegen hogares cuando falla la red.",
+          "ar": "يصون التبريد الشمسي المستقل مع أوراق CFA والغاز الحيوي النظيف الأسرَ عند انقطاع الشبكة."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "WHO-backed community clinic solar chillers, Songhaï Porto-Novo training yards, and dual cash-plus-mobile stalls serve daily.",
+          "es": "Neveras solares comunitarias OMS, granjas piloto Songhaï y puestos mixtos de CFA y móvil funcionan hoy.",
+          "ar": "تعمل المبردات الشمسية بالعيادات ومزارع سونغهاي التدريبية والتجارة المختلطة بالنقد والهاتف يومياً."
+        },
+        "observedMetric": null,
+        "source": "WHO Benin Clinic Cold Chains",
+        "sourceUrl": "https://www.who.int/countries/ben",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "WHO Benin Clinic Cold Chains",
+          "url": "https://www.who.int/countries/ben",
+          "note": "Backing rural clinic immunization fridges and clean maternal care."
+        },
+        {
+          "title": "World Bank Benin Clean Energy",
+          "url": "https://www.worldbank.org/en/country/benin",
+          "note": "Tracking decentralized solar mini-grids and rural clean-cooking access."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Benin civic & scholarly review",
+        "es": "Abierto a revisión cívica en Benin",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Benin"
+      },
+      "status": "review_open"
+    },
+    "epic": {
+      "id": "ben-epic",
+      "door": "epic",
+      "icon": "eye",
+      "doorTitle": {
+        "en": "Transformative Powers",
+        "es": "Poderes Transformadores",
+        "ar": "قدرات تحولية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Ganvié Lake Stilt Towns, Abomey Guilds & Songhaï Farms",
+        "es": "Palafitos de Ganvié, gremios de Abomey y granja Songhaï",
+        "ar": "بيوت غانفييه العائمة ونقابات أبومي ومزارع سونغهاي"
+      },
+      "chipTitle": {
+        "en": "Scale Songhaï bio-farms, Cotonou devs & cashew guilds",
+        "es": "Escalar granjas Songhaï, código de Cotonú y anacardo",
+        "ar": "توسيع مزارع سونغهاي ومبرمجي كوتونو وتعاونيات الكاجو"
+      },
+      "title": {
+        "en": "Songhaï Bio-Hubs & Cotonou Tech: dignified livelihoods",
+        "es": "Bio-centros Songhaï y código de Cotonú: alza justa",
+        "ar": "مراكز سونغهاي الحيوية وتقنية كوتونو: نمو كريم"
+      },
+      "summary": {
+        "en": "Porto-Novo's circular Songhaï bio-farming model meets Cotonou youth engineers, Abomey metalworkers, and northern cashew growers.",
+        "es": "La agricultura circular Songhaï en Porto-Novo convive con jóvenes técnicos de Cotonú y productores de anacardo.",
+        "ar": "تلتقي الزراعة الدائرية لنموذج سونغهاي في بورتو نوفو مع مهندسي كوتونو الشباب وتعاونيات الكاجو بالشمال."
+      },
+      "honestyLabel": "Possible soon",
+      "honestyNote": {
+        "en": "Regional Coverage (1 of 4 baseline pillars); clear Fon-Yoruba-French appeals and agro-processing unlock shared opportunity.",
+        "es": "Cobertura regional (1 de 4 pilares); apelación clara en fon, yoruba y francés y agroproceso amplían empleo.",
+        "ar": "تغطية إقليمية (ركيزة واحدة من أربع)؛ وتدعم مراجعة التظلم المحلية والتصنيع الزراعي الفرص."
+      },
+      "shadowTag": "Control",
+      "binding": {
+        "primary": "p8_post_labor",
+        "secondary": "governance",
+        "dependencyLabel": {
+          "en": "Readable French-Fon-Yoruba-Bariba appeals plus Songhaï agro-tech training",
+          "es": "Apelación legible en francés, fon, yoruba y bariba más formación Songhaï",
+          "ar": "مراجعة واضحة بالفرنسية والفونية واليوروبا والباريبا مع تدريب سونغهاي"
+        },
+        "safeguardChecklistIdx": 4
+      },
+      "atlasRefs": [
+        "SC-09",
+        "SC-12"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto tours Porto-Novo beds where black-soldier-fly compost, fish ponds, and solar dryers turn waste into youth farm jobs cleanly.",
+          "es": "Toto recorre estanques en Porto-Novo donde compostaje, acuicultura y secado solar crean empleo juvenil sin residuos.",
+          "ar": "يزور توتو أحواض بورتو نوفو حيث يحوّل السماد العضوي والأسماك والمجففات الشمسية الهدرَ إلى وظائف."
+        },
+        "totoLine": {
+          "en": "Toto: Circular Songhaï yards turned scrap into feed.",
+          "es": "Toto: Granja circular Songhaï convirtió restos en alimento.",
+          "ar": "توتو: حوّلت مزارع سونغهاي الدائرية البقايا لغذاءٍ وطاقة."
+        },
+        "transcript": {
+          "en": "Toto tours Porto-Novo beds where black-soldier-fly compost, fish ponds, and solar dryers turn waste into youth farm jobs cleanly.",
+          "es": "Toto recorre estanques en Porto-Novo donde compostaje, acuicultura y secado solar crean empleo juvenil sin residuos.",
+          "ar": "يزور توتو أحواض بورتو نوفو حيث يحوّل السماد العضوي والأسماك والمجففات الشمسية الهدرَ إلى وظائف."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Automated courier-app locks and strict formal-score filters shut out zemidjan taxi riders and small cashew mills without appeal.",
+          "es": "Bloqueos automáticos en apps y filtros rígidos dejan fuera a mototaxis zemidjan y cooperativas sin apelación clara.",
+          "ar": "تُقصي الحظورات الآلية ومرشحات القروض سائقي الدراجات الأجرة ومعامل الكاجو الصغيرة دون تظلم واضح."
+        },
+        "transcript": {
+          "en": "Automated courier-app locks and strict formal-score filters shut out zemidjan taxi riders and small cashew mills without appeal.",
+          "es": "Bloqueos automáticos en apps y filtros rígidos dejan fuera a mototaxis zemidjan y cooperativas sin apelación clara.",
+          "ar": "تُقصي الحظورات الآلية ومرشحات القروض سائقي الدراجات الأجرة ومعامل الكاجو الصغيرة دون تظلم واضح."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How can Benin bridge Cotonou software talent with Songhaï circular farms, northern cashew mills, and artisan guilds?",
+          "es": "¿Cómo enlaza Benín talento digital de Cotonú con granjas Songhaï, anacardo del norte y gremios artesanos?",
+          "ar": "كيف تصل بنين مواهب كوتونو التقنية بمزارع سونغهاي الدائرية ومعامل الكاجو الشمالية والحرفيين؟"
+        },
+        "transcript": {
+          "en": "How can Benin bridge Cotonou software talent with Songhaï circular farms, northern cashew mills, and artisan guilds?",
+          "es": "¿Cómo enlaza Benín talento digital de Cotonú con granjas Songhaï, anacardo del norte y gremios artesanos?",
+          "ar": "كيف تصل بنين مواهب كوتونو التقنية بمزارع سونغهاي الدائرية ومعامل الكاجو الشمالية والحرفيين؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Train youth agro-engineers in Songhaï integrated farming, biodigesters, and solar cashew processing.",
+              "es": "Formar jóvenes agrotécnicos en cultivo integrado Songhaï, biodigestores y proceso solar de anacardo.",
+              "ar": "تدريب الشباب على الزراعة المتكاملة على نهج سونغهاي والمخمرات والمعالجة الشمسية للكاجو."
+            },
+            "light": "Capability",
+            "shadow": "Power"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Require readable appeals in French, Fon, Yoruba, and Bariba in courier platforms and agro-loans.",
+              "es": "Exigir apelación legible en francés, fon, yoruba y bariba dentro de plataformas y créditos rurales.",
+              "ar": "إلزام مسارات تظلم مقروءة بالفرنسية والفونية واليوروبا والباريبا في التطبيقات والقروض."
+            },
+            "light": "Clarity",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Back women parboiling-rice, shea, and Dantokpa cooperative stalls with transparent price ledgers.",
+              "es": "Apoyar cooperativas femeninas de arroz, karité y puestos Dantokpa con registros transparentes.",
+              "ar": "دعم تعاونيات النساء في سلق الأرز والشيا وأسواق دانتوكبا بسجلات أسعار شفافة."
+            },
+            "light": "Fairness",
+            "shadow": "Truth"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Circular Songhaï farm fellowships combined with clear local-language appeals lift both urban riders and rural harvests.",
+          "es": "Becas agrícolas circulares Songhaï junto a apelación en lenguas locales impulsan repartidores y cosechas.",
+          "ar": "يرفع اقتران زمالات سونغهاي الدائرية بالاستئناف الواضح باللغات المحلية مداخيلَ المدن والحصاد."
+        },
+        "actionCardTitle": {
+          "en": "Back Songhaï agro-skills & local-language appeals",
+          "es": "Apoya formación Songhaï y apelación en lenguas locales",
+          "ar": "ادعم مهارات سونغهاي ومراجعة التظلم المحلية"
+        },
+        "actionCardStep": {
+          "en": "Explore agro-skills and agricultural value-chain programs at worldbank.org/en/country/benin alongside science links at uac.bj.",
+          "es": "Explora programas rurales en worldbank.org/en/country/benin junto a formación científica en uac.bj.",
+          "ar": "تصفح برامج الزراعة والتدريب لدى البنك الدولي لبنين والبحث العلمي في uac.bj."
+        },
+        "pledgeLabel": {
+          "en": "I'll support circular Songhaï training & fair appeals",
+          "es": "Apoyaré formación circular Songhaï y apelaciones justas",
+          "ar": "سأدعم تدريب سونغهاي الدائري ومسارات التظلم العادلة"
+        },
+        "transcript": {
+          "en": "Circular Songhaï farm fellowships combined with clear local-language appeals lift both urban riders and rural harvests.",
+          "es": "Becas agrícolas circulares Songhaï junto a apelación en lenguas locales impulsan repartidores y cosechas.",
+          "ar": "يرفع اقتران زمالات سونغهاي الدائرية بالاستئناف الواضح باللغات المحلية مداخيلَ المدن والحصاد."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Possible soon",
+        "reason": {
+          "en": "Porto-Novo's Songhaï Regional Center, Cotonou coding incubators, and northern women shea-cashew collectives collaborate today.",
+          "es": "El Centro Regional Songhaï, incubadoras de Cotonú y cooperativas femeninas de karité y anacardo colaboran hoy.",
+          "ar": "يتعاون مركز سونغهاي الإقليمي وحاضنات كوتونو وتعاونيات النساء للشيّا والكاجو اليوم."
+        },
+        "observedMetric": null,
+        "source": "World Bank Benin Jobs & Agro-Processing",
+        "sourceUrl": "https://www.worldbank.org/en/country/benin",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "World Bank Benin Jobs & Agro-Processing",
+          "url": "https://www.worldbank.org/en/country/benin",
+          "note": "Backing youth skills, cashew-pineapple value chains, and women cooperatives."
+        },
+        {
+          "title": "Université d'Abomey-Calavi Agronomic Training",
+          "url": "https://uac.bj/",
+          "note": "Educating West African agronomists, technicians, and civic researchers."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Benin civic & scholarly review",
+        "es": "Abierto a revisión cívica en Benin",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Benin"
+      },
+      "status": "review_open"
+    },
+    "movie": {
+      "id": "ben-movie",
+      "door": "movie",
+      "icon": "frame",
+      "doorTitle": {
+        "en": "Culture & Creativity",
+        "es": "Cultura y Creatividad",
+        "ar": "الثقافة والإبداع"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Ganvié Lake Stilt Towns, Abomey Guilds & Songhaï Farms",
+        "es": "Palafitos de Ganvié, gremios de Abomey y granja Songhaï",
+        "ar": "بيوت غانفييه العائمة ونقابات أبومي ومزارع سونغهاي"
+      },
+      "chipTitle": {
+        "en": "Credit Abomey appliqué guilds, Gelede & town tongues",
+        "es": "Citar telas de Abomey, máscaras Gelede y lenguas vivas",
+        "ar": "نسبة مطرزات أبومي وأقنعة غيليدي ولغات بنين لأهلها"
+      },
+      "title": {
+        "en": "Abomey Banners, Gelede & Zangbeto: living credit",
+        "es": "Tapices de Abomey, Gelede y Zangbeto: autoría clara",
+        "ar": "رايات أبومي وأقنعة غيليدي وزانغبيتو: توثيق أصيل"
+      },
+      "summary": {
+        "en": "Abomey appliqué story-banners, UNESCO-honored Gelede masks, and Ouidah oral archives preserve centuries of Beninese civic memory.",
+        "es": "Los tapices aplicados de Abomey, máscaras Gelede y archivos orales de Ouidah guardan siglos de memoria cívica.",
+        "ar": "تحفظ مطرزات أبومي وأقنعة غيليدي وأرشيفات أويدا الشفوية قروناً من الذاكرة المدنية في بنين."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Explicit naming of Abomey Hountondji cloth guilds, Cové-Kétou Gelede carvers, and Fon-Yoruba-Bariba stories avoids flat copying.",
+        "es": "Citar con precisión talleres Hountondji en Abomey, talladores de Cové-Kétou y relatos evita copias planas.",
+        "ar": "يمنع ذكر مشاغل أبومي ونحاتي غيليدي في كوفي وكيتو وتنوّع اللغات النسخَ المبتور."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "governance",
+        "secondary": "discernment",
+        "dependencyLabel": {
+          "en": "Open Fon-Yoruba-Bariba-French primers plus exact artisan town citation",
+          "es": "Cartillas libres en fon, yoruba, bariba y francés con mención de gremios",
+          "ar": "كتيبات مفتوحة بالفونية واليوروبا والباريبا والفرنسية مع نسبة النقابة والبلدة"
+        },
+        "safeguardChecklistIdx": 3
+      },
+      "atlasRefs": [
+        "SC-16",
+        "SC-17"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto sits in an Abomey courtyard watching an appliqué master stitch royal proverbs while naming the family guild cleanly.",
+          "es": "Toto observa en un patio de Abomey a un maestro coser tapices históricos nombrando exactamente su gremio familiar.",
+          "ar": "يشاهد توتو في فناء بأبومي معلماً يطرز أمثالاً تاريخية ويوثق اسم النقابة والبلدة بوضوح."
+        },
+        "totoLine": {
+          "en": "Toto: Abomey guild & Gelede town stayed credited.",
+          "es": "Toto: Gremio de Abomey y pueblo Gelede fueron citados.",
+          "ar": "توتو: حُفظ توثيق نقابة أبومي وبلدة غيليدي."
+        },
+        "transcript": {
+          "en": "Toto sits in an Abomey courtyard watching an appliqué master stitch royal proverbs while naming the family guild cleanly.",
+          "es": "Toto observa en un patio de Abomey a un maestro coser tapices históricos nombrando exactamente su gremio familiar.",
+          "ar": "يشاهد توتو في فناء بأبومي معلماً يطرز أمثالاً تاريخية ويوثق اسم النقابة والبلدة بوضوح."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Global image models replicate royal Abomey banners and Gelede carved masks without naming Cové, Kétou, Abomey, or lineages.",
+          "es": "Modelos globales imitan estandartes de Abomey y máscaras Gelede sin nombrar Cové, Kétou, Abomey ni linajes.",
+          "ar": "تنسخ أدوات الرسم رايات أبومي وأقنعة غيليدي دون ذكر مدن أبومي أو كوفي أو كيتو."
+        },
+        "transcript": {
+          "en": "Global image models replicate royal Abomey banners and Gelede carved masks without naming Cové, Kétou, Abomey, or lineages.",
+          "es": "Modelos globales imitan estandartes de Abomey y máscaras Gelede sin nombrar Cové, Kétou, Abomey ni linajes.",
+          "ar": "تنسخ أدوات الرسم رايات أبومي وأقنعة غيليدي دون ذكر مدن أبومي أو كوفي أو كيتو."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How does Benin keep Abomey cloth appliqué, Gelede masquerade woodwork, brass music, and 50+ languages credited?",
+          "es": "¿Cómo mantiene Benín acreditados sus tapices de Abomey, máscaras Gelede, músicas de bronce y lenguas vivas?",
+          "ar": "كيف تحفظ بنين نسبة مطرزات أبومي ومنحوتات غيليدي والموسيقى وتنوّع لغاتها؟"
+        },
+        "transcript": {
+          "en": "How does Benin keep Abomey cloth appliqué, Gelede masquerade woodwork, brass music, and 50+ languages credited?",
+          "es": "¿Cómo mantiene Benín acreditados sus tapices de Abomey, máscaras Gelede, músicas de bronce y lenguas vivas?",
+          "ar": "كيف تحفظ بنين نسبة مطرزات أبومي ومنحوتات غيليدي والموسيقى وتنوّع لغاتها؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Cite exact craft towns and lineages—Abomey appliqué, Cové-Kétou Gelede, Porto-Novo brass.",
+              "es": "Citar con exactitud pueblos y talleres —aplicados de Abomey, Gelede Cové-Kétou, metales Porto-Novo—.",
+              "ar": "ذكر البلدات والورش بدقة — مطرزات أبومي، غيليدي كوفي وكيتو، ونحاس بورتو نوفو."
+            },
+            "light": "Wisdom",
+            "shadow": "Control"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Keep offline primers and audio tales accessible in Fon, Yoruba, Bariba, Dendi, and French.",
+              "es": "Mantener cartillas y audios accesibles sin conexión en fon, yoruba, bariba, dendi y francés.",
+              "ar": "حفظ القواميس والقصص الصوتية دون اتصال بالفونية واليوروبا والباريبا والديندي والفرنسية."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Support Ouidah heritage archives, community griots, and youth museum apprenticeships.",
+              "es": "Respaldar archivos históricos de Ouidah, narradores locales y aprendizaje juvenil en museos.",
+              "ar": "دعم أرشيفات أويدا التراثية ورواة التاريخ وتلمذة الشباب في المتاحف المحلية."
+            },
+            "light": "Fairness",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Exact Abomey and Gelede lineage naming joined with offline Fon-Yoruba-Bariba audio books honors living craftsmen fairly.",
+          "es": "Citar linajes de Abomey y Gelede junto a libros sonoros en fon, yoruba y bariba honra a los maestros.",
+          "ar": "يكرّم ذكر أصول أبومي وغيليدي مع الكتب الصوتية المحلية صناعَ التراث بإنصاف."
+        },
+        "actionCardTitle": {
+          "en": "Credit Abomey guilds, Gelede & Benin languages",
+          "es": "Cita talleres de Abomey, Gelede y lenguas locales",
+          "ar": "انسب فنون أبومي وغيليدي ولغات بنين لأهلها"
+        },
+        "actionCardStep": {
+          "en": "Review cultural-education context and humanities work at uac.bj alongside national development briefs on worldbank.org/en/country/benin.",
+          "es": "Consulta contexto lingüístico y humanidades en uac.bj junto a desarrollo en worldbank.org/en/country/benin.",
+          "ar": "طالع دراسات اللغات والتراث في uac.bj وتقارير التنمية لدى البنك الدولي."
+        },
+        "pledgeLabel": {
+          "en": "I'll credit Abomey, Gelede & Beninese storytellers",
+          "es": "Citaré gremios de Abomey, Gelede y narradores locales",
+          "ar": "سأنسب التراث لمشاغل أبومي وغيليدي ورواة بنين"
+        },
+        "transcript": {
+          "en": "Exact Abomey and Gelede lineage naming joined with offline Fon-Yoruba-Bariba audio books honors living craftsmen fairly.",
+          "es": "Citar linajes de Abomey y Gelede junto a libros sonoros en fon, yoruba y bariba honra a los maestros.",
+          "ar": "يكرّم ذكر أصول أبومي وغيليدي مع الكتب الصوتية المحلية صناعَ التراث بإنصاف."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Abomey museum guilds, Gelede village elders, Cotonou brass bands, and Beninese university linguists actively guard heritage today.",
+          "es": "Talleres museísticos de Abomey, maestros Gelede, bandas de Cotonú y lingüistas universitarios protegen hoy su legado.",
+          "ar": "تواصل ورش أبومي وشيوخ غيليدي وفرق النحاس في كوتونو واللغويون صونَ التراث اليوم."
+        },
+        "observedMetric": null,
+        "source": "UAC Humanities & Heritage",
+        "sourceUrl": "https://uac.bj/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "UAC Humanities & Heritage",
+          "url": "https://uac.bj/",
+          "note": "Preserving Fon, Yoruba, Bariba, Dendi linguistics and West African oral history."
+        },
+        {
+          "title": "World Bank Benin Cultural Resilience",
+          "url": "https://www.worldbank.org/en/country/benin",
+          "note": "Supporting artisan livelihoods and historic town preservation across southern Benin."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Benin civic & scholarly review",
+        "es": "Abierto a revisión cívica en Benin",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Benin"
+      },
+      "status": "review_open"
+    },
+    "world": {
+      "id": "ben-world",
+      "door": "world",
+      "icon": "lamp",
+      "doorTitle": {
+        "en": "Public Good",
+        "es": "Bien Público",
+        "ar": "الصالح العام"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Ganvié Lake Stilt Towns, Abomey Guilds & Songhaï Farms",
+        "es": "Palafitos de Ganvié, gremios de Abomey y granja Songhaï",
+        "ar": "بيوت غانفييه العائمة ونقابات أبومي ومزارع سونغهاي"
+      },
+      "chipTitle": {
+        "en": "Guard Lake Nokoué nurseries, mangroves & Pendjari",
+        "es": "Cuidar viveros de Nokoué, manglares y Pendjari",
+        "ar": "حماية حضانات بحيرة نوكوي والمانغروف ومحمية بنجاري"
+      },
+      "title": {
+        "en": "Lake Nokoué, Mangroves & Pendjari: living barrier",
+        "es": "Lago Nokoué, manglares y Pendjari: escudo vivo",
+        "ar": "بحيرة نوكوي والمانغروف وبنجاري: درع الماء والغابة"
+      },
+      "summary": {
+        "en": "Traditional Lake Nokoué branch fish-havens, Grand-Popo coastal mangroves, and northern Pendjari watersheds sustain Benin.",
+        "es": "Refugios pesqueros en el lago Nokoué, manglares en Grand-Popo y cuencas de Pendjari sostienen el país.",
+        "ar": "تحفظ مصائد أغصان بحيرة نوكوي ومانغروف غراند بوبو وأحواض بنجاري الشمالية توازنَ البيئة والمياه."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Restored lagoon mangroves, Ganvié sustainable acadja brush-parks, and protected community boreholes shield coast and savanna.",
+        "es": "Manglares restaurados, parques acadja sostenibles en Ganvié y pozos comunitarios resguardan costa y sabana.",
+        "ar": "يحمي استزراع المانغروف ومناطق الصيد المنظمة في غانفييه والآبار الآمنة الساحلَ والسافانا."
+      },
+      "shadowTag": "Dependence",
+      "binding": {
+        "primary": "infrastructure",
+        "secondary": "discernment",
+        "dependencyLabel": {
+          "en": "Lake Nokoué mangroves, coastal Grand-Popo dunes & safe rural wells",
+          "es": "Manglares de Nokoué, dunas costeras de Grand-Popo y pozos rurales seguros",
+          "ar": "مانغروف بحيرة نوكوي وكثبان غراند بوبو والآبار الريفية الآمنة"
+        },
+        "safeguardChecklistIdx": 1
+      },
+      "atlasRefs": [
+        "SC-14",
+        "SC-18"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto paddles past Ganvié stilts beside replanted red mangroves sheltering juvenile crab and mullet away from salty storm surges.",
+          "es": "Toto rema junto a los pilotes de Ganvié y manglares replantados que abrigan crías de cangrejo ante marejadas.",
+          "ar": "يجدف توتو قرب ركائز غانفييه وشتلات المانغروف الأحمر التي تحمي صغار السمك وتصد الموج."
+        },
+        "totoLine": {
+          "en": "Toto: Replanted mangroves calmed Nokoué waves.",
+          "es": "Toto: Manglares replantados calmaron olas en Nokoué.",
+          "ar": "توتو: هدأت أشجار المانغروف المجددة أمواجَ بحيرة نوكوي."
+        },
+        "transcript": {
+          "en": "Toto paddles past Ganvié stilts beside replanted red mangroves sheltering juvenile crab and mullet away from salty storm surges.",
+          "es": "Toto rema junto a los pilotes de Ganvié y manglares replantados que abrigan crías de cangrejo ante marejadas.",
+          "ar": "يجدف توتو قرب ركائز غانفييه وشتلات المانغروف الأحمر التي تحمي صغار السمك وتصد الموج."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Clearing coastal mangrove corridors and unregulated plastic dumping choke Lake Nokoué fish nurseries and heighten beach erosion.",
+          "es": "Talar manglares costeros y verter plásticos asfixia criaderos en Nokoué y acelera erosión en playas.",
+          "ar": "يخنق قطع المانغروف وتراكم النفايات مشاتلَ أسماك بحيرة نوكوي ويسرّع تآكل الشواطئ."
+        },
+        "transcript": {
+          "en": "Clearing coastal mangrove corridors and unregulated plastic dumping choke Lake Nokoué fish nurseries and heighten beach erosion.",
+          "es": "Talar manglares costeros y verter plásticos asfixia criaderos en Nokoué y acelera erosión en playas.",
+          "ar": "يخنق قطع المانغروف وتراكم النفايات مشاتلَ أسماك بحيرة نوكوي ويسرّع تآكل الشواطئ."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How can Benin harmonize Lake Nokoué aquaculture, coastal sand-dune protection, and northern Pendjari water tables?",
+          "es": "¿Cómo armoniza Benín pesca en lago Nokoué, dunas costeras y acuíferos del norte en Pendjari?",
+          "ar": "كيف توازن بنين بين مصائد بحيرة نوكوي وحماية الكثبان الساحلية ومياه حوض بنجاري؟"
+        },
+        "transcript": {
+          "en": "How can Benin harmonize Lake Nokoué aquaculture, coastal sand-dune protection, and northern Pendjari water tables?",
+          "es": "¿Cómo armoniza Benín pesca en lago Nokoué, dunas costeras y acuíferos del norte en Pendjari?",
+          "ar": "كيف توازن بنين بين مصائد بحيرة نوكوي وحماية الكثبان الساحلية ومياه حوض بنجاري؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Restore Mono-Grand-Popo coastal mangroves and enforce non-plastic spawning zones in Lake Nokoué.",
+              "es": "Restaurar manglares entre Mono y Grand-Popo y proteger zonas libres de plástico en el lago Nokoué.",
+              "ar": "استعادة مانغروف مونو وغراند بوبو وحماية مناطق تفريخ بحيرة نوكوي من النفايات."
+            },
+            "light": "Foresight",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Expand northern soil-bund water retention around Pendjari, Atacora hillsides, and village pastures.",
+              "es": "Ampliar diques de retención hídrica en laderas de Atacora y pasturas cercanas a Pendjari.",
+              "ar": "توسيع حواجز حفظ المياه في منحدرات أتاكورا ومراعي حوض بنجاري."
+            },
+            "light": "Capability",
+            "shadow": "Speed"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Publish water-quality and coastal flood maps openly via Abomey-Calavi and WHO clinic patrols.",
+              "es": "Publicar calidad de agua y mapas costeros abiertamente mediante uac.bj y vigilancia OMS.",
+              "ar": "نشر خرائط جودة المياه ومخاطر الساحل بشفافية عبر uac.bj وعيادات الصحة."
+            },
+            "light": "Wisdom",
+            "shadow": "Control"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Living mangrove belts from Grand-Popo to Lake Nokoué paired with Atacora bunds shield fisheries, wells, and beaches together.",
+          "es": "Cinturones vivos de manglar entre Grand-Popo y Nokoué con diques en Atacora protegen pesca y pozos.",
+          "ar": "يحمي حزام المانغروف من غراند بوبو إلى نوكوي مع حواجز أتاكورا المصايدَ والآبار والشواطئ."
+        },
+        "actionCardTitle": {
+          "en": "Follow UAC coastal science & WHO water bulletins",
+          "es": "Sigue ciencia costera UAC y agua segura OMS",
+          "ar": "تابع أبحاث الساحل بجامعة أبومي ومؤشرات المياه"
+        },
+        "actionCardStep": {
+          "en": "Track coastal resilience updates at worldbank.org/en/country/benin alongside safe water guidance on who.int/countries/ben and uac.bj.",
+          "es": "Consulta defensa costera en worldbank.org/en/country/benin junto a agua segura en who.int/countries/ben y uac.bj.",
+          "ar": "راقب مشاريع الصمود الساحلي لدى البنك الدولي وإرشادات المياه في who.int/countries/ben وuac.bj."
+        },
+        "pledgeLabel": {
+          "en": "I'll back Lake Nokoué mangroves & northern soil bunds",
+          "es": "Apoyaré manglares de Nokoué y diques de agua al norte",
+          "ar": "سأدعم مانغروف نوكوي وحواجز حفظ المياه شمالاً"
+        },
+        "transcript": {
+          "en": "Living mangrove belts from Grand-Popo to Lake Nokoué paired with Atacora bunds shield fisheries, wells, and beaches together.",
+          "es": "Cinturones vivos de manglar entre Grand-Popo y Nokoué con diques en Atacora protegen pesca y pozos.",
+          "ar": "يحمي حزام المانغروف من غراند بوبو إلى نوكوي مع حواجز أتاكورا المصايدَ والآبار والشواطئ."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Mono Biosphere mangrove replanting, Ganvié waste-free fishery councils, and northern well-protection committees run today.",
+          "es": "Reforestación de manglar en Mono, comités limpios en Ganvié y juntas de pozos operan activamente hoy.",
+          "ar": "تعمل مبادرات غرس مانغروف مونو ومجالس نظافة غانفييه ولجان حماية الآبار بنشاط اليوم."
+        },
+        "observedMetric": null,
+        "source": "World Bank Benin Coastal Program",
+        "sourceUrl": "https://www.worldbank.org/en/country/benin",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "World Bank Benin Coastal Program",
+          "url": "https://www.worldbank.org/en/country/benin",
+          "note": "Backing WACA coastal stabilization and mangrove restoration across southern Benin."
+        },
+        {
+          "title": "WHO Benin Safe Water",
+          "url": "https://www.who.int/countries/ben",
+          "note": "Monitoring community drinking-water hygiene across lake and savanna communes."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Benin civic & scholarly review",
+        "es": "Abierto a revisión cívica en Benin",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Benin"
+      },
+      "status": "review_open"
+    }
+  }
+}

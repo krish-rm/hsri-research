@@ -1,0 +1,971 @@
+{
+  "iso": "FRA",
+  "countryName": "France",
+  "countryTradition": {
+    "traditionLabel": {
+      "en": "Lumières Encyclopédie & CNIL",
+      "es": "Encyclopédie y derechos CNIL",
+      "ar": "موسوعة التنوير وحقوق سي إن آي إل"
+    },
+    "era": "living",
+    "originRegion": {
+      "en": "France",
+      "es": "Francia",
+      "ar": "فرنسا"
+    },
+    "originNote": {
+      "en": "France links the Lumières Encyclopédie ideal of explainable knowledge with CNIL digital freedoms, Etalab open code, and Inria science.",
+      "es": "Francia une la Encyclopédie ilustrada con los derechos digitales CNIL, el código abierto Etalab y la ciencia Inria.",
+      "ar": "تربط فرنسا تقليد الموسوعة التنويرية المعرفي مع حريات CNIL الرقمية وشفرات Etalab المفتوحة وبحوث Inria."
+    },
+    "sources": [
+      {
+        "title": "CNIL French Digital Rights Commission",
+        "url": "https://www.cnil.fr/",
+        "note": "Independent authority protecting personal autonomy, algorithmic fairness, and citizen recourse."
+      },
+      {
+        "title": "Code.gouv.fr French Public Source Code",
+        "url": "https://code.gouv.fr/",
+        "note": "Etalab mission publishing civic source code and open algorithmic tools across ministries."
+      }
+    ]
+  },
+  "domains": {
+    "mysteries": {
+      "id": "fra-mysteries",
+      "door": "mysteries",
+      "icon": "chalkboard",
+      "doorTitle": {
+        "en": "Open Problems",
+        "es": "Problemas Abiertos",
+        "ar": "مشكلات مفتوحة"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Lumières Encyclopédie & CNIL",
+        "es": "Encyclopédie y derechos CNIL",
+        "ar": "موسوعة التنوير وحقوق سي إن آي إل"
+      },
+      "chipTitle": {
+        "en": "Inspect automated models openly in the spirit of Diderot's plates",
+        "es": "Inspeccionar modelos al estilo de los planos ilustrados",
+        "ar": "فحص النماذج علناً بروح الشفافية العلمية"
+      },
+      "title": {
+        "en": "Inria & open reason: dissecting black boxes clearly",
+        "es": "Inria y razón abierta: abrir cajas negras",
+        "ar": "إينريا والعقل المفتوح: تفكيك الصناديق المغلقة"
+      },
+      "summary": {
+        "en": "Mathematical models accelerate diagnostics and translation across French labs — until opaque weights escape peer inspection.",
+        "es": "Modelos matemáticos aceleran diagnósticos y lenguaje — hasta que pesos cerrados eluden la revisión científica.",
+        "ar": "تسرّع النماذج الرياضية التشخيص والترجمة في المختبرات الفرنسية — حتى تفلت الأوزان المغلقة من الفحص."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "France sustains 360h resilience while public discernment sits at 57.3/100; open-source inspection anchors public rigor.",
+        "es": "Francia sostiene 360h autónomas y marca 57.3/100 en discernimiento; la inspección abierta refuerza rigor.",
+        "ar": "تمتلك فرنسا 360 ساعة صمود ويسجل التمحيص العام 57.3/100، ما يجعل الفحص المفتوح أساسياً."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "discernment",
+        "secondary": "governance",
+        "dependencyLabel": {
+          "en": "Open algorithmic source inspection and mathematical proof before deployment",
+          "es": "Inspección de código fuente y demostración abierta previa",
+          "ar": "فحص الشيفرة المصدرية والبرهان العلمي قبل التشغيل"
+        },
+        "safeguardChecklistIdx": 2
+      },
+      "atlasRefs": [
+        "SC-06",
+        "SC-14"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto diagrams every gear of a medical classifier like an Encyclopédie engraving so interns can spot every shortcut.",
+          "es": "Toto dibuja cada engranaje del clasificador médico como una lámina enciclopédica para detectar atajos.",
+          "ar": "يرسم توتو كل جزء من المصنف الطبي بوضوح موسوعي ليتمكن المتدربون من كشف أي اختصار خاطئ."
+        },
+        "totoLine": {
+          "en": "Toto: Model internals diagrammed openly.",
+          "es": "Toto: Mecanismo del modelo ilustrado.",
+          "ar": "توتو: آلية النموذج موضحة بالرسم."
+        },
+        "transcript": {
+          "en": "Toto diagrams every gear of a medical classifier like an Encyclopédie engraving so interns can spot every shortcut.",
+          "es": "Toto dibuja cada engranaje del clasificador médico como una lámina enciclopédica para detectar atajos.",
+          "ar": "يرسم توتو كل جزء من المصنف الطبي بوضوح موسوعي ليتمكن المتدربون من كشف أي اختصار خاطئ."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Proprietary chatbots answer university exams with sleek polish while hiding unverified citations underneath.",
+          "es": "Modelos privados responden trabajos con fluidez elegante ocultando citas sin sustento detrás.",
+          "ar": "تجيب النماذج المغلقة بطلاقة براقة وتخفي تحتها استشهادات غير محققة."
+        },
+        "transcript": {
+          "en": "Proprietary chatbots answer university exams with sleek polish while hiding unverified citations underneath.",
+          "es": "Modelos privados responden trabajos con fluidez elegante ocultando citas sin sustento detrás.",
+          "ar": "تجيب النماذج المغلقة بطلاقة براقة وتخفي تحتها استشهادات غير محققة."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How can French science uphold the Encyclopédie standard of visible mechanics?",
+          "es": "¿Cómo sostiene la ciencia francesa el ideal de mecanismos visibles?",
+          "ar": "كيف تحافظ العلوم الفرنسية على معيار الآلية المكشوفة القابلة للفحص؟"
+        },
+        "transcript": {
+          "en": "How can French science uphold the Encyclopédie standard of visible mechanics?",
+          "es": "¿Cómo sostiene la ciencia francesa el ideal de mecanismos visibles?",
+          "ar": "كيف تحافظ العلوم الفرنسية على معيار الآلية المكشوفة القابلة للفحص؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Release public models through open code.gouv.fr and Inria evaluation hubs.",
+              "es": "Publicar modelos públicos en code.gouv.fr e Inria.",
+              "ar": "نشر النماذج العامة عبر بوابات الشيفرة المفتوحة ومراكز إنريا."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Require trace links from every automated claim to real sources.",
+              "es": "Exigir trazabilidad hacia fuentes comprobadas.",
+              "ar": "إلزام ربط كل ادعاء آلي بمصادره الحقيقية الموثقة."
+            },
+            "light": "Wisdom",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Teach primary and lycées practical cross-checking habits early.",
+              "es": "Enseñar contraste crítico práctico desde escuelas y liceos.",
+              "ar": "تعليم مهارات التدقيق المقارن عملياً منذ المدارس."
+            },
+            "light": "Foresight",
+            "shadow": "Control"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Like Diderot's craft engravings, opening public code inside Inria and code.gouv.fr demystifies intelligence tools.",
+          "es": "Como los grabados de Diderot, abrir código en Inria y code.gouv.fr vuelve comprensible cada herramienta.",
+          "ar": "كما كشفت لوحات الموسوعة آليات الحرف، يزيل نشر الشيفرة المفتوحة الغموض عن الأدوات الذكية."
+        },
+        "actionCardTitle": {
+          "en": "Verify two independent sources behind an answer",
+          "es": "Contrasta dos fuentes independientes ante una respuesta",
+          "ar": "تحقق من مصدرين مستقلين خلف أي إجابة آلية"
+        },
+        "actionCardStep": {
+          "en": "Before citing a synthesized summary, check code.gouv.fr or the original institution notice directly.",
+          "es": "Antes de citar una síntesis automática, comprueba la institución o portal público original.",
+          "ar": "قبل اعتماد أي ملخص آلي، راجع المؤسسة أو الوثيقة الرسمية مباشرة."
+        },
+        "pledgeLabel": {
+          "en": "I'll open the hood on algorithmic claims",
+          "es": "Exigiré claridad de mecanismos bajo cada respuesta",
+          "ar": "سأتحقق من آلية كل ادعاء ومصدره"
+        },
+        "transcript": {
+          "en": "Like Diderot's craft engravings, opening public code inside Inria and code.gouv.fr demystifies intelligence tools.",
+          "es": "Como los grabados de Diderot, abrir código en Inria y code.gouv.fr vuelve comprensible cada herramienta.",
+          "ar": "كما كشفت لوحات الموسوعة آليات الحرف، يزيل نشر الشيفرة المفتوحة الغموض عن الأدوات الذكية."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "France maintains active open-source public algorithm missions via code.gouv.fr and Inria.",
+          "es": "Francia sostiene misiones activas de código público en code.gouv.fr e Inria.",
+          "ar": "تدير فرنسا برامج فاعلة للخوارزميات والشيفرات العامة المفتوحة اليوم."
+        },
+        "observedMetric": null,
+        "source": "Inria Research Commons",
+        "sourceUrl": "https://www.inria.fr/en",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "Inria Research Commons",
+          "url": "https://www.inria.fr/en",
+          "note": "French national research institute advancing formal verification and open AI software."
+        },
+        {
+          "title": "Code.gouv.fr Open Source Mission",
+          "url": "https://code.gouv.fr/",
+          "note": "Official French registry of public algorithmic software and open datasets."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for France civic & scholarly review",
+        "es": "Abierto a revisión cívica en France",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول France"
+      },
+      "status": "review_open"
+    },
+    "gadgets": {
+      "id": "fra-gadgets",
+      "door": "gadgets",
+      "icon": "pocket",
+      "doorTitle": {
+        "en": "Everyday Technologies",
+        "es": "Tecnologías Cotidianas",
+        "ar": "تقنيات يومية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Lumières Encyclopédie & CNIL",
+        "es": "Encyclopédie y derechos CNIL",
+        "ar": "موسوعة التنوير وحقوق سي إن آي إل"
+      },
+      "chipTitle": {
+        "en": "Keep TGV stations, pharmacies, and municipal counters working offline",
+        "es": "Estaciones, farmacias y ayuntamientos listos sin red",
+        "ar": "إبقاء المحطات والصيدليات والبلديات جاهزة دون اتصال"
+      },
+      "title": {
+        "en": "360h French continuity: local pharmacy & rail buffers",
+        "es": "Continuidad francesa: reservas de farmacia y red",
+        "ar": "صمود 360 ساعة: مخزون محلي للصيدليات والنقل"
+      },
+      "summary": {
+        "en": "Health cards and train ticketing glide through France — until distant data failures lock municipal kiosks out.",
+        "es": "Tarjetas sanitarias y trenes fluyen hoy — hasta que un fallo externo bloquea quioscos locales.",
+        "ar": "تسير البطاقات الصحية وتذاكر القطارات بسلاسة — حتى تعطل خوادم بعيدة الأكشاك المحلية."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "France holds a 360h (15-day) offline buffer, yet baseline digital infrastructure sits at 59.1/100 requiring rural resilience.",
+        "es": "Francia cuenta con 360h (15 días) autónomas, pero su base técnica marca 59.1/100.",
+        "ar": "تمتلك فرنسا 360 ساعة صمود، لكن بنيتها التقنية الأساسية تسجل 59.1/100 وتحتاج تقوية ريفية."
+      },
+      "shadowTag": "Dependence",
+      "binding": {
+        "primary": "infrastructure",
+        "secondary": "t_half",
+        "dependencyLabel": {
+          "en": "Signed smart-card caching in clinics and paper timetables inside train hubs",
+          "es": "Caché en tarjeta clínica y horarios físicos en estaciones",
+          "ar": "تخزين محلي في البطاقات الصحية وجداول ورقية بالمحطات"
+        },
+        "safeguardChecklistIdx": 1
+      },
+      "atlasRefs": [
+        "SC-19",
+        "SC-20"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto verifies a commune town hall printing verified birth extracts even when cross-regional fiber goes dark.",
+          "es": "Toto prueba un ayuntamiento capaz de emitir actas locales aun sin enlace de fibra nacional.",
+          "ar": "يتحقق توتو من بلدية تصدر مستخرجات رسمية محلياً حتى عند انقطاع الألياف الوطنية."
+        },
+        "totoLine": {
+          "en": "Toto: Town kiosk works standalone.",
+          "es": "Toto: Quiosco municipal autónomo.",
+          "ar": "توتو: مكتب البلدية يعمل باستقلالية."
+        },
+        "transcript": {
+          "en": "Toto verifies a commune town hall printing verified birth extracts even when cross-regional fiber goes dark.",
+          "es": "Toto prueba un ayuntamiento capaz de emitir actas locales aun sin enlace de fibra nacional.",
+          "ar": "يتحقق توتو من بلدية تصدر مستخرجات رسمية محلياً حتى عند انقطاع الألياف الوطنية."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Mandating app-only access locks older rural citizens out whenever mobile signals fade or updates fail.",
+          "es": "Exigir solo aplicación móvil excluye a mayores en zonas rurales cuando cae la cobertura.",
+          "ar": "يُقصي حصر الخدمات في التطبيقات سكان الأرياف وكبار السن عند ضعف الإشارة."
+        },
+        "transcript": {
+          "en": "Mandating app-only access locks older rural citizens out whenever mobile signals fade or updates fail.",
+          "es": "Exigir solo aplicación móvil excluye a mayores en zonas rurales cuando cae la cobertura.",
+          "ar": "يُقصي حصر الخدمات في التطبيقات سكان الأرياف وكبار السن عند ضعف الإشارة."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How should French daily tools bridge connectivity gaps across towns and stations?",
+          "es": "¿Cómo deben salvar cortes de red las herramientas cotidianas en Francia?",
+          "ar": "كيف تصمد الأدوات اليومية عند انقطاع الشبكة في البلدات والمحطات؟"
+        },
+        "transcript": {
+          "en": "How should French daily tools bridge connectivity gaps across towns and stations?",
+          "es": "¿Cómo deben salvar cortes de red las herramientas cotidianas en Francia?",
+          "ar": "كيف تصمد الأدوات اليومية عند انقطاع الشبكة في البلدات والمحطات؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Keep physical mairies counters open alongside digital FranceConnect portals.",
+              "es": "Mantener ventanillas municipales junto a portales digitales.",
+              "ar": "الإبقاء على شبابيك البلديات الحضورية بجانب البوابات الرقمية."
+            },
+            "light": "Fairness",
+            "shadow": "Control"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Equip rural pharmacies with offline encrypted patient medicine caches.",
+              "es": "Dotar farmacias rurales de historial médico cifrado sin red.",
+              "ar": "تزويد الصيدليات الريفية بسجلات دوائية مشفرة دون اتصال."
+            },
+            "light": "Capability",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Include printed emergency rail and health guides at every commune.",
+              "es": "Conservar guías impresas de tren y salud en cada comuna.",
+              "ar": "توفير أدلة قطار وصحة مطبوعة في كل بلدية."
+            },
+            "light": "Wisdom",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Preserving human counters and local caches across communes keeps national connectivity equitable when cables snap.",
+          "es": "Preservar ventanillas humanas y cachés locales protege la equidad cuando falla el cable.",
+          "ar": "يحفظ الجمع بين الشبابيك البشرية والتخزين المحلي العدالة عند انقطاع الكابلات."
+        },
+        "actionCardTitle": {
+          "en": "Keep paper health & transit info ready at home",
+          "es": "Ten datos médicos y rutas clave en papel en casa",
+          "ar": "احتفظ ببياناتك الصحية ومساراتك الهامة ورقياً"
+        },
+        "actionCardStep": {
+          "en": "Store your Vital card number, emergency pharmacy address, and local commune hotline offline.",
+          "es": "Guarda sin conexión tu número sanitario, farmacia de guardia y teléfono de alcaldía.",
+          "ar": "احفظ رقم التأمين الصحي وعنوان الصيدلية المناوبة وهاتف البلدية دون إنترنت."
+        },
+        "pledgeLabel": {
+          "en": "I'll pair digital convenience with local backups",
+          "es": "Combinaré comodidad digital con respaldo local",
+          "ar": "سأجمع بين السهولة الرقمية والنسخ المحلي البديل"
+        },
+        "transcript": {
+          "en": "Preserving human counters and local caches across communes keeps national connectivity equitable when cables snap.",
+          "es": "Preservar ventanillas humanas y cachés locales protege la equidad cuando falla el cable.",
+          "ar": "يحفظ الجمع بين الشبابيك البشرية والتخزين المحلي العدالة عند انقطاع الكابلات."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "France's national digital inclusion standards require human-accessible counters beside public portals.",
+          "es": "La política francesa de inclusión exige atención accesible junto a ventanillas digitales.",
+          "ar": "تشترط معايير الشمول الرقمي الفرنسية إبقاء بدائل بشرية بجانب الخدمات الإلكترونية."
+        },
+        "observedMetric": null,
+        "source": "CNIL Inclusive Digital Access",
+        "sourceUrl": "https://www.cnil.fr/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "CNIL Inclusive Digital Access",
+          "url": "https://www.cnil.fr/",
+          "note": "Guidance requiring human alternatives alongside automated citizen systems."
+        },
+        {
+          "title": "Code.gouv.fr Interoperable Tools",
+          "url": "https://code.gouv.fr/",
+          "note": "Open public infrastructure standards reducing vendor lock-in across communes."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for France civic & scholarly review",
+        "es": "Abierto a revisión cívica en France",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول France"
+      },
+      "status": "review_open"
+    },
+    "epic": {
+      "id": "fra-epic",
+      "door": "epic",
+      "icon": "eye",
+      "doorTitle": {
+        "en": "Transformative Powers",
+        "es": "Poderes Transformadores",
+        "ar": "قدرات تحولية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Lumières Encyclopédie & CNIL",
+        "es": "Encyclopédie y derechos CNIL",
+        "ar": "موسوعة التنوير وحقوق سي إن آي إل"
+      },
+      "chipTitle": {
+        "en": "Defend citizen appeal rights under automated CNIL protections",
+        "es": "Defender el derecho ciudadano a recurrir ante CNIL",
+        "ar": "حماية حق الاعتراض البشري برعاية سي إن آي إل"
+      },
+      "title": {
+        "en": "CNIL algorithmic recourse: citizen shield in automation",
+        "es": "Recurso CNIL: escudo ciudadano ante el algoritmo",
+        "ar": "درع المواطن: حق الطعن والرقابة على القرارات الآلية"
+      },
+      "summary": {
+        "en": "Automated scoring screens university places, tax audits, and benefit claims — testing whether human appeal stays real.",
+        "es": "Sistemas evalúan ayudas, impuestos y admisiones — probando si la revisión humana sigue siendo accesible y real.",
+        "ar": "تفرز الخوارزميات الملفات الضريبية والمنح والقبول — ما يختبر بقاء حق التظلم البشري حقيقياً."
+      },
+      "honestyLabel": "Possible soon",
+      "honestyNote": {
+        "en": "France clears offline duration (360h), yet governance (64.6) and economic cushion (21/100) call for clearer citizen protections.",
+        "es": "Francia supera 360h autónomas, pero gobernanza (64.6) y colchón laboral (21/100) requieren más resguardo.",
+        "ar": "تتجاوز فرنسا 360 ساعة صمود، لكن الحوكمة (64.6) والوسادة الاقتصادية (21/100) تتطلبان حماية أوضح."
+      },
+      "shadowTag": "Control",
+      "binding": {
+        "primary": "governance",
+        "secondary": "p8_post_labor",
+        "dependencyLabel": {
+          "en": "Mandatory human review of automated public decisions plus worker transition funds",
+          "es": "Revisión humana obligatoria y fondos de reconversión justa",
+          "ar": "مراجعة بشرية إلزامية للقرارات العامة وصناديق انتقال وظيفي"
+        },
+        "safeguardChecklistIdx": 3
+      },
+      "atlasRefs": [
+        "SC-09",
+        "SC-12"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto checks an administrative letter showing in plain French why a formula flagged a pension file and who can overturn it.",
+          "es": "Toto revisa una carta que explica en francés claro por qué un cálculo marcó una pensión y cómo apelar.",
+          "ar": "يفحص توتو إشعاراً يشرح بلغة واضحة سبب مراجعة ملف تقاعد ومن الجهة البشرية القادرة على تعديله."
+        },
+        "totoLine": {
+          "en": "Toto: Human appeal channel clearly open.",
+          "es": "Toto: Vía de recurso humano abierta.",
+          "ar": "توتو: قناة التظلم البشري مفتوحة بوضوح."
+        },
+        "transcript": {
+          "en": "Toto checks an administrative letter showing in plain French why a formula flagged a pension file and who can overturn it.",
+          "es": "Toto revisa una carta que explica en francés claro por qué un cálculo marcó una pensión y cómo apelar.",
+          "ar": "يفحص توتو إشعاراً يشرح بلغة واضحة سبب مراجعة ملف تقاعد ومن الجهة البشرية القادرة على تعديله."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Automated rejections drop into citizen portals with no phone line, leaving people disputing an unreachable score.",
+          "es": "Denegaciones automáticas aparecen sin teléfono de contacto y dejan al ciudadano frente a un muro frío.",
+          "ar": "تظهر قرارات الرفض الآلي في المنصة دون هاتف تواصل فتترك المواطن أمام رقم صامت."
+        },
+        "transcript": {
+          "en": "Automated rejections drop into citizen portals with no phone line, leaving people disputing an unreachable score.",
+          "es": "Denegaciones automáticas aparecen sin teléfono de contacto y dejan al ciudadano frente a un muro frío.",
+          "ar": "تظهر قرارات الرفض الآلي في المنصة دون هاتف تواصل فتترك المواطن أمام رقم صامت."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How should French law balance administrative speed with human dignity and livelihoods?",
+          "es": "¿Cómo equilibrar agilidad administrativa, dignidad humana y empleo en Francia?",
+          "ar": "كيف يوازن القانون الفرنسي بين سرعة الإدارة وكرامة المواطن ومعيشته؟"
+        },
+        "transcript": {
+          "en": "How should French law balance administrative speed with human dignity and livelihoods?",
+          "es": "¿Cómo equilibrar agilidad administrativa, dignidad humana y empleo en Francia?",
+          "ar": "كيف يوازن القانون الفرنسي بين سرعة الإدارة وكرامة المواطن ومعيشته؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Enforce CNIL human-intervention rights on every public benefit score.",
+              "es": "Garantizar derecho CNIL de intervención humana en cada prestación.",
+              "ar": "تطبيق حق التدخل البشري الصارم على كل تقييم خدمة عامة."
+            },
+            "light": "Fairness",
+            "shadow": "Control"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Publish source logic for state prioritization software on code.gouv.fr.",
+              "es": "Publicar la lógica de prioridad estatal en code.gouv.fr.",
+              "ar": "نشر منطق برمجيات الأولوية الحكومية علناً للعموم."
+            },
+            "light": "Clarity",
+            "shadow": "Power"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Fund sector training boards when automation reshapes service work.",
+              "es": "Financiar fondos sectoriales de reconversión ante cambios rápidos.",
+              "ar": "تمويل صناديق تدريب قطاعية عند تحول الوظائف الإدارية."
+            },
+            "light": "Capability",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Enforceable recourse under CNIL and visible source code on code.gouv.fr make automation answer to citizens rather than override them.",
+          "es": "Recurso efectivo ante CNIL y código abierto someten el cálculo al ciudadano y no al revés.",
+          "ar": "يجعل التظلم الحقيقي والشيفرة المفتوحة الأتمتة خادمة لحقوق المواطن لا حاكمة عليه."
+        },
+        "actionCardTitle": {
+          "en": "Learn your right to request human explanation",
+          "es": "Conoce tu derecho a pedir explicación humana",
+          "ar": "تعرّف على حقك في طلب تفسير بشري"
+        },
+        "actionCardStep": {
+          "en": "Check CNIL's citizen guides on challenging automated scoring and requesting human review of decisions.",
+          "es": "Consulta las guías ciudadanas de CNIL para pedir explicación y revisión humana ante un sistema.",
+          "ar": "اطلع على أدلة سي إن آي إل حول حق طلب التفسير والمراجعة البشرية للقرارات الآلية."
+        },
+        "pledgeLabel": {
+          "en": "I'll insist on real human appeal rights",
+          "es": "Exigiré derecho real de apelación humana",
+          "ar": "سأتمسك بحق المراجعة البشرية الفعلية"
+        },
+        "transcript": {
+          "en": "Enforceable recourse under CNIL and visible source code on code.gouv.fr make automation answer to citizens rather than override them.",
+          "es": "Recurso efectivo ante CNIL y código abierto someten el cálculo al ciudadano y no al revés.",
+          "ar": "يجعل التظلم الحقيقي والشيفرة المفتوحة الأتمتة خادمة لحقوق المواطن لا حاكمة عليه."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Possible soon",
+        "reason": {
+          "en": "France's CNIL enforces statutory citizen rights against solely automated legal and public decisions today.",
+          "es": "La CNIL aplica hoy garantías legales frente a decisiones íntegramente automatizadas en Francia.",
+          "ar": "تطبق هيئة CNIL اليوم حقوقاً قانونية تمنع حسم القرارات المصيرية آلياً دون مراجعة بشرية."
+        },
+        "observedMetric": null,
+        "source": "CNIL Algorithmic Accountability Rules",
+        "sourceUrl": "https://www.cnil.fr/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "CNIL Algorithmic Accountability Rules",
+          "url": "https://www.cnil.fr/",
+          "note": "French statutory protections ensuring human recourse in automated scoring."
+        },
+        {
+          "title": "Code.gouv.fr State Software Registry",
+          "url": "https://code.gouv.fr/",
+          "note": "Open source transparency for public-interest decision systems."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for France civic & scholarly review",
+        "es": "Abierto a revisión cívica en France",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول France"
+      },
+      "status": "review_open"
+    },
+    "movie": {
+      "id": "fra-movie",
+      "door": "movie",
+      "icon": "frame",
+      "doorTitle": {
+        "en": "Culture & Creativity",
+        "es": "Cultura y Creatividad",
+        "ar": "الثقافة والإبداع"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Lumières Encyclopédie & CNIL",
+        "es": "Encyclopédie y derechos CNIL",
+        "ar": "موسوعة التنوير وحقوق سي إن آي إل"
+      },
+      "chipTitle": {
+        "en": "Anchor BnF and regional audiovisual heritage against synthetic mimicry",
+        "es": "Anclar el archivo BnF ante copias sintéticas",
+        "ar": "ترسيخ أرشيف المكتبة الوطنية أمام التقليد الآلي"
+      },
+      "title": {
+        "en": "BnF & Gallica heritage: signed memory across tongues",
+        "es": "Memoria BnF: archivo verificado y lenguas locales",
+        "ar": "ذاكرة المكتبة الوطنية: توثيق موثق للتراث واللغات"
+      },
+      "summary": {
+        "en": "Deep synthesis imitates classic French cinema and prose in seconds — blurring BnF heritage against artificial pastiches.",
+        "es": "Modelos imitan cine clásico y literatura en segundos — difuminando la línea con el patrimonio de la BnF.",
+        "ar": "تحاكي النماذج السينما الفرنسية الكلاسيكية والأدب في ثوانٍ — فتخلط المقلد بأرشيف المكتبة الوطنية."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Bibliothèque nationale de France stewards vast digitized manuscripts while discernment (57.3/100) calls for source habits.",
+        "es": "La BnF custodia manuscritos esenciales; el discernimiento público (57.3/100) pide cultura verificadora.",
+        "ar": "ترعى المكتبة الوطنية الفرنسية ملايين المخطوطات، ويدعو مؤشر التمحيص (57.3) لتعزيز التحقق."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "discernment",
+        "secondary": "governance",
+        "dependencyLabel": {
+          "en": "Verifiable BnF bibliographic attribution and creator consent standards",
+          "es": "Atribución bibliográfica BnF y consentimiento claro de autores",
+          "ar": "توثيق مرجعي متصل بالمكتبة الوطنية وحقوق المبدعين"
+        },
+        "safeguardChecklistIdx": 2
+      },
+      "atlasRefs": [
+        "SC-17",
+        "SC-18"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto links a classroom film clip cleanly to its verified Bibliothèque nationale de France production sheet.",
+          "es": "Toto vincula un fragmento escolar directamente a la ficha original de la Bibliothèque nationale de France.",
+          "ar": "يربط توتو مقطع فيلم دراسياً مباشرة ببطاقة الإنتاج الموثقة في المكتبة الوطنية."
+        },
+        "totoLine": {
+          "en": "Toto: Provenance verified back to BnF.",
+          "es": "Toto: Origen verificado en la BnF.",
+          "ar": "توتو: الأصل موثق في المكتبة الوطنية."
+        },
+        "transcript": {
+          "en": "Toto links a classroom film clip cleanly to its verified Bibliothèque nationale de France production sheet.",
+          "es": "Toto vincula un fragmento escolar directamente a la ficha original de la Bibliothèque nationale de France.",
+          "ar": "يربط توتو مقطع فيلم دراسياً مباشرة ببطاقة الإنتاج الموثقة في المكتبة الوطنية."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Unsourced chatbots invent nonexistent quotes from Enlightenment thinkers, polluting homework and civic debate.",
+          "es": "Chatbots inventan citas inexistentes de pensadores ilustrados y confunden aulas y debates públicos.",
+          "ar": "تختلق روبوتات الدردشة اقتباسات وهمية من فلاسفة التنوير فتضلل الطلبة والنقاش العام."
+        },
+        "transcript": {
+          "en": "Unsourced chatbots invent nonexistent quotes from Enlightenment thinkers, polluting homework and civic debate.",
+          "es": "Chatbots inventan citas inexistentes de pensadores ilustrados y confunden aulas y debates públicos.",
+          "ar": "تختلق روبوتات الدردشة اقتباسات وهمية من فلاسفة التنوير فتضلل الطلبة والنقاش العام."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How should French libraries defend literary truth and living regional tongues?",
+          "es": "¿Cómo defienden las bibliotecas la verdad literaria y las lenguas regionales?",
+          "ar": "كيف تدافع المكتبات الفرنسية عن صدق المصادر واللغات المحلية الحية؟"
+        },
+        "transcript": {
+          "en": "How should French libraries defend literary truth and living regional tongues?",
+          "es": "¿Cómo defienden las bibliotecas la verdad literaria y las lenguas regionales?",
+          "ar": "كيف تدافع المكتبات الفرنسية عن صدق المصادر واللغات المحلية الحية؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Bind public history bots solely to verified BnF archival editions.",
+              "es": "Anclar asistentes históricos solo a ediciones verificadas BnF.",
+              "ar": "قصر مراجع المساعدات التاريخية على طبعات المكتبة الوطنية الموثقة."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Archive regional Occitan, Breton, and overseas archives offline.",
+              "es": "Preservar acervos occitanos, bretones y de ultramar sin conexión.",
+              "ar": "حفظ أرشيفات الأوكسيتان والبريتون وأقاليم ما وراء البحار دون اتصال."
+            },
+            "light": "Wisdom",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Protect transparent attribution and author licensing via CNIL norms.",
+              "es": "Garantizar atribución y licencias justas de autores.",
+              "ar": "حماية الإسناد العادل وتراخيص المؤلفين والفنانين."
+            },
+            "light": "Fairness",
+            "shadow": "Power"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Linking education back to real Bibliothèque nationale shelves turns curiosity into verifiable reading rather than plausible fiction.",
+          "es": "Volver a los fondos de la BnF convierte la curiosidad en lectura comprobable y no en ficción verosímil.",
+          "ar": "يُعيد الربط برفوف المكتبة الوطنية الفضول إلى القراءة الموثقة لا الاختلاق المقنع."
+        },
+        "actionCardTitle": {
+          "en": "Verify a literary quote in the BnF catalog",
+          "es": "Comprueba una cita literaria en el catálogo BnF",
+          "ar": "تحقق من اقتباس أدبي في فهرس المكتبة الوطنية"
+        },
+        "actionCardStep": {
+          "en": "Check one Enlightenment or regional proverb quote directly inside bnf.fr before sharing it online.",
+          "es": "Busca una cita clásica directamente en bnf.fr antes de reenviarla en clase o redes.",
+          "ar": "ابحث عن أي اقتباس تراثي في موقع bnf.fr قبل مشاركته."
+        },
+        "pledgeLabel": {
+          "en": "I'll verify archival provenance before sharing",
+          "es": "Comprobaré fuentes BnF antes de citar",
+          "ar": "سأتحقق من الأصل الأرشيفي قبل المشاركة"
+        },
+        "transcript": {
+          "en": "Linking education back to real Bibliothèque nationale shelves turns curiosity into verifiable reading rather than plausible fiction.",
+          "es": "Volver a los fondos de la BnF convierte la curiosidad en lectura comprobable y no en ficción verosímil.",
+          "ar": "يُعيد الربط برفوف المكتبة الوطنية الفضول إلى القراءة الموثقة لا الاختلاق المقنع."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "The Bibliothèque nationale de France maintains public digital catalogs safeguarding printed and audiovisual heritage today.",
+          "es": "La BnF ofrece catálogos digitales públicos para custodiar prensa, libros y cine hoy.",
+          "ar": "تدير المكتبة الوطنية الفرنسية فهارس رقمية مفتوحة لحفظ التراث المطبوع والسمعي البصري اليوم."
+        },
+        "observedMetric": null,
+        "source": "Bibliothèque nationale de France (BnF)",
+        "sourceUrl": "https://www.bnf.fr/en",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "Bibliothèque nationale de France (BnF)",
+          "url": "https://www.bnf.fr/en",
+          "note": "National institution safeguarding legal deposits and digital cultural collections."
+        },
+        {
+          "title": "CNIL Cultural Data Protections",
+          "url": "https://www.cnil.fr/",
+          "note": "Standards on ethical data reuse and copyright-respecting training practices."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for France civic & scholarly review",
+        "es": "Abierto a revisión cívica en France",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول France"
+      },
+      "status": "review_open"
+    },
+    "world": {
+      "id": "fra-world",
+      "door": "world",
+      "icon": "lamp",
+      "doorTitle": {
+        "en": "Public Good",
+        "es": "Bien Público",
+        "ar": "الصالح العام"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Lumières Encyclopédie & CNIL",
+        "es": "Encyclopédie y derechos CNIL",
+        "ar": "موسوعة التنوير وحقوق سي إن آي إل"
+      },
+      "chipTitle": {
+        "en": "Keep public transit, rivers, and electricity accountable to…",
+        "es": "Mantener transporte, ríos y luz bajo control público",
+        "ar": "إبقاء النقل والأنهار والكهرباء تحت المساءلة العامة"
+      },
+      "title": {
+        "en": "French service public: rivers, grids & fair dispatch",
+        "es": "Service public francés: ríos, red y control civil",
+        "ar": "الخدمة العامة الفرنسية: إدارة شفافة للشبكات"
+      },
+      "summary": {
+        "en": "Automated forecasting optimizes hydropower locks and nuclear load balance — until opaque dispatch models hide safety margins.",
+        "es": "Sistemas optimizan esclusas hidroeléctricas y carga de red — hasta que modelos cerrados ocultan márgenes reales.",
+        "ar": "تحسّن الأنظمة تشغيل السدود وتوازن الشبكة — حتى تحجب النماذج المغلقة هوامش الأمان الحقيقية."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "France combines 360h offline continuity with code.gouv.fr open engineering; public infrastructure (59.1/100) still needs modernization.",
+        "es": "Francia une 360h autónomas y código abierto, pero su infraestructura (59.1/100) pide refuerzo.",
+        "ar": "تجمع فرنسا 360 ساعة صمود والشيفرة المفتوحة، لكن بنيتها (59.1/100) تحتاج تحديثاً وموثوقية."
+      },
+      "shadowTag": "Power",
+      "binding": {
+        "primary": "governance",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "Auditable public dispatch software across rail, river locks, and power",
+          "es": "Software público auditable en trenes, ríos y electricidad",
+          "ar": "برمجيات تشغيل قابلة للتدقيق في القطارات والسدود والكهرباء"
+        },
+        "safeguardChecklistIdx": 3
+      },
+      "atlasRefs": [
+        "SC-19",
+        "SC-21"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto verifies Rhône floodgate thresholds running on open, inspectable public code under prefecture watch.",
+          "es": "Toto verifica compuertas del Ródano con código público abierto bajo supervisión de la prefectura.",
+          "ar": "يتحقق توتو من بوابات نهر الرون العاملة بشيفرة مفتوحة قابلة للفحص بإشراف المحافظة."
+        },
+        "totoLine": {
+          "en": "Toto: Open flood rules inspected cleanly.",
+          "es": "Toto: Reglas fluviales inspeccionadas.",
+          "ar": "توتو: قواعد السدود المفتوحة مفحوصة بدقة."
+        },
+        "transcript": {
+          "en": "Toto verifies Rhône floodgate thresholds running on open, inspectable public code under prefecture watch.",
+          "es": "Toto verifica compuertas del Ródano con código público abierto bajo supervisión de la prefectura.",
+          "ar": "يتحقق توتو من بوابات نهر الرون العاملة بشيفرة مفتوحة قابلة للفحص بإشراف المحافظة."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Vendors sell proprietary optimization suites for water and transit without letting municipal engineers inspect override rules.",
+          "es": "Proveedores venden software opaco para agua y tren sin dejar revisar excepciones de emergencia.",
+          "ar": "تبيع شركات برمجيات مغلقة لإدارة المياه والنقل دون السماح لمهندسي البلدية بفحص قواعد الطوارئ."
+        },
+        "transcript": {
+          "en": "Vendors sell proprietary optimization suites for water and transit without letting municipal engineers inspect override rules.",
+          "es": "Proveedores venden software opaco para agua y tren sin dejar revisar excepciones de emergencia.",
+          "ar": "تبيع شركات برمجيات مغلقة لإدارة المياه والنقل دون السماح لمهندسي البلدية بفحص قواعد الطوارئ."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How does the French Service Public ethos govern critical automation?",
+          "es": "¿Cómo gobierna el ideal de Service Public la automatización crítica?",
+          "ar": "كيف يحكم مبدأ المرفق العام الفرنسي أتمتة البنية التحتية الحساسة؟"
+        },
+        "transcript": {
+          "en": "How does the French Service Public ethos govern critical automation?",
+          "es": "¿Cómo gobierna el ideal de Service Public la automatización crítica?",
+          "ar": "كيف يحكم مبدأ المرفق العام الفرنسي أتمتة البنية التحتية الحساسة؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Audit high-impact water, health, and transit tools publicly via code.gouv.fr.",
+              "es": "Auditar código de agua, salud y transporte en code.gouv.fr.",
+              "ar": "تدقيق برمجيات المياه والصحة والنقل عبر بوابة الشيفرة العامة."
+            },
+            "light": "Clarity",
+            "shadow": "Power"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Maintain physical operator drills for every major river basin.",
+              "es": "Sostener simulacros físicos anuales en cada cuenca fluvial.",
+              "ar": "الحفاظ على تدريبات تشغيل يدوية في كل حوض نهري."
+            },
+            "light": "Capability",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Preserve CNIL human command accountability over emergency shutoffs.",
+              "es": "Conservar responsabilidad humana CNIL en cortes críticos.",
+              "ar": "إبقاء المسؤولية البشرية الواضحة فوق أوامر الفصل الطارئة."
+            },
+            "light": "Fairness",
+            "shadow": "Control"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Combining open public source inspection with trained local operators protects French public services when grids strain.",
+          "es": "Unir auditoría de código abierto con operadores locales protege el service public en crisis.",
+          "ar": "يحمي الجمع بين فحص الشيفرة المفتوحة والفرق المحلية المرافق العامة عند اشتداد الأزمات."
+        },
+        "actionCardTitle": {
+          "en": "Inspect an open public digital tool used by citizens",
+          "es": "Revisa una herramienta pública abierta en code.gouv.fr",
+          "ar": "تعرّف على أداة عامة مفتوحة المصدر"
+        },
+        "actionCardStep": {
+          "en": "Browse code.gouv.fr to see how open public software lets engineers and citizens verify everyday systems.",
+          "es": "Visita code.gouv.fr y descubre cómo el código público abierto permite verificar servicios diarios.",
+          "ar": "تصفح code.gouv.fr لترى كيف يتيح المصدر المفتوح مراجعة الأنظمة العامة."
+        },
+        "pledgeLabel": {
+          "en": "I'll back open, auditable public utilities",
+          "es": "Apoyaré servicios públicos con código abierto",
+          "ar": "سأدعم مرافق عامة بشيفرات شفافة وقابلة للتدقيق"
+        },
+        "transcript": {
+          "en": "Combining open public source inspection with trained local operators protects French public services when grids strain.",
+          "es": "Unir auditoría de código abierto con operadores locales protege el service public en crisis.",
+          "ar": "يحمي الجمع بين فحص الشيفرة المفتوحة والفرق المحلية المرافق العامة عند اشتداد الأزمات."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Etalab's code.gouv.fr and Inria exemplify active French leadership in verifiable public-interest software today.",
+          "es": "Etalab y code.gouv.fr muestran liderazgo activo en software público transparente hoy.",
+          "ar": "تجسد بوابة code.gouv.fr ومعهد إنريا ريادة فرنسية حية في برمجيات المصلحة العامة اليوم."
+        },
+        "observedMetric": null,
+        "source": "Code.gouv.fr French Public Code Portal",
+        "sourceUrl": "https://code.gouv.fr/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "Code.gouv.fr French Public Code Portal",
+          "url": "https://code.gouv.fr/",
+          "note": "Registry opening public-sector algorithms and data infrastructure to civic audit."
+        },
+        {
+          "title": "Inria Verification & Critical Systems",
+          "url": "https://www.inria.fr/en",
+          "note": "Public computer science advancing reliable software for transport and energy."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for France civic & scholarly review",
+        "es": "Abierto a revisión cívica en France",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول France"
+      },
+      "status": "review_open"
+    }
+  }
+}

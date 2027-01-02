@@ -1,0 +1,971 @@
+{
+  "iso": "FIN",
+  "countryName": "Finland",
+  "countryTradition": {
+    "traditionLabel": {
+      "en": "Sisu & Huoltovarmuus Supply",
+      "es": "Sisu y suministro Huoltovarmuus",
+      "ar": "صمود سيسو وأمن الإمداد"
+    },
+    "era": "living",
+    "originRegion": {
+      "en": "Finland",
+      "es": "Finlandia",
+      "ar": "فنلندا"
+    },
+    "originNote": {
+      "en": "Finland pairs calm endurance (sisu) with Huoltovarmuus strategic reserves, public library media literacy, and the 72-hour household standard.",
+      "es": "Finlandia une temple (sisu) con reservas Huoltovarmuus, alfabetización en bibliotecas y la regla de 72 horas.",
+      "ar": "تجمع فنلندا بين المثابرة الهادئة والاحتياطيات الاستراتيجية ومحو الأمية في المكتبات ومعيار 72 ساعة."
+    },
+    "sources": [
+      {
+        "title": "National Emergency Supply Agency (NESA / Huoltovarmuuskeskus)",
+        "url": "https://www.huoltovarmuuskeskus.fi/en",
+        "note": "Maintains Finland's physical grain, fuel, medical, and grid reserve corridors."
+      },
+      {
+        "title": "Suomi.fi Citizen Preparedness Guide",
+        "url": "https://www.suomi.fi/etusivu",
+        "note": "Publishes the national 72-hour offline household readiness guidelines."
+      }
+    ]
+  },
+  "domains": {
+    "mysteries": {
+      "id": "fin-mysteries",
+      "door": "mysteries",
+      "icon": "chalkboard",
+      "doorTitle": {
+        "en": "Open Problems",
+        "es": "Problemas Abiertos",
+        "ar": "مشكلات مفتوحة"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Sisu & Huoltovarmuus Supply",
+        "es": "Sisu y suministro Huoltovarmuus",
+        "ar": "صمود سيسو وأمن الإمداد"
+      },
+      "chipTitle": {
+        "en": "Track boreal snowmelt and bog carbon with open field checks",
+        "es": "Medir deshielo boreal y turberas con control humano",
+        "ar": "رصد ذوبان الجليد والكربون الشمالي بفحص ميداني"
+      },
+      "title": {
+        "en": "Boreal peatland carbon: models grounded in field cores",
+        "es": "Turberas boreales: modelos anclados en muestras reales",
+        "ar": "خث الشمال: نماذج مناخية موثقة بالعينات"
+      },
+      "summary": {
+        "en": "Climate models chart every marsh overnight — until researchers stop verifying snowpack depth by hand.",
+        "es": "Los modelos mapean cada turbera — hasta olvidar la medición manual de nieve.",
+        "ar": "ترسم النماذج المستنقعات ليلاً — حتى يتوقف الباحثون عن قياس الثلوج يدوياً."
+      },
+      "honestyLabel": "Possible soon",
+      "honestyNote": {
+        "en": "Satellite and weather AI track snowpack daily; deep peat chemistry still requires manual soil cores.",
+        "es": "Satélites miden nieve hoy; la química profunda del suelo aún exige muestreo físico.",
+        "ar": "ترصد الأقمار الثلوج اليوم، لكن كيمياء التربة العميقة تتطلب عينات ميدانية."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "discernment",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "Public capacity to verify ecological forecasts against local sensor stations",
+          "es": "Capacidad de auditar pronósticos ecológicos frente a estaciones reales",
+          "ar": "قدرة الجمهور على تدقيق التوقعات البيئية عبر المحطات المحلية"
+        },
+        "safeguardChecklistIdx": 2
+      },
+      "atlasRefs": [
+        "SC-06",
+        "SC-20"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto blends winter snow gauges with satellite frost lines across Lapland, showing spring flood paths weeks ahead.",
+          "es": "Toto combina medidores invernales y satélites en Laponia para anticipar deshielos semanas antes.",
+          "ar": "يدمج توتو مقاييس الثلوج والأقمار في لابلاند للتنبؤ بفيضانات الربيع مبكراً."
+        },
+        "totoLine": {
+          "en": "Toto: Boreal thaw mapped.",
+          "es": "Toto: Deshielo boreal trazado.",
+          "ar": "توتو: رُسم ذوبان الشمال."
+        },
+        "transcript": {
+          "en": "Toto blends winter snow gauges with satellite frost lines across Lapland, showing spring flood paths weeks ahead.",
+          "es": "Toto combina medidores invernales y satélites en Laponia para anticipar deshielos semanas antes.",
+          "ar": "يدمج توتو مقاييس الثلوج والأقمار في لابلاند للتنبؤ بفيضانات الربيع مبكراً."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "When automated snow models smooth away anomalies, young field teams skip checking frozen bog cores directly.",
+          "es": "Al suavizar anomalías en pantalla, los equipos dejan de tomar muestras directas en campo.",
+          "ar": "عندما تمسح النماذج الفروق الدقيقة، تهمل الفرق أخذ عينات التربة المتجمدة مباشرة."
+        },
+        "transcript": {
+          "en": "When automated snow models smooth away anomalies, young field teams skip checking frozen bog cores directly.",
+          "es": "Al suavizar anomalías en pantalla, los equipos dejan de tomar muestras directas en campo.",
+          "ar": "عندما تمسح النماذج الفروق الدقيقة، تهمل الفرق أخذ عينات التربة المتجمدة مباشرة."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do climate models stay faithful to real boreal winters?",
+          "es": "¿Cómo mantener fieles los modelos climáticos al invierno real?",
+          "ar": "كيف تبقى نماذج المناخ وفية لشتاء الشمال الحقيقي؟"
+        },
+        "transcript": {
+          "en": "How do climate models stay faithful to real boreal winters?",
+          "es": "¿Cómo mantener fieles los modelos climáticos al invierno real?",
+          "ar": "كيف تبقى نماذج المناخ وفية لشتاء الشمال الحقيقي؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Keep open FMI station data alongside every automated contour map.",
+              "es": "Publicar datos crudos de FMI junto a cada mapa automático.",
+              "ar": "إبقاء بيانات الأرصاد الخام مفتوحة بجانب كل خريطة آلية."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Require physical soil core sampling each spring across regions.",
+              "es": "Exigir muestreo físico de suelos cada primavera.",
+              "ar": "إلزام أخذ عينات تربة ميدانية كل ربيع."
+            },
+            "light": "Capability",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Let local municipalities verify flood forecasts before road closures.",
+              "es": "Permitir a municipios validar alertas antes de cortar vías.",
+              "ar": "تمكين البلديات من تدقيق التحذيرات قبل إغلاق الطرق."
+            },
+            "light": "Foresight",
+            "shadow": "Control"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Finnish meteorological science publishes open station logs so foresters and municipal crews always verify forecasts locally.",
+          "es": "La meteorología finlandesa publica registros abiertos para que municipios validen cada aviso.",
+          "ar": "تنشر الأرصاد الفنلندية سجلات المحطات علناً لتدقيق التوقعات محلياً."
+        },
+        "actionCardTitle": {
+          "en": "Compare weather summaries with raw local station readings",
+          "es": "Compara resúmenes del clima con datos de estación",
+          "ar": "قارن ملخصات الطقس بقراءات المحطة المحلية"
+        },
+        "actionCardStep": {
+          "en": "Check one open meteorological station log directly before relying on an automated weekly alert.",
+          "es": "Consulta directamente una estación meteorológica abierta antes de guiarte por alertas automáticas.",
+          "ar": "راجع سجل محطة أرصاد مفتوحة مباشرة قبل الاعتماد على تنبيه آلي."
+        },
+        "pledgeLabel": {
+          "en": "I'll verify forecasts with raw station data",
+          "es": "Contrastaré pronósticos con datos directos",
+          "ar": "سأتحقق من التوقعات بالبيانات المباشرة"
+        },
+        "transcript": {
+          "en": "Finnish meteorological science publishes open station logs so foresters and municipal crews always verify forecasts locally.",
+          "es": "La meteorología finlandesa publica registros abiertos para que municipios validen cada aviso.",
+          "ar": "تنشر الأرصاد الفنلندية سجلات المحطات علناً لتدقيق التوقعات محلياً."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Possible soon",
+        "reason": {
+          "en": "FMI operates live weather networks today; pairing models with soil sampling protects accuracy.",
+          "es": "FMI opera redes en vivo hoy; unir modelos con muestreo físico cuida el rigor.",
+          "ar": "تعمل شبكات الأرصاد اليوم، والربط بالعينات الميدانية يحمي الدقة."
+        },
+        "observedMetric": null,
+        "source": "Finnish Meteorological Institute (FMI)",
+        "sourceUrl": "https://en.ilmatieteenlaitos.fi/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "Finnish Meteorological Institute (FMI)",
+          "url": "https://en.ilmatieteenlaitos.fi/",
+          "note": "Maintains open Arctic and boreal weather, ice, and climate observation logs."
+        },
+        {
+          "title": "Research Council of Finland",
+          "url": "https://www.aka.fi/",
+          "note": "Funds peer-reviewed boreal ecology and climate verification research."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Finland civic & scholarly review",
+        "es": "Abierto a revisión cívica en Finland",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Finland"
+      },
+      "status": "review_open"
+    },
+    "gadgets": {
+      "id": "fin-gadgets",
+      "door": "gadgets",
+      "icon": "pocket",
+      "doorTitle": {
+        "en": "Everyday Technologies",
+        "es": "Tecnologías Cotidianas",
+        "ar": "تقنيات يومية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Sisu & Huoltovarmuus Supply",
+        "es": "Sisu y suministro Huoltovarmuus",
+        "ar": "صمود سيسو وأمن الإمداد"
+      },
+      "chipTitle": {
+        "en": "Test household claims and keep 72-hour home kits ready",
+        "es": "Verificar noticias y mantener listo el kit de 72 horas",
+        "ar": "فحص الادعاءات وتجهيز حقيبة 72 ساعة منزلية"
+      },
+      "title": {
+        "en": "72 tuntia & library check: simple tools behind smart phones",
+        "es": "72 horas y bibliotecas: respaldo simple tras el móvil",
+        "ar": "72 ساعة والمكتبات: أدوات بسيطة خلف الهواتف"
+      },
+      "summary": {
+        "en": "Phone assistants answer every question in Helsinki — until deepfakes or outages hit unprepared homes.",
+        "es": "Los asistentes responden todo en Helsinki — hasta que un fallo o engaño sorprende al hogar.",
+        "ar": "تجيب الهواتف عن كل سؤال في هلسنكي — حتى يضرب التضليل أو الانقطاع بيوتاً غير مستعدة."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Finland scores highest in European media literacy and maintains a 1,440h offline resilience window.",
+        "es": "Finlandia lidera la alfabetización mediática europea con 1.440 horas de resiliencia autónoma.",
+        "ar": "تتصدر فنلندا محو الأمية الإعلامية أوروبياً مع صمود يمتد 1440 ساعة دون اتصال."
+      },
+      "shadowTag": "Dependence",
+      "binding": {
+        "primary": "t_half",
+        "secondary": "discernment",
+        "dependencyLabel": {
+          "en": "72-hour household emergency water, food, radio, and offline media verification habits",
+          "es": "Reserva doméstica de 72 horas y hábitos de verificación sin red",
+          "ar": "احتياطي 72 ساعة المنزلي وعادات التحقق دون إنترنت"
+        },
+        "safeguardChecklistIdx": 0
+      },
+      "atlasRefs": [
+        "SC-19",
+        "SC-20"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto syncs school library fact-checking workshops with neighborhood supply guides so families navigate storms calmly.",
+          "es": "Toto une talleres de bibliotecas con guías vecinales de emergencia para enfrentar tormentas en calma.",
+          "ar": "يربط توتو ورش المكتبات للتحقق من الأخبار بأدلة الجوار لعبور العواصف بهدوء."
+        },
+        "totoLine": {
+          "en": "Toto: 72-hour check synced.",
+          "es": "Toto: Revisión de 72 horas lista.",
+          "ar": "توتو: فحص 72 ساعة جاهز."
+        },
+        "transcript": {
+          "en": "Toto syncs school library fact-checking workshops with neighborhood supply guides so families navigate storms calmly.",
+          "es": "Toto une talleres de bibliotecas con guías vecinales de emergencia para enfrentar tormentas en calma.",
+          "ar": "يربط توتو ورش المكتبات للتحقق من الأخبار بأدلة الجوار لعبور العواصف بهدوء."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Over-reliance on cloud chat leaves households helpless during ice-storm tower blackouts or fast election rumors.",
+          "es": "Confiar solo en la nube deja a los hogares vulnerables ante cortes por hielo o rumores rápidos.",
+          "ar": "الاعتماد الكلي على السحابة يترك الأسر عاجزة عند انقطاع الأبراج أو انتشار الشائعات."
+        },
+        "transcript": {
+          "en": "Over-reliance on cloud chat leaves households helpless during ice-storm tower blackouts or fast election rumors.",
+          "es": "Confiar solo en la nube deja a los hogares vulnerables ante cortes por hielo o rumores rápidos.",
+          "ar": "الاعتماد الكلي على السحابة يترك الأسر عاجزة عند انقطاع الأبراج أو انتشار الشائعات."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "What daily habit keeps households calm when apps fail or mislead?",
+          "es": "¿Qué hábito diario protege al hogar si la app falla o engaña?",
+          "ar": "ما العادة اليومية التي تحمي الأسرة إذا تعطل التطبيق أو ضلّلها؟"
+        },
+        "transcript": {
+          "en": "What daily habit keeps households calm when apps fail or mislead?",
+          "es": "¿Qué hábito diario protege al hogar si la app falla o engaña?",
+          "ar": "ما العادة اليومية التي تحمي الأسرة إذا تعطل التطبيق أو ضلّلها؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Practice the 72-hour offline food, water, and battery radio drill.",
+              "es": "Practicar el kit de 72 horas con agua, víveres y radio a pilas.",
+              "ar": "تطبيق تمرين 72 ساعة للماء والغذاء ومذياع البطارية."
+            },
+            "light": "Capability",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Teach source-checking at every public library and primary school.",
+              "es": "Enseñar verificación de fuentes en bibliotecas y escuelas.",
+              "ar": "تعليم تدقيق المصادر في كل مكتبة ومدرسة."
+            },
+            "light": "Foresight",
+            "shadow": "Truth"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Keep printed neighborhood emergency numbers on every fridge.",
+              "es": "Guardar teléfonos vecinales de emergencia impresos en casa.",
+              "ar": "إبقاء أرقام الطوارئ المحلية مطبوعة في المنزل."
+            },
+            "light": "Fairness",
+            "shadow": "Control"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Finland's 72 tuntia habit and library literacy turn every household into a calm, self-reliant anchor.",
+          "es": "El hábito de 72 horas y las bibliotecas convierten cada hogar en un refugio autónomo.",
+          "ar": "تحوّل عادة 72 ساعة ومحو الأمية في المكتبات كل بيت إلى نقطة ارتكاز مستقلة."
+        },
+        "actionCardTitle": {
+          "en": "Verify one viral claim and check your 72h home kit",
+          "es": "Verifica un rumor y revisa tu reserva de 72 horas",
+          "ar": "تحقق من خبر شائع وافحص مخزون 72 ساعة"
+        },
+        "actionCardStep": {
+          "en": "Audit one headline with two independent sources and check batteries in your home flashlight and radio.",
+          "es": "Contrasta un titular con dos fuentes independientes y revisa las pilas de linterna y radio.",
+          "ar": "دقق عنواناً عبر مصدرين مستقلين وافحص بطاريات المصباح والمذياع."
+        },
+        "pledgeLabel": {
+          "en": "I'll keep 72-hour home reserves & verify sources",
+          "es": "Mantendré reservas de 72 horas y verificaré",
+          "ar": "سأحافظ على مخزون 72 ساعة وأتحقق من المصادر"
+        },
+        "transcript": {
+          "en": "Finland's 72 tuntia habit and library literacy turn every household into a calm, self-reliant anchor.",
+          "es": "El hábito de 72 horas y las bibliotecas convierten cada hogar en un refugio autónomo.",
+          "ar": "تحوّل عادة 72 ساعة ومحو الأمية في المكتبات كل بيت إلى نقطة ارتكاز مستقلة."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Suomi.fi's 72-hour standard and Finland's library network operate across the country today.",
+          "es": "La norma de 72 horas y la red de bibliotecas operan en toda Finlandia hoy.",
+          "ar": "يعمل معيار 72 ساعة وشبكة المكتبات في فنلندا فعلياً اليوم."
+        },
+        "observedMetric": null,
+        "source": "Suomi.fi Citizen Preparedness",
+        "sourceUrl": "https://www.suomi.fi/etusivu",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "Suomi.fi Citizen Preparedness",
+          "url": "https://www.suomi.fi/etusivu",
+          "note": "Official 72-hour household emergency checklist and radio guidance."
+        },
+        {
+          "title": "National Library of Finland (Kansalliskirjasto)",
+          "url": "https://www.kansalliskirjasto.fi/",
+          "note": "Supports national open knowledge and civic information literacy."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Finland civic & scholarly review",
+        "es": "Abierto a revisión cívica en Finland",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Finland"
+      },
+      "status": "review_open"
+    },
+    "epic": {
+      "id": "fin-epic",
+      "door": "epic",
+      "icon": "eye",
+      "doorTitle": {
+        "en": "Transformative Powers",
+        "es": "Poderes Transformadores",
+        "ar": "قدرات تحولية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Sisu & Huoltovarmuus Supply",
+        "es": "Sisu y suministro Huoltovarmuus",
+        "ar": "صمود سيسو وأمن الإمداد"
+      },
+      "chipTitle": {
+        "en": "Adapt jobs and budgets cleanly as AI boosts Finnish industry",
+        "es": "Adaptar empleo y presupuestos al ritmo industrial",
+        "ar": "مواءمة الوظائف والميزانيات مع تسارع الصناعة"
+      },
+      "title": {
+        "en": "Huoltovarmuus jobs buffer: sharing gains of fast automation",
+        "es": "Colchón Huoltovarmuus: repartir ganancias de la automatización",
+        "ar": "احتياطي سبل العيش: تقاسم ثمار الأتمتة الصناعية"
+      },
+      "summary": {
+        "en": "Automated mills and clinics run smoothly — until tax bases lag behind fast software shifts.",
+        "es": "Fábricas y clínicas operan solas — hasta que los ingresos fiscales quedan atrás.",
+        "ar": "تعمل المصانع والعيادات بسلاسة — حتى تتأخر الميزانيات العامة عن سرعة البرمجيات."
+      },
+      "honestyLabel": "Possible soon",
+      "honestyNote": {
+        "en": "Finland achieves 5/5 core safeguards; post-automation fiscal elasticity remains its primary watch area.",
+        "es": "Finlandia logra 5/5 salvaguardas; la elasticidad laboral futura es su principal foco.",
+        "ar": "تحقق فنلندا 5/5 ضوابط؛ وتبقى مرونة العمل والميزانية موضع المتابعة الأبرز."
+      },
+      "shadowTag": "Power",
+      "binding": {
+        "primary": "p8_post_labor",
+        "secondary": "governance",
+        "dependencyLabel": {
+          "en": "Public budget and retraining resilience when automated tools outpace job creation",
+          "es": "Resiliencia fiscal y de reciclaje laboral ante automatización rápida",
+          "ar": "مرونة الميزانيات وإعادة التأهيل عند تسارع الأتمتة"
+        },
+        "safeguardChecklistIdx": 4
+      },
+      "atlasRefs": [
+        "SC-19",
+        "SC-23"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto streamlines forestry logistics and hospital triage, freeing hours for adult learning and care across Finnish towns.",
+          "es": "Toto agiliza logística forestal y triaje clínico, liberando tiempo para formación y cuidados.",
+          "ar": "ينظم توتو سلاسل الغابات والعيادات ليتفرغ الناس للتعلم والرعاية في المدن الفنلندية."
+        },
+        "totoLine": {
+          "en": "Toto: Supply loops balanced.",
+          "es": "Toto: Suministro equilibrado.",
+          "ar": "توتو: سلاسل الإمداد متوازنة."
+        },
+        "transcript": {
+          "en": "Toto streamlines forestry logistics and hospital triage, freeing hours for adult learning and care across Finnish towns.",
+          "es": "Toto agiliza logística forestal y triaje clínico, liberando tiempo para formación y cuidados.",
+          "ar": "ينظم توتو سلاسل الغابات والعيادات ليتفرغ الناس للتعلم والرعاية في المدن الفنلندية."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Routine administrative shifts vanish quickly across mid-sized towns while regional retraining stipends lag a full budget cycle.",
+          "es": "Puestos administrativos desaparecen rápido en pueblos medianos mientras las becas llegan tarde.",
+          "ar": "تختفي الوظائف الإدارية بسرعة في المدن المتوسطة بينما تتأخر منح إعادة التأهيل."
+        },
+        "transcript": {
+          "en": "Routine administrative shifts vanish quickly across mid-sized towns while regional retraining stipends lag a full budget cycle.",
+          "es": "Puestos administrativos desaparecen rápido en pueblos medianos mientras las becas llegan tarde.",
+          "ar": "تختفي الوظائف الإدارية بسرعة في المدن المتوسطة بينما تتأخر منح إعادة التأهيل."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How should strategic reserves include human livelihoods, not just grain and fuel?",
+          "es": "¿Cómo incluir el sustento humano junto a reservas de grano y combustible?",
+          "ar": "كيف تشمل الاحتياطيات الاستراتيجية سبل العيش لا الحبوب والوقود فقط؟"
+        },
+        "transcript": {
+          "en": "How should strategic reserves include human livelihoods, not just grain and fuel?",
+          "es": "¿Cómo incluir el sustento humano junto a reservas de grano y combustible?",
+          "ar": "كيف تشمل الاحتياطيات الاستراتيجية سبل العيش لا الحبوب والوقود فقط؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Fund rapid paid adult re-skilling triggered automatically by local shifts.",
+              "es": "Financiar reciclaje laboral pago al cambiar cada sector local.",
+              "ar": "تمويل إعادة التأهيل المدفوع تلقائياً عند تحول القطاعات."
+            },
+            "light": "Fairness",
+            "shadow": "Power"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Keep human oversight roles mandatory in clinics and supply depots.",
+              "es": "Mantener supervisión humana obligatoria en clínicas y depósitos.",
+              "ar": "إلزامية الإشراف البشري في العيادات ومخازن الإمداد."
+            },
+            "light": "Wisdom",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Publish transparent annual municipal automation impact ledgers.",
+              "es": "Publicar informes anuales abiertos sobre impacto laboral local.",
+              "ar": "نشر تقارير بلدية سنوية شفافة حول أثر الأتمتة."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Finland's supply-security councils bring employers, unions, and ministries together early — keeping transition plans grounded before shocks arrive.",
+          "es": "Los consejos de suministro reúnen a gremios y ministerios antes de que lleguen las crisis.",
+          "ar": "تجمع مجالس الأمن التمويني النقابات والوزارات مبكراً قبل وقوع الأزمات."
+        },
+        "actionCardTitle": {
+          "en": "Explore community adult-learning programs near you",
+          "es": "Explora formación continua en tu comunidad",
+          "ar": "استكشف برامج تعليم الكبار في مجتمعك"
+        },
+        "actionCardStep": {
+          "en": "Check your local library or municipal adult-education institute for hands-on civic or technical workshops.",
+          "es": "Consulta en tu biblioteca o centro municipal talleres prácticos de oficios y verificación.",
+          "ar": "تعرّف في مكتبتك أو مركزك المحلي على ورش المهارات العملية."
+        },
+        "pledgeLabel": {
+          "en": "I'll back lifelong community skill-building",
+          "es": "Apoyaré la formación continua comunitaria",
+          "ar": "سأدعم التعلم المجتمعي المستمر"
+        },
+        "transcript": {
+          "en": "Finland's supply-security councils bring employers, unions, and ministries together early — keeping transition plans grounded before shocks arrive.",
+          "es": "Los consejos de suministro reúnen a gremios y ministerios antes de que lleguen las crisis.",
+          "ar": "تجمع مجالس الأمن التمويني النقابات والوزارات مبكراً قبل وقوع الأزمات."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Possible soon",
+        "reason": {
+          "en": "Finland's 60-day offline buffer leads HSRI; proactive livelihood adaptation safeguards its strong base.",
+          "es": "Su reserva de 60 días lidera el HSRI; adaptar el empleo protege esa fortaleza.",
+          "ar": "يقود احتياطي 60 يوماً المؤشر، وحماية سبل العيش تحصّن هذه القوة."
+        },
+        "observedMetric": null,
+        "source": "NESA — Security of Supply Organization",
+        "sourceUrl": "https://www.huoltovarmuuskeskus.fi/en",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "NESA — Security of Supply Organization",
+          "url": "https://www.huoltovarmuuskeskus.fi/en",
+          "note": "Tripartite public-private resilience planning across critical sectors."
+        },
+        {
+          "title": "Research Council of Finland — Strategic Research",
+          "url": "https://www.aka.fi/",
+          "note": "Studies workforce resilience and institutional adaptation."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Finland civic & scholarly review",
+        "es": "Abierto a revisión cívica en Finland",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Finland"
+      },
+      "status": "review_open"
+    },
+    "movie": {
+      "id": "fin-movie",
+      "door": "movie",
+      "icon": "frame",
+      "doorTitle": {
+        "en": "Culture & Creativity",
+        "es": "Cultura y Creatividad",
+        "ar": "الثقافة والإبداع"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Sisu & Huoltovarmuus Supply",
+        "es": "Sisu y suministro Huoltovarmuus",
+        "ar": "صمود سيسو وأمن الإمداد"
+      },
+      "chipTitle": {
+        "en": "Keep Uralic poetry and regional stories safe from synthetic drift",
+        "es": "Proteger la épica oral frente a imitación sintética",
+        "ar": "حفظ الشعر الأورالي والقصص الإقليمية من التحريف"
+      },
+      "title": {
+        "en": "Kalevala & Uralic voices: open archives with community roots",
+        "es": "Voces urálicas y Kalevala: archivo abierto con raíces",
+        "ar": "أصوات كاليفالا واللغات الأورالية: أرشيف موثق"
+      },
+      "summary": {
+        "en": "Instant story engines generate Nordic epics in seconds — until rare dialects lose their true cadence.",
+        "es": "Motores narrativos crean epopeyas en segundos — hasta diluir la cadencia de lenguas raras.",
+        "ar": "تؤلف المحركات ملاحم في ثوانٍ — حتى تفقد اللهجات النادرة إيقاعها الأصيل."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Kansalliskirjasto preserves open heritage corpora; preserving living Sámi and Karelian meter needs human storytellers.",
+        "es": "La Biblioteca Nacional resguarda acervos abiertos; la métrica viva exige narradores reales.",
+        "ar": "تحفظ المكتبة الوطنية الأرصدة المفتوحة، لكن الإيقاع الحي يتطلب رواته الحقيقيين."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "discernment",
+        "secondary": "governance",
+        "dependencyLabel": {
+          "en": "Transparent citation and attribution inside public library heritage catalogs",
+          "es": "Citación transparente y autoría en catálogos patrimoniales",
+          "ar": "الاستشهاد الشفاف والتوثيق في فهارس التراث الوطنية"
+        },
+        "safeguardChecklistIdx": 2
+      },
+      "atlasRefs": [
+        "SC-19",
+        "SC-22"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto links century-old folklore notebooks, Karelian runes, and silent films into an open multilingual archive.",
+          "es": "Toto enlaza cuadernos folclóricos, cantos carelios y cine antiguo en un archivo abierto.",
+          "ar": "يربط توتو دفاتر الفولكلور القديمة والأفلام الكلاسيكية في أرشيف مفتوح متعدد اللغات."
+        },
+        "totoLine": {
+          "en": "Toto: Folk archive indexed.",
+          "es": "Toto: Archivo oral indexado.",
+          "ar": "توتو: فُهرس الأرشيف الشفهي."
+        },
+        "transcript": {
+          "en": "Toto links century-old folklore notebooks, Karelian runes, and silent films into an open multilingual archive.",
+          "es": "Toto enlaza cuadernos folclóricos, cantos carelios y cine antiguo en un archivo abierto.",
+          "ar": "يربط توتو دفاتر الفولكلور القديمة والأفلام الكلاسيكية في أرشيف مفتوح متعدد اللغات."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Automated retellings flatten regional humor and oral cadence until younger readers mistake generated verse for ancestral text.",
+          "es": "Las versiones automáticas aplanan el humor local hasta confundirse con los textos reales.",
+          "ar": "تُسطح الصياغات الآلية الفكاهة المحلية حتى يظن القراء أن النص المولد أصلي."
+        },
+        "transcript": {
+          "en": "Automated retellings flatten regional humor and oral cadence until younger readers mistake generated verse for ancestral text.",
+          "es": "Las versiones automáticas aplanan el humor local hasta confundirse con los textos reales.",
+          "ar": "تُسطح الصياغات الآلية الفكاهة المحلية حتى يظن القراء أن النص المولد أصلي."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do public libraries keep generated summaries distinct from living heritage?",
+          "es": "¿Cómo distinguen las bibliotecas entre síntesis y patrimonio vivo?",
+          "ar": "كيف تميز المكتبات العامة بين الملخصات الآلية والتراث الحي؟"
+        },
+        "transcript": {
+          "en": "How do public libraries keep generated summaries distinct from living heritage?",
+          "es": "¿Cómo distinguen las bibliotecas entre síntesis y patrimonio vivo?",
+          "ar": "كيف تميز المكتبات العامة بين الملخصات الآلية والتراث الحي؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Always link every summary directly to scanned manuscripts and speaker notes.",
+              "es": "Enlazar cada resumen con manuscritos escaneados y notas reales.",
+              "ar": "ربط كل ملخص بالمخطوطات المصورة وملاحظات الرواة مباشرة."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Keep regional dialects spoken in neighborhood choirs and libraries.",
+              "es": "Mantener vivas las hablas locales en coros y bibliotecas.",
+              "ar": "إبقاء اللهجات حية في المكتبات واللقاءات الثقافية."
+            },
+            "light": "Wisdom",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Include minority-language speakers in catalog governance.",
+              "es": "Incluir hablantes minoritarios en la gestión del catálogo.",
+              "ar": "إشراك متحدثي اللغات المحلية في إدارة الفهرس."
+            },
+            "light": "Fairness",
+            "shadow": "Power"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Finland's public libraries act as living civic salons where verified originals stay free to inspect beside modern digital tools.",
+          "es": "Las bibliotecas finlandesas funcionan como salones cívicos donde el original sigue abierto.",
+          "ar": "تعمل المكتبات الفنلندية كفضاءات مدنية تتيح معاينة الأصل الموثق مجاناً."
+        },
+        "actionCardTitle": {
+          "en": "Borrow or read one verified local archive work",
+          "es": "Lee una obra de archivo local verificada",
+          "ar": "اقرأ عملاً أرشيفياً موثقاً من مكتبة عامة"
+        },
+        "actionCardStep": {
+          "en": "Visit your public library's open digital portal and read one primary historical letter or folk recording.",
+          "es": "Visita el portal digital de tu biblioteca pública y explora una fuente primaria real.",
+          "ar": "تصفح البوابة الرقمية لمكتبتك العامة واقرأ وثيقة تاريخية أصلية."
+        },
+        "pledgeLabel": {
+          "en": "I'll verify heritage works against primary archives",
+          "es": "Contrastaré obras culturales con archivos reales",
+          "ar": "سأوثّق الأعمال التراثية بالعودة للأرشيف الأصلي"
+        },
+        "transcript": {
+          "en": "Finland's public libraries act as living civic salons where verified originals stay free to inspect beside modern digital tools.",
+          "es": "Las bibliotecas finlandesas funcionan como salones cívicos donde el original sigue abierto.",
+          "ar": "تعمل المكتبات الفنلندية كفضاءات مدنية تتيح معاينة الأصل الموثق مجاناً."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Kansalliskirjasto maintains open primary collections across Finland today.",
+          "es": "Kansalliskirjasto conserva colecciones primarias abiertas en toda Finlandia hoy.",
+          "ar": "تُدير المكتبة الوطنية الفنلندية مجموعات أصلية مفتوحة اليوم."
+        },
+        "observedMetric": null,
+        "source": "National Library of Finland (Kansalliskirjasto)",
+        "sourceUrl": "https://www.kansalliskirjasto.fi/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "National Library of Finland (Kansalliskirjasto)",
+          "url": "https://www.kansalliskirjasto.fi/",
+          "note": "Open access to Finnish, Swedish, Sámi, and Uralic documentary heritage."
+        },
+        {
+          "title": "Suomi.fi — Culture & Public Libraries",
+          "url": "https://www.suomi.fi/etusivu",
+          "note": "Public municipal library access framework across Finland."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Finland civic & scholarly review",
+        "es": "Abierto a revisión cívica en Finland",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Finland"
+      },
+      "status": "review_open"
+    },
+    "world": {
+      "id": "fin-world",
+      "door": "world",
+      "icon": "lamp",
+      "doorTitle": {
+        "en": "Public Good",
+        "es": "Bien Público",
+        "ar": "الصالح العام"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Sisu & Huoltovarmuus Supply",
+        "es": "Sisu y suministro Huoltovarmuus",
+        "ar": "صمود سيسو وأمن الإمداد"
+      },
+      "chipTitle": {
+        "en": "Protect shared winter heat grids with manual bypass valves",
+        "es": "Proteger redes de calor invernal con válvulas manuales",
+        "ar": "حماية شبكات التدفئة الشتوية بصمامات يدوية"
+      },
+      "title": {
+        "en": "District heat & bunkers: resilient winter infrastructure",
+        "es": "Calefacción urbana y refugios: red invernal resiliente",
+        "ar": "التدفئة المركزية والملاجئ: بنية شتوية صامدة"
+      },
+      "summary": {
+        "en": "Smart heating saves gigawatts across cities — until remote cloud locks stall substations in mid-January.",
+        "es": "La red térmica inteligente ahorra energía — hasta que un fallo remoto bloquea subestaciones.",
+        "ar": "توفر التدفئة الذكية الطاقة شتاءً — حتى يوقف خلل سحابي المحطات الفرعية."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Finland already tests regional heat buffers and shelters physically without relying on constant cloud control.",
+        "es": "Finlandia ya prueba redes térmicas y refugios sin depender de conexión continua.",
+        "ar": "تختبر فنلندا بالفعل شبكات التدفئة والملاجئ ميدانياً دون اعتماد دائم على السحابة."
+      },
+      "shadowTag": "Dependence",
+      "binding": {
+        "primary": "infrastructure",
+        "secondary": "t_half",
+        "dependencyLabel": {
+          "en": "District heating and power substation resilience during cyber or telecom outages",
+          "es": "Resiliencia física de calefacción urbana ante fallos de red",
+          "ar": "صمود شبكات التدفئة والكهرباء عند انقطاع الاتصالات"
+        },
+        "safeguardChecklistIdx": 1
+      },
+      "atlasRefs": [
+        "SC-19",
+        "SC-20"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto coordinates biomass boilers, battery banks, and apartment radiators cleanly across subarctic winter nights.",
+          "es": "Toto coordina calderas, baterías y radiadores urbanos durante las noches árticas.",
+          "ar": "ينسق توتو الغلايات والبطاريات وتدفئة المباني بدقة خلال الليالي القطبية."
+        },
+        "totoLine": {
+          "en": "Toto: Heat pipes steady.",
+          "es": "Toto: Red térmica estable.",
+          "ar": "توتو: أنابيب التدفئة مستقرة."
+        },
+        "transcript": {
+          "en": "Toto coordinates biomass boilers, battery banks, and apartment radiators cleanly across subarctic winter nights.",
+          "es": "Toto coordina calderas, baterías y radiadores urbanos durante las noches árticas.",
+          "ar": "ينسق توتو الغلايات والبطاريات وتدفئة المباني بدقة خلال الليالي القطبية."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Remote management interfaces consolidate onto one vendor cloud, leaving technicians locked out during a regional telecom severance.",
+          "es": "Los mandos remotos se concentran en una sola nube y bloquean a los técnicos si cae la red.",
+          "ar": "تتجمع واجهات التحكم في سحابة واحدة فتمنع الفنيين من التشغيل عند انقطاع الشبكة."
+        },
+        "transcript": {
+          "en": "Remote management interfaces consolidate onto one vendor cloud, leaving technicians locked out during a regional telecom severance.",
+          "es": "Los mandos remotos se concentran en una sola nube y bloquean a los técnicos si cae la red.",
+          "ar": "تتجمع واجهات التحكم في سحابة واحدة فتمنع الفنيين من التشغيل عند انقطاع الشبكة."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "What guarantees warm buildings if national fiber lines pause in winter?",
+          "es": "¿Qué garantiza calor en los hogares si falla la fibra en invierno?",
+          "ar": "ما الذي يضمن دفء المباني إذا انقطعت الألياف الضوئية شتاءً؟"
+        },
+        "transcript": {
+          "en": "What guarantees warm buildings if national fiber lines pause in winter?",
+          "es": "¿Qué garantiza calor en los hogares si falla la fibra en invierno?",
+          "ar": "ما الذي يضمن دفء المباني إذا انقطعت الألياف الضوئية شتاءً؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Mandate local manual switches and fuel reserves at every substation.",
+              "es": "Exigir mandos manuales locales y reservas en cada subestación.",
+              "ar": "إلزام وجود مفاتيح يدوية واحتياطي وقود في كل محطة."
+            },
+            "light": "Capability",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Run annual offline grid-island drills with local municipal crews.",
+              "es": "Hacer simulacros anuales en isla con cuadrillas locales.",
+              "ar": "إجراء تدريبات سنوية لتشغيل الشبكة معزولة محلياً."
+            },
+            "light": "Foresight",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Share reserve backup generators equitably with elderly homes.",
+              "es": "Priorizar generadores de respaldo en residencias vulnerables.",
+              "ar": "إعطاء الأولوية لمولدات الطوارئ في دور الرعاية."
+            },
+            "light": "Fairness",
+            "shadow": "Power"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Huoltovarmuus engineers pair smart optimization with hardened local controls, emergency generators, and municipal drills.",
+          "es": "Los ingenieros combinan optimización inteligente con mandos locales y simulacros.",
+          "ar": "يجمع المهندسون بين التحسين الذكي والتحكم اليدوي المحلي والتدريبات الدورية."
+        },
+        "actionCardTitle": {
+          "en": "Locate your neighborhood emergency shelter & warm hub",
+          "es": "Ubica tu refugio o centro cálido vecinal",
+          "ar": "تعرّف على مأوى الطوارئ ومركز الدفء في حيك"
+        },
+        "actionCardStep": {
+          "en": "Find your nearest municipal gathering shelter and learn its offline communication channel (radio frequency).",
+          "es": "Localiza el punto municipal de refugio más cercano y anota su frecuencia radial local.",
+          "ar": "حدد أقرب مأوى بلدي في منطقتك واحفظ تردد البث الإذاعي للطوارئ."
+        },
+        "pledgeLabel": {
+          "en": "I'll learn my neighborhood warm shelter plan",
+          "es": "Conoceré el refugio y plan de mi barrio",
+          "ar": "سأعرف خطة المأوى المحلي في حيي"
+        },
+        "transcript": {
+          "en": "Huoltovarmuus engineers pair smart optimization with hardened local controls, emergency generators, and municipal drills.",
+          "es": "Los ingenieros combinan optimización inteligente con mandos locales y simulacros.",
+          "ar": "يجمع المهندسون بين التحسين الذكي والتحكم اليدوي المحلي والتدريبات الدورية."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Finland maintains extensive civil shelters and grid-island planning under NESA.",
+          "es": "Finlandia mantiene refugios civiles y planes de red aislada bajo NESA.",
+          "ar": "تحتفظ فنلندا بملاجئ مدنية وخطط شبكة مستقلة بإشراف NESA."
+        },
+        "observedMetric": null,
+        "source": "NESA — Energy & Critical Infrastructure",
+        "sourceUrl": "https://www.huoltovarmuuskeskus.fi/en",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "NESA — Energy & Critical Infrastructure",
+          "url": "https://www.huoltovarmuuskeskus.fi/en",
+          "note": "Coordinates island-capable power, heat, and fuel buffer drills."
+        },
+        {
+          "title": "Finnish Meteorological Institute — Winter Alerts",
+          "url": "https://en.ilmatieteenlaitos.fi/",
+          "note": "Issues subarctic frost and storm operational forecasts."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Finland civic & scholarly review",
+        "es": "Abierto a revisión cívica en Finland",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Finland"
+      },
+      "status": "review_open"
+    }
+  }
+}

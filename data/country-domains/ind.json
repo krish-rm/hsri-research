@@ -1,0 +1,971 @@
+{
+  "iso": "IND",
+  "countryName": "India",
+  "countryTradition": {
+    "traditionLabel": {
+      "en": "Gram Swaraj & Open Digital Public Goods",
+      "es": "Gram Swaraj y bienes digitales abiertos",
+      "ar": "غرام سواراج والسلع الرقمية المفتوحة"
+    },
+    "era": "living",
+    "originRegion": {
+      "en": "India",
+      "es": "India",
+      "ar": "الهند"
+    },
+    "originNote": {
+      "en": "India pairs grassroots Gram Sabha participatory commons and frugal Jugaad repair with open public infrastructure across DIKSHA, ONDC, IMD, Bhashini, and NDL.",
+      "es": "India une asambleas locales Gram Sabha y reparación frugal Jugaad con bienes públicos abiertos en DIKSHA, ONDC, IMD y Bhashini.",
+      "ar": "تجمع الهند بين مجالس غرام سابها الشعبية والإصلاح المرن والبنية الرقمية المفتوحة في ديكشا وبهاشيني والأرصاد."
+    },
+    "sources": [
+      {
+        "title": "National Digital Library of India (IIT Kharagpur)",
+        "url": "https://ndl.iitkgp.ac.in/",
+        "note": "Public multilingual repository indexing textbooks, archives, and regional learning across India."
+      },
+      {
+        "title": "India Meteorological Department (IMD Mausam)",
+        "url": "https://mausam.imd.gov.in/",
+        "note": "Public monsoon, heatwave, and Bay of Bengal cyclone alerts reaching coastal and farm districts."
+      }
+    ]
+  },
+  "domains": {
+    "mysteries": {
+      "id": "ind-mysteries",
+      "door": "mysteries",
+      "icon": "chalkboard",
+      "doorTitle": {
+        "en": "Open Problems",
+        "es": "Problemas Abiertos",
+        "ar": "مشكلات مفتوحة"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Gram Swaraj & Open Digital Public Goods",
+        "es": "Gram Swaraj y bienes digitales abiertos",
+        "ar": "غرام سواراج والسلع الرقمية المفتوحة"
+      },
+      "chipTitle": {
+        "en": "Verify monsoon, health, and AI study models openly with IMD and NDL",
+        "es": "Validar modelos de monzón y ciencia en IMD y NDL",
+        "ar": "التحقق المفتوح من نماذج الرياح الموسمية والبحث العلمي"
+      },
+      "title": {
+        "en": "Monsoon Physics & NDL: open scrutiny across diverse basins",
+        "es": "Física del monzón y NDL: rigor en cuencas diversas",
+        "ar": "فيزياء الرياح الموسمية والمكتبة الرقمية: تدقيق مفتوح"
+      },
+      "summary": {
+        "en": "Indian monsoon onset, Himalayan cloudbursts, and crop yields hinge on regional physics — black-box models flatten Western Ghats and plains into one average.",
+        "es": "Monzones indios, crecidas del Himalaya y cosechas exigen física regional — modelos opacos confunden sierras y llanuras.",
+        "ar": "تعتمد الرياح الموسمية الهندية وأمطار الهيمالايا على فيزياء محلية — وتُغفل النماذج المغلقة تنوع الأقاليم."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Context-Only Coverage: 7 of 9 readiness flags are tracked; India is currently unrated pending full empirical continuity benchmarks.",
+        "es": "Cobertura contextual: 7 de 9 indicadores observados; India no tiene calificación completa aún sin medición empírica integral.",
+        "ar": "تغطية سياقية: رُصدت 7 من 9 إشارات جاهزية، والهند غير مصنفة رقمياً بعد بانتظار المعايير الكاملة."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "discernment",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "Open IMD station logs alongside university peer verification via NDL",
+          "es": "Registros directos del IMD junto a verificación universitaria abierta en NDL",
+          "ar": "سجلات محطات الأرصاد المفتوحة بجانب التحقق الجامعي المشترك"
+        },
+        "safeguardChecklistIdx": 2
+      },
+      "atlasRefs": [
+        "SC-06",
+        "SC-14"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto checks an AI monsoon forecast for Vidarbha farms against raw IMD district rain gauges before sowing advisories go out.",
+          "es": "Toto coteja un pronóstico de monzón para granjas de Vidarbha con pluviómetros reales del IMD antes de emitir alertas de siembra.",
+          "ar": "يقارن توتو توقعات الأمطار الموسمية لمزارع فيداربها بمقاييس المطر الميدانية لهيئة الأرصاد قبل بث إرشادات الزراعة."
+        },
+        "totoLine": {
+          "en": "Toto: District rain gauges caught micro-monsoon shifts.",
+          "es": "Toto: Pluviómetros locales captaron giros del monzón.",
+          "ar": "توتو: مقاييس المطر المحلية رصدت التحولات الدقيقة."
+        },
+        "transcript": {
+          "en": "Toto checks an AI monsoon forecast for Vidarbha farms against raw IMD district rain gauges before sowing advisories go out.",
+          "es": "Toto coteja un pronóstico de monzón para granjas de Vidarbha con pluviómetros reales del IMD antes de emitir alertas de siembra.",
+          "ar": "يقارن توتو توقعات الأمطار الموسمية لمزارع فيداربها بمقاييس المطر الميدانية لهيئة الأرصاد قبل بث إرشادات الزراعة."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Commercial weather apps market glossy hyper-local scores without exposing uncertainties or mismatching coastal vs inland soil moisture.",
+          "es": "Apps comerciales venden pronósticos locales vistosos sin explicar márgenes de error ni diferencias reales de humedad del suelo.",
+          "ar": "تسوق تطبيقات تجارية تنبؤات براقة دون كشف هوامش الخطأ أو الفوارق الدقيقة لرطوبة التربة."
+        },
+        "transcript": {
+          "en": "Commercial weather apps market glossy hyper-local scores without exposing uncertainties or mismatching coastal vs inland soil moisture.",
+          "es": "Apps comerciales venden pronósticos locales vistosos sin explicar márgenes de error ni diferencias reales de humedad del suelo.",
+          "ar": "تسوق تطبيقات تجارية تنبؤات براقة دون كشف هوامش الخطأ أو الفوارق الدقيقة لرطوبة التربة."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How can scientists, farmers, and students keep modeling speed honest across India's varied ecosystems?",
+          "es": "¿Cómo mantienen científicos y agricultores indios la precisión de modelos en ecosistemas tan diversos?",
+          "ar": "كيف يحافظ العلماء والمزارعون والطلاب الهنود على أمانة النماذج عبر تنوع بيئات الهند؟"
+        },
+        "transcript": {
+          "en": "How can scientists, farmers, and students keep modeling speed honest across India's varied ecosystems?",
+          "es": "¿Cómo mantienen científicos y agricultores indios la precisión de modelos en ecosistemas tan diversos?",
+          "ar": "كيف يحافظ العلماء والمزارعون والطلاب الهنود على أمانة النماذج عبر تنوع بيئات الهند؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Cross-verify cyclone, heatwave, and district rain warnings directly on mausam.imd.gov.in.",
+              "es": "Contrastar avisos de ciclón, calor y lluvia directamente en mausam.imd.gov.in.",
+              "ar": "مطابقة تحذيرات الأعاصير والحر والأمطار مباشرة عبر mausam.imd.gov.in."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Anchor textbooks and peer research reviews inside ndl.iitkgp.ac.in open repositories.",
+              "es": "Anclar textos y revisiones científicas en repositorios abiertos de ndl.iitkgp.ac.in.",
+              "ar": "ربط المقررات والمراجعات العلمية بمستودعات ndl.iitkgp.ac.in المفتوحة."
+            },
+            "light": "Wisdom",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Include agricultural universities and block soil-testing labs in auditing yield tools.",
+              "es": "Incluir universidades agrarias y laboratorios comarcales al auditar herramientas rurales.",
+              "ar": "إشراك الجامعات الزراعية ومختبرات التربة المحلية في تدقيق الأدوات."
+            },
+            "light": "Fairness",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "When fast software answers only to real IMD rain gauges and open peer libraries at IIT Kharagpur, speed becomes service.",
+          "es": "Cuando el cálculo rápido responde a pluviómetros del IMD y bibliotecas abiertas, la velocidad se vuelve servicio fiel.",
+          "ar": "حين تستجيب السرعة البرمجية لمقاييس الأرصاد والمكتبات المفتوحة تصبح أداة خدمة أمينة."
+        },
+        "actionCardTitle": {
+          "en": "Check official monsoon & open academic sources first",
+          "es": "Verifica avisos IMD y fuentes abiertas en NDL antes de actuar",
+          "ar": "تحقق من الأرصاد الهندية والمكتبة الرقمية الوطنية أولاً"
+        },
+        "actionCardStep": {
+          "en": "Compare weather headlines on mausam.imd.gov.in and look up verified study references at ndl.iitkgp.ac.in.",
+          "es": "Contrasta noticias climáticas en mausam.imd.gov.in y consulta referencias verificadas en ndl.iitkgp.ac.in.",
+          "ar": "قارن أخبار الطقس عبر mausam.imd.gov.in وراجع المصادر التعليمية في ndl.iitkgp.ac.in."
+        },
+        "pledgeLabel": {
+          "en": "I'll verify regional claims on IMD and open libraries",
+          "es": "Verificaré cifras regionales en IMD y bibliotecas abiertas",
+          "ar": "سأتحقق من المزاعم عبر الأرصاد والمكتبات المفتوحة"
+        },
+        "transcript": {
+          "en": "When fast software answers only to real IMD rain gauges and open peer libraries at IIT Kharagpur, speed becomes service.",
+          "es": "Cuando el cálculo rápido responde a pluviómetros del IMD y bibliotecas abiertas, la velocidad se vuelve servicio fiel.",
+          "ar": "حين تستجيب السرعة البرمجية لمقاييس الأرصاد والمكتبات المفتوحة تصبح أداة خدمة أمينة."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "India Meteorological Department and National Digital Library of India operate nationwide open repositories serving citizens today.",
+          "es": "El IMD y la Biblioteca Digital Nacional operan hoy repositorios públicos abiertos en todo el país.",
+          "ar": "تُدير هيئة الأرصاد الهندية والمكتبة الرقمية الوطنية مستودعات مفتوحة تخدم المواطنين اليوم."
+        },
+        "observedMetric": null,
+        "source": "India Meteorological Department (IMD)",
+        "sourceUrl": "https://mausam.imd.gov.in/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "India Meteorological Department (IMD)",
+          "url": "https://mausam.imd.gov.in/",
+          "note": "Operating public district-level weather, cyclone, and agrometeorological bulletins."
+        },
+        {
+          "title": "NDLI at IIT Kharagpur",
+          "url": "https://ndl.iitkgp.ac.in/",
+          "note": "Single-window open archive preserving peer learning and scholarly monographs."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for India civic & scholarly review",
+        "es": "Abierto a revisión cívica en India",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول India"
+      },
+      "status": "review_open"
+    },
+    "gadgets": {
+      "id": "ind-gadgets",
+      "door": "gadgets",
+      "icon": "pocket",
+      "doorTitle": {
+        "en": "Everyday Technologies",
+        "es": "Tecnologías Cotidianas",
+        "ar": "تقنيات يومية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Gram Swaraj & Open Digital Public Goods",
+        "es": "Gram Swaraj y bienes digitales abiertos",
+        "ar": "غرام سواراج والسلع الرقمية المفتوحة"
+      },
+      "chipTitle": {
+        "en": "Keep primary clinics, kiosks, and UPI/ONDC merchants running offline too",
+        "es": "Clínicas rurales, quioscos y comercio ONDC con respaldo offline",
+        "ar": "ضمان استمرار العيادات والمراكز والتجارة دون انقطاع"
+      },
+      "title": {
+        "en": "PHC & Bhashini Commons: offline grace for daily tools",
+        "es": "Centros PHC y Bhashini: respaldo local en cada distrito",
+        "ar": "مراكز الصحة وبهاشيني: مرونة محلية للأدوات اليومية"
+      },
+      "summary": {
+        "en": "India's digital rails connect millions rapidly — yet single-SIM towers, rural clinics, and Ration/ONDC counters freeze when power or fiber dips.",
+        "es": "Redes digitales conectan rápido millones de hogares — pero clínicas rurales y mostradores se detienen si cae fibra o luz.",
+        "ar": "تربط الشبكات الهندية الملايين بسرعة — غير أن بعض العيادات الريفية ومنافذ الخدمة تتعطل عند انقطاع الكهرباء أو الألياف."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Enabling Infrastructure coverage flags are tracked cleanly across India today; household offline buffer duration remains unrated pending field measurement.",
+        "es": "La infraestructura básica cuenta con seguimiento contextual hoy; el margen doméstico sin red sigue sin calificación numérica definitiva.",
+        "ar": "تُرصد مؤشرات البنية التحتية في الهند حالياً؛ بينما يظل قياس هامش الصمود المنفصل بانتظار الاستقصاء الشامل."
+      },
+      "shadowTag": "Dependence",
+      "binding": {
+        "primary": "t_half",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "Solar-battery PHC refrigerators, cached clinic registers, and cash/SMS options",
+          "es": "Frigoríficos solares en clínicas, registros cacheados y opciones offline/efectivo",
+          "ar": "برادات لقاحات شمسية وسجلات عيادات مخزنة محلياً وخيارات دفع غير متصلة"
+        },
+        "safeguardChecklistIdx": 0
+      },
+      "atlasRefs": [
+        "SC-19",
+        "SC-20"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto tests a rural Primary Health Centre whose solar battery cold-chain and offline paper register keep immunizations flowing smoothly during an outage.",
+          "es": "Toto prueba un centro de salud rural con cadena de frío solar y registro en papel operando sin fallos durante un apagón.",
+          "ar": "يتفحص توتو مركزاً صحياً ريفياً يحافظ بفضل البطاريات الشمسية والسجل الورقي على التطعيمات أثناء انقطاع الكهرباء."
+        },
+        "totoLine": {
+          "en": "Toto: Solar vaccine fridges & registers held smooth.",
+          "es": "Toto: Frío solar y registro local mantuvieron turnos.",
+          "ar": "توتو: التبريد الشمسي والسجلات المحلية حفظت العمل."
+        },
+        "transcript": {
+          "en": "Toto tests a rural Primary Health Centre whose solar battery cold-chain and offline paper register keep immunizations flowing smoothly during an outage.",
+          "es": "Toto prueba un centro de salud rural con cadena de frío solar y registro en papel operando sin fallos durante un apagón.",
+          "ar": "يتفحص توتو مركزاً صحياً ريفياً يحافظ بفضل البطاريات الشمسية والسجل الورقي على التطعيمات أثناء انقطاع الكهرباء."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "App-only verification and cloud-locked biometrics turn away elders with worn fingerprints or shopkeepers when towers throttle in monsoons.",
+          "es": "Verificación solo por app o biometría cerrada bloquea a mayores con huellas gastadas y tiendas si falla la señal.",
+          "ar": "يُقصي التحقق عبر التطبيقات أو البصمة المغلقة كبار السن وأصحاب المتاجر عند ضعف التغطية في المواسم المطيرة."
+        },
+        "transcript": {
+          "en": "App-only verification and cloud-locked biometrics turn away elders with worn fingerprints or shopkeepers when towers throttle in monsoons.",
+          "es": "Verificación solo por app o biometría cerrada bloquea a mayores con huellas gastadas y tiendas si falla la señal.",
+          "ar": "يُقصي التحقق عبر التطبيقات أو البصمة المغلقة كبار السن وأصحاب المتاجر عند ضعف التغطية في المواسم المطيرة."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How can India keep everyday clinic visits, education, and neighborhood commerce welcoming without internet?",
+          "es": "¿Cómo mantiene India accesibles clínicas, aulas y comercio vecinal aun sin conexión continua?",
+          "ar": "كيف تحفظ الهند سهولة العيادات والتعليم والتجارة المحلية حتى عند انقطاع الشبكة؟"
+        },
+        "transcript": {
+          "en": "How can India keep everyday clinic visits, education, and neighborhood commerce welcoming without internet?",
+          "es": "¿Cómo mantiene India accesibles clínicas, aulas y comercio vecinal aun sin conexión continua?",
+          "ar": "كيف تحفظ الهند سهولة العيادات والتعليم والتجارة المحلية حتى عند انقطاع الشبكة؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Back every Primary Health Centre with solar batteries and paper fallback logs.",
+              "es": "Respaldar cada centro de salud rural con baterías solares y copias en papel.",
+              "ar": "دعم كل مركز رعاية أولية ببطاريات شمسية وسجلات ورقية مساندة."
+            },
+            "light": "Fairness",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Design DIKSHA learning packs and ONDC merchant tools with offline-first sync.",
+              "es": "Diseñar paquetes educativos DIKSHA y comercio ONDC con sincronía offline primero.",
+              "ar": "تصميم حزم التعلم وأدوات التجارة بحيث تعمل دون اتصال وتُزامن لاحقاً."
+            },
+            "light": "Capability",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Preserve multilingual SMS, IVR voice, and cash alternatives at public counters.",
+              "es": "Conservar opciones de voz IVR, SMS multilingüe y efectivo en ventanillas.",
+              "ar": "الإبقاء على بدائل الصوت الهاتفي متعدد اللغات والنقد في المنافذ."
+            },
+            "light": "Clarity",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Pairing Jugaad repairability and solar micro-storage with offline-capable DIKSHA and ONDC keeps village tools resilient in storms.",
+          "es": "Unir ingenio práctico Jugaad y almacenamiento solar con herramientas DIKSHA y ONDC offline fortalece cada aldea.",
+          "ar": "يجعل الجمع بين مرونة الإصلاح والتخزين الشمسي وأدوات التعلم والتجارة غير المتصلة أدوات القرى صامدةً في العواصف."
+        },
+        "actionCardTitle": {
+          "en": "Keep offline DIKSHA & clinic backups ready locally",
+          "es": "Conserva apuntes de salud impresos y copias educativas offline",
+          "ar": "احتفظ بنسخ تعليمية وطبية محلية دون اتصال"
+        },
+        "actionCardStep": {
+          "en": "Save key DIKSHA textbooks at diksha.gov.in for offline reading and keep written family immunization & prescription notes.",
+          "es": "Descarga manuales clave en diksha.gov.in para uso sin red y guarda notas médicas y recetas familiares en papel.",
+          "ar": "احفظ مواد diksha.gov.in للقراءة دون شبكة واحتفظ بقوائم التطعيم والأدوية العائلية ورقياً."
+        },
+        "pledgeLabel": {
+          "en": "I'll support offline-capable public tools & repairability",
+          "es": "Apoyaré herramientas públicas offline y fáciles de reparar",
+          "ar": "سأدعم الأدوات العامة العاملة دون شبكة وقابلية الإصلاح"
+        },
+        "transcript": {
+          "en": "Pairing Jugaad repairability and solar micro-storage with offline-capable DIKSHA and ONDC keeps village tools resilient in storms.",
+          "es": "Unir ingenio práctico Jugaad y almacenamiento solar con herramientas DIKSHA y ONDC offline fortalece cada aldea.",
+          "ar": "يجعل الجمع بين مرونة الإصلاح والتخزين الشمسي وأدوات التعلم والتجارة غير المتصلة أدوات القرى صامدةً في العواصف."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "DIKSHA and ONDC publish open, interoperable learning and commerce standards built for India's scale today.",
+          "es": "DIKSHA y ONDC publican hoy estándares abiertos e interoperables pensados para la escala rural y urbana de India.",
+          "ar": "تنشر منصتا ديكشا وONDC اليوم معايير مفتوحة قابلة للتشغيل البيني تلائم اتساع الهند."
+        },
+        "observedMetric": null,
+        "source": "DIKSHA Digital Infrastructure for Knowledge Sharing",
+        "sourceUrl": "https://diksha.gov.in/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "DIKSHA Digital Infrastructure for Knowledge Sharing",
+          "url": "https://diksha.gov.in/",
+          "note": "Multilingual QR-coded school resources functioning smoothly across urban and rural schools."
+        },
+        {
+          "title": "ONDC Open Network for Digital Commerce",
+          "url": "https://ondc.org/",
+          "note": "Unbundled open commerce protocol preventing single-platform lock-in for kirana stores."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for India civic & scholarly review",
+        "es": "Abierto a revisión cívica en India",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول India"
+      },
+      "status": "review_open"
+    },
+    "epic": {
+      "id": "ind-epic",
+      "door": "epic",
+      "icon": "eye",
+      "doorTitle": {
+        "en": "Transformative Powers",
+        "es": "Poderes Transformadores",
+        "ar": "قدرات تحولية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Gram Swaraj & Open Digital Public Goods",
+        "es": "Gram Swaraj y bienes digitales abiertos",
+        "ar": "غرام سواراج والسلع الرقمية المفتوحة"
+      },
+      "chipTitle": {
+        "en": "Guide fast service and tech shifts through 22+ languages cleanly",
+        "es": "Guiar transiciones laborales en más de 22 lenguas",
+        "ar": "توجيه التحول التقني عبر أكثر من 22 لغة بإنصاف"
+      },
+      "title": {
+        "en": "Bhashini & Gram Sabha: voice and agency for artisans & youth",
+        "es": "Bhashini y Gram Sabha: voz y agencia para millones",
+        "ar": "بهاشيني وغرام سابها: صوت ومبادرة للحرفيين والشباب"
+      },
+      "summary": {
+        "en": "Rapid software automation shifts back-office, logistics, and rural credit swiftly — risking exclusion for workers who do not read English tech jargon.",
+        "es": "La automatización laboral acelera logística y crédito — arriesgando excluir a quienes no dominan jerga técnica inglesa.",
+        "ar": "تُسرّع الأتمتة أعمال المكاتب واللوجستيات والائتمان — ما قد يقصي من لا يتقنون المصطلحات الإنجليزية."
+      },
+      "honestyLabel": "Possible soon",
+      "honestyNote": {
+        "en": "India shows 7/9 observed context flags including Decision Agency and AI Literacy Context, yet full readiness scores await national sampling.",
+        "es": "India registra 7 de 9 señales incluyendo Agencia de Decisión; la calificación numérica espera muestreo nacional completo.",
+        "ar": "ترصد الهند 7 من 9 إشارات تشمل وكالة القرار؛ بينما تنتظر الدرجة الرقمية المسح الوطني الشامل."
+      },
+      "shadowTag": "Control",
+      "binding": {
+        "primary": "p8_post_labor",
+        "secondary": "governance",
+        "dependencyLabel": {
+          "en": "Voice interfaces in 22+ languages via Bhashini plus plain human appeal desks",
+          "es": "Interfaces de voz en 22+ lenguas vía Bhashini con mesas humanas claras",
+          "ar": "واجهات صوتية بـ 22+ لغة عبر بهاشيني ومكاتب مراجعة بشرية"
+        },
+        "safeguardChecklistIdx": 4
+      },
+      "atlasRefs": [
+        "SC-09",
+        "SC-12"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto watches a Jaipur weaver and a young diploma nurse navigate open ONDC storefronts and health portals fluently in Hindi and Tamil voice.",
+          "es": "Toto ve a una tejedora en Jaipur y un enfermero navegar mercados ONDC y formación clínica por voz clara en su lengua materna.",
+          "ar": "يرى توتو نسّاجاً في جايبور وممرضاً شاباً يستخدمان بوابات التجارة والتدريب بلغتهما الأم بسلاسة."
+        },
+        "totoLine": {
+          "en": "Toto: Mother-tongue voice opened fair craft agency.",
+          "es": "Toto: La voz materna abrió autonomía justa.",
+          "ar": "توتو: الصوت باللغة الأم فتح آفاق المبادرة."
+        },
+        "transcript": {
+          "en": "Toto watches a Jaipur weaver and a young diploma nurse navigate open ONDC storefronts and health portals fluently in Hindi and Tamil voice.",
+          "es": "Toto ve a una tejedora en Jaipur y un enfermero navegar mercados ONDC y formación clínica por voz clara en su lengua materna.",
+          "ar": "يرى توتو نسّاجاً في جايبور وممرضاً شاباً يستخدمان بوابات التجارة والتدريب بلغتهما الأم بسلاسة."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "English-only interfaces and opaque micro-loan algorithms reject small artisans and gig riders without readable appeal paths.",
+          "es": "Interfaces solo en inglés y algoritmos de microcrédito opacos rechazan a artesanos y repartidores sin apelación clara.",
+          "ar": "تُقصي الواجهات الأحادية اللغة وخوارزميات القروض المغلقة الحرفيين وسائقي التوصيل دون مسار تظلم واضح."
+        },
+        "transcript": {
+          "en": "English-only interfaces and opaque micro-loan algorithms reject small artisans and gig riders without readable appeal paths.",
+          "es": "Interfaces solo en inglés y algoritmos de microcrédito opacos rechazan a artesanos y repartidores sin apelación clara.",
+          "ar": "تُقصي الواجهات الأحادية اللغة وخوارزميات القروض المغلقة الحرفيين وسائقي التوصيل دون مسار تظلم واضح."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How can India ensure workers, farmers, and artisans steer economic transitions in every state language?",
+          "es": "¿Cómo asegura India que trabajadores y artesanos guíen los cambios en cada lengua estatal?",
+          "ar": "كيف تضمن الهند قيادة العمال والمزارعين والحرفيين للتحولات بكل لغات الولايات؟"
+        },
+        "transcript": {
+          "en": "How can India ensure workers, farmers, and artisans steer economic transitions in every state language?",
+          "es": "¿Cómo asegura India que trabajadores y artesanos guíen los cambios en cada lengua estatal?",
+          "ar": "كيف تضمن الهند قيادة العمال والمزارعين والحرفيين للتحولات بكل لغات الولايات؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Deliver welfare, skill grants, and ONDC dashboards in mother-tongue voice via Bhashini.",
+              "es": "Ofrecer ayudas, becas y paneles ONDC por voz materna mediante Bhashini.",
+              "ar": "تقديم الدعم والتدريب ولوحات التجارة صوتياً باللغة الأم عبر بهاشيني."
+            },
+            "light": "Fairness",
+            "shadow": "Control"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Keep Gram Sabha and cooperative review boards active before automated benefit drops.",
+              "es": "Mantener revisión en Gram Sabha y cooperativas antes de cortar subsidios.",
+              "ar": "إبقاء مراجعة المجالس المحلية والتعاونيات قبل أي إيقاف آلي للدعم."
+            },
+            "light": "Clarity",
+            "shadow": "Power"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Pair youth digital skilling on DIKSHA with hands-on electrical, water, and solar trades.",
+              "es": "Unir formación digital DIKSHA con oficios reales solares, eléctricos e hídricos.",
+              "ar": "ربط التدريب الرقمي على ديكشا بالمهن العملية في الطاقة الشمسية والمياه."
+            },
+            "light": "Capability",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Voice inclusion in 22+ Indian tongues paired with ONDC's open marketplace prevents platform monopoly and protects human agency.",
+          "es": "Incluir voz en más de 22 lenguas junto a mercados abiertos ONDC frena monopolios y cuida la agencia humana.",
+          "ar": "يمنع الدمج الصوتي بأكثر من 22 لغة مع الأسواق المفتوحة احتكار المنصات ويصون استقلالية العمل."
+        },
+        "actionCardTitle": {
+          "en": "Try open voice & merchant commons on Bhashini & ONDC",
+          "es": "Explora herramientas multilingües Bhashini y red abierta ONDC",
+          "ar": "جرب الأدوات متعددة اللغات عبر بهاشيني ومنصة ONDC"
+        },
+        "actionCardStep": {
+          "en": "Explore 22-language open voice tools at bhashini.gov.in and merchant-owned open commerce at ondc.org.",
+          "es": "Explora herramientas de voz en 22 lenguas en bhashini.gov.in y comercio abierto para pequeños negocios en ondc.org.",
+          "ar": "استكشف أدوات الصوت المفتوحة في bhashini.gov.in والتجارة المفتوحة في ondc.org."
+        },
+        "pledgeLabel": {
+          "en": "I'll back mother-tongue access & open platform rules",
+          "es": "Apoyaré acceso en lengua materna y reglas abiertas",
+          "ar": "سأدعم النفاذ باللغة الأم والقواعد المنصفه للمنصات"
+        },
+        "transcript": {
+          "en": "Voice inclusion in 22+ Indian tongues paired with ONDC's open marketplace prevents platform monopoly and protects human agency.",
+          "es": "Incluir voz en más de 22 lenguas junto a mercados abiertos ONDC frena monopolios y cuida la agencia humana.",
+          "ar": "يمنع الدمج الصوتي بأكثر من 22 لغة مع الأسواق المفتوحة احتكار المنصات ويصون استقلالية العمل."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Possible soon",
+        "reason": {
+          "en": "Bhashini and ONDC actively build open multilingual public infrastructure across India's states today.",
+          "es": "Bhashini y ONDC construyen hoy infraestructura pública abierta y multilingüe por todos los estados.",
+          "ar": "تُنشئ مبادرتا بهاشيني وONDC اليوم بنية رقمية عامة مفتوحة ومتعددة اللغات."
+        },
+        "observedMetric": null,
+        "source": "Bhashini National Language Translation Mission",
+        "sourceUrl": "https://bhashini.gov.in/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "Bhashini National Language Translation Mission",
+          "url": "https://bhashini.gov.in/",
+          "note": "Public voice & translation rails unlocking knowledge across 22 scheduled languages."
+        },
+        {
+          "title": "ONDC Open Commerce Ecosystem",
+          "url": "https://ondc.org/",
+          "note": "Enabling local artisans and small shops to connect without closed gatekeepers."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for India civic & scholarly review",
+        "es": "Abierto a revisión cívica en India",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول India"
+      },
+      "status": "review_open"
+    },
+    "movie": {
+      "id": "ind-movie",
+      "door": "movie",
+      "icon": "frame",
+      "doorTitle": {
+        "en": "Culture & Creativity",
+        "es": "Cultura y Creatividad",
+        "ar": "الثقافة والإبداع"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Gram Swaraj & Open Digital Public Goods",
+        "es": "Gram Swaraj y bienes digitales abiertos",
+        "ar": "غرام سواراج والسلع الرقمية المفتوحة"
+      },
+      "chipTitle": {
+        "en": "Guard India's diverse oral scripts, dialects, and open NDLI archives",
+        "es": "Cuidar lenguas, manuscritos y archivos abiertos NDLI",
+        "ar": "حفظ التعدد اللغوي والمخطوطات والأرشيف الرقمي الوطني"
+      },
+      "title": {
+        "en": "Bhashini & NDLI Commons: every dialect & craft remembered",
+        "es": "Bhashini y NDLI: memoria viva en cada lengua",
+        "ar": "بهاشيني والمكتبة الوطنية: ذاكرة حية لكل لهجة وفن"
+      },
+      "summary": {
+        "en": "Mass generative datasets under-represent rural dialects, classical manuscripts, folk music, and regional cinema outside mainstream hubs.",
+        "es": "Grandes modelos subrepresentan dialectos rurales, manuscritos clásicos, música popular y cine regional de cada estado.",
+        "ar": "تُهمل النماذج الكبرى اللهجات الريفية والمخطوطات الكلاسيكية والموسيقى الشعبية والسينما الإقليمية."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "National Digital Library (ndl.iitkgp.ac.in) and Bhashini steward India's regional manuscripts, spoken corpora, and open textbooks publicly.",
+        "es": "NDLI (ndl.iitkgp.ac.in) y Bhashini custodian hoy manuscritos regionales, acervos orales y libros abiertos.",
+        "ar": "ترعى المكتبة الرقمية الوطنية ومبادرة بهاشيني المخطوطات الإقليمية والمدونات الشفهية والكتب المفتوحة."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "discernment",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "Community-contributed Bhashini language archives paired with NDLI citations",
+          "es": "Bancos lingüísticos comunitarios Bhashini unidos a citas verificadas en NDLI",
+          "ar": "مدونات بهاشيني المجتمعية مقترنة بإسناد المكتبة الرقمية الوطنية"
+        },
+        "safeguardChecklistIdx": 2
+      },
+      "atlasRefs": [
+        "SC-17",
+        "SC-18"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto verifies a Madhubani motif history and Malayalam classical text straight inside National Digital Library verified scans.",
+          "es": "Toto verifica la historia de un trazo Madhubani y un texto clásico malayalam en escaneos oficiales del NDLI.",
+          "ar": "يتحقق توتو من أصل زخرفة مادوباني ونص ماليالامي كلاسيكي مباشرة في مسوحات المكتبة الرقمية الوطنية."
+        },
+        "totoLine": {
+          "en": "Toto: Regional scripts verified cleanly at NDLI.",
+          "es": "Toto: Escrituras regionales validadas en NDLI.",
+          "ar": "توتو: النصوص الإقليمية موثقة في المكتبة الرقمية."
+        },
+        "transcript": {
+          "en": "Toto verifies a Madhubani motif history and Malayalam classical text straight inside National Digital Library verified scans.",
+          "es": "Toto verifica la historia de un trazo Madhubani y un texto clásico malayalam en escaneos oficiales del NDLI.",
+          "ar": "يتحقق توتو من أصل زخرفة مادوباني ونص ماليالامي كلاسيكي مباشرة في مسوحات المكتبة الرقمية الوطنية."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Global image and voice generators strip weaver tribes and folk singers of credit while confusing distinct regional crafts.",
+          "es": "Generadores globales borran nombres de comunidades artesanas y confunden estilos textiles y cantos regionales.",
+          "ar": "تجرد المولدات العالمية الحرفيين والمغنين الشعبيين من الإسناد وتخلط بين الفنون الإقليمية المتمايزة."
+        },
+        "transcript": {
+          "en": "Global image and voice generators strip weaver tribes and folk singers of credit while confusing distinct regional crafts.",
+          "es": "Generadores globales borran nombres de comunidades artesanas y confunden estilos textiles y cantos regionales.",
+          "ar": "تجرد المولدات العالمية الحرفيين والمغنين الشعبيين من الإسناد وتخلط بين الفنون الإقليمية المتمايزة."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How can India keep every state tongue, handloom pattern, and regional film craft alive and credited?",
+          "es": "¿Cómo mantiene India viva y acreditada cada lengua estatal, arte textil y tradición oral?",
+          "ar": "كيف تحفظ الهند كل لغة محلية ونسيج تراثي وحكاية شعبية بإسنادها الصحيح؟"
+        },
+        "transcript": {
+          "en": "How can India keep every state tongue, handloom pattern, and regional film craft alive and credited?",
+          "es": "¿Cómo mantiene India viva y acreditada cada lengua estatal, arte textil y tradición oral?",
+          "ar": "كيف تحفظ الهند كل لغة محلية ونسيج تراثي وحكاية شعبية بإسنادها الصحيح؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Anchor regional history and cultural studies to ndl.iitkgp.ac.in primary archives.",
+              "es": "Anclar estudios históricos y culturales en archivos primarios de ndl.iitkgp.ac.in.",
+              "ar": "ربط الدراسات التاريخية والثقافية بأرشيفات ndl.iitkgp.ac.in الأولية."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Expand citizen-donated dialect datasets in bhashini.gov.in with village attribution.",
+              "es": "Ampliar acervos dialectales ciudadanos en bhashini.gov.in con crédito comunitario.",
+              "ar": "توسيع مساهمات اللهجات الشعبية في بهاشيني مع توثيق المجتمعات."
+            },
+            "light": "Fairness",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Preserve hand-loomed pattern books, palm-leaf scripts, and print libraries locally.",
+              "es": "Conservar catálogos textiles, manuscritos de palma y bibliotecas locales sin nube.",
+              "ar": "حفظ سجلات المنسوجات ومخطوطات السعف والمكتبات المحلية خارج السحب المغلقة."
+            },
+            "light": "Wisdom",
+            "shadow": "Dependence"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Anchoring creativity inside NDLI's public library and Bhashini's community voices guarantees India's many tongues stay credited.",
+          "es": "Anclar la creación en NDLI y voces comunitarias de Bhashini garantiza que cada lengua india conserve su voz.",
+          "ar": "يضمن ترسيخ الإبداع في المكتبة الوطنية وأصوات بهاشيني حفظ اللغات والفنون بإسناد أهلها."
+        },
+        "actionCardTitle": {
+          "en": "Explore regional archives at ndl.iitkgp.ac.in",
+          "es": "Explora libros y patrimonio regional en ndl.iitkgp.ac.in",
+          "ar": "استكشف الأرشيفات الإقليمية في ndl.iitkgp.ac.in"
+        },
+        "actionCardStep": {
+          "en": "Browse multilingual learning archives at ndl.iitkgp.ac.in and contribute honest dialect speech on bhashini.gov.in.",
+          "es": "Consulta archivos multilingües en ndl.iitkgp.ac.in y aporta registros dialectales en bhashini.gov.in.",
+          "ar": "تصفح الأرشيف متعدد اللغات في ndl.iitkgp.ac.in وساهم في إثراء اللهجات عبر بهاشيني."
+        },
+        "pledgeLabel": {
+          "en": "I'll credit Indian regional arts & verify via NDLI",
+          "es": "Respetaré artes regionales y verificaré en NDLI",
+          "ar": "سأوثق الفنون الإقليمية وأتحقق عبر المكتبة الوطنية"
+        },
+        "transcript": {
+          "en": "Anchoring creativity inside NDLI's public library and Bhashini's community voices guarantees India's many tongues stay credited.",
+          "es": "Anclar la creación en NDLI y voces comunitarias de Bhashini garantiza que cada lengua india conserve su voz.",
+          "ar": "يضمن ترسيخ الإبداع في المكتبة الوطنية وأصوات بهاشيني حفظ اللغات والفنون بإسناد أهلها."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "NDLI IIT Kharagpur and Bhashini host extensive open regional repositories accessible to scholars and schools nationwide today.",
+          "es": "NDLI del IIT Kharagpur y Bhashini ofrecen hoy amplios fondos regionales abiertos en todo el país.",
+          "ar": "تستضيف المكتبة الرقمية وبهاشيني اليوم مستودعات إقليمية مفتوحة لعموم الدارسين."
+        },
+        "observedMetric": null,
+        "source": "NDLI Multilingual Heritage Repository",
+        "sourceUrl": "https://ndl.iitkgp.ac.in/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "NDLI Multilingual Heritage Repository",
+          "url": "https://ndl.iitkgp.ac.in/",
+          "note": "Indexing rare books, doctoral theses, and regional scripts across India."
+        },
+        {
+          "title": "Bhashini Citizen Voice Commons",
+          "url": "https://bhashini.gov.in/",
+          "note": "Inviting respectful community voice preservation across regional tongues."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for India civic & scholarly review",
+        "es": "Abierto a revisión cívica en India",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول India"
+      },
+      "status": "review_open"
+    },
+    "world": {
+      "id": "ind-world",
+      "door": "world",
+      "icon": "lamp",
+      "doorTitle": {
+        "en": "Public Good",
+        "es": "Bien Público",
+        "ar": "الصالح العام"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Gram Swaraj & Open Digital Public Goods",
+        "es": "Gram Swaraj y bienes digitales abiertos",
+        "ar": "غرام سواراج والسلع الرقمية المفتوحة"
+      },
+      "chipTitle": {
+        "en": "Protect coastal cyclones, heatwaves, and rural power-water commons…",
+        "es": "Proteger ciclones, olas de calor y agua rural abierta",
+        "ar": "حماية السواحل من الأعاصير وموجات الحر وموارد المياه"
+      },
+      "title": {
+        "en": "IMD Mausam & Panchayati Shield: climate & grid steadiness",
+        "es": "Escudo IMD y Panchayati: clima y red seguros",
+        "ar": "درع الأرصاد والمجالس المحلية: ثبات المناخ والمياه"
+      },
+      "summary": {
+        "en": "Bay of Bengal cyclones, extreme May heatwaves, and Himalayan flash floods require district alerts to trigger physical pumps and shelters promptly.",
+        "es": "Ciclones de Bengala, calor extremo de mayo y riadas del Himalaya exigen avisos que activen bombeos y refugios a tiempo.",
+        "ar": "تتطلب أعاصير خليج البنغال وموجات الحر الشديدة وسيول الهيمالايا إنذاراً يفعّل الملاجئ والمضخات فوراً."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "India runs world-scale cyclone evacuation and public weather bulletins via mausam.imd.gov.in while local resilience benchmarking continues.",
+        "es": "India opera evacuaciones ciclónicas y boletines IMD a gran escala; el estudio numérico completo continúa.",
+        "ar": "تدير الهند إجلاء الأعاصير ونشرات الأرصاد العامة عبر mausam.imd.gov.in بينما يتواصل التقييم الكمي الشامل."
+      },
+      "shadowTag": "Power",
+      "binding": {
+        "primary": "governance",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "IMD district alerts wired to Panchayat sirens, solar pumps, and water checks",
+          "es": "Alertas IMD conectadas a sirenas vecinales, bombeo solar y revisión física",
+          "ar": "تنبيهات الأرصاد موصولة بصفارات القرى والمضخات الشمسية والفحص الميداني"
+        },
+        "safeguardChecklistIdx": 3
+      },
+      "atlasRefs": [
+        "SC-19",
+        "SC-21"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto watches Odisha Gram Panchayat volunteers pair IMD cyclone tracks with manual shelter stock checks 48 hours ahead.",
+          "es": "Toto ve a voluntarios Panchayat en Odisha unir avisos del IMD con inventario manual de refugios 48 horas antes.",
+          "ar": "يشاهد توتو متطوعي المجالس المحلية في أوديشا يقرنون مسار الإعصار بفحص إمدادات الملاجئ يدوياً قبل 48 ساعة."
+        },
+        "totoLine": {
+          "en": "Toto: Panchayat shelter stocks & IMD alerts synced.",
+          "es": "Toto: Refugios Panchayat y avisos IMD coordinados.",
+          "ar": "توتو: تنسيق الملاجئ وإنذار الأرصاد اكتمل."
+        },
+        "transcript": {
+          "en": "Toto watches Odisha Gram Panchayat volunteers pair IMD cyclone tracks with manual shelter stock checks 48 hours ahead.",
+          "es": "Toto ve a voluntarios Panchayat en Odisha unir avisos del IMD con inventario manual de refugios 48 horas antes.",
+          "ar": "يشاهد توتو متطوعي المجالس المحلية في أوديشا يقرنون مسار الإعصار بفحص إمدادات الملاجئ يدوياً قبل 48 ساعة."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Automated smart irrigation feeders or transformer relays cut off without notifying farmers when remote grid software misfires.",
+          "es": "Alimentadores automáticos cortan riego o transformadores sin avisar a campesinos si falla el software de red.",
+          "ar": "تفصل مرحلات الشبكة الذكية الري أو الكهرباء دون إنذار المزارعين عند خطأ برمجي."
+        },
+        "transcript": {
+          "en": "Automated smart irrigation feeders or transformer relays cut off without notifying farmers when remote grid software misfires.",
+          "es": "Alimentadores automáticos cortan riego o transformadores sin avisar a campesinos si falla el software de red.",
+          "ar": "تفصل مرحلات الشبكة الذكية الري أو الكهرباء دون إنذار المزارعين عند خطأ برمجي."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How can Panchayats, coastal towns, and grid engineers keep flood shelters and water taps dependable?",
+          "es": "¿Cómo aseguran municipios, costas e ingenieros refugios y agua segura frente a extremos?",
+          "ar": "كيف يضمن المهندسون والقرى والمدن الساحلية صمود الملاجئ والمياه أثناء العواصف والحر؟"
+        },
+        "transcript": {
+          "en": "How can Panchayats, coastal towns, and grid engineers keep flood shelters and water taps dependable?",
+          "es": "¿Cómo aseguran municipios, costas e ingenieros refugios y agua segura frente a extremos?",
+          "ar": "كيف يضمن المهندسون والقرى والمدن الساحلية صمود الملاجئ والمياه أثناء العواصف والحر؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Keep manual bypass switches on village solar pumps and public shelter boreholes.",
+              "es": "Mantener interruptores manuales en bombas solares y pozos de refugios locales.",
+              "ar": "الحفاظ على مفاتيح التشغيل اليدوي للمضخات الشمسية وآبار الملاجئ."
+            },
+            "light": "Capability",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Ensure IMD warnings broadcast in regional radio & Bhashini voice plus cell SMS.",
+              "es": "Difundir alertas IMD por radio regional y voz Bhashini además de SMS móvil.",
+              "ar": "بث تحذيرات الأرصاد بالإذاعة الإقليمية وصوت بهاشيني مع الرسائل النصية."
+            },
+            "light": "Clarity",
+            "shadow": "Speed"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Pre-position local grain, ORS hydration kits, and cold-storage solar backups.",
+              "es": "Almacenar grano local, sueros hidratantes y baterías solares en cada centro.",
+              "ar": "تجهيز الحبوب ومحاليل الإرواء وبطاريات التبريد الشمسية مسبقاً في المراكز."
+            },
+            "light": "Foresight",
+            "shadow": "Power"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Uniting IMD's pinpoint cyclone warnings with village Panchayat drills and manual pump switches turns warnings into saved lives.",
+          "es": "Unir los boletines IMD con simulacros Panchayat y llaves manuales convierte cada aviso en vidas salvadas.",
+          "ar": "يحوّل الجمع بين دقة نشرات الأرصاد وتدريبات القرى والمفاتيح اليدوية التحذيراتِ إلى إنقاذ للأرواح."
+        },
+        "actionCardTitle": {
+          "en": "Follow official district weather alerts at mausam.imd.gov.in",
+          "es": "Consulta alertas distritales reales en mausam.imd.gov.in",
+          "ar": "تابع تحذيرات المناطق الرسمية في mausam.imd.gov.in"
+        },
+        "actionCardStep": {
+          "en": "Check heatwave, monsoon, and cyclone advisories at mausam.imd.gov.in and verify neighborhood water & shade plans.",
+          "es": "Revisa boletines de calor, monzón y ciclones en mausam.imd.gov.in y acuerda puntos vecinales de sombra y agua.",
+          "ar": "راجع نشرات الحر والرياح والأعاصير على mausam.imd.gov.in ورتب خطط الظل والمياه بالحي."
+        },
+        "pledgeLabel": {
+          "en": "I'll track IMD alerts & back manual village readiness",
+          "es": "Seguiré avisos IMD y apoyaré preparación manual vecinal",
+          "ar": "سأتابع تنبيهات الأرصاد وأدعم الجاهزية اليدوية المحلية"
+        },
+        "transcript": {
+          "en": "Uniting IMD's pinpoint cyclone warnings with village Panchayat drills and manual pump switches turns warnings into saved lives.",
+          "es": "Unir los boletines IMD con simulacros Panchayat y llaves manuales convierte cada aviso en vidas salvadas.",
+          "ar": "يحوّل الجمع بين دقة نشرات الأرصاد وتدريبات القرى والمفاتيح اليدوية التحذيراتِ إلى إنقاذ للأرواح."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "India Meteorological Department delivers 24/7 sub-divisional warnings credited globally for slashing coastal storm fatalities today.",
+          "es": "El IMD entrega boletines continuos reconocidos mundialmente por reducir drásticamente pérdidas ante ciclones.",
+          "ar": "تُصدر هيئة الأرصاد الهندية نشرات مستمرة قلّصت الخسائر الساحلية بشكل ملموس."
+        },
+        "observedMetric": null,
+        "source": "IMD Mausam Weather & Cyclone Advisories",
+        "sourceUrl": "https://mausam.imd.gov.in/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "IMD Mausam Weather & Cyclone Advisories",
+          "url": "https://mausam.imd.gov.in/",
+          "note": "Public early-warning system serving coastlines, farmers, and urban heat wards."
+        },
+        {
+          "title": "DIKSHA Disaster & Community Learning",
+          "url": "https://diksha.gov.in/",
+          "note": "Equipping schools and teachers across states with accessible safety lessons."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for India civic & scholarly review",
+        "es": "Abierto a revisión cívica en India",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول India"
+      },
+      "status": "review_open"
+    }
+  }
+}

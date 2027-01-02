@@ -1,0 +1,971 @@
+{
+  "iso": "ZAF",
+  "countryName": "South Africa",
+  "countryTradition": {
+    "traditionLabel": {
+      "en": "Ubuntu Stokvels & WeatherSA Commons",
+      "es": "Stokvels ubuntu y vigilancia climática SA",
+      "ar": "تعاونيات الستوكفل والمرصد الجنوب أفريقي"
+    },
+    "era": "living",
+    "originRegion": {
+      "en": "South Africa",
+      "es": "Sudáfrica",
+      "ar": "جنوب أفريقيا"
+    },
+    "originNote": {
+      "en": "South Africa links Ubuntu neighborhood Stokvel mutual savings and Imbizo councils with WeatherSA alerts, Stats SA data, and public TVET workshops.",
+      "es": "Sudáfrica une el apoyo ubuntu de stokvels y asambleas imbizo con alertas WeatherSA, datos Stats SA y escuelas TVET.",
+      "ar": "تجمع جنوب أفريقيا بين تضامن الأوبونتو وصناديق الستوكفل والتجمعات المجتمعية مع مرصد الأرصاد والإحصاء والمعاهد التقنية."
+    },
+    "sources": [
+      {
+        "title": "South African Weather Service (SAWS)",
+        "url": "https://www.weathersa.co.za/",
+        "note": "Operating provincial Doppler radar, Cape-to-Limpopo storm alerts, and seasonal outlooks."
+      },
+      {
+        "title": "Statistics South Africa (Stats SA)",
+        "url": "https://www.statssa.gov.za/",
+        "note": "Publishing transparent national census, employment, water, and municipal datasets."
+      }
+    ]
+  },
+  "domains": {
+    "mysteries": {
+      "id": "zaf-mysteries",
+      "door": "mysteries",
+      "icon": "chalkboard",
+      "doorTitle": {
+        "en": "Open Problems",
+        "es": "Problemas Abiertos",
+        "ar": "مشكلات مفتوحة"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Ubuntu Stokvels & WeatherSA Commons",
+        "es": "Stokvels ubuntu y vigilancia climática SA",
+        "ar": "تعاونيات الستوكفل والمرصد الجنوب أفريقي"
+      },
+      "chipTitle": {
+        "en": "Verify Cape storms, drought & stats via WeatherSA & Stats SA",
+        "es": "Validar tormentas del Cabo, sequía y datos en WeatherSA y Stats SA",
+        "ar": "التحقق من العواصف والجفاف والإحصاء في WeatherSA وStats SA"
+      },
+      "title": {
+        "en": "Karoo-to-Coast Science: rain tested by gauge",
+        "es": "Ciencia del Karoo a la costa: lluvia verificada",
+        "ar": "علوم الكارو والساحل: المطر مقيساً بالميدان"
+      },
+      "summary": {
+        "en": "KwaZulu-Natal coastal cut-off lows, Western Cape winter gales, and Highveld hail shift fast — crude phone apps flatten escarpment rainfall.",
+        "es": "Bajas costeras en KwaZulu-Natal, vendavales del Cabo y granizo en el Highveld varían abruptamente entre relieves.",
+        "ar": "تتحول المنخفضات الساحلية وعواصف الكاب وبرد الهضاب سريعاً — وتُغفل التطبيقات البسيطة تفاوت التضاريس المحلية."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Context-Only Coverage: 4 of 9 readiness flags are tracked across South Africa; comprehensive numerical scores await testing.",
+        "es": "Cobertura contextual: 4 de 9 señales observadas en Sudáfrica; la nota numérica integral aguarda evaluación completa.",
+        "ar": "تغطية سياقية: رُصدت 4 من 9 إشارات في جنوب أفريقيا؛ والتقييم العددي الكامل ينتظر الدراسة الشاملة."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "discernment",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "SAWS provincial Doppler stations paired with open Stats SA data",
+          "es": "Radares provinciales SAWS junto a series abiertas públicas de Stats SA",
+          "ar": "محطات رادار الأرصاد الإقليمية مقترنة بسلاسل الإحصاء المفتوحة"
+        },
+        "safeguardChecklistIdx": 2
+      },
+      "atlasRefs": [
+        "SC-06",
+        "SC-14"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto matches a KwaZulu-Natal flood alert on weathersa.co.za beside verified municipal dam volumes published by Stats SA.",
+          "es": "Toto coteja un aviso de crecida en KwaZulu-Natal de weathersa.co.za junto a cifras municipales verificadas de Stats SA.",
+          "ar": "يقارن توتو تحذير فيضانات ساحلية من الأرصاد الوطنية مع البيانات البلدية الموثقة في الإحصاء الوطني."
+        },
+        "totoLine": {
+          "en": "Toto: WeatherSA & municipal logs agreed.",
+          "es": "Toto: WeatherSA y registros locales coincidieron.",
+          "ar": "توتو: تطابقت نشرات الأرصاد والسجلات البلدية."
+        },
+        "transcript": {
+          "en": "Toto matches a KwaZulu-Natal flood alert on weathersa.co.za beside verified municipal dam volumes published by Stats SA.",
+          "es": "Toto coteja un aviso de crecida en KwaZulu-Natal de weathersa.co.za junto a cifras municipales verificadas de Stats SA.",
+          "ar": "يقارن توتو تحذير فيضانات ساحلية من الأرصاد الوطنية مع البيانات البلدية الموثقة في الإحصاء الوطني."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Old recycled storm clips and doctored water-shedding maps spread rapidly in community groups before residents verify SAWS bulletins.",
+          "es": "Vídeos pasados de temporales y mapas alterados circulan rápido en grupos vecinales antes de revisar boletines SAWS.",
+          "ar": "تنتشر مقاطع عواصف قديمة وخرائط محرّفة في مجموعات الأحياء قبل مراجعة نشرات الأرصاد الرسمية."
+        },
+        "transcript": {
+          "en": "Old recycled storm clips and doctored water-shedding maps spread rapidly in community groups before residents verify SAWS bulletins.",
+          "es": "Vídeos pasados de temporales y mapas alterados circulan rápido en grupos vecinales antes de revisar boletines SAWS.",
+          "ar": "تنتشر مقاطع عواصف قديمة وخرائط محرّفة في مجموعات الأحياء قبل مراجعة نشرات الأرصاد الرسمية."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do South African hydrologists and community Imbizo stewards weigh rapid storm alerts against real catchment gauges?",
+          "es": "¿Cómo equilibran hidrólogos sudafricanos y consejos comunitarios imbizo alertas rápidas con medidores de cuenca?",
+          "ar": "كيف يوازن علماء المياه ومجالس الأحياء في جنوب أفريقيا بين سرعة التحذير وقياسات الأحواض الفعلية؟"
+        },
+        "transcript": {
+          "en": "How do South African hydrologists and community Imbizo stewards weigh rapid storm alerts against real catchment gauges?",
+          "es": "¿Cómo equilibran hidrólogos sudafricanos y consejos comunitarios imbizo alertas rápidas con medidores de cuenca?",
+          "ar": "كيف يوازن علماء المياه ومجالس الأحياء في جنوب أفريقيا بين سرعة التحذير وقياسات الأحواض الفعلية؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Cross-verify provincial flood, hail, marine, and fire advisories at weathersa.co.za.",
+              "es": "Contrastar alertas provinciales de lluvia, granizo e incendio directamente en weathersa.co.za.",
+              "ar": "مطابقة تحذيرات الأمطار والبرد والحرائق مباشرة عبر weathersa.co.za."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Anchor household service, census, and labor claims openly inside statssa.gov.za.",
+              "es": "Basar debates sobre servicios, agua y empleo en cifras abiertas de statssa.gov.za.",
+              "ar": "الاستناد في نقاشات الخدمات والمياه والعمل إلى بيانات statssa.gov.za المفتوحة."
+            },
+            "light": "Wisdom",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Include catchment water committees checking dam sluice gauges directly before sharing.",
+              "es": "Incluir comités locales de cuenca verificando compuertas de represas antes de difundir.",
+              "ar": "إشراك لجان الأحواض المحلية لفحص مقاييس السدود قبل النشر."
+            },
+            "light": "Foresight",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Checking WeatherSA provincial radar alongside open Stats SA series stops old storm clips from sparking panic in townships and farms.",
+          "es": "Cotejar radares WeatherSA junto a datos Stats SA detiene vídeos antiguos antes de alarmar barrios y granjas.",
+          "ar": "يمنع الجمع بين رادار الأرصاد وسلاسل الإحصاء إثارة الفزع بمقاطع قديمة في الأحياء والمزارع."
+        },
+        "actionCardTitle": {
+          "en": "Check WeatherSA alerts & Stats SA benchmarks",
+          "es": "Consulta avisos en weathersa.co.za y datos en Stats SA",
+          "ar": "تحقق من تنبيهات WeatherSA وبيانات Stats SA"
+        },
+        "actionCardStep": {
+          "en": "Verify provincial storm impact levels at weathersa.co.za and public household series transparently at statssa.gov.za.",
+          "es": "Revisa impactos provinciales de clima en weathersa.co.za y series de hogares en statssa.gov.za.",
+          "ar": "راجع مستويات تأثير الطقس الإقليمية في weathersa.co.za والسلاسل العامة في statssa.gov.za."
+        },
+        "pledgeLabel": {
+          "en": "I'll verify storm & census facts at SAWS & Stats SA",
+          "es": "Verificaré avisos y datos en WeatherSA y Stats SA",
+          "ar": "سأتحقق من أخبار الطقس والإحصاء من مصادرهما الرسمية"
+        },
+        "transcript": {
+          "en": "Checking WeatherSA provincial radar alongside open Stats SA series stops old storm clips from sparking panic in townships and farms.",
+          "es": "Cotejar radares WeatherSA junto a datos Stats SA detiene vídeos antiguos antes de alarmar barrios y granjas.",
+          "ar": "يمنع الجمع بين رادار الأرصاد وسلاسل الإحصاء إثارة الفزع بمقاطع قديمة في الأحياء والمزارع."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "SAWS provincial Doppler forecasts and Stats SA public series serve all nine South African provinces continuously today.",
+          "es": "Pronósticos Doppler de WeatherSA y series públicas de Stats SA sirven hoy continuamente a las nueve provincias.",
+          "ar": "تخدم توقعات الرادار في المقاطعات التسع وبيانات الإحصاء الجمهور باستمرار اليوم."
+        },
+        "observedMetric": null,
+        "source": "WeatherSA Provincial Impact Alerts",
+        "sourceUrl": "https://www.weathersa.co.za/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "WeatherSA Provincial Impact Alerts",
+          "url": "https://www.weathersa.co.za/",
+          "note": "Publishing color-coded rain, gale, frost, and fire danger across nine provinces."
+        },
+        {
+          "title": "Stats SA Public Household Releases",
+          "url": "https://www.statssa.gov.za/",
+          "note": "Providing verifiable municipal infrastructure, water, and employment data."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for South Africa civic & scholarly review",
+        "es": "Abierto a revisión cívica en South Africa",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول South Africa"
+      },
+      "status": "review_open"
+    },
+    "gadgets": {
+      "id": "zaf-gadgets",
+      "door": "gadgets",
+      "icon": "pocket",
+      "doorTitle": {
+        "en": "Everyday Technologies",
+        "es": "Tecnologías Cotidianas",
+        "ar": "تقنيات يومية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Ubuntu Stokvels & WeatherSA Commons",
+        "es": "Stokvels ubuntu y vigilancia climática SA",
+        "ar": "تعاونيات الستوكفل والمرصد الجنوب أفريقي"
+      },
+      "chipTitle": {
+        "en": "Keep Gautrain cards, spaza clinics, and solar backups steady offline",
+        "es": "Tarjetas de tren, tiendas spaza y clínicas solares firmes sin red",
+        "ar": "استمرار بطاقات النقل والمتاجر المحلية والعيادات الشمسية دون شبكة"
+      },
+      "title": {
+        "en": "MyCiTi Chips & Solar Clinics: outage stability",
+        "es": "Tarjetas MyCiTi y clínicas solares: firmeza diaria",
+        "ar": "بطاقات النقل والعيادات الشمسية: استقرار يومي"
+      },
+      "summary": {
+        "en": "MyCiTi and Gautrain smartcards accelerate cities daily, while scheduled grid load-shedding and coastal storms test suburban and rural clinics.",
+        "es": "Tarjetas MyCiTi y Gautrain agilizan urbes — pero cortes programados de red y tormentas prueban clínicas rurales y barrios.",
+        "ar": "تُسرّع بطاقات النقل الحضري الحياة — لكن انقطاعات الشبكة المجدولة وعواصف السواحل تختبر العيادات في الضواحي والأرياف."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Enabling Infrastructure sits among South Africa's 4/9 context flags; stored transit chips, cash Rands, and solar clinic banks keep order.",
+        "es": "Infraestructura integra las 4/9 señales en Sudáfrica; tarjetas offline, rands en efectivo y baterías clínicas dan estabilidad.",
+        "ar": "تندرج البنية التحتية ضمن الإشارات الأربع؛ وتحفظ بطاقات النقل المخزنة والراند النقدي وبطاريات العيادات النظام."
+      },
+      "shadowTag": "Dependence",
+      "binding": {
+        "primary": "t_half",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "Offline MyCiTi/Gautrain cards, ZAR cash, and solar clinic inverters",
+          "es": "Tarjetas físicas MyCiTi/Gautrain offline, rands ZAR y clínicas con inversor solar",
+          "ar": "بطاقات النقل المادية غير المتصلة والراند النقدي ومحولات العيادات الشمسية"
+        },
+        "safeguardChecklistIdx": 0
+      },
+      "atlasRefs": [
+        "SC-19",
+        "SC-20"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto boards a Cape Town MyCiTi bus using a preloaded physical card while an Eastern Cape clinic powers vaccine fridges off solar panels.",
+          "es": "Toto sube a un bus MyCiTi con tarjeta cargada mientras una clínica en Cabo Oriental enfría vacunas con placas solares.",
+          "ar": "يركب توتو حافلة في كيب تاون ببطاقة مشحونة مسبقاً فيما تبرد عيادة في الكاب الشرقي اللقاحات بالألواح الشمسية."
+        },
+        "totoLine": {
+          "en": "Toto: Offline cards & solar fridges held steady.",
+          "es": "Toto: Tarjetas físicas y frío solar resistieron.",
+          "ar": "توتو: البطاقات المادية والتبريد الشمسي صمدا بثبات."
+        },
+        "transcript": {
+          "en": "Toto boards a Cape Town MyCiTi bus using a preloaded physical card while an Eastern Cape clinic powers vaccine fridges off solar panels.",
+          "es": "Toto sube a un bus MyCiTi con tarjeta cargada mientras una clínica en Cabo Oriental enfría vacunas con placas solares.",
+          "ar": "يركب توتو حافلة في كيب تاون ببطاقة مشحونة مسبقاً فيما تبرد عيادة في الكاب الشرقي اللقاحات بالألواح الشمسية."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "App-only bank wallets and unbacked cellular POS terminals lock shoppers and minibus riders out whenever substation breakers trip.",
+          "es": "Billeteras solo por app y datáfonos sin batería traban tiendas spaza y taxis cuando fallan subestaciones locales.",
+          "ar": "تعوق المحافظ الهاتفية وأجهزة الدفع السحابية وحدها المتسوقين والركاب متى انقطعت المحطات الفرعية."
+        },
+        "transcript": {
+          "en": "App-only bank wallets and unbacked cellular POS terminals lock shoppers and minibus riders out whenever substation breakers trip.",
+          "es": "Billeteras solo por app y datáfonos sin batería traban tiendas spaza y taxis cuando fallan subestaciones locales.",
+          "ar": "تعوق المحافظ الهاتفية وأجهزة الدفع السحابية وحدها المتسوقين والركاب متى انقطعت المحطات الفرعية."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do cities and Eastern Cape or Limpopo villages keep transit, spaza groceries, and clinics smooth across power cuts?",
+          "es": "¿Cómo mantienen ciudades y aldeas transporte, tiendas spaza y clínicas funcionando durante cortes eléctricos?",
+          "ar": "كيف تحافظ المدن وقرى الأرياف على المواصلات ومتاجر الأحياء والعيادات عاملة خلال انقطاع الكهرباء؟"
+        },
+        "transcript": {
+          "en": "How do cities and Eastern Cape or Limpopo villages keep transit, spaza groceries, and clinics smooth across power cuts?",
+          "es": "¿Cómo mantienen ciudades y aldeas transporte, tiendas spaza y clínicas funcionando durante cortes eléctricos?",
+          "ar": "كيف تحافظ المدن وقرى الأرياف على المواصلات ومتاجر الأحياء والعيادات عاملة خلال انقطاع الكهرباء؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Preserve offline stored-value Gautrain/MyCiTi/Rea Vaya cards and cash Rand acceptance.",
+              "es": "Mantener tarjetas físicas offline de tránsito y amplia aceptación de rands en efectivo.",
+              "ar": "الإبقاء على بطاقات النقل المادية غير المتصلة وقبول أوراق الراند النقدية."
+            },
+            "light": "Fairness",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Equip township and rural clinics with modular solar-inverter battery banks and VHF.",
+              "es": "Dotar clínicas rurales y de barrios con bancos modulares solar-batería y radio VHF.",
+              "ar": "تزويد عيادات الأحياء والأرياف ببنوك بطاريات شمسية معيارية واتصالات VHF."
+            },
+            "light": "Capability",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Promote rechargeable lanterns, paper clinic cards, and neighborhood battery radio notices.",
+              "es": "Promover linternas recargables, cartillas médicas en papel y avisos por radio vecinal.",
+              "ar": "تشجيع المصابيح القابلة للشحن والملفات الطبية الورقية ونشرات الإذاعة المحلية."
+            },
+            "light": "Foresight",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Modular solar-battery clinics alongside stored-value city cards and cash Rands let neighborhoods ride through outages steadily.",
+          "es": "Clínicas solares modulares junto a tarjetas físicas y rands en efectivo atraviesan cortes eléctricos con serenidad.",
+          "ar": "تُبقي العيادات الشمسية مع بطاقات النقل المخزنة والراند النقدي الأحياء هادئة خلال انقطاع الكهرباء."
+        },
+        "actionCardTitle": {
+          "en": "Verify clinic backup & offline card balance",
+          "es": "Mantén saldo físico en tarjeta, rands y cartilla médica",
+          "ar": "احتفظ برصيد البطاقة المادية والراند والبطاقة الطبية"
+        },
+        "actionCardStep": {
+          "en": "Carry preloaded city transit balance, small Rand notes, paper health IDs, and follow grid-weather alerts via weathersa.co.za.",
+          "es": "Lleva saldo en tarjeta física de tránsito, efectivo menor, historial médico en papel y avisos de clima en weathersa.co.za.",
+          "ar": "احمل رصيد بطاقة النقل المادية ونقداً صغيراً والوثائق الطبية الورقية مع متابعة الطقس في weathersa.co.za."
+        },
+        "pledgeLabel": {
+          "en": "I'll back modular solar clinics & offline transit cards",
+          "es": "Apoyaré clínicas solares modulares y tarjetas físicas offline",
+          "ar": "سأدعم العيادات الشمسية المعيارية وبطاقات النقل المادية"
+        },
+        "transcript": {
+          "en": "Modular solar-battery clinics alongside stored-value city cards and cash Rands let neighborhoods ride through outages steadily.",
+          "es": "Clínicas solares modulares junto a tarjetas físicas y rands en efectivo atraviesan cortes eléctricos con serenidad.",
+          "ar": "تُبقي العيادات الشمسية مع بطاقات النقل المخزنة والراند النقدي الأحياء هادئة خلال انقطاع الكهرباء."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Solar clinic rollouts, stored-value transit cards across major metros, and neighborhood Stokvel resilience serve communities today.",
+          "es": "Clínicas con respaldo solar, tarjetas físicas de transporte y redes vecinales stokvel sirven hoy diariamente.",
+          "ar": "تعمل العيادات المزودة بالطاقة الشمسية وبطاقات النقل المادية وشبكات التكافل المحلية اليوم."
+        },
+        "observedMetric": null,
+        "source": "Stats SA Municipal Energy Access",
+        "sourceUrl": "https://www.statssa.gov.za/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "Stats SA Municipal Energy Access",
+          "url": "https://www.statssa.gov.za/",
+          "note": "Documenting household solar backup adoption and municipal infrastructure."
+        },
+        {
+          "title": "WeatherSA Severe Storm Grid Prep",
+          "url": "https://www.weathersa.co.za/",
+          "note": "Helping utilities prepare substations before coastal and Highveld gales."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for South Africa civic & scholarly review",
+        "es": "Abierto a revisión cívica en South Africa",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول South Africa"
+      },
+      "status": "review_open"
+    },
+    "epic": {
+      "id": "zaf-epic",
+      "door": "epic",
+      "icon": "eye",
+      "doorTitle": {
+        "en": "Transformative Powers",
+        "es": "Poderes Transformadores",
+        "ar": "قدرات تحولية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Ubuntu Stokvels & WeatherSA Commons",
+        "es": "Stokvels ubuntu y vigilancia climática SA",
+        "ar": "تعاونيات الستوكفل والمرصد الجنوب أفريقي"
+      },
+      "chipTitle": {
+        "en": "Link TVET solar trades, Stokvels, and clear worker appeals fairly",
+        "es": "Unir oficios TVET solares, stokvels y apelaciones laborales justas",
+        "ar": "ربط التدريب المهني الشمسي وتعاونيات الستوكفل والطعون الواضحة"
+      },
+      "title": {
+        "en": "TVET & Ubuntu Stokvels: solar-era livelihoods",
+        "es": "Escuelas TVET y stokvels: oficios solares justos",
+        "ar": "المعاهد المهنية والستوكفل: سبل عيش شمسية عادلة"
+      },
+      "summary": {
+        "en": "Public TVET college apprentices and township entrepreneurs navigate clean-grid retrofits, e-hailing apps, and youth unemployment challenges.",
+        "es": "Aprendices técnicos TVET y emprendedores locales afrontan transición solar, plataformas de transporte y empleo juvenil.",
+        "ar": "يواجه متدربو المعاهد التقنية ورواد الأحياء تحولات الشبكات النظيفة وتطبيقات العمل وتحديات توظيف الشباب."
+      },
+      "honestyLabel": "Possible soon",
+      "honestyNote": {
+        "en": "4 of 9 context flags are tracked including Decision Agency; pairing TVET solar-battery training with plain multilingual appeal lifts youth.",
+        "es": "4 de 9 señales incluida Agencia; unir formación solar TVET y apelaciones claras multilingües fortalece a jóvenes.",
+        "ar": "رُصدت 4 من 9 إشارات تشمل وكالة القرار؛ ويدعم ربط تدريب الطاقة الشمسية بالطعون الواضحة متعددة اللغات الشباب."
+      },
+      "shadowTag": "Control",
+      "binding": {
+        "primary": "p8_post_labor",
+        "secondary": "governance",
+        "dependencyLabel": {
+          "en": "TVET inverter-solar apprenticeships plus readable multilingual appeals",
+          "es": "Aprendizajes TVET en solar-inversores más apelaciones multilingües claras",
+          "ar": "تلمذة المعاهد التقنية في الألواح والمحولات مع طعون واضحة متعددة اللغات"
+        },
+        "safeguardChecklistIdx": 4
+      },
+      "atlasRefs": [
+        "SC-09",
+        "SC-12"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto watches a Khayelitsha apprentice and a Limpopo technician install solar water-pumps using open TVET wiring diagrams.",
+          "es": "Toto ve a una aprendiz en Khayelitsha y un técnico en Limpopo instalar bombas solares con diagramas abiertos TVET.",
+          "ar": "يشاهد توتو متدربة من كايليتشا وفنياً من ليمبوبو يركبان مضخات مياه شمسية وفق مخططات تعليم مهني مفتوحة."
+        },
+        "totoLine": {
+          "en": "Toto: TVET workshops built clean solar careers.",
+          "es": "Toto: Talleres TVET crearon empleos solares dignos.",
+          "ar": "توتو: ورش التدريب المهني فتحت مسارات طاقة نظيفة."
+        },
+        "transcript": {
+          "en": "Toto watches a Khayelitsha apprentice and a Limpopo technician install solar water-pumps using open TVET wiring diagrams.",
+          "es": "Toto ve a una aprendiz en Khayelitsha y un técnico en Limpopo instalar bombas solares con diagramas abiertos TVET.",
+          "ar": "يشاهد توتو متدربة من كايليتشا وفنياً من ليمبوبو يركبان مضخات مياه شمسية وفق مخططات تعليم مهني مفتوحة."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Opaque e-hailing driver bans and black-box credit checks exclude township traders and riders without accessible human explanation.",
+          "es": "Suspensiones opacas a conductores de apps y filtros crediticios cerrados excluyen comerciantes sin explicación humana accesible.",
+          "ar": "تُقصي قرارات الحظر الغامضة ومرشحات الائتمان المغلقة السائقين والتجار دون تفسير بشري واضح."
+        },
+        "transcript": {
+          "en": "Opaque e-hailing driver bans and black-box credit checks exclude township traders and riders without accessible human explanation.",
+          "es": "Suspensiones opacas a conductores de apps y filtros crediticios cerrados excluyen comerciantes sin explicación humana accesible.",
+          "ar": "تُقصي قرارات الحظر الغامضة ومرشحات الائتمان المغلقة السائقين والتجار دون تفسير بشري واضح."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How can South Africa link Ubuntu Stokvel mutual capital with public TVET solar training and transparent platform rules?",
+          "es": "¿Cómo une Sudáfrica el capital solidario stokvel con oficios solares TVET y reglas digitales transparentes?",
+          "ar": "كيف تربط جنوب أفريقيا رأس المال التعاوني للستوكفل بتدريب الطاقة الشمسية والقواعد الرقمية الشفافة؟"
+        },
+        "transcript": {
+          "en": "How can South Africa link Ubuntu Stokvel mutual capital with public TVET solar training and transparent platform rules?",
+          "es": "¿Cómo une Sudáfrica el capital solidario stokvel con oficios solares TVET y reglas digitales transparentes?",
+          "ar": "كيف تربط جنوب أفريقيا رأس المال التعاوني للستوكفل بتدريب الطاقة الشمسية والقواعد الرقمية الشفافة؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Expand public TVET college pathways in solar-inverter wiring, water reuse, and battery care.",
+              "es": "Ampliar programas TVET públicos en instalación solar, inversores, agua y baterías.",
+              "ar": "توسيع مسارات المعاهد المهنية العامة في تمديدات الطاقة الشمسية والمحولات والبطاريات."
+            },
+            "light": "Capability",
+            "shadow": "Power"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Enforce readable plain-language human appeal inside e-hailing, courier, and credit tools.",
+              "es": "Exigir revisión humana en lenguaje sencillo en plataformas de transporte, reparto y crédito.",
+              "ar": "إلزام المراجعة البشرية بلغة بسيطة مفهومة في منصات النقل والتوصيل والتمويل."
+            },
+            "light": "Clarity",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Back community Stokvel co-ops funding shared neighborhood cold rooms and tools jointly.",
+              "es": "Respaldar cooperativas stokvel vecinales financiando cámaras frías y talleres compartidos.",
+              "ar": "دعم تعاونيات الستوكفل المحلية لتمويل غرف التبريد والأدوات المشتركة في الأحياء."
+            },
+            "light": "Fairness",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Linking DHET public TVET clean-grid skills with neighborhood Stokvel tool-sharing and clear appeal laws opens dignified work.",
+          "es": "Unir formación TVET limpia con talleres cooperativos stokvel y leyes claras de apelación abre empleo digno.",
+          "ar": "يفتح الربط بين التدريب المهني للطاقة النظيفة وتعاونيات الستوكفل وقوانين الطعن الواضحة فرص عمل كريمة."
+        },
+        "actionCardTitle": {
+          "en": "Explore public TVET training & economic series",
+          "es": "Explora formación pública TVET y estadísticas de empleo",
+          "ar": "استكشف التدريب المهني العام وبيانات العمل"
+        },
+        "actionCardStep": {
+          "en": "Browse public vocational college pathways at dhet.gov.za alongside provincial youth skills data via statssa.gov.za.",
+          "es": "Consulta carreras técnicas públicas en dhet.gov.za junto a cifras juveniles provinciales en statssa.gov.za.",
+          "ar": "تصفح مسارات المعاهد المهنية العامة في dhet.gov.za وبيانات مهارات الشباب الإقليمية في statssa.gov.za."
+        },
+        "pledgeLabel": {
+          "en": "I'll back public TVET trades & clear worker appeals",
+          "es": "Apoyaré escuelas TVET solares y apelaciones laborales claras",
+          "ar": "سأدعم المعاهد المهنية الشمسية والطعون العمالية الواضحة"
+        },
+        "transcript": {
+          "en": "Linking DHET public TVET clean-grid skills with neighborhood Stokvel tool-sharing and clear appeal laws opens dignified work.",
+          "es": "Unir formación TVET limpia con talleres cooperativos stokvel y leyes claras de apelación abre empleo digno.",
+          "ar": "يفتح الربط بين التدريب المهني للطاقة النظيفة وتعاونيات الستوكفل وقوانين الطعن الواضحة فرص عمل كريمة."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Possible soon",
+        "reason": {
+          "en": "Public TVET technical colleges under DHET and Ubuntu community Stokvel funds drive grassroots entrepreneurship today.",
+          "es": "Escuelas públicas TVET bajo el DHET y fondos vecinales stokvel impulsan hoy oficios reales desde la base.",
+          "ar": "تدفع المعاهد التقنية العامة وصناديق التكافل المحلية ريادة الأعمال القاعدية اليوم."
+        },
+        "observedMetric": null,
+        "source": "DHET Public TVET Colleges",
+        "sourceUrl": "https://www.dhet.gov.za/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "DHET Public TVET Colleges",
+          "url": "https://www.dhet.gov.za/",
+          "note": "Training South African artisans, electricians, solar installers, and water technicians."
+        },
+        {
+          "title": "Stats SA Labor & Youth Indicators",
+          "url": "https://www.statssa.gov.za/",
+          "note": "Tracking skills gaps and township enterprise needs across provinces."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for South Africa civic & scholarly review",
+        "es": "Abierto a revisión cívica en South Africa",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول South Africa"
+      },
+      "status": "review_open"
+    },
+    "movie": {
+      "id": "zaf-movie",
+      "door": "movie",
+      "icon": "frame",
+      "doorTitle": {
+        "en": "Culture & Creativity",
+        "es": "Cultura y Creatividad",
+        "ar": "الثقافة والإبداع"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Ubuntu Stokvels & WeatherSA Commons",
+        "es": "Stokvels ubuntu y vigilancia climática SA",
+        "ar": "تعاونيات الستوكفل والمرصد الجنوب أفريقي"
+      },
+      "chipTitle": {
+        "en": "Protect eleven official languages, Khoekhoe-San, and beadwork craft",
+        "es": "Proteger once lenguas oficiales, legado khoekhoe-san y abalorios",
+        "ar": "حماية اللغات الرسمية الأحد عشر وتراث خوي-سان وحرف الخرز"
+      },
+      "title": {
+        "en": "Isicathamiya & Beadwork: named clan artistry",
+        "es": "Coros isicathamiya y abalorios: arte con autoría",
+        "ar": "غناء إيسيكاثاميا وفنون الخرز: إبداع موثق النسب"
+      },
+      "summary": {
+        "en": "Over eleven official tongues including isiZulu, isiXhosa, Sesotho, plus Khoekhoe-San rock lore, Ndebele geometry, and choral choirs enrich daily life.",
+        "es": "Más de once lenguas oficiales, arte rupestre khoekhoe-san, geometría ndebele y coros isicathamiya enriquecen la vida.",
+        "ar": "تُثري اللغات الرسمية الأحد عشر وفنون الصخر لخوي-سان وهندسة نديبيلي وجوقات الغناء الحياة اليومية."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "4 of 9 context flags are tracked across South Africa; local language libraries and beadworker naming prevent uncredited scraping.",
+        "es": "4 de 9 señales en Sudáfrica; bibliotecas lingüísticas locales y autoría nominal de bordados frenan copias sin crédito.",
+        "ar": "رُصدت 4 من 9 إشارات في جنوب أفريقيا؛ وتمنع المكتبات اللغوية وتوثيق الحرفيات الاستغلال دون إسناد."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "discernment",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "Named beadwork & choir provenance plus offline language readers",
+          "es": "Autoría comunitaria de abalorios y coros más libros locales offline",
+          "ar": "إثبات مصدر الخرز والجوقات مقترناً بكتب لغوية محلية دون سحابة"
+        },
+        "safeguardChecklistIdx": 2
+      },
+      "atlasRefs": [
+        "SC-04",
+        "SC-16"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto listens to a KwaZulu-Natal choral elder and a Ndebele muralist record pattern meanings beside multilingual campus readers.",
+          "es": "Toto escucha a un director coral en KwaZulu-Natal y una muralista ndebele registrar significados en lectores locales.",
+          "ar": "يستمع توتو إلى شيخ جوقة وفنانة جداريات نديبيلي يوثقان معاني النقوش مع قارئات جامعية متعددة اللغات."
+        },
+        "totoLine": {
+          "en": "Toto: Murals & choirs kept living clan meanings.",
+          "es": "Toto: Murales y coros conservaron su raíz real.",
+          "ar": "توتو: الجداريات والأجواق حفظت معانيها الأصيلة."
+        },
+        "transcript": {
+          "en": "Toto listens to a KwaZulu-Natal choral elder and a Ndebele muralist record pattern meanings beside multilingual campus readers.",
+          "es": "Toto escucha a un director coral en KwaZulu-Natal y una muralista ndebele registrar significados en lectores locales.",
+          "ar": "يستمع توتو إلى شيخ جوقة وفنانة جداريات نديبيلي يوثقان معاني النقوش مع قارئات جامعية متعددة اللغات."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Stock design engines strip sacred Zulu beadwork messages and Ndebele homestead symmetry into generic prints without community consent.",
+          "es": "Motores genéricos de diseño copian cuentas zulúes con mensaje y murales ndebele sin permiso ni pago comunitario.",
+          "ar": "تجرّد محركات التصميم العامة رسائل خرز الزولو وزخارف نديبيلي من معانيها في طباعات عامة دون موافقة مجتمعية."
+        },
+        "transcript": {
+          "en": "Stock design engines strip sacred Zulu beadwork messages and Ndebele homestead symmetry into generic prints without community consent.",
+          "es": "Motores genéricos de diseño copian cuentas zulúes con mensaje y murales ndebele sin permiso ni pago comunitario.",
+          "ar": "تجرّد محركات التصميم العامة رسائل خرز الزولو وزخارف نديبيلي من معانيها في طباعات عامة دون موافقة مجتمعية."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do South African scholars, choirs, and rural artisans protect multilingual books and visual symbolism intact?",
+          "es": "¿Cómo protegen académicos, coros y artesanos sudafricanos libros multilingües y simbolismo visual íntegro?",
+          "ar": "كيف يحمي الباحثون والأجواق والحرفيون في جنوب أفريقيا الكتب متعددة اللغات والرموز البصرية كاملة؟"
+        },
+        "transcript": {
+          "en": "How do South African scholars, choirs, and rural artisans protect multilingual books and visual symbolism intact?",
+          "es": "¿Cómo protegen académicos, coros y artesanos sudafricanos libros multilingües y simbolismo visual íntegro?",
+          "ar": "كيف يحمي الباحثون والأجواق والحرفيون في جنوب أفريقيا الكتب متعددة اللغات والرموز البصرية كاملة؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Publish open textbooks and cultural recordings across all official & Khoekhoe-San tongues via universities.",
+              "es": "Publicar textos escolares y audios culturales abiertos en todas las lenguas oficiales y khoekhoe-san.",
+              "ar": "نشر الكتب المدرسية والتسجيلات الثقافية المفتوحة بكافة اللغات الرسمية ولغات خوي-سان."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Require community naming and cooperative royalties for traditional beadwork and mural designs.",
+              "es": "Exigir nombre comunitario y regalías cooperativas al reproducir diseños de abalorios y murales.",
+              "ar": "اشتراط التسمية المجتمعية والعائد التعاوني عند استخدام نقوش الخرز والجداريات."
+            },
+            "light": "Fairness",
+            "shadow": "Power"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Connect township schools with elders teaching oral praise poetry, choral craft, and bead reading.",
+              "es": "Vincular escuelas con mayores que enseñan poesía oral, técnica coral y lectura de abalorios.",
+              "ar": "ربط المدارس بكبار السن لتعليم الشعر الشفهي وفن الجوقات وقراءة رموز الخرز."
+            },
+            "light": "Wisdom",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Multilingual university presses alongside named community beadwork trusts keep South Africa's diverse voices thriving.",
+          "es": "Prensas universitarias multilingües junto a fideicomisos nominales de abalorios sostienen voces diversas.",
+          "ar": "تحفظ المطابع الجامعية متعددة اللغات ومجالس الحرفيات الموثقة ازدهار التنوع اللغوي والثقافي."
+        },
+        "actionCardTitle": {
+          "en": "Support multilingual education & craft naming",
+          "es": "Apoya libros multilingües y autoría artesanal comunitaria",
+          "ar": "ادعم التعليم متعدد اللغات وتوثيق الحرف المجتمعية"
+        },
+        "actionCardStep": {
+          "en": "Explore public multilingual college literacy work at dhet.gov.za and demographic language atlases at statssa.gov.za.",
+          "es": "Consulta alfabetización multilingüe pública en dhet.gov.za y atlas lingüísticos del censo en statssa.gov.za.",
+          "ar": "اطلع على مبادرات محو الأمية متعددة اللغات في dhet.gov.za وأطلس اللغات الإحصائي في statssa.gov.za."
+        },
+        "pledgeLabel": {
+          "en": "I'll credit beadwork artists & multilingual heritage",
+          "es": "Citaré orígenes comunitarios y diversidad de lenguas",
+          "ar": "سأوثّق أسماء الحرفيين والتنوع اللغوي الحقيقي"
+        },
+        "transcript": {
+          "en": "Multilingual university presses alongside named community beadwork trusts keep South Africa's diverse voices thriving.",
+          "es": "Prensas universitarias multilingües junto a fideicomisos nominales de abalorios sostienen voces diversas.",
+          "ar": "تحفظ المطابع الجامعية متعددة اللغات ومجالس الحرفيات الموثقة ازدهار التنوع اللغوي والثقافي."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "All eleven+ official spoken and signed languages alongside public university linguistic initiatives anchor living culture today.",
+          "es": "Más de once lenguas oficiales y de señas junto a iniciativas lingüísticas universitarias sostienen la cultura viva.",
+          "ar": "تُرسّخ اللغات الرسمية المتعددة ولغة الإشارة والمبادرات اللغوية الجامعية الثقافة الحية اليوم."
+        },
+        "observedMetric": null,
+        "source": "DHET Multilingual College Language Plans",
+        "sourceUrl": "https://www.dhet.gov.za/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "DHET Multilingual College Language Plans",
+          "url": "https://www.dhet.gov.za/",
+          "note": "Advancing mother-tongue technical and humanities learning across campuses."
+        },
+        {
+          "title": "Stats SA National Language Atlas",
+          "url": "https://www.statssa.gov.za/",
+          "note": "Documenting provincial home languages across South Africa."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for South Africa civic & scholarly review",
+        "es": "Abierto a revisión cívica en South Africa",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول South Africa"
+      },
+      "status": "review_open"
+    },
+    "world": {
+      "id": "zaf-world",
+      "door": "world",
+      "icon": "lamp",
+      "doorTitle": {
+        "en": "Public Good",
+        "es": "Bien Público",
+        "ar": "الصالح العام"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Ubuntu Stokvels & WeatherSA Commons",
+        "es": "Stokvels ubuntu y vigilancia climática SA",
+        "ar": "تعاونيات الستوكفل والمرصد الجنوب أفريقي"
+      },
+      "chipTitle": {
+        "en": "Manage Fynbos fire cycles, Drakensberg water, and flood drains",
+        "es": "Cuidar fuego natural fynbos, fuentes del Drakensberg y drenajes",
+        "ar": "إدارة دورات حرائق الفينبوس ومصادر دراكنزبرغ ومصارف الفيضانات"
+      },
+      "title": {
+        "en": "Drakensberg & Fynbos Shield: ridge to cape",
+        "es": "Escudo Drakensberg y fynbos: cumbre a cabo",
+        "ar": "درع دراكنزبرغ والفينبوس: من القمم إلى الرأس"
+      },
+      "summary": {
+        "en": "Eastern coastal floods in KwaZulu-Natal, Cape Town multi-year water limits, and invasive pine trees fueling wildfires require ecological balance.",
+        "es": "Inundaciones en el este, sequías cíclicas en el Cabo y pinos invasores combustibles exigen equilibrio ecológico.",
+        "ar": "تتطلب فيضانات الساحل الشرقي وقيود المياه الدورية في كيب تاون والأشجار الدخيلة سريعة الاشتعال توازناً بيئياً دقيقاً."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "4 of 9 context flags are tracked across South Africa; clearing thirsty invasive trees, intact Drakensberg sponges, and river drains protect towns.",
+        "es": "4 de 9 señales en Sudáfrica; despejar especies invasoras sedientas, cuidar esponjas del Drakensberg y limpiar cauces protege.",
+        "ar": "رُصدت 4 من 9 إشارات في جنوب أفريقيا؛ وتصون إزالة النباتات الدخيلة وحفظ مستجمعات الجبال وتنظيف المصارف المدن."
+      },
+      "shadowTag": "Speed",
+      "binding": {
+        "primary": "infrastructure",
+        "secondary": "t_half",
+        "dependencyLabel": {
+          "en": "Working-for-Water alien plant clearing plus Drakensberg grasslands",
+          "es": "Brigadas Working-for-Water contra invasoras más pastizales del Drakensberg",
+          "ar": "فرق تنظيف النباتات الدخيلة المستهلكة للمياه ومراعي دراكنزبرغ الحافظة"
+        },
+        "safeguardChecklistIdx": 1
+      },
+      "atlasRefs": [
+        "SC-14",
+        "SC-25"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto watches a Cape conservation crew clear thirsty invasive wattles above a mountain stream feeding municipal reservoirs steadily.",
+          "es": "Toto ve a una brigada despejar acacias invasoras sedientas en el Cabo recuperando caudales hacia embalses vecinos.",
+          "ar": "يشاهد توتو فريق صيانة بيئية يزيل أشجاراً دخيلة مستهلكة للمياه فوق جدول يغذي خزانات المدينة بثبات."
+        },
+        "totoLine": {
+          "en": "Toto: Cleared catchments restored clean stream flow.",
+          "es": "Toto: Cuencas limpias recuperaron agua limpia.",
+          "ar": "توتو: المستجمعات المنظّفة استعادت تدفق المياه النقية."
+        },
+        "transcript": {
+          "en": "Toto watches a Cape conservation crew clear thirsty invasive wattles above a mountain stream feeding municipal reservoirs steadily.",
+          "es": "Toto ve a una brigada despejar acacias invasoras sedientas en el Cabo recuperando caudales hacia embalses vecinos.",
+          "ar": "يشاهد توتو فريق صيانة بيئية يزيل أشجاراً دخيلة مستهلكة للمياه فوق جدول يغذي خزانات المدينة بثبات."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Ignoring thirsty invasive trees along water catchments or paving river floodplains triggers both fierce summer fires and mudslides.",
+          "es": "Descuidar árboles invasores en cabeceras o pavimentar riberas desata tanto incendios intensos como deslaves.",
+          "ar": "يُشعل إهمال النباتات الدخيلة في المنابع أو التضييق على ضفاف الأنهار الحرائقَ الصيفية والانزلاقات الطينية معاً."
+        },
+        "transcript": {
+          "en": "Ignoring thirsty invasive trees along water catchments or paving river floodplains triggers both fierce summer fires and mudslides.",
+          "es": "Descuidar árboles invasores en cabeceras o pavimentar riberas desata tanto incendios intensos como deslaves.",
+          "ar": "يُشعل إهمال النباتات الدخيلة في المنابع أو التضييق على ضفاف الأنهار الحرائقَ الصيفية والانزلاقات الطينية معاً."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do South African river teams and neighborhoods guard water catchments, manage Fynbos fires, and prevent coastal floods?",
+          "es": "¿Cómo protegen equipos hídricos y barrios sudafricanos cuencas altas, fuego natural fynbos y drenajes costeros?",
+          "ar": "كيف تحمي فرق المياه والأحياء في جنوب أفريقيا مستجمعات المياه وتدير حرائق الفينبوس وتمنع الفيضانات؟"
+        },
+        "transcript": {
+          "en": "How do South African river teams and neighborhoods guard water catchments, manage Fynbos fires, and prevent coastal floods?",
+          "es": "¿Cómo protegen equipos hídricos y barrios sudafricanos cuencas altas, fuego natural fynbos y drenajes costeros?",
+          "ar": "كيف تحمي فرق المياه والأحياء في جنوب أفريقيا مستجمعات المياه وتدير حرائق الفينبوس وتمنع الفيضانات؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Expand community alien-plant clearing along river headwaters freeing clean stream flow.",
+              "es": "Ampliar brigadas comunitarias que retiran plantas invasoras en cabeceras liberando agua.",
+              "ar": "توسيع فرق إزالة النباتات الدخيلة في منابع الأنهار لاستعادة تدفق المياه النظيفة."
+            },
+            "light": "Capability",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Maintain Drakensberg highland wetlands and practice controlled ecological Fynbos burns.",
+              "es": "Conservar humedales altos del Drakensberg y quemas ecológicas controladas en fynbos.",
+              "ar": "صون مستنقعات مرتفعات دراكنزبرغ وإجراء الحروق البيئية المراقبة في الفينبوس."
+            },
+            "light": "Foresight",
+            "shadow": "Speed"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Pair Durban and coastal stormwater culvert clearings with WeatherSA rainfall alerts.",
+              "es": "Unir limpieza previa de alcantarillas en costa con avisos tempranos en weathersa.co.za.",
+              "ar": "ربط حملات تنظيف مصارف السيول الساحلية مع تنبيهات الأمطار المبكرة في weathersa.co.za."
+            },
+            "light": "Fairness",
+            "shadow": "Control"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Removing thirsty alien pines overhead while keeping coastal culverts clear below guards water supply and neighborhoods alike.",
+          "es": "Retirar especies invasoras sedientas en alturas y limpiar desagües costeros protege agua y hogares juntos.",
+          "ar": "تحمي إزالة الأشجار الدخيلة في الأعالي وتنظيف المصارف الساحلية إمدادات المياه والأحياء معاً."
+        },
+        "actionCardTitle": {
+          "en": "Follow WeatherSA flood alerts & water care",
+          "es": "Sigue alertas de lluvia WeatherSA y cuida cauces locales",
+          "ar": "تابع تنبيهات السيول في WeatherSA وصُن المجاري المحلية"
+        },
+        "actionCardStep": {
+          "en": "Track coastal and escarpment rainfall impact advisories at weathersa.co.za and household water trends at statssa.gov.za.",
+          "es": "Consulta avisos de impacto pluvial en weathersa.co.za y tendencias hídricas del censo en statssa.gov.za.",
+          "ar": "تابع تنبيهات تأثير الأمطار في weathersa.co.za واتجاهات المياه الأسرية في statssa.gov.za."
+        },
+        "pledgeLabel": {
+          "en": "I'll back catchment clearing & WeatherSA alerts",
+          "es": "Apoyaré limpieza de cuencas y avisos reales WeatherSA",
+          "ar": "سأدعم تنظيف المستجمعات وتنبيهات الأرصاد الموثوقة"
+        },
+        "transcript": {
+          "en": "Removing thirsty alien pines overhead while keeping coastal culverts clear below guards water supply and neighborhoods alike.",
+          "es": "Retirar especies invasoras sedientas en alturas y limpiar desagües costeros protege agua y hogares juntos.",
+          "ar": "تحمي إزالة الأشجار الدخيلة في الأعالي وتنظيف المصارف الساحلية إمدادات المياه والأحياء معاً."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Community catchment restoration programs, ecological Fynbos fire teams, and provincial SAWS warning units operate continuously today.",
+          "es": "Programas comunitarios de cuencas, brigadas de fuego fynbos y alertas provinciales SAWS operan hoy continuamente.",
+          "ar": "تعمل برامج ترميم المستجمعات وفرق إدارة حرائق الفينبوس ووحدات الإنذار الإقليمية باستمرار اليوم."
+        },
+        "observedMetric": null,
+        "source": "WeatherSA Flood & Fire Alerts",
+        "sourceUrl": "https://www.weathersa.co.za/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "WeatherSA Flood & Fire Alerts",
+          "url": "https://www.weathersa.co.za/",
+          "note": "Issuing fire danger indexes and flash flood advisories across municipalities."
+        },
+        {
+          "title": "Stats SA Municipal Water Access",
+          "url": "https://www.statssa.gov.za/",
+          "note": "Tracking household water resilience and rural spring supply."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for South Africa civic & scholarly review",
+        "es": "Abierto a revisión cívica en South Africa",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول South Africa"
+      },
+      "status": "review_open"
+    }
+  }
+}

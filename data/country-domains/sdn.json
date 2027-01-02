@@ -1,0 +1,971 @@
+{
+  "iso": "SDN",
+  "countryName": "Sudan",
+  "countryTradition": {
+    "traditionLabel": {
+      "en": "Nile Sagia Farms, Nafeer Mutual Aid & Red Sea Coral",
+      "es": "Riego sagia del Nilo, ayuda nafeer y mar Rojo",
+      "ar": "سواقي النيل ونفير التكافل وشعاب البحر الأحمر"
+    },
+    "era": "living",
+    "originRegion": {
+      "en": "Sudan",
+      "es": "Sudán",
+      "ar": "السودان"
+    },
+    "originNote": {
+      "en": "Sudan links Nile river-island agriculture, nafeer neighborhood mutual aid, and Red Sea Port Sudan-Dungonab reefs with World Bank and WHO.",
+      "es": "Sudán une agricultura ribereña del Nilo, ayuda mutua vecinal nafeer y arrecifes de Dungonab con Banco Mundial y OMS.",
+      "ar": "يجمع السودان زراعة جزر النيل ونفير التكافل المجتمعي وشعاب دونقناب في البحر الأحمر مع البنك الدولي والصحة العالمية."
+    },
+    "sources": [
+      {
+        "title": "World Bank Sudan Overview",
+        "url": "https://www.worldbank.org/en/country/sudan",
+        "note": "Tracking Nile irrigation food security, solar community infrastructure, and rural resilience."
+      },
+      {
+        "title": "WHO Sudan Health Overview",
+        "url": "https://www.who.int/countries/sdn",
+        "note": "Supporting clinic cold chains, emergency clean water safety, and heat-and-flood preparedness."
+      }
+    ]
+  },
+  "domains": {
+    "mysteries": {
+      "id": "sdn-mysteries",
+      "door": "mysteries",
+      "icon": "chalkboard",
+      "doorTitle": {
+        "en": "Open Problems",
+        "es": "Problemas Abiertos",
+        "ar": "مشكلات مفتوحة"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Nile Sagia Farms, Nafeer Mutual Aid & Red Sea Coral",
+        "es": "Riego sagia del Nilo, ayuda nafeer y mar Rojo",
+        "ar": "سواقي النيل ونفير التكافل وشعاب البحر الأحمر"
+      },
+      "chipTitle": {
+        "en": "Verify Nile crests, kharif rains & clinics via WHO",
+        "es": "Validar crecidas del Nilo, lluvias kharif y salud vía OMS",
+        "ar": "التحقق من فيضان النيل وأمطار الخريف والعيادات عبر الصحة"
+      },
+      "title": {
+        "en": "Nile Kharif Floods & Atbara Swells: nilometers first",
+        "es": "Crecidas del Nilo y lluvias kharif: escalas primero",
+        "ar": "فيضان النيل ونهر عطبرة وأمطار الخريف: المقاييس أولاً"
+      },
+      "summary": {
+        "en": "Seasonal White-and-Blue Nile kharif floods meeting at Khartoum alongside Gash and Atbara river surges need clear facts.",
+        "es": "Crecidas estacionales kharif del Nilo Blanco y Azul junto a crecidas de los ríos Gash y Atbara exigen datos claros.",
+        "ar": "تستوجب سيول الخريف والتقاء النيلين الأبيض والأزرق ونهرَي عطبرة والقاش بياناتٍ مائيةً وصحيةً واضحة وموثوقة."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Regional Coverage (1 of 4 baseline pillars tracked in Sudan); comprehensive empirical readiness awaits testing.",
+        "es": "Cobertura regional (1 de 4 pilares base observados en Sudán); la nota empírica integral aguarda evaluación.",
+        "ar": "تغطية إقليمية (ركيزة واحدة من أربع في السودان)؛ والتقييم التجريبي الشامل ينتظر الدراسة الكاملة."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "discernment",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "WHO & World Bank briefs paired with river nilometers & radio",
+          "es": "Fichas OMS y Banco Mundial junto a escalas del Nilo y radio local",
+          "ar": "تقارير الصحة والبنك الدولي مع مقاييس النيل والإذاعات المحلية"
+        },
+        "safeguardChecklistIdx": 2
+      },
+      "atlasRefs": [
+        "SC-06",
+        "SC-14"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto watches a Nile ferry keeper near Atbara read carved stone flood steps beside local Arabic radio water-safety guidance.",
+          "es": "Toto ve cerca de Atbara leer escalas en piedra del Nilo junto a avisos claros de agua segura por radio local en árabe.",
+          "ar": "يشاهد توتو مراقباً قرب عطبرة يقرأ تدريجات النيل الحجرية بجانب إرشادات السلامة المائية بالإذاعة المحلية."
+        },
+        "totoLine": {
+          "en": "Toto: Nile stone gauge & Arabic bulletin aligned.",
+          "es": "Toto: Escala pétrea del Nilo y boletín coincidieron.",
+          "ar": "توتو: تطابقت علامة مقياس النيل مع النشرة الإذاعية بوضوح."
+        },
+        "transcript": {
+          "en": "Toto watches a Nile ferry keeper near Atbara read carved stone flood steps beside local Arabic radio water-safety guidance.",
+          "es": "Toto ve cerca de Atbara leer escalas en piedra del Nilo junto a avisos claros de agua segura por radio local en árabe.",
+          "ar": "يشاهد توتو مراقباً قرب عطبرة يقرأ تدريجات النيل الحجرية بجانب إرشادات السلامة المائية بالإذاعة المحلية."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Outdated Kassala-Gash washout videos and false dam alerts circulate rapidly down phone chats before river posts verify water stages.",
+          "es": "Videos viejos del río Gash en Kassala y falsos avisos de presas corren por móviles antes de confirmar niveles fluviales.",
+          "ar": "تنتشر مقاطع قديمة لسيول القاش في كسلا وشائعات السدود قبل التحقق من مقاييس الأنهار أو نشرات الصحة."
+        },
+        "transcript": {
+          "en": "Outdated Kassala-Gash washout videos and false dam alerts circulate rapidly down phone chats before river posts verify water stages.",
+          "es": "Videos viejos del río Gash en Kassala y falsos avisos de presas corren por móviles antes de confirmar niveles fluviales.",
+          "ar": "تنتشر مقاطع قديمة لسيول القاش في كسلا وشائعات السدود قبل التحقق من مقاييس الأنهار أو نشرات الصحة."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do Northern State Nile islands, Kassala date gardens, and Port Sudan neighborhoods check floods and clinic access calmly?",
+          "es": "¿Cómo comprueban islas del Nilo norteño, huertos de Kassala y barrios de Port Sudán crecidas y salud con calma?",
+          "ar": "كيف تتحقق جزر النيل بالشمالية وبساتين كسلا وأحياء بورتسودان من السيول وتوفر العيادات بهدوء؟"
+        },
+        "transcript": {
+          "en": "How do Northern State Nile islands, Kassala date gardens, and Port Sudan neighborhoods check floods and clinic access calmly?",
+          "es": "¿Cómo comprueban islas del Nilo norteño, huertos de Kassala y barrios de Port Sudán crecidas y salud con calma?",
+          "ar": "كيف تتحقق جزر النيل بالشمالية وبساتين كسلا وأحياء بورتسودان من السيول وتوفر العيادات بهدوء؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Anchor seasonal water sanitation, hospital solar readiness, and cholera-dengue prevention at who.int/countries/sdn.",
+              "es": "Basar salubridad del agua, respaldo solar hospitalario y alerta epidemiológica directamente en who.int/countries/sdn.",
+              "ar": "الاعتماد في سلامة المياه وطاقة المستشفيات والوقاية من الأوبئة على who.int/countries/sdn."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Cross-verify irrigation, food security, and basic infrastructure briefs via worldbank.org/en/country/sudan.",
+              "es": "Contrastar seguridad alimentaria, riego e infraestructura básica mediante worldbank.org/en/country/sudan.",
+              "ar": "مراجعة مؤشرات الأمن الغذائي والري والبنية الأساسية بشفافية عبر صفحة البنك الدولي للسودان."
+            },
+            "light": "Wisdom",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Preserve town radio bulletins in Sudanese Arabic, Nubian, Beja (Bidhaawyeet), and Fur alongside stone gauges.",
+              "es": "Conservar avisos radiales en árabe sudanés, nubio, beja y fur junto a escalas de piedra del Nilo.",
+              "ar": "صون النشرات الإذاعية بالعربية السودانية والنوبية والبجاوية والفور بجانب مقاييس الحجر النيلية."
+            },
+            "light": "Foresight",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Ancient riverside height steps joined with multi-language town radio and WHO alerts steady communities across Nile and Red Sea.",
+          "es": "Escalas fluviales junto a radio en lenguas locales y boletines OMS serenan riberas del Nilo y el mar Rojo.",
+          "ar": "تُبقي مقاييس الأنهار مع الإذاعات المحلية وتنبيهات الصحة العالمية ضفافَ النيل والبحر الأحمر مطمئنة."
+        },
+        "actionCardTitle": {
+          "en": "Check WHO & World Bank Sudan briefs",
+          "es": "Consulta avisos OMS y Banco Mundial de Sudán",
+          "ar": "راجع تقارير الصحة والبنك الدولي للسودان"
+        },
+        "actionCardStep": {
+          "en": "Verify clinic readiness and water safety at who.int/countries/sdn alongside food and recovery briefs on worldbank.org/en/country/sudan.",
+          "es": "Verifica salud y agua segura en who.int/countries/sdn junto a informes en worldbank.org/en/country/sudan.",
+          "ar": "تحقق من جاهزية العيادات والمياه في who.int/countries/sdn ومؤشرات الغذاء لدى البنك الدولي."
+        },
+        "pledgeLabel": {
+          "en": "I'll verify Nile levels via river gauges & WHO",
+          "es": "Confirmaré niveles del Nilo vía escalas y OMS",
+          "ar": "سأتحقق من مناسيب النيل عبر المقاييس والصحة"
+        },
+        "transcript": {
+          "en": "Ancient riverside height steps joined with multi-language town radio and WHO alerts steady communities across Nile and Red Sea.",
+          "es": "Escalas fluviales junto a radio en lenguas locales y boletines OMS serenan riberas del Nilo y el mar Rojo.",
+          "ar": "تُبقي مقاييس الأنهار مع الإذاعات المحلية وتنبيهات الصحة العالمية ضفافَ النيل والبحر الأحمر مطمئنة."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Community *nafeer* dike volunteers, Nile river ferry stations, and WHO health teams share critical updates today.",
+          "es": "Voluntarios vecinales nafeer en diques, muelles del Nilo y equipos sanitarios OMS difunden datos críticos hoy.",
+          "ar": "يواصل متطوعو النفير في السدود ومحطات النيل وفرق الصحة نقل المستجدات الميدانية الموثوقة اليوم."
+        },
+        "observedMetric": null,
+        "source": "WHO Sudan Health & Flood Safety",
+        "sourceUrl": "https://www.who.int/countries/sdn",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "WHO Sudan Health & Flood Safety",
+          "url": "https://www.who.int/countries/sdn",
+          "note": "Supporting emergency clean water, clinic cold chains, and heat protection."
+        },
+        {
+          "title": "World Bank Sudan Food & Resilience",
+          "url": "https://www.worldbank.org/en/country/sudan",
+          "note": "Tracking Nile irrigation food access, solar clinics, and community safety."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Sudan civic & scholarly review",
+        "es": "Abierto a revisión cívica en Sudan",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Sudan"
+      },
+      "status": "review_open"
+    },
+    "gadgets": {
+      "id": "sdn-gadgets",
+      "door": "gadgets",
+      "icon": "pocket",
+      "doorTitle": {
+        "en": "Everyday Technologies",
+        "es": "Tecnologías Cotidianas",
+        "ar": "تقنيات يومية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Nile Sagia Farms, Nafeer Mutual Aid & Red Sea Coral",
+        "es": "Riego sagia del Nilo, ayuda nafeer y mar Rojo",
+        "ar": "سواقي النيل ونفير التكافل وشعاب البحر الأحمر"
+      },
+      "chipTitle": {
+        "en": "Keep clinic solar, SDG cash & Nile clay zir pots",
+        "es": "Solar clínico, efectivo SDG y vasijas frescas zir",
+        "ar": "بقاء شمسية العيادات ونقد الجنيه وأواني الزير الفخارية"
+      },
+      "title": {
+        "en": "Clinic Solar, Solar Pumps & Clay Zir Pots: steady care",
+        "es": "Solar clínico, bombas solares y vasijas zir: firmeza",
+        "ar": "شمسية العيادات والمضخات وأزيار الفخار: ثبات يومي"
+      },
+      "summary": {
+        "en": "When power grids falter or telecom corridors drop, solar clinic refrigerators, solar water pumps, and *nafeer* clay water *zirs* endure.",
+        "es": "Cuando fallan redes eléctricas o comunicaciones, neveras solares clínicas, bombas solares y vasijas zir de agua fresca sostienen.",
+        "ar": "حين تتعطل الشبكات الكهربائية أو الاتصالات، تصمد ثلاجات العيادات الشمسية ومضخات الآبار وأزيار الفخار العامة."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Solar-battery hospital and clinic vaccine chillers, community solar irrigation pumps, Sudanese Pound cash, and shaded clay *zirs* hold calm.",
+        "es": "Neveras solares en clínicas, bombas solares de riego, billetes SDG y tinajas de barro zir mantienen frescura y salud.",
+        "ar": "تحفظ ثلاجات المستشفيات الشمسية ومضخات الري الشمسية وأوراق الجنيه السوداني SDG وأزيار الماء المبرد السكينة."
+      },
+      "shadowTag": "Dependence",
+      "binding": {
+        "primary": "t_half",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "Solar clinic cold-chains, solar farm pumps & community clay zirs",
+          "es": "Cadena solar en clínicas, bombas agrícolas solares y tinajas zir",
+          "ar": "تبريد شمسي بالعيادات ومضخات زراعية شمسية وأزيار الفخار العامة"
+        },
+        "safeguardChecklistIdx": 0
+      },
+      "atlasRefs": [
+        "SC-19",
+        "SC-20"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto drinks cool filtered water from a shaded roadside Nile clay *zir* beside solar pump panels feeding crisp river-island okra plots.",
+          "es": "Toto bebe agua fresca de una tinaja zir sombreada junto a paneles solares que riegan huertos fértiles ribereños.",
+          "ar": "يشرب توتو ماءً بارداً نقياً من زيرٍ فخاري مظلل بجانب ألواحٍ شمسية تضخ ماء الري لمزارع الجزر النيلية."
+        },
+        "totoLine": {
+          "en": "Toto: Solar Nile pump & clay zir served neighborhood.",
+          "es": "Toto: Bomba solar del Nilo y tinaja zir sirvieron al barrio.",
+          "ar": "توتو: روت مضخة النيل الشمسية وزِيرُ الفخار أهلَ الحي."
+        },
+        "transcript": {
+          "en": "Toto drinks cool filtered water from a shaded roadside Nile clay *zir* beside solar pump panels feeding crisp river-island okra plots.",
+          "es": "Toto bebe agua fresca de una tinaja zir sombreada junto a paneles solares que riegan huertos fértiles ribereños.",
+          "ar": "يشرب توتو ماءً بارداً نقياً من زيرٍ فخاري مظلل بجانب ألواحٍ شمسية تضخ ماء الري لمزارع الجزر النيلية."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Grid blackouts and fuel shortages halt diesel farm pumps and app-only banking across Gezira, River Nile, and Kordofan.",
+          "es": "Apagones y escasez de combustible detienen bombas diésel y apps bancarias entre Gezira, Nilo y Kordofán.",
+          "ar": "تعطل انقطاعات الكهرباء ونقص الوقود مضخاتِ الديزل والتطبيقات المصرفية في الجزيرة ونهر النيل وكردفان."
+        },
+        "transcript": {
+          "en": "Grid blackouts and fuel shortages halt diesel farm pumps and app-only banking across Gezira, River Nile, and Kordofan.",
+          "es": "Apagones y escasez de combustible detienen bombas diésel y apps bancarias entre Gezira, Nilo y Kordofán.",
+          "ar": "تعطل انقطاعات الكهرباء ونقص الوقود مضخاتِ الديزل والتطبيقات المصرفية في الجزيرة ونهر النيل وكردفان."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do Northern State river plots, Gedaref clinics, and Darfur wells keep irrigation pumping, vaccines cold, and shops open?",
+          "es": "¿Cómo mantienen huertos del norte, postas de Gedaref y pozos de Darfur riego solar, frío médico y comercio activo?",
+          "ar": "كيف تحفظ مزارع الولاية الشمالية وعيادات القضارف وآبار دارفور الريَّ والتبريد والأسواق عاملةً؟"
+        },
+        "transcript": {
+          "en": "How do Northern State river plots, Gedaref clinics, and Darfur wells keep irrigation pumping, vaccines cold, and shops open?",
+          "es": "¿Cómo mantienen huertos del norte, postas de Gedaref y pozos de Darfur riego solar, frío médico y comercio activo?",
+          "ar": "كيف تحفظ مزارع الولاية الشمالية وعيادات القضارف وآبار دارفور الريَّ والتبريد والأسواق عاملةً؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Expand autonomous solar-battery vaccine fridges and solar river/borehole pumps replacing fragile diesel fuel.",
+              "es": "Ampliar neveras solares autónomas de vacunas y bombas solares fluviales que reemplacen el diésel frágil.",
+              "ar": "توسيع ثلاجات اللقاحات الشمسية ومضخات المياه والري الشمسية للاستغناء عن وقود الديزل الهش."
+            },
+            "light": "Capability",
+            "shadow": "Control"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Keep Sudanese Pound (SDG) banknotes and printed paper health booklets usable alongside Bankak mobile transfers.",
+              "es": "Mantener billetes SDG y cartillas impresas de salud válidos junto a transferencias electrónicas locales.",
+              "ar": "إبقاء أوراق الجنيه السوداني SDG ودفاتر الصحة الورقية صالحةً بجانب التحويلات الهاتفية."
+            },
+            "light": "Fairness",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Preserve shaded neighborhood clay *zir* drinking pots, *zeer* food-cooling pots, and hand-crank radio sets.",
+              "es": "Conservar tinajas vecinales de agua fresca zir, enfriadores dobles zeer y radios manuales con dínamo.",
+              "ar": "صون أزيار الشرب المظللة في الأحياء ومبردات الزير المزدوجة وأجهزة الراديو الميكانيكية."
+            },
+            "light": "Foresight",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Solar river-and-well pumps paired with clinic cold chains and clay zirs keep water flowing, medicine safe, and neighborhoods cool.",
+          "es": "Bombas solares junto a frío clínico y tinajas zir conservan agua, medicinas seguras y barrios frescos.",
+          "ar": "تصون المضخات الشمسية مع تبريد العيادات وأزيار الفخار تدفقَ المياه وسلامةَ الدواء وانتعاش الأحياء."
+        },
+        "actionCardTitle": {
+          "en": "Keep paper card, SDG cash & shaded zir jar",
+          "es": "Conserva cartilla impresa, efectivo SDG y tinaja zir",
+          "ar": "احتفظ بالبطاقة الورقية ونقد الجنيه وزِير الفخار المظلل"
+        },
+        "actionCardStep": {
+          "en": "Check rural clinic cold-chain coverage at who.int/countries/sdn alongside solar irrigation work on worldbank.org/en/country/sudan.",
+          "es": "Revisa frío clínico en who.int/countries/sdn junto a riego solar en worldbank.org/en/country/sudan.",
+          "ar": "راجع دعم التبريد في who.int/countries/sdn ومشاريع الري الشمسي لدى البنك الدولي."
+        },
+        "pledgeLabel": {
+          "en": "I'll back autonomous clinic solar & solar water pumps",
+          "es": "Apoyaré solar clínico autónomo y bombas solares de agua",
+          "ar": "سأدعم شمسية العيادات والمضخات الشمسية"
+        },
+        "transcript": {
+          "en": "Solar river-and-well pumps paired with clinic cold chains and clay zirs keep water flowing, medicine safe, and neighborhoods cool.",
+          "es": "Bombas solares junto a frío clínico y tinajas zir conservan agua, medicinas seguras y barrios frescos.",
+          "ar": "تصون المضخات الشمسية مع تبريد العيادات وأزيار الفخار تدفقَ المياه وسلامةَ الدواء وانتعاش الأحياء."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "River Nile and Northern State community solar irrigation pumps, WHO solar clinic chillers, and *nafeer* clay *zir* stands serve today.",
+          "es": "Bombas solares comunitarias en el Nilo norteño, neveras solares OMS y tinajas vecinales zir sirven hoy.",
+          "ar": "تعمل مضخات الري الشمسية في نهر النيل والشمالية وثلاجات العيادات وأزيار السبيل المجتمعية اليوم."
+        },
+        "observedMetric": null,
+        "source": "WHO Sudan Solar Cold Chains",
+        "sourceUrl": "https://www.who.int/countries/sdn",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "WHO Sudan Solar Cold Chains",
+          "url": "https://www.who.int/countries/sdn",
+          "note": "Maintaining autonomous clinic solar refrigeration and safe water points."
+        },
+        {
+          "title": "World Bank Sudan Solar Agriculture",
+          "url": "https://www.worldbank.org/en/country/sudan",
+          "note": "Tracking transition to resilient community solar irrigation and solar wells."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Sudan civic & scholarly review",
+        "es": "Abierto a revisión cívica en Sudan",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Sudan"
+      },
+      "status": "review_open"
+    },
+    "epic": {
+      "id": "sdn-epic",
+      "door": "epic",
+      "icon": "eye",
+      "doorTitle": {
+        "en": "Transformative Powers",
+        "es": "Poderes Transformadores",
+        "ar": "قدرات تحولية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Nile Sagia Farms, Nafeer Mutual Aid & Red Sea Coral",
+        "es": "Riego sagia del Nilo, ayuda nafeer y mar Rojo",
+        "ar": "سواقي النيل ونفير التكافل وشعاب البحر الأحمر"
+      },
+      "chipTitle": {
+        "en": "Back gum arabic guilds, Nile solar farms & tech youth",
+        "es": "Apoyar goma arábiga, granjas solares del Nilo y jóvenes",
+        "ar": "دعم نقابات الصمغ العربي ومزارع النيل الشمسية والشباب"
+      },
+      "title": {
+        "en": "Gum Arabic Guilds, Solar Farms & *Nafeer* Tech: fair lift",
+        "es": "Goma arábiga, granjas solares y jóvenes nafeer: alza",
+        "ar": "الصمغ العربي والمزارع الشمسية ومبادرات النفير: نمو"
+      },
+      "summary": {
+        "en": "Kordofan *hashab* gum-arabic tappers and Nile solar farmers join Sudan's *nafeer* mutual-aid engineers rebuilding clean food chains.",
+        "es": "Recolectores de goma arábiga hashab en Kordofán y granjeros solares del Nilo se unen a ingenieros solidarios nafeer.",
+        "ar": "يتحد منتجو الصمغ العربي (الهشاب) في كردفان ومزارعو النيل بالطاقة الشمسية مع مهندسي مبادرات النفير لإعادة بناء سلاسل الغذاء."
+      },
+      "honestyLabel": "Possible soon",
+      "honestyNote": {
+        "en": "Regional Coverage (1 of 4 baseline pillars); clear Arabic-Nubian-Beja-Fur credit terms and solar agro-hubs revive livelihoods.",
+        "es": "Cobertura regional (1 de 4 pilares); reglas claras en árabe, nubio, beja y fur más centros solares reactivan empleos.",
+        "ar": "تغطية إقليمية (ركيزة واحدة من أربع)؛ وتحيي قواعد التمويل الواضحة باللغات المحلية والمراكز الشمسية سبل العيش."
+      },
+      "shadowTag": "Control",
+      "binding": {
+        "primary": "p8_post_labor",
+        "secondary": "governance",
+        "dependencyLabel": {
+          "en": "Clear Sudanese Arabic-Nubian-Beja-Fur rules plus solar farm & tech repair",
+          "es": "Reglas claras en árabe, nubio, beja y fur más talleres solares agrícolas",
+          "ar": "لوائح واضحة بالعربية والنوبية والبجاوية والفور مع مهارات المزارع الشمسية والصيانة"
+        },
+        "safeguardChecklistIdx": 4
+      },
+      "atlasRefs": [
+        "SC-09",
+        "SC-12"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto watches women farmers in Shendi pack clean hibiscus *karkadeh* blossoms dried on solar racks with printed fair pay slips.",
+          "es": "Toto ve en Shendi a agricultoras empacar flores de hibisco karkadeh secadas al sol limpio con boletas justas.",
+          "ar": "يشاهد توتو مزارعاتٍ في شندي يعبئن زهور الكركديه المجففة نظيفاً بالطاقة الشمسية بوصولات وزنٍ عادلة."
+        },
+        "totoLine": {
+          "en": "Toto: Solar hibiscus drying & fair receipts helped Shendi.",
+          "es": "Toto: Secado solar del hibisco dejó valor justo en Shendi.",
+          "ar": "توتو: حفظ تجفيف الكركديه الشمسي عائدَ مزارعات شندي."
+        },
+        "transcript": {
+          "en": "Toto watches women farmers in Shendi pack clean hibiscus *karkadeh* blossoms dried on solar racks with printed fair pay slips.",
+          "es": "Toto ve en Shendi a agricultoras empacar flores de hibisco karkadeh secadas al sol limpio con boletas justas.",
+          "ar": "يشاهد توتو مزارعاتٍ في شندي يعبئن زهور الكركديه المجففة نظيفاً بالطاقة الشمسية بوصولات وزنٍ عادلة."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Opaque transfer-app blocks and rigid brokerage filters cut off rural gum-arabic tappers and women co-ops without clear appeal.",
+          "es": "Bloqueos opacos en pagos y filtros rígidos de intermediarios excluyen productores de goma arábiga y mujeres sin apelación.",
+          "ar": "تُقصي القيود المعقدة والوسطاء المجهولون صغار منتجي الصمغ العربي وتعاونيات النساء دون مراجعةٍ واضحة."
+        },
+        "transcript": {
+          "en": "Opaque transfer-app blocks and rigid brokerage filters cut off rural gum-arabic tappers and women co-ops without clear appeal.",
+          "es": "Bloqueos opacos en pagos y filtros rígidos de intermediarios excluyen productores de goma arábiga y mujeres sin apelación.",
+          "ar": "تُقصي القيود المعقدة والوسطاء المجهولون صغار منتجي الصمغ العربي وتعاونيات النساء دون مراجعةٍ واضحة."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How can Sudan support Kordofan *hashab* gum-arabic tappers, Shendi women spice co-ops, and youth solar-clinic technicians?",
+          "es": "¿Cómo apoya Sudán recolectores de goma hashab, cooperativas femeninas en Shendi y técnicos solares juveniles?",
+          "ar": "كيف يدعم السودان منتجي الصمغ العربي في كردفان وتعاونيات نساء شندي وفنيي الطاقة الشمسية الشباب؟"
+        },
+        "transcript": {
+          "en": "How can Sudan support Kordofan *hashab* gum-arabic tappers, Shendi women spice co-ops, and youth solar-clinic technicians?",
+          "es": "¿Cómo apoya Sudán recolectores de goma hashab, cooperativas femeninas en Shendi y técnicos solares juveniles?",
+          "ar": "كيف يدعم السودان منتجي الصمغ العربي في كردفان وتعاونيات نساء شندي وفنيي الطاقة الشمسية الشباب؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Expand vocational skills in solar water-pump installation, clinic cold-chain repair, and clean spice drying.",
+              "es": "Ampliar escuelas técnicas en bombas solares, reparación de frío clínico y secado limpio de especias.",
+              "ar": "توسيع التدريب المهني في تركيب المضخات الشمسية وصيانة التبريد الطبي وتجفيف التوابل النظيف."
+            },
+            "light": "Capability",
+            "shadow": "Power"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Require clear readable terms in Arabic, Nubian, Beja, and Fur across farm credit and mobile banking.",
+              "es": "Exigir reglas legibles en árabe, nubio, beja y fur dentro del crédito agrícola y transferencias móviles.",
+              "ar": "إلزام شروطٍ مقروءة بالعربية والنوبية والبجاوية والفور في القروض الزراعية والتطبيقات المصرفية."
+            },
+            "light": "Clarity",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Back women *hashab* gum-arabic, *karkadeh* hibiscus, and sesame cooperatives with open weighing ledgers.",
+              "es": "Respaldar cooperativas femeninas de goma hashab, hibisco karkadeh y sésamo con registros transparentes.",
+              "ar": "دعم تعاونيات النساء في الصمغ العربي والكركديه والسمسم بسجلات وزنٍ وتسعيرٍ شفافة."
+            },
+            "light": "Fairness",
+            "shadow": "Truth"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Community *nafeer* solar workshops joined with transparent Arabic-to-local credit empower farmers, women guilds, and young mechanics.",
+          "es": "Talleres solares nafeer junto a crédito claro empoderan agricultores, gremios femeninos y jóvenes técnicos.",
+          "ar": "يمكّن اقتران ورش النفير الشمسية بوضوح القروض المزارعينَ وتعاونيات النساء والفنيين الشباب."
+        },
+        "actionCardTitle": {
+          "en": "Back gum-arabic co-ops & nafeer solar repair",
+          "es": "Apoya cooperativas de goma arábiga y talleres nafeer",
+          "ar": "ادعم تعاونيات الصمغ العربي وورش النفير الشمسية"
+        },
+        "actionCardStep": {
+          "en": "Explore food-security, agricultural livelihoods, and community programs at worldbank.org/en/country/sudan and who.int/countries/sdn.",
+          "es": "Explora programas rurales y seguridad alimentaria en worldbank.org/en/country/sudan y who.int/countries/sdn.",
+          "ar": "استكشف برامج الغذاء والمعيشة لدى البنك الدولي للسودان والصحة المجتمعية في who.int/countries/sdn."
+        },
+        "pledgeLabel": {
+          "en": "I'll back women hibiscus-gum co-ops & solar repair",
+          "es": "Apoyaré cooperativas femeninas y reparación solar",
+          "ar": "سأدعم تعاونيات الكركديه والصمغ وصيانة الطاقة الشمسية"
+        },
+        "transcript": {
+          "en": "Community *nafeer* solar workshops joined with transparent Arabic-to-local credit empower farmers, women guilds, and young mechanics.",
+          "es": "Talleres solares nafeer junto a crédito claro empoderan agricultores, gremios femeninos y jóvenes técnicos.",
+          "ar": "يمكّن اقتران ورش النفير الشمسية بوضوح القروض المزارعينَ وتعاونيات النساء والفنيين الشباب."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Possible soon",
+        "reason": {
+          "en": "Neighborhood *nafeer* youth kitchens and clinic-repair circles, Shendi-Kordofan farmers, and women co-ops carry resilience today.",
+          "es": "Iniciativas juveniles nafeer, agricultores de Shendi-Kordofán y cooperativas femeninas sostienen la economía hoy.",
+          "ar": "تقود مبادرات النفير الشبابية ومزارعو شندي وكردفان وتعاونيات النساء صمودَ المجتمعات اليوم."
+        },
+        "observedMetric": null,
+        "source": "World Bank Sudan Community Resilience",
+        "sourceUrl": "https://www.worldbank.org/en/country/sudan",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "World Bank Sudan Community Resilience",
+          "url": "https://www.worldbank.org/en/country/sudan",
+          "note": "Supporting smallholder gum-arabic-sesame producers and emergency safety nets."
+        },
+        {
+          "title": "WHO Sudan Health Workers & Women",
+          "url": "https://www.who.int/countries/sdn",
+          "note": "Backing resilient community health teams and volunteer networks."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Sudan civic & scholarly review",
+        "es": "Abierto a revisión cívica en Sudan",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Sudan"
+      },
+      "status": "review_open"
+    },
+    "movie": {
+      "id": "sdn-movie",
+      "door": "movie",
+      "icon": "frame",
+      "doorTitle": {
+        "en": "Culture & Creativity",
+        "es": "Cultura y Creatividad",
+        "ar": "الثقافة والإبداع"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Nile Sagia Farms, Nafeer Mutual Aid & Red Sea Coral",
+        "es": "Riego sagia del Nilo, ayuda nafeer y mar Rojo",
+        "ar": "سواقي النيل ونفير التكافل وشعاب البحر الأحمر"
+      },
+      "chipTitle": {
+        "en": "Credit Nubian Meroë, Omdurman *oud* & 70+ tongues",
+        "es": "Citar Nubia meroítica, laúd de Omdurmán y 70+ lenguas",
+        "ar": "نسبة التراث النوبي والعود الأم درماني ولغات السودان لأهلها"
+      },
+      "title": {
+        "en": "Meroitic Craft, Omdurman Music & Coffee Lore: honored",
+        "es": "Herencia meroítica, música de Omdurmán y café: cita",
+        "ar": "الميراث النوبي وموسيقى أم درمان والجبنة: توثيق أصيل"
+      },
+      "summary": {
+        "en": "Ancient Nubian-Kushite Meroë stone craft, Kassala *jebena* coffee circles, and Omdurman *oud* & *haqiba* songs span 70+ tongues.",
+        "es": "Arte antiguo nubio-kushita de Meroe, rituales jebena de café en Kassala y música haqiba de Omdurmán abarcan 70+ lenguas.",
+        "ar": "تمتد الفنون النوبية الكوشية في مروي وطقوس قهوة الجبنة في كسلا وأغاني الحقيبة والعود بأم درمان عبر أكثر من سبعين لغة."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Explicit naming of Nubian, Beja, Fur, Darfuri, Nuba, and Omdurman masters prevents flat erasure across Sudan's rich heritage.",
+        "es": "Citar maestros nubios, beja, fur, del Nuba y de Omdurmán frena el borrado en modelos sin origen.",
+        "ar": "يمنع ذكر رواد التراث النوبي والبجاوي والفور وجبال النوبة وأم درمان الطمسَ الآلي في التوليد."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "governance",
+        "secondary": "discernment",
+        "dependencyLabel": {
+          "en": "Offline Arabic-Nubian-Beja-Fur books plus exact town credits",
+          "es": "Textos en árabe, nubio, beja y fur con cita exacta de ciudades y linajes",
+          "ar": "كتيبات مفتوحة بالعربية والنوبية والبجاوية والفور مع نسبة المدن والمدارس"
+        },
+        "safeguardChecklistIdx": 3
+      },
+      "atlasRefs": [
+        "SC-16",
+        "SC-17"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto listens inside a courtyard as a Nubian elder reads old river proverbs alongside a young Omdurman *oud* maker tuning wooden pegs cleanly.",
+          "es": "Toto escucha en un patio leer proverbios nubios del río junto a un luthier de Omdurmán afinando clavijas de madera.",
+          "ar": "يستمع توتو في فناءٍ إلى حكيم نوبي يقرأ أمثال النيل بجانب صانع عودٍ أم درماني يضبط الأوتار بعناية."
+        },
+        "totoLine": {
+          "en": "Toto: Nubian proverbs & Omdurman oud kept credit.",
+          "es": "Toto: Refranes nubios y laúd de Omdurmán citados.",
+          "ar": "توتو: حُفظ توثيق الأمثال النوبية وعود أم درمان."
+        },
+        "transcript": {
+          "en": "Toto listens inside a courtyard as a Nubian elder reads old river proverbs alongside a young Omdurman *oud* maker tuning wooden pegs cleanly.",
+          "es": "Toto escucha en un patio leer proverbios nubios del río junto a un luthier de Omdurmán afinando clavijas de madera.",
+          "ar": "يستمع توتو في فناءٍ إلى حكيم نوبي يقرأ أمثال النيل بجانب صانع عودٍ أم درماني يضبط الأوتار بعناية."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Global vision and audio tools replicate Dongola earth arches, Kassala Beja beadwork, and *haqiba* melodies while dropping towns.",
+          "es": "Modelos imitan arcos de adobe en Dongola, abalorios beja y melodías haqiba omitiendo ciudades y comunidades.",
+          "ar": "تنسخ الأدوات أقواس طين دنقلا وحلي البجا وألحان الحقيبة دون ذكر دنقلا أو كسلا أو أم درمان."
+        },
+        "transcript": {
+          "en": "Global vision and audio tools replicate Dongola earth arches, Kassala Beja beadwork, and *haqiba* melodies while dropping towns.",
+          "es": "Modelos imitan arcos de adobe en Dongola, abalorios beja y melodías haqiba omitiendo ciudades y comunidades.",
+          "ar": "تنسخ الأدوات أقواس طين دنقلا وحلي البجا وألحان الحقيبة دون ذكر دنقلا أو كسلا أو أم درمان."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How does Sudan preserve Dongola earthen doorways, Nubian-Kushite scripts, Beja-Nuba poetry, and Omdurman music schools?",
+          "es": "¿Cómo protege Sudán portadas en adobe de Dongola, escrituras nubias, poesía beja-nuba y música de Omdurmán?",
+          "ar": "كيف يصون السودان عمارة طين دنقلا والكتابة النوبية وشعر البجا والنوبة ومدارس أم درمان الموسيقية مع الإسناد؟"
+        },
+        "transcript": {
+          "en": "How does Sudan preserve Dongola earthen doorways, Nubian-Kushite scripts, Beja-Nuba poetry, and Omdurman music schools?",
+          "es": "¿Cómo protege Sudán portadas en adobe de Dongola, escrituras nubias, poesía beja-nuba y música de Omdurmán?",
+          "ar": "كيف يصون السودان عمارة طين دنقلا والكتابة النوبية وشعر البجا والنوبة ومدارس أم درمان الموسيقية مع الإسناد؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Credit exact towns and traditions—Dongola-Karima Nubian art, Kassala Beja, Kadugli Nuba, Omdurman oud.",
+              "es": "Citar ciudades y tradiciones —arte nubio de Dongola-Karima, beja de Kassala, nuba de Kadugli, laúd—.",
+              "ar": "توثيق المدن والتقاليد بدقة — الفن النوبي بدنقلا وكريمة، البجا بكسلا، النوبة بكادوقلي، وعود أم درمان."
+            },
+            "light": "Wisdom",
+            "shadow": "Control"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Keep offline reading primers and verse open in Sudanese Arabic, Nubian (Nobiin/Andaandi), Beja, Fur, and Moro.",
+              "es": "Mantener cartillas y versos abiertos en árabe sudanés, nubio (nobiin/andaandi), beja, fur y moro.",
+              "ar": "حفظ القواميس والشعر مفتوحةً دون اتصال بالعربية السودانية والنوبية والبجاوية والفور والمورو."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Support diaspora-and-local manuscript digitization, *tanbour* lyre guilds, and youth poetry circles.",
+              "es": "Apoyar digitalización segura de manuscritos, gremios del laúd tanbour y círculos poéticos juveniles.",
+              "ar": "دعم رقمنة المخطوطات وصونها مع نقابات آلة الطمبور وحلقات الشعر الشبابية."
+            },
+            "light": "Fairness",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Exact attribution across Nubia, Red Sea Hills, Darfur, Nuba Mountains, and Omdurman keeps Sudanese memory clear and respected.",
+          "es": "Cita exacta desde Nubia hasta Omdurmán y Darfur junto a libros en lenguas locales respeta toda la memoria.",
+          "ar": "يحفظ التوثيق الدقيق من النوبة وتلال البحر الأحمر إلى دارفور وجبال النوبة وأم درمان الذاكرةَ السودانية."
+        },
+        "actionCardTitle": {
+          "en": "Credit Nubian, Beja, Nuba & Omdurman arts",
+          "es": "Cita artes de Nubia, Beja, Nuba y Omdurmán",
+          "ar": "انسب فنون النوبة والبجا وجبال النوبة وأم درمان لأهلها"
+        },
+        "actionCardStep": {
+          "en": "Explore community outreach across regions at who.int/countries/sdn alongside recovery baselines on worldbank.org/en/country/sudan.",
+          "es": "Consulta difusión regional en who.int/countries/sdn junto a informes en worldbank.org/en/country/sudan.",
+          "ar": "استكشف التواصل المجتمعي في who.int/countries/sdn والتقارير الإقليمية لدى البنك الدولي للسودان."
+        },
+        "pledgeLabel": {
+          "en": "I'll credit Sudan's diverse guilds & regional tongues",
+          "es": "Citaré gremios diversos y lenguas regionales de Sudán",
+          "ar": "سأنسب التراث لنقابات السودان ولغاته الإقليمية"
+        },
+        "transcript": {
+          "en": "Exact attribution across Nubia, Red Sea Hills, Darfur, Nuba Mountains, and Omdurman keeps Sudanese memory clear and respected.",
+          "es": "Cita exacta desde Nubia hasta Omdurmán y Darfur junto a libros en lenguas locales respeta toda la memoria.",
+          "ar": "يحفظ التوثيق الدقيق من النوبة وتلال البحر الأحمر إلى دارفور وجبال النوبة وأم درمان الذاكرةَ السودانية."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Nubian, Beja, Nuba, Darfuri, and Omdurman poets, *tanbour* players, and manuscript archivists carry cultural memory forward today.",
+          "es": "Poetas nubios, beja, nuba y de Darfur junto a músicos de tanbour y archivistas preservan su legado hoy.",
+          "ar": "يواصل شعراء النوبة والبجا والنوبة ودارفور وعازفو الطمبور وأمناء المخطوطات صونَ الذاكرة اليوم."
+        },
+        "observedMetric": null,
+        "source": "WHO Sudan Regional Community Engagement",
+        "sourceUrl": "https://www.who.int/countries/sdn",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "WHO Sudan Regional Community Engagement",
+          "url": "https://www.who.int/countries/sdn",
+          "note": "Supporting inclusive outreach across diverse Nile, eastern, and western communities."
+        },
+        {
+          "title": "World Bank Sudan Heritage & Communities",
+          "url": "https://www.worldbank.org/en/country/sudan",
+          "note": "Documenting regional resilience and community education efforts."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Sudan civic & scholarly review",
+        "es": "Abierto a revisión cívica en Sudan",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Sudan"
+      },
+      "status": "review_open"
+    },
+    "world": {
+      "id": "sdn-world",
+      "door": "world",
+      "icon": "lamp",
+      "doorTitle": {
+        "en": "Public Good",
+        "es": "Bien Público",
+        "ar": "الصالح العام"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Nile Sagia Farms, Nafeer Mutual Aid & Red Sea Coral",
+        "es": "Riego sagia del Nilo, ayuda nafeer y mar Rojo",
+        "ar": "سواقي النيل ونفير التكافل وشعاب البحر الأحمر"
+      },
+      "chipTitle": {
+        "en": "Guard Dungonab coral, Dinder savanna & acacia belts",
+        "es": "Cuidar coral de Dungonab, sabana Dinder y acacias",
+        "ar": "حماية شعاب دونقناب وسافانا الدندر وأحزمة الهشاب"
+      },
+      "title": {
+        "en": "Dungonab Bay, Gum-Acacia Belts & Nile Islands: shield",
+        "es": "Bahía Dungonab, cinturón de acacias y Nilo: escudo",
+        "ar": "خليج دونقناب وأحزمة الهشاب وجزر النيل: درع الطبيعة"
+      },
+      "summary": {
+        "en": "Port Sudan's Dungonab-Sanganeb coral bays sit across Kordofan's soil-holding *hashab* acacia gum belt and green Nile islands.",
+        "es": "Arrecifes de Dungonab-Sanganeb en el mar Rojo se unen al cinturón de acacias hashab en Kordofán e islas del Nilo.",
+        "ar": "تتصل شعاب خليج دونقناب وسنغنيب في البحر الأحمر بحزام أشجار الهشاب المثبت للتربة في كردفان وجزر النيل الخضراء."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Farmer-tended *hashab* acacia agroforestry stabilizes dunes, fixes soil nitrogen cleanly, and shields Dungonab marine reserves.",
+        "es": "Acacias hashab cuidadas por agricultores fijan dunas, enriquecen suelos y protegen reservas marinas en Dungonab.",
+        "ar": "تثبت أشجار الهشاب التي يرعاها المزارعون الكثبانَ وتغذي التربة وتحمي محميات دونقناب البحرية."
+      },
+      "shadowTag": "Dependence",
+      "binding": {
+        "primary": "infrastructure",
+        "secondary": "discernment",
+        "dependencyLabel": {
+          "en": "Hashab acacia shelterbelts, Dungonab coral & Nile island terraces",
+          "es": "Cinturones de acacia hashab, coral de Dungonab e islas del Nilo",
+          "ar": "أحزمة أشجار الهشاب وشعاب دونقناب وجزر النيل الزراعية"
+        },
+        "safeguardChecklistIdx": 1
+      },
+      "atlasRefs": [
+        "SC-14",
+        "SC-18"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto walks through a sandy North Kordofan garden where deep *hashab* acacia roots shade millet stalks and hold moisture cleanly.",
+          "es": "Toto camina en Kordofán Norte bajo raíces de acacia hashab que dan sombra al mijo y guardan humedad limpia.",
+          "ar": "يمشي توتو في بستانٍ بشمال كردفان حيث تظلل أشجار الهشاب محاصيل الدخن وتثبت الرمال وتحتفظ برطوبة الأرض."
+        },
+        "totoLine": {
+          "en": "Toto: Hashab acacia shelterbelt cooled sandy millet.",
+          "es": "Toto: Cinturón hashab protegió y refrescó cultivos.",
+          "ar": "توتو: حمت أحزمة الهشاب الزراعةَ ولطّفت التربة."
+        },
+        "transcript": {
+          "en": "Toto walks through a sandy North Kordofan garden where deep *hashab* acacia roots shade millet stalks and hold moisture cleanly.",
+          "es": "Toto camina en Kordofán Norte bajo raíces de acacia hashab que dan sombra al mijo y guardan humedad limpia.",
+          "ar": "يمشي توتو في بستانٍ بشمال كردفان حيث تظلل أشجار الهشاب محاصيل الدخن وتثبت الرمال وتحتفظ برطوبة الأرض."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Cutting acacia *hashab* windbreaks for quick firewood and polluting Red Sea bays accelerate desert dust and weaken reef fish nurseries.",
+          "es": "Talar cortavientos de acacia hashab para leña rápida y verter residuos costeros aceleran polvo y dañan arrecifes.",
+          "ar": "يسرّع قطع مصدات الهشاب للوقود وتلويث خلجان البحر الأحمر زحفَ التصحر وتدهور مصايد الشعاب."
+        },
+        "transcript": {
+          "en": "Cutting acacia *hashab* windbreaks for quick firewood and polluting Red Sea bays accelerate desert dust and weaken reef fish nurseries.",
+          "es": "Talar cortavientos de acacia hashab para leña rápida y verter residuos costeros aceleran polvo y dañan arrecifes.",
+          "ar": "يسرّع قطع مصدات الهشاب للوقود وتلويث خلجان البحر الأحمر زحفَ التصحر وتدهور مصايد الشعاب."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How can Sudan expand Kordofan-Darfur *hashab* acacia shelterbelts, stabilize Nile riverbanks, and guard Dungonab-Sanganeb corals?",
+          "es": "¿Cómo amplía Sudán cinturones de acacia hashab entre Kordofán y Darfur, riberas del Nilo y arrecifes de Dungonab?",
+          "ar": "كيف يوسع السودان أحزمة الهشاب في كردفان ودارفور ويثبت ضفاف النيل ويحمي شعاب دونقناب وسنغنيب؟"
+        },
+        "transcript": {
+          "en": "How can Sudan expand Kordofan-Darfur *hashab* acacia shelterbelts, stabilize Nile riverbanks, and guard Dungonab-Sanganeb corals?",
+          "es": "¿Cómo amplía Sudán cinturones de acacia hashab entre Kordofán y Darfur, riberas del Nilo y arrecifes de Dungonab?",
+          "ar": "كيف يوسع السودان أحزمة الهشاب في كردفان ودارفور ويثبت ضفاف النيل ويحمي شعاب دونقناب وسنغنيب؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Replant native *Acacia senegal* (*hashab*) and *Acacia nilotica* (*sunt*) river-and-dune shelterbelts.",
+              "es": "Replantar cinturones protectores nativos de acacia hashab y sunt en dunas y riberas del Nilo.",
+              "ar": "إعادة غرس أحزمة أشجار الهشاب والسنط المحلي لتثبيت الكثبان وحماية ضفاف النيل."
+            },
+            "light": "Foresight",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Protect Dungonab Bay dugong-and-coral sanctuaries, Sanganeb atoll, and Dinder seasonal floodplain pools.",
+              "es": "Proteger santuarios de dugongos y coral en Dungonab, el atolón Sanganeb y humedales estacionales de Dinder.",
+              "ar": "حماية محميات الأطوم والشعاب في خليج دونقناب وسنغنيب ومستنقعات محمية الدندر الموسمية."
+            },
+            "light": "Capability",
+            "shadow": "Speed"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Monitor solar borehole safety and municipal Nile water treatment transparently with WHO teams.",
+              "es": "Vigilar seguridad de pozos solares y plantas de agua del Nilo con transparencia junto a la OMS.",
+              "ar": "مراقبة سلامة الآبار الشمسية ومحطات تنقية مياه النيل بشفافية بالتعاون مع منظمة الصحة."
+            },
+            "light": "Wisdom",
+            "shadow": "Control"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Native *hashab* and *sunt* shelterbelts paired with Dungonab marine reserves stabilize farmland, riverbanks, and Red Sea reefs together.",
+          "es": "Cinturones nativos de hashab y sunt junto a reservas marinas en Dungonab estabilizan cultivos, riberas y corales.",
+          "ar": "يثبت اقتران أحزمة الهشاب والسنط بالمحميات البحرية في دونقناب المزارعَ والضفاف والشعاب معاً."
+        },
+        "actionCardTitle": {
+          "en": "Follow World Bank Sahel & WHO safe-water briefs",
+          "es": "Sigue cinturón verde BM y agua segura OMS",
+          "ar": "تابع مشروعات التصحر وإرشادات المياه الآمنة"
+        },
+        "actionCardStep": {
+          "en": "Track clean water safety at who.int/countries/sdn alongside agricultural climate resilience on worldbank.org/en/country/sudan.",
+          "es": "Consulta agua segura en who.int/countries/sdn junto a resiliencia climática en worldbank.org/en/country/sudan.",
+          "ar": "راقب سلامة المياه في who.int/countries/sdn ومشاريع الصمود الزراعي لدى البنك الدولي للسودان."
+        },
+        "pledgeLabel": {
+          "en": "I'll back hashab shelterbelts & Dungonab reefs",
+          "es": "Apoyaré cinturones de acacia hashab y corales Dungonab",
+          "ar": "سأدعم أحزمة أشجار الهشاب وشعاب دونقناب"
+        },
+        "transcript": {
+          "en": "Native *hashab* and *sunt* shelterbelts paired with Dungonab marine reserves stabilize farmland, riverbanks, and Red Sea reefs together.",
+          "es": "Cinturones nativos de hashab y sunt junto a reservas marinas en Dungonab estabilizan cultivos, riberas y corales.",
+          "ar": "يثبت اقتران أحزمة الهشاب والسنط بالمحميات البحرية في دونقناب المزارعَ والضفاف والشعاب معاً."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Kordofan community gum-acacia nurseries, Nile riverbank farmers, and Red Sea marine protectors sustain living ecology today.",
+          "es": "Viveros comunitarios de goma hashab en Kordofán, ribereños del Nilo y protectores del mar Rojo sostienen vida hoy.",
+          "ar": "تعمل مشاتل الهشاب المجتمعية في كردفان ومزارعو ضفاف النيل وحماة البحر الأحمر على صون البيئة اليوم."
+        },
+        "observedMetric": null,
+        "source": "World Bank Sudan Land & Gum Acacia",
+        "sourceUrl": "https://www.worldbank.org/en/country/sudan",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "World Bank Sudan Land & Gum Acacia",
+          "url": "https://www.worldbank.org/en/country/sudan",
+          "note": "Supporting Great Green Wall acacia shelterbelts, Nile farming, and resilience."
+        },
+        {
+          "title": "WHO Sudan Water & Sanitation",
+          "url": "https://www.who.int/countries/sdn",
+          "note": "Backing solar municipal water stations and rural well testing."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Sudan civic & scholarly review",
+        "es": "Abierto a revisión cívica en Sudan",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Sudan"
+      },
+      "status": "review_open"
+    }
+  }
+}

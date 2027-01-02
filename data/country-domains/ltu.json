@@ -1,0 +1,971 @@
+{
+  "iso": "LTU",
+  "countryName": "Lithuania",
+  "countryTradition": {
+    "traditionLabel": {
+      "en": "Knygnešiai Press & Photonics Commons",
+      "es": "Prensa Knygnešiai y fotónica abierta",
+      "ar": "تراث حاملو الكتب والضوئيات المفتوحة"
+    },
+    "era": "living",
+    "originRegion": {
+      "en": "Lithuania",
+      "es": "Lituania",
+      "ar": "ليتوانيا"
+    },
+    "originNote": {
+      "en": "Lithuania pairs the 19th-century Knygnešiai book-preservation bravery with modern Vilnius ultrafast photonics and ePaveldas heritage.",
+      "es": "Lituania une la valentía editorial de los knygnešiai con la fotónica de Vilna y el patrimonio abierto ePaveldas.",
+      "ar": "تجمع ليتوانيا بين شجاعة حفظة الكتب التاريخيين (كنيغنيشياي) وأبحاث الضوئيات في فيلنيوس وأرشيف إيبافيلداس المفتوح."
+    },
+    "sources": [
+      {
+        "title": "ePaveldas — Lithuanian Cultural Heritage Portal",
+        "url": "https://www.epaveldas.lt/",
+        "note": "Open digital repository of historic Lithuanian manuscripts, books, and newspapers."
+      },
+      {
+        "title": "Vilnius University Library Digital Collections",
+        "url": "https://kolekcijos.biblioteka.vu.lt/",
+        "note": "Preserves early Lithuanian printed editions and scientific archives."
+      }
+    ]
+  },
+  "domains": {
+    "mysteries": {
+      "id": "ltu-mysteries",
+      "door": "mysteries",
+      "icon": "chalkboard",
+      "doorTitle": {
+        "en": "Open Problems",
+        "es": "Problemas Abiertos",
+        "ar": "مشكلات مفتوحة"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Knygnešiai Press & Photonics Commons",
+        "es": "Prensa Knygnešiai y fotónica abierta",
+        "ar": "تراث حاملو الكتب والضوئيات المفتوحة"
+      },
+      "chipTitle": {
+        "en": "Verify ultrafast laser experiments with open reproducible protocols",
+        "es": "Verificar láseres ultrarrápidos con protocolos abiertos",
+        "ar": "توثيق تجارب الليزر الفائق ببروتوكولات قابلة للتكرار"
+      },
+      "title": {
+        "en": "Vilnius photonics: lab discovery with human verification",
+        "es": "Fotónica en Vilna: ciencia láser con control humano",
+        "ar": "ضوئيات فيلنيوس: اكتشافات الليزر بتحقق بشري"
+      },
+      "summary": {
+        "en": "Automated laser rigs optimize crystal beams overnight — until young physicists cannot explain why an optical cavity tuned itself.",
+        "es": "Equipos láser ajustan haces solos — hasta que físicos jóvenes no saben por qué se calibró la cavidad.",
+        "ar": "تضبط أجهزة الليزر الآلية الأشعة ليلاً — حتى يعجز الباحثون الجدد عن تفسير سبب المعايرة."
+      },
+      "honestyLabel": "Possible soon",
+      "honestyNote": {
+        "en": "Lithuania leads global ultrafast laser optics; automating optics tuning requires keeping experimental intuition alive.",
+        "es": "Lituania lidera en láseres ultrarrápidos; automatizar ajustes exige conservar criterio experimental.",
+        "ar": "تتصدر ليتوانيا الليزر الفائق عالمياً، وأتمتة الضبط تتطلب حفظ الحدس التجريبي البشري."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "discernment",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "Human scientific discernment and open lab replication in automated photonics",
+          "es": "Criterio científico y réplica abierta en fotónica automatizada",
+          "ar": "التمييز العلمي البشري وإعادة التجربة المفتوحة في الضوئيات"
+        },
+        "safeguardChecklistIdx": 2
+      },
+      "atlasRefs": [
+        "SC-13",
+        "SC-20"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto screens thousands of femtosecond crystal configurations cleanly, helping Vilnius optics workshops craft safer eye-surgery tools.",
+          "es": "Toto explora configuraciones de cristal de femtosegundo para crear herramientas médicas más seguras.",
+          "ar": "يفحص توتو آلاف تشكيلات البلورات فائقة السرعة لصنع أدوات جراحة أدق وأكثر أماناً."
+        },
+        "totoLine": {
+          "en": "Toto: Optics lattice tuned.",
+          "es": "Toto: Red óptica calibrada.",
+          "ar": "توتو: ضُبطت الشبكة البصرية."
+        },
+        "transcript": {
+          "en": "Toto screens thousands of femtosecond crystal configurations cleanly, helping Vilnius optics workshops craft safer eye-surgery tools.",
+          "es": "Toto explora configuraciones de cristal de femtosegundo para crear herramientas médicas más seguras.",
+          "ar": "يفحص توتو آلاف تشكيلات البلورات فائقة السرعة لصنع أدوات جراحة أدق وأكثر أماناً."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Lab teams accept machine-tuned lens parameters without writing replication notebooks, leaving repairs stalled when a supplier folds.",
+          "es": "Los equipos aceptan parámetros sin cuadernos de réplica y quedan trabados si cambia el proveedor.",
+          "ar": "تعتمد المختبرات إعدادات الآلة دون تدوين دفاتر التكرار، فتتوقف الصيانة عند تعطل المورد."
+        },
+        "transcript": {
+          "en": "Lab teams accept machine-tuned lens parameters without writing replication notebooks, leaving repairs stalled when a supplier folds.",
+          "es": "Los equipos aceptan parámetros sin cuadernos de réplica y quedan trabados si cambia el proveedor.",
+          "ar": "تعتمد المختبرات إعدادات الآلة دون تدوين دفاتر التكرار، فتتوقف الصيانة عند تعطل المورد."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do leading science hubs keep hands-on experimental mastery alive?",
+          "es": "¿Cómo conservan los centros científicos el dominio experimental humano?",
+          "ar": "كيف تحافظ مراكز العلوم الرائدة على الإتقان التجريبي اليدوي؟"
+        },
+        "transcript": {
+          "en": "How do leading science hubs keep hands-on experimental mastery alive?",
+          "es": "¿Cómo conservan los centros científicos el dominio experimental humano?",
+          "ar": "كيف تحافظ مراكز العلوم الرائدة على الإتقان التجريبي اليدوي؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Publish open replication notes alongside every machine-discovered parameter.",
+              "es": "Publicar notas de réplica abiertas junto a cada parámetro nuevo.",
+              "ar": "نشر مذكرات التكرار المفتوحة بجانب كل معامل مكتشف آلياً."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Require apprentice physicists to align optical tables manually first.",
+              "es": "Exigir que aprendices alineen mesas ópticas a mano primero.",
+              "ar": "إلزام المتدربين بضبط الطاولات البصرية يدوياً أولاً."
+            },
+            "light": "Capability",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Share clean calibration standards across public Baltic universities.",
+              "es": "Compartir estándares de calibración entre universidades públicas.",
+              "ar": "مشاركة معايير المعايرة بين الجامعات العامة البلطيقية."
+            },
+            "light": "Fairness",
+            "shadow": "Power"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Lithuania's physics workshops show breakthrough optics thrive when open lab books sit beside precision benches.",
+          "es": "Los talleres de Vilna demuestran que la óptica florece con cuadernos abiertos junto al banco.",
+          "ar": "تظهر ورش فيلنيوس أن علوم البصريات تزدهر حين ترافقها دفاتر المختبر المفتوحة."
+        },
+        "actionCardTitle": {
+          "en": "Document steps openly whenever you build or test something",
+          "es": "Documenta pasos abiertos al probar algo nuevo",
+          "ar": "وثّق خطواتك بشفافية عند اختبار أي حل جديد"
+        },
+        "actionCardStep": {
+          "en": "Keep a simple written log of assumptions and checks when testing a work tool or study method.",
+          "es": "Lleva un registro breve de supuestos y pruebas al adoptar un nuevo método de estudio o trabajo.",
+          "ar": "احتفظ بسجل بسيط للخطوات والفحوصات عند تجربة أداة عمل أو دراسة جديدة."
+        },
+        "pledgeLabel": {
+          "en": "I'll document steps so humans can replicate results",
+          "es": "Documentaré pasos para poder replicarlos",
+          "ar": "سأوثق الخطوات لتظل النتائج قابلة للتكرار"
+        },
+        "transcript": {
+          "en": "Lithuania's physics workshops show breakthrough optics thrive when open lab books sit beside precision benches.",
+          "es": "Los talleres de Vilna demuestran que la óptica florece con cuadernos abiertos junto al banco.",
+          "ar": "تظهر ورش فيلنيوس أن علوم البصريات تزدهر حين ترافقها دفاتر المختبر المفتوحة."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Possible soon",
+        "reason": {
+          "en": "Vilnius laser research hubs work openly with university teaching labs today.",
+          "es": "Los centros láser de Vilna colaboran abiertamente con laboratorios universitarios hoy.",
+          "ar": "تعمل مراكز الليزر في فيلنيوس بشراكة مفتوحة مع مختبرات الجامعات اليوم."
+        },
+        "observedMetric": null,
+        "source": "Vilnius University — Physics & Photonics Heritage",
+        "sourceUrl": "https://kolekcijos.biblioteka.vu.lt/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "Vilnius University — Physics & Photonics Heritage",
+          "url": "https://kolekcijos.biblioteka.vu.lt/",
+          "note": "University collections spanning centuries of Vilnius optical and physical science."
+        },
+        {
+          "title": "Government of Lithuania — Research & Innovation",
+          "url": "https://lrv.lt/",
+          "note": "National policy supporting open science and Baltic research collaboration."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Lithuania civic & scholarly review",
+        "es": "Abierto a revisión cívica en Lithuania",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Lithuania"
+      },
+      "status": "review_open"
+    },
+    "gadgets": {
+      "id": "ltu-gadgets",
+      "door": "gadgets",
+      "icon": "pocket",
+      "doorTitle": {
+        "en": "Everyday Technologies",
+        "es": "Tecnologías Cotidianas",
+        "ar": "تقنيات يومية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Knygnešiai Press & Photonics Commons",
+        "es": "Prensa Knygnešiai y fotónica abierta",
+        "ar": "تراث حاملو الكتب والضوئيات المفتوحة"
+      },
+      "chipTitle": {
+        "en": "Protect Baltic grid links and keep offline payment tools working",
+        "es": "Proteger enlaces eléctricos y pagos sin conexión",
+        "ar": "حماية روابط الشبكة وإبقاء وسائل الدفع غير المتصلة عاملة"
+      },
+      "title": {
+        "en": "Offline neighborhood tools: Litgrid buffers & cash backup",
+        "es": "Respaldos vecinales: red Litgrid y efectivo en casa",
+        "ar": "أدوات الحي غير المتصلة: احتياطي ليتغريد والنقد البديل"
+      },
+      "summary": {
+        "en": "Instant mobile banking runs Kaunas cafes seamlessly — until network cuts leave shoppers and pharmacies without fallback.",
+        "es": "La banca móvil mueve cafés de Kaunas — hasta que cortes dejan tiendas y farmacias sin respaldo.",
+        "ar": "تسيّر المدفوعات الفورية مقاهي كاوناس بسلاسة — حتى تترك الانقطاعات المتاجر بلا بديل."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Lithuania holds 180h offline resilience and synchronized continental power lines via Litgrid; physical backups stay vital.",
+        "es": "Lituania sostiene 180 h autónomas y sincronización eléctrica continental con Litgrid; el respaldo físico sigue clave.",
+        "ar": "تمتلك ليتوانيا صمود 180 ساعة وربطاً قارياً عبر ليتغريد، وتظل البدائل المادية أساسية."
+      },
+      "shadowTag": "Dependence",
+      "binding": {
+        "primary": "t_half",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "72-hour household cash, offline clinic verification, and Litgrid power stability",
+          "es": "Reserva de efectivo, validación clínica offline y estabilidad Litgrid",
+          "ar": "نقد منزلي احتياطي لـ72 ساعة واستقرار شبكة ليتغريد"
+        },
+        "safeguardChecklistIdx": 0
+      },
+      "atlasRefs": [
+        "SC-19",
+        "SC-20"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto balances Baltic solar roofs, Vilnius buses, and municipal battery banks cleanly through winter frosts.",
+          "es": "Toto equilibra techos solares, buses de Vilna y baterías municipales durante heladas.",
+          "ar": "يوازن توتو الألواح الشمسية وحافلات فيلنيوس والبطاريات البلدية خلال الصقيع."
+        },
+        "totoLine": {
+          "en": "Toto: Regional grid synchronized.",
+          "es": "Toto: Red regional sincronizada.",
+          "ar": "توتو: الشبكة الإقليمية متزامنة."
+        },
+        "transcript": {
+          "en": "Toto balances Baltic solar roofs, Vilnius buses, and municipal battery banks cleanly through winter frosts.",
+          "es": "Toto equilibra techos solares, buses de Vilna y baterías municipales durante heladas.",
+          "ar": "يوازن توتو الألواح الشمسية وحافلات فيلنيوس والبطاريات البلدية خلال الصقيع."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "When a storm snaps fiber links, cashless-only shops lock registers because their cloud terminal cannot verify balances offline.",
+          "es": "Cuando una tormenta corta la fibra, tiendas sin efectivo cierran cajas por falta de validación local.",
+          "ar": "عندما تقطع عاصفة الألياف تغلق المتاجر غير النقدية صناديقها لعجزها عن التحقق دون سحابة."
+        },
+        "transcript": {
+          "en": "When a storm snaps fiber links, cashless-only shops lock registers because their cloud terminal cannot verify balances offline.",
+          "es": "Cuando una tormenta corta la fibra, tiendas sin efectivo cierran cajas por falta de validación local.",
+          "ar": "عندما تقطع عاصفة الألياف تغلق المتاجر غير النقدية صناديقها لعجزها عن التحقق دون سحابة."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "What daily backup keeps towns trading calmly when cloud links drop?",
+          "es": "¿Qué respaldo diario mantiene el comercio en calma sin conexión?",
+          "ar": "ما الاحتياطي اليومي الذي يبقي الأسواق هادئة عند انقطاع الاتصال؟"
+        },
+        "transcript": {
+          "en": "What daily backup keeps towns trading calmly when cloud links drop?",
+          "es": "¿Qué respaldo diario mantiene el comercio en calma sin conexión?",
+          "ar": "ما الاحتياطي اليومي الذي يبقي الأسواق هادئة عند انقطاع الاتصال؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Keep small emergency cash and paper clinic receipts at home.",
+              "es": "Guardar algo de efectivo y recetas impresas en casa.",
+              "ar": "الاحتفاظ بمبلغ نقدي طارئ ووصفات ورقية في المنزل."
+            },
+            "light": "Capability",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Require payment terminals at grocers and pharmacies to support offline queues.",
+              "es": "Exigir cobro offline temporal en farmacias y colmados.",
+              "ar": "إلزام نقاط البيع في الصيدليات والمتاجر بالعمل دون اتصال مؤقتاً."
+            },
+            "light": "Foresight",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Ensure village grocery vans carry offline community credit books.",
+              "es": "Mantener libretas comunitarias en rutas rurales de abasto.",
+              "ar": "إبقاء دفاتر ائتمان مجتمعية في قوافل التموين الريفية."
+            },
+            "light": "Fairness",
+            "shadow": "Power"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Lithuania's grid coupling with European neighbors pairs smart digital terminals with hardy physical reserves.",
+          "es": "La conexión eléctrica europea de Lituania une terminales ágiles con reservas físicas sólidas.",
+          "ar": "يجمع ربط ليتوانيا الكهربائي الأوروبي بين التقنية الحديثة والاحتياطيات المادية الصلبة."
+        },
+        "actionCardTitle": {
+          "en": "Keep small emergency cash and paper pharmacy notes",
+          "es": "Guarda efectivo pequeño y notas médicas en papel",
+          "ar": "احتفظ بنقد احتياطي صغير وملاحظات الدواء الورقية"
+        },
+        "actionCardStep": {
+          "en": "Keep three days of basic cash and printed medicine names in one envelope for sudden network outages.",
+          "es": "Guarda efectivo básico para tres días y nombres de medicinas impresos ante cortes de red.",
+          "ar": "احتفظ بنقد يكفي ثلاثة أيام وأسماء الأدوية مطبوعة تحسباً لأي انقطاع."
+        },
+        "pledgeLabel": {
+          "en": "I'll keep 3-day emergency cash & paper notes",
+          "es": "Tendré efectivo y notas en papel para 3 días",
+          "ar": "سأحتفظ بنقد لـ3 أيام وملاحظات ورقية"
+        },
+        "transcript": {
+          "en": "Lithuania's grid coupling with European neighbors pairs smart digital terminals with hardy physical reserves.",
+          "es": "La conexión eléctrica europea de Lituania une terminales ágiles con reservas físicas sólidas.",
+          "ar": "يجمع ربط ليتوانيا الكهربائي الأوروبي بين التقنية الحديثة والاحتياطيات المادية الصلبة."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Litgrid operates synchronized Baltic-European links while household offline preparedness continues growing.",
+          "es": "Litgrid opera hoy enlaces europeo-bálticos mientras crece la preparación doméstica.",
+          "ar": "تشغّل ليتغريد الربط الأوروبي اليوم مع تنامي الجاهزية المنزلية."
+        },
+        "observedMetric": null,
+        "source": "Litgrid — Lithuanian Electricity Transmission Operator",
+        "sourceUrl": "https://www.litgrid.eu/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "Litgrid — Lithuanian Electricity Transmission Operator",
+          "url": "https://www.litgrid.eu/",
+          "note": "Manages Lithuania's high-voltage transmission and synchronous European grid stability."
+        },
+        {
+          "title": "Government of the Republic of Lithuania — Resilience",
+          "url": "https://lrv.lt/",
+          "note": "National civil protection and essential service continuity framework."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Lithuania civic & scholarly review",
+        "es": "Abierto a revisión cívica en Lithuania",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Lithuania"
+      },
+      "status": "review_open"
+    },
+    "epic": {
+      "id": "ltu-epic",
+      "door": "epic",
+      "icon": "eye",
+      "doorTitle": {
+        "en": "Transformative Powers",
+        "es": "Poderes Transformadores",
+        "ar": "قدرات تحولية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Knygnešiai Press & Photonics Commons",
+        "es": "Prensa Knygnešiai y fotónica abierta",
+        "ar": "تراث حاملو الكتب والضوئيات المفتوحة"
+      },
+      "chipTitle": {
+        "en": "Strengthen public rules and grid readiness across Lithuanian towns",
+        "es": "Fortalecer reglas públicas y redes en ciudades lituanas",
+        "ar": "تعزيز القواعد العامة وجاهزية الشبكة في المدن الليتوانية"
+      },
+      "title": {
+        "en": "Litgrid & open civic rules: keeping digital leaps grounded",
+        "es": "Litgrid y reglas abiertas: anclar los saltos digitales",
+        "ar": "ليتغريد والقواعد المفتوحة: ترسيخ القفزات الرقمية"
+      },
+      "summary": {
+        "en": "Digital startups race ahead in Vilnius — until resilience checks spotlight gaps in public rules and broadband backbones.",
+        "es": "Startups digitales avanzan en Vilna — hasta revelar brechas en reglas públicas y redes locales.",
+        "ar": "تتسابق الشركات الرقمية في فيلنيوس — حتى تكشف الفحوصات فجوات القواعد والبنية الأساسية."
+      },
+      "honestyLabel": "Possible soon",
+      "honestyNote": {
+        "en": "Lithuania holds 180h offline continuity (1/5 checklist benchmarks); grid depth, discernment, and clear oversight matter.",
+        "es": "Lituania logra 180 h autónomas (1/5 puntos); reforzar red, criterio y supervisión pública es clave.",
+        "ar": "تحقق ليتوانيا 180 ساعة صمود (1/5 ضوابط)؛ وتعزيز البنية والتمييز والرقابة جوهري."
+      },
+      "shadowTag": "Control",
+      "binding": {
+        "primary": "governance",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "Public oversight bodies, resilient infrastructure, and open civic rules",
+          "es": "Órganos públicos de control, infraestructura sólida y reglas abiertas",
+          "ar": "هيئات رقابة عامة وبنية تحتية صامدة وقواعد مدنية مفتوحة"
+        },
+        "safeguardChecklistIdx": 3
+      },
+      "atlasRefs": [
+        "SC-19",
+        "SC-24"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto links Vilnius labs, Klaipėda port logistics, and district hospitals with clear, auditable public-service dashboards.",
+          "es": "Toto enlaza laboratorios de Vilna, el puerto de Klaipėda y hospitales con paneles auditables.",
+          "ar": "يربط توتو مختبرات فيلنيوس وميناء كلايبيدا والمستشفيات بلوحات عامة قابلة للتدقيق."
+        },
+        "totoLine": {
+          "en": "Toto: Port & hospital sync clear.",
+          "es": "Toto: Puerto y hospital claros.",
+          "ar": "توتو: الميناء والمستشفى منسقان."
+        },
+        "transcript": {
+          "en": "Toto links Vilnius labs, Klaipėda port logistics, and district hospitals with clear, auditable public-service dashboards.",
+          "es": "Toto enlaza laboratorios de Vilna, el puerto de Klaipėda y hospitales con paneles auditables.",
+          "ar": "يربط توتو مختبرات فيلنيوس وميناء كلايبيدا والمستشفيات بلوحات عامة قابلة للتدقيق."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Rapid private tools automate credit and municipal permits faster than small regional councils can train reviewers.",
+          "es": "Herramientas privadas automatizan créditos y permisos más rápido de lo que capacitan los concejos.",
+          "ar": "تؤتمت أدوات خاصة الائتمان والتصاريح أسرع من قدرة المجالس المحلية على تدريب المراجعين."
+        },
+        "transcript": {
+          "en": "Rapid private tools automate credit and municipal permits faster than small regional councils can train reviewers.",
+          "es": "Herramientas privadas automatizan créditos y permisos más rápido de lo que capacitan los concejos.",
+          "ar": "تؤتمت أدوات خاصة الائتمان والتصاريح أسرع من قدرة المجالس المحلية على تدريب المراجعين."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do fast-moving economies ensure civic oversight matches tech speed?",
+          "es": "¿Cómo aseguran economías ágiles que el control público iguale la velocidad?",
+          "ar": "كيف تضمن الاقتصادات السريعة مواكبة الرقابة المدنية لسرعة التقنية؟"
+        },
+        "transcript": {
+          "en": "How do fast-moving economies ensure civic oversight matches tech speed?",
+          "es": "¿Cómo aseguran economías ágiles que el control público iguale la velocidad?",
+          "ar": "كيف تضمن الاقتصادات السريعة مواكبة الرقابة المدنية لسرعة التقنية؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Establish independent regional tech-audit offices across municipalities.",
+              "es": "Crear oficinas regionales de auditoría técnica en municipios.",
+              "ar": "إنشاء مكاتب تدقيق تقني مستقلة في البلديات."
+            },
+            "light": "Foresight",
+            "shadow": "Control"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Require every vendor tool to work with open regional fiber backups.",
+              "es": "Exigir respaldo en fibra abierta regional a todo proveedor.",
+              "ar": "إلزام كل مزود بالعمل على شبكات ألياف إقليمية احتياطية."
+            },
+            "light": "Capability",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Include citizens and teachers on public AI impact boards.",
+              "es": "Sumar ciudadanos y docentes en juntas públicas de impacto.",
+              "ar": "إشراك المواطنين والمعلمين في مجالس تقييم الأثر العامة."
+            },
+            "light": "Fairness",
+            "shadow": "Power"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Lithuanian civic persistence matches fast innovation with deliberate institution-building, local skill training, and European grid resilience.",
+          "es": "La constancia cívica lituana une innovación rápida con instituciones sólidas y formación.",
+          "ar": "يقرن المثابرة المدنية الليتوانية الابتكار السريع ببناء المؤسسات والتدريب المستمر."
+        },
+        "actionCardTitle": {
+          "en": "Attend or read one local council technology briefing",
+          "es": "Sigue una sesión local sobre tecnología pública",
+          "ar": "تابع إحاطة محلية حول التقنيات العامة في بلديتك"
+        },
+        "actionCardStep": {
+          "en": "Check how your municipality evaluates digital vendors and whether plain-language impact notes are posted.",
+          "es": "Revisa cómo evalúa tu municipio a proveedores digitales y si publica notas claras.",
+          "ar": "تحقق من معايير بلديتك لتقييم الموردين الرقميين ونشر ملاحظات الأثر."
+        },
+        "pledgeLabel": {
+          "en": "I'll back strong civic rules alongside fast tech",
+          "es": "Apoyaré reglas cívicas firmes con la tecnología",
+          "ar": "سأدعم قواعد مدنية رصينة بجانب التطور التقني"
+        },
+        "transcript": {
+          "en": "Lithuanian civic persistence matches fast innovation with deliberate institution-building, local skill training, and European grid resilience.",
+          "es": "La constancia cívica lituana une innovación rápida con instituciones sólidas y formación.",
+          "ar": "يقرن المثابرة المدنية الليتوانية الابتكار السريع ببناء المؤسسات والتدريب المستمر."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Possible soon",
+        "reason": {
+          "en": "HSRI shows 180h offline resilience; strengthening governance and literacy lifts Lithuania's 1/5 readiness score.",
+          "es": "HSRI muestra 180 h autónomas; reforzar reglas y criterio elevará su puntaje de 1/5.",
+          "ar": "يُظهر المؤشر صمود 180 ساعة، وتقوية الحوكمة والوعي ترفع جاهزية ليتوانيا."
+        },
+        "observedMetric": null,
+        "source": "Government of the Republic of Lithuania",
+        "sourceUrl": "https://lrv.lt/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "Government of the Republic of Lithuania",
+          "url": "https://lrv.lt/",
+          "note": "Coordinates national digital governance and public infrastructure security."
+        },
+        {
+          "title": "Litgrid — Energy Independence",
+          "url": "https://www.litgrid.eu/",
+          "note": "Core physical power infrastructure supporting resilience across regions."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Lithuania civic & scholarly review",
+        "es": "Abierto a revisión cívica en Lithuania",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Lithuania"
+      },
+      "status": "review_open"
+    },
+    "movie": {
+      "id": "ltu-movie",
+      "door": "movie",
+      "icon": "frame",
+      "doorTitle": {
+        "en": "Culture & Creativity",
+        "es": "Cultura y Creatividad",
+        "ar": "الثقافة والإبداع"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Knygnešiai Press & Photonics Commons",
+        "es": "Prensa Knygnešiai y fotónica abierta",
+        "ar": "تراث حاملو الكتب والضوئيات المفتوحة"
+      },
+      "chipTitle": {
+        "en": "Guard books and minority archives in Knygnešiai spirit",
+        "es": "Cuidar libros y archivos al estilo Knygnešiai",
+        "ar": "صون الكتب والأرشيف بروح حفظة الكتب التاريخيين"
+      },
+      "title": {
+        "en": "Knygnešiai spirit: open books that no monopoly can hide",
+        "es": "Espíritu knygnešiai: libros abiertos que ningún monopolio oculta",
+        "ar": "روح كنيغنيشياي: كتب مفتوحة لا يحجبها احتكار"
+      },
+      "summary": {
+        "en": "Digital archives compress Lithuania's libraries overnight — until proprietary filters rewrite history out of public sight.",
+        "es": "Archivos digitales resumen bibliotecas — hasta que filtros privados reescriben la historia sin verse.",
+        "ar": "تلخص الأرشيفات المكتبات ليلاً — حتى تعيد مرشحات خاصة صياغة التاريخ بعيداً عن الأنظار."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "ePaveldas and Vilnius University collections keep primary Lithuanian books openly readable without proprietary locks.",
+        "es": "ePaveldas y Vilna mantienen libros históricos en abierto sin candados propietarios.",
+        "ar": "تُبقي بوابة إيبافيلداس ومجموعات فيلنيوس الكتب التاريخية مفتوحة بلا قيود احتكارية."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "discernment",
+        "secondary": "governance",
+        "dependencyLabel": {
+          "en": "Open archival integrity and anti-censorship preservation of cultural texts",
+          "es": "Integridad abierta de archivos y defensa cultural frente a filtros",
+          "ar": "نزاهة الأرشيف المفتوح وحماية النصوص الثقافية من الحجب"
+        },
+        "safeguardChecklistIdx": 2
+      },
+      "atlasRefs": [
+        "SC-19",
+        "SC-22"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto links 19th-century illegal print routes, early Baltic grammars, and family diaries inside ePaveldas for every student.",
+          "es": "Toto enlaza rutas de imprenta del siglo XIX, gramáticas y diarios en ePaveldas.",
+          "ar": "يربط توتو مسارات الطباعة التاريخية وقواعد اللغة ويوميات العائلات داخل إيبافيلداس."
+        },
+        "totoLine": {
+          "en": "Toto: ePaveldas folios linked.",
+          "es": "Toto: Folios de ePaveldas enlazados.",
+          "ar": "توتو: رُبطت صفحات إيبافيلداس."
+        },
+        "transcript": {
+          "en": "Toto links 19th-century illegal print routes, early Baltic grammars, and family diaries inside ePaveldas for every student.",
+          "es": "Toto enlaza rutas de imprenta del siglo XIX, gramáticas y diarios en ePaveldas.",
+          "ar": "يربط توتو مسارات الطباعة التاريخية وقواعد اللغة ويوميات العائلات داخل إيبافيلداس."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Commercial summary bots stop citing open Lithuanian primary scans, steering students toward closed rewritten digests.",
+          "es": "Motores comerciales dejan de enlazar los escaneos originales y envían resúmenes cerrados.",
+          "ar": "تتوقف محركات الملخصات عن الإحالة للنسخ المصورة الأصلية وتوجه الطلاب لملخصات مغلقة."
+        },
+        "transcript": {
+          "en": "Commercial summary bots stop citing open Lithuanian primary scans, steering students toward closed rewritten digests.",
+          "es": "Motores comerciales dejan de enlazar los escaneos originales y envían resúmenes cerrados.",
+          "ar": "تتوقف محركات الملخصات عن الإحالة للنسخ المصورة الأصلية وتوجه الطلاب لملخصات مغلقة."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How does the Knygnešiai legacy guide open cultural archives today?",
+          "es": "¿Cómo guía el legado knygnešiai los archivos culturales abiertos hoy?",
+          "ar": "كيف يوجّه إرث حفظة الكتب الأرشيفات الثقافية المفتوحة اليوم؟"
+        },
+        "transcript": {
+          "en": "How does the Knygnešiai legacy guide open cultural archives today?",
+          "es": "¿Cómo guía el legado knygnešiai los archivos culturales abiertos hoy?",
+          "ar": "كيف يوجّه إرث حفظة الكتب الأرشيفات الثقافية المفتوحة اليوم؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Maintain public mirror copies of ePaveldas and printed core classics.",
+              "es": "Mantener espejos públicos de ePaveldas y clásicos impresos.",
+              "ar": "الاحتفاظ بنسخ مرآوية مفتوحة من إيبافيلداس وطبعات ورقية أساسية."
+            },
+            "light": "Capability",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Ensure every automated book summary links directly to the original scan.",
+              "es": "Exigir que todo resumen enlace al escaneo original.",
+              "ar": "ربط كل ملخص آلي لكتاب بالنسخة المصورة الأصلية."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Protect small presses printing regional Baltic languages.",
+              "es": "Apoyar editoriales locales en lenguas regionales bálticas.",
+              "ar": "دعم دور النشر الصغيرة التي تطبع باللغات الإقليمية."
+            },
+            "light": "Fairness",
+            "shadow": "Power"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "During the 19th-century press ban, Knygnešiai carried books across borders on foot; today ePaveldas keeps that open-print trust alive.",
+          "es": "Durante la censura del XIX, los knygnešiai llevaron libros a pie; hoy ePaveldas protege esa apertura.",
+          "ar": "إبان حظر النشر في القرن التاسع عشر، نقل الحفظة الكتب سيراً على الأقدام؛ واليوم يصون إيبافيلداس هذه الأمانة."
+        },
+        "actionCardTitle": {
+          "en": "Save or borrow one physical classic book at home",
+          "es": "Conserva o pide prestado un clásico impreso en casa",
+          "ar": "احتفظ بكتاب تراثي مطبوع أو استعره في بيتك"
+        },
+        "actionCardStep": {
+          "en": "Borrow one local history or poetry book in print and check ePaveldas or your national archive for its primary scan.",
+          "es": "Pide un libro impreso de historia local y busca su edición original en un archivo nacional.",
+          "ar": "استعر كتاب تاريخ أو شعر محلي مطبوع وابحث عن نسخته الأصلية في الأرشيف الوطني."
+        },
+        "pledgeLabel": {
+          "en": "I'll keep printed classics beside open archives",
+          "es": "Conservaré libros impresos junto al archivo",
+          "ar": "سأحفظ الكتب المطبوعة بجانب الأرشيف المفتوح"
+        },
+        "transcript": {
+          "en": "During the 19th-century press ban, Knygnešiai carried books across borders on foot; today ePaveldas keeps that open-print trust alive.",
+          "es": "Durante la censura del XIX, los knygnešiai llevaron libros a pie; hoy ePaveldas protege esa apertura.",
+          "ar": "إبان حظر النشر في القرن التاسع عشر، نقل الحفظة الكتب سيراً على الأقدام؛ واليوم يصون إيبافيلداس هذه الأمانة."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "ePaveldas and Vilnius University Digital Collections operate openly today.",
+          "es": "ePaveldas y las colecciones digitales de Vilna operan en abierto hoy.",
+          "ar": "تعمل بوابة إيبافيلداس ومجموعات جامعة فيلنيوس الرقمية بشكل مفتوح اليوم."
+        },
+        "observedMetric": null,
+        "source": "ePaveldas — Virtual Electronic Heritage System",
+        "sourceUrl": "https://www.epaveldas.lt/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "ePaveldas — Virtual Electronic Heritage System",
+          "url": "https://www.epaveldas.lt/",
+          "note": "Open Lithuanian national heritage platform across libraries and museums."
+        },
+        {
+          "title": "Vilnius University Library Digital Collections",
+          "url": "https://kolekcijos.biblioteka.vu.lt/",
+          "note": "Preserves historic Lithuanian books and manuscripts openly online."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Lithuania civic & scholarly review",
+        "es": "Abierto a revisión cívica en Lithuania",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Lithuania"
+      },
+      "status": "review_open"
+    },
+    "world": {
+      "id": "ltu-world",
+      "door": "world",
+      "icon": "lamp",
+      "doorTitle": {
+        "en": "Public Good",
+        "es": "Bien Público",
+        "ar": "الصالح العام"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Knygnešiai Press & Photonics Commons",
+        "es": "Prensa Knygnešiai y fotónica abierta",
+        "ar": "تراث حاملو الكتب والضوئيات المفتوحة"
+      },
+      "chipTitle": {
+        "en": "Guard municipal water and district heat with public oversight",
+        "es": "Vigilar agua y calor urbano con supervisión pública",
+        "ar": "حماية المياه والتدفئة البلدية برقابة عامة"
+      },
+      "title": {
+        "en": "Nemunas & local grids: clean water and warm apartments",
+        "es": "Nemunas y redes locales: agua limpia y hogares cálidos",
+        "ar": "حوض نيموناس والشبكات المحلية: مياه نقية وبيوت دافئة"
+      },
+      "summary": {
+        "en": "Smart district boilers cut winter bills — until opaque vendor contracts hide maintenance alerts from town halls.",
+        "es": "Calderas inteligentes bajan facturas — hasta que contratos opacos ocultan fallos al municipio.",
+        "ar": "تخفض الغلايات الذكية فواتير الشتاء — حتى تخفي العقود المغلقة تنبيهات الصيانة عن البلدية."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "District heating serves most Lithuanian cities today; transparent municipal oversight protects winter reliability.",
+        "es": "La calefacción distrital cubre casi toda Lituania hoy; el control municipal cuida el invierno.",
+        "ar": "تخدم التدفئة المركزية معظم المدن اليوم، والرقابة البلدية تصون موثوقية الشتاء."
+      },
+      "shadowTag": "Control",
+      "binding": {
+        "primary": "governance",
+        "secondary": "t_half",
+        "dependencyLabel": {
+          "en": "Municipal oversight and physical backup maintenance over city heat and water systems",
+          "es": "Supervisión municipal y respaldo físico en agua y calefacción urbana",
+          "ar": "رقابة بلدية وصيانة احتياطية لشبكات التدفئة والمياه"
+        },
+        "safeguardChecklistIdx": 3
+      },
+      "atlasRefs": [
+        "SC-16",
+        "SC-19"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto balances river intake treatment and winter heat pipes across Kaunas and Klaipėda with zero wasted fuel.",
+          "es": "Toto equilibra plantas de agua y redes de calor en Kaunas y Klaipėda sin desperdicio.",
+          "ar": "يوازن توتو محطات معالجة المياه وأنابيب التدفئة في كاوناس وكلايبيدا دون هدر."
+        },
+        "totoLine": {
+          "en": "Toto: Water & heat balanced.",
+          "es": "Toto: Agua y calor estables.",
+          "ar": "توتو: المياه والتدفئة متوازنتان."
+        },
+        "transcript": {
+          "en": "Toto balances river intake treatment and winter heat pipes across Kaunas and Klaipėda with zero wasted fuel.",
+          "es": "Toto equilibra plantas de agua y redes de calor en Kaunas y Klaipėda sin desperdicio.",
+          "ar": "يوازن توتو محطات معالجة المياه وأنابيب التدفئة في كاوناس وكلايبيدا دون هدر."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Software-locked valves delay emergency technicians during a mid-winter burst pipe because maintenance credentials reside off-site.",
+          "es": "Válvulas bloqueadas por software retrasan a técnicos en pleno invierno por claves externas.",
+          "ar": "تؤخر الصمامات المقفلة برمجياً الفنيين أثناء انفجار أنبوب شتاءً لأن صلاحيات الصيانة خارجية."
+        },
+        "transcript": {
+          "en": "Software-locked valves delay emergency technicians during a mid-winter burst pipe because maintenance credentials reside off-site.",
+          "es": "Válvulas bloqueadas por software retrasan a técnicos en pleno invierno por claves externas.",
+          "ar": "تؤخر الصمامات المقفلة برمجياً الفنيين أثناء انفجار أنبوب شتاءً لأن صلاحيات الصيانة خارجية."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "What keeps vital municipal water and heat safely in local hands?",
+          "es": "¿Qué mantiene agua y calor municipal en manos locales seguras?",
+          "ar": "ما الذي يبقي المياه والتدفئة البلدية بأمان في أيدي الفرق المحلية؟"
+        },
+        "transcript": {
+          "en": "What keeps vital municipal water and heat safely in local hands?",
+          "es": "¿Qué mantiene agua y calor municipal en manos locales seguras?",
+          "ar": "ما الذي يبقي المياه والتدفئة البلدية بأمان في أيدي الفرق المحلية؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Keep physical wrench overrides and local maintenance keys inside each city.",
+              "es": "Guardar llaves físicas de mantenimiento en cada ciudad.",
+              "ar": "إبقاء مفاتيح الصيانة والتجاوز اليدوي لدى فرق كل مدينة."
+            },
+            "light": "Capability",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Require public inspection of utility vendor uptime and safety logs.",
+              "es": "Exigir inspección pública de registros de falla y servicio.",
+              "ar": "اشتراط فحص علني لسجلات الأعطال والسلامة في المرافق."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Protect heating assistance funds equally for rural and urban elders.",
+              "es": "Proteger subsidios térmicos por igual en campo y ciudad.",
+              "ar": "حماية دعم التدفئة بالتساوي لكبار السن في الريف والمدينة."
+            },
+            "light": "Fairness",
+            "shadow": "Power"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Lithuanian civic stewardship keeps heating plants and water towers anchored in municipal accountability and trained neighborhood crews.",
+          "es": "La gestión municipal lituana mantiene plantas térmicas y de agua bajo cuentas claras.",
+          "ar": "تحافظ الإدارة البلدية الليتوانية على محطات التدفئة والمياه خاضعة للمحاسبة المحلية."
+        },
+        "actionCardTitle": {
+          "en": "Check your building's emergency water & heat shutoff",
+          "es": "Ubica las llaves de paso de agua y calor de tu casa",
+          "ar": "تعرّف على محابس الطوارئ للمياه والتدفئة في مبناك"
+        },
+        "actionCardStep": {
+          "en": "Find your apartment or home's main water shutoff valve and note your municipal utility's 24-hour line.",
+          "es": "Localiza la llave general de agua de tu vivienda y anota el teléfono de urgencias municipal.",
+          "ar": "حدد موقع صمام المياه الرئيسي في منزلك وسجّل رقم طوارئ البلدية."
+        },
+        "pledgeLabel": {
+          "en": "I'll learn my home's emergency utility shutoffs",
+          "es": "Ubicaré las llaves de corte de mi vivienda",
+          "ar": "سأتعرّف على صمامات الطوارئ في منزلي"
+        },
+        "transcript": {
+          "en": "Lithuanian civic stewardship keeps heating plants and water towers anchored in municipal accountability and trained neighborhood crews.",
+          "es": "La gestión municipal lituana mantiene plantas térmicas y de agua bajo cuentas claras.",
+          "ar": "تحافظ الإدارة البلدية الليتوانية على محطات التدفئة والمياه خاضعة للمحاسبة المحلية."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Municipal heat and Litgrid synchronization underpin Lithuania's energy security today.",
+          "es": "La red térmica local y Litgrid sostienen la seguridad energética de Lituania hoy.",
+          "ar": "تدعم شبكات التدفئة البلدية و Litgrid أمن الطاقة في ليتوانيا اليوم."
+        },
+        "observedMetric": null,
+        "source": "Government of Lithuania — Municipal Energy Security",
+        "sourceUrl": "https://lrv.lt/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "Government of Lithuania — Municipal Energy Security",
+          "url": "https://lrv.lt/",
+          "note": "Framework for urban heating reliability and water stewardship."
+        },
+        {
+          "title": "Litgrid — National Grid Resilience",
+          "url": "https://www.litgrid.eu/",
+          "note": "Coordinates reserve power supplies for critical municipal utilities."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Lithuania civic & scholarly review",
+        "es": "Abierto a revisión cívica en Lithuania",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Lithuania"
+      },
+      "status": "review_open"
+    }
+  }
+}

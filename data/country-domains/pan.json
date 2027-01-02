@@ -1,0 +1,971 @@
+{
+  "iso": "PAN",
+  "countryName": "Panama",
+  "countryTradition": {
+    "traditionLabel": {
+      "en": "Isthmus Watershed & Solar Canal Craft",
+      "es": "Cuenca del istmo y energía solar panameña",
+      "ar": "حوض البرزخ المائي والطاقة الشمسية ببنما"
+    },
+    "era": "living",
+    "originRegion": {
+      "en": "Panama",
+      "es": "Panamá",
+      "ar": "بنما"
+    },
+    "originNote": {
+      "en": "Panama connects interoceanic freshwater watershed engineering linking Gatun Lake and Chagres forests with IMHPA storm alerts and SNE clean-energy plans.",
+      "es": "Panamá conecta ingeniería de cuenca de agua dulce entre el lago Gatún y el Chagres con alertas IMHPA y energía SNE.",
+      "ar": "تربط بنما هندسة مستجمعات المياه العذبة بين بحيرة غاتون وغابات شاغريس مع إنذارات الأرصاد والطاقة النظيفة."
+    },
+    "sources": [
+      {
+        "title": "IMHPA Institute of Meteorology and Hydrology Panama",
+        "url": "https://www.imhpa.gob.pa/",
+        "note": "Monitoring tropical Pacific-Caribbean rainstorms, Gatun basin inflows, and lightning."
+      },
+      {
+        "title": "Secretaría Nacional de Energía Panamá (SNE)",
+        "url": "https://www.energia.gob.pa/",
+        "note": "Guiding solar, hydro balance, and rural off-grid electricity resilience."
+      }
+    ]
+  },
+  "domains": {
+    "mysteries": {
+      "id": "pan-mysteries",
+      "door": "mysteries",
+      "icon": "chalkboard",
+      "doorTitle": {
+        "en": "Open Problems",
+        "es": "Problemas Abiertos",
+        "ar": "مشكلات مفتوحة"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Isthmus Watershed & Solar Canal Craft",
+        "es": "Cuenca del istmo y energía solar panameña",
+        "ar": "حوض البرزخ المائي والطاقة الشمسية ببنما"
+      },
+      "chipTitle": {
+        "en": "Verify Gatun watershed rainfall and oceanic El Niño shifts at IMHPA",
+        "es": "Validar lluvias en Gatún y El Niño en IMHPA",
+        "ar": "التحقق المفتوح من أمطار حوض غاتون وتغيرات النينو في الأرصاد البنمية"
+      },
+      "title": {
+        "en": "Gatun & Chagres Science: twin-ocean hydrology checked",
+        "es": "Ciencia de Gatún y Chagres: dos océanos en claro",
+        "ar": "علوم غاتون وشاغريس: هيدرولوجيا بين محيطين بالبرهان"
+      },
+      "summary": {
+        "en": "El Niño droughts squeeze freshwater locks connecting Atlantic and Pacific trade while intense convective storms flood mountain valleys rapidly.",
+        "es": "Sequías de El Niño estrechan esclusas de agua dulce entre océanos mientras tormentas rápidas inundan valles.",
+        "ar": "تُضغط مواسم جفاف النينو بوابات المياه العذبة بين المحيطين بينما تغمر العواصف السريعة الأودية."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Context-Only Coverage: 4 of 9 readiness flags are tracked across Panama; quantitative national rating remains uncalibrated.",
+        "es": "Cobertura contextual: 4 de 9 señales observadas en Panamá; la nota numérica nacional sigue sin emitirse.",
+        "ar": "تغطية سياقية: رُصدت 4 من 9 إشارات جاهزية في بنما، بينما تبقى الدرجة الوطنية الشاملة غير محددة رقمياً."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "discernment",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "Live IMHPA watershed river gauges paired with SNE energy reserve logs",
+          "es": "Pluviómetros y ríos directos del IMHPA junto a reservas energéticas SNE",
+          "ar": "مقاييس الأنهار والمطر المباشرة في الأرصاد مقترنة بسجلات احتياطي الطاقة"
+        },
+        "safeguardChecklistIdx": 2
+      },
+      "atlasRefs": [
+        "SC-06",
+        "SC-14"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto checks a Gatun inflow recovery forecast against live Chagres headwater rain stations tracked transparently by IMHPA.",
+          "es": "Toto coteja una proyección de recuperación en Gatún con pluviómetros reales en cabeceras del Chagres publicados por IMHPA.",
+          "ar": "يقارن توتو توقعات تعافي بحيرة غاتون بمقاييس المطر الحقيقية في منابع نهر شاغريس المنشورة علناً."
+        },
+        "totoLine": {
+          "en": "Toto: Chagres headwater probes verified lake inflows.",
+          "es": "Toto: Sondas en Chagres validaron caudales.",
+          "ar": "توتو: مجسات شاغريس تحققت من التدفقات."
+        },
+        "transcript": {
+          "en": "Toto checks a Gatun inflow recovery forecast against live Chagres headwater rain stations tracked transparently by IMHPA.",
+          "es": "Toto coteja una proyección de recuperación en Gatún con pluviómetros reales en cabeceras del Chagres publicados por IMHPA.",
+          "ar": "يقارن توتو توقعات تعافي بحيرة غاتون بمقاييس المطر الحقيقية في منابع نهر شاغريس المنشورة علناً."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Generic shipping and weather aggregators claim instant Canal normalization without checking real Chagres soil moisture and groundwater recharge.",
+          "es": "Agregadores comerciales anuncian normalidad del canal sin verificar humedad real en suelos y recarga del Chagres.",
+          "ar": "تزعم تطبيقات ملاحية عامة استقرار الممر المائي فوراً دون التحقق من رطوبة تربة الحوض وتغذيته الفعلية."
+        },
+        "transcript": {
+          "en": "Generic shipping and weather aggregators claim instant Canal normalization without checking real Chagres soil moisture and groundwater recharge.",
+          "es": "Agregadores comerciales anuncian normalidad del canal sin verificar humedad real en suelos y recarga del Chagres.",
+          "ar": "تزعم تطبيقات ملاحية عامة استقرار الممر المائي فوراً دون التحقق من رطوبة تربة الحوض وتغذيته الفعلية."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do Panamanian hydrologists balance canal draft forecasting, mountain floods, and energy reservoirs cleanly?",
+          "es": "¿Cómo equilibran hidrólogos panameños calados del canal, crecidas serranas y reservas energéticas con datos claros?",
+          "ar": "كيف يوازن خبراء المياه البنميون بين تنبؤات منسوب القناة وسيول الجبال واحتياطي الطاقة بدقة؟"
+        },
+        "transcript": {
+          "en": "How do Panamanian hydrologists balance canal draft forecasting, mountain floods, and energy reservoirs cleanly?",
+          "es": "¿Cómo equilibran hidrólogos panameños calados del canal, crecidas serranas y reservas energéticas con datos claros?",
+          "ar": "كيف يوازن خبراء المياه البنميون بين تنبؤات منسوب القناة وسيول الجبال واحتياطي الطاقة بدقة؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Cross-verify rain warnings, tropical swells, and river stages on imhpa.gob.pa.",
+              "es": "Contrastar alertas de lluvia, oleaje y crecidas directamente en imhpa.gob.pa.",
+              "ar": "مطابقة تحذيرات الأمطار والأمواج ومناسيب الأنهار مباشرة في imhpa.gob.pa."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Inspect dry-season reservoir and solar reserve balances publicly at energia.gob.pa.",
+              "es": "Revisar reservas hídricas de estiaje y solar abiertamente en energia.gob.pa.",
+              "ar": "مراجعة احتياطيات الخزانات الجافة والطاقة الشمسية علناً عبر energia.gob.pa."
+            },
+            "light": "Wisdom",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Preserve local watershed rangers protecting Chagres forest rainfall sponges.",
+              "es": "Apoyar guardabosques de cuenca que protegen las selvas esponja del Chagres.",
+              "ar": "دعم حراس الأحواض لحماية غابات شاغريس الإسفنجية الحافظة للمياه."
+            },
+            "light": "Foresight",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Checking IMHPA watershed rain meters beside open SNE reserve balances proves canal health depends on living Chagres forests.",
+          "es": "Consultar pluviómetros IMHPA junto a balances SNE confirma que el Canal depende de bosques vivos en el Chagres.",
+          "ar": "يثبت الرجوع لمقاييس الأرصاد وموازنات الطاقة أن حيوية القناة تعتمد على بقاء غابات شاغريس."
+        },
+        "actionCardTitle": {
+          "en": "Verify Panama flood & clean-energy baselines directly",
+          "es": "Consulta alertas climáticas IMHPA y energía en SNE",
+          "ar": "تحقق من فيضانات بنما والطاقة النظيفة مباشرة"
+        },
+        "actionCardStep": {
+          "en": "Check open storm and basin hydrology updates at imhpa.gob.pa and solar/grid balances at energia.gob.pa.",
+          "es": "Consulta avisos hidrometeorológicos reales en imhpa.gob.pa y balances eléctricos en energia.gob.pa.",
+          "ar": "راجع نشرات الأرصاد والأحواض في imhpa.gob.pa وتقارير الشبكة في energia.gob.pa."
+        },
+        "pledgeLabel": {
+          "en": "I'll verify storm & energy facts via IMHPA & SNE",
+          "es": "Contrastaré lluvias y energía en IMHPA y SNE",
+          "ar": "سأتحقق من الأمطار والطاقة مباشرة عبر IMHPA وSNE"
+        },
+        "transcript": {
+          "en": "Checking IMHPA watershed rain meters beside open SNE reserve balances proves canal health depends on living Chagres forests.",
+          "es": "Consultar pluviómetros IMHPA junto a balances SNE confirma que el Canal depende de bosques vivos en el Chagres.",
+          "ar": "يثبت الرجوع لمقاييس الأرصاد وموازنات الطاقة أن حيوية القناة تعتمد على بقاء غابات شاغريس."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "IMHPA meteorological reporting and Secretaría Nacional de Energía provide open basin and electrical data today.",
+          "es": "El IMHPA y la Secretaría de Energía ofrecen hoy datos públicos abiertos de cuencas y matriz eléctrica.",
+          "ar": "تُوفر هيئة الأرصاد وأمانة الطاقة اليوم بيانات مفتوحة للأحواض ومصفوفة الكهرباء."
+        },
+        "observedMetric": null,
+        "source": "IMHPA Basin Rain & Lightning Advisories",
+        "sourceUrl": "https://www.imhpa.gob.pa/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "IMHPA Basin Rain & Lightning Advisories",
+          "url": "https://www.imhpa.gob.pa/",
+          "note": "Delivering continuous storm and flood watch updates across Panama."
+        },
+        {
+          "title": "Secretaría Nacional de Energía Grid Data",
+          "url": "https://www.energia.gob.pa/",
+          "note": "Tracking solar growth and hydro backup planning across provinces."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Panama civic & scholarly review",
+        "es": "Abierto a revisión cívica en Panama",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Panama"
+      },
+      "status": "review_open"
+    },
+    "gadgets": {
+      "id": "pan-gadgets",
+      "door": "gadgets",
+      "icon": "pocket",
+      "doorTitle": {
+        "en": "Everyday Technologies",
+        "es": "Tecnologías Cotidianas",
+        "ar": "تقنيات يومية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Isthmus Watershed & Solar Canal Craft",
+        "es": "Cuenca del istmo y energía solar panameña",
+        "ar": "حوض البرزخ المائي والطاقة الشمسية ببنما"
+      },
+      "chipTitle": {
+        "en": "Keep MetroBus cards, island boat docks, and Comarca clinics steady",
+        "es": "Tarjetas MetroBus, muelles insulares y clínicas estables",
+        "ar": "استمرار بطاقة المترو والموانئ وعيادات المقاطعات دون شبكة"
+      },
+      "title": {
+        "en": "Solar Comarcas & Transit Cards: isthmus backup",
+        "es": "Comarcas solares y transporte: respaldo en el istmo",
+        "ar": "الطاقة الشمسية في المناطق النائية وبطاقات النقل: متانة البرزخ"
+      },
+      "summary": {
+        "en": "Panama City metro taps run cleanly while Ngäbe-Buglé, Guna Yala islands, and Darién river towns bridge jungles with fragile cellular hops.",
+        "es": "El metro capitalino fluye con tarjetas mientras comarcas e islas en Guna Yala y Darién cruzan selvas con red frágil.",
+        "ar": "تعمل بطاقات المترو بسلاسة بالعاصمة بينما تربط المناطق الجزرية والغابات في دارين عبر وصلات هشة."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Enabling Infrastructure is tracked among Panama's 4/9 context flags; solar Comarca clinics and physical Balboa cash sustain remote stability.",
+        "es": "Infraestructura integra 4/9 señales en Panamá; clínicas solares comarcales y efectivo físico sostienen localidades remotas.",
+        "ar": "تندرج البنية التحتية ضمن الإشارات الأربع؛ وتحفظ العيادات الشمسية والنقد المادي استقرار المناطق البعيدة."
+      },
+      "shadowTag": "Dependence",
+      "binding": {
+        "primary": "t_half",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "Comarca solar cold-chains, offline metro cards, and tropical lightning arresters",
+          "es": "Cadena solar en comarcas, tarjetas de metro locales y pararrayos tropicales",
+          "ar": "سلاسل تبريد شمسية بالمناطق وبطاقات مترو محلية ومانعات صواعق"
+        },
+        "safeguardChecklistIdx": 0
+      },
+      "atlasRefs": [
+        "SC-19",
+        "SC-20"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto visits a Darién riverside clinic and Guna Yala health house maintaining cold vaccines through lightning blackouts via solar batteries.",
+          "es": "Toto visita un centro médico en Darién y otro en Guna Yala conservando vacunas con baterías solares ante tormentas eléctricas.",
+          "ar": "يزور توتو عيادةً في دارين وأخرى في غونا يالا تحفظان اللقاحات بالبطاريات الشمسية أثناء العواصف الرعدية."
+        },
+        "totoLine": {
+          "en": "Toto: Solar clinic packs survived tropical lightning.",
+          "es": "Toto: Kits solares resistieron tormentas eléctricas.",
+          "ar": "توتو: البطاريات الشمسية صمدت أمام العواصف."
+        },
+        "transcript": {
+          "en": "Toto visits a Darién riverside clinic and Guna Yala health house maintaining cold vaccines through lightning blackouts via solar batteries.",
+          "es": "Toto visita un centro médico en Darién y otro en Guna Yala conservando vacunas con baterías solares ante tormentas eléctricas.",
+          "ar": "يزور توتو عيادةً في دارين وأخرى في غونا يالا تحفظان اللقاحات بالبطاريات الشمسية أثناء العواصف الرعدية."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Single-carrier mobile payment kiosks leave small island ports and bus riders stranded whenever tropical storms trip regional towers.",
+          "es": "Pagos de una sola operadora móvil detienen puertos isleños y viajeros cuando tormentas tumban repetidoras.",
+          "ar": "تعزل نقاط الدفع المعتمدة على مشغل اتصالات واحد موانئ الجزر والمسافرين عند تعطل الأبراج في العواصف."
+        },
+        "transcript": {
+          "en": "Single-carrier mobile payment kiosks leave small island ports and bus riders stranded whenever tropical storms trip regional towers.",
+          "es": "Pagos de una sola operadora móvil detienen puertos isleños y viajeros cuando tormentas tumban repetidoras.",
+          "ar": "تعزل نقاط الدفع المعتمدة على مشغل اتصالات واحد موانئ الجزر والمسافرين عند تعطل الأبراج في العواصف."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How does Panama balance tropical lightning durability in Darién and Comarcas with metro convenience?",
+          "es": "¿Cómo combina Panamá protección contra rayos en Darién y comarcas con agilidad del metro?",
+          "ar": "كيف توازن بنما بين حماية المناطق الريفية والجزرية من الصواعق وسلاسة النقل الحضري؟"
+        },
+        "transcript": {
+          "en": "How does Panama balance tropical lightning durability in Darién and Comarcas with metro convenience?",
+          "es": "¿Cómo combina Panamá protección contra rayos en Darién y comarcas con agilidad del metro?",
+          "ar": "كيف توازن بنما بين حماية المناطق الريفية والجزرية من الصواعق وسلاسة النقل الحضري؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Expand off-grid solar storage with lightning surge protection in Darién & Comarcas.",
+              "es": "Ampliar baterías solares con pararrayos robustos en centros de Darién y comarcas.",
+              "ar": "توسيع تخزين الطاقة الشمسية المزود بحماية الصواعق في دارين والأقاليم."
+            },
+            "light": "Capability",
+            "shadow": "Control"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Preserve offline stored-value MetroBus cards and cash acceptance everywhere.",
+              "es": "Mantener saldo físico offline en tarjetas MetroBus y efectivo en comercios.",
+              "ar": "الحفاظ على الرصيد المخزن محلياً على بطاقات النقل وقبول النقد."
+            },
+            "light": "Fairness",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Equip indigenous Comarca centers with solar VHF radio links and paper medical cards.",
+              "es": "Dotar casas médicas comarcales con radio solar VHF y cartillas físicas impresas.",
+              "ar": "تجهيز المراكز الصحية المحلية بلاسلكي VHF شمسي وبطاقات طبية ورقية."
+            },
+            "light": "Foresight",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Pairing lightning-hardened Comarca solar batteries with offline MetroBus transit cards protects city and jungle side by side.",
+          "es": "Unir baterías solares protegidas contra rayos con tarjetas MetroBus offline cuida ciudad y selva juntas.",
+          "ar": "يُبقي اقتران البطاريات الشمسية المحمية من الصواعق ببطاقات النقل غير المتصلة المدينة والغابة آمنتين."
+        },
+        "actionCardTitle": {
+          "en": "Keep family health card, small bills & dry torch ready",
+          "es": "Guarda libreta médica impresa, efectivo menor y linterna",
+          "ar": "احتفظ بالبطاقة الصحية والنقد الصغير ومصباح الطوارئ"
+        },
+        "actionCardStep": {
+          "en": "Keep physical medical prescriptions, small emergency cash, an offline transit card, and weather alerts from imhpa.gob.pa handy.",
+          "es": "Guarda recetas médicas impresas, efectivo menor, tarjeta de transporte y boletines de imhpa.gob.pa.",
+          "ar": "احتفظ بالوصفات الورقية ونقد طوارئ وبطاقة النقل وتنبيهات imhpa.gob.pa."
+        },
+        "pledgeLabel": {
+          "en": "I'll support Comarca solar health & transit fallbacks",
+          "es": "Apoyaré energía solar rural y tarjetas de tránsito offline",
+          "ar": "سأدعم الصحة الشمسية الريفية وبدائل النقل غير المتصلة"
+        },
+        "transcript": {
+          "en": "Pairing lightning-hardened Comarca solar batteries with offline MetroBus transit cards protects city and jungle side by side.",
+          "es": "Unir baterías solares protegidas contra rayos con tarjetas MetroBus offline cuida ciudad y selva juntas.",
+          "ar": "يُبقي اقتران البطاريات الشمسية المحمية من الصواعق ببطاقات النقل غير المتصلة المدينة والغابة آمنتين."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Secretaría Nacional de Energía rural electrification initiatives and IMHPA lightning alerts operate nationwide today.",
+          "es": "Planes de electrificación rural SNE y alertas IMHPA de descargas operan hoy en todo el país.",
+          "ar": "تُنفّذ برامج الكهربة الريفية وإنذارات الصواعق اليوم عبر البلاد."
+        },
+        "observedMetric": null,
+        "source": "SNE Rural Solar Microgrid Plans",
+        "sourceUrl": "https://www.energia.gob.pa/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "SNE Rural Solar Microgrid Plans",
+          "url": "https://www.energia.gob.pa/",
+          "note": "Extending resilient solar micro-storage across Darién and Comarcas."
+        },
+        {
+          "title": "IMHPA Tropical Storm & Lightning Alerts",
+          "url": "https://www.imhpa.gob.pa/",
+          "note": "Warning ports, transit yards, and rural airstrips before severe convective cells."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Panama civic & scholarly review",
+        "es": "Abierto a revisión cívica en Panama",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Panama"
+      },
+      "status": "review_open"
+    },
+    "epic": {
+      "id": "pan-epic",
+      "door": "epic",
+      "icon": "eye",
+      "doorTitle": {
+        "en": "Transformative Powers",
+        "es": "Poderes Transformadores",
+        "ar": "قدرات تحولية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Isthmus Watershed & Solar Canal Craft",
+        "es": "Cuenca del istmo y energía solar panameña",
+        "ar": "حوض البرزخ المائي والطاقة الشمسية ببنما"
+      },
+      "chipTitle": {
+        "en": "Guide maritime logistics, clean-energy crews, and rural growers fairly",
+        "es": "Guiar logística marítima, energía limpia y campo con equidad",
+        "ar": "توجيه كوادر الملاحة والطاقة النظيفة والمزارعين بإنصاف"
+      },
+      "title": {
+        "en": "Isthmus Guilds & Canal Crafts: shared technical dignity",
+        "es": "Gremios del Istmo y Canal: dignidad técnica compartida",
+        "ar": "نقابات البرزخ والقناة: كفاءة تقنية عادلة للجميع"
+      },
+      "summary": {
+        "en": "Port crane automation, AI logistics dispatching, and seasonal canal drought pressure maritime pilots, inland truckers, and farmers alike.",
+        "es": "Grúas portuarias automatizadas, despacho digital y sequías del canal presionan a portuarios, choferes y agro.",
+        "ar": "تضغط أتمتة رافعات الموانئ والجدولة الرقمية وجفاف القناة على عمال الموانئ والسائقين والمزارعين."
+      },
+      "honestyLabel": "Possible soon",
+      "honestyNote": {
+        "en": "Panama tracks 4/9 context flags including Decision Agency; tying port/energy wealth to clean watershed trades lifts interior provinces.",
+        "es": "Panamá registra 4 de 9 señales incluida Agencia; unir logística portuaria con formación limpia eleva el interior.",
+        "ar": "ترصد بنما 4 من 9 إشارات تشمل وكالة القرار؛ ويرفع ربط ثروة الموانئ بالتأهيل النظيف أقاليمَ الداخل."
+      },
+      "shadowTag": "Control",
+      "binding": {
+        "primary": "p8_post_labor",
+        "secondary": "governance",
+        "dependencyLabel": {
+          "en": "Maritime & solar vocational bridges paired with plain Spanish labor appeals",
+          "es": "Puentes vocacionales marítimo-solares con derecho claro de revisión en español",
+          "ar": "جسور تدريب بحرية وشمسية مقترنة بحق مراجعة عمالية واضحة بالإسبانية"
+        },
+        "safeguardChecklistIdx": 4
+      },
+      "atlasRefs": [
+        "SC-09",
+        "SC-12"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto watches a Colón port dockworker and a Chiriquí grower learn solar pump maintenance and watershed conservation through provincial centers.",
+          "es": "Toto ve a un estibador de Colón y un agricultor en Chiriquí aprender mantenimiento solar e hidrología en centros locales.",
+          "ar": "يشاهد توتو عامل ميناء في كولون ومزارعاً في شيريكي يتدربان معاً على صيانة المضخات الشمسية وحماية الأحواض."
+        },
+        "totoLine": {
+          "en": "Toto: Port & interior training grew shared resilience.",
+          "es": "Toto: Capacitación unió puertos e interior agrícola.",
+          "ar": "توتو: التدريب جمع الموانئ بالداخل الزراعي."
+        },
+        "transcript": {
+          "en": "Toto watches a Colón port dockworker and a Chiriquí grower learn solar pump maintenance and watershed conservation through provincial centers.",
+          "es": "Toto ve a un estibador de Colón y un agricultor en Chiriquí aprender mantenimiento solar e hidrología en centros locales.",
+          "ar": "يشاهد توتو عامل ميناء في كولون ومزارعاً في شيريكي يتدربان معاً على صيانة المضخات الشمسية وحماية الأحواض."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Opaque port routing algorithms and automated credit declines leave interior small businesses outside benefits flowing through coastal hubs.",
+          "es": "Algoritmos portuarios y bancarios opacos dejan fuera a pymes del interior lejos de las zonas francas costeras.",
+          "ar": "تستبعد خوارزميات الموانئ والائتمان المغلقة المنشآت الصغيرة في الداخل عن الفرص."
+        },
+        "transcript": {
+          "en": "Opaque port routing algorithms and automated credit declines leave interior small businesses outside benefits flowing through coastal hubs.",
+          "es": "Algoritmos portuarios y bancarios opacos dejan fuera a pymes del interior lejos de las zonas francas costeras.",
+          "ar": "تستبعد خوارزميات الموانئ والائتمان المغلقة المنشآت الصغيرة في الداخل عن الفرص."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How can Panama share world-class Canal & maritime logistics skill across Chiriquí, Veraguas, and Darién towns?",
+          "es": "¿Cómo comparte Panamá el saber logístico del Canal con pueblos de Chiriquí, Veraguas y Darién?",
+          "ar": "كيف تنشر بنما خبرات الملاحة واللوجستيات عبر مدن الداخل ودارين بإنصاف؟"
+        },
+        "transcript": {
+          "en": "How can Panama share world-class Canal & maritime logistics skill across Chiriquí, Veraguas, and Darién towns?",
+          "es": "¿Cómo comparte Panamá el saber logístico del Canal con pueblos de Chiriquí, Veraguas y Darién?",
+          "ar": "كيف تنشر بنما خبرات الملاحة واللوجستيات عبر مدن الداخل ودارين بإنصاف؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Expand solar, rainwater-engineering, and marine repair training across interior provinces.",
+              "es": "Ampliar formación solar, de aguas y reparación naval en provincias interiores.",
+              "ar": "توسيع التدريب في الطاقة الشمسية وهندسة المياه وإصلاح السفن بأقاليم الداخل."
+            },
+            "light": "Capability",
+            "shadow": "Power"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Enforce clear Spanish explanation rights inside automated port dispatch & loan tools.",
+              "es": "Exigir explicación clara en español en algoritmos de despacho portuario y préstamos.",
+              "ar": "إلزام التفسير الواضح بالإسبانية في جدولة الموانئ وقرارات القروض."
+            },
+            "light": "Clarity",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Connect interior coffee & plantain co-ops cleanly with IMHPA seasonal water data.",
+              "es": "Conectar cooperativas agrícolas con datos abiertos de lluvia estacional del IMHPA.",
+              "ar": "ربط تعاونيات المزارعين بالبيانات المفتوحة للأمطار الموسمية."
+            },
+            "light": "Fairness",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Investing maritime logistics stability cleanly into solar irrigation and interior farm co-ops keeps national prosperity united.",
+          "es": "Llevar la estabilidad logística del Canal hacia riego solar y cooperativas del interior une la prosperidad nacional.",
+          "ar": "يوحّد توجيه استقرار الملاحة نحو الري الشمسي وتعاونيات الداخل ازدهارَ البلاد."
+        },
+        "actionCardTitle": {
+          "en": "Review Panama solar & hydrological capacity plans",
+          "es": "Consulta planes abiertos de energía limpia y clima en SNE e IMHPA",
+          "ar": "اطلع على خطط الطاقة النظيفة والمناخ في SNE وIMHPA"
+        },
+        "actionCardStep": {
+          "en": "Inspect open solar transition initiatives at energia.gob.pa and seasonal rainfall outlooks at imhpa.gob.pa.",
+          "es": "Consulta proyectos abiertos solares en energia.gob.pa y pronósticos estacionales en imhpa.gob.pa.",
+          "ar": "تصفح مبادرات الطاقة الشمسية في energia.gob.pa والتوقعات الموسمية في imhpa.gob.pa."
+        },
+        "pledgeLabel": {
+          "en": "I'll back interior technical training & port clarity",
+          "es": "Apoyaré formación en el interior y reglas claras portuarias",
+          "ar": "سأدعم التأهيل الإقليمي وشفافية قواعد الموانئ"
+        },
+        "transcript": {
+          "en": "Investing maritime logistics stability cleanly into solar irrigation and interior farm co-ops keeps national prosperity united.",
+          "es": "Llevar la estabilidad logística del Canal hacia riego solar y cooperativas del interior une la prosperidad nacional.",
+          "ar": "يوحّد توجيه استقرار الملاحة نحو الري الشمسي وتعاونيات الداخل ازدهارَ البلاد."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Possible soon",
+        "reason": {
+          "en": "Secretaría Nacional de Energía and IMHPA coordinate solar skill planning and agricultural outlooks across provinces today.",
+          "es": "La SNE y el IMHPA coordinan hoy planes de energía limpia y perspectivas climáticas para todo el país.",
+          "ar": "تُنسّق أمانة الطاقة والأرصاد اليوم خطط الطاقة النظيفة والتوقعات الزراعية عبر الأقاليم."
+        },
+        "observedMetric": null,
+        "source": "Secretaría Nacional de Energía Workforce Transitions",
+        "sourceUrl": "https://www.energia.gob.pa/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "Secretaría Nacional de Energía Workforce Transitions",
+          "url": "https://www.energia.gob.pa/",
+          "note": "Planning distributed solar skills connecting cities with interior provinces."
+        },
+        {
+          "title": "IMHPA Interior Agricultural Outlooks",
+          "url": "https://www.imhpa.gob.pa/",
+          "note": "Supporting farmers in Azuero and Chiriquí with open rainfall trends."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Panama civic & scholarly review",
+        "es": "Abierto a revisión cívica en Panama",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Panama"
+      },
+      "status": "review_open"
+    },
+    "movie": {
+      "id": "pan-movie",
+      "door": "movie",
+      "icon": "frame",
+      "doorTitle": {
+        "en": "Culture & Creativity",
+        "es": "Cultura y Creatividad",
+        "ar": "الثقافة والإبداع"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Isthmus Watershed & Solar Canal Craft",
+        "es": "Cuenca del istmo y energía solar panameña",
+        "ar": "حوض البرزخ المائي والطاقة الشمسية ببنما"
+      },
+      "chipTitle": {
+        "en": "Guard Guna Molas, Ngäbe-Buglé, Emberá, and Afro-Panamanian heritage",
+        "es": "Cuidar molas guna, culturas ngäbe, emberá y afroantillana",
+        "ar": "حفظ نسيج المولا الغوني وثقافات نغابي وإمبيرا والأفرو-بنمية"
+      },
+      "title": {
+        "en": "Mola & Tamborito Commons: attributed Panamanian voices",
+        "es": "Molas y Tamborito: memoria panameña con autoría",
+        "ar": "نسيج المولا وتامبوريتو: تراث بنمي بأهله"
+      },
+      "summary": {
+        "en": "Global AI templates overlook Panama's vibrant Afro-Antillean Congo culture, Ngäbe, Emberá, and Guna Mola artistry while fabricating Canal myths.",
+        "es": "Plantillas globales omiten la herencia afroantillana Congo, culturas ngäbe, emberá y molas guna mientras simplifican el Canal.",
+        "ar": "تتجاهل القوالب العالمية ثقافة الكونغو الأفرو-أنتيلية وفنون المولا ونغابي وإمبيرا وتختلق روايات مبسطة عن القناة."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Guna, Ngäbe-Buglé, Emberá, Wounaan, and Afro-Antillean communities uphold living polyphonic artistry, weaving, and coastal maritime chronicles.",
+        "es": "Comunidades guna, ngäbe-buglé, emberá, wounaan y afroantillanas custodian hoy artes textiles, música y crónicas vivas.",
+        "ar": "يرعى الغونا ونغابي-بوغلي والإمبيرا والأفرو-أنتيليون اليوم فنون النسيج والموسيقى والسجلات الحية."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "discernment",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "Verified indigenous and Afro-Panamanian community provenance with open geography",
+          "es": "Procedencia verificada indígena y afropanameña junto a geografía oficial clara",
+          "ar": "توثيق مصادر المجتمعات الأصلية والأفرو-بنمية مع الجغرافيا الرسمية الدقيقة"
+        },
+        "safeguardChecklistIdx": 2
+      },
+      "atlasRefs": [
+        "SC-17",
+        "SC-18"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto listens as an Emberá basketweaver's pattern story and Portobelo Congo dance rhythm carry exact artisan guild and district provenance.",
+          "es": "Toto escucha el origen de una cesta emberá y ritmos Congo de Portobelo con cita exacta de taller y comarca.",
+          "ar": "يستمع توتو لقصة نسج سلة إمبيرا وإيقاعات كونغو بورتوبيلو موثقة باسم الرابطة الحرفية والمنطقة."
+        },
+        "totoLine": {
+          "en": "Toto: Guna Mola & Portobelo rhythms credited cleanly.",
+          "es": "Toto: Molas guna y ritmos Congo acreditados.",
+          "ar": "توتو: نسيج المولا وإيقاعات بورتوبيلو موثقة."
+        },
+        "transcript": {
+          "en": "Toto listens as an Emberá basketweaver's pattern story and Portobelo Congo dance rhythm carry exact artisan guild and district provenance.",
+          "es": "Toto escucha el origen de una cesta emberá y ritmos Congo de Portobelo con cita exacta de taller y comarca.",
+          "ar": "يستمع توتو لقصة نسج سلة إمبيرا وإيقاعات كونغو بورتوبيلو موثقة باسم الرابطة الحرفية والمنطقة."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Synthetic print-on-demand brands extract Guna Yala hand-stitched Mola designs cleanly stripping island cooperatives of attribution and income.",
+          "es": "Marcas automatizadas copian diseños de molas cosidas a mano en Guna Yala sin autoría ni retorno para isleñas.",
+          "ar": "تستنسخ منصات طباعة تجارية تصاميم المولا المخيطة يدوياً دون إسناد أو عائد لحرفيات غونا يالا."
+        },
+        "transcript": {
+          "en": "Synthetic print-on-demand brands extract Guna Yala hand-stitched Mola designs cleanly stripping island cooperatives of attribution and income.",
+          "es": "Marcas automatizadas copian diseños de molas cosidas a mano en Guna Yala sin autoría ni retorno para isleñas.",
+          "ar": "تستنسخ منصات طباعة تجارية تصاميم المولا المخيطة يدوياً دون إسناد أو عائد لحرفيات غونا يالا."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How can Panama protect Guna Mola cooperatives, Azuero polleras, and Afro-Antillean Congo voices openly?",
+          "es": "¿Cómo protege Panamá cooperativas de molas guna, polleras de Azuero y voces afroantillanas Congo?",
+          "ar": "كيف تحمي بنما تعاونيات نسيج المولا وملابس أزويرو والتراث الأفرو-أنتيلي؟"
+        },
+        "transcript": {
+          "en": "How can Panama protect Guna Mola cooperatives, Azuero polleras, and Afro-Antillean Congo voices openly?",
+          "es": "¿Cómo protege Panamá cooperativas de molas guna, polleras de Azuero y voces afroantillanas Congo?",
+          "ar": "كيف تحمي بنما تعاونيات نسيج المولا وملابس أزويرو والتراث الأفرو-أنتيلي؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Uphold Guna, Ngäbe, Emberá, and Azuero collective artisan credit and prior consent.",
+              "es": "Defender crédito colectivo y consentimiento previo en artesanías guna, ngäbe, emberá y de Azuero.",
+              "ar": "صون الإسناد الجماعي والموافقة المسبقة لحرفيي غونا ونغابي وإمبيرا وأزويرو."
+            },
+            "light": "Fairness",
+            "shadow": "Control"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Anchor Canal, Darién, and Comarca heritage stories in accurate geography & local sources.",
+              "es": "Anclar historias del Canal, Darién y comarcas en geografía y fuentes locales verificadas.",
+              "ar": "ربط تاريخ القناة ودارين والمناطق بالجغرافيا الدقيقة والمصادر المحلية."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Preserve local museum Pollera weaves, Congo drum recordings, and print elders' books.",
+              "es": "Conservar polleras en museos locales, grabaciones de tambor Congo y libros impresos.",
+              "ar": "حفظ المنسوجات بمتاحف الأقاليم وتسجيلات الطبول والكتب المطبوعة محلياً."
+            },
+            "light": "Wisdom",
+            "shadow": "Dependence"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Honoring community consent on every Guna Mola stitch and Portobelo Congo drum preserves living Panamanian sovereignty.",
+          "es": "Honrar el consentimiento comunitario en cada mola guna y tambor Congo preserva la soberanía cultural panameña.",
+          "ar": "يحفظ احترام موافقة المجتمعات في كل غرزة مولا وإيقاع طبل السيادةَ الثقافية لبنما."
+        },
+        "actionCardTitle": {
+          "en": "Honor Panama regions & explore official basin portals",
+          "es": "Respeta autoría comarcal y consulta fuentes abiertas de Panamá",
+          "ar": "وثّق مناطق بنما وتصفح البوابات الرسمية"
+        },
+        "actionCardStep": {
+          "en": "Verify place names, Comarca watersheds, and local history guides alongside open national records at imhpa.gob.pa and energia.gob.pa.",
+          "es": "Verifica topónimos de comarcas, cuencas reales y contextos locales junto a portales en imhpa.gob.pa y energia.gob.pa.",
+          "ar": "تأكد من أسماء المناطق والمستجمعات المائية وسياقاتها المحلية في imhpa.gob.pa وenergia.gob.pa."
+        },
+        "pledgeLabel": {
+          "en": "I'll credit Panamanian artisans & Comarca provenance",
+          "es": "Acreditaré artesanas de molas y herencia panameña",
+          "ar": "سأوثق حرفيي المولا والتراث البنمي الأصيل"
+        },
+        "transcript": {
+          "en": "Honoring community consent on every Guna Mola stitch and Portobelo Congo drum preserves living Panamanian sovereignty.",
+          "es": "Honrar el consentimiento comunitario en cada mola guna y tambor Congo preserva la soberanía cultural panameña.",
+          "ar": "يحفظ احترام موافقة المجتمعات في كل غرزة مولا وإيقاع طبل السيادةَ الثقافية لبنما."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "IMHPA and SNE open territory frameworks span all provinces and Indigenous Comarcas across the isthmus today.",
+          "es": "Los marcos territoriales IMHPA y SNE abarcan hoy todas las provincias y comarcas indígenas del istmo.",
+          "ar": "تغطي أطر الأرصاد والطاقة اليوم جميعَ المحافظات ومقاطعات السكان الأصليين."
+        },
+        "observedMetric": null,
+        "source": "IMHPA Regional Comarca & Province Stations",
+        "sourceUrl": "https://www.imhpa.gob.pa/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "IMHPA Regional Comarca & Province Stations",
+          "url": "https://www.imhpa.gob.pa/",
+          "note": "Covering Azuero, Darién, Chiriquí, and Indigenous Comarca watersheds openly."
+        },
+        {
+          "title": "Secretaría Nacional de Energía Community Access",
+          "url": "https://www.energia.gob.pa/",
+          "note": "Working directly alongside Guna Yala and Ngäbe-Buglé local leadership."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Panama civic & scholarly review",
+        "es": "Abierto a revisión cívica en Panama",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Panama"
+      },
+      "status": "review_open"
+    },
+    "world": {
+      "id": "pan-world",
+      "door": "world",
+      "icon": "lamp",
+      "doorTitle": {
+        "en": "Public Good",
+        "es": "Bien Público",
+        "ar": "الصالح العام"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Isthmus Watershed & Solar Canal Craft",
+        "es": "Cuenca del istmo y energía solar panameña",
+        "ar": "حوض البرزخ المائي والطاقة الشمسية ببنما"
+      },
+      "chipTitle": {
+        "en": "Guard Gatun freshwater locks, Darien rain basins, and Panama City floods",
+        "es": "Lago Gatún, cuencas del Darién e inundaciones urbanas",
+        "ar": "حماية بحيرة غاتون وأحواض دارين وفيضانات المدن باستعداد هادئ"
+      },
+      "title": {
+        "en": "Gatun Freshwater & Chagres Shield: isthmus balance",
+        "es": "Lago Gatún y Chagres: equilibrio hídrico del istmo",
+        "ar": "بحيرة غاتون ونهر شاغريس: توازن مائي للبرزخ"
+      },
+      "summary": {
+        "en": "Every ship transiting the Panama Canal spends roughly 200 million liters of freshwater — making El Niño forest protection critical to trade and taps.",
+        "es": "Cada barco por el Canal emplea cerca de 200 millones de litros dulces — haciendo vital proteger selvas ante El Niño.",
+        "ar": "تستهلك كل سفينة عابرة كميات هائلة من المياه العذبة — ما يجعل حماية الغابات خلال النينو حيويةً للتجارة والشرب."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Panama links drinking water and Canal draft stability inside the Chagres watershed — proving intact rainforests hold global trade.",
+        "es": "Panamá une agua potable y calado del Canal en la cuenca del Chagres: las selvas intactas sostienen el comercio global.",
+        "ar": "تجمع بنما بين مياه الشرب ومنسوب القناة في حوض شاغريس؛ إذ تحفظ الغابات السليمة شريان الملاحة."
+      },
+      "shadowTag": "Power",
+      "binding": {
+        "primary": "governance",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "Protected Chagres rainforest sponges paired with solar power & IMHPA flood watch",
+          "es": "Selvas protectoras del Chagres unidas a reserva solar y vigilancia pluvial IMHPA",
+          "ar": "غابات شاغريس الحافظة للمياه مقترنة بالطاقة الشمسية ومراقبة الأمطار"
+        },
+        "safeguardChecklistIdx": 3
+      },
+      "atlasRefs": [
+        "SC-19",
+        "SC-21"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto watches Chagres forest rangers and canal lock engineers monitor natural river inflow recovery calmly alongside clean solar peaks.",
+          "es": "Toto ve a guardabosques del Chagres e ingenieros de esclusas seguir en calma aportes fluviales y energía solar limpia.",
+          "ar": "يشاهد توتو حراس غابات شاغريس ومهندسي القناة يتابعون تعافي تدفقات الأنهار والطاقة الشمسية النظيفة بهدوء."
+        },
+        "totoLine": {
+          "en": "Toto: Forest rain sponges & solar balanced locks.",
+          "es": "Toto: Selva esponja y energía solar equilibraron esclusas.",
+          "ar": "توتو: الغابة والطاقة الشمسية وازنتا البوابات."
+        },
+        "transcript": {
+          "en": "Toto watches Chagres forest rangers and canal lock engineers monitor natural river inflow recovery calmly alongside clean solar peaks.",
+          "es": "Toto ve a guardabosques del Chagres e ingenieros de esclusas seguir en calma aportes fluviales y energía solar limpia.",
+          "ar": "يشاهد توتو حراس غابات شاغريس ومهندسي القناة يتابعون تعافي تدفقات الأنهار والطاقة الشمسية النظيفة بهدوء."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Urban wetland paving around Panama Bay and upstream forest clearing starve Gatun reservoirs while flooding coastal suburbs cleanly.",
+          "es": "Rellenar manglares urbanos en la bahía y talar cabeceras seca embalses mientras inunda barrios costeros.",
+          "ar": "يُجفف تجريف المنابع وردم المانغروف خزانات المياه العذبة ويزيد غمر الأحياء الساحلية."
+        },
+        "transcript": {
+          "en": "Urban wetland paving around Panama Bay and upstream forest clearing starve Gatun reservoirs while flooding coastal suburbs cleanly.",
+          "es": "Rellenar manglares urbanos en la bahía y talar cabeceras seca embalses mientras inunda barrios costeros.",
+          "ar": "يُجفف تجريف المنابع وردم المانغروف خزانات المياه العذبة ويزيد غمر الأحياء الساحلية."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do Panamanian forest rangers, water stewards, and solar engineers keep Gatun full and suburbs dry?",
+          "es": "¿Cómo mantienen guardabosques, gestores hídricos y técnicos solares lleno a Gatún y secos los barrios?",
+          "ar": "كيف يُبقي حراس الغابات وأمناء المياه ومهندسو الطاقة بحيرة غاتون ممتلئة والأحياء آمنة؟"
+        },
+        "transcript": {
+          "en": "How do Panamanian forest rangers, water stewards, and solar engineers keep Gatun full and suburbs dry?",
+          "es": "¿Cómo mantienen guardabosques, gestores hídricos y técnicos solares lleno a Gatún y secos los barrios?",
+          "ar": "كيف يُبقي حراس الغابات وأمناء المياه ومهندسو الطاقة بحيرة غاتون ممتلئة والأحياء آمنة؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Guard Chagres rainforests and Juan Díaz mangroves keeping water absorption high.",
+              "es": "Proteger selvas del Chagres y manglares de Juan Díaz que absorben y filtran agua.",
+              "ar": "حماية غابات شاغريس وأشجار المانغروف الساحلية الماصة للمياه."
+            },
+            "light": "Foresight",
+            "shadow": "Power"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Pair clean solar microgrids with dry-season hydro conservation via energia.gob.pa.",
+              "es": "Unir microrredes solares limpias con ahorro hidroeléctrico estacional vía SNE.",
+              "ar": "قرن الشبكات الشمسية النظيفة بترشيد الطاقة المائية في موسم الجفاف."
+            },
+            "light": "Capability",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Maintain neighborhood river siren watches along Pacific & Caribbean floodplains.",
+              "es": "Mantener sirenas vecinales fluviales activas en cuencas del Pacífico y Caribe.",
+              "ar": "صيانة صفارات الأنهار في الأحياء على ساحلي الهادئ والكاريبي."
+            },
+            "light": "Clarity",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Preserving Panama Bay mangroves and Chagres green corridors safeguards both drinking water and a vital world maritime bridge.",
+          "es": "Conservar manglares de la bahía y corredores verdes del Chagres protege agua potable y puente marítimo mundial.",
+          "ar": "يصون الحفاظ على مانغروف الخليج وممرات شاغريس مياهَ الشرب ومعبراً بحرياً عالمياً."
+        },
+        "actionCardTitle": {
+          "en": "Follow Panama hydro, storm & solar updates openly",
+          "es": "Consulta hidrología, lluvias y energía en IMHPA y SNE",
+          "ar": "تابع تطورات المياه والعواصف والطاقة الشمسية في بنما"
+        },
+        "actionCardStep": {
+          "en": "Track rainfall, river swells, and reservoir conditions at imhpa.gob.pa and clean solar transitions at energia.gob.pa.",
+          "es": "Revisa lluvias, crecidas y cuencas en imhpa.gob.pa y transición solar limpia en energia.gob.pa.",
+          "ar": "تتبع الأمطار ومناسيب الأنهار في imhpa.gob.pa وتحول الطاقة الشمسية في energia.gob.pa."
+        },
+        "pledgeLabel": {
+          "en": "I'll back Chagres forest sponges & urban mangroves",
+          "es": "Apoyaré selvas esponja del Chagres y manglares urbanos",
+          "ar": "سأدعم غابات شاغريس وأشجار المانغروف الحضرية"
+        },
+        "transcript": {
+          "en": "Preserving Panama Bay mangroves and Chagres green corridors safeguards both drinking water and a vital world maritime bridge.",
+          "es": "Conservar manglares de la bahía y corredores verdes del Chagres protege agua potable y puente marítimo mundial.",
+          "ar": "يصون الحفاظ على مانغروف الخليج وممرات شاغريس مياهَ الشرب ومعبراً بحرياً عالمياً."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "IMHPA hydrology watches and SNE solar diversification guide resilient watershed protection across Panama today.",
+          "es": "Vigilancia hidrológica IMHPA y diversificación solar SNE guían hoy protección firme de cuencas en Panamá.",
+          "ar": "توجه مراقبة الأرصاد وتنويع الطاقة الشمسية اليوم حمايةَ مستجمعات المياه في بنما."
+        },
+        "observedMetric": null,
+        "source": "IMHPA Watershed & Storm Surveillance",
+        "sourceUrl": "https://www.imhpa.gob.pa/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "IMHPA Watershed & Storm Surveillance",
+          "url": "https://www.imhpa.gob.pa/",
+          "note": "Monitoring Gatun, Bayano, and coastal rivers protecting homes and shipping."
+        },
+        {
+          "title": "SNE Solar Diversification Strategy",
+          "url": "https://www.energia.gob.pa/",
+          "note": "Reducing dry-season pressure on Canal hydro reservoirs through utility solar."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Panama civic & scholarly review",
+        "es": "Abierto a revisión cívica en Panama",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Panama"
+      },
+      "status": "review_open"
+    }
+  }
+}

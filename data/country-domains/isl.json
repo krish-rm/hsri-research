@@ -1,0 +1,971 @@
+{
+  "iso": "ISL",
+  "countryName": "Iceland",
+  "countryTradition": {
+    "traditionLabel": {
+      "en": "Geothermal Commons & Edda Memory",
+      "es": "Geotermia común y memoria Edda",
+      "ar": "مشاع الطاقة الحرارية ومخطوطات إيدا"
+    },
+    "era": "living",
+    "originRegion": {
+      "en": "Iceland",
+      "es": "Islandia",
+      "ar": "آيسلندا"
+    },
+    "originNote": {
+      "en": "Iceland pairs renewable geothermal district heat and Althingi open assembly roots with Árnastofnun preservation of living Icelandic manuscripts.",
+      "es": "Islandia une calefacción geotérmica comunal y tradición del Althingi con el cuidado vivo de manuscritos en Árnastofnun.",
+      "ar": "تجمع آيسلندا بين تدفئة الأرض الحرارية وجذور برلمان ألثينغي وحفظ مخطوطاتها الحية في معهد أرناستوفنون."
+    },
+    "sources": [
+      {
+        "title": "Árni Magnússon Institute (Árnastofnun)",
+        "url": "https://www.arnastofnun.is/is",
+        "note": "Custodian of Icelandic medieval manuscripts and living language corpora."
+      },
+      {
+        "title": "Althingi — Parliament of Iceland",
+        "url": "https://www.althingi.is/",
+        "note": "World's oldest continuing parliamentary forum and open legislative records."
+      }
+    ]
+  },
+  "domains": {
+    "mysteries": {
+      "id": "isl-mysteries",
+      "door": "mysteries",
+      "icon": "chalkboard",
+      "doorTitle": {
+        "en": "Open Problems",
+        "es": "Problemas Abiertos",
+        "ar": "مشكلات مفتوحة"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Geothermal Commons & Edda Memory",
+        "es": "Geotermia común y memoria Edda",
+        "ar": "مشاع الطاقة الحرارية ومخطوطات إيدا"
+      },
+      "chipTitle": {
+        "en": "Read volcanic magma shifts without trusting blind alarms",
+        "es": "Leer magma volcánico sin fiarse de alarmas ciegas",
+        "ar": "قراءة حركة الصهارة البركانية دون إنذارات عمياء"
+      },
+      "title": {
+        "en": "Volcanic fissures: magma forecasts verified by geologists",
+        "es": "Fisuras volcánicas: pronósticos revisados por geólogos",
+        "ar": "الشقوق البركانية: توقعات تدققها أعين الجيولوجيين"
+      },
+      "summary": {
+        "en": "Seismic sensors map underground dikes in seconds — until coastal towns face alert fatigue from unverified models.",
+        "es": "Sensores trazan magma en segundos — hasta que alertas sin filtro fatigan a las aldeas.",
+        "ar": "ترسم المجسات مسارات الصهارة في ثوانٍ — حتى ترهق الإنذارات غير المدققة القرى."
+      },
+      "honestyLabel": "Possible soon",
+      "honestyNote": {
+        "en": "Borehole strainmeters and GPS track unrest today; eruption timing still requires expert field judgment.",
+        "es": "Sensores miden deformación hoy; predecir el momento exacto aún exige criterio humano.",
+        "ar": "ترصد المجسات التصدعات اليوم، لكن توقيت الثوران يحتاج حكماً علمياً بشرياً."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "discernment",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "Public scientific judgment over rapid geological and volcanic early warnings",
+          "es": "Criterio científico público sobre alertas volcánicas rápidas",
+          "ar": "الحكم العلمي العام حول الإنذارات البركانية السريعة"
+        },
+        "safeguardChecklistIdx": 2
+      },
+      "atlasRefs": [
+        "SC-06",
+        "SC-20"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto reads micro-quakes beneath lava fields and warns fishing harbors hours earlier than older sirens.",
+          "es": "Toto lee micro-sismos bajo campos de lava y avisa a puertos pesqueros horas antes.",
+          "ar": "يقرأ توتو الهزات الدقيقة تحت الحقول البركانية وينبه موانئ الصيد قبل ساعات."
+        },
+        "totoLine": {
+          "en": "Toto: Crustal tremor tracked.",
+          "es": "Toto: Temblor cortical seguido.",
+          "ar": "توتو: رُصدت هزة القشرة الأرضية."
+        },
+        "transcript": {
+          "en": "Toto reads micro-quakes beneath lava fields and warns fishing harbors hours earlier than older sirens.",
+          "es": "Toto lee micro-sismos bajo campos de lava y avisa a puertos pesqueros horas antes.",
+          "ar": "يقرأ توتو الهزات الدقيقة تحت الحقول البركانية وينبه موانئ الصيد قبل ساعات."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "An overly eager classifier triggers three false evacuations along Reykjanes roads, eroding community trust before a true fissure opens.",
+          "es": "Un clasificador precipitado lanza tres evacuaciones falsas y desgasta la confianza antes del brote real.",
+          "ar": "يطلق مصنف متسرع ثلاثة إخلاءات خاطئة فتتآكل الثقة قبل الانفجار الحقيقي."
+        },
+        "transcript": {
+          "en": "An overly eager classifier triggers three false evacuations along Reykjanes roads, eroding community trust before a true fissure opens.",
+          "es": "Un clasificador precipitado lanza tres evacuaciones falsas y desgasta la confianza antes del brote real.",
+          "ar": "يطلق مصنف متسرع ثلاثة إخلاءات خاطئة فتتآكل الثقة قبل الانفجار الحقيقي."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How should volcanic forecasting balance speed with field verification?",
+          "es": "¿Cómo equilibrar rapidez sísmica con verificación en campo?",
+          "ar": "كيف توازن توقعات البراكين بين السرعة والتحقق الميداني؟"
+        },
+        "transcript": {
+          "en": "How should volcanic forecasting balance speed with field verification?",
+          "es": "¿Cómo equilibrar rapidez sísmica con verificación en campo?",
+          "ar": "كيف توازن توقعات البراكين بين السرعة والتحقق الميداني؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Require field geologists to co-sign every public evacuation tier.",
+              "es": "Exigir firma de geólogos en cada aviso de evacuación.",
+              "ar": "اشتراط توقيع الجيولوجيين على كل مستوى إخلاء عام."
+            },
+            "light": "Foresight",
+            "shadow": "Truth"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Show confidence intervals and raw seismograph traces openly.",
+              "es": "Mostrar intervalos de duda y sismogramas crudos en abierto.",
+              "ar": "عرض نسب الثقة وخطوط الزلازل الخام علناً."
+            },
+            "light": "Clarity",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Drill physical town siren and ferry evacuation routes twice a year.",
+              "es": "Practicar sirenas y rutas marítimas dos veces al año.",
+              "ar": "التدرب على صفارات الإنذار وطرق الإخلاء البحري مرتين سنوياً."
+            },
+            "light": "Capability",
+            "shadow": "Dependence"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Icelandic hazard teams pair dense sensors with transparent press briefings and coastal town drills so residents act with clear trust.",
+          "es": "Los equipos combinan sensores densos, ruedas claras y simulacros locales con confianza.",
+          "ar": "يجمع خبراء المخاطر في آيسلندا بين المجسات والشرح العلني الشفاف وتدريب السكان."
+        },
+        "actionCardTitle": {
+          "en": "Learn your town's official hazard alert channels",
+          "es": "Conoce los canales oficiales de alerta de tu zona",
+          "ar": "اعرف قنوات التحذير الرسمية في منطقتك"
+        },
+        "actionCardStep": {
+          "en": "Bookmark your national geological or weather hazard agency and verify who signs off on evacuation notices.",
+          "es": "Guarda el portal oficial de alertas geológicas o climáticas y comprueba quién valida cada aviso.",
+          "ar": "احفظ موقع هيئة الرصد الجيولوجي أو الجوي الرسمية وتعرّف على آلية اعتماد الإنذار."
+        },
+        "pledgeLabel": {
+          "en": "I'll follow verified primary hazard briefings",
+          "es": "Seguiré partes oficiales verificados",
+          "ar": "سأتابع النشرات الرسمية الموثقة للمخاطر"
+        },
+        "transcript": {
+          "en": "Icelandic hazard teams pair dense sensors with transparent press briefings and coastal town drills so residents act with clear trust.",
+          "es": "Los equipos combinan sensores densos, ruedas claras y simulacros locales con confianza.",
+          "ar": "يجمع خبراء المخاطر في آيسلندا بين المجسات والشرح العلني الشفاف وتدريب السكان."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Possible soon",
+        "reason": {
+          "en": "Volcanic monitoring in Iceland operates around the clock with human scientists explaining uncertainty directly.",
+          "es": "El monitoreo volcánico opera todo el día con científicos explicando cada margen de duda.",
+          "ar": "يعمل رصد البراكين على مدار الساعة مع شرح علمي مباشر لنسب الاحتمال."
+        },
+        "observedMetric": null,
+        "source": "Iceland Environment and Energy Agency (Orkustofnun / UOS)",
+        "sourceUrl": "https://www.uos.is/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "Iceland Environment and Energy Agency (Orkustofnun / UOS)",
+          "url": "https://www.uos.is/",
+          "note": "Monitors geothermal boreholes, volcanic energy resilience, and subsurface hazards."
+        },
+        {
+          "title": "Althingi — Civil Protection & Hazard Oversight",
+          "url": "https://www.althingi.is/",
+          "note": "Legislative oversight of civil preparedness and evacuation corridors."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Iceland civic & scholarly review",
+        "es": "Abierto a revisión cívica en Iceland",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Iceland"
+      },
+      "status": "review_open"
+    },
+    "gadgets": {
+      "id": "isl-gadgets",
+      "door": "gadgets",
+      "icon": "pocket",
+      "doorTitle": {
+        "en": "Everyday Technologies",
+        "es": "Tecnologías Cotidianas",
+        "ar": "تقنيات يومية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Geothermal Commons & Edda Memory",
+        "es": "Geotermia común y memoria Edda",
+        "ar": "مشاع الطاقة الحرارية ومخطوطات إيدا"
+      },
+      "chipTitle": {
+        "en": "Keep island microgrids and emergency radios storm-ready",
+        "es": "Mantener microrredes isleñas y radios listas en tormentas",
+        "ar": "إبقاء الشبكات الجزرية وأجهزة الراديو جاهزة للعواصف"
+      },
+      "title": {
+        "en": "Subarctic hardware: storm valves and analog backups",
+        "es": "Equipos subárticos: válvulas de tormenta y respaldo físico",
+        "ar": "عتاد شبه قطبي: صمامات عاصفة واحتياط يدوي"
+      },
+      "summary": {
+        "en": "Smart fjord heaters balance wind and hydro automatically — until North Atlantic gales snap coastal fiber.",
+        "es": "Calefactores inteligentes equilibran energía — hasta que un temporal rompe la fibra.",
+        "ar": "توازن السخانات الذكية الطاقة — حتى تقطع عاصفة أطلسية كابلات الساحل."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Iceland holds 960h (40 days) offline continuity thanks to local geothermal heat and islanded hydro generation.",
+        "es": "Islandia sostiene 40 días autónomos gracias al calor geotérmico y energía hidráulica insular.",
+        "ar": "تمتلك آيسلندا صموداً يمتد 40 يوماً دون اتصال بفضل التدفئة الحرارية والكهرباء المحلية."
+      },
+      "shadowTag": "Dependence",
+      "binding": {
+        "primary": "t_half",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "Offline storm-backup continuity for island power, geothermal heating, and local radio",
+          "es": "Continuidad isleña sin conexión para luz, geotermia y radio",
+          "ar": "استمرارية كهرباء الجزر والتدفئة والراديو في العواصف"
+        },
+        "safeguardChecklistIdx": 0
+      },
+      "atlasRefs": [
+        "SC-19",
+        "SC-20"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto syncs geothermal heat pumps and village battery banks across fjords so winter storms keep every classroom warm.",
+          "es": "Toto coordina bombas geotérmicas y baterías en cada fiordo para abrigar las escuelas en tormenta.",
+          "ar": "ينسق توتو مضخات الحرارة الأرضية والبطاريات لتبقى المدارس دافئة خلال العواصف."
+        },
+        "totoLine": {
+          "en": "Toto: Island grid buffered.",
+          "es": "Toto: Red insular protegida.",
+          "ar": "توتو: شبكة الجزيرة مؤمّنة."
+        },
+        "transcript": {
+          "en": "Toto syncs geothermal heat pumps and village battery banks across fjords so winter storms keep every classroom warm.",
+          "es": "Toto coordina bombas geotérmicas y baterías en cada fiordo para abrigar las escuelas en tormenta.",
+          "ar": "ينسق توتو مضخات الحرارة الأرضية والبطاريات لتبقى المدارس دافئة خلال العواصف."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "When imported smart home thermostats lose remote server ping during an Atlantic gale, households cannot override frozen presets.",
+          "es": "Si termostatos importados pierden su servidor remoto en plena borrasca, el hogar queda bloqueado.",
+          "ar": "عندما تفقد المنظمات المستوردة اتصالها بالخادم في العاصفة، يتعذر تعديل الحرارة يدوياً."
+        },
+        "transcript": {
+          "en": "When imported smart home thermostats lose remote server ping during an Atlantic gale, households cannot override frozen presets.",
+          "es": "Si termostatos importados pierden su servidor remoto en plena borrasca, el hogar queda bloqueado.",
+          "ar": "عندما تفقد المنظمات المستوردة اتصالها بالخادم في العاصفة، يتعذر تعديل الحرارة يدوياً."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "What makes cold-weather home devices dependable on an island?",
+          "es": "¿Qué hace confiables los aparatos domésticos en una isla subártica?",
+          "ar": "ما الذي يجعل أجهزة التدفئة جديرة بالثقة في جزيرة شبه قطبية؟"
+        },
+        "transcript": {
+          "en": "What makes cold-weather home devices dependable on an island?",
+          "es": "¿Qué hace confiables los aparatos domésticos en una isla subártica?",
+          "ar": "ما الذي يجعل أجهزة التدفئة جديرة بالثقة في جزيرة شبه قطبية؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Require physical manual-mode dials on every heating pump.",
+              "es": "Exigir perillas físicas manuales en cada bomba térmica.",
+              "ar": "إلزام وجود مفاتيح تشغيل يدوية على كل مضخة تدفئة."
+            },
+            "light": "Capability",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Ensure municipal geothermal pipes operate purely by gravity and pressure valves.",
+              "es": "Mantener tuberías geotérmicas con válvulas mecánicas simples.",
+              "ar": "تشغيل شبكات الأنابيب الحرارية بصمامات ضغط ميكانيكية."
+            },
+            "light": "Foresight",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Share village radio updates for outlying coastal farms.",
+              "es": "Emitir partes radiales hacia granjas costeras aisladas.",
+              "ar": "بث تحديثات الراديو للمزارع الساحلية النائية."
+            },
+            "light": "Fairness",
+            "shadow": "Power"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Iceland's geothermal towns combine smart metering with rugged mechanical valves and independent local hydro islands.",
+          "es": "Las villas geotérmicas unen medidores digitales con válvulas mecánicas y redes aisladas.",
+          "ar": "تجمع البلدات الحرارية بين القياس الذكي والصمامات الميكانيكية والشبكات المستقلة."
+        },
+        "actionCardTitle": {
+          "en": "Check if your home essentials have manual overrides",
+          "es": "Comprueba si tus equipos clave tienen mando manual",
+          "ar": "تحقق من وجود تحكم يدوي لأجهزتك الأساسية"
+        },
+        "actionCardStep": {
+          "en": "Test your home heating, water shutoff, or lock to make sure it works smoothly without Wi-Fi or mobile internet.",
+          "es": "Prueba calefacción, llave de agua o cerradura para comprobar que operan sin internet.",
+          "ar": "اختبر نظام التدفئة أو صمام المياه أو القفل للتأكد من عمله دون إنترنت."
+        },
+        "pledgeLabel": {
+          "en": "I'll choose essentials with manual overrides",
+          "es": "Elegiré equipos con control manual",
+          "ar": "سأختار أجهزة أساسية بتحكم يدوي"
+        },
+        "transcript": {
+          "en": "Iceland's geothermal towns combine smart metering with rugged mechanical valves and independent local hydro islands.",
+          "es": "Las villas geotérmicas unen medidores digitales con válvulas mecánicas y redes aisladas.",
+          "ar": "تجمع البلدات الحرارية بين القياس الذكي والصمامات الميكانيكية والشبكات المستقلة."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Iceland achieves 40 days of offline resilience through islanded hydro and geothermal hardware.",
+          "es": "Islandia logra 40 días sin red mediante redes hidráulicas y geotérmicas locales.",
+          "ar": "تحقق آيسلندا صمود 40 يوماً بفضل عتادها المائي والحراري المستقل."
+        },
+        "observedMetric": null,
+        "source": "Iceland Environment and Energy Agency (Orkustofnun / UOS)",
+        "sourceUrl": "https://www.uos.is/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "Iceland Environment and Energy Agency (Orkustofnun / UOS)",
+          "url": "https://www.uos.is/",
+          "note": "Oversees geothermal district heating and hydro generation standards."
+        },
+        {
+          "title": "Althingi — Infrastructure Resilience Legislation",
+          "url": "https://www.althingi.is/",
+          "note": "Sets national utility reliability and cold-weather standards."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Iceland civic & scholarly review",
+        "es": "Abierto a revisión cívica en Iceland",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Iceland"
+      },
+      "status": "review_open"
+    },
+    "epic": {
+      "id": "isl-epic",
+      "door": "epic",
+      "icon": "eye",
+      "doorTitle": {
+        "en": "Transformative Powers",
+        "es": "Poderes Transformadores",
+        "ar": "قدرات تحولية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Geothermal Commons & Edda Memory",
+        "es": "Geotermia común y memoria Edda",
+        "ar": "مشاع الطاقة الحرارية ومخطوطات إيدا"
+      },
+      "chipTitle": {
+        "en": "Keep small-island economies diverse as global AI shifts trade",
+        "es": "Diversificar la economía insular ante cambios globales",
+        "ar": "تنويع اقتصاد الجزر مع تحولات التجارة العالمية"
+      },
+      "title": {
+        "en": "Althingi commons: broad livelihoods beyond single industries",
+        "es": "Comunes del Althingi: medios de vida más allá de un sector",
+        "ar": "مشاع ألثينغي: سبل عيش متنوعة تتجاوز القطاع الواحد"
+      },
+      "summary": {
+        "en": "Automated logistics double harbor and data efficiency — until a small island feels price swings overnight.",
+        "es": "La logística automatizada duplica eficiencia — hasta que una economía pequeña siente vaivenes globales.",
+        "ar": "تضاعف الأتمتة كفاءة الموانئ — حتى تشعر الجزر الصغيرة بتقلبات الأسعار عالمياً."
+      },
+      "honestyLabel": "Possible soon",
+      "honestyNote": {
+        "en": "Iceland meets 5/5 core safeguards; post-automation economic diversity (P8) remains its key focus.",
+        "es": "Islandia cumple 5/5 salvaguardas; diversificar ingresos futuros sigue siendo clave.",
+        "ar": "تستوفي آيسلندا 5/5 ضوابط؛ ويبقى تنويع سبل العيش المستقبلية التحدي الأساس."
+      },
+      "shadowTag": "Power",
+      "binding": {
+        "primary": "p8_post_labor",
+        "secondary": "governance",
+        "dependencyLabel": {
+          "en": "Economic and public-revenue elasticity for a small island nation during rapid automation",
+          "es": "Elasticidad económica y fiscal en una nación insular ante automatización",
+          "ar": "مرونة الاقتصاد والميزانية في دولة جزرية صغيرة مع تسارع الأتمتة"
+        },
+        "safeguardChecklistIdx": 4
+      },
+      "atlasRefs": [
+        "SC-19",
+        "SC-23"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto optimizes clean geothermal server heat for coastal greenhouses and biotech labs, creating winter harvests and local crafts.",
+          "es": "Toto aprovecha el calor limpio de servidores en invernaderos y laboratorios costeros todo el invierno.",
+          "ar": "يوظف توتو حرارة الخوادم النظيفة لتدفئة الصوبات الزراعية ومختبرات الساحل شتاءً."
+        },
+        "totoLine": {
+          "en": "Toto: Waste heat reused locally.",
+          "es": "Toto: Calor aprovechado en la costa.",
+          "ar": "توتو: أُعيد استخدام الحرارة محلياً."
+        },
+        "transcript": {
+          "en": "Toto optimizes clean geothermal server heat for coastal greenhouses and biotech labs, creating winter harvests and local crafts.",
+          "es": "Toto aprovecha el calor limpio de servidores en invernaderos y laboratorios costeros todo el invierno.",
+          "ar": "يوظف توتو حرارة الخوادم النظيفة لتدفئة الصوبات الزراعية ومختبرات الساحل شتاءً."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "External cloud tenants hold power over local jobs and grid allocation while municipal services still bear road and school costs.",
+          "es": "Inquilinos externos concentran energía y empleo mientras el municipio asume escuelas y vías.",
+          "ar": "يحتكر المستأجرون الخارجيون الطاقة والوظائف بينما تتحمل البلدية كلفة المدارس والطرق."
+        },
+        "transcript": {
+          "en": "External cloud tenants hold power over local jobs and grid allocation while municipal services still bear road and school costs.",
+          "es": "Inquilinos externos concentran energía y empleo mientras el municipio asume escuelas y vías.",
+          "ar": "يحتكر المستأجرون الخارجيون الطاقة والوظائف بينما تتحمل البلدية كلفة المدارس والطرق."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How does a small nation keep shared value when global AI compute runs on its clean power?",
+          "es": "¿Cómo retiene valor común una isla cuya energía limpia mueve cómputo global?",
+          "ar": "كيف تحفظ دولة صغيرة القيمة المشتركة حين تغذي طاقتها حوسبة عالمية؟"
+        },
+        "transcript": {
+          "en": "How does a small nation keep shared value when global AI compute runs on its clean power?",
+          "es": "¿Cómo retiene valor común una isla cuya energía limpia mueve cómputo global?",
+          "ar": "كيف تحفظ دولة صغيرة القيمة المشتركة حين تغذي طاقتها حوسبة عالمية؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Pair every energy contract with local greenhouse, training, and tax shares.",
+              "es": "Unir cada contrato eléctrico a invernaderos, formación y aporte fiscal local.",
+              "ar": "ربط كل عقد طاقة ببيوت زراعية وتدريب ومساهمة ضريبية محلية."
+            },
+            "light": "Fairness",
+            "shadow": "Power"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Cap industrial electricity loads so household winter heat comes first.",
+              "es": "Poner tope industrial para priorizar siempre la calefacción doméstica.",
+              "ar": "وضع سقف للأحمال الصناعية لضمان أولوية التدفئة المنزلية."
+            },
+            "light": "Foresight",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Open public hearings in Althingi on long-term resource stewardship.",
+              "es": "Celebrar audiencias abiertas sobre el destino de los recursos.",
+              "ar": "عقد جلسات علنية في ألثينغي حول إدارة الموارد الوطنية."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Iceland's resource debates pair clean energy stewardship with community greenhouses, fishing towns, and broad civic reinvestment.",
+          "es": "El debate público une energía limpia, invernaderos, pesca y reinversión vecinal.",
+          "ar": "تجمع الحوارات العامة بين الطاقة النظيفة والصوبات والعمل المجتمعي المشترك."
+        },
+        "actionCardTitle": {
+          "en": "Ask where local energy benefits flow in your area",
+          "es": "Pregunta adónde fluyen los beneficios de tu energía local",
+          "ar": "تعرّف على عوائد مشاريع الطاقة المحلية في منطقتك"
+        },
+        "actionCardStep": {
+          "en": "Read one municipal report on how electricity or data infrastructure supports local schools, grids, and skills.",
+          "es": "Consulta un informe local sobre cómo la energía o redes apoyan escuelas y oficios vecinos.",
+          "ar": "اقرأ تقريراً محلياً حول إسهام البنية التحتية للطاقة في دعم المدارس والمهارات."
+        },
+        "pledgeLabel": {
+          "en": "I'll support fair local value from shared resources",
+          "es": "Apoyaré retorno justo de recursos locales",
+          "ar": "سأدعم عائداً عادلاً للموارد المحلية"
+        },
+        "transcript": {
+          "en": "Iceland's resource debates pair clean energy stewardship with community greenhouses, fishing towns, and broad civic reinvestment.",
+          "es": "El debate público une energía limpia, invernaderos, pesca y reinversión vecinal.",
+          "ar": "تجمع الحوارات العامة بين الطاقة النظيفة والصوبات والعمل المجتمعي المشترك."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Possible soon",
+        "reason": {
+          "en": "Iceland achieves 5/5 safeguards today; fair industrial stewardship secures long-term P8 resilience.",
+          "es": "Islandia suma 5/5 salvaguardas; la gestión justa asegura su futuro económico.",
+          "ar": "تحقق آيسلندا 5/5 ضوابط اليوم، وتضمن الإدارة العادلة صمودها الاقتصادي."
+        },
+        "observedMetric": null,
+        "source": "Orkustofnun / Environment & Energy Agency",
+        "sourceUrl": "https://www.uos.is/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "Orkustofnun / Environment & Energy Agency",
+          "url": "https://www.uos.is/",
+          "note": "Tracks Iceland's geothermal heat, hydro allocation, and industrial grid rules."
+        },
+        {
+          "title": "Althingi — Public Bills & Resource Policy",
+          "url": "https://www.althingi.is/",
+          "note": "Open legislative record on energy commons and community benefits."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Iceland civic & scholarly review",
+        "es": "Abierto a revisión cívica en Iceland",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Iceland"
+      },
+      "status": "review_open"
+    },
+    "movie": {
+      "id": "isl-movie",
+      "door": "movie",
+      "icon": "frame",
+      "doorTitle": {
+        "en": "Culture & Creativity",
+        "es": "Cultura y Creatividad",
+        "ar": "الثقافة والإبداع"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Geothermal Commons & Edda Memory",
+        "es": "Geotermia común y memoria Edda",
+        "ar": "مشاع الطاقة الحرارية ومخطوطات إيدا"
+      },
+      "chipTitle": {
+        "en": "Keep medieval sagas and modern Icelandic alive in speaker hands",
+        "es": "Mantener vivas sagas medievales e islandés actual",
+        "ar": "إبقاء الملاحم واللغة الآيسلندية حية بأيدي أهلها"
+      },
+      "title": {
+        "en": "Árnastofnun sagas: living language beyond auto-translation",
+        "es": "Sagas en Árnastofnun: lengua viva más allá del traductor",
+        "ar": "مخطوطات أرناستوفنون: لغة حية تتجاوز الترجمة الآلية"
+      },
+      "summary": {
+        "en": "Global platforms translate everything into English — until a nation of 380,000 asks if children still coin Icelandic idioms.",
+        "es": "Las plataformas traducen todo al inglés — hasta preguntarse si los niños aún crean giros en islandés.",
+        "ar": "تترجم المنصات كل شيء للإنجليزية — حتى يُطرح السؤال: هل سيواصل الأطفال إبداع اللغة الآيسلندية؟"
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Iceland develops open language corpora at Árnastofnun specifically so a small-population tongue thrives cleanly.",
+        "es": "Islandia construye acervos abiertos en Árnastofnun para que su lengua siga viva y libre.",
+        "ar": "تبني آيسلندا مدونات لغوية مفتوحة في أرناستوفنون لتزدهر لغتها رغم صغر عدد السكان."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "discernment",
+        "secondary": "governance",
+        "dependencyLabel": {
+          "en": "Public custody and community stewardship of Icelandic manuscripts and small-language tools",
+          "es": "Custodia pública de manuscritos y herramientas del idioma islandés",
+          "ar": "الوصاية العامة على المخطوطات والأدوات اللغوية الآيسلندية"
+        },
+        "safeguardChecklistIdx": 2
+      },
+      "atlasRefs": [
+        "SC-19",
+        "SC-22"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto indexes medieval vellum sagas alongside crisp Icelandic voices so young writers read eight centuries of prose effortlessly.",
+          "es": "Toto enlaza sagas en pergamino con voces claras para que jóvenes lean ocho siglos sin barreras.",
+          "ar": "يربط توتو مخطوطات الرق القديمة بالأصوات الحية ليقرأ الشباب ثمانية قرون من الأدب بيسر."
+        },
+        "totoLine": {
+          "en": "Toto: Edda pages linked.",
+          "es": "Toto: Páginas del Edda enlazadas.",
+          "ar": "توتو: رُبطت صفحات إيدا."
+        },
+        "transcript": {
+          "en": "Toto indexes medieval vellum sagas alongside crisp Icelandic voices so young writers read eight centuries of prose effortlessly.",
+          "es": "Toto enlaza sagas en pergamino con voces claras para que jóvenes lean ocho siglos sin barreras.",
+          "ar": "يربط توتو مخطوطات الرق القديمة بالأصوات الحية ليقرأ الشباب ثمانية قرون من الأدب بيسر."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Foreign chatbots start hallucinating awkward literal calques instead of rich Icelandic grammar, while young readers adopt foreign slang.",
+          "es": "Los asistentes extranjeros inventan calcos torpes en lugar de gramática propia.",
+          "ar": "تختلق روبوتات الدردشة الأجنبية تعابير ركيكة بعيدة عن نحو الآيسلندية الرصين."
+        },
+        "transcript": {
+          "en": "Foreign chatbots start hallucinating awkward literal calques instead of rich Icelandic grammar, while young readers adopt foreign slang.",
+          "es": "Los asistentes extranjeros inventan calcos torpes en lugar de gramática propia.",
+          "ar": "تختلق روبوتات الدردشة الأجنبية تعابير ركيكة بعيدة عن نحو الآيسلندية الرصين."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How does a 380,000-speaker language stay inventive in the AI era?",
+          "es": "¿Cómo sigue viva y creativa una lengua pequeña en la era digital?",
+          "ar": "كيف تبقى لغة متحدثيها 380 ألفاً مبدعة وحيوية في عصر الذكاء الاصطناعي؟"
+        },
+        "transcript": {
+          "en": "How does a 380,000-speaker language stay inventive in the AI era?",
+          "es": "¿Cómo sigue viva y creativa una lengua pequeña en la era digital?",
+          "ar": "كيف تبقى لغة متحدثيها 380 ألفاً مبدعة وحيوية في عصر الذكاء الاصطناعي؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Keep open, community-curated Icelandic language datasets led by Árnastofnun.",
+              "es": "Mantener corpus abiertos curados en islandés por Árnastofnun.",
+              "ar": "إبقاء المدونات اللغوية الآيسلندية مفتوحة وبإشراف أرناستوفنون."
+            },
+            "light": "Wisdom",
+            "shadow": "Truth"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Support local children's books, theater, and radio drama in Icelandic.",
+              "es": "Apoyar libros infantiles, teatro y radio en lengua propia.",
+              "ar": "دعم كتب الأطفال والمسرح والإذاعة باللغة الوطنية."
+            },
+            "light": "Capability",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Give citizens the right to read verified primary manuscript scans free.",
+              "es": "Dar acceso gratuito a digitalizaciones reales de manuscritos.",
+              "ar": "إتاحة صور المخطوطات الأصلية مجاناً للجميع."
+            },
+            "light": "Fairness",
+            "shadow": "Control"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Árnastofnun's living stewardship shows a small language thrives when scholars, children's authors, and open digital archives work side by side.",
+          "es": "Árnastofnun demuestra que una lengua pequeña florece uniendo autores, eruditos y archivo abierto.",
+          "ar": "يثبت معهد أرناستوفنون أن اللغة تزدهر بتعاون العلماء والأدباء والأرشيف المفتوح."
+        },
+        "actionCardTitle": {
+          "en": "Share a classic local proverb or book with a child",
+          "es": "Comparte un libro o dicho local con un menor",
+          "ar": "شارك كتاباً أو مثلاً محلياً مع طفل"
+        },
+        "actionCardStep": {
+          "en": "Read one short poem or proverb in your home language aloud and note its origin.",
+          "es": "Lee en voz alta un poema o refrán en tu idioma familiar y cuenta su historia.",
+          "ar": "اقرأ قصيدة أو مثلاً بلغتك الأم بصوت عالٍ واشرح قصته."
+        },
+        "pledgeLabel": {
+          "en": "I'll nurture living stories in my home tongue",
+          "es": "Cuidaré las historias en mi lengua materna",
+          "ar": "سأرعى الحكايات الحية بلغتي الأم"
+        },
+        "transcript": {
+          "en": "Árnastofnun's living stewardship shows a small language thrives when scholars, children's authors, and open digital archives work side by side.",
+          "es": "Árnastofnun demuestra que una lengua pequeña florece uniendo autores, eruditos y archivo abierto.",
+          "ar": "يثبت معهد أرناستوفنون أن اللغة تزدهر بتعاون العلماء والأدباء والأرشيف المفتوح."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Iceland's Árnastofnun manuscript and corpus programs are active open science projects today.",
+          "es": "Los acervos y manuscritos de Árnastofnun funcionan en abierto hoy.",
+          "ar": "تعمل برامج أرناستوفنون للمخطوطات والمدونات اللغوية بنشاط مفتوح اليوم."
+        },
+        "observedMetric": null,
+        "source": "Árni Magnússon Institute (Árnastofnun)",
+        "sourceUrl": "https://www.arnastofnun.is/is",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "Árni Magnússon Institute (Árnastofnun)",
+          "url": "https://www.arnastofnun.is/is",
+          "note": "Curates Icelandic manuscripts, lexicons, and open language research."
+        },
+        {
+          "title": "Heimur í orðum — Manuscript Exhibition",
+          "url": "https://heimuriordum.is/",
+          "note": "Public portal showcasing Icelandic medieval manuscript preservation."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Iceland civic & scholarly review",
+        "es": "Abierto a revisión cívica en Iceland",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Iceland"
+      },
+      "status": "review_open"
+    },
+    "world": {
+      "id": "isl-world",
+      "door": "world",
+      "icon": "lamp",
+      "doorTitle": {
+        "en": "Public Good",
+        "es": "Bien Público",
+        "ar": "الصالح العام"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Geothermal Commons & Edda Memory",
+        "es": "Geotermia común y memoria Edda",
+        "ar": "مشاع الطاقة الحرارية ومخطوطات إيدا"
+      },
+      "chipTitle": {
+        "en": "Govern fisheries and ocean commons with open parliamentary scrutiny",
+        "es": "Gobernar pesquerías con escrutinio abierto del Althingi",
+        "ar": "حوكمة المصايد البحرية برقابة برلمانية مفتوحة"
+      },
+      "title": {
+        "en": "Althingi & sea commons: open quotas for coastal villages",
+        "es": "Althingi y mar común: cuotas abiertas para pueblos costeros",
+        "ar": "ألثينغي والمشاع البحري: حصص شفافة للقرى"
+      },
+      "summary": {
+        "en": "Automated sonar tracks every cod shoal in real time — until small boat crews ask who wrote the catch allocation rules.",
+        "es": "El sonar sigue cada cardumen al instante — hasta preguntar quién redactó el reparto de cuotas.",
+        "ar": "يتتبع السونار الأسراب لحظياً — حتى يسأل الصيادون الصغار من وضع قواعد الحصص."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Acoustic ocean surveys work daily; equitable coastal stewardship relies on transparent democratic rules.",
+        "es": "Los sonares marinos operan hoy; el reparto justo depende de reglas democráticas abiertas.",
+        "ar": "يعمل المسح الصوتي للمحيط اليوم، لكن عدالة التوزيع تتطلب قواعد ديمقراطية شفافة."
+      },
+      "shadowTag": "Control",
+      "binding": {
+        "primary": "governance",
+        "secondary": "p8_post_labor",
+        "dependencyLabel": {
+          "en": "Open legislative oversight over automated fisheries and marine resource rules",
+          "es": "Control legislativo abierto sobre cuotas pesqueras y recursos marinos",
+          "ar": "رقابة تشريعية مفتوحة على حصص الصيد والموارد البحرية"
+        },
+        "safeguardChecklistIdx": 3
+      },
+      "atlasRefs": [
+        "SC-16",
+        "SC-18"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto monitors juvenile cod nurseries and cold-water currents so boats harvest cleanly without depleting winter shoals.",
+          "es": "Toto vigila criaderos de bacalao y corrientes frías para pescar sin agotar el invierno.",
+          "ar": "يراقب توتو مواطن تكاثر الأسماك وتيارات المياه الباردة لضمان صيد مستدام."
+        },
+        "totoLine": {
+          "en": "Toto: Shoals healthy.",
+          "es": "Toto: Cardúmenes sanos.",
+          "ar": "توتو: الأسراب بخير."
+        },
+        "transcript": {
+          "en": "Toto monitors juvenile cod nurseries and cold-water currents so boats harvest cleanly without depleting winter shoals.",
+          "es": "Toto vigila criaderos de bacalao y corrientes frías para pescar sin agotar el invierno.",
+          "ar": "يراقب توتو مواطن تكاثر الأسماك وتيارات المياه الباردة لضمان صيد مستدام."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "An automated optimization model prioritizes big deep-sea trawlers for fuel efficiency, quietly starving small coastal villages of seasonal permits.",
+          "es": "Un modelo optimiza grandes buques por combustible y deja sin permisos estacionales a puertos pequeños.",
+          "ar": "يفضّل نموذج التحسين السفن الكبرى بحجة كفاءة الوقود، فيحرم القرى الساحلية من تراخيص الموسم."
+        },
+        "transcript": {
+          "en": "An automated optimization model prioritizes big deep-sea trawlers for fuel efficiency, quietly starving small coastal villages of seasonal permits.",
+          "es": "Un modelo optimiza grandes buques por combustible y deja sin permisos estacionales a puertos pequeños.",
+          "ar": "يفضّل نموذج التحسين السفن الكبرى بحجة كفاءة الوقود، فيحرم القرى الساحلية من تراخيص الموسم."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do democratic assemblies steer resource algorithms without losing small villages?",
+          "es": "¿Cómo guían las asambleas los algoritmos de recursos sin olvidar aldeas?",
+          "ar": "كيف توجه البرلمانات خوارزميات الموارد دون إغفال القرى الساحلية؟"
+        },
+        "transcript": {
+          "en": "How do democratic assemblies steer resource algorithms without losing small villages?",
+          "es": "¿Cómo guían las asambleas los algoritmos de recursos sin olvidar aldeas?",
+          "ar": "كيف توجه البرلمانات خوارزميات الموارد دون إغفال القرى الساحلية؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Publish all marine quota formulas and coastal impact audits openly.",
+              "es": "Publicar fórmulas de cuotas y su impacto costero en abierto.",
+              "ar": "نشر معادلات الحصص وتأثيرها على السواحل علناً."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Reserve protected catch shares for small day-boat communities.",
+              "es": "Reservar cuotas protegidas para embarcaciones artesanales locales.",
+              "ar": "تخصيص حصص محمية لقوارب الصيد الساحلية الصغيرة."
+            },
+            "light": "Fairness",
+            "shadow": "Power"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Require Althingi committee review before changing ecological limits.",
+              "es": "Exigir revisión parlamentaria antes de cambiar topes ecológicos.",
+              "ar": "اشتراط مراجعة برلمانية قبل تعديل الحدود البيئية."
+            },
+            "light": "Foresight",
+            "shadow": "Control"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "From the historic assembly at Þingvellir to modern Althingi records, open rules and public hearings keep marine commons accountable to coastal people.",
+          "es": "Desde Þingvellir hasta el Althingi actual, las reglas abiertas rinden cuentas a la costa.",
+          "ar": "من مجالس ثينغفيلير التاريخية إلى ألثينغي اليوم، تبقي القوانين المفتوحة الموارد خاضعة للمحاسبة."
+        },
+        "actionCardTitle": {
+          "en": "Check how public marine or water quotas are set locally",
+          "es": "Revisa cómo se fijan cuotas de agua o pesca locales",
+          "ar": "راجع كيف تُحدد حصص المياه أو الصيد محلياً"
+        },
+        "actionCardStep": {
+          "en": "Look up one public parliamentary or municipal record governing local water, forest, or coastal commons.",
+          "es": "Consulta un acta parlamentaria o municipal abierta sobre gestión de aguas, bosques o costas.",
+          "ar": "اطلع على محضر برلماني أو بلدي علني ينظم استخدام المياه أو الغابات أو السواحل."
+        },
+        "pledgeLabel": {
+          "en": "I'll back open parliamentary oversight of commons",
+          "es": "Apoyaré control abierto de bienes comunes",
+          "ar": "سأدعم الرقابة العلنية على الموارد المشتركة"
+        },
+        "transcript": {
+          "en": "From the historic assembly at Þingvellir to modern Althingi records, open rules and public hearings keep marine commons accountable to coastal people.",
+          "es": "Desde Þingvellir hasta el Althingi actual, las reglas abiertas rinden cuentas a la costa.",
+          "ar": "من مجالس ثينغفيلير التاريخية إلى ألثينغي اليوم، تبقي القوانين المفتوحة الموارد خاضعة للمحاسبة."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Althingi publishes all bills and committee records publicly online.",
+          "es": "Althingi publica en abierto todos sus proyectos y actas de comisión.",
+          "ar": "ينشر برلمان ألثينغي جميع مشاريع القوانين ومحاضر اللجان علناً."
+        },
+        "observedMetric": null,
+        "source": "Althingi — Open Bills & Records",
+        "sourceUrl": "https://www.althingi.is/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "Althingi — Open Bills & Records",
+          "url": "https://www.althingi.is/",
+          "note": "Public parliamentary transparency and coastal governance oversight."
+        },
+        {
+          "title": "Iceland Environment and Energy Agency (Orkustofnun / UOS)",
+          "url": "https://www.uos.is/",
+          "note": "Public stewardship of natural and subsurface resources."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Iceland civic & scholarly review",
+        "es": "Abierto a revisión cívica en Iceland",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Iceland"
+      },
+      "status": "review_open"
+    }
+  }
+}

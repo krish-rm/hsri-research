@@ -1,0 +1,971 @@
+{
+  "iso": "RWA",
+  "countryName": "Rwanda",
+  "countryTradition": {
+    "traditionLabel": {
+      "en": "Umuganda Terraces, Imigongo Art & Kigali Tech",
+      "es": "Terrazas Umuganda, arte Imigongo y tecnología Kigali",
+      "ar": "مدرجات أوموغاندا وفن إيميغونغو وتقنية كيغالي"
+    },
+    "era": "living",
+    "originRegion": {
+      "en": "Rwanda",
+      "es": "Ruanda",
+      "ar": "رواندا"
+    },
+    "originNote": {
+      "en": "Rwanda pairs Umuganda hillside radical terraces, Kibungo Imigongo geometric panels, and Kigali digital services with Meteo Rwanda and WHO.",
+      "es": "Ruanda une terrazas radicales de Umuganda, arte geométrico Imigongo y servicios digitales de Kigali con Meteo Rwanda y OMS.",
+      "ar": "تجمع رواندا مدرجات أوموغاندا المجتمعية وفن إيميغونغو الهندسي وخدمات كيغالي الرقمية مع الأرصاد الرواندية والصحة."
+    },
+    "sources": [
+      {
+        "title": "Meteo Rwanda (Meteorology Agency)",
+        "url": "https://www.meteorwanda.gov.rw/",
+        "note": "Issuing seasonal highland rainfall, flood, and landslide warnings across districts."
+      },
+      {
+        "title": "WHO Rwanda Health Overview",
+        "url": "https://www.who.int/countries/rwa",
+        "note": "Supporting community Mutuelle clinics, vaccine drone-and-solar cold chains, and hygiene."
+      }
+    ]
+  },
+  "domains": {
+    "mysteries": {
+      "id": "rwa-mysteries",
+      "door": "mysteries",
+      "icon": "chalkboard",
+      "doorTitle": {
+        "en": "Open Problems",
+        "es": "Problemas Abiertos",
+        "ar": "مشكلات مفتوحة"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Umuganda Terraces, Imigongo Art & Kigali Tech",
+        "es": "Terrazas Umuganda, arte Imigongo y tecnología Kigali",
+        "ar": "مدرجات أوموغاندا وفن إيميغونغو وتقنية كيغالي"
+      },
+      "chipTitle": {
+        "en": "Verify hillside rain, floods & alerts via Meteo Rwanda",
+        "es": "Validar lluvias serranas y crecidas vía Meteo Rwanda",
+        "ar": "التحقق من أمطار التلال والسيول عبر الأرصاد الرواندية"
+      },
+      "title": {
+        "en": "Volcanoes & Nyabarongo Rain: hillside gauges first",
+        "es": "Lluvias de Volcanes y Nyabarongo: medición directa",
+        "ar": "أمطار الجبال البركانية ونهر نيا بارونغو: القياس أولاً"
+      },
+      "summary": {
+        "en": "Steep Western-Northern highland slopes near Rubavu, Nyabugogo, and Musanze need precise rainfall forecasts before landslides form.",
+        "es": "Laderas escarpadas entre Rubavu, Nyabugogo y Musanze requieren pronósticos exactos antes de deslizamientos.",
+        "ar": "تتطلب منحدرات الشمال والغرب قرب روبافو ونيا بوغوغو وموسانزي توقعاتٍ مطرية دقيقة قبل حدوث الانهيارات."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Regional Coverage (2 of 4 baseline pillars tracked in Rwanda); comprehensive empirical readiness awaits testing.",
+        "es": "Cobertura regional (2 de 4 pilares base observados en Ruanda); la nota integral aguarda evaluación.",
+        "ar": "تغطية إقليمية (ركيزتان من أربع في رواندا)؛ والتقييم التجريبي الشامل ينتظر الدراسة الكاملة."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "discernment",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "Meteo Rwanda district warnings paired with WHO alerts & rain posts",
+          "es": "Avisos distritales de meteorwanda.gov.rw junto a OMS y pluviómetros",
+          "ar": "تحذيرات meteorwanda.gov.rw بالمناطق مع تنبيهات الصحة ومقاييس المطر"
+        },
+        "safeguardChecklistIdx": 2
+      },
+      "atlasRefs": [
+        "SC-06",
+        "SC-14"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto watches a Musanze sector monitor pair a live meteorwanda.gov.rw district warning with Kinyarwanda village siren checks cleanly.",
+          "es": "Toto ve en Musanze a un monitor sectorial cotejar alertas de meteorwanda.gov.rw con avisos radiales en kinyarwanda.",
+          "ar": "يشاهد توتو مراقبَ قطاعٍ في موسانزي يطابق تحذيرات meteorwanda.gov.rw مع الإذاعة المحلية بالكينيارواندا."
+        },
+        "totoLine": {
+          "en": "Toto: Meteo Rwanda alert & sector siren aligned.",
+          "es": "Toto: Alerta Meteo Rwanda y aviso local coincidieron.",
+          "ar": "توتو: تطابقت نشرة الأرصاد مع تنبيه القطاع بوضوح."
+        },
+        "transcript": {
+          "en": "Toto watches a Musanze sector monitor pair a live meteorwanda.gov.rw district warning with Kinyarwanda village siren checks cleanly.",
+          "es": "Toto ve en Musanze a un monitor sectorial cotejar alertas de meteorwanda.gov.rw con avisos radiales en kinyarwanda.",
+          "ar": "يشاهد توتو مراقبَ قطاعٍ في موسانزي يطابق تحذيرات meteorwanda.gov.rw مع الإذاعة المحلية بالكينيارواندا."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Recycled older Western Province mudslide videos race across phone chats before families verify meteorwanda.gov.rw sector warnings.",
+          "es": "Videos reciclados de deslaves pasados circulan por chats antes de comprobar boletines en meteorwanda.gov.rw.",
+          "ar": "تنتشر مقاطع قديمة لانهيارات التربة عبر الهواتف قبل مراجعة نشرات القطاعات على meteorwanda.gov.rw."
+        },
+        "transcript": {
+          "en": "Recycled older Western Province mudslide videos race across phone chats before families verify meteorwanda.gov.rw sector warnings.",
+          "es": "Videos reciclados de deslaves pasados circulan por chats antes de comprobar boletines en meteorwanda.gov.rw.",
+          "ar": "تنتشر مقاطع قديمة لانهيارات التربة عبر الهواتف قبل مراجعة نشرات القطاعات على meteorwanda.gov.rw."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do Rubavu lakeside terraces, Kigali Nyabugogo shops, and Rusizi valley clinics verify heavy rain cleanly?",
+          "es": "¿Cómo comprueban terrazas de Rubavu, comercios de Nyabugogo y clínicas de Rusizi lluvias fuertes sin sobresaltos?",
+          "ar": "كيف تتحقق مدرجات روبافو ومتاجر كيغالي وعيادات روسيزي من الأمطار الغزيرة دون إشاعات؟"
+        },
+        "transcript": {
+          "en": "How do Rubavu lakeside terraces, Kigali Nyabugogo shops, and Rusizi valley clinics verify heavy rain cleanly?",
+          "es": "¿Cómo comprueban terrazas de Rubavu, comercios de Nyabugogo y clínicas de Rusizi lluvias fuertes sin sobresaltos?",
+          "ar": "كيف تتحقق مدرجات روبافو ومتاجر كيغالي وعيادات روسيزي من الأمطار الغزيرة دون إشاعات؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Anchor district heavy-rain, hail, and flood forecasts openly at meteorwanda.gov.rw.",
+              "es": "Basar alertas distritales de lluvia intensa, granizo y crecidas directamente en meteorwanda.gov.rw.",
+              "ar": "الاعتماد في تحذيرات الأمطار والبرد والفيضانات بالمناطق مباشرةً على meteorwanda.gov.rw."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Cross-verify rural clinic emergency preparedness and safe water advisories via who.int/countries/rwa.",
+              "es": "Contrastar preparación clínica ante emergencias y agua potable segura mediante who.int/countries/rwa.",
+              "ar": "مطابقة جاهزية العيادات للطوارئ وإرشادات المياه الآمنة عبر who.int/countries/rwa."
+            },
+            "light": "Wisdom",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Preserve town radio bulletins and community alerts in Kinyarwanda, English, French, and Kiswahili.",
+              "es": "Conservar avisos radiales y vecinales en kinyarwanda, inglés, francés y suajili junto a reglas fluviales.",
+              "ar": "صون النشرات الإذاعية والتحذيرات المحلية بالكينيارواندا والإنجليزية والفرنسية والسواحيلية مع مقاييس النهر."
+            },
+            "light": "Foresight",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "District forecasts at meteorwanda.gov.rw paired with Kinyarwanda radio and sector drainage checks protect steep hills calmly.",
+          "es": "Pronósticos de meteorwanda.gov.rw junto a radio en kinyarwanda y revisión de drenajes protegen colinas serenas.",
+          "ar": "تحمي توقعات meteorwanda.gov.rw مع إذاعة الكينيارواندا وفحص المصارف المرتفعاتِ بسكينة."
+        },
+        "actionCardTitle": {
+          "en": "Check Meteo Rwanda & WHO Rwanda alerts",
+          "es": "Consulta meteorwanda.gov.rw y avisos OMS Ruanda",
+          "ar": "راجع الأرصاد الرواندية وتنبيهات الصحة"
+        },
+        "actionCardStep": {
+          "en": "Verify rainfall and storm watches at meteorwanda.gov.rw alongside clinic guidance on who.int/countries/rwa.",
+          "es": "Verifica lluvias y alertas en meteorwanda.gov.rw junto a guías de salud en who.int/countries/rwa.",
+          "ar": "تحقق من توقعات الأمطار والعواصف في meteorwanda.gov.rw وإرشادات العيادات في who.int/countries/rwa."
+        },
+        "pledgeLabel": {
+          "en": "I'll verify storm warnings via Meteo Rwanda",
+          "es": "Confirmaré avisos de lluvia vía Meteo Rwanda",
+          "ar": "سأتحقق من تحذيرات العواصف عبر الأرصاد الرواندية"
+        },
+        "transcript": {
+          "en": "District forecasts at meteorwanda.gov.rw paired with Kinyarwanda radio and sector drainage checks protect steep hills calmly.",
+          "es": "Pronósticos de meteorwanda.gov.rw junto a radio en kinyarwanda y revisión de drenajes protegen colinas serenas.",
+          "ar": "تحمي توقعات meteorwanda.gov.rw مع إذاعة الكينيارواندا وفحص المصارف المرتفعاتِ بسكينة."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Meteo Rwanda district radar-and-gauge desks, *umuganda* culvert teams, and community health workers guide towns today.",
+          "es": "Estaciones Meteo Rwanda, cuadrillas de drenaje umuganda y agentes comunitarios de salud orientan hoy.",
+          "ar": "تعمل مكاتب meteorwanda.gov.rw وفرق صيانة المصارف في أوموغاندا والعاملون الصحيون بنشاط اليوم."
+        },
+        "observedMetric": null,
+        "source": "Meteo Rwanda District Warnings",
+        "sourceUrl": "https://www.meteorwanda.gov.rw/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "Meteo Rwanda District Warnings",
+          "url": "https://www.meteorwanda.gov.rw/",
+          "note": "Providing ten-day, daily, and severe-rain bulletins across all 30 districts."
+        },
+        {
+          "title": "WHO Rwanda Community Health",
+          "url": "https://www.who.int/countries/rwa",
+          "note": "Supporting rapid community health worker networks and safe water."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Rwanda civic & scholarly review",
+        "es": "Abierto a revisión cívica en Rwanda",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Rwanda"
+      },
+      "status": "review_open"
+    },
+    "gadgets": {
+      "id": "rwa-gadgets",
+      "door": "gadgets",
+      "icon": "pocket",
+      "doorTitle": {
+        "en": "Everyday Technologies",
+        "es": "Tecnologías Cotidianas",
+        "ar": "تقنيات يومية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Umuganda Terraces, Imigongo Art & Kigali Tech",
+        "es": "Terrazas Umuganda, arte Imigongo y tecnología Kigali",
+        "ar": "مدرجات أوموغاندا وفن إيميغونغو وتقنية كيغالي"
+      },
+      "chipTitle": {
+        "en": "Keep clinic solar, RWF cash & hillside bike-packs",
+        "es": "Solar clínico, efectivo RWF y mochilas frías rurales",
+        "ar": "بقاء شمسية العيادات ونقد الفرنك الرواندي والتبريد المحمول"
+      },
+      "title": {
+        "en": "Solar Health Posts, RWF Notes & Cold Carriers: steady care",
+        "es": "Solar en postas, efectivo RWF y frío portátil: firmeza",
+        "ar": "شمسية المراكز الصحية ونقد RWF والتبريد: ثبات يومي"
+      },
+      "summary": {
+        "en": "Mobile MoMo and Irembo e-services cover most urban streets, yet high Nyungwe and Lake Kivu posts rely on solar backup.",
+        "es": "MoMo e Irembo cubren gran parte urbana, aunque postas altas de Nyungwe y lago Kivu confían en respaldo solar.",
+        "ar": "تنتشر خدمات MoMo وإيريمبو في المدن، لكن مراكز نيونغوي وبحيرة كيفو المرتفعة تعتمد على الطاقة الشمسية."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Solar-battery health-center cold rooms, Rwandan Franc notes, printed Mutuelle health cards, and thermos cold packs stay steady.",
+        "es": "Neveras solares en centros de salud, billetes RWF, carnés impresos Mutuelle y termos fríos dan calma.",
+        "ar": "تحفظ غرف التبريد الشمسية بالعيادات وأوراق الفرنك الرواندي RWF وبطاقات التأمين الورقية السكينةَ دائماً."
+      },
+      "shadowTag": "Dependence",
+      "binding": {
+        "primary": "t_half",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "Rural health-center solar cold chains, RWF notes & thermos packs",
+          "es": "Cadena solar en postas, billetes RWF y termos fríos de montaña",
+          "ar": "تبريد شمسي بالمراكز الريفية ونقد RWF وحقائب تبريد جبلية"
+        },
+        "safeguardChecklistIdx": 0
+      },
+      "atlasRefs": [
+        "SC-19",
+        "SC-20"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto watches a village health worker in Nyamasheke check a bright solar vaccine unit beside clean Rwandan Franc change.",
+          "es": "Toto ve en Nyamasheke revisar una nevera solar clínica junto a cambio exacto en francos ruandeses RWF.",
+          "ar": "يشاهد توتو عاملةً صحية في نياماشيكي تتفقد وحدة تبريدٍ شمسية بجانب فكة الفرنك الرواندي RWF."
+        },
+        "totoLine": {
+          "en": "Toto: Solar clinic cooler & RWF cash stayed firm.",
+          "es": "Toto: Nevera solar y efectivo RWF operaron bien.",
+          "ar": "توتو: الوحدة الشمسية ونقد الفرنك الرواندي عملا بثبات."
+        },
+        "transcript": {
+          "en": "Toto watches a village health worker in Nyamasheke check a bright solar vaccine unit beside clean Rwandan Franc change.",
+          "es": "Toto ve en Nyamasheke revisar una nevera solar clínica junto a cambio exacto en francos ruandeses RWF.",
+          "ar": "يشاهد توتو عاملةً صحية في نياماشيكي تتفقد وحدة تبريدٍ شمسية بجانب فكة الفرنك الرواندي RWF."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Severe thunderstorm blackouts drop hillside mobile towers briefly, halting app-only MoMo payments at bus parks and tea weigh stations.",
+          "es": "Tormentas cortan brevemente torres serranas deteniendo cobros exclusivos por MoMo en paradas y básculas de té.",
+          "ar": "تُوقف العواصف الرعدية أبراج التلال مؤقتاً فتتعطل مدفوعات MoMo التطبيقية في المحطات ومراكز وزن الشاي."
+        },
+        "transcript": {
+          "en": "Severe thunderstorm blackouts drop hillside mobile towers briefly, halting app-only MoMo payments at bus parks and tea weigh stations.",
+          "es": "Tormentas cortan brevemente torres serranas deteniendo cobros exclusivos por MoMo en paradas y básculas de té.",
+          "ar": "تُوقف العواصف الرعدية أبراج التلال مؤقتاً فتتعطل مدفوعات MoMo التطبيقية في المحطات ومراكز وزن الشاي."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do Nyungwe mountain clinics, Bugesera markets, and Rubavu tea hills hold care and trade smooth during grid dips?",
+          "es": "¿Cómo sostienen clínicas de Nyungwe, mercados de Bugesera y fincas de té en Rubavu atención y pagos sin red?",
+          "ar": "كيف تحافظ عيادات جبال نيونغوي وأسواق بوغيسيرا ومزارع شاي روبافو على الرعاية والتجارة وقت الانقطاع؟"
+        },
+        "transcript": {
+          "en": "How do Nyungwe mountain clinics, Bugesera markets, and Rubavu tea hills hold care and trade smooth during grid dips?",
+          "es": "¿Cómo sostienen clínicas de Nyungwe, mercados de Bugesera y fincas de té en Rubavu atención y pagos sin red?",
+          "ar": "كيف تحافظ عيادات جبال نيونغوي وأسواق بوغيسيرا ومزارع شاي روبافو على الرعاية والتجارة وقت الانقطاع؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Equip all rural Health Posts and islands on Lake Kivu with autonomous solar-battery cold chains.",
+              "es": "Dotar cada posta sanitaria rural e islas del lago Kivu con cadena de frío solar autónoma.",
+              "ar": "تجهيز المراكز الصحية الريفية وجزر بحيرة كيفو بسلاسل تبريدٍ شمسية وبطاريات مستقلة."
+            },
+            "light": "Capability",
+            "shadow": "Control"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Keep Rwandan Franc (RWF) notes and printed Mutuelle cards accepted alongside MoMo digital pay.",
+              "es": "Mantener billetes RWF y tarjetas impresas Mutuelle aceptados junto a pagos móviles MoMo.",
+              "ar": "إبقاء أوراق الفرنك الرواندي RWF وبطاقات موتيويل الورقية مقبولةً بجانب الدفع الهاتفي."
+            },
+            "light": "Fairness",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Preserve insulated solar vaccine backpacks, household ceramic water filters, and battery FM sets.",
+              "es": "Conservar mochilas frías aisladas, filtros cerámicos de agua domésticos y radios FM con pilas.",
+              "ar": "صون حقائب التبريد المعزولة ومرشحات المياه الخزفية المنزلية وأجهزة الراديو بالبطاريات."
+            },
+            "light": "Foresight",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Autonomous solar health posts combined with RWF cash and Mutuelle booklets keep hills and island communities cared for smoothly.",
+          "es": "Postas solares autónomas junto a efectivo RWF y carnés Mutuelle cuidan colinas e islas sin interrupción.",
+          "ar": "يحفظ اقتران المراكز الشمسية المستقلة بنقد RWF وبطاقات موتيويل الورقية رعايةَ التلال والجزر بسلاسة."
+        },
+        "actionCardTitle": {
+          "en": "Keep Mutuelle card, RWF cash & water filter",
+          "es": "Conserva tarjeta Mutuelle, francos RWF y filtro cerámico",
+          "ar": "احتفظ ببطاقة موتيويل ونقد RWF ومرشح الماء الخزفي"
+        },
+        "actionCardStep": {
+          "en": "Check clinic immunization and water support at who.int/countries/rwa alongside weather outlooks on meteorwanda.gov.rw.",
+          "es": "Revisa frío clínico y agua segura en who.int/countries/rwa junto a pronósticos en meteorwanda.gov.rw.",
+          "ar": "راجع دعم التبريد والمياه في who.int/countries/rwa وتوقعات الطقس في meteorwanda.gov.rw."
+        },
+        "pledgeLabel": {
+          "en": "I'll back autonomous health-post solar & RWF access",
+          "es": "Apoyaré solar autónomo en postas y acceso en RWF",
+          "ar": "سأدعم شمسية المراكز الصحية وتكامل النقد والهاتف"
+        },
+        "transcript": {
+          "en": "Autonomous solar health posts combined with RWF cash and Mutuelle booklets keep hills and island communities cared for smoothly.",
+          "es": "Postas solares autónomas junto a efectivo RWF y carnés Mutuelle cuidan colinas e islas sin interrupción.",
+          "ar": "يحفظ اقتران المراكز الشمسية المستقلة بنقد RWF وبطاقات موتيويل الورقية رعايةَ التلال والجزر بسلاسة."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Nationwide Health Posts with off-grid solar storage, Kigali-to-Rusizi ceramic water filters, and Mutuelle coverage work daily.",
+          "es": "Postas sanitarias con almacenamiento solar, filtros cerámicos de agua y cobertura Mutuelle sirven cada día.",
+          "ar": "تعمل المراكز الصحية الشمسية ومرشحات المياه الخزفية وتغطية موتيويل في أرجاء البلاد يومياً."
+        },
+        "observedMetric": null,
+        "source": "WHO Rwanda Cold-Chain & Filters",
+        "sourceUrl": "https://www.who.int/countries/rwa",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "WHO Rwanda Cold-Chain & Filters",
+          "url": "https://www.who.int/countries/rwa",
+          "note": "Supporting community health worker solar packs and safe household water."
+        },
+        {
+          "title": "Meteo Rwanda Highland Weather",
+          "url": "https://www.meteorwanda.gov.rw/",
+          "note": "Helping clinics and farms anticipate severe hillside storm cells."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Rwanda civic & scholarly review",
+        "es": "Abierto a revisión cívica en Rwanda",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Rwanda"
+      },
+      "status": "review_open"
+    },
+    "epic": {
+      "id": "rwa-epic",
+      "door": "epic",
+      "icon": "eye",
+      "doorTitle": {
+        "en": "Transformative Powers",
+        "es": "Poderes Transformadores",
+        "ar": "قدرات تحولية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Umuganda Terraces, Imigongo Art & Kigali Tech",
+        "es": "Terrazas Umuganda, arte Imigongo y tecnología Kigali",
+        "ar": "مدرجات أوموغاندا وفن إيميغونغو وتقنية كيغالي"
+      },
+      "chipTitle": {
+        "en": "Connect Kigali tech hubs, women coffee & weavers",
+        "es": "Unir polos digitales de Kigali, café y tejedoras",
+        "ar": "ربط تقنية كيغالي وتعاونيات نساء القهوة والنسج"
+      },
+      "title": {
+        "en": "Kigali Tech, *Agaseke* Baskets & Specialty Coffee: lift",
+        "es": "Tecnología en Kigali, cestas Agaseke y café fino: alza",
+        "ar": "تقنية كيغالي وسلال أغاسيكي والقهوة الفاخرة: نمو"
+      },
+      "summary": {
+        "en": "Kigali engineering startups and solar workshops meet women *agaseke* peace-basket cooperatives and Huye-Nyamasheke specialty coffee.",
+        "es": "Empresas tecnológicas en Kigali conviven con cooperativas femeninas de cestas agaseke y café fino de Huye-Nyamasheke.",
+        "ar": "تتلاقى شركات الهندسة في كيغالي ومشاغل الطاقة الشمسية مع تعاونيات سلال أغاسيكي النسائية ومزارع قهوة هوي ونياماشيكي."
+      },
+      "honestyLabel": "Possible soon",
+      "honestyNote": {
+        "en": "Regional Coverage (2 of 4 baseline pillars); clear Kinyarwanda-English-French appeals and solar processing keep fair value local.",
+        "es": "Cobertura regional (2 de 4 pilares); apelación clara en kinyarwanda, inglés y francés deja valor justo.",
+        "ar": "تغطية إقليمية (ركيزتان من أربع)؛ وتبقي مراجعة التظلم المحلية والتصنيع الشمسي القيمةَ العادلة داخل القرى."
+      },
+      "shadowTag": "Control",
+      "binding": {
+        "primary": "p8_post_labor",
+        "secondary": "governance",
+        "dependencyLabel": {
+          "en": "Clear Kinyarwanda-English-French-Kiswahili appeals plus coffee-solar",
+          "es": "Apelación clara en kinyarwanda, inglés, francés y suajili más café solar",
+          "ar": "مراجعة واضحة بالكينيارواندا والإنجليزية والفرنسية والسواحيلية مع مهارات القهوة والشمسية"
+        },
+        "safeguardChecklistIdx": 4
+      },
+      "atlasRefs": [
+        "SC-09",
+        "SC-12"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto watches a Huye women coffee washing station weigh red cherries cleanly on digital scales tied to Kinyarwanda SMS receipts.",
+          "es": "Toto ve en Huye pesar cerezas rojas de café en básculas digitales ligadas a recibos claros por SMS en kinyarwanda.",
+          "ar": "يشاهد توتو محطة غسل قهوة نسائية في هوي تزن حبوب البن بموازين دقيقة متصلة بوصولات واضحة بالكينيارواندا."
+        },
+        "totoLine": {
+          "en": "Toto: Clear SMS cherry receipts protected coffee growers.",
+          "es": "Toto: Recibos claros en kinyarwanda protegieron cafetaleras.",
+          "ar": "توتو: حفظت الوصولات الواضحة بالكينيارواندا حقوق المزارعات."
+        },
+        "transcript": {
+          "en": "Toto watches a Huye women coffee washing station weigh red cherries cleanly on digital scales tied to Kinyarwanda SMS receipts.",
+          "es": "Toto ve en Huye pesar cerezas rojas de café en básculas digitales ligadas a recibos claros por SMS en kinyarwanda.",
+          "ar": "يشاهد توتو محطة غسل قهوة نسائية في هوي تزن حبوب البن بموازين دقيقة متصلة بوصولات واضحة بالكينيارواندا."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Opaque delivery-app bans and rigid automated credit denials lock out Kigali moto-riders and rural co-ops without human review.",
+          "es": "Bloqueos opacos en plataformas de envío y rechazos automáticos de crédito dejan fuera a motoristas y cooperativas sin revisión.",
+          "ar": "يُقصي الحظر التطبيقي ورفض القروض الآلي سائقي الدراجات في كيغالي والتعاونيات دون مراجعة بشرية واضحة."
+        },
+        "transcript": {
+          "en": "Opaque delivery-app bans and rigid automated credit denials lock out Kigali moto-riders and rural co-ops without human review.",
+          "es": "Bloqueos opacos en plataformas de envío y rechazos automáticos de crédito dejan fuera a motoristas y cooperativas sin revisión.",
+          "ar": "يُقصي الحظر التطبيقي ورفض القروض الآلي سائقي الدراجات في كيغالي والتعاونيات دون مراجعة بشرية واضحة."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How can Rwanda connect Kigali engineers with Huye-Rusizi women coffee guilds, Gakenke weaving co-ops, and clear credit?",
+          "es": "¿Cómo une Ruanda ingenieros de Kigali con cafetaleras de Huye-Rusizi, tejedoras de Gakenke y crédito claro?",
+          "ar": "كيف تصل رواندا مهندسي كيغالي بتعاونيات نساء القهوة في هوي وروسيزي ونساجات غاكينكي وقروض واضحة؟"
+        },
+        "transcript": {
+          "en": "How can Rwanda connect Kigali engineers with Huye-Rusizi women coffee guilds, Gakenke weaving co-ops, and clear credit?",
+          "es": "¿Cómo une Ruanda ingenieros de Kigali con cafetaleras de Huye-Rusizi, tejedoras de Gakenke y crédito claro?",
+          "ar": "كيف تصل رواندا مهندسي كيغالي بتعاونيات نساء القهوة في هوي وروسيزي ونساجات غاكينكي وقروض واضحة؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Expand vocational engineering pairing Kigali software builders with solar coffee dryers and smart drip irrigation.",
+              "es": "Ampliar formación que una programadores de Kigali con secadores solares de café y riego por goteo.",
+              "ar": "توسيع التدريب الهندسي الذي يربط مبرمجي كيغالي بمجففات القهوة الشمسية والري بالتنقيط."
+            },
+            "light": "Capability",
+            "shadow": "Power"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Require readable Kinyarwanda, English, French, and Kiswahili appeals in delivery apps and SACCO loans.",
+              "es": "Exigir apelación legible en kinyarwanda, inglés, francés y suajili en apps laborales y créditos SACCO.",
+              "ar": "إلزام مسارات تظلم مقروءة بالكينيارواندا والإنجليزية والفرنسية والسواحيلية في المنصات وقروض التعاونيات."
+            },
+            "light": "Clarity",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Back women *agaseke* weaving, Nyungwe wild honey, and Huye coffee co-ops with transparent quality bonuses.",
+              "es": "Apoyar cooperativas femeninas de cestas agaseke, miel de Nyungwe y café de Huye con primas transparentes.",
+              "ar": "دعم تعاونيات النساء في سلال أغاسيكي وعسل نيونغوي وقهوة هوي بمكافآت جودة شفافة."
+            },
+            "light": "Fairness",
+            "shadow": "Truth"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Plain Kinyarwanda SACCO-to-platform appeals joined with women specialty coffee and agaseke guilds spread durable rural wealth.",
+          "es": "Apelaciones claras en kinyarwanda junto a café de especialidad y gremios agaseke reparten prosperidad rural.",
+          "ar": "يوزّع وضوح التظلم بالكينيارواندا مع القهوة الفاخرة وتعاونيات أغاسيكي الرخاءَ المستدام في الأرياف."
+        },
+        "actionCardTitle": {
+          "en": "Back Kinyarwanda-clear appeals & coffee guilds",
+          "es": "Apoya apelación clara en kinyarwanda y gremios locales",
+          "ar": "ادعم وضوح التظلم بالكينيارواندا وتعاونيات القهوة"
+        },
+        "actionCardStep": {
+          "en": "Track district agricultural seasons at meteorwanda.gov.rw alongside community wellbeing on who.int/countries/rwa.",
+          "es": "Consulta temporadas agrícolas en meteorwanda.gov.rw junto a bienestar comunitario en who.int/countries/rwa.",
+          "ar": "راجع المواسم الزراعية في meteorwanda.gov.rw وبرامج المجتمع والصحة في who.int/countries/rwa."
+        },
+        "pledgeLabel": {
+          "en": "I'll back readable local appeals & women agaseke co-ops",
+          "es": "Apoyaré apelación clara local y cooperativas agaseke",
+          "ar": "سأدعم وضوح الاستئناف المحلي وتعاونيات أغاسيكي"
+        },
+        "transcript": {
+          "en": "Plain Kinyarwanda SACCO-to-platform appeals joined with women specialty coffee and agaseke guilds spread durable rural wealth.",
+          "es": "Apelaciones claras en kinyarwanda junto a café de especialidad y gremios agaseke reparten prosperidad rural.",
+          "ar": "يوزّع وضوح التظلم بالكينيارواندا مع القهوة الفاخرة وتعاونيات أغاسيكي الرخاءَ المستدام في الأرياف."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Possible soon",
+        "reason": {
+          "en": "Kigali tech hubs, *Umurenge* SACCO village credit unions, and women coffee-and-basket cooperatives thrive nationwide today.",
+          "es": "Polos digitales en Kigali, uniones rurales SACCO y cooperativas femeninas de café y cestería florecen hoy.",
+          "ar": "تزدهر مراكز كيغالي التقنية واتحادات الإقراض القروية وتعاونيات نساء القهوة والسلال اليوم."
+        },
+        "observedMetric": null,
+        "source": "Meteo Rwanda Agro-Season Guidance",
+        "sourceUrl": "https://www.meteorwanda.gov.rw/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "Meteo Rwanda Agro-Season Guidance",
+          "url": "https://www.meteorwanda.gov.rw/",
+          "note": "Helping specialty coffee washing stations and farms time solar drying."
+        },
+        {
+          "title": "WHO Rwanda Women & Community Health",
+          "url": "https://www.who.int/countries/rwa",
+          "note": "Strengthening rural cooperatives and healthy working neighborhoods."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Rwanda civic & scholarly review",
+        "es": "Abierto a revisión cívica en Rwanda",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Rwanda"
+      },
+      "status": "review_open"
+    },
+    "movie": {
+      "id": "rwa-movie",
+      "door": "movie",
+      "icon": "frame",
+      "doorTitle": {
+        "en": "Culture & Creativity",
+        "es": "Cultura y Creatividad",
+        "ar": "الثقافة والإبداع"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Umuganda Terraces, Imigongo Art & Kigali Tech",
+        "es": "Terrazas Umuganda, arte Imigongo y tecnología Kigali",
+        "ar": "مدرجات أوموغاندا وفن إيميغونغو وتقنية كيغالي"
+      },
+      "chipTitle": {
+        "en": "Credit *Imigongo* guilds, *Inanga* harp & Kinyarwanda",
+        "es": "Citar gremios Imigongo, cítara Inanga y kinyarwanda",
+        "ar": "نسبة نقابات إيميغونغو وقيثارة إينانغا والكينيارواندا لأهلها"
+      },
+      "title": {
+        "en": "*Imigongo* Spirals, *Inanga* & *Umuganura*: honored",
+        "es": "Espirales Imigongo, Inanga y relatos orales: autoría",
+        "ar": "زخارف إيميغونغو وقيثارة إينانغا والتراث: توثيق أصيل"
+      },
+      "summary": {
+        "en": "Distinctive Kirehe-Kibungo *Imigongo* geometric reliefs, *Inanga* trough-zither epics, and rich Kinyarwanda poetry inspire deeply.",
+        "es": "Los relieves geométricos Imigongo de Kirehe-Kibungo, cantos con cítara Inanga y poesía kinyarwanda inspiran con fuerza.",
+        "ar": "تلهم نقوش إيميغونغو الهندسية في كيرهي وكيبونغو وملاحم قيثارة إينانغا والشعر الكينيارواندي المبدعين في كل مكان."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Explicit naming of Kirehe-Nyakarambi *Imigongo* cooperatives, *Inanga* elders, and Kinyarwanda writers protects living authorship.",
+        "es": "Citar cooperativas Imigongo de Kirehe-Nyakarambi, maestros de Inanga y escritores en kinyarwanda protege autoría.",
+        "ar": "يمنع ذكر تعاونيات إيميغونغو في كيرهي ونيكارامبي وشيوخ إينانغا وكتاب الكينيارواندا النسخَ المبتور."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "governance",
+        "secondary": "discernment",
+        "dependencyLabel": {
+          "en": "Offline Kinyarwanda-Kiswahili-English-French books plus guild credits",
+          "es": "Textos en kinyarwanda, suajili, inglés y francés con mención exacta",
+          "ar": "كتيبات مفتوحة بالكينيارواندا والسواحيلية والإنجليزية والفرنسية مع ذكر النقابة والبلدة"
+        },
+        "safeguardChecklistIdx": 3
+      },
+      "atlasRefs": [
+        "SC-16",
+        "SC-17"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto watches a Nyakarambi women cooperative shape crisp black-and-white *Imigongo* spirals beside clearly named artisan signatures.",
+          "es": "Toto ve en Nyakarambi a una cooperativa moldear espirales blancas y negras Imigongo firmando con orgullo su taller.",
+          "ar": "يشاهد توتو تعاونيةَ نساءٍ في نياكارامبي يشكلن حلزونات إيميغونغو البيضاء والسوداء مع توقيع اسم الورشة بفخر."
+        },
+        "totoLine": {
+          "en": "Toto: Nyakarambi Imigongo guild & Inanga stayed cited.",
+          "es": "Toto: Gremio Imigongo de Nyakarambi y cítara Inanga citados.",
+          "ar": "توتو: حُفظ توثيق ورشة إيميغونغو وقيثارة إينانغا."
+        },
+        "transcript": {
+          "en": "Toto watches a Nyakarambi women cooperative shape crisp black-and-white *Imigongo* spirals beside clearly named artisan signatures.",
+          "es": "Toto ve en Nyakarambi a una cooperativa moldear espirales blancas y negras Imigongo firmando con orgullo su taller.",
+          "ar": "يشاهد توتو تعاونيةَ نساءٍ في نياكارامبي يشكلن حلزونات إيميغونغو البيضاء والسوداء مع توقيع اسم الورشة بفخر."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Generative art engines copy *Imigongo* diamond spirals and *Intore* regalia into nameless stock patterns without crediting Rwanda.",
+          "es": "Motores copian espirales Imigongo y penachos Intore en plantillas anónimas sin citar a Kibungo, Ruanda ni sus artistas.",
+          "ar": "تنسخ أدوات الرسم حلزونات إيميغونغو وأزياء إنتوري كقوالب مجهولةٍ دون ذكر كيبونغو أو رواندا أو الفنانات."
+        },
+        "transcript": {
+          "en": "Generative art engines copy *Imigongo* diamond spirals and *Intore* regalia into nameless stock patterns without crediting Rwanda.",
+          "es": "Motores copian espirales Imigongo y penachos Intore en plantillas anónimas sin citar a Kibungo, Ruanda ni sus artistas.",
+          "ar": "تنسخ أدوات الرسم حلزونات إيميغونغو وأزياء إنتوري كقوالب مجهولةٍ دون ذكر كيبونغو أو رواندا أو الفنانات."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How does Rwanda protect Nyakarambi *Imigongo* workshops, *Inanga* music elders, and vibrant Kinyarwanda children's books?",
+          "es": "¿Cómo protege Ruanda talleres Imigongo de Nyakarambi, maestros de cítara Inanga y libros infantiles en kinyarwanda?",
+          "ar": "كيف تصون رواندا مشاغل إيميغونغو في نياكارامبي ورواد قيثارة إينانغا وكتب الأطفال بالكينيارواندا مع التوثيق؟"
+        },
+        "transcript": {
+          "en": "How does Rwanda protect Nyakarambi *Imigongo* workshops, *Inanga* music elders, and vibrant Kinyarwanda children's books?",
+          "es": "¿Cómo protege Ruanda talleres Imigongo de Nyakarambi, maestros de cítara Inanga y libros infantiles en kinyarwanda?",
+          "ar": "كيف تصون رواندا مشاغل إيميغونغو في نياكارامبي ورواد قيثارة إينانغا وكتب الأطفال بالكينيارواندا مع التوثيق؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Credit exact traditions and towns—Kirehe-Nyakarambi Imigongo guilds, Huye Inanga elders, Gakenke agaseke.",
+              "es": "Citar con exactitud pueblos y tradiciones —Imigongo de Kirehe-Nyakarambi, cítara Inanga en Huye, cestas Gakenke—.",
+              "ar": "توثيق البلدات والتقاليد بدقة — ورش إيميغونغو كيرهي، شيوخ إينانغا هوي، وسلال غاكينكي."
+            },
+            "light": "Wisdom",
+            "shadow": "Control"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Keep offline reading primers and folk tales open in Kinyarwanda, Kiswahili, English, and French.",
+              "es": "Mantener cartillas y cuentos populares abiertos sin conexión en kinyarwanda, suajili, inglés y francés.",
+              "ar": "حفظ القواميس والحكايات الشعبية مفتوحةً دون اتصال بالكينيارواندا والسواحيلية والإنجليزية والفرنسية."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Preserve school *Inanga* zither apprenticeships, *Umuganura* harvest festivals, and village reading libraries.",
+              "es": "Respaldar aprendizaje escolar de Inanga, festivales Umuganura y bibliotecas lectoras rurales.",
+              "ar": "دعم تلمذة قيثارة إينانغا بالمدارس ومهرجانات أوموغانورا ومكتبات القراءة الريفية."
+            },
+            "light": "Fairness",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Explicit Nyakarambi and Huye attribution paired with offline Kinyarwanda children's books honors living Rwandan creativity.",
+          "es": "Cita exacta de Nyakarambi y Huye junto a libros infantiles en kinyarwanda honra la creación viva del país.",
+          "ar": "يكرّم التوثيق الدقيق لنياكارامبي وهوي مع كتب الكينيارواندا الإبداعَ الرواندي الأصيل."
+        },
+        "actionCardTitle": {
+          "en": "Credit Imigongo guilds, Inanga & Kinyarwanda",
+          "es": "Cita talleres Imigongo, Inanga y kinyarwanda",
+          "ar": "انسب إيميغونغو وإينانغا والكينيارواندا لأهلها"
+        },
+        "actionCardStep": {
+          "en": "Explore community outreach at who.int/countries/rwa alongside regional engagement on meteorwanda.gov.rw.",
+          "es": "Consulta difusión comunitaria en who.int/countries/rwa junto a enlaces regionales en meteorwanda.gov.rw.",
+          "ar": "استكشف التواصل المجتمعي في who.int/countries/rwa والمشاركة الإقليمية عبر meteorwanda.gov.rw."
+        },
+        "pledgeLabel": {
+          "en": "I'll credit Nyakarambi Imigongo & Inanga elders",
+          "es": "Citaré gremios Imigongo de Nyakarambi y maestros Inanga",
+          "ar": "سأنسب التراث لورش إيميغونغو وشيوخ إينانغا"
+        },
+        "transcript": {
+          "en": "Explicit Nyakarambi and Huye attribution paired with offline Kinyarwanda children's books honors living Rwandan creativity.",
+          "es": "Cita exacta de Nyakarambi y Huye junto a libros infantiles en kinyarwanda honra la creación viva del país.",
+          "ar": "يكرّم التوثيق الدقيق لنياكارامبي وهوي مع كتب الكينيارواندا الإبداعَ الرواندي الأصيل."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Nyakarambi women *Imigongo* cooperatives, community children's libraries, and *Inanga* youth performers create actively today.",
+          "es": "Cooperativas femeninas Imigongo en Nyakarambi, bibliotecas infantiles y jóvenes músicos Inanga crean hoy.",
+          "ar": "تواصل تعاونيات نساء إيميغونغو في نياكارامبي ومكتبات الأطفال وعازفو إينانغا الشباب العطاء اليوم."
+        },
+        "observedMetric": null,
+        "source": "WHO Rwanda Community Campaigns",
+        "sourceUrl": "https://www.who.int/countries/rwa",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "WHO Rwanda Community Campaigns",
+          "url": "https://www.who.int/countries/rwa",
+          "note": "Communicating clearly in Kinyarwanda across all thirty districts."
+        },
+        {
+          "title": "Meteo Rwanda Community Stations",
+          "url": "https://www.meteorwanda.gov.rw/",
+          "note": "Collaborating with local schools and sector radio across provinces."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Rwanda civic & scholarly review",
+        "es": "Abierto a revisión cívica en Rwanda",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Rwanda"
+      },
+      "status": "review_open"
+    },
+    "world": {
+      "id": "rwa-world",
+      "door": "world",
+      "icon": "lamp",
+      "doorTitle": {
+        "en": "Public Good",
+        "es": "Bien Público",
+        "ar": "الصالح العام"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Umuganda Terraces, Imigongo Art & Kigali Tech",
+        "es": "Terrazas Umuganda, arte Imigongo y tecnología Kigali",
+        "ar": "مدرجات أوموغاندا وفن إيميغونغو وتقنية كيغالي"
+      },
+      "chipTitle": {
+        "en": "Expand radical terraces, Nyungwe & Rugezi marshes",
+        "es": "Ampliar terrazas radicales, selva Nyungwe y Rugezi",
+        "ar": "توسيع المدرجات الجبلية وغابة نيونغوي وأهوار روغيزي"
+      },
+      "title": {
+        "en": "Terraced Hills, Nyungwe Canopy & Rugezi Wetlands: shield",
+        "es": "Colinas aterrazadas, Nyungwe y humedales Rugezi: escudo",
+        "ar": "مدرجات التلال وغابة نيونغوي وأهوار روغيزي: درع المياه"
+      },
+      "summary": {
+        "en": "Land of a Thousand Hills balances contour radical terraces, ancient Nyungwe rainforest, and Rugezi peat marsh holding Nile-Congo divides.",
+        "es": "La Tierra de las Mil Colinas une terrazas radicales, la antigua selva de Nyungwe y turberas Rugezi en la divisoria continental.",
+        "ar": "تجمع أرض الألف تل بين المدرجات الجبلية وغابة نيونغوي العتيقة وأهوار روغيزي التي تحفظ تقسيم المياه."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Bench-terraced hillsides tied to *umuganda* bamboo-and-vetiver riverbank hedges curb mudslides and keep Lake Kivu rivers clean.",
+        "es": "Laderas aterrazadas unidas a setos de bambú y vetiver del umuganda frenan deslaves y mantienen limpios los ríos.",
+        "ar": "تمنع المدرجات المرتبطة بأحزمة الخيزران والنجيل عبر مبادرات أوموغاندا انزلاقَ التربة وتصون نقاء الأنهار."
+      },
+      "shadowTag": "Dependence",
+      "binding": {
+        "primary": "infrastructure",
+        "secondary": "discernment",
+        "dependencyLabel": {
+          "en": "Umuganda bench terraces, Nyungwe canopy & Rugezi highland marsh",
+          "es": "Terrazas en banco umuganda, dosel Nyungwe y humedal Rugezi",
+          "ar": "مدرجات أوموغاندا الجبلية وغابة نيونغوي وأهوار روغيزي"
+        },
+        "safeguardChecklistIdx": 1
+      },
+      "atlasRefs": [
+        "SC-14",
+        "SC-18"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto walks along steep Gicumbi bench terraces lined with lush Napier grass roots holding rainwater calmly inside rich dark soil.",
+          "es": "Toto camina por terrazas escalonadas en Gicumbi bordeadas de pasto napier que infiltra con calma lluvia en suelo oscuro.",
+          "ar": "يمشي توتو على مدرجات غيكومبي الخضراء المحاطة بأعشاب نابير التي تحجز مياه الأمطار بهدوء في التربة الخصبة."
+        },
+        "totoLine": {
+          "en": "Toto: Gicumbi terraces & bamboo hedges stopped silt.",
+          "es": "Toto: Terrazas de Gicumbi y bambú frenaron sedimentos.",
+          "ar": "توتو: أوقفت مدرجات غيكومبي وأحزمة الخيزران الجرف."
+        },
+        "transcript": {
+          "en": "Toto walks along steep Gicumbi bench terraces lined with lush Napier grass roots holding rainwater calmly inside rich dark soil.",
+          "es": "Toto camina por terrazas escalonadas en Gicumbi bordeadas de pasto napier que infiltra con calma lluvia en suelo oscuro.",
+          "ar": "يمشي توتو على مدرجات غيكومبي الخضراء المحاطة بأعشاب نابير التي تحجز مياه الأمطار بهدوء في التربة الخصبة."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Clearing hillside stabilizing hedges or farming steep un-terraced slopes washes volcanic topsoil into rivers during heavy storms.",
+          "es": "Quitar setos estabilizadores o cultivar pendientes sin terrazas arrastra suelo volcánico a los ríos bajo lluvias.",
+          "ar": "يجرف إزالة السياجات الجبلية وزراعة المنحدرات دون مدرجاتٍ التربةَ الخصبة نحو الأنهار أثناء العواصف."
+        },
+        "transcript": {
+          "en": "Clearing hillside stabilizing hedges or farming steep un-terraced slopes washes volcanic topsoil into rivers during heavy storms.",
+          "es": "Quitar setos estabilizadores o cultivar pendientes sin terrazas arrastra suelo volcánico a los ríos bajo lluvias.",
+          "ar": "يجرف إزالة السياجات الجبلية وزراعة المنحدرات دون مدرجاتٍ التربةَ الخصبة نحو الأنهار أثناء العواصف."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How can Rwanda expand hillside radical terraces, Rugezi highland peat conservation, and Virunga-Nyungwe forest buffers?",
+          "es": "¿Cómo amplía Ruanda terrazas radicales serranas, turberas de Rugezi y zonas de amortiguación en Virunga y Nyungwe?",
+          "ar": "كيف توسع رواندا المدرجات الجبلية وحماية أهوار روغيزي وأحزمة غابات فيرونغا ونيونغوي؟"
+        },
+        "transcript": {
+          "en": "How can Rwanda expand hillside radical terraces, Rugezi highland peat conservation, and Virunga-Nyungwe forest buffers?",
+          "es": "¿Cómo amplía Ruanda terrazas radicales serranas, turberas de Rugezi y zonas de amortiguación en Virunga y Nyungwe?",
+          "ar": "كيف توسع رواندا المدرجات الجبلية وحماية أهوار روغيزي وأحزمة غابات فيرونغا ونيونغوي؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Expand *umuganda* hillside radical terraces lined with agroforestry trees, bamboo, and vetiver-grass bunds.",
+              "es": "Ampliar terrazas radicales comunitarias umuganda bordeadas de agroforestería, bambú y vetiver.",
+              "ar": "توسيع المدرجات الجبلية المجتمعية المحاطة بالأشجار والخيزران ونباتات تثبيت التربة."
+            },
+            "light": "Capability",
+            "shadow": "Speed"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Protect Rugezi high-altitude wetlands, Akagera papyrus lakes, and Nyungwe-Gishwati-Mukura forest corridors.",
+              "es": "Proteger humedales de altura en Rugezi, lagos de Akagera y corredores boscosos Nyungwe-Gishwati-Mukura.",
+              "ar": "حماية أهوار روغيزي المرتفعة وبحيرات أكاغيرا وممرات غابات نيونغوي وغيشواتي وموكورا."
+            },
+            "light": "Foresight",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Pair seasonal district storm outlooks at meteorwanda.gov.rw with rural spring-water testing via WHO.",
+              "es": "Unir pronósticos distritales en meteorwanda.gov.rw con vigilancia de manantiales rurales mediante la OMS.",
+              "ar": "ربط توقعات عواصف المناطق في meteorwanda.gov.rw بفحص نقاء الينابيع الريفية بالتعاون مع الصحة."
+            },
+            "light": "Wisdom",
+            "shadow": "Control"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Bench terraces wrapped in bamboo-and-tree hedges paired with Rugezi marshes guard steep hills, crops, and clear rivers together.",
+          "es": "Terrazas escalonadas con setos de bambú y árboles junto al humedal Rugezi cuidan colinas, cosechas y ríos claros.",
+          "ar": "تحفظ المدرجات المزدانة بالخيزران والأشجار مع أهوار روغيزي التلالَ والمحاصيل ونقاء الأنهار معاً."
+        },
+        "actionCardTitle": {
+          "en": "Follow Meteo Rwanda rains & WHO water safety",
+          "es": "Sigue lluvias en meteorwanda.gov.rw y agua OMS",
+          "ar": "تابع أمطار الأرصاد الرواندية وإرشادات المياه"
+        },
+        "actionCardStep": {
+          "en": "Track seasonal rainfall warnings at meteorwanda.gov.rw alongside safe rural water on who.int/countries/rwa.",
+          "es": "Consulta alertas de lluvia en meteorwanda.gov.rw junto a agua rural segura en who.int/countries/rwa.",
+          "ar": "راقب تحذيرات الأمطار في meteorwanda.gov.rw ومياه الريف الآمنة في who.int/countries/rwa."
+        },
+        "pledgeLabel": {
+          "en": "I'll back bench terraces & Nyungwe-Rugezi buffers",
+          "es": "Apoyaré terrazas escalonadas y corredores de Nyungwe-Rugezi",
+          "ar": "سأدعم المدرجات الجبلية وممرات نيونغوي وروغيزي"
+        },
+        "transcript": {
+          "en": "Bench terraces wrapped in bamboo-and-tree hedges paired with Rugezi marshes guard steep hills, crops, and clear rivers together.",
+          "es": "Terrazas escalonadas con setos de bambú y árboles junto al humedal Rugezi cuidan colinas, cosechas y ríos claros.",
+          "ar": "تحفظ المدرجات المزدانة بالخيزران والأشجار مع أهوار روغيزي التلالَ والمحاصيل ونقاء الأنهار معاً."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Monthly *umuganda* watershed-and-terrace work, Rugezi wetland protectors, and Nyungwe community rangers work actively today.",
+          "es": "Jornadas mensuales umuganda de terrazas, protectores del humedal Rugezi y guardas en Nyungwe actúan hoy.",
+          "ar": "تعمل حملات أوموغاندا الشهرية للمدرجات وحماة أهوار روغيزي وحراس غابة نيونغوي بنشاط اليوم."
+        },
+        "observedMetric": null,
+        "source": "Meteo Rwanda Watershed Rain Alerts",
+        "sourceUrl": "https://www.meteorwanda.gov.rw/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "Meteo Rwanda Watershed Rain Alerts",
+          "url": "https://www.meteorwanda.gov.rw/",
+          "note": "Helping hill districts anticipate intense storms above steep catchments."
+        },
+        {
+          "title": "WHO Rwanda Clean Water & Hygiene",
+          "url": "https://www.who.int/countries/rwa",
+          "note": "Supporting safe village springs and climate-ready rural health centers."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Rwanda civic & scholarly review",
+        "es": "Abierto a revisión cívica en Rwanda",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Rwanda"
+      },
+      "status": "review_open"
+    }
+  }
+}

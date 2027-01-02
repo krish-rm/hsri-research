@@ -1,0 +1,971 @@
+{
+  "iso": "IRQ",
+  "countryName": "Iraq",
+  "countryTradition": {
+    "traditionLabel": {
+      "en": "Ahwar Marsh Mudhifs & Tigris Science",
+      "es": "Casas de junco mudhif y ciencia del Tigris",
+      "ar": "مضايف قصب الأهوار وعلوم دجلة والفرات"
+    },
+    "era": "living",
+    "originRegion": {
+      "en": "Iraq",
+      "es": "Irak",
+      "ar": "العراق"
+    },
+    "originNote": {
+      "en": "Iraq weaves UNESCO-listed Ahwar woven-reed Mudhif gathering halls and Mesopotamian water guilds with Ministry of Planning data and WHO health prep.",
+      "es": "Irak une casas comunales mudhif de junco en los pantanos Ahwar con datos del Ministerio de Planificación y salud OMS.",
+      "ar": "يجمع العراق بين مضايف القصب المنسوجة في الأهوار وأعراف الري التاريخية وبين بيانات التخطيط واستعداد الصحة العالمية."
+    },
+    "sources": [
+      {
+        "title": "Iraq Ministry of Planning (MOP)",
+        "url": "https://www.mop.gov.iq/",
+        "note": "Publishing governorate population, water, and regional infrastructure statistics."
+      },
+      {
+        "title": "WHO Iraq Health Overview",
+        "url": "https://www.who.int/countries/irq",
+        "note": "Supporting regional hospitals, heat safety, and safe water testing."
+      }
+    ]
+  },
+  "domains": {
+    "mysteries": {
+      "id": "irq-mysteries",
+      "door": "mysteries",
+      "icon": "chalkboard",
+      "doorTitle": {
+        "en": "Open Problems",
+        "es": "Problemas Abiertos",
+        "ar": "مشكلات مفتوحة"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Ahwar Marsh Mudhifs & Tigris Science",
+        "es": "Casas de junco mudhif y ciencia del Tigris",
+        "ar": "مضايف قصب الأهوار وعلوم دجلة والفرات"
+      },
+      "chipTitle": {
+        "en": "Verify Tigris-Euphrates salinity, heat & stats via MOP & WHO",
+        "es": "Validar salinidad del Tigris-Éufrates, calor y datos en MOP y OMS",
+        "ar": "التحقق من ملوحة دجلة والفرات والحر في التخطيط وWHO"
+      },
+      "title": {
+        "en": "Mesopotamian Basin Physics: river truth first",
+        "es": "Cuenca del Tigris-Éufrates: caudal real medido",
+        "ar": "فيزياء الرافدين: قياس تدفق الأنهار ومالحها بدقة"
+      },
+      "summary": {
+        "en": "Summer Basra-Baghdad temperatures passing 50C, Tigris-Euphrates salinity shifts, and spring flash snowmelt test river communities closely.",
+        "es": "Calores de cincuenta grados entre Basora y Bagdad, salinidad en Shatt al-Arab y deshielos prueban comunidades fluviales.",
+        "ar": "تختبر حرارة الصيف الفائقة وتغيرات ملوحة شط العرب وذوبان الثلوج الربيعي المجتمعاتِ النهرية بقوة."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Regional Coverage (1 of 4 baseline pillars tracked in Iraq); comprehensive empirical readiness scoring awaits testing.",
+        "es": "Cobertura regional (1 de 4 pilares base observados en Irak); la nota empírica integral aguarda evaluación.",
+        "ar": "تغطية إقليمية (ركيزة واحدة من أربع في العراق)؛ والتقييم الشامل ينتظر الدراسة الكاملة."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "discernment",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "Ministry of Planning district logs paired with WHO & bridge gauges",
+          "es": "Registros distritales del Ministerio de Planificación junto a medidores fluviales y OMS",
+          "ar": "سجلات التخطيط الإقليمية مقترنة بمقاييس الأنهار وبيانات الصحة"
+        },
+        "safeguardChecklistIdx": 2
+      },
+      "atlasRefs": [
+        "SC-06",
+        "SC-14"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto checks an official Basra salinity and planning release on mop.gov.iq beside an Ahwar marsh steward testing water clarity.",
+          "es": "Toto coteja un boletín oficial en mop.gov.iq junto a un guardián de los pantanos Ahwar midiendo claridad fluvial.",
+          "ar": "يقارن توتو نشرة تخطيط ومياه رسمية في mop.gov.iq مع قيّم أهوار يفحص صفاء المياه في الميدان."
+        },
+        "totoLine": {
+          "en": "Toto: Planning stats & marsh checks aligned cleanly.",
+          "es": "Toto: Datos oficiales y pantanos coincidieron claro.",
+          "ar": "توتو: تطابقت الإحصاءات الرسمية وفحوصات الأهوار بوضوح."
+        },
+        "transcript": {
+          "en": "Toto checks an official Basra salinity and planning release on mop.gov.iq beside an Ahwar marsh steward testing water clarity.",
+          "es": "Toto coteja un boletín oficial en mop.gov.iq junto a un guardián de los pantanos Ahwar midiendo claridad fluvial.",
+          "ar": "يقارن توتو نشرة تخطيط ومياه رسمية في mop.gov.iq مع قيّم أهوار يفحص صفاء المياه في الميدان."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Rumored dam-release screenshots and recycled dust clips race through phone chats before residents open verified government releases.",
+          "es": "Capturas falsas de embalses y tolvaneras pasadas corren en chats antes de revisar boletines públicos reales.",
+          "ar": "تتداول الدردشات لقطات مفبركة لتصاريف السدود وعواصف قديمة قبل مراجعة النشرات الرسمية الموثوقة."
+        },
+        "transcript": {
+          "en": "Rumored dam-release screenshots and recycled dust clips race through phone chats before residents open verified government releases.",
+          "es": "Capturas falsas de embalses y tolvaneras pasadas corren en chats antes de revisar boletines públicos reales.",
+          "ar": "تتداول الدردشات لقطات مفبركة لتصاريف السدود وعواصف قديمة قبل مراجعة النشرات الرسمية الموثوقة."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do Iraqi water engineers, marsh elders, and health clinics verify river salinity and heatwaves soberly?",
+          "es": "¿Cómo verifican ingenieros hídricos iraquíes, mayores de marismas y clínicas salinidad fluvial y olas de calor?",
+          "ar": "كيف يتحقق مهندسو المياه وشيوخ الأهوار والعيادات في العراق من ملوحة الأنهار وموجات الحر برصانة؟"
+        },
+        "transcript": {
+          "en": "How do Iraqi water engineers, marsh elders, and health clinics verify river salinity and heatwaves soberly?",
+          "es": "¿Cómo verifican ingenieros hídricos iraquíes, mayores de marismas y clínicas salinidad fluvial y olas de calor?",
+          "ar": "كيف يتحقق مهندسو المياه وشيوخ الأهوار والعيادات في العراق من ملوحة الأنهار وموجات الحر برصانة؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Anchor governorate water, housing, and demographic figures openly at mop.gov.iq.",
+              "es": "Sustentar cifras provinciales de agua, vivienda y población en datos abiertos de mop.gov.iq.",
+              "ar": "الاستناد في معطيات المياه والسكن والسكان بالمحافظات إلى البيانات المفتوحة في mop.gov.iq."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Cross-verify clean water safety and clinic heat advisories via who.int/countries/irq.",
+              "es": "Contrastar calidad del agua potable y alertas sanitarias de calor en who.int/countries/irq.",
+              "ar": "مطابقة سلامة مياه الشرب وتنبيهات الحر بالعيادات عبر who.int/countries/irq."
+            },
+            "light": "Wisdom",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Preserve local marsh Mudhif elders and river bridge guards checking Shatt al-Arab salinity.",
+              "es": "Conservar mayores de mudhif y vigilantes locales midiendo salinidad del Shatt al-Arab.",
+              "ar": "صون شيوخ المضايف ومراقبي الجسور لقياس ملوحة شط العرب والأهوار مباشرة."
+            },
+            "light": "Foresight",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Linking Ministry of Planning baselines directly with Shatt al-Arab bridge testers and WHO bulletins stops dam rumors swiftly.",
+          "es": "Unir cifras del Ministerio de Planificación con medidores del Shatt al-Arab y avisos OMS frena rumores de presas.",
+          "ar": "يُوقف الجمع بين بيانات وزارة التخطيط ومقيسي شط العرب ونشرات الصحة شائعاتِ السدود سريعاً."
+        },
+        "actionCardTitle": {
+          "en": "Verify Iraq planning data & WHO health briefs",
+          "es": "Consulta datos oficiales en mop.gov.iq y salud OMS Irak",
+          "ar": "راجع بيانات التخطيط العراقية وإرشادات الصحة العالمية"
+        },
+        "actionCardStep": {
+          "en": "Examine governorate infrastructure baselines at mop.gov.iq alongside clinical water advisories at who.int/countries/irq.",
+          "es": "Revisa bases provinciales en mop.gov.iq junto a avisos clínicos y de agua segura en who.int/countries/irq.",
+          "ar": "استعرض قواعد البنية التحتية بالمحافظات في mop.gov.iq وإرشادات المياه بالعيادات في who.int/countries/irq."
+        },
+        "pledgeLabel": {
+          "en": "I'll verify river & governorate data at primary sources",
+          "es": "Confirmaré datos hídricos y provinciales en fuentes reales",
+          "ar": "سأتحقق من بيانات الأنهار والمحافظات من مصادرها الرسمية"
+        },
+        "transcript": {
+          "en": "Linking Ministry of Planning baselines directly with Shatt al-Arab bridge testers and WHO bulletins stops dam rumors swiftly.",
+          "es": "Unir cifras del Ministerio de Planificación con medidores del Shatt al-Arab y avisos OMS frena rumores de presas.",
+          "ar": "يُوقف الجمع بين بيانات وزارة التخطيط ومقيسي شط العرب ونشرات الصحة شائعاتِ السدود سريعاً."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Iraq Ministry of Planning statistical releases and WHO regional clinic support publish regular provincial baselines today.",
+          "es": "Boletines estadísticos del Ministerio de Planificación y redes clínicas OMS publican hoy bases provinciales activas.",
+          "ar": "تنشر إحصاءات وزارة التخطيط ودعم العيادات الإقليمي مراجع دورية للمحافظات اليوم."
+        },
+        "observedMetric": null,
+        "source": "Ministry of Planning Iraq Data",
+        "sourceUrl": "https://www.mop.gov.iq/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "Ministry of Planning Iraq Data",
+          "url": "https://www.mop.gov.iq/",
+          "note": "Publishing provincial demographic, utility, and water-access reports."
+        },
+        {
+          "title": "WHO Iraq Water & Heat Advisories",
+          "url": "https://www.who.int/countries/irq",
+          "note": "Tracking potable water quality and severe-heat clinical preparedness."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Iraq civic & scholarly review",
+        "es": "Abierto a revisión cívica en Iraq",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Iraq"
+      },
+      "status": "review_open"
+    },
+    "gadgets": {
+      "id": "irq-gadgets",
+      "door": "gadgets",
+      "icon": "pocket",
+      "doorTitle": {
+        "en": "Everyday Technologies",
+        "es": "Tecnologías Cotidianas",
+        "ar": "تقنيات يومية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Ahwar Marsh Mudhifs & Tigris Science",
+        "es": "Casas de junco mudhif y ciencia del Tigris",
+        "ar": "مضايف قصب الأهوار وعلوم دجلة والفرات"
+      },
+      "chipTitle": {
+        "en": "Keep clinic solar backups, Dinar cash, and cooling hubs running",
+        "es": "Respaldo solar en clínicas, dinares IQD y agua fresca sin fallos",
+        "ar": "استمرار الطاقة الشمسية بالعيادات والدينار ومراكز التبريد بثبات"
+      },
+      "title": {
+        "en": "Clinic Solar & Dinar Cash: summer outage peace",
+        "es": "Solar clínico y dinares: calma bajo calor extremo",
+        "ar": "طاقة العيادات والدينار النقدي: استقرار في الحر"
+      },
+      "summary": {
+        "en": "Rapid mobile banking and solar rooftops grow across Baghdad, Erbil, and Basra, while 50C summer cooling loads stress substations.",
+        "es": "Banca móvil y techos solares crecen entre Bagdad, Erbil y Basora — mientras calores de cincuenta grados exigen subestaciones.",
+        "ar": "تنتشر الخدمات الهاتفية والألواح الشمسية عبر المدن — لكن أحمال التبريد في صيف الخمسين مئوية تضغط على المحطات."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Neighborhood generator-plus-solar inverters, Iraqi Dinar notes, offline clinic registers, and chilled-water Sabil kiosks hold daily steadiness.",
+        "es": "Inversores solares vecinales, dinares IQD, registros médicos en papel y quioscos frescos sabil mantienen el pulso diario.",
+        "ar": "تحفظ المحولات الشمسية بالأحياء والدينار النقدي والسجلات الطبية الورقية وأسبلة المياه المبردة استقرار الحياة."
+      },
+      "shadowTag": "Dependence",
+      "binding": {
+        "primary": "t_half",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "Solar-battery clinic cold chains, IQD cash, and neighborhood Sabil hubs",
+          "es": "Frío solar con baterías en clínicas, dinares IQD y fuentes sabil de barrio",
+          "ar": "تبريد اللقاحات الشمسي بالعيادات والدينار النقدي وأسبلة المياه المبردة"
+        },
+        "safeguardChecklistIdx": 0
+      },
+      "atlasRefs": [
+        "SC-19",
+        "SC-20"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto buys chilled water with Dinar notes beside a Najaf neighborhood health center cooling vaccines smoothly off rooftop solar.",
+          "es": "Toto compra agua fresca con dinares en efectivo junto a un centro en Nayaf enfriando vacunas con placas solares.",
+          "ar": "يشتري توتو ماءً مبرداً بأوراق الدينار النقدية بجوار مركز صحي في النجف يحفظ اللقاحات بالطاقة الشمسية."
+        },
+        "totoLine": {
+          "en": "Toto: Solar vaccine fridges & Dinar cash stayed smooth.",
+          "es": "Toto: Frío solar y dinares operaron con calma.",
+          "ar": "توتو: الثلاجات الشمسية والنقد عملا بهدوء."
+        },
+        "transcript": {
+          "en": "Toto buys chilled water with Dinar notes beside a Najaf neighborhood health center cooling vaccines smoothly off rooftop solar.",
+          "es": "Toto compra agua fresca con dinares en efectivo junto a un centro en Nayaf enfriando vacunas con placas solares.",
+          "ar": "يشتري توتو ماءً مبرداً بأوراق الدينار النقدية بجوار مركز صحي في النجف يحفظ اللقاحات بالطاقة الشمسية."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Pure cloud payment gates and unshaded concrete stops fail families whenever midday temperatures overload neighborhood feeders.",
+          "es": "Cajas solo en nube y paradas sin sombra complican compras básicas cuando el calor del mediodía sobrecarga circuitos.",
+          "ar": "تعطل بوابات الدفع السحابية والمحطات المكشوفة الأسر متى أرهق حر الظهيرة الشبكات المحلية."
+        },
+        "transcript": {
+          "en": "Pure cloud payment gates and unshaded concrete stops fail families whenever midday temperatures overload neighborhood feeders.",
+          "es": "Cajas solo en nube y paradas sin sombra complican compras básicas cuando el calor del mediodía sobrecarga circuitos.",
+          "ar": "تعطل بوابات الدفع السحابية والمحطات المكشوفة الأسر متى أرهق حر الظهيرة الشبكات المحلية."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do cities from Mosul and Erbil to Basra keep medicine cold, water clean, and clinics reliable under extreme summer heat?",
+          "es": "¿Cómo mantienen ciudades de Mosul y Erbil a Basora vacunas frías, agua limpia y clínicas firmes bajo calor extremo?",
+          "ar": "كيف تحافظ المدن من الموصل وأربيل إلى البصرة على تبريد الدواء ونظافة المياه والعيادات في الحر القائظ؟"
+        },
+        "transcript": {
+          "en": "How do cities from Mosul and Erbil to Basra keep medicine cold, water clean, and clinics reliable under extreme summer heat?",
+          "es": "¿Cómo mantienen ciudades de Mosul y Erbil a Basora vacunas frías, agua limpia y clínicas firmes bajo calor extremo?",
+          "ar": "كيف تحافظ المدن من الموصل وأربيل إلى البصرة على تبريد الدواء ونظافة المياه والعيادات في الحر القائظ؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Equip primary health centers across every governorate with autonomous solar vaccine storage.",
+              "es": "Dotar centros de salud primaria en cada provincia con almacenamiento solar autónomo.",
+              "ar": "تزويد مراكز الرعاية الصحية الأولية في كل محافظة بتخزين شمسي مستقل."
+            },
+            "light": "Capability",
+            "shadow": "Control"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Preserve Iraqi Dinar banknotes and printed medical-clinic slips alongside mobile wallets.",
+              "es": "Conservar billetes dinares IQD y fichas médicas impresas junto a billeteras móviles.",
+              "ar": "الإبقاء على أوراق الدينار النقدية والملفات الطبية المطبوعة إلى جانب المحافظ الهاتفية."
+            },
+            "light": "Fairness",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Promote shaded public water cooling hubs and battery FM radios before summer waves.",
+              "es": "Promover puntos públicos sombreados de agua fresca y radios a pilas antes del verano.",
+              "ar": "تعزيز نقاط المياه العامة المظللة وأجهزة الراديو بالبطاريات قبل موجات الصيف."
+            },
+            "light": "Foresight",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Rooftop solar clinic batteries paired with shaded neighborhood Sabil water hubs and Dinar cash protect households calmly.",
+          "es": "Baterías solares clínicas junto a fuentes sabil con sombra y efectivo en dinares protegen a las familias con serenidad.",
+          "ar": "تحمي بطاريات العيادات الشمسية مع أسبلة المياه المظللة والدينار النقدي الأسرَ بهدوء."
+        },
+        "actionCardTitle": {
+          "en": "Keep paper health cards & extreme-heat habits ready",
+          "es": "Lleva ficha médica impresa, dinares IQD y agua fresca",
+          "ar": "احتفظ بالبطاقة الطبية المطبوعة والدينار والمياه المبردة"
+        },
+        "actionCardStep": {
+          "en": "Check clinic summer hydration and clean-water guidance at who.int/countries/irq alongside spare clinic battery plans.",
+          "es": "Consulta hidratación estival y agua segura en who.int/countries/irq junto a respaldo eléctrico clínico.",
+          "ar": "راجع إرشادات الترطيب الصيفي وسلامة المياه في who.int/countries/irq مع جاهزية بطاريات العيادات."
+        },
+        "pledgeLabel": {
+          "en": "I'll back autonomous clinic solar & shaded water",
+          "es": "Apoyaré clínicas solares autónomas y agua pública fresca",
+          "ar": "سأدعم الطاقة الشمسية المستقلة للعيادات ومشارب المياه المظللة"
+        },
+        "transcript": {
+          "en": "Rooftop solar clinic batteries paired with shaded neighborhood Sabil water hubs and Dinar cash protect households calmly.",
+          "es": "Baterías solares clínicas junto a fuentes sabil con sombra y efectivo en dinares protegen a las familias con serenidad.",
+          "ar": "تحمي بطاريات العيادات الشمسية مع أسبلة المياه المظللة والدينار النقدي الأسرَ بهدوء."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Widespread residential-clinic solar adoption and community chilled-water hospitality strengthen heat survival today.",
+          "es": "Adopción solar en hogares y clínicas junto a hospitalidad vecinal de agua fresca fortalecen hoy el cuidado diario.",
+          "ar": "يعزّز انتشار الطاقة الشمسية في المنازل والعيادات وتكافل أسبلة المياه المبردة الصمودَ اليومي في الصيف."
+        },
+        "observedMetric": null,
+        "source": "WHO Iraq Clinic Cold-Chain Prep",
+        "sourceUrl": "https://www.who.int/countries/irq",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "WHO Iraq Clinic Cold-Chain Prep",
+          "url": "https://www.who.int/countries/irq",
+          "note": "Backing solar vaccine cooling and primary hospital backups nationwide."
+        },
+        {
+          "title": "MOP Governorate Utility Access",
+          "url": "https://www.mop.gov.iq/",
+          "note": "Monitoring regional potable water and electricity expansion."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Iraq civic & scholarly review",
+        "es": "Abierto a revisión cívica en Iraq",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Iraq"
+      },
+      "status": "review_open"
+    },
+    "epic": {
+      "id": "irq-epic",
+      "door": "epic",
+      "icon": "eye",
+      "doorTitle": {
+        "en": "Transformative Powers",
+        "es": "Poderes Transformadores",
+        "ar": "قدرات تحولية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Ahwar Marsh Mudhifs & Tigris Science",
+        "es": "Casas de junco mudhif y ciencia del Tigris",
+        "ar": "مضايف قصب الأهوار وعلوم دجلة والفرات"
+      },
+      "chipTitle": {
+        "en": "Connect engineering youth, date growers, and reed artisans fairly",
+        "es": "Unir jóvenes ingenieros, datileros y artesanos del junco",
+        "ar": "ربط الشباب الهندسي ومزارعي النخيل وحرفيي القصب بعدالة"
+      },
+      "title": {
+        "en": "Basra Palms & Baghdad Youth: clean-water craft",
+        "es": "Palmeras de Basora y jóvenes: oficio hídrico limpio",
+        "ar": "نخيل البصرة وشباب بغداد: مهارات المياه النظيفة"
+      },
+      "summary": {
+        "en": "Baghdad, Erbil, and Basra university engineers work alongside Shatt al-Arab date farmers, weavers, and urban delivery couriers.",
+        "es": "Ingenieros universitarios de Bagdad, Erbil y Basora conviven con datileros del Shatt al-Arab, artesanos y repartidores.",
+        "ar": "يعمل المهندسون الشباب إلى جانب مزارعي نخيل شط العرب والحرفيين وموصلي الطلبات في المدن."
+      },
+      "honestyLabel": "Possible soon",
+      "honestyNote": {
+        "en": "Regional Coverage (1 of 4 baseline pillars); solar brackish water treatment and plain Arabic-Kurdish appeals uplift towns evenly.",
+        "es": "Cobertura regional (1 de 4 pilares); desalación solar de agua salobre y apelación clara árabe-kurda fortalecen ingresos.",
+        "ar": "تغطية إقليمية (ركيزة واحدة من أربع)؛ وترفع تحلية المياه المالحة بالشمس والطعون الواضحة بالعربية والكردية الدخول."
+      },
+      "shadowTag": "Control",
+      "binding": {
+        "primary": "p8_post_labor",
+        "secondary": "governance",
+        "dependencyLabel": {
+          "en": "Clear Arabic & Kurdish human work review plus solar desalination skills",
+          "es": "Revisión clara en árabe y kurdo más formación en desalación solar agrícola",
+          "ar": "مراجعة بشرية واضحة بالعربية والكردية مع مهارات التحلية الشمسية الزراعية"
+        },
+        "safeguardChecklistIdx": 4
+      },
+      "atlasRefs": [
+        "SC-09",
+        "SC-12"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto watches a Basra farmer cooperative and a Baghdad technician test small solar brackish-water units keeping palm roots sweet.",
+          "es": "Toto ve a una cooperativa en Basora y una técnica de Bagdad probar desaladoras solares limpias para palmerales.",
+          "ar": "يشاهد توتو تعاونية مزارعين في البصرة وفنية من بغداد يختبران وحدة تحلية شمسية تحفظ عذوبة جذور النخيل."
+        },
+        "totoLine": {
+          "en": "Toto: Solar desalination saved Basra date palms.",
+          "es": "Toto: Desalación solar protegió palmas en Basora.",
+          "ar": "توتو: التحلية الشمسية أنعشت نخيل البصرة."
+        },
+        "transcript": {
+          "en": "Toto watches a Basra farmer cooperative and a Baghdad technician test small solar brackish-water units keeping palm roots sweet.",
+          "es": "Toto ve a una cooperativa en Basora y una técnica de Bagdad probar desaladoras solares limpias para palmerales.",
+          "ar": "يشاهد توتو تعاونية مزارعين في البصرة وفنية من بغداد يختبران وحدة تحلية شمسية تحفظ عذوبة جذور النخيل."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Opaque delivery-app freezes and rigid lending filters sideline youth drivers and rural craft guilds without Arabic-Kurdish appeal.",
+          "es": "Bloqueos automáticos de reparto y filtros crediticios cerrados excluyen a jóvenes y talleres sin apelación clara.",
+          "ar": "تُقصي التجميدات الآلية ومرشحات التمويل الجامدة السائقين الشباب والورش الريفية دون مراجعة واضحة."
+        },
+        "transcript": {
+          "en": "Opaque delivery-app freezes and rigid lending filters sideline youth drivers and rural craft guilds without Arabic-Kurdish appeal.",
+          "es": "Bloqueos automáticos de reparto y filtros crediticios cerrados excluyen a jóvenes y talleres sin apelación clara.",
+          "ar": "تُقصي التجميدات الآلية ومرشحات التمويل الجامدة السائقين الشباب والورش الريفية دون مراجعة واضحة."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How can Iraq turn engineering universities and cooperative palm-marsh crafts into clean jobs from Erbil to Basra?",
+          "es": "¿Cómo convierte Irak universidades técnicas y oficios de palmas y marismas en empleos limpios de Erbil a Basora?",
+          "ar": "كيف يحوّل العراق كلياته الهندسية وحرف النخيل والأهوار إلى وظائف نظيفة من أربيل إلى البصرة؟"
+        },
+        "transcript": {
+          "en": "How can Iraq turn engineering universities and cooperative palm-marsh crafts into clean jobs from Erbil to Basra?",
+          "es": "¿Cómo convierte Irak universidades técnicas y oficios de palmas y marismas en empleos limpios de Erbil a Basora?",
+          "ar": "كيف يحوّل العراق كلياته الهندسية وحرف النخيل والأهوار إلى وظائف نظيفة من أربيل إلى البصرة؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Expand vocational solar desalination, drip irrigation, and clean microgrid repair training.",
+              "es": "Ampliar formación práctica en desalación solar, riego por goteo y microrredes limpias.",
+              "ar": "توسيع التدريب المهني في التحلية الشمسية والري بالتنقيط وصيانة الشبكات المصغرة."
+            },
+            "light": "Capability",
+            "shadow": "Power"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Enforce readable Arabic and Kurdish human review inside work apps and small loans.",
+              "es": "Exigir revisión humana clara en árabe y kurdo en aplicaciones laborales y microcréditos.",
+              "ar": "إلزام المراجعة البشرية المكتوبة بالعربية والكردية الواضحة في التطبيقات والقروض."
+            },
+            "light": "Clarity",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Back Basra date-palm and Ahwar reed-craft cooperatives investing in shared solar storage.",
+              "es": "Respaldar cooperativas datileras y del junco ahwar dueñas conjuntas de frío solar.",
+              "ar": "دعم تعاونيات نخيل البصرة وحرف قصب الأهوار لامتلاك التبريد الشمسي المشترك."
+            },
+            "light": "Fairness",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Small-scale solar desalination built by university youths for Basra palm co-ops turns salty water into renewed harvests.",
+          "es": "Desalación solar a pequeña escala creada por jóvenes para cooperativas de Basora transforma salinidad en cosecha viva.",
+          "ar": "تُحوّل وحدات التحلية الشمسية التي يصمّمها الشباب لتعاونيات البصرة المياه المالحة إلى محاصيل متجددة."
+        },
+        "actionCardTitle": {
+          "en": "Explore national planning & skills initiatives",
+          "es": "Explora planificación regional y desarrollo juvenil en MOP",
+          "ar": "استكشف مبادرات التخطيط الوطني وتنمية المهارات في MOP"
+        },
+        "actionCardStep": {
+          "en": "Review regional youth demographic and vocational development metrics transparently at mop.gov.iq.",
+          "es": "Consulta indicadores provinciales juveniles y vocacionales abiertamente en mop.gov.iq.",
+          "ar": "اطلع على مؤشرات الشباب والتدريب الإقليمية بوضوح في mop.gov.iq."
+        },
+        "pledgeLabel": {
+          "en": "I'll support solar palm-water & co-op skills",
+          "es": "Apoyaré desalación solar rural y cooperativas locales",
+          "ar": "سأدعم التحلية الشمسية للمزارع ومهارات التعاونيات"
+        },
+        "transcript": {
+          "en": "Small-scale solar desalination built by university youths for Basra palm co-ops turns salty water into renewed harvests.",
+          "es": "Desalación solar a pequeña escala creada por jóvenes para cooperativas de Basora transforma salinidad en cosecha viva.",
+          "ar": "تُحوّل وحدات التحلية الشمسية التي يصمّمها الشباب لتعاونيات البصرة المياه المالحة إلى محاصيل متجددة."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Possible soon",
+        "reason": {
+          "en": "University engineering graduates, marsh-palm cooperative revival, and solar desalination pilots grow practical skills today.",
+          "es": "Graduados técnicos, cooperativas de palma y marisma y pilotos de desalación solar impulsan hoy oficios reales.",
+          "ar": "تدعم كفاءات الهندسة وإحياء تعاونيات النخيل والأهوار وتجارب التحلية الشمسية المهارات العملية اليوم."
+        },
+        "observedMetric": null,
+        "source": "MOP Regional Youth & Economy Data",
+        "sourceUrl": "https://www.mop.gov.iq/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "MOP Regional Youth & Economy Data",
+          "url": "https://www.mop.gov.iq/",
+          "note": "Publishing provincial labor, education, and cooperative planning priorities."
+        },
+        {
+          "title": "WHO Occupational Safety Support",
+          "url": "https://www.who.int/countries/irq",
+          "note": "Promoting heat-safe standards for agricultural and urban workers."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Iraq civic & scholarly review",
+        "es": "Abierto a revisión cívica en Iraq",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Iraq"
+      },
+      "status": "review_open"
+    },
+    "movie": {
+      "id": "irq-movie",
+      "door": "movie",
+      "icon": "frame",
+      "doorTitle": {
+        "en": "Culture & Creativity",
+        "es": "Cultura y Creatividad",
+        "ar": "الثقافة والإبداع"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Ahwar Marsh Mudhifs & Tigris Science",
+        "es": "Casas de junco mudhif y ciencia del Tigris",
+        "ar": "مضايف قصب الأهوار وعلوم دجلة والفرات"
+      },
+      "chipTitle": {
+        "en": "Honor Mutanabbi Street books, Maqam music, Kurdish, and reed craft",
+        "es": "Honrar libros de Mutanabbi, maqam iraquí, kurdo y arte ahwar",
+        "ar": "تكريم كتب المتنبي والمقام العراقي والتراث الكردي والأهوار"
+      },
+      "title": {
+        "en": "Mutanabbi Press & Maqam: living word & loom",
+        "es": "Calle Mutanabbi y maqam: memoria acreditada",
+        "ar": "شارع المتنبي والمقام: كلمة ولحن موثق النسب"
+      },
+      "summary": {
+        "en": "Iraqi Maqam vocal suites, Friday Mutanabbi Street book stalls, Kurdish-Turkmen-Syriac-Arabic manuscripts, and marsh Mudhifs keep deep roots.",
+        "es": "Suites vocales maqam, puestos de libros en Mutanabbi, manuscritos árabes, kurdos, turcomanos y siríacos guardan raíces.",
+        "ar": "تحفظ مقامات الغناء العراقي ومكتبات شارع المتنبي والمخطوطات العربية والكردية والتركمانية والسريانية جذوراً عريقة."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Regional Coverage (1 of 4 pillars); local library manuscript conservation and named Baghdad-Erbil-Mosul craft guilds guard voices.",
+        "es": "Cobertura regional (1 de 4 pilares); preservar manuscritos locales y citar gremios de Bagdad, Erbil y Mosul protege.",
+        "ar": "تغطية إقليمية (ركيزة واحدة من أربع)؛ ويحفظ صون المخطوطات وتوثيق نقابات المدن التنوع الثقافي من الطمس."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "discernment",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "Offline multilingual manuscript vaults plus named craft town records",
+          "es": "Bóvedas offline multilingües de manuscritos más autoría por ciudad artesana",
+          "ar": "خزائن مخطوطات محلية متعددة اللغات مقترنة بإسناد أسماء مدن الحرفيين"
+        },
+        "safeguardChecklistIdx": 2
+      },
+      "atlasRefs": [
+        "SC-04",
+        "SC-16"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto watches a Baghdad bookbinder repair historic Maqam lyric sheets beside a Nineveh weaver tagging Kurdish and Assyrian textile patterns.",
+          "es": "Toto ve a un encuadernador en Bagdad restaurar partituras maqam junto a una tejedora en Nínive etiquetando diseños reales.",
+          "ar": "يشاهد توتو مجلّد كتب في بغداد يرمّم نوتات المقام بجانب نسّاجة في نينوى توثق أنماطها المحلية بأمانة."
+        },
+        "totoLine": {
+          "en": "Toto: Books & weaves stayed named to cities.",
+          "es": "Toto: Libros y tejidos conservaron nombre urbano.",
+          "ar": "توتو: حفظت الكتب والمنسوجات أسماء مدنها."
+        },
+        "transcript": {
+          "en": "Toto watches a Baghdad bookbinder repair historic Maqam lyric sheets beside a Nineveh weaver tagging Kurdish and Assyrian textile patterns.",
+          "es": "Toto ve a un encuadernador en Bagdad restaurar partituras maqam junto a una tejedora en Nínive etiquetando diseños reales.",
+          "ar": "يشاهد توتو مجلّد كتب في بغداد يرمّم نوتات المقام بجانب نسّاجة في نينوى توثق أنماطها المحلية بأمانة."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Generic audio engines imitate traditional Iraqi Maqam improvisation and copper-inlay patterns without naming masters or communities.",
+          "es": "Motores de audio imitan improvisaciones del maqam y repujados en cobre sin mencionar maestros ni comunidades.",
+          "ar": "تُقلد محركات آلية تقاسيم المقام العراقي ونقوش النحاس دون ذكر الأساتذة أو المجتمعات الأصلية."
+        },
+        "transcript": {
+          "en": "Generic audio engines imitate traditional Iraqi Maqam improvisation and copper-inlay patterns without naming masters or communities.",
+          "es": "Motores de audio imitan improvisaciones del maqam y repujados en cobre sin mencionar maestros ni comunidades.",
+          "ar": "تُقلد محركات آلية تقاسيم المقام العراقي ونقوش النحاس دون ذكر الأساتذة أو المجتمعات الأصلية."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do Baghdad booksellers, Maqam singers, and northern weavers safeguard Iraq's multilingual manuscripts and crafts?",
+          "es": "¿Cómo salvaguardan libreros de Bagdad, cantores de maqam y tejedoras norteñas manuscritos multilingües y oficios?",
+          "ar": "كيف يصون باعة الكتب في بغداد ومغنو المقام والنساجون في الشمال المخطوطات والحرف متعددة اللغات؟"
+        },
+        "transcript": {
+          "en": "How do Baghdad booksellers, Maqam singers, and northern weavers safeguard Iraq's multilingual manuscripts and crafts?",
+          "es": "¿Cómo salvaguardan libreros de Bagdad, cantores de maqam y tejedoras norteñas manuscritos multilingües y oficios?",
+          "ar": "كيف يصون باعة الكتب في بغداد ومغنو المقام والنساجون في الشمال المخطوطات والحرف متعددة اللغات؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Keep mirrored offline libraries of Arabic, Kurdish, Turkmen, and Syriac books and manuscripts.",
+              "es": "Conservar copias espejo offline de libros y manuscritos en árabe, kurdo, turcomano y siríaco.",
+              "ar": "حفظ نسخ مرآوية غير متصلة للكتب والمخطوطات بالعربية والكردية والتركمانية والسريانية."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Require master attribution and royalties for Iraqi Maqam recordings, carpets, and copperwork.",
+              "es": "Exigir crédito autoral y regalías justas en grabaciones maqam, tapices y trabajos en cobre.",
+              "ar": "اشتراط نسبة الأعمال والعوائد لتسجيلات المقام والمنسوجات والمصنوعات النحاسية."
+            },
+            "light": "Fairness",
+            "shadow": "Power"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Connect school youth with living Mudhif reed builders, Safafir coppersmiths, and Maqam elders.",
+              "es": "Vincular escuelas con constructores de mudhif de junco, caldereros safafir y maestros maqam.",
+              "ar": "ربط طلبة المدارس ببنّائي المضايف القصب وصنّاع الصفافير وشيوخ المقام."
+            },
+            "light": "Wisdom",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Friday book-stall culture paired with mirrored manuscripts and master artisan attribution protects diverse voices from Erbil to Basra.",
+          "es": "Cultura librera, manuscritos en espejo y crédito artesanal protegen voces diversas desde Erbil hasta Basora.",
+          "ar": "تحمي ثقافة المكتبات والمخطوطات المحفوظة وإسناد الحرفيين الأصواتَ المتنوعة من أربيل إلى البصرة."
+        },
+        "actionCardTitle": {
+          "en": "Respect Iraqi multilingual books & living craft",
+          "es": "Valora las lenguas vivas, manuscritos y maqam de Irak",
+          "ar": "قدّر الكتب متعددة اللغات والمقام والحرف العراقية"
+        },
+        "actionCardStep": {
+          "en": "Credit exact governorates, craft alleys like Safafir, and living Arabic-Kurdish-Turkmen-Syriac heritage when documenting culture.",
+          "es": "Cita provincias exactas, gremios como Safafir y herencia árabe-kurdo-turcomano-siríaca al difundir historia cultural.",
+          "ar": "اذكر المحافظات وأسواق الحرف مثل الصفافير والتراث المتعدد اللغات بدقة عند التوثيق."
+        },
+        "pledgeLabel": {
+          "en": "I'll credit Iraq's multilingual heritage & masters",
+          "es": "Citaré gremios reales y la diversidad lingüística iraquí",
+          "ar": "سأوثّق التعدد اللغوي والنقابات الحرفية العراقية"
+        },
+        "transcript": {
+          "en": "Friday book-stall culture paired with mirrored manuscripts and master artisan attribution protects diverse voices from Erbil to Basra.",
+          "es": "Cultura librera, manuscritos en espejo y crédito artesanal protegen voces diversas desde Erbil hasta Basora.",
+          "ar": "تحمي ثقافة المكتبات والمخطوطات المحفوظة وإسناد الحرفيين الأصواتَ المتنوعة من أربيل إلى البصرة."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "UNESCO-recognized Iraqi Maqam heritage, traditional Ahwar Mudhif reed architecture, and historic Baghdad book alleys endure today.",
+          "es": "El maqam iraquí reconocido por UNESCO, la arquitectura mudhif y los libreros históricos de Bagdad perduran hoy.",
+          "ar": "تزدهر اليوم تقاليد المقام العراقي وعمارة مضايف القصب وأسواق الكتب العريقة في بغداد."
+        },
+        "observedMetric": null,
+        "source": "MOP Governorate Cultural Assets",
+        "sourceUrl": "https://www.mop.gov.iq/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "MOP Governorate Cultural Assets",
+          "url": "https://www.mop.gov.iq/",
+          "note": "Recording civic heritage towns across northern, central, and southern regions."
+        },
+        {
+          "title": "WHO Cultural Community Dialogue",
+          "url": "https://www.who.int/countries/irq",
+          "note": "Engaging community elders respectfully across diverse governorates."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Iraq civic & scholarly review",
+        "es": "Abierto a revisión cívica en Iraq",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Iraq"
+      },
+      "status": "review_open"
+    },
+    "world": {
+      "id": "irq-world",
+      "door": "world",
+      "icon": "lamp",
+      "doorTitle": {
+        "en": "Public Good",
+        "es": "Bien Público",
+        "ar": "الصالح العام"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Ahwar Marsh Mudhifs & Tigris Science",
+        "es": "Casas de junco mudhif y ciencia del Tigris",
+        "ar": "مضايف قصب الأهوار وعلوم دجلة والفرات"
+      },
+      "chipTitle": {
+        "en": "Restore Ahwar reeds, date palm shade, and dust-storm greenbelts",
+        "es": "Restaurar juncos ahwar, palmerales y cinturones antipolvo",
+        "ar": "استعادة قصب الأهوار وظلال النخيل والأحزمة الخضراء ضد الغبار"
+      },
+      "title": {
+        "en": "Tigris Marsh & Palm Shield: dust to reed lagoon",
+        "es": "Escudo marismas y palmas: polvo a laguna viva",
+        "ar": "درع الأهوار والنخيل: من العاصفة الغبارية إلى الهور الحي"
+      },
+      "summary": {
+        "en": "Severe Tigris-Euphrates low river inflows, marshland drying across Dhi Qar-Maysan, and spring dust storms threaten both air and water.",
+        "es": "Menor caudal del Tigris-Éufrates, desecación en marismas de Di Car-Maysán y tolvaneras primaverales golpean aire y agua.",
+        "ar": "يُهدد تراجع مناسيب دجلة والفرات وجفاف الأهوار في ذي قار وميسان والعواصف الغبارية المياهَ والهواء معاً."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Regional Coverage (1 of 4 pillars); defending Ahwar marsh inflows, native tamarisk-palm greenbelts, and lined canals steadies climate.",
+        "es": "Cobertura regional (1 de 4 pilares); proteger caudales ahwar, cinturones de taray-palma y canales revestidos estabiliza.",
+        "ar": "تغطية إقليمية (ركيزة واحدة من أربع)؛ وتُثبّت حماية تدفق الأهوار وأحزمة الطرفاء والنخيل وتبطين القنوات الاستقرار."
+      },
+      "shadowTag": "Speed",
+      "binding": {
+        "primary": "infrastructure",
+        "secondary": "t_half",
+        "dependencyLabel": {
+          "en": "Ahwar marsh inflow protection plus native palm-tamarisk windbreaks",
+          "es": "Caudales protegidos en marismas ahwar más cortinas nativas de palma y taray",
+          "ar": "حماية واردات الأهوار المائية مقترنة بأحزمة النخيل والطرفاء المقاومة للغبار"
+        },
+        "safeguardChecklistIdx": 1
+      },
+      "atlasRefs": [
+        "SC-14",
+        "SC-25"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto checks a green tamarisk and date-palm dust barrier outside Karbala alongside healthy green reeds inside the southern marshes.",
+          "es": "Toto observa una cortina viva de taray y palmas contra polvo cerca de Kerbala junto a juncos vivos en los pantanos.",
+          "ar": "يفحص توتو حزاماً أخضر من الطرفاء والنخيل يصد الغبار قرب كربلاء بجانب قصب معافى في الأهوار الجنوبية."
+        },
+        "totoLine": {
+          "en": "Toto: Palm belts & reed lagoons calmed dust.",
+          "es": "Toto: Palmeras y juncos ahwar calmaron polvo.",
+          "ar": "توتو: أحزمة النخيل وقصب الأهوار هدّأت الغبار."
+        },
+        "transcript": {
+          "en": "Toto checks a green tamarisk and date-palm dust barrier outside Karbala alongside healthy green reeds inside the southern marshes.",
+          "es": "Toto observa una cortina viva de taray y palmas contra polvo cerca de Kerbala junto a juncos vivos en los pantanos.",
+          "ar": "يفحص توتو حزاماً أخضر من الطرفاء والنخيل يصد الغبار قرب كربلاء بجانب قصب معافى في الأهوار الجنوبية."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Losing outer date-palm orchards around cities or starving Ahwar marshes of seasonal flows turns gentle breezes into blinding dust days.",
+          "es": "Perder cinturones de palmerales periféricos o secar marismas ahwar vuelve cualquier viento en densas tormentas de polvo.",
+          "ar": "يُحوّل فقدان بساتين النخيل المحيطة بالمدن أو جفاف الأهوار الرياحَ الخفيفة إلى عواصف ترابية خانقة."
+        },
+        "transcript": {
+          "en": "Losing outer date-palm orchards around cities or starving Ahwar marshes of seasonal flows turns gentle breezes into blinding dust days.",
+          "es": "Perder cinturones de palmerales periféricos o secar marismas ahwar vuelve cualquier viento en densas tormentas de polvo.",
+          "ar": "يُحوّل فقدان بساتين النخيل المحيطة بالمدن أو جفاف الأهوار الرياحَ الخفيفة إلى عواصف ترابية خانقة."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do Iraqi cities and southern marsh communities trap desert dust while safeguarding rivers from Zagros snowmelt down to Basra?",
+          "es": "¿Cómo atrapan ciudades y pantanos del sur polvo desértico cuidando el agua desde el norte hasta Basora?",
+          "ar": "كيف تحجز المدن العراقية ومجتمعات الأهوار غبار الصحراء مع حماية الأنهار من الشمال حتى البصرة؟"
+        },
+        "transcript": {
+          "en": "How do Iraqi cities and southern marsh communities trap desert dust while safeguarding rivers from Zagros snowmelt down to Basra?",
+          "es": "¿Cómo atrapan ciudades y pantanos del sur polvo desértico cuidando el agua desde el norte hasta Basora?",
+          "ar": "كيف تحجز المدن العراقية ومجتمعات الأهوار غبار الصحراء مع حماية الأنهار من الشمال حتى البصرة؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Restore native date-palm, eucalyptus-free tamarisk, and olive dust-screen belts around cities.",
+              "es": "Restaurar cinturones nativos de palmera datilera, taray y olivo frenando el polvo urbano.",
+              "ar": "استعادة الأحزمة الخضراء المحلية من النخيل والطرفاء والزيتون لصد الغبار حول المدن."
+            },
+            "light": "Foresight",
+            "shadow": "Speed"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Ensure seasonal water allocations keep UNESCO Ahwar reed lagoons alive and buffering floods.",
+              "es": "Garantizar caudales estacionales que mantengan vivas las lagunas de junco ahwar contra sequías.",
+              "ar": "ضمان حصص مائية موسمية تحفظ بحيرات قصب الأهوار حيّة ومصدّةً للفيضانات."
+            },
+            "light": "Capability",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Pair lined water-saving canals with WHO clinic respiratory dust guidance during Shamal waves.",
+              "es": "Unir canales revestidos ahorradores con avisos sanitarios OMS ante olas de polvo shamal.",
+              "ar": "الربط بين تبطين القنوات الموفرة للمياه وإرشادات العيادات وقت موجات الغبار."
+            },
+            "light": "Fairness",
+            "shadow": "Control"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Green date-palm shields encircling cities coupled with flowing Ahwar reed lagoons cool summer air and bind blowing silt cleanly.",
+          "es": "Palmerales rodeando ciudades junto a lagunas vivas ahwar refrescan el aire veraniego y fijan el polvo del desierto.",
+          "ar": "تُبرّد بساتين النخيل المحيطة بالمدن وبحيرات القصب الجارية هواءَ الصيف وتُثبّت الغبار بنظافة."
+        },
+        "actionCardTitle": {
+          "en": "Follow Iraq planning & respiratory dust health prep",
+          "es": "Consulta salud respiratoria ante polvo en OMS y datos MOP",
+          "ar": "تابع إرشادات الغبار في WHO وبيانات التخطيط في MOP"
+        },
+        "actionCardStep": {
+          "en": "Review severe dust-wave health guidance at who.int/countries/irq alongside provincial water restoration plans via mop.gov.iq.",
+          "es": "Consulta salud respiratoria ante tolvaneras en who.int/countries/irq junto a planes hídricos en mop.gov.iq.",
+          "ar": "راجع إرشادات الوقاية التنفسية من الغبار في who.int/countries/irq وخطط ترميم المياه في mop.gov.iq."
+        },
+        "pledgeLabel": {
+          "en": "I'll back Ahwar wetlands & urban palm greenbelts",
+          "es": "Apoyaré humedales ahwar y cinturones de palmeras urbanos",
+          "ar": "سأدعم أهوار الجنوب والأحزمة الخضراء من النخيل"
+        },
+        "transcript": {
+          "en": "Green date-palm shields encircling cities coupled with flowing Ahwar reed lagoons cool summer air and bind blowing silt cleanly.",
+          "es": "Palmerales rodeando ciudades junto a lagunas vivas ahwar refrescan el aire veraniego y fijan el polvo del desierto.",
+          "ar": "تُبرّد بساتين النخيل المحيطة بالمدن وبحيرات القصب الجارية هواءَ الصيف وتُثبّت الغبار بنظافة."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "UNESCO-listed Ahwar Mesopotamian Marshes stewardship, native city palm greenbelt campaigns, and WHO dust-wave readiness operate today.",
+          "es": "Custodia de los pantanos Ahwar, campañas nativas de palmerales y preparación OMS ante polvo operan hoy.",
+          "ar": "تعمل جهود رعاية الأهوار المسجلة دولياً وحملات تشجير النخيل والاستعداد الصحي لموجات الغبار اليوم."
+        },
+        "observedMetric": null,
+        "source": "WHO Dust & Safe Water Care",
+        "sourceUrl": "https://www.who.int/countries/irq",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "WHO Dust & Safe Water Care",
+          "url": "https://www.who.int/countries/irq",
+          "note": "Protecting families during springtime dust storms and heat spikes."
+        },
+        {
+          "title": "MOP Environmental & Water Planning",
+          "url": "https://www.mop.gov.iq/",
+          "note": "Coordinating canal lining and greenbelt water conservation."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Iraq civic & scholarly review",
+        "es": "Abierto a revisión cívica en Iraq",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Iraq"
+      },
+      "status": "review_open"
+    }
+  }
+}

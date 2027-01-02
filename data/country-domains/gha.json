@@ -1,0 +1,976 @@
+{
+  "iso": "GHA",
+  "countryName": "Ghana",
+  "countryTradition": {
+    "traditionLabel": {
+      "en": "Bonwire Kente Looms, Asafo Drum & Cocoa Shade",
+      "es": "Telares kente de Bonwire, tambor y cacao bajo sombra",
+      "ar": "أنوال الكينتي وطبول الأسافو وزراعة الكاكاو المظللة"
+    },
+    "era": "living",
+    "originRegion": {
+      "en": "Ghana",
+      "es": "Ghana",
+      "ar": "غانا"
+    },
+    "originNote": {
+      "en": "Ghana pairs Bonwire Kente loom wisdom, Fante Asafo civic stewardship, and shaded cocoa groves with Ghana Met, Stats Ghana, and WHO.",
+      "es": "Ghana une telares kente de Bonwire, compañías cívicas Asafo y cacao bajo sombra con Meteorología, Estadística y OMS.",
+      "ar": "تجمع غانا براعة أنوال الكينتي في بونوير وفرق الأسافو المدنية وزراعة الكاكاو المظللة مع الأرصاد والإحصاء والصحة."
+    },
+    "sources": [
+      {
+        "title": "Ghana Meteorological Agency (GMet)",
+        "url": "https://www.meteo.gov.gh/",
+        "note": "Issuing seasonal Harmattan, coastal squall, and Volta rainfall warnings."
+      },
+      {
+        "title": "Ghana Statistical Service (GSS)",
+        "url": "https://www.statsghana.gov.gh/",
+        "note": "Publishing regional population, agriculture, solar, and household baselines."
+      },
+      {
+        "title": "WHO Ghana Health Overview",
+        "url": "https://www.who.int/countries/gha",
+        "note": "Supporting CHPS rural health compounds, vaccine cold chains, and water safety."
+      }
+    ]
+  },
+  "domains": {
+    "mysteries": {
+      "id": "gha-mysteries",
+      "door": "mysteries",
+      "icon": "chalkboard",
+      "doorTitle": {
+        "en": "Open Problems",
+        "es": "Problemas Abiertos",
+        "ar": "مشكلات مفتوحة"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Bonwire Kente Looms, Asafo Drum & Cocoa Shade",
+        "es": "Telares kente de Bonwire, tambor y cacao bajo sombra",
+        "ar": "أنوال الكينتي وطبول الأسافو وزراعة الكاكاو المظللة"
+      },
+      "chipTitle": {
+        "en": "Verify Volta floods, Harmattan dust & stats via GMet & GSS",
+        "es": "Validar crecidas del Volta, polvo Harmattan y datos en GMet y GSS",
+        "ar": "التحقق من فيضان فولتا وغبار الهرمتان عبر الأرصاد والإحصاء"
+      },
+      "title": {
+        "en": "Volta Basin & Harmattan Physics: gauges first",
+        "es": "Cuenca del Volta y Harmattan: medidores primero",
+        "ar": "فيزياء حوض فولتا ورياح الهرمتان: القياسات أولاً"
+      },
+      "summary": {
+        "en": "Heavy monsoon squalls down the White Volta and Bagre tributaries alongside dusty northern Harmattan winds require calm local data.",
+        "es": "Tormentas sobre el Volta Blanco y sus afluentes junto al viento polvoriento Harmattan exigen datos fiables.",
+        "ar": "تتطلب عواصف المطر على نهر فولتا الأبيض ورياح الهرمتان المغبرة شمالاً بياناتٍ واضحةً ومفتوحة."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Regional Coverage (2 of 4 baseline pillars tracked in Ghana); comprehensive empirical readiness scoring awaits testing.",
+        "es": "Cobertura regional (2 de 4 pilares base observados en Ghana); la nota empírica integral aguarda evaluación.",
+        "ar": "تغطية إقليمية (ركيزتان من أربع في غانا)؛ والتقييم الشامل ينتظر الدراسة الكاملة."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "discernment",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "GMet seasonal forecasts paired with GSS baselines & CHPS clinics",
+          "es": "Pronósticos de meteo.gov.gh junto a cifras GSS y clínicas CHPS",
+          "ar": "توقعات الأرصاد في meteo.gov.gh مقترنةً بجداول الإحصاء وعيادات CHPS"
+        },
+        "safeguardChecklistIdx": 2
+      },
+      "atlasRefs": [
+        "SC-06",
+        "SC-14"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto checks an onset rainfall table on meteo.gov.gh beside a Tamale radio announcer matching GSS farm region notes cleanly.",
+          "es": "Toto consulta una tabla de lluvias en meteo.gov.gh junto a una locutora en Tamale cotejando datos agrícolas de GSS.",
+          "ar": "يراجع توتو جدول بداية الأمطار في meteo.gov.gh بجانب مذيعة في تامالي تطابق بيانات المزارع مع مكتب الإحصاء."
+        },
+        "totoLine": {
+          "en": "Toto: GMet onset dates & GSS region notes synced.",
+          "es": "Toto: Fechas de lluvia GMet y datos GSS coincidieron.",
+          "ar": "توتو: تطابقت مواعيد الأمطار مع بيانات الإحصاء بوضوح."
+        },
+        "transcript": {
+          "en": "Toto checks an onset rainfall table on meteo.gov.gh beside a Tamale radio announcer matching GSS farm region notes cleanly.",
+          "es": "Toto consulta una tabla de lluvias en meteo.gov.gh junto a una locutora en Tamale cotejando datos agrícolas de GSS.",
+          "ar": "يراجع توتو جدول بداية الأمطار في meteo.gov.gh بجانب مذيعة في تامالي تطابق بيانات المزارع مع مكتب الإحصاء."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Doctored Volta spillway clips and stale Accra flood photos race down phone chats before families verify meteo.gov.gh.",
+          "es": "Videos alterados de aliviaderos del Volta y fotos viejas de Acra corren antes de consultar meteo.gov.gh.",
+          "ar": "تنتشر مقاطع مفيضات السدود المعدلة وصور فيضانات أكرا القديمة قبل التحقق من meteo.gov.gh."
+        },
+        "transcript": {
+          "en": "Doctored Volta spillway clips and stale Accra flood photos race down phone chats before families verify meteo.gov.gh.",
+          "es": "Videos alterados de aliviaderos del Volta y fotos viejas de Acra corren antes de consultar meteo.gov.gh.",
+          "ar": "تنتشر مقاطع مفيضات السدود المعدلة وصور فيضانات أكرا القديمة قبل التحقق من meteo.gov.gh."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do Northern savanna farmers, Volta boatmen, and CHPS nurses verify storm onset and river swells without rumors?",
+          "es": "¿Cómo verifican agricultores del norte, barqueros del Volta y enfermeras CHPS lluvias y crecidas sin rumores?",
+          "ar": "كيف يتحقق مزارعو السافانا وقوارب فولتا وممرضات المراكز الصحية في غانا من الأمطار والسيول بلا شائعات؟"
+        },
+        "transcript": {
+          "en": "How do Northern savanna farmers, Volta boatmen, and CHPS nurses verify storm onset and river swells without rumors?",
+          "es": "¿Cómo verifican agricultores del norte, barqueros del Volta y enfermeras CHPS lluvias y crecidas sin rumores?",
+          "ar": "كيف يتحقق مزارعو السافانا وقوارب فولتا وممرضات المراكز الصحية في غانا من الأمطار والسيول بلا شائعات؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Anchor regional storm warnings, Harmattan dust advisories, and onset dates at meteo.gov.gh.",
+              "es": "Basar alertas de tormenta, polvo Harmattan e inicio de lluvias directamente en meteo.gov.gh.",
+              "ar": "الاستناد في تحذيرات العواصف وغبار الهرمتان ومواسم المطر إلى meteo.gov.gh."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Cross-verify district household, farm, and utility baselines openly at statsghana.gov.gh.",
+              "es": "Contrastar cifras distritales de hogares, cultivos y servicios en statsghana.gov.gh.",
+              "ar": "مطابقة بيانات الأسر والزراعة والخدمات بالمحافظات بشفافية عبر statsghana.gov.gh."
+            },
+            "light": "Wisdom",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Preserve town radio forecasts in Twi, Dagbani, Ewe, and Ga alongside Volta bridge staff gauges.",
+              "es": "Conservar pronósticos radiales locales en twi, dagbani, ewe y ga junto a reglas en puentes.",
+              "ar": "صون النشرات الإذاعية المحلية بالتوي والداغباني والإيوي والغا مع مقاييس جسور فولتا."
+            },
+            "light": "Foresight",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Pairing GMet seasonal bulletins with local-language radio and GSS baselines clears storm confusion across every zone quickly.",
+          "es": "Unir boletines de meteo.gov.gh con radios en lenguas locales y datos GSS disipa dudas pronto.",
+          "ar": "يُنهي ربط نشرات meteo.gov.gh بالإذاعات المحلية وجداول الإحصاء التباسَ العواصف سريعاً."
+        },
+        "actionCardTitle": {
+          "en": "Check Ghana Met alerts & GSS district baselines",
+          "es": "Consulta alertas en meteo.gov.gh y datos en GSS",
+          "ar": "راجع تنبيهات الأرصاد في غانا وإحصاءات GSS"
+        },
+        "actionCardStep": {
+          "en": "Verify rainfall and storm watches at meteo.gov.gh alongside regional tables on statsghana.gov.gh and who.int/countries/gha.",
+          "es": "Verifica lluvias y tormentas en meteo.gov.gh junto a cifras en statsghana.gov.gh y who.int/countries/gha.",
+          "ar": "تحقق من توقعات الأمطار والعواصف في meteo.gov.gh والبيانات في statsghana.gov.gh وwho.int/countries/gha."
+        },
+        "pledgeLabel": {
+          "en": "I'll verify Volta floods & storm onset via GMet",
+          "es": "Confirmaré lluvias y crecidas del Volta en meteo.gov.gh",
+          "ar": "سأتحقق من أمطار وفيضانات فولتا عبر الأرصاد"
+        },
+        "transcript": {
+          "en": "Pairing GMet seasonal bulletins with local-language radio and GSS baselines clears storm confusion across every zone quickly.",
+          "es": "Unir boletines de meteo.gov.gh con radios en lenguas locales y datos GSS disipa dudas pronto.",
+          "ar": "يُنهي ربط نشرات meteo.gov.gh بالإذاعات المحلية وجداول الإحصاء التباسَ العواصف سريعاً."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Continuous GMet synoptic forecasting, GSS census tables, and local CHPS community clinics inform Ghanaian towns today.",
+          "es": "El pronóstico GMet, tablas censales GSS y postas CHPS mantienen informados hoy los distritos.",
+          "ar": "تُسند توقعات الأرصاد المستمرة وتعدادات الإحصاء وعيادات CHPS التخطيطَ اليومي اليوم."
+        },
+        "observedMetric": null,
+        "source": "Ghana Meteorological Agency (GMet)",
+        "sourceUrl": "https://www.meteo.gov.gh/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "Ghana Meteorological Agency (GMet)",
+          "url": "https://www.meteo.gov.gh/",
+          "note": "Issuing seasonal planting onset, Harmattan, and heavy storm bulletins."
+        },
+        {
+          "title": "Ghana Statistical Service (GSS)",
+          "url": "https://www.statsghana.gov.gh/",
+          "note": "Publishing district agricultural, energy, and household access metrics."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Ghana civic & scholarly review",
+        "es": "Abierto a revisión cívica en Ghana",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Ghana"
+      },
+      "status": "review_open"
+    },
+    "gadgets": {
+      "id": "gha-gadgets",
+      "door": "gadgets",
+      "icon": "pocket",
+      "doorTitle": {
+        "en": "Everyday Technologies",
+        "es": "Tecnologías Cotidianas",
+        "ar": "تقنيات يومية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Bonwire Kente Looms, Asafo Drum & Cocoa Shade",
+        "es": "Telares kente de Bonwire, tambor y cacao bajo sombra",
+        "ar": "أنوال الكينتي وطبول الأسافو وزراعة الكاكاو المظللة"
+      },
+      "chipTitle": {
+        "en": "Keep CHPS clinic solar, Cedi cash & earth cooling pots",
+        "es": "Solar en postas CHPS, efectivo Cedi GHS y tinajas frescas",
+        "ar": "بقاء شمسية عيادات CHPS والسيدي النقدي وأواني التبريد الفخارية"
+      },
+      "title": {
+        "en": "CHPS Solar & Cedi Cash: savanna-to-coast calm",
+        "es": "Clínicas solares CHPS y Cedi GHS: calma diaria",
+        "ar": "شمسية عيادات CHPS والسيدي النقدي: ثبات من الساحل للسافانا"
+      },
+      "summary": {
+        "en": "Mobile MoMo leads daily trade from Accra to Kumasi, yet sudden grid dips and rural north feeders rely on local solar backups.",
+        "es": "Pagos móviles MoMo dominan de Acra a Kumasi, aunque cortes de red y aldeas norteñas confían en respaldo solar.",
+        "ar": "تنتشر محافظ MoMo في أكرا وكوماسي، غير أن انقطاع الخطوط وقرى الشمال يعتمدان على الطاقة الشمسية."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Rural CHPS compound solar vaccine fridges, Ghanaian Cedi notes, printed maternal cards, and shaded clay cooling jars hold steady.",
+        "es": "Neveras solares en postas CHPS, billetes Cedi GHS, carnés maternos en papel y tinajas frescas dan firmeza.",
+        "ar": "تحفظ ثلاجات اللقاحات الشمسية بعيادات CHPS وأوراق السيدي والسجلات الورقية وجرار الفخار الباردة الأمان."
+      },
+      "shadowTag": "Dependence",
+      "binding": {
+        "primary": "t_half",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "CHPS clinic solar cold-chains, GHS notes, and clay water cooling jars",
+          "es": "Cadena solar en CHPS, efectivo GHS y cántaros cerámicos refrescantes",
+          "ar": "تبريد شمسي بعيادات CHPS ونقد GHS وجرار فخارية مبردة"
+        },
+        "safeguardChecklistIdx": 0
+      },
+      "atlasRefs": [
+        "SC-19",
+        "SC-20"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto drinks cool filtered water from a shaded clay pot beside crisp Cedi notes in Bolgatanga while the CHPS clinic chills vaccines off solar.",
+          "es": "Toto bebe agua fresca de tinaja con billetes Cedi en Bolgatanga mientras la clínica CHPS enfría vacunas con su solar.",
+          "ar": "يشرب توتو ماءً بارداً من جرة فخارية مدفوعاً بأوراق السيدي في بولغاتانغا فيما تحفظ عيادة CHPS اللقاحات بالطاقة الشمسية."
+        },
+        "totoLine": {
+          "en": "Toto: Solar CHPS clinic & Cedi cash stayed smooth.",
+          "es": "Toto: Solar CHPS y efectivo Cedi operaron sin pausas.",
+          "ar": "توتو: العيادة الشمسية والسيدي النقدي عملا بسلاسة."
+        },
+        "transcript": {
+          "en": "Toto drinks cool filtered water from a shaded clay pot beside crisp Cedi notes in Bolgatanga while the CHPS clinic chills vaccines off solar.",
+          "es": "Toto bebe agua fresca de tinaja con billetes Cedi en Bolgatanga mientras la clínica CHPS enfría vacunas con su solar.",
+          "ar": "يشرب توتو ماءً بارداً من جرة فخارية مدفوعاً بأوراق السيدي في بولغاتانغا فيما تحفظ عيادة CHPS اللقاحات بالطاقة الشمسية."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Pure mobile network stalls halt market MoMo checkouts whenever heavy afternoon storms drop tower power across outer districts.",
+          "es": "Caídas de red móvil detienen cobros MoMo en mercados cuando tormentas vespertinas tumban antenas vecinales.",
+          "ar": "تعطل انقطاعات الشبكة معاملات الدفع الهاتفي في الأسواق متى أسقطت عواصف المساء أبراج الإرسال."
+        },
+        "transcript": {
+          "en": "Pure mobile network stalls halt market MoMo checkouts whenever heavy afternoon storms drop tower power across outer districts.",
+          "es": "Caídas de red móvil detienen cobros MoMo en mercados cuando tormentas vespertinas tumban antenas vecinales.",
+          "ar": "تعطل انقطاعات الشبكة معاملات الدفع الهاتفي في الأسواق متى أسقطت عواصف المساء أبراج الإرسال."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do districts from Upper East to Western coastal fishing towns keep vaccines chilled and markets trading off-grid?",
+          "es": "¿Cómo mantienen distritos del Norte Alto a pueblos pesqueros del oeste vacunas frías y comercio activo sin red?",
+          "ar": "كيف تُبقي المناطق من الشمال الأقصى إلى مدن الصيد الغربية تبريد اللقاحات والأسواق عاملةً دون شبكة؟"
+        },
+        "transcript": {
+          "en": "How do districts from Upper East to Western coastal fishing towns keep vaccines chilled and markets trading off-grid?",
+          "es": "¿Cómo mantienen distritos del Norte Alto a pueblos pesqueros del oeste vacunas frías y comercio activo sin red?",
+          "ar": "كيف تُبقي المناطق من الشمال الأقصى إلى مدن الصيد الغربية تبريد اللقاحات والأسواق عاملةً دون شبكة؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Equip every rural CHPS compound and island clinic with autonomous solar-battery cold chains.",
+              "es": "Dotar cada posta rural CHPS y clínica isleña con cadena de frío solar autónoma.",
+              "ar": "تجهيز كل مركز CHPS ريفي وعيادة جزيرية بسلاسل تبريد شمسية وبطاريات مستقلة."
+            },
+            "light": "Capability",
+            "shadow": "Control"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Keep Ghanaian Cedi banknotes and printed maternal booklets accepted beside mobile money MoMo.",
+              "es": "Mantener billetes Cedi GHS y cartillas maternas impresas aceptadas junto a pagos MoMo.",
+              "ar": "إبقاء أوراق السيدي الغاني النقدية ودفاتر الأمومة الورقية مقبولةً مع الدفع الهاتفي."
+            },
+            "light": "Fairness",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Preserve shaded clay cooling water jars, solar lanterns, and battery community FM sets.",
+              "es": "Conservar tinajas cerámicas sombreadas de agua fresca, linternas solares y radios FM con pilas.",
+              "ar": "صون جرار الماء الفخارية المظللة والمصابيح الشمسية وأجهزة الراديو المجتمعية بالبطاريات."
+            },
+            "light": "Foresight",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Solar-cooled CHPS health compounds alongside Ghanaian Cedi notes and clay water jars anchor both savanna heat and coastal squalls.",
+          "es": "Postas CHPS solares junto a efectivo Cedi GHS y tinajas frescas cuidan sabana calurosa y chubascos.",
+          "ar": "يجمع تبريد عيادات CHPS الشمسي مع السيدي النقدي وجرار الفخار حمايةَ السافانا والساحل."
+        },
+        "actionCardTitle": {
+          "en": "Keep maternal card, Cedi change & clay cooling pot",
+          "es": "Conserva cartilla materna impresa, Cedis GHS y tinaja",
+          "ar": "احتفظ بدفتر الأمومة الورقي والسيدي الفكة وجرة الفخار"
+        },
+        "actionCardStep": {
+          "en": "Check CHPS clinic cold-chain and clean water support at who.int/countries/gha alongside household energy data at statsghana.gov.gh.",
+          "es": "Revisa frío clínico y agua segura en who.int/countries/gha junto a energía doméstica en statsghana.gov.gh.",
+          "ar": "راجع تبريد العيادات والمياه في who.int/countries/gha وإحصاءات الطاقة في statsghana.gov.gh."
+        },
+        "pledgeLabel": {
+          "en": "I'll back autonomous CHPS solar & dual payment access",
+          "es": "Apoyaré solar autónomo CHPS y pagos con efectivo y MoMo",
+          "ar": "سأدعم شمسية عيادات CHPS وتنوع خيارات الدفع"
+        },
+        "transcript": {
+          "en": "Solar-cooled CHPS health compounds alongside Ghanaian Cedi notes and clay water jars anchor both savanna heat and coastal squalls.",
+          "es": "Postas CHPS solares junto a efectivo Cedi GHS y tinajas frescas cuidan sabana calurosa y chubascos.",
+          "ar": "يجمع تبريد عيادات CHPS الشمسي مع السيدي النقدي وجرار الفخار حمايةَ السافانا والساحل."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Community-based Health Planning and Services (CHPS) solar fridges, shea cooling yards, and active cash-plus-MoMo keep towns steady today.",
+          "es": "Neveras solares CHPS y la convivencia práctica entre efectivo GHS y MoMo sostienen hoy cada mercado.",
+          "ar": "تدعم ثلاجات عيادات CHPS الشمسية والتعايش العملي بين النقد والمحافظ الهاتفية الأسواقَ اليوم."
+        },
+        "observedMetric": null,
+        "source": "WHO Ghana CHPS & Cold Chains",
+        "sourceUrl": "https://www.who.int/countries/gha",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "WHO Ghana CHPS & Cold Chains",
+          "url": "https://www.who.int/countries/gha",
+          "note": "Backing rural CHPS vaccine refrigeration and community nurses."
+        },
+        {
+          "title": "Ghana Statistical Service Infrastructure",
+          "url": "https://www.statsghana.gov.gh/",
+          "note": "Tracking regional electricity, solar off-grid, and MoMo-cash usage."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Ghana civic & scholarly review",
+        "es": "Abierto a revisión cívica en Ghana",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Ghana"
+      },
+      "status": "review_open"
+    },
+    "epic": {
+      "id": "gha-epic",
+      "door": "epic",
+      "icon": "eye",
+      "doorTitle": {
+        "en": "Transformative Powers",
+        "es": "Poderes Transformadores",
+        "ar": "قدرات تحولية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Bonwire Kente Looms, Asafo Drum & Cocoa Shade",
+        "es": "Telares kente de Bonwire, tambor y cacao bajo sombra",
+        "ar": "أنوال الكينتي وطبول الأسافو وزراعة الكاكاو المظللة"
+      },
+      "chipTitle": {
+        "en": "Connect Accra youth tech, shea-butter & Bonwire guilds",
+        "es": "Unir código de Acra, manteca karité y tejedores Bonwire",
+        "ar": "ربط شباب التقنية في أكرا وتعاونيات الشيا ونقابة بونوير"
+      },
+      "title": {
+        "en": "Accra Youth Tech & Shea-Kente Co-ops: fair growth",
+        "es": "Tecnología de Acra y gremios karité-kente: alza justa",
+        "ar": "تقنية أكرا وتعاونيات الشيا والكينتي: نمو عادل"
+      },
+      "summary": {
+        "en": "Lively software and hardware hubs in Accra and Kumasi share Ghana with Tamale women shea-butter co-ops, Bolga baskets, and Kente weavers.",
+        "es": "Polos digitales en Acra y Kumasi conviven con cooperativas de karité en Tamale, cestas de Bolga y telares kente.",
+        "ar": "تجاور مراكز البرمجيات في أكرا وكوماسي تعاونيات زبدة الشيا النسائية في تامالي وسلال بولغا ونساجي الكينتي."
+      },
+      "honestyLabel": "Possible soon",
+      "honestyNote": {
+        "en": "Regional Coverage (2 of 4 baseline pillars); clear multi-language human appeals and solar agro-processing lift all 16 regions.",
+        "es": "Cobertura regional (2 de 4 pilares); revisión clara en lenguas locales y proceso agro-solar elevan 16 regiones.",
+        "ar": "تغطية إقليمية (ركيزتان من أربع)؛ وتدعم المراجعة الواضحة باللغات المحلية والتصنيع الشمسي المناطق الست عشرة."
+      },
+      "shadowTag": "Control",
+      "binding": {
+        "primary": "p8_post_labor",
+        "secondary": "governance",
+        "dependencyLabel": {
+          "en": "Clear Twi-Dagbani-Ewe-Ga-English appeals plus solar shea & cocoa skills",
+          "es": "Apelación clara en lenguas locales más proceso solar limpio de karité y cacao",
+          "ar": "مراجعة واضحة بالتوي والداغباني والإيوي والغا مع مهارات الشيا والكاكاو"
+        },
+        "safeguardChecklistIdx": 4
+      },
+      "atlasRefs": [
+        "SC-09",
+        "SC-12"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto watches young Northern technicians calibrate clean solar shea-nut dryers lifting women cooperative earnings while sparing trees.",
+          "es": "Toto ve a jóvenes del norte ajustar secadores solares de karité que elevan ganancias femeninas sin talar leña.",
+          "ar": "يشاهد توتو فنيين شباباً في الشمال يضبطون مجففات شمسية لجوز الشيا ترفع أرباح النساء وتوفر الأشجار."
+        },
+        "totoLine": {
+          "en": "Toto: Solar shea dryers raised earnings & spared groves.",
+          "es": "Toto: Secado solar del karité elevó ingresos y cuidó árboles.",
+          "ar": "توتو: رفعت المجففات الشمسية العوائد وحمت الأشجار."
+        },
+        "transcript": {
+          "en": "Toto watches young Northern technicians calibrate clean solar shea-nut dryers lifting women cooperative earnings while sparing trees.",
+          "es": "Toto ve a jóvenes del norte ajustar secadores solares de karité que elevan ganancias femeninas sin talar leña.",
+          "ar": "يشاهد توتو فنيين شباباً في الشمال يضبطون مجففات شمسية لجوز الشيا ترفع أرباح النساء وتوفر الأشجار."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Opaque delivery-app bans and rigid remote loan filters lock out okada riders and shea collectives without clear local-language review.",
+          "es": "Bloqueos opacos en apps y filtros rígidos excluyen repartidores y colectivos de karité sin apelación local clara.",
+          "ar": "تُقصي الحظورات الآلية ومرشحات القروض الموصلين وتعاونيات الشيا دون مراجعة واضحة باللغات المحلية."
+        },
+        "transcript": {
+          "en": "Opaque delivery-app bans and rigid remote loan filters lock out okada riders and shea collectives without clear local-language review.",
+          "es": "Bloqueos opacos en apps y filtros rígidos excluyen repartidores y colectivos de karité sin apelación local clara.",
+          "ar": "تُقصي الحظورات الآلية ومرشحات القروض الموصلين وتعاونيات الشيا دون مراجعة واضحة باللغات المحلية."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How can Ghana link Accra-Kumasi youth engineering with northern solar shea processing, cocoa drying, and Bolga-Bonwire crafts?",
+          "es": "¿Cómo enlaza Ghana jóvenes ingenieros de Acra y Kumasi con proceso solar de karité, cacao y artesanía local?",
+          "ar": "كيف تربط غانا شباب الهندسة في أكرا وكوماسي بمعالجة الشيا الشمسية وتجفيف الكاكاو وحرف بولغا وبونوير؟"
+        },
+        "transcript": {
+          "en": "How can Ghana link Accra-Kumasi youth engineering with northern solar shea processing, cocoa drying, and Bolga-Bonwire crafts?",
+          "es": "¿Cómo enlaza Ghana jóvenes ingenieros de Acra y Kumasi con proceso solar de karité, cacao y artesanía local?",
+          "ar": "كيف تربط غانا شباب الهندسة في أكرا وكوماسي بمعالجة الشيا الشمسية وتجفيف الكاكاو وحرف بولغا وبونوير؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Expand vocational craft tracks in solar shea-cacao drying, drip irrigation, and solar maintenance.",
+              "es": "Ampliar escuelas técnicas en secado solar de karité-cacao, riego por goteo y mantenimiento solar.",
+              "ar": "توسيع التدريب المهني في التجفيف الشمسي للشيا والكاكاو والري بالتنقيط وصيانة الشمسية."
+            },
+            "light": "Capability",
+            "shadow": "Power"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Mandate readable Twi, Dagbani, Ewe, Ga, and English appeals in gig apps and rural credit.",
+              "es": "Exigir apelación legible en twi, dagbani, ewe, ga e inglés en plataformas laborales y crédito.",
+              "ar": "إلزام مسارات تظلم واضحة بالتوي والداغباني والإيوي والغا والإنجليزية في التطبيقات والقروض."
+            },
+            "light": "Clarity",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Promote Tamale women shea, Bolga basket, and Kente cooperatives with shared open quality ledgers.",
+              "es": "Fomentar cooperativas de karité en Tamale, cestas de Bolga y kente con registros compartidos.",
+              "ar": "دعم تعاونيات نساء الشيا في تامالي وسلال بولغا والكينتي بسجلات جودة مشتركة وشفافة."
+            },
+            "light": "Fairness",
+            "shadow": "Truth"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Readable multi-language labor appeals joined with northern solar shea dryers and Kente guilds anchor dignified growth across regions.",
+          "es": "Apelación clara en lenguas locales junto a secadores solares de karité y gremios kente arraiga prosperidad.",
+          "ar": "يرسّخ الاستئناف الواضح باللغات المحلية مع مجففات الشيا الشمسية ونقابات الكينتي الازدهارَ في الأقاليم."
+        },
+        "actionCardTitle": {
+          "en": "Back local-language appeals & women shea co-ops",
+          "es": "Apoya apelación clara local y cooperativas de karité",
+          "ar": "ادعم وضوح التظلم المحلي وتعاونيات الشيا النسائية"
+        },
+        "actionCardStep": {
+          "en": "Check regional employment and cooperative stats at statsghana.gov.gh with seasonal calendars on meteo.gov.gh.",
+          "es": "Consulta empleo y cooperativas por región en statsghana.gov.gh junto a calendarios en meteo.gov.gh.",
+          "ar": "راجع إحصاءات العمل والتعاونيات في statsghana.gov.gh والتقاويم الموسمية في meteo.gov.gh."
+        },
+        "pledgeLabel": {
+          "en": "I'll back readable local appeals & solar shea guilds",
+          "es": "Apoyaré revisión clara local y gremios solares de karité",
+          "ar": "سأدعم وضوح الاستئناف المحلي وتعاونيات الشيا الشمسية"
+        },
+        "transcript": {
+          "en": "Readable multi-language labor appeals joined with northern solar shea dryers and Kente guilds anchor dignified growth across regions.",
+          "es": "Apelación clara en lenguas locales junto a secadores solares de karité y gremios kente arraiga prosperidad.",
+          "ar": "يرسّخ الاستئناف الواضح باللغات المحلية مع مجففات الشيا الشمسية ونقابات الكينتي الازدهارَ في الأقاليم."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Possible soon",
+        "reason": {
+          "en": "Women-led shea collectives across Northern Ghana, Bonwire-Agotime Kente guilds, and lively urban engineering schools collaborate today.",
+          "es": "Colectivos femeninos de karité en el norte, telares de Bonwire-Agotime y escuelas técnicas colaboran hoy.",
+          "ar": "تتعاون جمعيات نساء الشيا شمالاً ونقابات الكينتي في بونوير وأغوتيمي ومدارس الهندسة بفاعلية اليوم."
+        },
+        "observedMetric": null,
+        "source": "Ghana Statistical Service Workforce",
+        "sourceUrl": "https://www.statsghana.gov.gh/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "Ghana Statistical Service Workforce",
+          "url": "https://www.statsghana.gov.gh/",
+          "note": "Tracking agricultural cooperatives, women enterprises, and youth skills."
+        },
+        {
+          "title": "Ghana Met Agro-Season Bulletins",
+          "url": "https://www.meteo.gov.gh/",
+          "note": "Timing shea-nut harvests and dry-season solar agro-processing."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Ghana civic & scholarly review",
+        "es": "Abierto a revisión cívica en Ghana",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Ghana"
+      },
+      "status": "review_open"
+    },
+    "movie": {
+      "id": "gha-movie",
+      "door": "movie",
+      "icon": "frame",
+      "doorTitle": {
+        "en": "Culture & Creativity",
+        "es": "Cultura y Creatividad",
+        "ar": "الثقافة والإبداع"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Bonwire Kente Looms, Asafo Drum & Cocoa Shade",
+        "es": "Telares kente de Bonwire, tambor y cacao bajo sombra",
+        "ar": "أنوال الكينتي وطبول الأسافو وزراعة الكاكاو المظللة"
+      },
+      "chipTitle": {
+        "en": "Credit Kente weavers, Adinkra stamps & Ananse elders",
+        "es": "Citar tejedores kente, sellos Adinkra y narradores Ananse",
+        "ar": "نسبة نساجي الكينتي ورموز أدينكرا ورواة أنانسي لأهلهم"
+      },
+      "title": {
+        "en": "Kente Geometry, Adinkra & Highlife: guilds honored",
+        "es": "Geometría Kente, Adinkra y Highlife: arte acreditado",
+        "ar": "هندسة الكينتي وأدينكرا والهاي لايف: أصالة موثقة"
+      },
+      "summary": {
+        "en": "Mathematically rich Asante Bonwire and Ewe Agotime Kente weaves unite with Ntonso Adinkra cloth stamps, Highlife brass, and Ananse lore.",
+        "es": "El tejido kente de Bonwire y Agotime se une a estampados Adinkra de Ntonso, música Highlife y relatos Ananse.",
+        "ar": "تتصل أنوال الكينتي الهندسية في بونوير وأغوتيمي بطباعة أدينكرا في نتونسو وموسيقى الهاي لايف وحكايات أنانسي."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Explicit naming of Bonwire-Adanwomase-Agotime weavers, Ntonso stampers, and Ghana's 50+ languages prevents nameless flattening.",
+        "es": "Citar con precisión tejedores de Bonwire-Adanwomase-Agotime, Ntonso y lenguas locales frena copias anónimas.",
+        "ar": "يمنع ذكر نساجي بونوير وأدانووماسي وأغوتيمي وطباعي نتونسو وتنوّع اللغات طمسَ المبدعين في التوليد الآلي."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "governance",
+        "secondary": "discernment",
+        "dependencyLabel": {
+          "en": "Offline multilingual Ghana primers plus named weaver town credits",
+          "es": "Textos locales multilingües junto al crédito exacto por pueblo tejedor",
+          "ar": "مطبوعات متعددة اللغات دون اتصال مع ذكر قرى النسج والصناع"
+        },
+        "safeguardChecklistIdx": 3
+      },
+      "atlasRefs": [
+        "SC-16",
+        "SC-17"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto listens to a Ntonso elder carve calabash Adinkra stamps beside a young weaver naming every Kente proverb weave cleanly.",
+          "es": "Toto ve a un maestro en Ntonso tallar sellos Adinkra de calabaza junto a una tejedora explicando cada proverbio kente.",
+          "ar": "يشاهد توتو شيخاً في نتونسو ينقش أختام أدينكرا على القرع بجانب نساجٍ يوضح حكمة كل نقشة كينتي."
+        },
+        "totoLine": {
+          "en": "Toto: Bonwire, Agotime & Ntonso towns stayed credited.",
+          "es": "Toto: Pueblos de kente y Adinkra mantuvieron crédito.",
+          "ar": "توتو: احتفظت بلدات بونوير وأغوتيمي ونتونسو بالتوثيق."
+        },
+        "transcript": {
+          "en": "Toto listens to a Ntonso elder carve calabash Adinkra stamps beside a young weaver naming every Kente proverb weave cleanly.",
+          "es": "Toto ve a un maestro en Ntonso tallar sellos Adinkra de calabaza junto a una tejedora explicando cada proverbio kente.",
+          "ar": "يشاهد توتو شيخاً في نتونسو ينقش أختام أدينكرا على القرع بجانب نساجٍ يوضح حكمة كل نقشة كينتي."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Automated art and music generators copy sacred Kente proverbs, Adinkra symbols, and Highlife grooves without naming towns or clans.",
+          "es": "Generadores copian proverbios kente, símbolos Adinkra y ritmos Highlife sin nombrar pueblos ni linajes.",
+          "ar": "تنسخ أدوات الرسم والموسيقى أمثال الكينتي ورموز أدينكرا وألحان الهاي لايف دون ذكر القرى أو العشائر."
+        },
+        "transcript": {
+          "en": "Automated art and music generators copy sacred Kente proverbs, Adinkra symbols, and Highlife grooves without naming towns or clans.",
+          "es": "Generadores copian proverbios kente, símbolos Adinkra y ritmos Highlife sin nombrar pueblos ni linajes.",
+          "ar": "تنسخ أدوات الرسم والموسيقى أمثال الكينتي ورموز أدينكرا وألحان الهاي لايف دون ذكر القرى أو العشائر."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How does Ghana guard Asante-Ewe Kente patterns, Ntonso Adinkra stamps, Highlife lineage, and multilingual books openly?",
+          "es": "¿Cómo protege Ghana patrones kente asante-ewe, sellos Adinkra de Ntonso, Highlife y libros multilingües?",
+          "ar": "كيف تصون غانا نقوش كينتي وأختام أدينكرا في نتونسو وموسيقى الهاي لايف والكتب متعددة اللغات مع الإسناد؟"
+        },
+        "transcript": {
+          "en": "How does Ghana guard Asante-Ewe Kente patterns, Ntonso Adinkra stamps, Highlife lineage, and multilingual books openly?",
+          "es": "¿Cómo protege Ghana patrones kente asante-ewe, sellos Adinkra de Ntonso, Highlife y libros multilingües?",
+          "ar": "كيف تصون غانا نقوش كينتي وأختام أدينكرا في نتونسو وموسيقى الهاي لايف والكتب متعددة اللغات مع الإسناد؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Credit the exact village guild—Bonwire, Agotime, Ntonso, Bolgatanga, Sirigu—and pattern name.",
+              "es": "Citar con exactitud gremio aldeano —Bonwire, Agotime, Ntonso, Bolgatanga, Sirigu— y diseño.",
+              "ar": "ذكر النقابة القروية واسم النقش بدقة — بونوير، أغوتيمي، نتونسو، بولغاتانغا، سيريغو."
+            },
+            "light": "Wisdom",
+            "shadow": "Control"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Keep offline Twi, Fante, Ewe, Dagbani, Ga, and English storybooks and proverbs accessible.",
+              "es": "Mantener cuentos y refranes en twi, fante, ewe, dagbani, ga e inglés accesibles sin conexión.",
+              "ar": "حفظ القصص والأمثال بالتوي والفانتي والإيوي والداغباني والغا والإنجليزية دون اتصال."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Preserve town talking-drum circles, Sirigu wall-painting guilds, and school Ananse storytelling.",
+              "es": "Cuidar círculos de tambores parlantes, murales de Sirigu y relatos escolares de Ananse.",
+              "ar": "صون حلقات الطبول الناطقة وجداريات سيريغو النسائية وسرد أنانسي بالمدارس."
+            },
+            "light": "Fairness",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Explicit village guild and proverb naming paired with offline Ghanaian storybooks protects vibrant woven and spoken artistry.",
+          "es": "Citar aldeas y proverbios textiles junto a libros locales sin conexión protege la creación tejida y oral.",
+          "ar": "يحفظ ذكر نقابات القرى وحكم النقوش مع الكتب المحلية المفتوحة إبداعَ النسج والحكي."
+        },
+        "actionCardTitle": {
+          "en": "Credit Kente, Adinkra, Sirigu & Ghana tongues",
+          "es": "Cita pueblos kente, Adinkra, Sirigu y lenguas vivas",
+          "ar": "انسب الكينتي وأدينكرا وسيريغو ولغات غانا لأهلها"
+        },
+        "actionCardStep": {
+          "en": "Explore national linguistic diversity and school literacy data at statsghana.gov.gh alongside community life on who.int/countries/gha.",
+          "es": "Explora diversidad lingüística en statsghana.gov.gh junto a vida comunitaria en who.int/countries/gha.",
+          "ar": "تصفح التنوع اللغوي ومؤشرات القراءة في statsghana.gov.gh والمجتمعات في who.int/countries/gha."
+        },
+        "pledgeLabel": {
+          "en": "I'll credit Ghana's Kente towns & Indigenous scribes",
+          "es": "Citaré pueblos tejedores de kente, Adinkra y narradores",
+          "ar": "سأنسب التراث لبلدات الكينتي وأدينكرا ورواة غانا"
+        },
+        "transcript": {
+          "en": "Explicit village guild and proverb naming paired with offline Ghanaian storybooks protects vibrant woven and spoken artistry.",
+          "es": "Citar aldeas y proverbios textiles junto a libros locales sin conexión protege la creación tejida y oral.",
+          "ar": "يحفظ ذكر نقابات القرى وحكم النقوش مع الكتب المحلية المفتوحة إبداعَ النسج والحكي."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Sirigu women wall-mural cooperatives, Bonwire-Agotime-Ntonso guilds, and vibrant Highlife youth bands thrive nationwide today.",
+          "es": "Cooperativas murales de Sirigu, gremios de Bonwire-Agotime y bandas juveniles Highlife florecen hoy.",
+          "ar": "تزدهر تعاونيات جداريات سيريغو النسائية ونقابات بونوير وأغوتيمي وفرق الهاي لايف اليوم."
+        },
+        "observedMetric": null,
+        "source": "Ghana Statistical Service Languages & Schools",
+        "sourceUrl": "https://www.statsghana.gov.gh/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "Ghana Statistical Service Languages & Schools",
+          "url": "https://www.statsghana.gov.gh/",
+          "note": "Documenting Ghana's diverse regions, languages, and educational centers."
+        },
+        {
+          "title": "WHO Ghana Community Vitality",
+          "url": "https://www.who.int/countries/gha",
+          "note": "Working across diverse Ashanti, Ewe, Mole-Dagbani, and Ga communities."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Ghana civic & scholarly review",
+        "es": "Abierto a revisión cívica en Ghana",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Ghana"
+      },
+      "status": "review_open"
+    },
+    "world": {
+      "id": "gha-world",
+      "door": "world",
+      "icon": "lamp",
+      "doorTitle": {
+        "en": "Public Good",
+        "es": "Bien Público",
+        "ar": "الصالح العام"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Bonwire Kente Looms, Asafo Drum & Cocoa Shade",
+        "es": "Telares kente de Bonwire, tambor y cacao bajo sombra",
+        "ar": "أنوال الكينتي وطبول الأسافو وزراعة الكاكاو المظللة"
+      },
+      "chipTitle": {
+        "en": "Guard cocoa-shade forests, northern shea & Keta lagoons",
+        "es": "Cuidar cacao bajo sombra, karité del norte y laguna Keta",
+        "ar": "حماية غابات الكاكاو المظللة وأشجار الشيا وبحيرات كيتا"
+      },
+      "title": {
+        "en": "Shea Savanna, Kakum & Keta Lagoons: living shield",
+        "es": "Sabana de karité, Kakum y laguna Keta: escudo verde",
+        "ar": "سافانا الشيا وكاكوم وبحيرة كيتا: درع الساحل والغابة"
+      },
+      "summary": {
+        "en": "Northern parkland shea trees, central shade-cacao groves above Kakum, and Keta-Ada coastal mangroves keep Ghana resilient.",
+        "es": "Árboles de karité en sabana, cacao bajo sombra cerca de Kakum y manglares costeros de Keta-Ada dan firmeza.",
+        "ar": "تمنح أشجار الشيا بالشمال وبساتين الكاكاو المظللة قرب كاكوم ومانغروف كيتا-آدا الساحلي البلادَ مناعةً بيئية."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Farmer-managed natural regeneration (FMNR) of native shea-dawadawa trees and coastal lagoon mangroves protect wells and reefs gently.",
+        "es": "Regeneración natural campesina de árboles karité-dawadawa junto a manglares lagunares cuida pozos y costas.",
+        "ar": "يحمي تجدد أشجار الشيا والداواداوا برعاية المزارعين مع مانغروف البحيرات الآبارَ والسواحل."
+      },
+      "shadowTag": "Dependence",
+      "binding": {
+        "primary": "infrastructure",
+        "secondary": "discernment",
+        "dependencyLabel": {
+          "en": "FMNR savanna shea-dawadawa parklands, shade cocoa, and Keta mangroves",
+          "es": "Regeneración natural de karité-dawadawa, cacao sombreado y manglar Keta",
+          "ar": "تجدد أشجار الشيا والداواداوا وظلال الكاكاو ومانغروف كيتا"
+        },
+        "safeguardChecklistIdx": 1
+      },
+      "atlasRefs": [
+        "SC-14",
+        "SC-18"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto walks through Upper West parkland where farmer-protected shea saplings shade rich millet beneath healthy spring wells.",
+          "es": "Toto camina en Alto Oeste donde brotes de karité cuidados por campesinos dan sombra a mijo y pozos sanos.",
+          "ar": "يمشي توتو في أراضي أعالي الغرب حيث تظلل شتلات الشيا التي يرعاها المزارعون محاصيلَ الدخن والآبار."
+        },
+        "totoLine": {
+          "en": "Toto: Farmer-saved shea trees cooled dry farmland.",
+          "es": "Toto: Árboles karité cuidados enfriaron cultivos secos.",
+          "ar": "توتو: لطّفت أشجار الشيا المزروعة برعاية المزارعين المزارع الجافة."
+        },
+        "transcript": {
+          "en": "Toto walks through Upper West parkland where farmer-protected shea saplings shade rich millet beneath healthy spring wells.",
+          "es": "Toto camina en Alto Oeste donde brotes de karité cuidados por campesinos dan sombra a mijo y pozos sanos.",
+          "ar": "يمشي توتو في أراضي أعالي الغرب حيث تظلل شتلات الشيا التي يرعاها المزارعون محاصيلَ الدخن والآبار."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Clearing old savanna shea trees and dredging coastal mangrove spits opens northern soils to erosion and villages to salty tides.",
+          "es": "Talar árboles maduros de karité y manglares costeros expone suelos a erosión y aldeas a marejadas salinas.",
+          "ar": "يعرّض قطع أشجار الشيا المعمرة والمانغروف الساحلي التربةَ للتعرية والقرى للأمواج المالحة."
+        },
+        "transcript": {
+          "en": "Clearing old savanna shea trees and dredging coastal mangrove spits opens northern soils to erosion and villages to salty tides.",
+          "es": "Talar árboles maduros de karité y manglares costeros expone suelos a erosión y aldeas a marejadas salinas.",
+          "ar": "يعرّض قطع أشجار الشيا المعمرة والمانغروف الساحلي التربةَ للتعرية والقرى للأمواج المالحة."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How can Ghana expand farmer-tended shea parklands, shaded cocoa biodiversity, and Volta estuary-Keta mangroves?",
+          "es": "¿Cómo amplía Ghana parques de karité cuidados, cacao diverso bajo sombra y manglares en el estuario del Volta?",
+          "ar": "كيف توسّع غانا بساتين الشيا وتنوع الكاكاو المظلل وأحزمة المانغروف في مصب فولتا وكيتا؟"
+        },
+        "transcript": {
+          "en": "How can Ghana expand farmer-tended shea parklands, shaded cocoa biodiversity, and Volta estuary-Keta mangroves?",
+          "es": "¿Cómo amplía Ghana parques de karité cuidados, cacao diverso bajo sombra y manglares en el estuario del Volta?",
+          "ar": "كيف توسّع غانا بساتين الشيا وتنوع الكاكاو المظلل وأحزمة المانغروف في مصب فولتا وكيتا؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Expand Farmer-Managed Natural Regeneration (FMNR) protecting shea, dawadawa, and baobab saplings.",
+              "es": "Ampliar regeneración natural campesina protegiendo brotes de karité, dawadawa y baobab.",
+              "ar": "توسيع التجدد الطبيعي المدار بالمزارعين لحماية شتلات الشيا والداواداوا والباوباب."
+            },
+            "light": "Foresight",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Plant tall native forest shade above cocoa farms and guard Keta-Songor coastal lagoon mangroves.",
+              "es": "Plantar árboles nativos altos sobre cacao y resguardar manglares en las lagunas de Keta y Songor.",
+              "ar": "زراعة الأشجار المحلية العالية فوق مزارع الكاكاو وحماية مانغروف بحيرتي كيتا وسونغور."
+            },
+            "light": "Capability",
+            "shadow": "Speed"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Share seasonal watershed drought advisories and safe drinking-water checks via GMet & WHO.",
+              "es": "Difundir alertas de sequía de cuenca y pureza de agua potable mediante GMet y OMS.",
+              "ar": "نشر تنبيهات الجفاف وفحوص مياه الشرب بشفافية عبر الأرصاد والصحة."
+            },
+            "light": "Wisdom",
+            "shadow": "Control"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Farmer-protected shea parklands alongside shaded cocoa forests and Keta lagoon mangroves cushion savanna and ocean coasts together.",
+          "es": "Parques campesinos de karité junto a cacao sombreado y manglares de Keta resguardan sabana y costa juntas.",
+          "ar": "يحمي اقتران بساتين الشيا بإدارة المزارعين مع ظلال الكاكاو ومانغروف كيتا السافانا والساحل معاً."
+        },
+        "actionCardTitle": {
+          "en": "Follow GMet climate & community water advisories",
+          "es": "Sigue clima en meteo.gov.gh y agua segura OMS",
+          "ar": "تابع المناخ في الأرصاد ومؤشرات المياه الآمنة"
+        },
+        "actionCardStep": {
+          "en": "Monitor regional rainfall outlooks at meteo.gov.gh alongside housing water stats on statsghana.gov.gh and who.int/countries/gha.",
+          "es": "Consulta lluvias regionales en meteo.gov.gh junto a agua doméstica en statsghana.gov.gh y who.int/countries/gha.",
+          "ar": "راقب توقعات الأمطار في meteo.gov.gh مع إحصاءات المياه في statsghana.gov.gh وwho.int/countries/gha."
+        },
+        "pledgeLabel": {
+          "en": "I'll back farmer shea trees, shade cocoa & mangroves",
+          "es": "Apoyaré regeneración de karité, cacao sombreado y manglares",
+          "ar": "سأدعم تجدد الشيا وظلال الكاكاو والمانغروف الساحلي"
+        },
+        "transcript": {
+          "en": "Farmer-protected shea parklands alongside shaded cocoa forests and Keta lagoon mangroves cushion savanna and ocean coasts together.",
+          "es": "Parques campesinos de karité junto a cacao sombreado y manglares de Keta resguardan sabana y costa juntas.",
+          "ar": "يحمي اقتران بساتين الشيا بإدارة المزارعين مع ظلال الكاكاو ومانغروف كيتا السافانا والساحل معاً."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Northern Ghana FMNR farmer parklands, CREMA community wildlife-forest boards, and Keta mangrove nurseries work effectively today.",
+          "es": "Parques campesinos FMNR del norte, juntas forestales CREMA y viveros en Keta operan con éxito hoy.",
+          "ar": "تعمل بساتين الشيا الشمالية ومجالس غابات CREMA ومشاتل مانغروف كيتا بفاعلية اليوم."
+        },
+        "observedMetric": null,
+        "source": "Ghana Met Climate & Drought Advisories",
+        "sourceUrl": "https://www.meteo.gov.gh/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "Ghana Met Climate & Drought Advisories",
+          "url": "https://www.meteo.gov.gh/",
+          "note": "Issuing seasonal basin moisture guidance for farmers and CREMA boards."
+        },
+        {
+          "title": "WHO Ghana Clean Water & Sanitation",
+          "url": "https://www.who.int/countries/gha",
+          "note": "Backing safe community wells and coastal wetland hygiene."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Ghana civic & scholarly review",
+        "es": "Abierto a revisión cívica en Ghana",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Ghana"
+      },
+      "status": "review_open"
+    }
+  }
+}

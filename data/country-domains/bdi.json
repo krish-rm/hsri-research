@@ -1,0 +1,971 @@
+{
+  "iso": "BDI",
+  "countryName": "Burundi",
+  "countryTradition": {
+    "traditionLabel": {
+      "en": "Gitega Drum Sanctuary, Ngozi Coffee & Tanganyika",
+      "es": "Tambores de Gitega, café de Ngozi y lago Tanganica",
+      "ar": "طبول غيتيغا وبن نغوزي وبحيرة تنجانيقا"
+    },
+    "era": "living",
+    "originRegion": {
+      "en": "Burundi",
+      "es": "Burundi",
+      "ar": "بوروندي"
+    },
+    "originNote": {
+      "en": "Burundi unites Gishora-Gitega royal drum traditions, Ngozi highland coffee hills, and Lake Tanganyika shores with INSBU and WHO.",
+      "es": "Burundi une tambores reales de Gishora-Gitega, cafetales en colinas de Ngozi y orillas del Tanganica con INSBU y OMS.",
+      "ar": "تجمع بوروندي تقاليد طبول غيشورا-غيتيغا التراثية وتلال بن نغوزي وضفاف بحيرة تنجانيقا مع المعهد الإحصائي والصحة."
+    },
+    "sources": [
+      {
+        "title": "INSBU Burundi (Institut National de la Statistique)",
+        "url": "https://www.insbu.bi/",
+        "note": "Publishing national demographic, agricultural, price, and provincial household indicators."
+      },
+      {
+        "title": "WHO Burundi Health Overview",
+        "url": "https://www.who.int/countries/bdi",
+        "note": "Supporting district clinic solar cold chains, Tanganyika lake flood sanitation, and water safety."
+      }
+    ]
+  },
+  "domains": {
+    "mysteries": {
+      "id": "bdi-mysteries",
+      "door": "mysteries",
+      "icon": "chalkboard",
+      "doorTitle": {
+        "en": "Open Problems",
+        "es": "Problemas Abiertos",
+        "ar": "مشكلات مفتوحة"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Gitega Drum Sanctuary, Ngozi Coffee & Tanganyika",
+        "es": "Tambores de Gitega, café de Ngozi y lago Tanganica",
+        "ar": "طبول غيتيغا وبن نغوزي وبحيرة تنجانيقا"
+      },
+      "chipTitle": {
+        "en": "Verify Tanganyika floods, rains & stats via INSBU",
+        "es": "Validar crecidas del Tanganica y cifras vía INSBU",
+        "ar": "التحقق من فيضان بحيرة تنجانيقا والإحصاء عبر INSBU"
+      },
+      "title": {
+        "en": "Lake Tanganyika Surge & Rusizi: shoreline gauges first",
+        "es": "Crecidas del Tanganica y Rusizi: marcas primero",
+        "ar": "ارتفاع منسوب تنجانيقا ونهر روزيزي: القياس أولاً"
+      },
+      "summary": {
+        "en": "Historic Lake Tanganyika level rises along Bujumbura and Rumonge alongside Rusizi floodplain rains demand calm factual tracking.",
+        "es": "Crecidas históricas del lago Tanganica entre Buyumbura y Rumonge junto al valle del Rusizi exigen seguimiento sereno.",
+        "ar": "تستوجب ارتفاعات منسوب بحيرة تنجانيقا قرب بوجومبورا ورومونغي وسيول سهل روزيزي متابعةً ميدانيةً وإحصائية دقيقة."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Regional Coverage (1 of 4 baseline pillars tracked in Burundi); comprehensive empirical readiness awaits testing.",
+        "es": "Cobertura regional (1 de 4 pilares base observados en Burundi); la nota integral aguarda evaluación.",
+        "ar": "تغطية إقليمية (ركيزة واحدة من أربع في بوروندي)؛ والتقييم التجريبي الشامل ينتظر الدراسة الكاملة."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "discernment",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "INSBU official data paired with WHO alerts & lakefront depth markers",
+          "es": "Cifras oficiales insbu.bi junto a avisos OMS y escalas costeras",
+          "ar": "بيانات insbu.bi الرسمية مع تنبيهات الصحة ومقاييس شواطئ البحيرة"
+        },
+        "safeguardChecklistIdx": 2
+      },
+      "atlasRefs": [
+        "SC-06",
+        "SC-14"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto watches a Rumonge harbor monitor pair lake depth posts with insbu.bi tables and clear Kirundi radio flood notes cleanly.",
+          "es": "Toto ve en Rumonge cotejar marcas del lago con tablas en insbu.bi y avisos claros en lengua kirundi por radio.",
+          "ar": "يشاهد توتو مراقباً في رومونغي يطابق علامات منسوب البحيرة مع جداول insbu.bi ونشرات الإذاعة بالكيروندي."
+        },
+        "totoLine": {
+          "en": "Toto: Rumonge depth post & Kirundi bulletin aligned.",
+          "es": "Toto: Marca de Rumonge y radio kirundi coincidieron.",
+          "ar": "توتو: تطابقت علامة رومونغي مع نشرة الكيروندي بوضوح."
+        },
+        "transcript": {
+          "en": "Toto watches a Rumonge harbor monitor pair lake depth posts with insbu.bi tables and clear Kirundi radio flood notes cleanly.",
+          "es": "Toto ve en Rumonge cotejar marcas del lago con tablas en insbu.bi y avisos claros en lengua kirundi por radio.",
+          "ar": "يشاهد توتو مراقباً في رومونغي يطابق علامات منسوب البحيرة مع جداول insbu.bi ونشرات الإذاعة بالكيروندي."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Old Bujumbura shoreline flood clips race through group chats faster than lake port depth checks or official insbu.bi tables.",
+          "es": "Videos viejos de crecidas en Buyumbura circulan antes de comprobar escalas del puerto o tablas oficiales en insbu.bi.",
+          "ar": "تنتشر مقاطع قديمة لغمر شواطئ بوجومبورا عبر الهواتف قبل التحقق من قياسات المرفأ أو insbu.bi."
+        },
+        "transcript": {
+          "en": "Old Bujumbura shoreline flood clips race through group chats faster than lake port depth checks or official insbu.bi tables.",
+          "es": "Videos viejos de crecidas en Buyumbura circulan antes de comprobar escalas del puerto o tablas oficiales en insbu.bi.",
+          "ar": "تنتشر مقاطع قديمة لغمر شواطئ بوجومبورا عبر الهواتف قبل التحقق من قياسات المرفأ أو insbu.bi."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do Rusizi delta growers, Gitega hillside towns, and Rumonge fishing bays confirm floods, prices, and clinic news?",
+          "es": "¿Cómo confirman arroceros del Rusizi, colinas de Gitega y calas de Rumonge crecidas, precios y salud con certeza?",
+          "ar": "كيف يتحقق مزارعو سهل روزيزي وتلال غيتيغا وقرى رومونغي من منسوب البحيرة والأسعار دون إشاعات؟"
+        },
+        "transcript": {
+          "en": "How do Rusizi delta growers, Gitega hillside towns, and Rumonge fishing bays confirm floods, prices, and clinic news?",
+          "es": "¿Cómo confirman arroceros del Rusizi, colinas de Gitega y calas de Rumonge crecidas, precios y salud con certeza?",
+          "ar": "كيف يتحقق مزارعو سهل روزيزي وتلال غيتيغا وقرى رومونغي من منسوب البحيرة والأسعار دون إشاعات؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Anchor demographic, price, agricultural, and household indicators openly at insbu.bi.",
+              "es": "Basar estadísticas oficiales de población, precios agrícolas y hogares directamente en insbu.bi.",
+              "ar": "الاعتماد في بيانات السكان والأسعار والزراعة والأسر مباشرةً على المنصة المفتوحة insbu.bi."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Cross-verify shoreline flood sanitation, malaria safety, and clinic alerts via who.int/countries/bdi.",
+              "es": "Contrastar saneamiento por crecidas, prevención antipalúdica y alertas clínicas mediante who.int/countries/bdi.",
+              "ar": "مطابقة إرشادات السلامة الصحية ومكافحة الملاريا وتنبيهات العيادات عبر who.int/countries/bdi."
+            },
+            "light": "Wisdom",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Preserve town radio bulletins in Kirundi, French, and Kiswahili beside Tanganyika harbor staff gauges.",
+              "es": "Conservar boletines radiales en kirundi, francés y suajili junto a escalas de nivel en puertos del Tanganica.",
+              "ar": "صون النشرات الإذاعية بالكيروندي والفرنسية والسواحيلية بجانب مقاييس مرافئ تنجانيقا."
+            },
+            "light": "Foresight",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Harbor lake-level gauges paired with Kirundi radio and INSBU-WHO updates replace lakeside panic with organized neighborhood care.",
+          "es": "Escalas del lago junto a radio en kirundi y datos INSBU-OMS sustituyen la alarma por prevención vecinal.",
+          "ar": "تستبدل مقاييس البحيرة مع إذاعة الكيروندي وتحديثات المعهد والصحة القلقَ برعايةٍ مجتمعية منظمة."
+        },
+        "actionCardTitle": {
+          "en": "Check INSBU Burundi & WHO health alerts",
+          "es": "Consulta cifras en insbu.bi y avisos OMS",
+          "ar": "راجع جداول INSBU بوروندي وتنبيهات الصحة"
+        },
+        "actionCardStep": {
+          "en": "Verify provincial market and census data at insbu.bi alongside water sanitation updates on who.int/countries/bdi.",
+          "es": "Verifica precios y datos en insbu.bi junto a saneamiento hídrico en who.int/countries/bdi.",
+          "ar": "تحقق من بيانات الأسواق والسكان في insbu.bi ومستجدات المياه الآمنة في who.int/countries/bdi."
+        },
+        "pledgeLabel": {
+          "en": "I'll verify lake levels via INSBU & port gauges",
+          "es": "Validaré niveles del lago vía insbu.bi y puertos",
+          "ar": "سأتحقق من منسوب البحيرة عبر المعهد والمرافئ"
+        },
+        "transcript": {
+          "en": "Harbor lake-level gauges paired with Kirundi radio and INSBU-WHO updates replace lakeside panic with organized neighborhood care.",
+          "es": "Escalas del lago junto a radio en kirundi y datos INSBU-OMS sustituyen la alarma por prevención vecinal.",
+          "ar": "تستبدل مقاييس البحيرة مع إذاعة الكيروندي وتحديثات المعهد والصحة القلقَ برعايةٍ مجتمعية منظمة."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "INSBU provincial statisticians, Lake Tanganyika pier observers, and Kirundi community radio desks report steadily today.",
+          "es": "Estadísticos del INSBU, observadores del Tanganica y emisoras en kirundi informan con constancia hoy.",
+          "ar": "يعمل إحصائيو insbu.bi ومراقبو أرصفة تنجانيقا وإذاعات الكيروندي بانتظام اليوم."
+        },
+        "observedMetric": null,
+        "source": "INSBU Burundi Official Statistics",
+        "sourceUrl": "https://www.insbu.bi/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "INSBU Burundi Official Statistics",
+          "url": "https://www.insbu.bi/",
+          "note": "Publishing national consumer-price, agricultural, and regional indicators."
+        },
+        {
+          "title": "WHO Burundi Shoreline & Clinics",
+          "url": "https://www.who.int/countries/bdi",
+          "note": "Supporting flood hygiene, solar cold chains, and lake-district clinics."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Burundi civic & scholarly review",
+        "es": "Abierto a revisión cívica en Burundi",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Burundi"
+      },
+      "status": "review_open"
+    },
+    "gadgets": {
+      "id": "bdi-gadgets",
+      "door": "gadgets",
+      "icon": "pocket",
+      "doorTitle": {
+        "en": "Everyday Technologies",
+        "es": "Tecnologías Cotidianas",
+        "ar": "تقنيات يومية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Gitega Drum Sanctuary, Ngozi Coffee & Tanganyika",
+        "es": "Tambores de Gitega, café de Ngozi y lago Tanganica",
+        "ar": "طبول غيتيغا وبن نغوزي وبحيرة تنجانيقا"
+      },
+      "chipTitle": {
+        "en": "Keep clinic solar, BIF cash & clean clay water jars",
+        "es": "Solar clínico, efectivo BIF y tinajas de agua segura",
+        "ar": "بقاء شمسية العيادات ونقد الفرنك البوروندي وأواني الماء"
+      },
+      "title": {
+        "en": "Hillside CDS Solar, BIF Notes & Lake Coolers: calm",
+        "es": "Solar en centros CDS, francos BIF y conservación: calma",
+        "ar": "شمسية المراكز الصحية ونقد BIF: ثبات التلال والبحيرة"
+      },
+      "summary": {
+        "en": "Bujumbura and Gitega grow mobile banking steadily, while steep CDS rural clinics and lake villages lean on solar power.",
+        "es": "Buyumbura y Gitega amplían pagos móviles, mientras centros CDS serranos y aldeas costeras confían en energía solar.",
+        "ar": "تتوسع المحافظ في بوجومبورا وغيتيغا، لكن مراكز CDS الجبلية وقرى البحيرة تعتمد على الطاقة الشمسية المستقلة."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Solar-battery CDS health-center fridges, Burundian Franc banknotes, printed clinic cards, and raised drying mats endure outages cleanly.",
+        "es": "Neveras solares en centros CDS, billetes BIF, cartillas impresas y esteras elevadas resisten apagones con firmeza.",
+        "ar": "تصمد ثلاجات مراكز CDS الشمسية وأوراق الفرنك البوروندي BIF وبطاقات التطعيم الورقية ومناصب التجفيف وقت الانقطاع."
+      },
+      "shadowTag": "Dependence",
+      "binding": {
+        "primary": "t_half",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "CDS rural clinic solar chillers, BIF banknotes & drying mats",
+          "es": "Frío solar en centros CDS, billetes BIF y secadores elevados",
+          "ar": "تبريد شمسي بمراكز CDS ونقد BIF ومناصب تجفيف مرتفعة"
+        },
+        "safeguardChecklistIdx": 0
+      },
+      "atlasRefs": [
+        "SC-19",
+        "SC-20"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto watches a clinic nurse in Makamba inspect cold vaccine vials from a solar unit beside crisp BIF market cash and bean racks.",
+          "es": "Toto ve en Makamba revisar vacunas frías en una nevera solar junto a billetes BIF y mesas secas de frijol.",
+          "ar": "يشاهد توتو ممرضةً في ماكامبا تفحص اللقاحات داخل ثلاجةٍ شمسية بجانب أوراق BIF ومناصب تجفيف الفاصوليا."
+        },
+        "totoLine": {
+          "en": "Toto: Solar CDS cooler & BIF cash worked smoothly.",
+          "es": "Toto: Nevera solar CDS y efectivo BIF operaron bien.",
+          "ar": "توتو: ثلاجة CDS الشمسية ونقد الفرنك البوروندي عملا بسلاسة."
+        },
+        "transcript": {
+          "en": "Toto watches a clinic nurse in Makamba inspect cold vaccine vials from a solar unit beside crisp BIF market cash and bean racks.",
+          "es": "Toto ve en Makamba revisar vacunas frías en una nevera solar junto a billetes BIF y mesas secas de frijol.",
+          "ar": "يشاهد توتو ممرضةً في ماكامبا تفحص اللقاحات داخل ثلاجةٍ شمسية بجانب أوراق BIF ومناصب تجفيف الفاصوليا."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Grid-and-fuel hiccups or heavy mountain storms stall app checkouts and uncooled clinic cold chains across Karusi and Cibitoke.",
+          "es": "Fallos eléctricos, escasez de combustible o tormentas frenan cobros en app y cadenas sin respaldo entre Karusi y Cibitoke.",
+          "ar": "تعطل انقطاعات الشبكة والوقود وعواصف الجبال الدفعَ التطبيقي وسلاسل التبريد في كاروسي وتشيبيتوكي."
+        },
+        "transcript": {
+          "en": "Grid-and-fuel hiccups or heavy mountain storms stall app checkouts and uncooled clinic cold chains across Karusi and Cibitoke.",
+          "es": "Fallos eléctricos, escasez de combustible o tormentas frenan cobros en app y cadenas sin respaldo entre Karusi y Cibitoke.",
+          "ar": "تعطل انقطاعات الشبكة والوقود وعواصف الجبال الدفعَ التطبيقي وسلاسل التبريد في كاروسي وتشيبيتوكي."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do Cibitoke mountain clinics, Kirundo lake farms, and Rumonge fisheries keep cold medicine and local markets running?",
+          "es": "¿Cómo mantienen postas de Cibitoke, granjas de Kirundo y pescadores de Rumonge medicinas frías y mercados activos?",
+          "ar": "كيف تحافظ عيادات تشيبيتوكي ومزارع كيروندو وصيادو رومونغي على تبريد الدواء واستمرار الأسواق؟"
+        },
+        "transcript": {
+          "en": "How do Cibitoke mountain clinics, Kirundo lake farms, and Rumonge fisheries keep cold medicine and local markets running?",
+          "es": "¿Cómo mantienen postas de Cibitoke, granjas de Kirundo y pescadores de Rumonge medicinas frías y mercados activos?",
+          "ar": "كيف تحافظ عيادات تشيبيتوكي ومزارع كيروندو وصيادو رومونغي على تبريد الدواء واستمرار الأسواق؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Equip rural CDS health centers and maternal units with autonomous solar-battery vaccine fridges.",
+              "es": "Equipar centros de salud rurales CDS y maternidades con neveras solares de vacunas y batería autónoma.",
+              "ar": "تجهيز المراكز الصحية الريفية CDS وأقسام الأمومة بثلاجات لقاحات شمسية وبطاريات مستقلة."
+            },
+            "light": "Capability",
+            "shadow": "Control"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Keep Burundian Franc (BIF) cash and printed health cards accepted alongside Ecocash and mobile money.",
+              "es": "Mantener billetes de Franco BIF y cartillas médicas impresas aceptados junto a pagos Ecocash y móviles.",
+              "ar": "إبقاء أوراق الفرنك البوروندي BIF وبطاقات الصحة الورقية مقبولةً بجانب المحافظ الهاتفية."
+            },
+            "light": "Fairness",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Promote elevated solar fish-and-cassava mats, insulated clay cooking pots, and hand-crank FM radios.",
+              "es": "Fomentar secadores elevados de pescado y mandioca, ollas cerámicas térmicas y radios FM de dínamo.",
+              "ar": "تعزيز مناصب التجفيف المرتفعة للأسماك والكسافا والقدور الخزفية العازلة وأجهزة الراديو الميكانيكية."
+            },
+            "light": "Foresight",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Solar CDS health cold rooms paired with BIF banknotes and elevated drying racks steady both hill communes and fishing towns.",
+          "es": "Frío solar CDS junto a billetes BIF y secaderos elevados protegen comunas serranas y puertos pesqueros.",
+          "ar": "يحفظ التبريد الشمسي بمراكز CDS مع أوراق BIF ومناصب التجفيف المرتفعة التلالَ وموانئ الصيد معاً."
+        },
+        "actionCardTitle": {
+          "en": "Keep printed card, BIF cash & elevated dryer",
+          "es": "Conserva cartilla impresa, efectivo BIF y secadero alto",
+          "ar": "احتفظ بالبطاقة الورقية ونقد BIF ومنصة التجفيف المرتفعة"
+        },
+        "actionCardStep": {
+          "en": "Check clinic cold-chain coverage at who.int/countries/bdi alongside living conditions on insbu.bi.",
+          "es": "Consulta apoyo clínico en who.int/countries/bdi junto a condiciones domésticas en insbu.bi.",
+          "ar": "راجع تغطية التبريد الصحي في who.int/countries/bdi وأوضاع الأسر في insbu.bi."
+        },
+        "pledgeLabel": {
+          "en": "I'll back autonomous CDS solar & BIF access",
+          "es": "Apoyaré solar clínico CDS y acceso mixto en BIF",
+          "ar": "سأدعم شمسية مراكز CDS وتكامل النقد والهاتف"
+        },
+        "transcript": {
+          "en": "Solar CDS health cold rooms paired with BIF banknotes and elevated drying racks steady both hill communes and fishing towns.",
+          "es": "Frío solar CDS junto a billetes BIF y secaderos elevados protegen comunas serranas y puertos pesqueros.",
+          "ar": "يحفظ التبريد الشمسي بمراكز CDS مع أوراق BIF ومناصب التجفيف المرتفعة التلالَ وموانئ الصيد معاً."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "WHO-backed CDS solar vaccine storage, hillside bean-and-coffee community markets, and solar *ndagala* drying operate today.",
+          "es": "Neveras solares CDS respaldadas por la OMS, ferias en colinas y secado solar de pescado ndagala funcionan hoy.",
+          "ar": "تعمل ثلاجات اللقاحات الشمسية بمراكز CDS وأسواق التلال ومجففات أسماك الندغالا الشمسية يومياً."
+        },
+        "observedMetric": null,
+        "source": "WHO Burundi Clinic Cold Chains",
+        "sourceUrl": "https://www.who.int/countries/bdi",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "WHO Burundi Clinic Cold Chains",
+          "url": "https://www.who.int/countries/bdi",
+          "note": "Maintaining rural CDS clinic solar vaccine fridges across provinces."
+        },
+        {
+          "title": "INSBU Burundi Living Standards",
+          "url": "https://www.insbu.bi/",
+          "note": "Tracking rural access to lighting, agricultural tools, and markets."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Burundi civic & scholarly review",
+        "es": "Abierto a revisión cívica en Burundi",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Burundi"
+      },
+      "status": "review_open"
+    },
+    "epic": {
+      "id": "bdi-epic",
+      "door": "epic",
+      "icon": "eye",
+      "doorTitle": {
+        "en": "Transformative Powers",
+        "es": "Poderes Transformadores",
+        "ar": "قدرات تحولية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Gitega Drum Sanctuary, Ngozi Coffee & Tanganyika",
+        "es": "Tambores de Gitega, café de Ngozi y lago Tanganica",
+        "ar": "طبول غيتيغا وبن نغوزي وبحيرة تنجانيقا"
+      },
+      "chipTitle": {
+        "en": "Link Ngozi coffee hills, Tanganyika fish & youth",
+        "es": "Unir cafetales de Ngozi, pesca del Tanganica y jóvenes",
+        "ar": "ربط مزارع بن نغوزي ومصايد تنجانيقا وشباب الصيانة"
+      },
+      "title": {
+        "en": "Ngozi Arabica Co-ops, Ndagala Solar & Youth: lift",
+        "es": "Café arábica de Ngozi, secado solar y juventud: alza",
+        "ar": "تعاونيات بن نغوزي وتجفيف الندغالا والشباب: نمو"
+      },
+      "summary": {
+        "en": "Ngozi and Kayanza smallholder Bourbon Arabica growers join Lake Tanganyika *ndagala* fisherwomen and Bujumbura youth technicians.",
+        "es": "Cafetaleros de Bourbon arábica en Ngozi y Kayanza se unen a pescadoras del lago Tanganica y técnicos de Buyumbura.",
+        "ar": "تلتقي تعاونيات صغار مزارعي قهوة بوربون في نغوزي وكايانزا بصيادات الندغالا ببحيرة تنجانيقا وتقنيي بوجومبورا الشباب."
+      },
+      "honestyLabel": "Possible soon",
+      "honestyNote": {
+        "en": "Regional Coverage (1 of 4 baseline pillars); clear Kirundi credit terms and clean solar processing boost family returns.",
+        "es": "Cobertura regional (1 de 4 pilares); condiciones claras en kirundi y proceso solar limpio elevan ingresos.",
+        "ar": "تغطية إقليمية (ركيزة واحدة من أربع)؛ وتدعم شروط القروض الواضحة بالكيروندي والتجفيف الشمسي دخلَ الأسر."
+      },
+      "shadowTag": "Control",
+      "binding": {
+        "primary": "p8_post_labor",
+        "secondary": "governance",
+        "dependencyLabel": {
+          "en": "Clear Kirundi-French-Kiswahili terms plus solar coffee & fish racks",
+          "es": "Condiciones claras en kirundi, francés y suajili más café y pesca solar",
+          "ar": "شروط واضحة بالكيروندي والفرنسية والسواحيلية مع مهارات القهوة والأسماك الشمسية"
+        },
+        "safeguardChecklistIdx": 4
+      },
+      "atlasRefs": [
+        "SC-09",
+        "SC-12"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto watches a Kayanza women's washing station weigh ripe red coffee cherries with crisp Kirundi scale slips and drying tables.",
+          "es": "Toto ve en Kayanza a una estación femenina pesar cerezas maduras con boletas claras en kirundi y mesas secas.",
+          "ar": "يشاهد توتو محطةً نسائية في كايانزا تزن حبوب القهوة الحمراء بوصولاتٍ واضحة بالكيروندي ومناضد تجفيفٍ مرتفعة."
+        },
+        "totoLine": {
+          "en": "Toto: Clear Kayanza slips rewarded women coffee care.",
+          "es": "Toto: Boletas claras en Kayanza premiaron cuidado femenino.",
+          "ar": "توتو: حفظت الوصولات الواضحة في كايانزا تعب المزارعات."
+        },
+        "transcript": {
+          "en": "Toto watches a Kayanza women's washing station weigh ripe red coffee cherries with crisp Kirundi scale slips and drying tables.",
+          "es": "Toto ve en Kayanza a una estación femenina pesar cerezas maduras con boletas claras en kirundi y mesas secas.",
+          "ar": "يشاهد توتو محطةً نسائية في كايانزا تزن حبوب القهوة الحمراء بوصولاتٍ واضحة بالكيروندي ومناضد تجفيفٍ مرتفعة."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Rigid digital loan rejections and opaque wholesale deductions leave hillside coffee growers and Rumonge fish-dryers without appeal.",
+          "es": "Rechazos automáticos de crédito y descuentos opacos dejan fuera a cafetaleros y secadoras sin apelación clara.",
+          "ar": "يُقصي رفض القروض الآلي والحسومات الغامضة مزارعي القهوة ومجففات الأسماك دون تظلمٍ واضح بالكيروندي."
+        },
+        "transcript": {
+          "en": "Rigid digital loan rejections and opaque wholesale deductions leave hillside coffee growers and Rumonge fish-dryers without appeal.",
+          "es": "Rechazos automáticos de crédito y descuentos opacos dejan fuera a cafetaleros y secadoras sin apelación clara.",
+          "ar": "يُقصي رفض القروض الآلي والحسومات الغامضة مزارعي القهوة ومجففات الأسماك دون تظلمٍ واضح بالكيروندي."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How can Burundi join Bujumbura youth repair talent with Ngozi-Kayanza women coffee stations, Rumonge fish racks, and fair credit?",
+          "es": "¿Cómo une Burundi talento juvenil de Buyumbura con café de Ngozi-Kayanza, pesca en Rumonge y crédito claro?",
+          "ar": "كيف تربط بوروندي مهارات شباب بوجومبورا بمحطات قهوة نغوزي وكايانزا ومجففات رومونغي وقروض واضحة؟"
+        },
+        "transcript": {
+          "en": "How can Burundi join Bujumbura youth repair talent with Ngozi-Kayanza women coffee stations, Rumonge fish racks, and fair credit?",
+          "es": "¿Cómo une Burundi talento juvenil de Buyumbura con café de Ngozi-Kayanza, pesca en Rumonge y crédito claro?",
+          "ar": "كيف تربط بوروندي مهارات شباب بوجومبورا بمحطات قهوة نغوزي وكايانزا ومجففات رومونغي وقروض واضحة؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Expand vocational skills in clean solar coffee-bean and *ndagala* fish drying, irrigation pumps, and repair.",
+              "es": "Ampliar escuelas técnicas en secado solar limpio de café y pescado ndagala, riego y reparación.",
+              "ar": "توسيع التدريب المهني في التجفيف الشمسي النظيف للبن وأسماك الندغالا والري والصيانة."
+            },
+            "light": "Capability",
+            "shadow": "Power"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Require readable Kirundi, French, and Kiswahili explanations in co-op loans, mobile money, and fee slips.",
+              "es": "Exigir explicación legible en kirundi, francés y suajili en créditos cooperativos y pagos móviles.",
+              "ar": "إلزام شروح مقروءة بالكيروندي والفرنسية والسواحيلية في قروض التعاونيات والتطبيقات المالية."
+            },
+            "light": "Clarity",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Back women *ndagala* fish-processing, Ngozi Bourbon coffee, and Kirundo honey co-ops with open scales.",
+              "es": "Respaldar cooperativas femeninas de pescado ndagala, café de Ngozi y miel de Kirundo con precios abiertos.",
+              "ar": "دعم تعاونيات النساء في أسماك الندغالا وبن نغوزي وعسل كيروندو بموازين وأسعارٍ شفافة."
+            },
+            "light": "Fairness",
+            "shadow": "Truth"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Clean solar racks joined with Kirundi-clear co-op receipts return steady coffee and fishery rewards to hillside and lake towns.",
+          "es": "Secaderos solares limpios junto a recibos claros en kirundi devuelven ingresos estables a colinas y riberas.",
+          "ar": "يعيد اقتران مجففات الشمس النظيفة بوصولات الكيروندي الشفافة عائدَ القهوة والمصايد إلى التلال والضفاف."
+        },
+        "actionCardTitle": {
+          "en": "Back Kirundi-clear receipts & solar drying co-ops",
+          "es": "Apoya recibos claros en kirundi y secaderos solares",
+          "ar": "ادعم الوصولات الواضحة بالكيروندي وتعاونيات التجفيف"
+        },
+        "actionCardStep": {
+          "en": "Check agricultural output, coffee-tea prices, and rural employment at insbu.bi alongside community support on who.int/countries/bdi.",
+          "es": "Consulta cultivos, precios y empleo rural en insbu.bi junto a comunidad en who.int/countries/bdi.",
+          "ar": "راجع الإنتاج الزراعي وأسعار القهوة والعمل الريفي في insbu.bi والتواصل الصحي في who.int/countries/bdi."
+        },
+        "pledgeLabel": {
+          "en": "I'll back Kayanza coffee slips & clear Kirundi credit",
+          "es": "Apoyaré boletas claras en Kayanza y crédito en kirundi",
+          "ar": "سأدعم شفافية قهوة كايانزا ووضوح قروض الكيروندي"
+        },
+        "transcript": {
+          "en": "Clean solar racks joined with Kirundi-clear co-op receipts return steady coffee and fishery rewards to hillside and lake towns.",
+          "es": "Secaderos solares limpios junto a recibos claros en kirundi devuelven ingresos estables a colinas y riberas.",
+          "ar": "يعيد اقتران مجففات الشمس النظيفة بوصولات الكيروندي الشفافة عائدَ القهوة والمصايد إلى التلال والضفاف."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Possible soon",
+        "reason": {
+          "en": "Ngozi-Kayanza coffee cooperative washing stations, Rumonge women *ndagala* dryers, and Bujumbura vocational shops work today.",
+          "es": "Estaciones cooperativas de café en Ngozi-Kayanza, secadoras de ndagala y talleres juveniles trabajan hoy.",
+          "ar": "تعمل محطات غسل البن في نغوزي وكايانزا وتعاونيات نساء الندغالا ومشاغل بوجومبورا بنشاط اليوم."
+        },
+        "observedMetric": null,
+        "source": "INSBU Burundi Agriculture & Prices",
+        "sourceUrl": "https://www.insbu.bi/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "INSBU Burundi Agriculture & Prices",
+          "url": "https://www.insbu.bi/",
+          "note": "Tracking provincial coffee, bean, banana yields, and household markets."
+        },
+        {
+          "title": "WHO Burundi Women & Community",
+          "url": "https://www.who.int/countries/bdi",
+          "note": "Working alongside rural hill collectives and lakeside associations."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Burundi civic & scholarly review",
+        "es": "Abierto a revisión cívica en Burundi",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Burundi"
+      },
+      "status": "review_open"
+    },
+    "movie": {
+      "id": "bdi-movie",
+      "door": "movie",
+      "icon": "frame",
+      "doorTitle": {
+        "en": "Culture & Creativity",
+        "es": "Cultura y Creatividad",
+        "ar": "الثقافة والإبداع"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Gitega Drum Sanctuary, Ngozi Coffee & Tanganyika",
+        "es": "Tambores de Gitega, café de Ngozi y lago Tanganica",
+        "ar": "طبول غيتيغا وبن نغوزي وبحيرة تنجانيقا"
+      },
+      "chipTitle": {
+        "en": "Credit Gishora drums, *umuduri* bow & Kirundi",
+        "es": "Citar tambores de Gishora, arco umuduri y kirundi",
+        "ar": "نسبة طبول غيشورا وقوس أومودوري ولغة الكيروندي لأهلها"
+      },
+      "title": {
+        "en": "Gishora Drums, *Umuduri* Bows & Kirundi Proverbs: honored",
+        "es": "Tambores de Gishora, arco umuduri y proverbios kirundi: cita",
+        "ar": "طبول غيشورا وأمثال الكيروندي وقوس أومودوري: توثيق"
+      },
+      "summary": {
+        "en": "UNESCO-honored Gishora and Gitega ritual drums (*Ingoma*), single-string *umuduri* musical bows, and rich Kirundi *imigani* unite.",
+        "es": "Tambores rituales Ingoma de Gishora y Gitega, arcos musicales umuduri y proverbios kirundi imigani unen las colinas.",
+        "ar": "تجمع طبول إينغوما التراثية في غيشورا وغيتيغا وأقواس أومودوري وأمثال إيميغاني بالكيروندي أبناء التلال والضفاف."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Explicit naming of Gishora-Gitega *abatimbo* drum lineages, *umuduri* bards, and Kirundi storytellers blocks anonymous borrowing.",
+        "es": "Citar linajes de tamborileros abatimbo en Gishora-Gitega, músicos de umuduri y narradores kirundi evita copias planas.",
+        "ar": "يمنع ذكر فرق طبول أباتيمبو في غيشورا وغيتيغا وعازفي أومودوري ورواة الكيروندي النسخَ المبتور."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "governance",
+        "secondary": "discernment",
+        "dependencyLabel": {
+          "en": "Offline Kirundi-French-Kiswahili primers plus Gishora-town credits",
+          "es": "Textos libres en kirundi, francés y suajili con cita exacta de origen",
+          "ar": "كتيبات مفتوحة بالكيروندي والفرنسية والسواحيلية مع نسبة المعبد والبلدة بدقة"
+        },
+        "safeguardChecklistIdx": 3
+      },
+      "atlasRefs": [
+        "SC-16",
+        "SC-17"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto watches youths at Gishora sanctuary carve sacred cedar *ingoma* shells while an elder logs the family guild and Kirundi chants.",
+          "es": "Toto ve en el santuario de Gishora tallar cajas sagradas ingoma mientras un mayor registra gremio y cantos en kirundi.",
+          "ar": "يشاهد توتو شباباً في غيشورا ينحتون هياكل طبول إينغوما الخشبية فيما يوثق شيخٌ اسم النقابة والأهازيج بالكيروندي."
+        },
+        "totoLine": {
+          "en": "Toto: Gishora drum guild & Kirundi chants credited.",
+          "es": "Toto: Gremio de Gishora y cantos kirundi citados.",
+          "ar": "توتو: حُفظ توثيق نقابة طبول غيشورا وأهازيج الكيروندي."
+        },
+        "transcript": {
+          "en": "Toto watches youths at Gishora sanctuary carve sacred cedar *ingoma* shells while an elder logs the family guild and Kirundi chants.",
+          "es": "Toto ve en el santuario de Gishora tallar cajas sagradas ingoma mientras un mayor registra gremio y cantos en kirundi.",
+          "ar": "يشاهد توتو شباباً في غيشورا ينحتون هياكل طبول إينغوما الخشبية فيما يوثق شيخٌ اسم النقابة والأهازيج بالكيروندي."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Audio samplers slice *Ingoma* thunder rhythms and *inanga* melodies into stock loops without naming Gishora, Gitega, or Burundi.",
+          "es": "Muestreadores recortan ritmos Ingoma y cítaras inanga en pistas genéricas borrando Gishora, Gitega y Burundi.",
+          "ar": "تقتطع أدوات الصوت إيقاعات إينغوما وألحان إينانغا في مقاطع عامة دون ذكر غيشورا أو غيتيغا أو بوروندي."
+        },
+        "transcript": {
+          "en": "Audio samplers slice *Ingoma* thunder rhythms and *inanga* melodies into stock loops without naming Gishora, Gitega, or Burundi.",
+          "es": "Muestreadores recortan ritmos Ingoma y cítaras inanga en pistas genéricas borrando Gishora, Gitega y Burundi.",
+          "ar": "تقتطع أدوات الصوت إيقاعات إينغوما وألحان إينانغا في مقاطع عامة دون ذكر غيشورا أو غيتيغا أو بوروندي."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How does Burundi guard Gishora drum craftsmanship, *umuduri*-*inanga* songs, Muramvya weaving, and Kirundi children's tales?",
+          "es": "¿Cómo protege Burundi la talla de tambores Gishora, cantos umuduri e inanga, tejidos de Muramvya y cuentos kirundi?",
+          "ar": "كيف تصون بوروندي حرفة طبول غيشورا وأغاني أومودوري وإينانغا ونسيج مورامفيا وحكايات الكيروندي مع التوثيق؟"
+        },
+        "transcript": {
+          "en": "How does Burundi guard Gishora drum craftsmanship, *umuduri*-*inanga* songs, Muramvya weaving, and Kirundi children's tales?",
+          "es": "¿Cómo protege Burundi la talla de tambores Gishora, cantos umuduri e inanga, tejidos de Muramvya y cuentos kirundi?",
+          "ar": "كيف تصون بوروندي حرفة طبول غيشورا وأغاني أومودوري وإينانغا ونسيج مورامفيا وحكايات الكيروندي مع التوثيق؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Credit exact sanctuaries and lineages—Gishora-Gitega Ingoma drummers, Muramvya umuduri, Tanganyika songs.",
+              "es": "Citar con exactitud santuarios y linajes —tamborileros Ingoma de Gishora-Gitega, umuduri de Muramvya—.",
+              "ar": "توثيق المعابد والأصول بدقة — طبول إينغوما بغيشورا وغيتيغا، أومودوري مورامفيا، وأغاني تنجانيقا."
+            },
+            "light": "Wisdom",
+            "shadow": "Control"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Keep offline primers and oral *imigani* stories open in Kirundi, French, and Kiswahili.",
+              "es": "Mantener cartillas y relatos orales imigani abiertos sin conexión en kirundi, francés y suajili.",
+              "ar": "حفظ القواميس وحكايات إيميغاني مفتوحةً دون اتصال بالكيروندي والفرنسية والسواحيلية."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Preserve school Kirundi poetry circles, cordia-wood tree planting for drums, and youth guilds.",
+              "es": "Apoyar círculos escolares de poesía en kirundi, viveros de madera para tambores y talleres juveniles.",
+              "ar": "دعم حلقات الشعر المدرسي بالكيروندي وغرس أشجار صناعة الطبول وتلمذة الشباب."
+            },
+            "light": "Fairness",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Explicit Gishora-and-Muramvya lineage naming paired with offline Kirundi primers honors Burundi's vibrant drum and oral voice.",
+          "es": "Cita exacta de Gishora y Muramvya junto a libros en kirundi honra una tradición viva de tambores y palabra.",
+          "ar": "يكرّم التوثيق الدقيق لغيشورا ومورامفيا مع كتب الكيروندي تقاليدَ الطبول والأدب الشفوي الحي."
+        },
+        "actionCardTitle": {
+          "en": "Credit Gishora drums, umuduri & Kirundi tales",
+          "es": "Cita tambores de Gishora, umuduri y cuentos kirundi",
+          "ar": "انسب طبول غيشورا وأومودوري وحكايات الكيروندي لأهلها"
+        },
+        "actionCardStep": {
+          "en": "Check national literacy and demographic data at insbu.bi alongside multilingual community outreach on who.int/countries/bdi.",
+          "es": "Consulta alfabetización y datos regionales en insbu.bi junto a difusión en who.int/countries/bdi.",
+          "ar": "راجع بيانات القراءة والسكان في insbu.bi والتواصل المجتمعي متعدد اللغات في who.int/countries/bdi."
+        },
+        "pledgeLabel": {
+          "en": "I'll credit Gishora drum guilds & Kirundi scribes",
+          "es": "Citaré gremios de tambores Gishora y narradores kirundi",
+          "ar": "سأنسب التراث لنقابات طبول غيشورا ورواة الكيروندي"
+        },
+        "transcript": {
+          "en": "Explicit Gishora-and-Muramvya lineage naming paired with offline Kirundi primers honors Burundi's vibrant drum and oral voice.",
+          "es": "Cita exacta de Gishora y Muramvya junto a libros en kirundi honra una tradición viva de tambores y palabra.",
+          "ar": "يكرّم التوثيق الدقيق لغيشورا ومورامفيا مع كتب الكيروندي تقاليدَ الطبول والأدب الشفوي الحي."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Gishora sanctuary drum masters, Kirundi community book authors, and hillside *inanga* performers teach across provinces today.",
+          "es": "Maestros tamborileros de Gishora, autores en kirundi y músicos de inanga enseñan hoy en las provincias.",
+          "ar": "يواصل شيوخ طبول غيشورا وكتّاب الكيروندي وعازفو إينانغا التدريس والعطاء في الأقاليم اليوم."
+        },
+        "observedMetric": null,
+        "source": "INSBU Burundi Education & Provinces",
+        "sourceUrl": "https://www.insbu.bi/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "INSBU Burundi Education & Provinces",
+          "url": "https://www.insbu.bi/",
+          "note": "Documenting schooling, provincial demographics, and national communities."
+        },
+        {
+          "title": "WHO Burundi Kirundi Outreach",
+          "url": "https://www.who.int/countries/bdi",
+          "note": "Communicating clear health and water guides nationwide in Kirundi."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Burundi civic & scholarly review",
+        "es": "Abierto a revisión cívica en Burundi",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Burundi"
+      },
+      "status": "review_open"
+    },
+    "world": {
+      "id": "bdi-world",
+      "door": "world",
+      "icon": "lamp",
+      "doorTitle": {
+        "en": "Public Good",
+        "es": "Bien Público",
+        "ar": "الصالح العام"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Gitega Drum Sanctuary, Ngozi Coffee & Tanganyika",
+        "es": "Tambores de Gitega, café de Ngozi y lago Tanganica",
+        "ar": "طبول غيتيغا وبن نغوزي وبحيرة تنجانيقا"
+      },
+      "chipTitle": {
+        "en": "Guard Kibira mist forest, Ruvubu & Tanganyika",
+        "es": "Cuidar bosque de niebla Kibira, Ruvubu y Tanganica",
+        "ar": "حماية غابات ضباب كيبيرا وحوض روفوبو وبحيرة تنجانيقا"
+      },
+      "title": {
+        "en": "Kibira Cloud Forest, Kirundo Lakes & Tanganyika: shield",
+        "es": "Bosque nublado Kibira, lagos Kirundo y Tanganica: escudo",
+        "ar": "غابة ضباب كيبيرا وبحيرات كيروندو وتنجانيقا: درع الماء"
+      },
+      "summary": {
+        "en": "High Kibira rainforests atop the Nile-Congo crest feed fertile valleys beside shallow Kirundo lakes and deep Lake Tanganyika.",
+        "es": "Las selvas altas de Kibira en la divisoria Nilo-Congo nutren valles junto a los lagos de Kirundo y el Tanganica.",
+        "ar": "تغذي غابات كيبيرا العالية على قمة خط تقسيم النيل والكونغو أوديةً خصبة وبحيرات كيروندو وبحيرة تنجانيقا."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Community *umuganda* hillside contour grass-and-bamboo hedges and Tanganyika reed belts hold steep slopes and fish spawning calm.",
+        "es": "Setos comunales en contorno de bambú y hierba en colinas junto a juncos del Tanganica protegen laderas y desove.",
+        "ar": "تحفظ أحزمة العشب والخيزران المجتمعية على السفوح وقصب شواطئ تنجانيقا التربةَ ومناطق تفريخ الأسماك."
+      },
+      "shadowTag": "Dependence",
+      "binding": {
+        "primary": "infrastructure",
+        "secondary": "discernment",
+        "dependencyLabel": {
+          "en": "Hillside grass-contour hedges, Kibira mist canopy & lake reeds",
+          "es": "Setos herbáceos en contorno, dosel Kibira y juncos lacustres",
+          "ar": "أحزمة الأعشاب الكنتورية وغابة كيبيرا وقصب البحيرات"
+        },
+        "safeguardChecklistIdx": 1
+      },
+      "atlasRefs": [
+        "SC-14",
+        "SC-18"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto walks along neat Kayanza tea-hill contours lined with deep-rooted grass strips holding dark soil safe from heavy rain.",
+          "es": "Toto camina entre laderas de té en Kayanza bordeadas de franjas de hierba que sujetan el suelo fértil ante lluvias.",
+          "ar": "يمشي توتو على منحدرات شاي كايانزا المحاطة بأشرطة العشب الكنتورية العميقة الجذور التي تمنع انجراف التربة."
+        },
+        "totoLine": {
+          "en": "Toto: Contour grass bands held fertile hill topsoil.",
+          "es": "Toto: Franjas de hierba retuvieron tierra fértil serrana.",
+          "ar": "توتو: ثبّتت أشرطة العشب الكنتورية خصوبةَ التربة."
+        },
+        "transcript": {
+          "en": "Toto walks along neat Kayanza tea-hill contours lined with deep-rooted grass strips holding dark soil safe from heavy rain.",
+          "es": "Toto camina entre laderas de té en Kayanza bordeadas de franjas de hierba que sujetan el suelo fértil ante lluvias.",
+          "ar": "يمشي توتو على منحدرات شاي كايانزا المحاطة بأشرطة العشب الكنتورية العميقة الجذور التي تمنع انجراف التربة."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Bare un-hedged slopes, wetland drainage around Kirundo, and clearing Tanganyika shoreline reeds muddy water and harm *ndagala* spawning.",
+          "es": "Laderas desnudas sin setos, drenaje de humedales en Kirundo y tala de juncos enturbian y dañan el desove en el lago.",
+          "ar": "تُعكر المنحدرات العارية وتجفيف أهوار كيروندو وإزالة قصب الشاطئ المياهَ وتضر بتفريخ أسماك الندغالا."
+        },
+        "transcript": {
+          "en": "Bare un-hedged slopes, wetland drainage around Kirundo, and clearing Tanganyika shoreline reeds muddy water and harm *ndagala* spawning.",
+          "es": "Laderas desnudas sin setos, drenaje de humedales en Kirundo y tala de juncos enturbian y dañan el desove en el lago.",
+          "ar": "تُعكر المنحدرات العارية وتجفيف أهوار كيروندو وإزالة قصب الشاطئ المياهَ وتضر بتفريخ أسماك الندغالا."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How can Burundi scale hillside contour grass-tree bunds, guard Kibira rainforest springs, and keep Lake Tanganyika reeds intact?",
+          "es": "¿Cómo escala Burundi setos en contorno sobre colinas, protege fuentes de Kibira y conserva juncos del Tanganica?",
+          "ar": "كيف توسع بوروندي أحزمة العشب والأشجار الكنتورية وتصون ينابيع غابة كيبيرا وقصب بحيرة تنجانيقا؟"
+        },
+        "transcript": {
+          "en": "How can Burundi scale hillside contour grass-tree bunds, guard Kibira rainforest springs, and keep Lake Tanganyika reeds intact?",
+          "es": "¿Cómo escala Burundi setos en contorno sobre colinas, protege fuentes de Kibira y conserva juncos del Tanganica?",
+          "ar": "كيف توسع بوروندي أحزمة العشب والأشجار الكنتورية وتصون ينابيع غابة كيبيرا وقصب بحيرة تنجانيقا؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Expand community contour *setaria* grass and agroforestry hedges holding topsoil across Muramvya, Kayanza, and Bururi hills.",
+              "es": "Ampliar setos comunales de hierba setaria y agroforestería sujetando suelos entre Muramvya, Kayanza y Bururi.",
+              "ar": "توسيع أحزمة عشب السيتاريا الكنتورية والأشجار الحراجية لحفظ التربة في مورامفيا وكايانزا وبوروري."
+            },
+            "light": "Capability",
+            "shadow": "Speed"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Protect Kibira cloud-forest watershed springs, Ruvubu gallery woods, and Lake Tanganyika *ndagala* breeding reeds.",
+              "es": "Proteger nacientes del bosque nublado Kibira, galerías del Ruvubu y juncales de cría ndagala en el Tanganica.",
+              "ar": "حماية ينابيع غابة ضباب كيبيرا وأحراج روفوبو وقصب تفريخ أسماك الندغالا في بحيرة تنجانيقا."
+            },
+            "light": "Foresight",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Monitor lake shoreline flood hygiene and borehole water safety openly via INSBU & WHO teams.",
+              "es": "Vigilar salubridad costera tras crecidas y pozos rurales abiertamente con INSBU y equipos OMS.",
+              "ar": "مراقبة سلامة الشواطئ والآبار الريفية بشفافية عبر insbu.bi ومنظمة الصحة العالمية."
+            },
+            "light": "Wisdom",
+            "shadow": "Control"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Contour grass-and-tree hedges on every hill paired with Kibira forest springs and lake reed belts guard food, lakes, and towns.",
+          "es": "Setos en contorno en cada colina junto a fuentes de Kibira y juncos lacustres protegen cultivos, lagos y pueblos.",
+          "ar": "تحفظ الأحزمة الكنتورية على التلال مع ينابيع كيبيرا وقصب البحيرة المحاصيلَ والمياه والمدن معاً."
+        },
+        "actionCardTitle": {
+          "en": "Follow INSBU land stats & WHO water alerts",
+          "es": "Sigue datos rurales insbu.bi y agua segura OMS",
+          "ar": "تابع بيانات الريف في insbu.bi وإرشادات المياه"
+        },
+        "actionCardStep": {
+          "en": "Track regional agricultural conditions at insbu.bi alongside shoreline flood-water safety on who.int/countries/bdi.",
+          "es": "Consulta condiciones agrícolas en insbu.bi junto a agua segura lacustre en who.int/countries/bdi.",
+          "ar": "راقب الأوضاع الزراعية في insbu.bi وسلامة مياه الشواطئ والقرى في who.int/countries/bdi."
+        },
+        "pledgeLabel": {
+          "en": "I'll back hillside contour hedges & Kibira forest",
+          "es": "Apoyaré setos en contorno serranos y bosque Kibira",
+          "ar": "سأدعم الأحزمة الكنتورية الجبلية وغابة كيبيرا"
+        },
+        "transcript": {
+          "en": "Contour grass-and-tree hedges on every hill paired with Kibira forest springs and lake reed belts guard food, lakes, and towns.",
+          "es": "Setos en contorno en cada colina junto a fuentes de Kibira y juncos lacustres protegen cultivos, lagos y pueblos.",
+          "ar": "تحفظ الأحزمة الكنتورية على التلال مع ينابيع كيبيرا وقصب البحيرة المحاصيلَ والمياه والمدن معاً."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Hillside commune contour-planting brigades, Kibira and Ruvubu community protectors, and Tanganyika fisher associations act today.",
+          "es": "Brigadas comunales de setos en contorno, protectores de Kibira-Ruvubu y pescadores del Tanganica actúan hoy.",
+          "ar": "تعمل فرق الزراعة الكنتورية القروية وحماة كيبيرا وروفوبو وجمعيات صيادي تنجانيقا بفاعلية اليوم."
+        },
+        "observedMetric": null,
+        "source": "INSBU Burundi Land & Agriculture",
+        "sourceUrl": "https://www.insbu.bi/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "INSBU Burundi Land & Agriculture",
+          "url": "https://www.insbu.bi/",
+          "note": "Documenting provincial hill farming, wetlands, and rural households."
+        },
+        {
+          "title": "WHO Burundi Shoreline & Clean Water",
+          "url": "https://www.who.int/countries/bdi",
+          "note": "Backing flood sanitation and drinking-water protection around Tanganyika."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Burundi civic & scholarly review",
+        "es": "Abierto a revisión cívica en Burundi",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Burundi"
+      },
+      "status": "review_open"
+    }
+  }
+}

@@ -1,0 +1,971 @@
+{
+  "iso": "GRC",
+  "countryName": "Greece",
+  "countryTradition": {
+    "traditionLabel": {
+      "en": "Academy of Athens & Aegean Inquiry",
+      "es": "Academia de Atenas e investigación egea",
+      "ar": "أكاديمية أثينا والاستقصاء الإيجي"
+    },
+    "era": "living",
+    "originRegion": {
+      "en": "Greece",
+      "es": "Grecia",
+      "ar": "اليونان"
+    },
+    "originNote": {
+      "en": "Greece pairs classical dialectical inquiry and Academy of Athens research with Meteo.gr hazard clarity, NLG Stavros Niarchos, and island grids.",
+      "es": "Grecia une el diálogo socrático y la Academia de Atenas con alertas Meteo.gr, Biblioteca NLG y redes insulares ADMIE.",
+      "ar": "تجمع اليونان بين تقليد الحوار العلمي وأكاديمية أثينا وشبكة رصد المخاطر والمكتبة الوطنية وشبكات الجزر."
+    },
+    "sources": [
+      {
+        "title": "Academy of Athens Research",
+        "url": "https://www.academyofathens.gr/en",
+        "note": "Highest national scientific institution advancing empirical inquiry and atmospheric research."
+      },
+      {
+        "title": "National Library of Greece (NLG)",
+        "url": "https://www.nlg.gr/",
+        "note": "Public cultural commons housing manuscripts and digital reading access in Athens."
+      }
+    ]
+  },
+  "domains": {
+    "mysteries": {
+      "id": "grc-mysteries",
+      "door": "mysteries",
+      "icon": "chalkboard",
+      "doorTitle": {
+        "en": "Open Problems",
+        "es": "Problemas Abiertos",
+        "ar": "مشكلات مفتوحة"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Academy of Athens & Aegean Inquiry",
+        "es": "Academia de Atenas e investigación egea",
+        "ar": "أكاديمية أثينا والاستقصاء الإيجي"
+      },
+      "chipTitle": {
+        "en": "Test Mediterranean heat, seismic, and wildfire AI openly",
+        "es": "Probar modelos de calor, sismo y fuego en abierto",
+        "ar": "اختبار نماذج الحر والزلازل والحرائق بشفافية"
+      },
+      "title": {
+        "en": "Academy of Athens & Meteo.gr: questioning automated claims",
+        "es": "Academia de Atenas y Meteo.gr: rigor empírico",
+        "ar": "أكاديمية أثينا وميتيو: تمحيص الادعاءات الآلية"
+      },
+      "summary": {
+        "en": "Forecasting engines track Aegean sea heatwaves and fault stress — until opaque scores override local scientists' cautions.",
+        "es": "Motores siguen olas marinas y fallas del Egeo — hasta que índices opacos opacan cautelas de científicos locales.",
+        "ar": "تتبع الخوارزميات موجات الحر البحرية والصدوع — حتى تحجب الأرقام المغلقة تحذيرات العلماء المحليين."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Greece holds a 120h (5-day) offline margin while discernment scores 19.0/100; Socratic questioning of model assumptions is vital.",
+        "es": "Grecia tiene 120h autónomas y marca 19.0/100 en discernimiento; preguntar qué oculta cada modelo resulta esencial.",
+        "ar": "تملك اليونان 120 ساعة صمود، ويسجل التمحيص 19.0/100، ما يجعل مساءلة افتراضات النماذج ضرورة حيوية."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "discernment",
+        "secondary": "governance",
+        "dependencyLabel": {
+          "en": "Public scientific cross-examination of Meteo.gr & Academy climate forecasts",
+          "es": "Contraste científico público sobre previsiones Meteo.gr y Academia",
+          "ar": "تمحيص علمي علني لتوقعات الطقس وأكاديمية أثينا"
+        },
+        "safeguardChecklistIdx": 2
+      },
+      "atlasRefs": [
+        "SC-06",
+        "SC-14"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto tests a Thessaly flood model aloud at the Academy seminar, asking which rain-gauge valleys lack sensors.",
+          "es": "Toto somete a diálogo un modelo de crecidas en Tesalia preguntando en voz alta qué valles carecen de pluviómetros.",
+          "ar": "يطرح توتو نموذج فيضانات ثيساليا للحوار العلني سائلاً: أي الوديان تفتقر لأجهزة قياس المطر؟"
+        },
+        "totoLine": {
+          "en": "Toto: Missing valley sensors exposed cleanly.",
+          "es": "Toto: Faltas de sensores expuestas.",
+          "ar": "توتو: ثغرات القياس مكشوفة بوضوح."
+        },
+        "transcript": {
+          "en": "Toto tests a Thessaly flood model aloud at the Academy seminar, asking which rain-gauge valleys lack sensors.",
+          "es": "Toto somete a diálogo un modelo de crecidas en Tesalia preguntando en voz alta qué valles carecen de pluviómetros.",
+          "ar": "يطرح توتو نموذج فيضانات ثيساليا للحوار العلني سائلاً: أي الوديان تفتقر لأجهزة قياس المطر؟"
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Commercial alert widgets output clean percentages without warning mayors when rural weather stations went offline.",
+          "es": "Widgets comerciales muestran porcentajes exactos sin avisar cuando estaciones rurales perdieron señal.",
+          "ar": "تُخرج تطبيقات تجارية نسباً دقيقة المظهر دون تنبيه البلديات عند انقطاع محطات رصد ريفية."
+        },
+        "transcript": {
+          "en": "Commercial alert widgets output clean percentages without warning mayors when rural weather stations went offline.",
+          "es": "Widgets comerciales muestran porcentajes exactos sin avisar cuando estaciones rurales perdieron señal.",
+          "ar": "تُخرج تطبيقات تجارية نسباً دقيقة المظهر دون تنبيه البلديات عند انقطاع محطات رصد ريفية."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do Greek scientists apply dialectical scrutiny to automated environmental models?",
+          "es": "¿Cómo aplica la ciencia griega escrutinio dialéctico a modelos ambientales?",
+          "ar": "كيف يطبق العلماء اليونانيون الفحص الجدلي على النماذج البيئية الآلية؟"
+        },
+        "transcript": {
+          "en": "How do Greek scientists apply dialectical scrutiny to automated environmental models?",
+          "es": "¿Cómo aplica la ciencia griega escrutinio dialéctico a modelos ambientales?",
+          "ar": "كيف يطبق العلماء اليونانيون الفحص الجدلي على النماذج البيئية الآلية؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Publish visible sensor-gap notes beside all Meteo.gr and climate maps.",
+              "es": "Publicar huecos de sensores junto a cada mapa de Meteo.gr.",
+              "ar": "نشر ملاحظات فجوات الحساسات علناً بجانب كل خريطة مناخ."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Open raw oceanographic and meteorological logs on data.gov.gr.",
+              "es": "Abrir registros oceanográficos y del tiempo en data.gov.gr.",
+              "ar": "فتح سجلات البحار والأرصاد الخام في البوابة الوطنية للبيانات."
+            },
+            "light": "Wisdom",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Teach high-school source questioning alongside mathematical literacy.",
+              "es": "Enseñar contraste crítico de fuentes junto a matemáticas en aulas.",
+              "ar": "تعليم مهارات التساؤل النقدي وفحص المصادر في المدارس."
+            },
+            "light": "Foresight",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Asking Socratic questions — where did this number come from, and what wasn't measured? — keeps science trustworthy.",
+          "es": "La pregunta socrática — de dónde sale este dato y qué falta medir — mantiene fiable la ciencia.",
+          "ar": "تُبقي الأسئلة النقدية حول مصدر الرقم وما لم يُقَس العلمَ جديراً بالثقة."
+        },
+        "actionCardTitle": {
+          "en": "Check whether a forecast lists its sensor gaps",
+          "es": "Comprueba si un mapa muestra dónde faltan sensores",
+          "ar": "تحقق هل يوضح التوقع مواضع نقص القياسات"
+        },
+        "actionCardStep": {
+          "en": "Open meteo.gr or data.gov.gr to inspect raw station readings behind regional heat or fire warnings.",
+          "es": "Visita meteo.gr o data.gov.gr para mirar lecturas reales tras avisos de calor o incendios.",
+          "ar": "زر meteo.gr أو data.gov.gr لمراجعة قراءات المحطات الفعلية خلف التحذيرات."
+        },
+        "pledgeLabel": {
+          "en": "I'll ask what measurements support automated maps",
+          "es": "Preguntaré qué mediciones reales sostienen cada mapa",
+          "ar": "سأسأل دائماً عن القياسات الواقعية خلف الخرائط"
+        },
+        "transcript": {
+          "en": "Asking Socratic questions — where did this number come from, and what wasn't measured? — keeps science trustworthy.",
+          "es": "La pregunta socrática — de dónde sale este dato y qué falta medir — mantiene fiable la ciencia.",
+          "ar": "تُبقي الأسئلة النقدية حول مصدر الرقم وما لم يُقَس العلمَ جديراً بالثقة."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Meteo.gr, Academy of Athens, and data.gov.gr provide transparent scientific data streams across Greece today.",
+          "es": "Meteo.gr, Academia de Atenas y data.gov.gr publican datos científicos abiertos en toda Grecia hoy.",
+          "ar": "توفر ميتيو وأكاديمية أثينا وبوابة البيانات بيانات علمية شفافة في اليونان اليوم."
+        },
+        "observedMetric": null,
+        "source": "Meteo.gr Hazard & Weather Commons",
+        "sourceUrl": "https://www.meteo.gr/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "Meteo.gr Hazard & Weather Commons",
+          "url": "https://www.meteo.gr/",
+          "note": "Public meteorological station network informing heatwave and storm preparedness."
+        },
+        {
+          "title": "Data.gov.gr Open Public Registries",
+          "url": "https://data.gov.gr/",
+          "note": "Greek national portal opening transport, environmental, and civic datasets."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Greece civic & scholarly review",
+        "es": "Abierto a revisión cívica en Greece",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Greece"
+      },
+      "status": "review_open"
+    },
+    "gadgets": {
+      "id": "grc-gadgets",
+      "door": "gadgets",
+      "icon": "pocket",
+      "doorTitle": {
+        "en": "Everyday Technologies",
+        "es": "Tecnologías Cotidianas",
+        "ar": "تقنيات يومية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Academy of Athens & Aegean Inquiry",
+        "es": "Academia de Atenas e investigación egea",
+        "ar": "أكاديمية أثينا والاستقصاء الإيجي"
+      },
+      "chipTitle": {
+        "en": "Keep Aegean islands and mountain towns powered across five offline days",
+        "es": "Sostener islas del Egeo y pueblos 5 días sin red",
+        "ar": "إمداد جزر إيجة والقرى الجبلية خمسة أيام دون شبكة"
+      },
+      "title": {
+        "en": "Aegean hybrid islands: ADMIE cables & offline local reserves",
+        "es": "Islas híbridas del Egeo: cables ADMIE y reserva local",
+        "ar": "جزر إيجة الهجينة: ربط الشبكة والاحتياطي المحلي"
+      },
+      "summary": {
+        "en": "Undersea ADMIE power cables and digital prescriptions tie distant islands together — until sea cables or clouds trip.",
+        "es": "Cables submarinos ADMIE y recetas enlazan islas lejanas — hasta que fallos de cable o nube las aíslan.",
+        "ar": "تربط الكابلات البحرية والوصفات الرقمية الجزر البعيدة — حتى تتعطل الكابلات أو السحابة."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Greece's 120h (5-day) offline horizon meets infrastructure at 23.7/100, making island battery microgrids urgent.",
+        "es": "Con 120h autónomas y base técnica en 23.7/100, las microrredes con batería en islas son urgentes.",
+        "ar": "تبلغ مهلة اليونان 120 ساعة مع بنية تحتية عند 23.7/100، ما يجعل البطاريات المحلية بالجزر أولوية."
+      },
+      "shadowTag": "Dependence",
+      "binding": {
+        "primary": "infrastructure",
+        "secondary": "t_half",
+        "dependencyLabel": {
+          "en": "Hybrid island solar-battery buffers and offline clinic cards across Cyclades",
+          "es": "Baterías solares híbridas y fichas médicas locales en islas Cícladas",
+          "ar": "بطاريات شمسية هجينة وسجلات عيادات غير متصلة في الجزر"
+        },
+        "safeguardChecklistIdx": 1
+      },
+      "atlasRefs": [
+        "SC-19",
+        "SC-20"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto visits Tilos and Naxos watching hybrid wind-solar microgrids switch cleanly onto island storage without continental Wi-Fi.",
+          "es": "Toto visita Tilos y Naxos viendo microrredes eólico-solares pasar a baterías locales sin depender de enlace continental.",
+          "ar": "يزور توتو جزيرتي تيلوس وناكسوس ليرى شبكات الرياح والشمس الهجينة تعمل محلياً على بطارياتها دون شبكة القارة."
+        },
+        "totoLine": {
+          "en": "Toto: Island microgrid runs independently.",
+          "es": "Toto: Microrred insular opera autónoma.",
+          "ar": "توتو: شبكة الجزيرة تعمل باستقلالية."
+        },
+        "transcript": {
+          "en": "Toto visits Tilos and Naxos watching hybrid wind-solar microgrids switch cleanly onto island storage without continental Wi-Fi.",
+          "es": "Toto visita Tilos y Naxos viendo microrredes eólico-solares pasar a baterías locales sin depender de enlace continental.",
+          "ar": "يزور توتو جزيرتي تيلوس وناكسوس ليرى شبكات الرياح والشمس الهجينة تعمل محلياً على بطارياتها دون شبكة القارة."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Harbor ticketing and rural dispensary routers stall during August ferry peaks when remote servers lag.",
+          "es": "Taquillas portuarias y boticas rurales se atascan en picos de agosto si fallan servidores centrales.",
+          "ar": "تتعطل شبابيك العبارات ومستوصفات القرى في ذروة الصيف عند بطء الخوادم المركزية."
+        },
+        "transcript": {
+          "en": "Harbor ticketing and rural dispensary routers stall during August ferry peaks when remote servers lag.",
+          "es": "Taquillas portuarias y boticas rurales se atascan en picos de agosto si fallan servidores centrales.",
+          "ar": "تتعطل شبابيك العبارات ومستوصفات القرى في ذروة الصيف عند بطء الخوادم المركزية."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do Aegean islands turn sunshine and wind into five-day offline self-reliance?",
+          "es": "¿Cómo convierten las islas egeas sol y viento en cinco días de autonomía sin red?",
+          "ar": "كيف تحوّل جزر إيجة الشمس والرياح إلى اعتماد ذاتي لخمسة أيام دون شبكة؟"
+        },
+        "transcript": {
+          "en": "How do Aegean islands turn sunshine and wind into five-day offline self-reliance?",
+          "es": "¿Cómo convierten las islas egeas sol y viento en cinco días de autonomía sin red?",
+          "ar": "كيف تحوّل جزر إيجة الشمس والرياح إلى اعتماد ذاتي لخمسة أيام دون شبكة؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Expand Tilos-style hybrid solar-battery island storage under ADMIE plans.",
+              "es": "Ampliar baterías híbridas tipo Tilos en planes de ADMIE.",
+              "ar": "توسيع مشاريع التخزين الهجين للشمس والبطاريات في الجزر."
+            },
+            "light": "Capability",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Keep offline paper ferry manifests and island pharmacy stock books.",
+              "es": "Conservar manifiestos impresos de ferris y botiquines insulares.",
+              "ar": "الإبقاء على قوائم عبارات ورقية وسجلات دواء محلية في الجزر."
+            },
+            "light": "Fairness",
+            "shadow": "Speed"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Equip island clinic generators with local non-cloud safety checks.",
+              "es": "Dotar generadores de clínicas con revisiones manuales locales.",
+              "ar": "تجهيز مولدات عيادات الجزر بفحوصات تشغيل يدوية دون سحابة."
+            },
+            "light": "Foresight",
+            "shadow": "Control"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Aegean islands pairing clean renewables with physical batteries keep lights, cold chains, and clinics steady when links break.",
+          "es": "Islas que unen renovables con baterías físicas mantienen luz, frío y clínicas firmes ante cortes.",
+          "ar": "تحفظ الجزر التي تقرن الطاقة النظيفة بالبطاريات المادية الإنارة والتبريد والعيادات وقت الانقطاع."
+        },
+        "actionCardTitle": {
+          "en": "Save offline island ferry & rural clinic contacts",
+          "es": "Guarda horarios de ferri y clínica rural fuera de red",
+          "ar": "احفظ مواعيد العبارات وهواتف العيادات الريفية ورقياً"
+        },
+        "actionCardStep": {
+          "en": "Print or download essential emergency clinic, port authority, and hydration numbers before traveling to rural areas.",
+          "es": "Conserva sin conexión teléfonos médicos locales, puerto y puntos de auxilio en pueblos o islas.",
+          "ar": "احتفظ دون إنترنت بأرقام العيادة المحلية وسلطة الميناء قبل السفر للريف أو الجزر."
+        },
+        "pledgeLabel": {
+          "en": "I'll support island-ready offline resilience",
+          "es": "Apoyaré resiliencia insular capaz de operar sin red",
+          "ar": "سأدعم جاهزية محلية للجزر تعمل دون اتصال"
+        },
+        "transcript": {
+          "en": "Aegean islands pairing clean renewables with physical batteries keep lights, cold chains, and clinics steady when links break.",
+          "es": "Islas que unen renovables con baterías físicas mantienen luz, frío y clínicas firmes ante cortes.",
+          "ar": "تحفظ الجزر التي تقرن الطاقة النظيفة بالبطاريات المادية الإنارة والتبريد والعيادات وقت الانقطاع."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "ADMIE's island interconnection program pairs grid links with local storage studies across the Aegean today.",
+          "es": "El programa de interconexión ADMIE combina enlaces marinos y almacenamiento insular en el Egeo hoy.",
+          "ar": "يجمع برنامج ربط الجزر في شبكة ADMIE بين الكابلات والتخزين المحلي اليوم."
+        },
+        "observedMetric": null,
+        "source": "ADMIE Independent Power Transmission Operator",
+        "sourceUrl": "https://www.admie.gr/en",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "ADMIE Independent Power Transmission Operator",
+          "url": "https://www.admie.gr/en",
+          "note": "Connecting island grids while planning blackout-resilient clean storage."
+        },
+        {
+          "title": "Meteo.gr Rural & Maritime Stations",
+          "url": "https://www.meteo.gr/",
+          "note": "Local weather station network supporting community preparedness."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Greece civic & scholarly review",
+        "es": "Abierto a revisión cívica en Greece",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Greece"
+      },
+      "status": "review_open"
+    },
+    "epic": {
+      "id": "grc-epic",
+      "door": "epic",
+      "icon": "eye",
+      "doorTitle": {
+        "en": "Transformative Powers",
+        "es": "Poderes Transformadores",
+        "ar": "قدرات تحولية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Academy of Athens & Aegean Inquiry",
+        "es": "Academia de Atenas e investigación egea",
+        "ar": "أكاديمية أثينا والاستقصاء الإيجي"
+      },
+      "chipTitle": {
+        "en": "Protect small tourism, shipping, and office livelihoods through…",
+        "es": "Proteger empleo turístico y naviero con reglas claras",
+        "ar": "حماية أرزاق السياحة والملاحة والمكاتب بقواعد شفافة"
+      },
+      "title": {
+        "en": "Agora fairness: building trusted governance & retraining",
+        "es": "Equidad en el ágora: reglas claras y formación",
+        "ar": "عدالة الساحة العامة: حوكمة موثوقة وإعادة تأهيل"
+      },
+      "summary": {
+        "en": "Shipping desks, hospitality platforms, and municipal offices adopt automated systems quickly — while governance stands at 21.6/100.",
+        "es": "Navieras, hoteles y ayuntamientos adoptan automatización rápido — mientras la gobernanza pública marca 21.6/100.",
+        "ar": "تتبنى المكاتب البحرية والفنادق والبلديات الأتمتة بسرعة — بينما تسجل الحوكمة العامة 21.6/100."
+      },
+      "honestyLabel": "Possible soon",
+      "honestyNote": {
+        "en": "Greece's 120h reserve and low governance (21.6), infrastructure (23.7), and shock cushion (16/100) make clear oversight decisive.",
+        "es": "Con 120h autónomas y marcas bajas en gobernanza (21.6) y colchón laboral (16/100), reglas claras son decisivas.",
+        "ar": "مع 120 ساعة صمود وانخفاض الحوكمة (21.6) ووسادة الأمان (16/100)، يصبح الوضوح الرقابي حاسماً."
+      },
+      "shadowTag": "Control",
+      "binding": {
+        "primary": "governance",
+        "secondary": "p8_post_labor",
+        "dependencyLabel": {
+          "en": "Clear democratic rules, open municipal registries, and tourism worker skilling",
+          "es": "Reglas claras, registros abiertos y formación en turismo",
+          "ar": "قواعد ديمقراطية واضحة وسجلات بلدية مفتوحة وتأهيل عمالي"
+        },
+        "safeguardChecklistIdx": 3
+      },
+      "atlasRefs": [
+        "SC-09",
+        "SC-12"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto follows a seasonal hospitality clerk in Heraklion accessing plain municipal grants to manage clean maritime logistics.",
+          "es": "Toto sigue a una recepcionista en Heraclión accediendo a becas municipales claras para logística verde.",
+          "ar": "يواكب توتو موظفة سياحة في هيراكليون تستفيد من منح بلدية شفافة لتنتقل إلى اللوجستيات البحرية النظيفة."
+        },
+        "totoLine": {
+          "en": "Toto: Clear rules opened new doors.",
+          "es": "Toto: Reglas claras abrieron salidas.",
+          "ar": "توتو: القواعد الواضحة فتحت مسارات جديدة."
+        },
+        "transcript": {
+          "en": "Toto follows a seasonal hospitality clerk in Heraklion accessing plain municipal grants to manage clean maritime logistics.",
+          "es": "Toto sigue a una recepcionista en Heraclión accediendo a becas municipales claras para logística verde.",
+          "ar": "يواكب توتو موظفة سياحة في هيراكليون تستفيد من منح بلدية شفافة لتنتقل إلى اللوجستيات البحرية النظيفة."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Opaque scoring portals shift tax audits and municipal permits onto hidden formulas citizens cannot verify or contest.",
+          "es": "Portales opacos trasladan inspecciones y licencias a fórmulas ocultas sin recurso ciudadano claro.",
+          "ar": "تحيل بوابات غامضة الرخص والتدقيق إلى معادلات خفية لا يستطيع المواطن مراجعتها أو الاعتراض عليها."
+        },
+        "transcript": {
+          "en": "Opaque scoring portals shift tax audits and municipal permits onto hidden formulas citizens cannot verify or contest.",
+          "es": "Portales opacos trasladan inspecciones y licencias a fórmulas ocultas sin recurso ciudadano claro.",
+          "ar": "تحيل بوابات غامضة الرخص والتدقيق إلى معادلات خفية لا يستطيع المواطن مراجعتها أو الاعتراض عليها."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How can public transparency transform fast automation from private anxiety into shared Greek strength?",
+          "es": "¿Cómo vuelve la transparencia la automatización en fortaleza compartida?",
+          "ar": "كيف تحوّل الشفافية العامة تسارع الأتمتة من قلق فردي إلى قوة مجتمعية؟"
+        },
+        "transcript": {
+          "en": "How can public transparency transform fast automation from private anxiety into shared Greek strength?",
+          "es": "¿Cómo vuelve la transparencia la automatización en fortaleza compartida?",
+          "ar": "كيف تحوّل الشفافية العامة تسارع الأتمتة من قلق فردي إلى قوة مجتمعية؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Require open source code and plain Greek explanations on data.gov.gr.",
+              "es": "Exigir código abierto y explicaciones claras en data.gov.gr.",
+              "ar": "اشتراط الشيفرة المفتوحة والشرح اليوناني المبسط في بوابة البيانات."
+            },
+            "light": "Clarity",
+            "shadow": "Control"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Ensure human appeal advisors at municipal Citizen Service Centers (KEP).",
+              "es": "Mantener asesores humanos en centros ciudadanos KEP.",
+              "ar": "إبقاء مستشارين بشريين للطعون في مراكز خدمة المواطنين."
+            },
+            "light": "Fairness",
+            "shadow": "Power"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Pair tourism automation with winter-season adult technical stipends.",
+              "es": "Unir automatización turística con becas técnicas en invierno.",
+              "ar": "قرن أتمتة السياحة بمنح تأهيل تقني موسمية في الشتاء."
+            },
+            "light": "Capability",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Strengthening Greece's beloved neighborhood KEP citizen desks with transparent public algorithms lifts trust dramatically.",
+          "es": "Reforzar las oficinas vecinales KEP con algoritmos públicos transparentes eleva la confianza ciudadana.",
+          "ar": "يرفع تعزيز مراكز خدمة المواطنين بآليات عامة شفافة مستوى الثقة الشعبية بفاعلية."
+        },
+        "actionCardTitle": {
+          "en": "Explore open public datasets shaping municipal services",
+          "es": "Explora datos públicos en data.gov.gr",
+          "ar": "اطلع على مجموعات البيانات العامة في data.gov.gr"
+        },
+        "actionCardStep": {
+          "en": "Inspect transport, health, and public budget releases on data.gov.gr and learn municipal KEP human recourse rights.",
+          "es": "Consulta datos de transporte y salud en data.gov.gr y conoce la atención presencial en KEP.",
+          "ar": "تصفح بيانات النقل والصحة على data.gov.gr وتعرف على قنوات المراجعة البشرية المحلية."
+        },
+        "pledgeLabel": {
+          "en": "I'll back transparent citizen-service standards",
+          "es": "Apoyaré estándares claros en atención ciudadana",
+          "ar": "سأدعم معايير شفافة في خدمة المواطنين"
+        },
+        "transcript": {
+          "en": "Strengthening Greece's beloved neighborhood KEP citizen desks with transparent public algorithms lifts trust dramatically.",
+          "es": "Reforzar las oficinas vecinales KEP con algoritmos públicos transparentes eleva la confianza ciudadana.",
+          "ar": "يرفع تعزيز مراكز خدمة المواطنين بآليات عامة شفافة مستوى الثقة الشعبية بفاعلية."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Possible soon",
+        "reason": {
+          "en": "Data.gov.gr serves as Greece's statutory gateway for open public sector transparency today.",
+          "es": "Data.gov.gr funciona hoy como portal oficial de transparencia pública abierta en Grecia.",
+          "ar": "تعمل بوابة data.gov.gr اليوم كمنفذ رسمي للشفافية العامة والبيانات المفتوحة في اليونان."
+        },
+        "observedMetric": null,
+        "source": "Data.gov.gr Open Government Portal",
+        "sourceUrl": "https://data.gov.gr/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "Data.gov.gr Open Government Portal",
+          "url": "https://data.gov.gr/",
+          "note": "National transparency repository exposing state administrative indicators."
+        },
+        {
+          "title": "Academy of Athens Civic Studies",
+          "url": "https://www.academyofathens.gr/en",
+          "note": "Institutional policy scholarship grounding constitutional clarity."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Greece civic & scholarly review",
+        "es": "Abierto a revisión cívica en Greece",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Greece"
+      },
+      "status": "review_open"
+    },
+    "movie": {
+      "id": "grc-movie",
+      "door": "movie",
+      "icon": "frame",
+      "doorTitle": {
+        "en": "Culture & Creativity",
+        "es": "Cultura y Creatividad",
+        "ar": "الثقافة والإبداع"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Academy of Athens & Aegean Inquiry",
+        "es": "Academia de Atenas e investigación egea",
+        "ar": "أكاديمية أثينا والاستقصاء الإيجي"
+      },
+      "chipTitle": {
+        "en": "Keep Greek manuscripts, Aegean polyphony, and modern letters verifiable",
+        "es": "Cuidar manuscritos griegos, música e historia vivas",
+        "ar": "حفظ المخطوطات اليونانية والموسيقى والأدب بمصداقية"
+      },
+      "title": {
+        "en": "NLG Stavros Niarchos commons: safeguarding Greek heritage",
+        "es": "Biblioteca NLG: preservar manuscritos y lengua viva",
+        "ar": "مكتبة اليونان الوطنية: صون المخطوطات واللغة الحية"
+      },
+      "summary": {
+        "en": "Synthetic study helpers flatten Greek historical nuance and invent fake ancient citations that crowd real library editions.",
+        "es": "Asistentes escolares inventan citas clásicas falsas y aplanan matices griegos desplazando ediciones reales.",
+        "ar": "تختلق المساعدات الدراسية اقتباسات كلاسيكية وهمية وتسطح التراث اليوناني على حساب الطبعات الأصلية."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "National Library of Greece (NLG) preserves Byzantine, classical, and modern manuscripts openly from the Stavros Niarchos Cultural Center.",
+        "es": "La Biblioteca Nacional (NLG) custodia manuscritos bizantinos, clásicos y modernos en abierto en Atenas.",
+        "ar": "تصون المكتبة الوطنية اليونانية المخطوطات البيزنطية والكلاسيكية والحديثة علناً في أثينا."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "discernment",
+        "secondary": "governance",
+        "dependencyLabel": {
+          "en": "Persistent NLG manuscript citations alongside verified translations",
+          "es": "Citas persistentes NLG junto a traducciones verificadas",
+          "ar": "استشهادات مخطوطات ثابتة من المكتبة الوطنية مع ترجمات موثقة"
+        },
+        "safeguardChecklistIdx": 2
+      },
+      "atlasRefs": [
+        "SC-17",
+        "SC-18"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto verifies a Seferis verse or Byzantine herbal line straight against NLG manuscript folios before classroom printing.",
+          "es": "Toto comprueba un verso de Seferis o texto bizantino frente al folio original en NLG antes de imprimirlo en clase.",
+          "ar": "يتحقق توتو من بيت شعري لسفيريس أو نص بيزنطي أمام المخطوطة الأصلية في المكتبة الوطنية قبل الطباعة."
+        },
+        "totoLine": {
+          "en": "Toto: Manuscript folio matches verbatim.",
+          "es": "Toto: Folio del manuscrito coincide exacto.",
+          "ar": "توتو: ورقة المخطوطة مطابقة حرفياً."
+        },
+        "transcript": {
+          "en": "Toto verifies a Seferis verse or Byzantine herbal line straight against NLG manuscript folios before classroom printing.",
+          "es": "Toto comprueba un verso de Seferis o texto bizantino frente al folio original en NLG antes de imprimirlo en clase.",
+          "ar": "يتحقق توتو من بيت شعري لسفيريس أو نص بيزنطي أمام المخطوطة الأصلية في المكتبة الوطنية قبل الطباعة."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Search bots hallucinate bogus Plato quotes that spread across social feeds while NLG authentic editions sit two clicks deeper.",
+          "es": "Buscadores inventan citas falsas atribuidas a Platón mientras ediciones auténticas de la NLG quedan ocultas.",
+          "ar": "تروج محركات البحث اقتباسات مختلقة تُنسب لأفلاطون بينما تبقى طبعات المكتبة الموثوقة بعيدة عن الواجهة."
+        },
+        "transcript": {
+          "en": "Search bots hallucinate bogus Plato quotes that spread across social feeds while NLG authentic editions sit two clicks deeper.",
+          "es": "Buscadores inventan citas falsas atribuidas a Platón mientras ediciones auténticas de la NLG quedan ocultas.",
+          "ar": "تروج محركات البحث اقتباسات مختلقة تُنسب لأفلاطون بينما تبقى طبعات المكتبة الموثوقة بعيدة عن الواجهة."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do schools and public libraries protect ancient and modern Greek texts from invented quotes?",
+          "es": "¿Cómo protegen escuelas y bibliotecas los textos griegos frente a citas falsas?",
+          "ar": "كيف تحمي المدارس والمكتبات النصوص اليونانية القديمة والحديثة من الاقتباسات المختلقة؟"
+        },
+        "transcript": {
+          "en": "How do schools and public libraries protect ancient and modern Greek texts from invented quotes?",
+          "es": "¿Cómo protegen escuelas y bibliotecas los textos griegos frente a citas falsas?",
+          "ar": "كيف تحمي المدارس والمكتبات النصوص اليونانية القديمة والحديثة من الاقتباسات المختلقة؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Anchor Greek school tools to verified National Library (NLG) catalogs.",
+              "es": "Anclar herramientas escolares al catálogo oficial de la NLG.",
+              "ar": "ربط أدوات المدارس اليونانية بفهارس المكتبة الوطنية الموثقة."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Record Cretan, Pontic, and Aegean musical idioms with singer credits.",
+              "es": "Grabar repertorios cretense, póntico y egeo con crédito real.",
+              "ar": "تسجيل التراث الموسيقي في كريت وبحر إيجة مع حفظ أسماء الفنانين."
+            },
+            "light": "Fairness",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Preserve physical print collections across regional municipal libraries.",
+              "es": "Proteger colecciones impresas en bibliotecas municipales.",
+              "ar": "الحفاظ على المجموعات المطبوعة في مكتبات البلديات الإقليمية."
+            },
+            "light": "Wisdom",
+            "shadow": "Dependence"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Connecting curious students directly to National Library manuscripts turns Greek philosophical heritage into a filter against fabrication.",
+          "es": "Conectar al alumnado con la Biblioteca Nacional vuelve la herencia griega un filtro contra invenciones.",
+          "ar": "يحوّل وصل الطلاب مباشرة بمخطوطات المكتبة الوطنية التراثَ اليوناني إلى مصفاة ضد التزييف."
+        },
+        "actionCardTitle": {
+          "en": "Verify any classic quote back to nlg.gr",
+          "es": "Comprueba una cita clásica directamente en nlg.gr",
+          "ar": "تحقق من أي اقتباس كلاسيكي في موقع nlg.gr"
+        },
+        "actionCardStep": {
+          "en": "Search original digitized works on nlg.gr before sharing ancient or modern literary quotes online.",
+          "es": "Consulta obras digitalizadas reales en nlg.gr antes de compartir citas literarias o filosóficas.",
+          "ar": "ابحث عن الأعمال الرقمية الأصلية في nlg.gr قبل مشاركة الاقتباسات الأدبية."
+        },
+        "pledgeLabel": {
+          "en": "I'll trace philosophical quotes to real texts",
+          "es": "Comprobaré citas filosóficas en textos reales",
+          "ar": "سأتبع الاقتباسات الفلسفية إلى نصوصها الأصلية"
+        },
+        "transcript": {
+          "en": "Connecting curious students directly to National Library manuscripts turns Greek philosophical heritage into a filter against fabrication.",
+          "es": "Conectar al alumnado con la Biblioteca Nacional vuelve la herencia griega un filtro contra invenciones.",
+          "ar": "يحوّل وصل الطلاب مباشرة بمخطوطات المكتبة الوطنية التراثَ اليوناني إلى مصفاة ضد التزييف."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "The National Library of Greece actively digitizes manuscripts and public collections at its modern Athens commons today.",
+          "es": "La Biblioteca Nacional de Grecia digitaliza hoy manuscritos y colecciones públicas desde Atenas.",
+          "ar": "تُرقمن المكتبة الوطنية اليونانية اليوم المخطوطات والمجموعات العامة علناً في أثينا."
+        },
+        "observedMetric": null,
+        "source": "National Library of Greece Open Access",
+        "sourceUrl": "https://www.nlg.gr/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "National Library of Greece Open Access",
+          "url": "https://www.nlg.gr/",
+          "note": "Public library network safeguarding Greek print, Byzantine, and digital memory."
+        },
+        {
+          "title": "Academy of Athens Literary Archives",
+          "url": "https://www.academyofathens.gr/en",
+          "note": "Linguistic and historical lexicons upholding textual accuracy."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Greece civic & scholarly review",
+        "es": "Abierto a revisión cívica en Greece",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Greece"
+      },
+      "status": "review_open"
+    },
+    "world": {
+      "id": "grc-world",
+      "door": "world",
+      "icon": "lamp",
+      "doorTitle": {
+        "en": "Public Good",
+        "es": "Bien Público",
+        "ar": "الصالح العام"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Academy of Athens & Aegean Inquiry",
+        "es": "Academia de Atenas e investigación egea",
+        "ar": "أكاديمية أثينا والاستقصاء الإيجي"
+      },
+      "chipTitle": {
+        "en": "Defend forests, island waters, and ADMIE cables with open alerts",
+        "es": "Proteger bosques, aguas insulares y cables con alerta abierta",
+        "ar": "حماية الغابات ومياه الجزر والكابلات بإنذار مفتوح"
+      },
+      "title": {
+        "en": "Aegean & wildfire resilience: Meteo.gr & ADMIE coordination",
+        "es": "Resiliencia egea: coordinación Meteo.gr y ADMIE",
+        "ar": "مرونة إيجة والحرائق: تنسيق ميتيو والشبكة"
+      },
+      "summary": {
+        "en": "Dry August Meltemi winds test transmission lines and pine forests at once — requiring rapid unified warnings across 200 islands.",
+        "es": "Vientos Meltemi de agosto ponen a prueba redes y pinares — exigiendo alertas unificadas en más de 200 islas.",
+        "ar": "تختبر رياح الصيف الجافة خطوط الكهرباء والغابات معاً — ما يتطلب إنذاراً موحداً سريعاً عبر الجزر."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Greece pairs real meteorological stations (Meteo.gr) and ADMIE island interconnectors with urgent infrastructure and governance work ahead.",
+        "es": "Grecia une estaciones reales (Meteo.gr) e interconexión ADMIE, con clara urgencia en gobernanza e infraestructura.",
+        "ar": "تقرن اليونان محطات الرصد الحقيقية بربط الجزر، مع أولوية عاجلة لتقوية البنية والحوكمة."
+      },
+      "shadowTag": "Power",
+      "binding": {
+        "primary": "governance",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "Unified Meteo.gr fire-wind warnings paired with local island municipal drills",
+          "es": "Alertas unificadas Meteo.gr unidas a simulacros municipales en islas",
+          "ar": "تحذيرات حرائق ورياح موحدة مع تدريبات بلديات الجزر"
+        },
+        "safeguardChecklistIdx": 3
+      },
+      "atlasRefs": [
+        "SC-19",
+        "SC-21"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto watches fire lookouts, ferry captains, and ADMIE dispatchers share the same plain emergency frequency before Meltemi gales.",
+          "es": "Toto ve a vigilantes forestales, capitanes de ferri y red ADMIE usar la misma frecuencia clara antes del viento.",
+          "ar": "يرى توتو مراقبي الغابات وقباطنة العبارات ومشغلي الشبكة يستخدمون تردد طوارئ واضحاً قبل هبوب العاصفة."
+        },
+        "totoLine": {
+          "en": "Toto: Sea, fire, and grid crews synced.",
+          "es": "Toto: Mar, fuego y red sincronizados.",
+          "ar": "توتو: البحر والنار والشبكة متزامنون."
+        },
+        "transcript": {
+          "en": "Toto watches fire lookouts, ferry captains, and ADMIE dispatchers share the same plain emergency frequency before Meltemi gales.",
+          "es": "Toto ve a vigilantes forestales, capitanes de ferri y red ADMIE usar la misma frecuencia clara antes del viento.",
+          "ar": "يرى توتو مراقبي الغابات وقباطنة العبارات ومشغلي الشبكة يستخدمون تردد طوارئ واضحاً قبل هبوب العاصفة."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Disjointed civil-defense broadcasts conflict with proprietary mapping apps, slowing ferry re-routing and hill evacuations.",
+          "es": "Mensajes dispares chocan con mapas privados y retrasan desvíos de ferris y evacuaciones de laderas.",
+          "ar": "تتضارب رسائل الحماية مع تطبيقات الخرائط الخاصة فتؤخر توجيه العبارات وإخلاء المنحدرات."
+        },
+        "transcript": {
+          "en": "Disjointed civil-defense broadcasts conflict with proprietary mapping apps, slowing ferry re-routing and hill evacuations.",
+          "es": "Mensajes dispares chocan con mapas privados y retrasan desvíos de ferris y evacuaciones de laderas.",
+          "ar": "تتضارب رسائل الحماية مع تطبيقات الخرائط الخاصة فتؤخر توجيه العبارات وإخلاء المنحدرات."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do open data and island interconnectors reinforce Mediterranean safety?",
+          "es": "¿Cómo refuerzan datos abiertos e interconexión insular la seguridad mediterránea?",
+          "ar": "كيف تعزز البيانات المفتوحة والربط بين الجزر أمان البحر المتوسط؟"
+        },
+        "transcript": {
+          "en": "How do open data and island interconnectors reinforce Mediterranean safety?",
+          "es": "¿Cómo refuerzan datos abiertos e interconexión insular la seguridad mediterránea?",
+          "ar": "كيف تعزز البيانات المفتوحة والربط بين الجزر أمان البحر المتوسط؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Keep Meteo.gr hazard feeds and ADMIE outage priorities legally open.",
+              "es": "Mantener abiertas alertas Meteo.gr y prioridades de corte ADMIE.",
+              "ar": "إبقاء تنبيهات ميتيو وأولويات الشبكة مفتوحة قانونياً للجميع."
+            },
+            "light": "Clarity",
+            "shadow": "Power"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Fund local volunteer forestry fire-watches in rural and island communes.",
+              "es": "Financiar brigadas forestales vecinales en municipios e islas.",
+              "ar": "تمويل فرق مراقبة الحرائق المجتمعية المتطوعة في القرى والجزر."
+            },
+            "light": "Fairness",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Preserve autonomous port power reserves across Aegean ferry hubs.",
+              "es": "Proteger reservas energéticas propias en puertos clave del Egeo.",
+              "ar": "حفظ احتياطيات طاقة مستقلة في موانئ العبارات الرئيسية."
+            },
+            "light": "Capability",
+            "shadow": "Dependence"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Pairing Meteo.gr scientific stations with village fire volunteers makes island connectivity resilient against summer storms.",
+          "es": "Unir estaciones Meteo.gr con voluntarios forestales vuelve más seguras islas y laderas cada verano.",
+          "ar": "يجعل الجمع بين محطات الرصد العلمي ومتطوعي القرى الجزرَ أكثر صموداً في العواصف الصيفية."
+        },
+        "actionCardTitle": {
+          "en": "Follow Meteo.gr alerts and summer evacuation routes",
+          "es": "Sigue alertas Meteo.gr y rutas locales de evacuación",
+          "ar": "تابع تنبيهات meteo.gr ومسارات الإخلاء المحلية"
+        },
+        "actionCardStep": {
+          "en": "Bookmark meteo.gr fire-weather maps and confirm the offline assembly point at your neighborhood square or harbor.",
+          "es": "Guarda mapas Meteo.gr y confirma el punto de encuentro sin red en tu plaza o puerto.",
+          "ar": "احفظ خرائط ميتيو وتأكد من نقطة التجمع غير المتصلة في حيّك أو مينائك."
+        },
+        "pledgeLabel": {
+          "en": "I'll combine public alerts with neighborhood readiness",
+          "es": "Uniré alertas públicas con preparación vecinal",
+          "ar": "سأجمع بين التنبيه العام والاستعداد المجتمعي"
+        },
+        "transcript": {
+          "en": "Pairing Meteo.gr scientific stations with village fire volunteers makes island connectivity resilient against summer storms.",
+          "es": "Unir estaciones Meteo.gr con voluntarios forestales vuelve más seguras islas y laderas cada verano.",
+          "ar": "يجعل الجمع بين محطات الرصد العلمي ومتطوعي القرى الجزرَ أكثر صموداً في العواصف الصيفية."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Meteo.gr and ADMIE deliver real-time public grid and atmospheric indicators across Greece today.",
+          "es": "Meteo.gr y ADMIE difunden hoy indicadores reales de red eléctrica y riesgo atmosférico en Grecia.",
+          "ar": "تنشر ميتيو وشبكة ADMIE مؤشرات الشبكة والأحوال الجوية علناً اليوم."
+        },
+        "observedMetric": null,
+        "source": "Meteo.gr National Alert Network",
+        "sourceUrl": "https://www.meteo.gr/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "Meteo.gr National Alert Network",
+          "url": "https://www.meteo.gr/",
+          "note": "Real-time wildfire weather, heat, and wind warning dissemination."
+        },
+        {
+          "title": "ADMIE Island Grid Interconnection",
+          "url": "https://www.admie.gr/en",
+          "note": "Linking clean generation across mainland and island municipalities."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Greece civic & scholarly review",
+        "es": "Abierto a revisión cívica en Greece",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Greece"
+      },
+      "status": "review_open"
+    }
+  }
+}

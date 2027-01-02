@@ -1,0 +1,971 @@
+{
+  "iso": "TGO",
+  "countryName": "Togo",
+  "countryTradition": {
+    "traditionLabel": {
+      "en": "Koutammakou Earth Towers, Nana Benz Guilds & Lomé Port",
+      "es": "Torres de tierra Koutammakou, Nana Benz y puerto Lomé",
+      "ar": "أبراج كوتاماكو الطينية ونقابة نانا بنز وميناء لومي"
+    },
+    "era": "living",
+    "originRegion": {
+      "en": "Togo",
+      "es": "Togo",
+      "ar": "توغو"
+    },
+    "originNote": {
+      "en": "Togo joins Batammariba earthen tower-houses of Koutammakou, Nana Benz textile guilds, and Lomé transit trade with INSEED and WHO.",
+      "es": "Togo une las torres de barro Koutammakou, las comerciantes textiles Nana Benz y el puerto de Lomé con INSEED y OMS.",
+      "ar": "تجمع توغو أبراج كوتاماكو الطينية ونقابات تاجرات المنسوجات نانا بنز وميناء لومي مع المعهد الإحصائي والصحة."
+    },
+    "sources": [
+      {
+        "title": "INSEED Togo Statistics Institute",
+        "url": "https://inseed.tg/",
+        "note": "Publishing demographic, agricultural, price, and household infrastructure statistics."
+      },
+      {
+        "title": "WHO Togo Health Overview",
+        "url": "https://www.who.int/countries/tgo",
+        "note": "Supporting primary health units, rural solar cold chains, and water sanitation."
+      }
+    ]
+  },
+  "domains": {
+    "mysteries": {
+      "id": "tgo-mysteries",
+      "door": "mysteries",
+      "icon": "chalkboard",
+      "doorTitle": {
+        "en": "Open Problems",
+        "es": "Problemas Abiertos",
+        "ar": "مشكلات مفتوحة"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Koutammakou Earth Towers, Nana Benz Guilds & Lomé Port",
+        "es": "Torres de tierra Koutammakou, Nana Benz y puerto Lomé",
+        "ar": "أبراج كوتاماكو الطينية ونقابة نانا بنز وميناء لومي"
+      },
+      "chipTitle": {
+        "en": "Verify Mono floods, Kara rains & stats via INSEED",
+        "es": "Validar crecidas del Mono, lluvias y datos vía INSEED",
+        "ar": "التحقق من فيضان مونو وأمطار كارا والإحصاء عبر INSEED"
+      },
+      "title": {
+        "en": "Mono Basin & Atakora Monsoon: verified gauges first",
+        "es": "Cuenca del Mono y Atakora: reglas y datos primero",
+        "ar": "حوض مونو وأمطار أتاكورا: القياس الموثق أولاً"
+      },
+      "summary": {
+        "en": "Sharp rainy seasons along the Atakora mountains feeding the Mono valley and Lomé coastal swells demand clear national baselines.",
+        "es": "Lluvias intensas sobre los montes Atakora hacia el valle del Mono y marejadas en Lomé exigen datos fiables.",
+        "ar": "تتطلب أمطار جبال أتاكورا المغذية لوادي مونو وأمواج ساحل لومي بياناتٍ وإحصاءاتٍ وطنيةً واضحة."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Regional Coverage (1 of 4 baseline pillars tracked in Togo); comprehensive empirical readiness scoring awaits testing.",
+        "es": "Cobertura regional (1 de 4 pilares base observados en Togo); la nota empírica integral aguarda evaluación.",
+        "ar": "تغطية إقليمية (ركيزة واحدة من أربع في توغو)؛ والتقييم التجريبي الشامل ينتظر الدراسة الكاملة."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "discernment",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "INSEED official data tables paired with Mono gauges & Ewe/Kabiyè radio",
+          "es": "Tablas oficiales de inseed.tg junto a reglas del Mono y radio en ewe/kabiyè",
+          "ar": "جداول inseed.tg الرسمية مع مقاييس نهر مونو وإذاعات الإيوي والكابيي"
+        },
+        "safeguardChecklistIdx": 2
+      },
+      "atlasRefs": [
+        "SC-06",
+        "SC-14"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto listens near Sokodé as a town announcer reads household district tables from inseed.tg alongside Mono bridge staff levels.",
+          "es": "Toto escucha cerca de Sokodé leer cuadros distritales de inseed.tg junto a niveles diarios en puentes del Mono.",
+          "ar": "يستمع توتو قرب سوكودي إلى مذيعة تقرأ جداول الأقاليم من inseed.tg بموازاة مناسيب جسر نهر مونو."
+        },
+        "totoLine": {
+          "en": "Toto: INSEED tables & river levels matched cleanly.",
+          "es": "Toto: Tablas INSEED y niveles del río coincidieron.",
+          "ar": "توتو: تطابقت جداول الإحصاء ومناسيب النهر بوضوح."
+        },
+        "transcript": {
+          "en": "Toto listens near Sokodé as a town announcer reads household district tables from inseed.tg alongside Mono bridge staff levels.",
+          "es": "Toto escucha cerca de Sokodé leer cuadros distritales de inseed.tg junto a niveles diarios en puentes del Mono.",
+          "ar": "يستمع توتو قرب سوكودي إلى مذيعة تقرأ جداول الأقاليم من inseed.tg بموازاة مناسيب جسر نهر مونو."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Old coastal washout photos and alarming Nangbéto spillover rumors hit chats fast whenever heavy Atakora showers break.",
+          "es": "Fotos viejas de erosión costera y rumores del embalse de Nangbéto corren rápido en cuanto caen lluvias en Atakora.",
+          "ar": "تنتشر صور تآكل الساحل القديمة وشائعات مفيض سدود مونو بسرعة عند اشتداد أمطار أتاكora."
+        },
+        "transcript": {
+          "en": "Old coastal washout photos and alarming Nangbéto spillover rumors hit chats fast whenever heavy Atakora showers break.",
+          "es": "Fotos viejas de erosión costera y rumores del embalse de Nangbéto corren rápido en cuanto caen lluvias en Atakora.",
+          "ar": "تنتشر صور تآكل الساحل القديمة وشائعات مفيض سدود مونو بسرعة عند اشتداد أمطار أتاكora."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do Kara highland growers, Mono riverside farmers, and Lomé neighborhoods check rain and household facts calmly?",
+          "es": "¿Cómo comprueban agricultores de Kara, riberas del Mono y barrios de Lomé lluvias y datos sin sobresaltos?",
+          "ar": "كيف يتحقق مزارعو مرتفعات كارا وضفاف مونو وأحياء لومي من الأمطار والبيانات دون إشاعات؟"
+        },
+        "transcript": {
+          "en": "How do Kara highland growers, Mono riverside farmers, and Lomé neighborhoods check rain and household facts calmly?",
+          "es": "¿Cómo comprueban agricultores de Kara, riberas del Mono y barrios de Lomé lluvias y datos sin sobresaltos?",
+          "ar": "كيف يتحقق مزارعو مرتفعات كارا وضفاف مونو وأحياء لومي من الأمطار والبيانات دون إشاعات؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Anchor official population, price, and agricultural statistics openly at inseed.tg.",
+              "es": "Basar estadísticas demográficas, de precios y cultivos directamente en inseed.tg.",
+              "ar": "الاعتماد في بيانات السكان والأسعار والزراعة مباشرةً على المنصة المفتوحة inseed.tg."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Cross-verify village water, sanitation, and seasonal disease bulletins via who.int/countries/tgo.",
+              "es": "Cotejar avisos sanitarios, agua potable y alertas estacionales mediante who.int/countries/tgo.",
+              "ar": "مطابقة نشرات المياه الآمنة والوقاية الموسمية عبر صفحة الصحة العالمية في who.int/countries/tgo."
+            },
+            "light": "Wisdom",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Preserve local community radio reports in Ewe, Kabiyè, Kotokoli, and French near bridge gauges.",
+              "es": "Conservar radios locales en ewe, kabiyè, kotokoli y francés junto a escalas fluviales en puentes.",
+              "ar": "صون البث الإذاعي المحلي بالإيوي والكابيي والكوتوكولي والفرنسية بجانب مقاييس الجسور."
+            },
+            "light": "Foresight",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Open national statistics at INSEED paired with Mono gauges and Ewe-Kabiyè-Kotokoli radio calm seasonal worries quickly.",
+          "es": "Estadísticas abiertas en inseed.tg con reglas en puentes y radio en ewe, kabiyè y kotokoli calman dudas pronto.",
+          "ar": "يهدئ اقتران إحصاءات inseed.tg المفتوحة بمقاييس النهر والإذاعات المحلية قلقَ المواسم سريعاً."
+        },
+        "actionCardTitle": {
+          "en": "Check INSEED Togo tables & WHO health advisories",
+          "es": "Consulta datos en inseed.tg y alertas en OMS Togo",
+          "ar": "راجع جداول INSEED توغو ونشرات الصحة العالمية"
+        },
+        "actionCardStep": {
+          "en": "Verify household and rural metrics at inseed.tg alongside seasonal health updates on who.int/countries/tgo.",
+          "es": "Verifica cifras domésticas y rurales en inseed.tg junto a avisos sanitarios en who.int/countries/tgo.",
+          "ar": "تحقق من أرقام الأسر والريف في inseed.tg مع التنبيهات الصحية على who.int/countries/tgo."
+        },
+        "pledgeLabel": {
+          "en": "I'll verify Togo baselines via INSEED & local radio",
+          "es": "Validaré cifras en inseed.tg junto a la radio comunitaria",
+          "ar": "سأتحقق من المؤشرات عبر inseed.tg والإذاعة المحلية"
+        },
+        "transcript": {
+          "en": "Open national statistics at INSEED paired with Mono gauges and Ewe-Kabiyè-Kotokoli radio calm seasonal worries quickly.",
+          "es": "Estadísticas abiertas en inseed.tg con reglas en puentes y radio en ewe, kabiyè y kotokoli calman dudas pronto.",
+          "ar": "يهدئ اقتران إحصاءات inseed.tg المفتوحة بمقاييس النهر والإذاعات المحلية قلقَ المواسم سريعاً."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "INSEED statistical tables, Nangbéto downstream town committees, and multilingual Togolese FM stations operate actively today.",
+          "es": "Tablas estadísticas de inseed.tg, comités aguas abajo del Mono y emisoras FM multilingües operan hoy.",
+          "ar": "تعمل جداول inseed.tg الإحصائية ولجان ضفاف نهر مونو ومحطات الإذاعة المحلية اليوم."
+        },
+        "observedMetric": null,
+        "source": "INSEED Togo Baselines",
+        "sourceUrl": "https://inseed.tg/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "INSEED Togo Baselines",
+          "url": "https://inseed.tg/",
+          "note": "Publishing official national, regional, agricultural, and household tables."
+        },
+        {
+          "title": "WHO Togo Seasonal Bulletins",
+          "url": "https://www.who.int/countries/tgo",
+          "note": "Tracking safe water, sanitation, and primary clinic preparedness."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Togo civic & scholarly review",
+        "es": "Abierto a revisión cívica en Togo",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Togo"
+      },
+      "status": "review_open"
+    },
+    "gadgets": {
+      "id": "tgo-gadgets",
+      "door": "gadgets",
+      "icon": "pocket",
+      "doorTitle": {
+        "en": "Everyday Technologies",
+        "es": "Tecnologías Cotidianas",
+        "ar": "تقنيات يومية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Koutammakou Earth Towers, Nana Benz Guilds & Lomé Port",
+        "es": "Torres de tierra Koutammakou, Nana Benz y puerto Lomé",
+        "ar": "أبراج كوتاماكو الطينية ونقابة نانا بنز وميناء لومي"
+      },
+      "chipTitle": {
+        "en": "Keep clinic solar, CFA cash & earthen grain lofts",
+        "es": "Solar clínico, efectivo CFA y graneros elevados de barro",
+        "ar": "بقاء شمسية العيادات ونقد CFA ومخازن الحبوب الطينية"
+      },
+      "title": {
+        "en": "CIZO Solar, CFA Cash & Takienta Granaries: off-grid calm",
+        "es": "Solar rural, CFA y graneros Takienta: calma diaria",
+        "ar": "طاقة الريف ونقد CFA ومخازن تاكينتا: صمود يومي"
+      },
+      "summary": {
+        "en": "Urban mobile wallets like TMoney and Flooz speed trade in Lomé, yet Savanes and Plateaux clinics depend on local solar power.",
+        "es": "Billeteras TMoney y Flooz agilizan Lomé, aunque clínicas en Savanes y Plateaux confían en energía solar local.",
+        "ar": "تُسرّع محافظ الهاتف المعاملات في لومي، غير أن عيادات السافانا والهضاب تعتمد على الطاقة الشمسية."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Solar-cooled rural health posts, CFA banknotes, printed vaccination cards, and elevated clay grain silos keep staples dry and safe.",
+        "es": "Postas solares de salud, billetes CFA, cartillas impresas y silos de barro elevados resguardan vacunas y grano.",
+        "ar": "تحفظ العيادات الشمسية وأوراق CFA ودفاتر التطعيم الورقية وصوامع الطين المرتفعة اللقاحات والحبوب آمنة."
+      },
+      "shadowTag": "Dependence",
+      "binding": {
+        "primary": "t_half",
+        "secondary": "infrastructure",
+        "dependencyLabel": {
+          "en": "Rural clinic solar cold-chains, CFA notes & earthen takienta silos",
+          "es": "Cadena solar en clínicas, billetes CFA y graneros takienta de barro",
+          "ar": "تبريد شمسي بالعيادات ونقد CFA ومخازن تاكينتا الطينية الجافة"
+        },
+        "safeguardChecklistIdx": 0
+      },
+      "atlasRefs": [
+        "SC-19",
+        "SC-20"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto climbs past a dry clay takienta grain loft in Kara beside a clinic fridge powered reliably by rooftop solar panels.",
+          "es": "Toto observa un granero seco de barro takienta en Kara junto a una nevera clínica alimentada por paneles solares.",
+          "ar": "يصعد توتو قرب مخزن حبوب طيني جاف في كارا بجوار ثلاجة لقاحات بعيادةٍ تعمل بألواح الشمسية."
+        },
+        "totoLine": {
+          "en": "Toto: Solar fridge & dry earthen loft kept safe.",
+          "es": "Toto: Nevera solar y granero de barro protegieron reservas.",
+          "ar": "توتو: الثلاجة الشمسية ومخزن الطين الجاف صانا المخزون."
+        },
+        "transcript": {
+          "en": "Toto climbs past a dry clay takienta grain loft in Kara beside a clinic fridge powered reliably by rooftop solar panels.",
+          "es": "Toto observa un granero seco de barro takienta en Kara junto a una nevera clínica alimentada por paneles solares.",
+          "ar": "يصعد توتو قرب مخزن حبوب طيني جاف في كارا بجوار ثلاجة لقاحات بعيادةٍ تعمل بألواح الشمسية."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Telecom drops during Harmattan dust or rainy storms stall app-only phone payments across market corridors north from Lomé.",
+          "es": "Cortes de red en tormentas o polvo Harmattan detienen pagos exclusivos por móvil del puerto de Lomé hacia el norte.",
+          "ar": "تعطل انقطاعات الإشارة وقت العواصف أو الغبار الدفعَ التطبيقي على الطرق شمالاً من لومي."
+        },
+        "transcript": {
+          "en": "Telecom drops during Harmattan dust or rainy storms stall app-only phone payments across market corridors north from Lomé.",
+          "es": "Cortes de red en tormentas o polvo Harmattan detienen pagos exclusivos por móvil del puerto de Lomé hacia el norte.",
+          "ar": "تعطل انقطاعات الإشارة وقت العواصف أو الغبار الدفعَ التطبيقي على الطرق شمالاً من لومي."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How do Dapaong health posts, Kpalimé growers, and Lomé Grand Marché vendors stay resilient when grid lines dip?",
+          "es": "¿Cómo resisten postas de Dapaong, cafetaleros de Kpalimé y vendedoras de Lomé cuando cae la línea?",
+          "ar": "كيف تصمد مراكز داباونغ ومزارعو كباليمي وبائعات سوق لومي الكبير عند تذبذب الكهرباء؟"
+        },
+        "transcript": {
+          "en": "How do Dapaong health posts, Kpalimé growers, and Lomé Grand Marché vendors stay resilient when grid lines dip?",
+          "es": "¿Cómo resisten postas de Dapaong, cafetaleros de Kpalimé y vendedoras de Lomé cuando cae la línea?",
+          "ar": "كيف تصمد مراكز داباونغ ومزارعو كباليمي وبائعات سوق لومي الكبير عند تذبذب الكهرباء؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Expand off-grid solar-battery cold chains for USP clinics and village water pumps across all five regions.",
+              "es": "Ampliar frío solar autónomo en postas USP y bombas solares de agua en las cinco regiones.",
+              "ar": "توسيع سلاسل التبريد الشمسية المستقلة لمراكز USP ومضخات المياه الريفية في الأقاليم الخمسة."
+            },
+            "light": "Capability",
+            "shadow": "Control"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Keep CFA Franc cash and printed maternal-child cards accepted alongside TMoney and Flooz.",
+              "es": "Mantener billetes CFA y cartillas impresas aceptados junto a billeteras TMoney y Flooz.",
+              "ar": "إبقاء أوراق الفرنك CFA وبطاقات الأمومة الورقية مقبولةً مع المحافظ الهاتفية."
+            },
+            "light": "Fairness",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Preserve breathable earthen takienta seed lofts, cool clay jars, and battery FM receivers.",
+              "es": "Conservar graneros secos de barro takienta, cántaros frescos y radios FM con pilas.",
+              "ar": "صون صوامع تاكينتا الطينية الجافة لخزن البذور وأواني الفخار المبردة وأجهزة الراديو."
+            },
+            "light": "Foresight",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Rural USP clinic solar cold rooms combined with CFA cash and clay grain lofts shield Savanes and Maritime households cleanly.",
+          "es": "Frío solar en postas USP junto a efectivo CFA y graneros secos protege hogares de Savanes a la costa.",
+          "ar": "يحفظ التبريد الشمسي للمراكز مع النقد الورقي ومخازن الحبوب الطينية الأسرَ من السافانا حتى الساحل."
+        },
+        "actionCardTitle": {
+          "en": "Keep paper card, CFA cash & dry seed jar",
+          "es": "Conserva cartilla impresa, efectivo CFA y vasija seca",
+          "ar": "احتفظ بالبطاقة الورقية ونقد CFA ووعاء البذور الجاف"
+        },
+        "actionCardStep": {
+          "en": "Review clinic cold-chain coverage at who.int/countries/tgo alongside household energy stats on inseed.tg.",
+          "es": "Consulta cobertura sanitaria en who.int/countries/tgo junto a estadísticas energéticas en inseed.tg.",
+          "ar": "راجع دعم التبريد العيادي في who.int/countries/tgo مع بيانات الطاقة الأسرية في inseed.tg."
+        },
+        "pledgeLabel": {
+          "en": "I'll back autonomous USP solar & CFA-plus-mobile pay",
+          "es": "Apoyaré solar autónomo USP y pagos mixtos CFA y móvil",
+          "ar": "سأدعم شمسية المراكز الصحية وتكامل النقد والهاتف"
+        },
+        "transcript": {
+          "en": "Rural USP clinic solar cold rooms combined with CFA cash and clay grain lofts shield Savanes and Maritime households cleanly.",
+          "es": "Frío solar en postas USP junto a efectivo CFA y graneros secos protege hogares de Savanes a la costa.",
+          "ar": "يحفظ التبريد الشمسي للمراكز مع النقد الورقي ومخازن الحبوب الطينية الأسرَ من السافانا حتى الساحل."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Community USP clinic solar fridges, village CIZO solar kits, and cash-plus-mobile stalls serve all five Togolese regions today.",
+          "es": "Neveras solares en postas USP, kits solares rurales y puestos mixtos de CFA y móvil sirven hoy el país.",
+          "ar": "تعمل ثلاجات مراكز USP الشمسية ومعدات الطاقة الريفية وأسواق النقد والهاتف في أقاليم توغو اليوم."
+        },
+        "observedMetric": null,
+        "source": "WHO Togo Clinic Cold Chains",
+        "sourceUrl": "https://www.who.int/countries/tgo",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "WHO Togo Clinic Cold Chains",
+          "url": "https://www.who.int/countries/tgo",
+          "note": "Supporting solar vaccine cold chains across rural health facilities."
+        },
+        {
+          "title": "INSEED Togo Living Conditions",
+          "url": "https://inseed.tg/",
+          "note": "Tracking household electrification, off-grid solar, and basic services."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Togo civic & scholarly review",
+        "es": "Abierto a revisión cívica en Togo",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Togo"
+      },
+      "status": "review_open"
+    },
+    "epic": {
+      "id": "tgo-epic",
+      "door": "epic",
+      "icon": "eye",
+      "doorTitle": {
+        "en": "Transformative Powers",
+        "es": "Poderes Transformadores",
+        "ar": "قدرات تحولية"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Koutammakou Earth Towers, Nana Benz Guilds & Lomé Port",
+        "es": "Torres de tierra Koutammakou, Nana Benz y puerto Lomé",
+        "ar": "أبراج كوتاماكو الطينية ونقابة نانا بنز وميناء لومي"
+      },
+      "chipTitle": {
+        "en": "Connect Lomé port skills, Nana Benz & Kpalimé co-ops",
+        "es": "Unir puerto de Lomé, Nana Benz y gremios de Kpalimé",
+        "ar": "ربط مهارات ميناء لومي وتاجرات نانا بنز وتعاونيات كباليمي"
+      },
+      "title": {
+        "en": "Nana Benz Guilds, Lomé Port & Youth Co-ops: fair lift",
+        "es": "Gremios Nana Benz, puerto y agro-jóvenes: alza justa",
+        "ar": "نقابات نانا بنز وميناء لومي وتعاونيات الشباب: نمو عادل"
+      },
+      "summary": {
+        "en": "Historic Nana Benz textile wholesaler networks and Lomé's deep-water corridor share Togo with Kpalimé coffee-cocoa and yam farmers.",
+        "es": "Redes textiles históricas Nana Benz y el puerto de Lomé conviven con cafetaleros de Kpalimé y agricultores del norte.",
+        "ar": "تجاور شبكات تجارة الأقمشة نانا بنز وميناء لومي العميق مزارعي البن والكاكاو في كباليمي وفلاحي الشمال."
+      },
+      "honestyLabel": "Possible soon",
+      "honestyNote": {
+        "en": "Regional Coverage (1 of 4 baseline pillars); clear Ewe-Kabiyè-French credit appeals and rural processing broaden shared prosperity.",
+        "es": "Cobertura regional (1 de 4 pilares); apelación clara en ewe, kabiyè y francés más proceso rural amplían ingresos.",
+        "ar": "تغطية إقليمية (ركيزة واحدة من أربع)؛ وتوسّع مراجعة التظلم المحلية والتصنيع الريفي سبل العيش."
+      },
+      "shadowTag": "Control",
+      "binding": {
+        "primary": "p8_post_labor",
+        "secondary": "governance",
+        "dependencyLabel": {
+          "en": "Clear French-Ewe-Kabiyè dispute appeals plus Lomé-agro skills",
+          "es": "Apelación clara en francés, ewe y kabiyè más oficios portuarios y rurales",
+          "ar": "مراجعة واضحة بالفرنسية والإيوي والكابيي مع مهارات الميناء والزراعة"
+        },
+        "safeguardChecklistIdx": 4
+      },
+      "atlasRefs": [
+        "SC-09",
+        "SC-12"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto visits a women's cooperative near Kpalimé sorting sun-dried cocoa beans with transparent weight slips and quick local credit.",
+          "es": "Toto visita una cooperativa femenina en Kpalimé pesando cacao seco con boletas claras y crédito justo.",
+          "ar": "يزور توتو تعاونيةً نسائية قرب كباليمي تزن الكاكاو المجفف شمسياً مع وصولات وزن واضحة وقروض عادلة."
+        },
+        "totoLine": {
+          "en": "Toto: Solar cocoa slips kept women growers paid fairly.",
+          "es": "Toto: Boletas claras aseguraron pago justo en Kpalimé.",
+          "ar": "توتو: حفظت وصولات الوزن الشفافة أرباحَ المزارعات."
+        },
+        "transcript": {
+          "en": "Toto visits a women's cooperative near Kpalimé sorting sun-dried cocoa beans with transparent weight slips and quick local credit.",
+          "es": "Toto visita una cooperativa femenina en Kpalimé pesando cacao seco con boletas claras y crédito justo.",
+          "ar": "يزور توتو تعاونيةً نسائية قرب كباليمي تزن الكاكاو المجفف شمسياً مع وصولات وزن واضحة وقروض عادلة."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Opaque delivery-platform locks and rigid loan filters freeze zémidjan drivers and market women out without readable explanation.",
+          "es": "Bloqueos opacos en plataformas y filtros de crédito excluyen mototaxis y comerciantes sin explicación clara.",
+          "ar": "يُقصي الحظر الغامض ومرشحات القروض الآلية سائقي الدراجات والتاجرات دون تفسير مقروء."
+        },
+        "transcript": {
+          "en": "Opaque delivery-platform locks and rigid loan filters freeze zémidjan drivers and market women out without readable explanation.",
+          "es": "Bloqueos opacos en plataformas y filtros de crédito excluyen mototaxis y comerciantes sin explicación clara.",
+          "ar": "يُقصي الحظر الغامض ومرشحات القروض الآلية سائقي الدراجات والتاجرات دون تفسير مقروء."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How does Togo connect Lomé trade corridors with Kara-Savanes youth mechanics, Kpalimé farm co-ops, and market guilds?",
+          "es": "¿Cómo enlaza Togo el corredor de Lomé con jóvenes técnicos de Kara, cooperativas de Kpalimé y comerciantes?",
+          "ar": "كيف تربط توغو ممر تجارة لومي بمهارات شباب كارا والسافانا وتعاونيات كباليمي وتاجرات السوق؟"
+        },
+        "transcript": {
+          "en": "How does Togo connect Lomé trade corridors with Kara-Savanes youth mechanics, Kpalimé farm co-ops, and market guilds?",
+          "es": "¿Cómo enlaza Togo el corredor de Lomé con jóvenes técnicos de Kara, cooperativas de Kpalimé y comerciantes?",
+          "ar": "كيف تربط توغو ممر تجارة لومي بمهارات شباب كارا والسافانا وتعاونيات كباليمي وتاجرات السوق؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Expand technical tracks in port logistics, clean solar repairs, and coffee-cocoa agro-processing.",
+              "es": "Ampliar escuelas técnicas en logística portuaria, reparación solar y transformación de café-cacao.",
+              "ar": "توسيع المسارات المهنية في لوجستيات الميناء وصيانة الطاقة الشمسية وتصنيع البن والكاكاو."
+            },
+            "light": "Capability",
+            "shadow": "Power"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Require readable Ewe, Kabiyè, and French appeals in transport apps and women microcredit.",
+              "es": "Exigir apelación legible en ewe, kabiyè y francés en apps de transporte y microcrédito femenino.",
+              "ar": "إلزام مسارات تظلم واضحة بالإيوي والكابيي والفرنسية في تطبيقات النقل والقروض النسائية."
+            },
+            "light": "Clarity",
+            "shadow": "Control"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Promote Nana Benz textile market mentorships and transparent northern shea-sesame co-op ledgers.",
+              "es": "Apoyar mentorías comerciales de Nana Benz y registros claros en cooperativas de karité y sésamo.",
+              "ar": "دعم إرشاد تاجرات نانا بنز وسجلات الأسعار المفتوحة لتعاونيات الشيا والسمسم بالشمال."
+            },
+            "light": "Fairness",
+            "shadow": "Truth"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Readable Ewe-Kabiyè appeals paired with solar maintenance fellowships and women agro-cooperatives spread dignified income inland.",
+          "es": "Apelación clara en ewe y kabiyè junto a formación solar y cooperativas rurales reparte ingresos al interior.",
+          "ar": "يوزّع اقتران وضوح التظلم المحلي بالتدريب الشمسي وتعاونيات النساء الدخلَ الكريم نحو الداخل."
+        },
+        "actionCardTitle": {
+          "en": "Back local-language appeals & women co-op trade",
+          "es": "Apoya apelación local y cooperativas femeninas",
+          "ar": "ادعم وضوح التظلم المحلي وتعاونيات النساء"
+        },
+        "actionCardStep": {
+          "en": "Check national labor and agricultural production figures at inseed.tg alongside community support on who.int/countries/tgo.",
+          "es": "Revisa empleo y producción agrícola en inseed.tg junto a bienestar comunitario en who.int/countries/tgo.",
+          "ar": "راجع مؤشرات العمل والإنتاج الزراعي في inseed.tg وبرامج المجتمع على who.int/countries/tgo."
+        },
+        "pledgeLabel": {
+          "en": "I'll support clear Ewe-Kabiyè appeals & solar skills",
+          "es": "Apoyaré apelación clara local y oficios solares",
+          "ar": "سأدعم وضوح الاستئناف المحلي ومهارات الطاقة الشمسية"
+        },
+        "transcript": {
+          "en": "Readable Ewe-Kabiyè appeals paired with solar maintenance fellowships and women agro-cooperatives spread dignified income inland.",
+          "es": "Apelación clara en ewe y kabiyè junto a formación solar y cooperativas rurales reparte ingresos al interior.",
+          "ar": "يوزّع اقتران وضوح التظلم المحلي بالتدريب الشمسي وتعاونيات النساء الدخلَ الكريم نحو الداخل."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Possible soon",
+        "reason": {
+          "en": "Lomé women merchant associations, Kpalimé cocoa-coffee collectives, and Plateaux solar-pump trainees build local value today.",
+          "es": "Asociaciones de vendedoras de Lomé, colectivos de Kpalimé y aprendices solares en Plateaux crean valor hoy.",
+          "ar": "تُنتج جمعيات تاجرات لومي وتعاونيات كباليمي ومتدربو الطاقة الشمسية قيمةً حقيقية اليوم."
+        },
+        "observedMetric": null,
+        "source": "INSEED Togo Economy & Labor",
+        "sourceUrl": "https://inseed.tg/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "INSEED Togo Economy & Labor",
+          "url": "https://inseed.tg/",
+          "note": "Tracking agricultural prices, retail markets, and youth employment across Togo."
+        },
+        {
+          "title": "WHO Togo Community Health & Trade",
+          "url": "https://www.who.int/countries/tgo",
+          "note": "Partnering with community associations and rural health teams nationwide."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Togo civic & scholarly review",
+        "es": "Abierto a revisión cívica en Togo",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Togo"
+      },
+      "status": "review_open"
+    },
+    "movie": {
+      "id": "tgo-movie",
+      "door": "movie",
+      "icon": "frame",
+      "doorTitle": {
+        "en": "Culture & Creativity",
+        "es": "Cultura y Creatividad",
+        "ar": "الثقافة والإبداع"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Koutammakou Earth Towers, Nana Benz Guilds & Lomé Port",
+        "es": "Torres de tierra Koutammakou, Nana Benz y puerto Lomé",
+        "ar": "أبراج كوتاماكو الطينية ونقابة نانا بنز وميناء لومي"
+      },
+      "chipTitle": {
+        "en": "Credit Koutammakou builders, cloth & Ewe-Kabiyè",
+        "es": "Citar maestros de Koutammakou, telas y lenguas vivas",
+        "ar": "نسبة بنائي كوتاماكو والنسيج وتنوع لغات توغو لأهلها"
+      },
+      "title": {
+        "en": "Koutammakou Towers & Kente-Ewe Tales: lineage kept",
+        "es": "Torres Koutammakou y relatos ewe-kabiyè: autoría viva",
+        "ar": "أبراج كوتاماكو وحكايات الإيوي والكابيي: توثيق حي"
+      },
+      "summary": {
+        "en": "UNESCO-honored Koutammakou earth-tower builders in Kara stand beside Ewe Kente strip weaving, *Agbadja* drums, and oral classics.",
+        "es": "Constructores de torres Koutammakou en Kara conviven con telares ewe, tambores Agbadja y literatura oral clásica.",
+        "ar": "تقف عمارة أبراج كوتاماكو الطينية في كارا بجانب أنوال الإيوي وإيقاعات أغباجا والأدب الشفوي الحي."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Explicit naming of Batammariba Koutammakou villages, Kpélé weavers, and Togo's 40+ living languages blocks anonymous scraping.",
+        "es": "Citar aldeas batammariba de Koutammakou, tejedores de Kpélé y más de 40 lenguas impide copias anónimas.",
+        "ar": "يمنع ذكر قرى باتاماريبا في كوتاماكو ونساجي كبلي وتنوّع اللغات الطمسَ في التوليد الآلي."
+      },
+      "shadowTag": "Truth",
+      "binding": {
+        "primary": "governance",
+        "secondary": "discernment",
+        "dependencyLabel": {
+          "en": "Offline Ewe-Kabiyè-Kotokoli-French books plus exact town credits",
+          "es": "Textos libres en ewe, kabiyè, kotokoli y francés con cita exacta de origen",
+          "ar": "كتيبات مفتوحة بالإيوي والكابيي والكوتوكولي والفرنسية مع نسبة البلدة بدقة"
+        },
+        "safeguardChecklistIdx": 3
+      },
+      "atlasRefs": [
+        "SC-16",
+        "SC-17"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto listens to a Batammariba elder in Nadoba explain earthen courtyard symbolism while a youth sketches the lineage cleanly.",
+          "es": "Toto escucha en Nadoba a una mayor batammariba explicar la arquitectura de barro mientras un joven anota su linaje.",
+          "ar": "يستمع توتو في نادوبا إلى مسنة من باتاماريبا تشرح رمزية أبراج الطين فيما يوثق شابٌ النسبَ بدقة."
+        },
+        "totoLine": {
+          "en": "Toto: Nadoba guild & Ewe town names stayed intact.",
+          "es": "Toto: Aldea de Nadoba y pueblos tejedores conservaron cita.",
+          "ar": "توتو: حُفظت أسماء قرى نادوبا وبلدات النسج بدقة."
+        },
+        "transcript": {
+          "en": "Toto listens to a Batammariba elder in Nadoba explain earthen courtyard symbolism while a youth sketches the lineage cleanly.",
+          "es": "Toto escucha en Nadoba a una mayor batammariba explicar la arquitectura de barro mientras un joven anota su linaje.",
+          "ar": "يستمع توتو في نادوبا إلى مسنة من باتاماريبا تشرح رمزية أبراج الطين فيما يوثق شابٌ النسبَ بدقة."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Global image models replicate Batammariba takienta towers and Lomé wax-print classics while dropping communities and language names.",
+          "es": "Modelos imitan torres takienta y estampados sin citar aldeas batammariba, tejedores ni lenguas togolosas.",
+          "ar": "تنسخ الأدوات أبراج تاكينتا وزخارف الأقمشة دون ذكر مجتمعات كوتاماكو أو لغات توغو."
+        },
+        "transcript": {
+          "en": "Global image models replicate Batammariba takienta towers and Lomé wax-print classics while dropping communities and language names.",
+          "es": "Modelos imitan torres takienta y estampados sin citar aldeas batammariba, tejedores ni lenguas togolosas.",
+          "ar": "تنسخ الأدوات أبراج تاكينتا وزخارف الأقمشة دون ذكر مجتمعات كوتاماكو أو لغات توغو."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How does Togo preserve Koutammakou earthen architecture, Kpélé-Agotime weaving, Nana Benz prints, and oral tongues?",
+          "es": "¿Cómo protege Togo la arquitectura Koutammakou, telares de Kpélé-Agotime, diseños textiles y lenguas?",
+          "ar": "كيف تصون توغو عمارة كوتاماكو الطينية ونسيج كبلي وأغوتيمي وزخارف الأقمشة وتنوّع لغاتها؟"
+        },
+        "transcript": {
+          "en": "How does Togo preserve Koutammakou earthen architecture, Kpélé-Agotime weaving, Nana Benz prints, and oral tongues?",
+          "es": "¿Cómo protege Togo la arquitectura Koutammakou, telares de Kpélé-Agotime, diseños textiles y lenguas?",
+          "ar": "كيف تصون توغو عمارة كوتاماكو الطينية ونسيج كبلي وأغوتيمي وزخارف الأقمشة وتنوّع لغاتها؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Credit the exact community—Koutammakou Batammariba, Kpélé-Agotime weavers, Tchamba potters.",
+              "es": "Citar con exactitud comunidad —Koutammakou batammariba, tejedores Kpélé-Agotime, alfareras Tchamba—.",
+              "ar": "نسبة الإبداع بدقة لمجتمعه — كوتاماكو باتاماريبا، نساجي كبلي-أغوتيمي، وخزافات تشامبا."
+            },
+            "light": "Wisdom",
+            "shadow": "Control"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Keep offline primers and audio tales accessible in Ewe, Kabiyè, Tem, Moba, and French.",
+              "es": "Mantener cartillas y relatos sonoros sin conexión en ewe, kabiyè, tem, moba y francés.",
+              "ar": "حفظ القواميس والحكايات الصوتية دون اتصال بالإيوي والكابيي والتيم والموبا والفرنسية."
+            },
+            "light": "Clarity",
+            "shadow": "Truth"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Preserve Nadoba masonry apprenticeships, Agbadja festival circles, and school storytellers.",
+              "es": "Cuidar aprendizaje de barro en Nadoba, círculos musicales Agbadja y narración escolar.",
+              "ar": "صون تلمذة البناء الطيني في نادوبا وحلقات موسيقى أغباجا ورواية المدارس."
+            },
+            "light": "Fairness",
+            "shadow": "Speed"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Explicit village naming paired with offline Ewe-Kabiyè-Tem-Moba texts keeps Togo's mud architecture and textiles rooted.",
+          "es": "Citar aldeas exactas junto a libros en ewe, kabiyè, tem y moba arraiga arquitectura y tejidos togoleses.",
+          "ar": "يرسخ ذكر القرى بدقة مع الكتب المحلية غير المتصلة عمارةَ توغو الطينية ونسيجها الأصيل."
+        },
+        "actionCardTitle": {
+          "en": "Credit Koutammakou, Kpélé & Togolese tongues",
+          "es": "Cita Koutammakou, Kpélé y lenguas locales",
+          "ar": "انسب كوتاماكو وكبلي ولغات توغو لأهلها"
+        },
+        "actionCardStep": {
+          "en": "Consult regional population and schooling data at inseed.tg alongside community summaries on who.int/countries/tgo.",
+          "es": "Consulta datos escolares y regionales en inseed.tg junto a resúmenes comunitarios en who.int/countries/tgo.",
+          "ar": "راجع بيانات الأقاليم والتعليم في inseed.tg وموجزات المجتمعات على who.int/countries/tgo."
+        },
+        "pledgeLabel": {
+          "en": "I'll credit Koutammakou builders & Togo languages",
+          "es": "Citaré maestros Koutammakou y lenguas de Togo",
+          "ar": "سأنسب التراث لبنائي كوتاماكو ولغات توغو"
+        },
+        "transcript": {
+          "en": "Explicit village naming paired with offline Ewe-Kabiyè-Tem-Moba texts keeps Togo's mud architecture and textiles rooted.",
+          "es": "Citar aldeas exactas junto a libros en ewe, kabiyè, tem y moba arraiga arquitectura y tejidos togoleses.",
+          "ar": "يرسخ ذكر القرى بدقة مع الكتب المحلية غير المتصلة عمارةَ توغو الطينية ونسيجها الأصيل."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Koutammakou earthen restoration families, Kpélé weavers, Ewe-Kabiyè linguists, and Lomé storytellers keep traditions alive today.",
+          "es": "Familias restauradoras en Koutammakou, tejedores de Kpélé y lingüistas mantienen vivo hoy este patrimonio.",
+          "ar": "تواصل أسر ترميم كوتاماكو ونساجو كبلي ولغويو توغو إحياءَ التراث اليوم."
+        },
+        "observedMetric": null,
+        "source": "INSEED Togo Regions & Education",
+        "sourceUrl": "https://inseed.tg/",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "INSEED Togo Regions & Education",
+          "url": "https://inseed.tg/",
+          "note": "Documenting regional demographics across Maritime, Plateaux, Centrale, Kara, and Savanes."
+        },
+        {
+          "title": "WHO Togo Community Partnerships",
+          "url": "https://www.who.int/countries/tgo",
+          "note": "Engaging diverse Togolese towns and village elders in local languages."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Togo civic & scholarly review",
+        "es": "Abierto a revisión cívica en Togo",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Togo"
+      },
+      "status": "review_open"
+    },
+    "world": {
+      "id": "tgo-world",
+      "door": "world",
+      "icon": "lamp",
+      "doorTitle": {
+        "en": "Public Good",
+        "es": "Bien Público",
+        "ar": "الصالح العام"
+      },
+      "era": "living",
+      "traditionLabel": {
+        "en": "Koutammakou Earth Towers, Nana Benz Guilds & Lomé Port",
+        "es": "Torres de tierra Koutammakou, Nana Benz y puerto Lomé",
+        "ar": "أبراج كوتاماكو الطينية ونقابة نانا بنز وميناء لومي"
+      },
+      "chipTitle": {
+        "en": "Guard Fazao watersheds, Mono banks & coastal reefs",
+        "es": "Cuidar cuencas de Fazao, riberas del Mono y costa",
+        "ar": "حماية أحواض فازاو وضفاف مونو وشواطئ الساحل"
+      },
+      "title": {
+        "en": "Fazao Forests, Mono River & Aneho Coast: green shield",
+        "es": "Bosques de Fazao, río Mono y costa Aneho: escudo vivo",
+        "ar": "غابات فازاو ونهر مونو وساحل أنيهو: درع الماء"
+      },
+      "summary": {
+        "en": "Fazao-Malfakassa cloud watersheds, Mono gallery forests, and Aneho coastal buffers hold water and soil across narrow Togo.",
+        "es": "Cuencas altas de Fazao-Malfakassa, riberas del Mono y defensas costeras en Aneho cuidan agua y suelo.",
+        "ar": "تحفظ أحواض فازاو-مالفاكاسا الجبلية وضفاف مونو وحواجز ساحل أنيهو التربةَ والمياه عبر توغو."
+      },
+      "honestyLabel": "Real today",
+      "honestyNote": {
+        "en": "Community agroforestry shade trees, Mono riverbank vegetation, and mangrove nurseries near Aneho-Lake Togo curb erosion gently.",
+        "es": "Agroforestería comunal, vegetación ribereña del Mono y viveros de manglar en Aneho frenan la erosión.",
+        "ar": "تحد الزراعة الحراجية المجتمعية وأحزمة ضفاف مونو ومشاتل مانغروف أنيهو وبحيرة توغو من التعرية."
+      },
+      "shadowTag": "Dependence",
+      "binding": {
+        "primary": "infrastructure",
+        "secondary": "discernment",
+        "dependencyLabel": {
+          "en": "Fazao upland watersheds, Lake Togo mangroves & community boreholes",
+          "es": "Cuencas altas de Fazao, manglares del lago Togo y pozos comunales",
+          "ar": "أحواض مرتفعات فازاو ومانغروف بحيرة توغو والآبار المجتمعية"
+        },
+        "safeguardChecklistIdx": 1
+      },
+      "atlasRefs": [
+        "SC-14",
+        "SC-18"
+      ],
+      "wonder": {
+        "text": {
+          "en": "Toto walks along Lake Togo where planted mangroves anchor mud banks beneath fishermen setting clean bamboo traps.",
+          "es": "Toto camina junto al lago Togo donde manglares replantados sujetan orillas junto a pescadores con trampas limpias.",
+          "ar": "يمشي توتو على ضفاف بحيرة توغو حيث تثبت شتلات المانغروف الضفافَ بجانب صيادين بمصائد خيزران نظيفة."
+        },
+        "totoLine": {
+          "en": "Toto: Lake Togo mangroves & clean traps held fish stocks.",
+          "es": "Toto: Manglares del lago Togo cuidaron peces y orillas.",
+          "ar": "توتو: حفظ مانغروف بحيرة توغو الأسماك والضفاف."
+        },
+        "transcript": {
+          "en": "Toto walks along Lake Togo where planted mangroves anchor mud banks beneath fishermen setting clean bamboo traps.",
+          "es": "Toto camina junto al lago Togo donde manglares replantados sujetan orillas junto a pescadores con trampas limpias.",
+          "ar": "يمشي توتو على ضفاف بحيرة توغو حيث تثبت شتلات المانغروف الضفافَ بجانب صيادين بمصائد خيزران نظيفة."
+        },
+        "draft": false
+      },
+      "wobble": {
+        "text": {
+          "en": "Unsorted coast sand mining and hillside bush fires leave Aneho homes vulnerable to Atlantic tides and dry savanna wells.",
+          "es": "Extracción descontrolada de arena e incendios en laderas dejan casas de Aneho expuestas al mar y secan pozos.",
+          "ar": "يعرض استخراج الرمل العشوائي وحرائق المنحدرات منازل أنيهو للأمواج وجفاف الآبار."
+        },
+        "transcript": {
+          "en": "Unsorted coast sand mining and hillside bush fires leave Aneho homes vulnerable to Atlantic tides and dry savanna wells.",
+          "es": "Extracción descontrolada de arena e incendios en laderas dejan casas de Aneho expuestas al mar y secan pozos.",
+          "ar": "يعرض استخراج الرمل العشوائي وحرائق المنحدرات منازل أنيهو للأمواج وجفاف الآبار."
+        },
+        "draft": false
+      },
+      "weight": {
+        "question": {
+          "en": "How can Togo protect Aneho-Lomé shorelines, Lake Togo mangroves, and Fazao-Kara savanna water tables together?",
+          "es": "¿Cómo protege Togo la costa Aneho-Lomé, manglares del lago Togo y acuíferos desde Fazao a Kara?",
+          "ar": "كيف تصون توغو سواحل أنيهو ولومي ومانغروف بحيرة توغو ومياه حوض فازاو وكارا معاً؟"
+        },
+        "transcript": {
+          "en": "How can Togo protect Aneho-Lomé shorelines, Lake Togo mangroves, and Fazao-Kara savanna water tables together?",
+          "es": "¿Cómo protege Togo la costa Aneho-Lomé, manglares del lago Togo y acuíferos desde Fazao a Kara?",
+          "ar": "كيف تصون توغو سواحل أنيهو ولومي ومانغروف بحيرة توغو ومياه حوض فازاو وكارا معاً؟"
+        },
+        "draft": false,
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Expand Aneho-Lake Togo mangrove belts and guard coastal groynes against unmanaged sand dredging.",
+              "es": "Ampliar cinturones de manglar en Aneho y lago Togo y frenar dragados desordenados de arena.",
+              "ar": "توسيع أحزمة مانغروف أنيهو وبحيرة توغو ومنع جرف الرمال غير المنظم على الساحل."
+            },
+            "light": "Foresight",
+            "shadow": "Dependence"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Plant community shea-baobab agroforestry strips across Savanes, Kara, and Fazao river ridges.",
+              "es": "Plantar franjas agroforestales de karité y baobab entre Savanes, Kara y cuchillas de Fazao.",
+              "ar": "غرس أحزمة زراعة حراجية من الشيا والباوباب في أقاليم السافانا وكارا ومنحدرات فازاو."
+            },
+            "light": "Capability",
+            "shadow": "Speed"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Monitor borehole sanitation and coastal storm watches via INSEED and WHO district networks.",
+              "es": "Vigilar higiene de pozos y avisos costeros mediante redes distritales de inseed.tg y OMS.",
+              "ar": "مراقبة نظافة الآبار والإنذارات الساحلية عبر شبكات الإحصاء والصحة بالأقاليم."
+            },
+            "light": "Wisdom",
+            "shadow": "Control"
+          }
+        ]
+      },
+      "way": {
+        "text": {
+          "en": "Coastal mangrove belts at Lake Togo joined with Savanes-Kara agroforestry guard Togo from Atlantic waves to northern dry winds.",
+          "es": "Manglares en lago Togo junto a agroforestería de Savanes y Kara protegen del Atlántico al viento seco del norte.",
+          "ar": "يحمي حزام مانغروف بحيرة توغو مع الحراجة الزراعية شمالاً البلادَ من موج المحيط وجفاف السافانا."
+        },
+        "actionCardTitle": {
+          "en": "Follow INSEED rural stats & WHO safe-water tips",
+          "es": "Sigue cifras rurales en inseed.tg y agua segura OMS",
+          "ar": "تابع بيانات الريف في inseed.tg وإرشادات المياه"
+        },
+        "actionCardStep": {
+          "en": "Check water and agricultural baselines at inseed.tg alongside safe drinking-water updates on who.int/countries/tgo.",
+          "es": "Revisa bases agrícolas e hídricas en inseed.tg junto a agua segura en who.int/countries/tgo.",
+          "ar": "راجع مؤشرات المياه والزراعة في inseed.tg ومستجدات مياه الشرب الآمنة في who.int/countries/tgo."
+        },
+        "pledgeLabel": {
+          "en": "I'll back Lake Togo mangroves & northern shade trees",
+          "es": "Apoyaré manglares del lago Togo y árboles en el norte",
+          "ar": "سأدعم مانغروف بحيرة توغو وأحزمة الشجر شمالاً"
+        },
+        "transcript": {
+          "en": "Coastal mangrove belts at Lake Togo joined with Savanes-Kara agroforestry guard Togo from Atlantic waves to northern dry winds.",
+          "es": "Manglares en lago Togo junto a agroforestería de Savanes y Kara protegen del Atlántico al viento seco del norte.",
+          "ar": "يحمي حزام مانغروف بحيرة توغو مع الحراجة الزراعية شمالاً البلادَ من موج المحيط وجفاف السافانا."
+        },
+        "draft": false
+      },
+      "closingLine": "Every great breakthrough needs a ready world.",
+      "realityMeter": {
+        "scale": "Real today",
+        "reason": {
+          "en": "Lake Togo mangrove restoration groups, northern firebreak village patrols, and community borehole keepers operate actively today.",
+          "es": "Grupos de manglar en lago Togo, patrullas cortafuegos del norte y guardianes de pozos operan hoy.",
+          "ar": "تعمل مجموعات مانغروف بحيرة توغو ودوريات صد الحرائق وحماة الآبار بفاعلية اليوم."
+        },
+        "observedMetric": null,
+        "source": "WHO Togo Safe Water & Coast",
+        "sourceUrl": "https://www.who.int/countries/tgo",
+        "lastReviewed": "2026-11-30"
+      },
+      "sources": [
+        {
+          "title": "WHO Togo Safe Water & Coast",
+          "url": "https://www.who.int/countries/tgo",
+          "note": "Supporting village drinking-water surveillance and flood sanitation."
+        },
+        {
+          "title": "INSEED Togo Agricultural Ecology",
+          "url": "https://inseed.tg/",
+          "note": "Tracking rural land, water, and household infrastructure indicators."
+        }
+      ],
+      "reviewers": {
+        "en": "Open for Togo civic & scholarly review",
+        "es": "Abierto a revisión cívica en Togo",
+        "ar": "مفتوح للمراجعة المجتمعية والأكاديمية حول Togo"
+      },
+      "status": "review_open"
+    }
+  }
+}
